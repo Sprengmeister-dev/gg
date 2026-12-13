@@ -1,0 +1,24 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*-
+;;; Nicolai Kilian, 2026-12-13, independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
+remnant-und := cc-open & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM und-coord ].
+remnant-oder := cc-open & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM oder-coord ].
+remnant-aux := cc-second-aux.
+remnant-pair := cc-second-object &
+ [ SYNSEM.LOC.CAT.HEAD cc-bare-pair, ARGS.FIRST.SYNSEM.LOC.CAT.HEAD cc-start ].
+remnant-aux-pair := cc-second-object &
+ [ SYNSEM.LOC.CAT.HEAD cc-aux-pair, ARGS.FIRST.SYNSEM.LOC.CAT.HEAD cc-overt ].
+gapping-perfect := cc-left-edge.
+right-node-sharing := cc-right-edge.
+gap-objects := cc-first-object &
+ [ SYNSEM.LOC.CAT.HEAD cc-simple-objects, ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD cc-bare-pair ].
+perfect-objects := cc-first-object &
+ [ SYNSEM.LOC.CAT.HEAD cc-perfect-objects, ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD cc-with-participle ].
+gapping-finite := cc-simple.
+parallel-perfect := cc-first-aux.
+coord-ellipsis := cc-with-copy.
+sharing-verb := cc-right-verb.
+sharing-object := cc-shared-object.
+sharing-left := cc-left-verb.
+coord-shared-object := cc-with-object.

@@ -1,10 +1,12 @@
-# GG 1316 · German Grammar
+# GG 1317 · German Grammar
 
-**Deutsche HPSG für ACE.** GG 1316 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
+**Deutsche HPSG für ACE.** GG 1317 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
 
-GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1316 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
+GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1317 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
 
 **License** · Original GG copyright DFKI GmbH and respective contributors. GG and the changes here are freely licensed under the [Lesser General Public License for Linguistic Resources (LGPLLR)](LICENSE), without warranty. Individual authorship notices are preserved in the source files.
+
+[Koordinationsellipsen](docs/coord-ellipsis.md) · Wie ein einziges *getrunken* zwei Ereignisse ausdrücken kann.
 
 [Adjektivellipse und Verbvalenz](docs/nominal-support.md) · Warum *Peter lief schneller* nur eine Analyse erhält.
 
@@ -23,12 +25,13 @@ echo 'Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?' | ace -g
 python3 tests/regression.py build/gg.dat
 ```
 
-On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The fifteen patches in the ACE repository are already applied here.
+On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The sixteen patches in the ACE repository are already applied here.
 
 ## What changes in a parse?
 
 | Input | What to inspect |
 | --- | --- |
+| *Er hat roten und sie weissen getrunken.* | Two readings. Singular and plural *sie* each give two drinking events with different objects. |
 | *Peter lief schneller.* | One reading. Peter runs and the comparative describes how fast he runs. |
 | *Er lief schneller als der Mann.* | One tree. The comparison links the manner of running to the man as the standard. |
 | *Lest das mal!* | Both readings use the particle *mal*. The imperative has `SF: comm`. |
@@ -45,6 +48,8 @@ On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sp
 ## Research and replication
 
 GG checks [capitalization](docs/capitalization.md) by default alongside `strictpunct`. The checks run inside the grammar. The companion ACE fork can switch them off for a comparison with `--ignore-case` or the **Aa** button in Explorer.
+
+GG 1317 adds [gapping and right-edge sharing](docs/coord-ellipsis.md) with 218 regression inputs.
 
 GG 1316 distinguishes [adjectival ellipsis, comparison and motion arguments](docs/nominal-support.md) with 182 new regression inputs.
 

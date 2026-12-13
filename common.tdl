@@ -40,6 +40,7 @@
 :include "punctswitch.tdl".
 :include "quoted-types.tdl".
 :include "compound-types.tdl".
+:include "coord-ellipsis-types.tdl".
 :end :type.
 
 
@@ -103,6 +104,7 @@
 :include "appo.tdl".
 :include "relx-schemata.tdl".
 :include "sgf-schemata.tdl".
+:include "coord-ellipsis.tdl".
 :include "letter-rules.tdl".
 :include "quoted-rules.tdl".
 :end :instance.

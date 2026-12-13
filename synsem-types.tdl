@@ -76,6 +76,7 @@ local_min :=
 	     [--LOCAL-HOST *top*,
 	      --COMPARISON *top*,
 	      --SUBJECT-ONLY bool,
+              --BINDER-PNG *top*,
 	      --LOW-ADJ *top*,
 	      ADJ-ORTH token_case,
               --ADJ-N-GENDER *top*,

@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1316. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1317. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -9,6 +9,7 @@ import subprocess
 import capitalization
 import comparatives
 import compounds
+import coord_ellipsis
 import compound_joins
 import imperatives
 import nominal_support
@@ -106,6 +107,7 @@ def main():
             errors.append(f'{sentence}  Check capitalization in {len(readings)} readings.')
     errors.extend(swiss.check(parse(args.ace, args.image, swiss.SENTENCES, trees=True)))
     errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
+    errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
     errors.extend(comparatives.check(parse(args.ace, args.image, comparatives.SENTENCES, trees=True)))
     errors.extend(compounds.check(parse(args.ace, args.image, compounds.SENTENCES, trees=True)))
@@ -113,6 +115,7 @@ def main():
     errors.extend(compounds.productivity(parse, args.ace, args.image))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f'Passed {len(coord_ellipsis.SENTENCES)} coordination ellipsis cases.')
     print(f'Passed {len(nominal_support.SENTENCES)} nominal support and motion cases.')
     print(f'Passed {len(comparatives.SENTENCES)} comparison cases.')
     print(f'Passed {len(compounds.SENTENCES)} compound cases and the productive stem inventory.')

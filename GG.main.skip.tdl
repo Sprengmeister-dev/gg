@@ -69,7 +69,10 @@ schreiben-var := actor-transitive-le &
                     KEYFORM haben-auxf,
                     KEYREL "_schreiben_v_n-a-haben_rel",
                     KEYSORT situation ],
-            LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind ],
+            LOC [ CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind,
+                  CONT.RELS cc-selection &
+                    [ --SECOND-ACTOR.LOC.CONT.HOOK.INDEX.SORT human,
+                      --SECOND-THEME.LOC.CONT.HOOK.INDEX non_refl_ind ] ] ],
    TOKENS.+LIST.FIRST.+TRAIT native_trait ].
 
 ;;; Entry still needs debugging: 

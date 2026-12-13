@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## GG 1317 · 2026-12-13
+
+Independent changes by Nicolai Kilian.
+
+- Add [gapping and right-edge sharing](docs/coord-ellipsis.md) for pairs of subject-initial V2 clauses, including both processes in a single coordination. Add 218 regression inputs.
+
 ## GG 1316 · 2026-12-13
 
 Independent changes by Nicolai Kilian.

@@ -523,7 +523,7 @@ refl-pers-pron-le :=
 		     reg-key-lex &
 		     [ synsem [ lkeys [ keyagr #agr,
 					keyagr2 #agr2 ],
-				loc [ CONT.HOOK.INDEX refl_ind,
+				loc [ CONT.HOOK.INDEX refl_ind, --BINDER-PNG #agr2,
 				      uniagr #agr & [ PNG #agr2 ] ] ] ].
 
 pers-pron-top-_le := 
@@ -1016,17 +1016,24 @@ trans-nerg-str-verb-le :=
 individual-actor-le := verb-reg-subj-lex &
   [ SYNSEM.LOC.CAT.SUBJ.FIRST.LOC.--BARE-SG-GENDER neu ].
 
-actor-transitive-le := individual-actor-le & trans-nerg-str-verb-le.
-actor-nonresult-le := individual-actor-le & nonresult-transitive-le.
+;;; The second NP pair instantiates the same restrictions independently.
+cc-actor-le := individual-actor-le &
+ [ SYNSEM.LOC.CONT.RELS cc-selection & [ --SECOND-ACTOR.LOC.--BARE-SG-GENDER neu ] ].
+
+actor-transitive-le := cc-actor-le & trans-nerg-str-verb-le.
+actor-nonresult-le := cc-actor-le & nonresult-transitive-le.
 
 ;;; The dative is a recipient, distinct from the external participant.
-recipient-dative-verb-le := trans-nerg-lex-verb-le & individual-actor-le &
-  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--BARE-SG-GENDER neu ].
+recipient-dative-verb-le := trans-nerg-lex-verb-le & cc-actor-le &
+  [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.--BARE-SG-GENDER neu,
+                 CONT.RELS cc-selection & [ --SECOND-THEME.LOC.--BARE-SG-GENDER neu ] ] ].
 
 ;;; A measured path or performance is distinct from an animate patient.
 course-object-verb-le := actor-transitive-le &
-  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC
-    [ --BARE-SG-GENDER neu, CONT.HOOK.INDEX.SORT.--COURSE + ] ].
+  [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC
+                   [ --BARE-SG-GENDER neu, CONT.HOOK.INDEX.SORT.--COURSE + ],
+                 CONT.RELS cc-selection & [ --SECOND-THEME.LOC
+                   [ --BARE-SG-GENDER neu, CONT.HOOK.INDEX.SORT.--COURSE + ] ] ] ].
 
 ;;; The affected referent supplies the subject of the result AP.
 ;;; The inherited raising frame links the AP label by qeq.
@@ -1054,7 +1061,8 @@ independent-state-transitive-le := trans-nerg-str-verb-le &
 
 trans-nerg-str-no-refl-verb-le :=
 				 trans-nerg-str-verb-le &
-				 [SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind].
+				 [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind,
+                    CONT.RELS cc-selection & [ --SECOND-THEME.LOC.CONT.HOOK.INDEX non_refl_ind ] ] ].
 
 trans-nerg-str-active-verb-le :=
 				trans-nerg-str-verb-le &

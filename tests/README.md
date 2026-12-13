@@ -6,6 +6,8 @@ Compile the image following the [build instructions](../README.md#parse-a-senten
 python3 tests/regression.py --ace /path/to/ace build/gg.dat
 ```
 
+[Coordination ellipsis](coord_ellipsis.py) adds 218 inputs. These include 56 verb and construction combinations, 112 case controls and checks for shared objects, event identity and argument links. See the [research note](../docs/coord-ellipsis.md).
+
 [Nominal support and motion](nominal_support.py) adds 182 inputs, including a 112-item grid, licensing controls and checks for the object of a resultative. See the [research note](../docs/nominal-support.md).
 
 [Comparatives](comparatives.py) adds 400 inputs covering nominal standards, case, punctuation, morphology, and MRS argument sharing. See the [research note](../docs/comparatives.md).

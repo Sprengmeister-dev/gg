@@ -1,5 +1,7 @@
 ;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
 ;;; 2000-2002 Stefan Müller
@@ -15,6 +17,9 @@ slash := meta &
 	   META-SUFFIX "" ].
 
 
+
+parallel-label := label-sign &
+ [ SYNSEM.LOC.CAT.HEAD cc-head, LABEL-NAME "COORD-ELL" ].
 
 eps-label := label-sign &
       [ SYNSEM.LOC.CAT.HEAD eps-verb-head,
