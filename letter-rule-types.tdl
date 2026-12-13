@@ -1,0 +1,65 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+;; the second argument may come from the lexicon or may be a combination
+;; of letters. St. Mue. 23.07.2001
+
+letter-rule-type := 
+		      letter-phrase &
+		      headed-binary-rule &
+		      collect-constr-2-liszt & 
+		      [ C-CONT [RELS <! spell_rel & 
+				      [lbl #l,
+				       arg0 #i & non_refl_ind,
+				       l-index #li & non_refl_ind,
+				       r-index #ri & non_refl_ind], 
+				      [PRED "udef_q_rel",
+				       ARG0 #li,
+				       RSTR #lh], 
+				      [PRED "udef_q_rel",
+				       ARG0 #ri,
+				       RSTR #rh] !>,
+				HCONS <! qeq & [harg #lh,
+						larg #llh], 
+				       qeq & [harg #rh,
+					      larg #rrh] !>],
+			SYNSEM [ LOC.CONT [hook [ltop #l,
+						 index #i]],
+				 lex -
+					  ],
+			HEAD-DTR #head,
+			ARGS < #head & 
+			       lexical-sign &
+			       [ SYNSEM letter-synsem & 
+					[LOC.CONT [hook [index #li,
+							 ltop #llh]],
+					 lex +
+						  ],
+				 key-arg + ],
+			       [ SYNSEM letter-synsem-syn & 
+					[LOC.CONT [hook [index #ri,
+							 ltop #rrh]  ] ,
+					 lex bool
+						  ]] 
+			       >
+			       ].
+
+
+
+#|
+letter-rule-type-2 :=
+  letter-phrase &
+  headed-unary-rule &
+  head-sem-princ &
+  [ ARGS < #head & lexical-sign & [ 
+           synsem letter-synsem ] >,
+    HEAD-DTR #head ].
+|#  
+

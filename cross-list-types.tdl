@@ -1,0 +1,280 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+1per-list := *list*.
+
+1per-cons := 1per-list & *cons* & [FIRST 1]. 
+
+*null* :=  0-1-list &
+	   1per-list & 
+	   *empty-or-expl-synsem-list* &
+	   *anc-1-list* & 
+	   *vc-eps-list* & 
+	   *lr-infl-list* & 
+	   *empty-or-clausal-complement-synsem-list* &
+	   *coh-1-no-sp-undef-nonlocs-synsem-list* &
+	   *ref-ind-or-event-list* &
+	   *native-trait-list*.  
+
+
+;& 
+;	   *vc-opt-list* & 
+
+
+*eps-no-sp-no-rel-synsem-list* :=
+				 *eps-no-rel-synsem-list* &
+				 *eps-no-sp-list*.
+
+*eps-no-sp-no-rel-synsem-cons* :=
+				 *eps-no-sp-no-rel-synsem-list* &
+				 *eps-no-rel-synsem-cons* &
+				 *eps-no-sp-cons*.
+
+
+
+
+*eps-5-no-rel-synsem-list* :=
+			     *eps-no-rel-synsem-list* &
+			     *eps-5-list*.
+
+*eps-5-no-rel-synsem-cons* :=
+			     *eps-5-no-rel-synsem-list* &
+			     *eps-no-rel-synsem-cons* &
+			     *eps-5-cons*.
+
+*eps-4-no-rel-synsem-list* := 
+			      *eps-5-no-rel-synsem-list* &
+			      *eps-4-list*.
+
+*eps-4-no-rel-synsem-cons* :=
+			     *eps-4-no-rel-synsem-list* &
+			     *eps-5-no-rel-synsem-cons* &
+			     *eps-4-cons*.
+
+*eps-3-no-rel-synsem-list* :=
+			     *eps-4-no-rel-synsem-list* &
+			     *eps-3-list*.
+
+*eps-3-no-rel-synsem-cons* :=
+			     *eps-3-no-rel-synsem-list* &
+			     *eps-4-no-rel-synsem-cons* &
+			     *eps-3-cons*.
+
+*eps-2-no-rel-synsem-list* :=
+			     *eps-3-no-rel-synsem-list* &
+			     *eps-2-list*.
+
+*eps-2-no-rel-synsem-cons* :=
+			     *eps-2-no-rel-synsem-list* &
+			     *eps-3-no-rel-synsem-cons* &
+			     *eps-2-cons*.
+
+*eps-1-no-rel-synsem-list* :=
+			     *eps-2-no-rel-synsem-list* &
+			     *eps-1-list*.
+
+*eps-1-no-rel-synsem-cons* :=
+			     *eps-1-no-rel-synsem-list* &
+			     *eps-2-no-rel-synsem-cons* &
+			     *eps-1-cons*.
+
+
+
+*eps-5-undef-nonlocs-synsem-list* :=
+				    *eps-undef-nonlocs-synsem-list* &
+				    *eps-5-no-rel-synsem-list*.
+
+*eps-5-undef-nonlocs-synsem-cons* :=
+				    *eps-5-undef-nonlocs-synsem-list* &
+				    *eps-undef-nonlocs-synsem-cons* &
+				    *eps-5-no-rel-synsem-cons*.
+
+
+*eps-4-undef-nonlocs-synsem-list* :=
+				    *eps-5-undef-nonlocs-synsem-list* &
+				    *eps-4-no-rel-synsem-list*.
+
+*eps-4-undef-nonlocs-synsem-cons* :=
+				    *eps-4-undef-nonlocs-synsem-list* &
+				    *eps-5-undef-nonlocs-synsem-cons* &
+				    *eps-4-no-rel-synsem-cons*.
+
+*eps-3-undef-nonlocs-synsem-list* :=
+				    *eps-4-undef-nonlocs-synsem-list* &
+				    *eps-3-no-rel-synsem-list*.
+
+*eps-3-undef-nonlocs-synsem-cons* :=
+				    *eps-3-undef-nonlocs-synsem-list* &
+				    *eps-4-undef-nonlocs-synsem-cons* &
+				    *eps-3-no-rel-synsem-cons*.
+
+*eps-2-undef-nonlocs-synsem-list* :=
+				    *eps-3-undef-nonlocs-synsem-list* &
+				    *eps-2-no-rel-synsem-list*.
+
+*eps-2-undef-nonlocs-synsem-cons* :=
+				    *eps-2-undef-nonlocs-synsem-list* &
+				    *eps-3-undef-nonlocs-synsem-cons* &
+				    *eps-2-no-rel-synsem-cons*.
+
+*eps-1-undef-nonlocs-synsem-list* :=
+				    *eps-2-undef-nonlocs-synsem-list* &
+				    *eps-1-no-rel-synsem-list*.
+
+*eps-1-undef-nonlocs-synsem-cons* :=
+				    *eps-1-undef-nonlocs-synsem-list* &
+				    *eps-2-undef-nonlocs-synsem-cons* &
+				    *eps-1-no-rel-synsem-cons*.
+
+*eps-no-sp-undef-nonlocs-synsem-list* :=
+					*eps-undef-nonlocs-synsem-list* &
+					*eps-no-sp-no-rel-synsem-list*.
+
+*eps-no-sp-undef-nonlocs-synsem-cons* :=
+					*eps-no-sp-undef-nonlocs-synsem-list* &
+					*eps-undef-nonlocs-synsem-cons* &
+					*eps-no-sp-no-rel-synsem-cons*.
+
+
+*eps-5-no-sp-no-rel-synsem-list* :=
+				   *eps-5-no-sp-list* &
+                                   *eps-5-no-rel-synsem-list* &
+                                   *eps-no-sp-no-rel-synsem-list*.
+
+*eps-5-no-sp-no-rel-synsem-cons* :=
+                                   *eps-no-sp-no-rel-synsem-cons* &
+				   *eps-5-no-sp-no-rel-synsem-list* &
+				   *eps-5-no-sp-cons* &
+				   *eps-5-no-rel-synsem-cons*.
+
+*eps-4-no-sp-no-rel-synsem-list* :=
+				   *eps-5-no-sp-no-rel-synsem-list* &
+				   *eps-4-no-sp-list* &
+				   *eps-4-no-rel-synsem-list*.
+
+*eps-4-no-sp-no-rel-synsem-cons* :=
+				   *eps-5-no-sp-no-rel-synsem-cons* &
+				   *eps-4-no-sp-no-rel-synsem-list* &
+				   *eps-4-no-sp-cons* &
+				   *eps-4-no-rel-synsem-cons*.
+
+*eps-3-no-sp-no-rel-synsem-list* :=
+				   *eps-4-no-sp-no-rel-synsem-list* &
+				   *eps-3-no-sp-list* &
+				   *eps-3-no-rel-synsem-list*.
+
+*eps-3-no-sp-no-rel-synsem-cons* :=
+				   *eps-4-no-sp-no-rel-synsem-cons* &
+				   *eps-3-no-sp-no-rel-synsem-list* &
+				   *eps-3-no-sp-cons* &
+				   *eps-3-no-rel-synsem-cons*.
+
+
+*eps-2-no-sp-no-rel-synsem-list* :=
+				   *eps-3-no-sp-no-rel-synsem-list* &
+				   *eps-2-no-sp-list* &
+				   *eps-2-no-rel-synsem-list*.
+
+*eps-2-no-sp-no-rel-synsem-cons* :=
+				   *eps-3-no-sp-no-rel-synsem-cons* &
+				   *eps-2-no-sp-no-rel-synsem-list* &
+				   *eps-2-no-sp-cons* &
+				   *eps-2-no-rel-synsem-cons*.
+
+*eps-1-no-sp-no-rel-synsem-list* :=
+				   *eps-2-no-sp-no-rel-synsem-list* &
+				   *eps-1-no-sp-list* &
+				   *eps-1-no-rel-synsem-list*.
+
+*eps-1-no-sp-no-rel-synsem-cons* :=
+				   *eps-2-no-sp-no-rel-synsem-cons* &
+				   *eps-1-no-sp-no-rel-synsem-list* &
+				   *eps-1-no-sp-cons* &
+				   *eps-1-no-rel-synsem-cons*.
+
+*eps-5-no-sp-undef-nonlocs-synsem-list* :=
+					  *eps-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-5-no-sp-no-rel-synsem-list* &
+					  *eps-5-undef-nonlocs-synsem-list*.
+
+*eps-5-no-sp-undef-nonlocs-synsem-cons* :=
+					  *eps-no-sp-undef-nonlocs-synsem-cons* &
+					  *eps-5-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-5-no-sp-no-rel-synsem-cons* &
+					  *eps-5-undef-nonlocs-synsem-cons* .
+
+*eps-4-no-sp-undef-nonlocs-synsem-list* :=
+					  *eps-5-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-4-no-sp-no-rel-synsem-list* &
+					  *eps-4-undef-nonlocs-synsem-list*.
+
+*eps-4-no-sp-undef-nonlocs-synsem-cons* :=
+					  *eps-5-no-sp-undef-nonlocs-synsem-cons* &
+					  *eps-4-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-4-no-sp-no-rel-synsem-cons* &
+					  *eps-4-undef-nonlocs-synsem-cons*.
+
+*eps-3-no-sp-undef-nonlocs-synsem-list* :=
+					  *eps-4-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-3-no-sp-no-rel-synsem-list* &
+					  *eps-3-undef-nonlocs-synsem-list*.
+
+*eps-3-no-sp-undef-nonlocs-synsem-cons* :=
+					  *eps-4-no-sp-undef-nonlocs-synsem-cons* &
+					  *eps-3-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-3-no-sp-no-rel-synsem-cons* &
+					  *eps-3-undef-nonlocs-synsem-cons*.
+
+*eps-2-no-sp-undef-nonlocs-synsem-list* :=
+					  *eps-3-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-2-no-sp-no-rel-synsem-list* &
+					  *eps-2-undef-nonlocs-synsem-list*.
+
+*eps-2-no-sp-undef-nonlocs-synsem-cons* :=
+					  *eps-3-no-sp-undef-nonlocs-synsem-cons* &
+					  *eps-2-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-2-no-sp-no-rel-synsem-cons* &
+					  *eps-2-undef-nonlocs-synsem-cons*.
+
+*eps-1-no-sp-undef-nonlocs-synsem-list* :=
+					  *eps-2-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-1-no-sp-no-rel-synsem-list* &
+					  *eps-1-undef-nonlocs-synsem-list*.
+
+*eps-1-no-sp-undef-nonlocs-synsem-cons* :=
+					  *eps-2-no-sp-undef-nonlocs-synsem-cons* &
+					  *eps-1-no-sp-undef-nonlocs-synsem-list* &
+					  *eps-1-no-sp-no-rel-synsem-cons* &
+					  *eps-1-undef-nonlocs-synsem-cons*.
+
+
+
+
+*empty-or-expl-synsem-no-rel-synsem-list* :=
+  *empty-or-expl-synsem-list* &
+  *eps-1-no-rel-synsem-list*.
+
+*empty-or-expl-synsem-no-rel-synsem-cons* :=
+  *empty-or-expl-synsem-no-rel-synsem-list* &
+  *eps-1-no-rel-synsem-cons* &
+  *empty-or-expl-synsem-cons*.
+
+*empty-or-expl-synsem-undef-nonlocs-synsem-list* :=
+  *empty-or-expl-synsem-no-rel-synsem-list* &
+  *eps-1-undef-nonlocs-synsem-list*.
+
+*empty-or-expl-synsem-undef-nonlocs-synsem-cons* :=
+  *empty-or-expl-synsem-undef-nonlocs-synsem-list* &
+  *eps-1-undef-nonlocs-synsem-cons* &
+  *empty-or-expl-synsem-no-rel-synsem-cons*.
+
+
+
+

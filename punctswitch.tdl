@@ -1,0 +1,25 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors:
+;;; 2007 Nicolai Kilian
+
+;;; Copyright: DFKI GmbH
+
+
+;[nk] Zum Ein- und Ausschalten der kompletten Zeichensetzung:
+
+;Gültige Werte für PUNCTACCURACY sind:
+
+;ignorepunct: 
+;Ignoriert jegliche Zeichensetzung. Achtung: Die entsprechenden Zeilen im Preprocessor müssen dazu noch auskommentiert werden!
+;
+
+;strictpunct:
+;Beim Parsen werden Interpunktionsfehler NICHT akzeptiert.
+
+;partialpunct:
+;Beim Parsen werden typische Interpunktionsfehler, wie nicht vorhandenes schliessendes Komma, akzeptiert. Mit eingeschalteten MAL-Regeln kann zudem an jeder Stelle ein Komma vermutet werden.
+;Die Generierung bleibt adäquat.
+
+punctswitch := signpunct & [ RPUNCT.PUNCTACCURACY strictpunct ].
+

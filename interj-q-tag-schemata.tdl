@@ -1,0 +1,27 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+#|
+interjection-rule := interjection-rule-v-scnd.
+
+interjection-rule-v-fst := interjection-rule-v-fst.
+
+interjection-rule-non-v := interjection-rule-non-v.
+
+interjection-rule-coord := interjection-rule-coord.
+
+q-tag-rule  := q-tag-rule-decl-imp.
+
+q-tag-rule-v-fst := q-tag-rule-quest.
+
+q-tag-rule-non-v := q-tag-rule-non-v.
+
+q-tag-rule-coord := q-tag-rule-coord.
+
+|#

@@ -1,0 +1,26 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 2003-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+particle-verb-incoh-to-coh-lrule-0 := 
+				      particle-verb-incoh-to-coh-lrule & 
+				      [synsem.loc.cat.subcat [list #rest & 
+								   *eps-1-no-sp-list*,
+							      last *null*],
+				       args <[synsem.loc.cat.subcat [list <[] . #rest>,
+									 last *null* ]]>].
+                                      
+incoh-to-coh-lrule-0 := 
+			incoh-to-coh-lrule &
+			[synsem.loc.cat.subcat [list #rest & 
+						     *eps-1-no-sp-list*,
+						last *null*],
+			 args <[synsem.loc.cat.subcat [list <[] . #rest>,
+							   last *null* ]]>].
+
+
+

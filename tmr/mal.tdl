@@ -1,0 +1,14 @@
+;;; -*- Mode: tdl; Coding: utf-8; -*-
+
+
+mal_add_nonmal_tmr := token_mapping_rule &
+		      [ +CONTEXT < [ +FORM ^(.*)_[+][+][+](.*)$ ,
+				     +CLASS #class,
+				     +PRED #pred, +CARG #carg,
+				     +ID #id, +FROM #from, +TO #to ] >,
+			+OUTPUT < [ +FORM "${C1:+FORM:1}${C1:+FORM:2}",
+				    +TRAIT #trait, +CLASS #class,
+				    +PRED #pred, +CARG #carg,
+						 +ID #id, +FROM #from, +TO #to, 
+						 +TNT null_tnt, +STAG null_tnt ] >,
+						 +POSITION "O1@C1" ].

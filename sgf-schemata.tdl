@@ -1,0 +1,62 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 2003-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+sgf-coord :=
+	    coordination-rule-type & 
+	    [synsem complete-synsem & 
+		    [ loc [ cat #cat & 
+				[head v1-head],
+			    cont [key #key,
+				  hook [ltop #l,
+					index #index]],
+			    adjunction unmodified-unmodifiable,
+			    coord +,
+			    sgf sgf-lor-lee-
+				],
+		      nonloc  undef-nonlocs,
+		      que     #que,
+		      v2 #v2
+			  ],
+	     C-CONT [HCONS <!  !>,
+		     RELS <!  !>],
+	     ARGS < [synsem complete-synsem & [loc [cat #cat & [extra-poss xposs],
+						    cont #lcont,
+						    adjunction unmodified-unmodifiable,
+						    sgf sgf-lor+ & [lee <>,
+								    lor <#subj>]
+							],
+					       que     #que,
+					       v2      #v2
+						   ],
+		     SIGNPUNCT.PAIRED ppair_min
+			    ],
+		    [synsem saturated-synsem & 
+			    [loc [cat [head coord-head & 
+					    [ spec saturated-synsem &
+						   [loc [cat [head initial_+_fin-verb-head,
+							      extra-poss x_+],
+							 cont #lcont]],
+					      coordform normal-coord
+						   ]
+					    ],
+				  cont [key #key,
+					hook [ltop #l,
+					      index #index]],
+				  sgf sgf-lee+ & [lor <>,
+						  lee <#subj & non_refl_ind>]
+				      ],
+			     nonloc contains-slash & [slash #sl, 
+						      _slash #sl & <! [anc [active <! !>,
+									    inert <! !>,
+									    self <! !>],
+								       cont.hook.index #subj] !>]
+				 ],
+		     key-arg +
+			    ]
+		    >
+		    ].

@@ -1,0 +1,45 @@
+mrs-initial-semantics-path := "SYNSEM.LOC.CONT".
+
+mrs-psoa-top-h-path := "HOOK.LTOP".
+mrs-psoa-index-path  := "HOOK.INDEX".
+mrs-psoa-event-path  := "HOOK.INDEX".
+mrs-psoa-liszt-path := "RELS.LIST".
+mrs-psoa-rh-cons-path := "HCONS.LIST".
+mrs-rel-handel-path := "LBL".
+
+mrs-rel-name-path := "PRED".
+mrs-rel-cfrom-feature := "CFROM".
+mrs-rel-cto-feature := "CTO".
+
+mrs-qeq-type := "qeq".
+mrs-sc-arg-feature := "HARG".
+mrs-outscpd-feature := "LARG".
+mrs-bv-feature := "ARG0".
+
+
+; mrs-event-type := "event". 
+; mrs-event-or-index-type := "individual". 
+; mrs-non-expl-ind-type := "ref-ind".
+; mrs-handle-type :=  "handle".
+; mrs-ref-ind-type :=  "ref-ind".
+; mrs-deg-ind-type :=  "deg-ind".
+; mrs-non-event-type :=  "non-event".
+
+
+mrs-sem-relation-suffix := "_rel". 
+
+mrs-value-feats := "CARG".
+
+mrs-feat-priority-list :=  
+  "LTOP"   "INDEX"    "LBL"  "ARG0" "ARG1" "ARG2" "ARG3" "ARG4"   "RSTR" "BODY"   "MARG" "CARG". 
+
+mrs-ignored-sem-features := "PARAMS" "WLINK" "VTYPE" "ORD" "DAY" "MONTH" "DIM" "NAMED" "VREF" "VALUE" "PSORT" "PCASE" "CFROM" "CTO" "YEAR" "--RELH" "--ARG0" "--RELI" "--SIND" "--OIND".
+
+
+
+mrs-ignored-extra-features := "SORT" "_PER" "INSTLOC" "MSORT".
+
+mrs-construction-semantics-path := "C-CONT.RELS.LIST".
+
+
+mrs-top-semantics-type := "predsort".

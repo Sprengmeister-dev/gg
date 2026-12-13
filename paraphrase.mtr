@@ -1,0 +1,90 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Author: 
+;;; 2007 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+implicit-conditional-rule := monotonic_mtr &
+			     [INPUT.RELS <! [PRED "implicit_wenn_x_rel"] !>,
+			      OUTPUT.RELS <! +copy+ &
+					   [PRED "_wenn_x_rel"] !> ].
+
+
+future-rule := monotonic_mtr &
+	       [INPUT.RELS <! [PRED message_m_rel,
+			       ARG0 e & [TENSE fut ]] !>,
+		OUTPUT.RELS <! +copy+ &
+			     [ARG0 [TENSE pres] ] !> ].
+
+wh-passive-rule := monotonic_mtr &
+	       [INPUT.RELS <! [LBL #l,
+			       PRED #p,
+			       MARG #m,
+			       PSV #i & x,
+			       TPC #t,
+			       ARG0 #e ]
+			     !>,
+		FLAGS [EQUAL <#u>,
+		       SUBSUME <#i>],
+		CONTEXT.RELS <! [PRED "~_v_",
+				 ARG0 #e & [--psv +]], 
+			      [PRED "~wh_q_rel",
+			       ARG0 #i ]  !>,
+		OUTPUT.RELS <! [LBL #l,
+				PRED #p,
+				MARG #m,
+				PSV #u & u,
+				TPC #t,
+				ARG0 #e & [--psv -]] !> ].
+
+passive-rule := monotonic_mtr &
+	       [INPUT [HOOK.INDEX #mainind,
+		       RELS <! [LBL #l,
+			       PRED #p,
+			       MARG #m,
+			       PSV #i & x,
+			       TPC #i,
+			       ARG0 #e ]
+			     !>],
+		FLAGS [EQUAL <#u>,
+		       SUBSUME <#s,#i>],
+		CONTEXT.RELS <! [PRED "~_v_",
+				 ARG0 #e & [--psv +],
+				 ARG1 #s], 
+			      [PRED "~^(?!wh_).*_q_rel$",
+			       ARG0 #i ]  !>,
+		OUTPUT [HOOK.INDEX #mainind,
+			RELS <! [LBL #l,
+				PRED #p,
+				MARG #m,
+				PSV #u & u,
+				TPC #s,
+				ARG0 #e & [--psv -]] !> ]].
+
+
+
+object-fronting-rule := monotonic_mtr & 
+			[INPUT.RELS <! [LBL #l,
+					PRED #p,
+					MARG #m,
+					TPC #o,
+					ARG0 #e ] !>,
+			 FLAGS.SUBSUME <#s,#o>,
+			 CONTEXT.RELS <! [ARG0 #s ], 
+					[PRED "~^(?!wh_).*_q_rel$",
+					 ARG0 #o ], 
+				       [PRED "~_v_",
+					ARG0 #e & [--psv -],
+					ARG1 x & #s & [PERS 3, 
+						       GEND m],
+					ARG2 x & #o & [PERS 3, 
+						       GEND f-or-n]]  !>,
+			 OUTPUT.RELS <! [LBL #l,
+					 PRED #p,
+					 MARG #m,
+					 PSV u,
+					 TPC #s,
+					 ARG0 #e] !> ].
+
+	       

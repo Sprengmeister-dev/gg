@@ -1,0 +1,61 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 2005-2008 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+arg-1-rel := arg0-type & [ARG0 mrs-thing, 
+			  ARG1 mrs-thing].
+arg-2-rel := arg-1-rel & [ARG0 mrs-thing, 
+			  ARG1 mrs-thing, 
+			  ARG2 mrs-thing].
+arg-3-rel := arg-2-rel & [ARG0 mrs-thing, 
+			  ARG1 mrs-thing, 
+			  ARG2 mrs-thing,
+			  ARG3 mrs-thing].
+arg-4-rel := arg-3-rel & [ARG0 mrs-thing, 
+			  ARG1 mrs-thing, 
+			  ARG2 mrs-thing,
+			  ARG3 mrs-thing,
+			  ARG4 mrs-thing].
+
+#|
+arg-12-rel := arg-1-rel & arg-2-rel.
+arg-123-rel := arg-12-rel & arg-3-rel.
+arg-1234-rel := arg-123-rel & arg-4-rel.
+|#
+
+adj-arg-12-rel := adj-rel & arg-2-rel.
+prd-adj-arg-12-rel := prd-adj-rel & adj-arg-12-rel.
+
+		  
+nom-arg-12-rel := nom-rel & arg-2-rel.
+diadic-nom-arg-12-rel := diadic_nom_rel & arg-2-rel.
+
+nom-arg-1-rel := nom-rel & arg-1-rel.
+diadic-nom-arg-1-rel := diadic_nom_rel & arg-1-rel.
+
+arg-12-dim_pred_event_rel :=
+			    dim_pred_event_rel &
+			    arg-12-event-rel.
+
+
+arg-12-event-rel :=
+			    event-rel &
+			    arg-2-rel.
+
+arg-123-event-rel :=
+			    arg-3-rel &
+			    arg-12-event-rel.
+
+arg-1234-event-rel :=
+		     arg-4-rel &
+		     arg-123-event-rel.
+
+
+arg-123-pred-event-rel := pred-event-rel &
+			  arg-123-event-rel.
+
+			  

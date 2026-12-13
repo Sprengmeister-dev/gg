@@ -1,0 +1,41 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 2005-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+participle-nerg-lrule-1 := 
+%suffix (en en) (t t)
+			   participle-nerg-lrule-1 & 
+			   [needs-affix +,
+			    args <[morph <! [head vx-sup-perf] !>]>].
+					   
+
+participle-nerg-lrule-2 := 
+%suffix (en en) (t t)
+			   participle-nerg-lrule-2 & 
+			   [needs-affix +,
+			    args <[morph <! [head vx-sup-perf] !>]>].
+
+participle-nerg-lrule-pp-1 := 
+%suffix (en en) (t t)
+			      participle-nerg-lrule-pp-1 & 
+			      [needs-affix +,
+			       args <[morph <! [head vx-sup-perf] !>]>].
+
+participle-nerg-lrule-pp-2 := 
+%suffix (en en) (t t)
+			      participle-nerg-lrule-pp-2 & 
+			      [needs-affix +,
+			       args <[morph <! [head vx-sup-perf] !>]>].
+
+
+participle-erg-rule := 
+%suffix (en en) (t t)
+		       participle-erg-rule & 
+		       [needs-affix +,
+			args <[morph <! [head vx-sup-perf] !>]>].
+
+

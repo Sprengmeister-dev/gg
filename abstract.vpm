@@ -1,0 +1,60 @@
+;;;
+;;; when creating the SEM-I, ditch a lot of the variable property information,
+;;; essentially only keeping what is relevant in terms of the interface.
+;;;
+
+GEND : GEND
+  m      >> m
+  f      >> f
+  n      >> n
+  m-or-f >> m-or-f
+  m-or-n >> m-or-n
+  f-or-n >> f-or-n
+  *      >> !
+
+
+NUM : NUM
+  sg >> sg
+  pl >> pl
+  *  >> !
+
+
+;;IND : IND
+;;  + >> +
+;;  - >> -
+;;  * >> !
+
+
+TENSE : TENSE
+  past   >> past
+  pres    >> pres
+  fut    >> fut
+  cond >> cond
+  *      >> !
+
+
+MOOD : MOOD 
+  subjunctive >> subjunctive
+  imperative >> imperative
+  *           >> !
+
+
+;;PROG : PROG
+;;  + >> +
+;;  * >> !
+
+
+PERF : PERF
+  + >> +
+  * >> !
+
+--TPC : --TPC
+  * >> !
+
+--PSV : --PSV
+  * >> !
+
+DIV : DIV 
+  + >> !
+  - >> !
+  * >> !

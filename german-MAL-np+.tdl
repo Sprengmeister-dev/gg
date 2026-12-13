@@ -1,0 +1,24 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;; top level load file for PET 9/00 uc@coli.uni-sb.de
+
+;;; Authors: 
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+:include "common".
+
+:begin :instance :status lex-rule.
+:include "MAL-np-agr-inflr.tdl".
+:include "MAL-inflr.tdl".
+:include "MAL-lex-rules.tdl". 
+:end :instance.
+
+:begin :instance :status rule.
+:include "MAL-schemata.tdl". 
+:end :instance.
+
+:begin :instance.
+:include "pet/qc".
+:end :instance.

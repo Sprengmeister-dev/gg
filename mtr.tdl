@@ -1,0 +1,186 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;;
+;;; first shot of minimal type hierarchy for paraphrasing transfer rules.
+;;;
+
+;;;
+;;; minimal hierarchy of variable types, using the new (R)MRS naming scheme.
+;;;
+
+
+u := *top* & [ SCRATCH scratch ].
+i := u & --top-type & --bnd-type.
+p := u. 
+h := p.
+e := i.
+; & ext-e-type.
+x := i & p.
+; & ext-x-type.
+
+;;;
+;;; to check for `arity' in MTRs, maybe we need an `anti-'variable type
+;;; Currently type clash with sorts.tdl
+a := u.
+
+
+;;;
+;;; the scratch slot in variables: used during transfer to control application
+;;; of rules, e.g. the rules that introduce selected preposition EPs in the ERG
+;;; accomodation phase which would otherwise be cyclic, i.e. the rule would
+;;; fire on its own output (since it does not consume anything).
+;;;
+
+scratch := *top*.
+test := scratch.
+complete := scratch.
+
+flags := *top* &
+[ OPTIONAL bool,
+  EQUAL *list*,
+  SUBSUME *list*,
+  TRIGGER string,
+  TRIGGER-CONSTRAINT sign].
+
+mrs_transfer_rule := *top* &
+[ FILTER mrs,
+  CONTEXT mrs,
+  INPUT mrs,
+  OUTPUT mrs,
+  FLAGS flags ].
+
+generator_rule := mrs_transfer_rule &
+[ INPUT.RELS <! !> ].
+
+
+monotonic_mtr := mrs_transfer_rule &
+[ CONTEXT.HOOK.LTOP #h,
+  INPUT.HOOK.LTOP #h,
+  OUTPUT.HOOK.LTOP #h ].
+
+fully_monotonic_mtr := monotonic_mtr &
+		 [ CONTEXT.HOOK.INDEX #h,
+		   INPUT.HOOK.INDEX #h,
+		   OUTPUT.HOOK.INDEX #h ].
+
+;;; Auxiliary trigger rules
+
+act_tr := generator_rule &
+	     [FILTER.RELS <! [PRED parg_d_rel,
+			      LBL #h,
+			      ARG1 #e0 ]!>,
+	      CONTEXT [ RELS <! 
+			      [ LBL #h & handle,
+				ARG0 #e0 & event & [E.TENSE real_tense ]] !> ]].
+
+
+act_per_tr := act_tr &
+	      [CONTEXT [ RELS <! [ ARG0 event & [E.TENSE real_tense ],
+				   ARG1 #x & ref-ind] !> ],
+	      FLAGS [SUBSUME <#x>]].
+
+act_h_tr := act_tr &
+	     [CONTEXT [ RELS <! 
+			      [ ARG1 handle & #h] !> ],
+			FLAGS [SUBSUME <#h>]].
+
+pas_tr := generator_rule &
+	  [ CONTEXT [ RELS <! 
+			    [PRED parg_d_rel,
+			     LBL #h,
+			     ARG1 #e0
+				  ],
+			    [ LBL #h & handle,
+			      ARG0 #e0 & event  ] !> ]].
+
+pas_per_tr :=  pas_tr & 
+	       [ CONTEXT [ RELS <! 
+				 [ARG2 #x & ref-ind],
+				 [ ] !> ],
+		 FLAGS [SUBSUME <#x>]].
+
+pas_h_tr :=  pas_tr & 
+	       [ CONTEXT [ RELS <! 
+				 [ARG2 #h & handle],
+				 [ ] !> ],
+		 FLAGS [SUBSUME <#h>]].
+
+
+;;; Complementisers		
+
+complementiser_tr := generator_rule & 
+		     [ FILTER.RELS <! [PRED topic-or-focus_d_rel,
+				       LBL #h, 
+				       ARG1 #ev] !>,
+		       CONTEXT [ RELS <! 
+				       [],
+				       [LBL #h & handle,
+					PRED "~_[vap]_",
+					ARG0 #ev & event & [--sub +]
+					    ] !> ],
+		       FLAGS [SUBSUME <#h,#ev>,
+			      TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK [LTOP #h]]]].
+
+
+complementiser_arg1_tr := complementiser_tr & 
+			  [ CONTEXT [ RELS <! 
+					    [ARG1 #h],
+					    [LBL #h] !>]].
+
+complementiser_arg2_tr := complementiser_tr & 
+			  [ CONTEXT [ RELS <! 
+					    [ARG2 #h],
+					    [LBL #h] !>]].
+
+complementiser_arg3_tr := complementiser_tr & 
+			  [ CONTEXT [ RELS <! 
+					    [ARG3 #h],
+					    [LBL #h] !>]].
+
+generic_relative_tr := generator_rule &
+	       [ CONTEXT [ RELS.LIST < 
+				       [LBL #h,
+					ARG0 ref-ind & #x],
+				       [LBL #h, 
+					PRED "~_[vap]_",
+					ARG0 event & [SF prop,
+						      --sub +]],
+					...
+				       > ],
+		 FLAGS [SUBSUME <#x>, 
+			TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #x]]].
+		       
+		       
+relative_tr := generic_relative_tr & 
+	       [ CONTEXT [ RELS <! [], [] !> ]].
+
+
+generic_relative_genitive_tr := generic_relative_tr &
+				[ CONTEXT [ RELS <! [ARG0 #x], [], [ARG2 #x] !> ]].
+
+				
+relative_genitive_tr := generic_relative_genitive_tr & 
+			[ CONTEXT [ RELS <! 
+					  [],
+					  [], 
+					  [PRED "~_abseits_p_|_angesichts_p_|_anhand_p_|_anlässlich_p_|_anstatt_p_|_anstelle_p_|_aufgrund_p_|_außerhalb_p_|_betreffens_p_|_bezüglich_p_|_binnen_p_|_einschließlich_p_|_entgegen_p_|_entlang_p_|_inbegriffen_p_|_infolge_p_|_inklusive_p_|_innerhalb_p_|_jenseits_p_|_mangels_p_|_mittels_p_|_nördlich_p_|_östlich_p_|_plus_p_|_seitens_p_|_südlich_p_|_ungeachtet_p_|_vorbehaltlich_p_|_westlich_p_|_zugunsten_p_|_zuungunsten_p_|_zuzüglich_p_|_zwecks_p_|_annehmen_v_.*refl-haben_rel|_bedürfen_v_haben_rel|_entledigen-unspec_v_.*refl-haben_rel|_entsinnen_v_.*refl-haben_rel|_erinnern-an_v_.*refl-haben_rel|_gedenken_v_.*haben_rel|_nördlich_a_rel|_unterkommen_v_.*ausserhalb-haben_rel"] !> ] ].
+			      
+relative_possessive_tr := generic_relative_genitive_tr & 
+			[ CONTEXT [ RELS <! 
+					  [],
+					  [], 
+					  [PRED "poss_rel"] !> ] ].
+
+
+;;; Should actually be R-INDEX and R-HNDL. Have to insert entries for
+;;; binary coordination.
+
+binary_coord_rule := generator_rule &
+		     [CONTEXT [ RELS <! [L-INDEX #i, 
+					 L-HNDL #h]!>
+				],
+		      FLAGS.TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK [INDEX #i, 
+								      LTOP #h
+									    ]
+								     ]
+			      ].

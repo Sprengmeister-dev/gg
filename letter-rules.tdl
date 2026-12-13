@@ -1,0 +1,37 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+letter-rule1 := letter-rule-type.
+ 
+
+letter-np-rule :=
+  unheaded-unary-rule &
+  [ SYNSEM ref-comp-noun-synsem &
+	   [ LOC [ CAT [ HEAD [ CAS.MORPH-CASE #cas,
+				LPE -],
+			 SPR < det-synsem &
+                               [ loc.cat [ HEAD.infl [uniagr #uniagr & c-s-g & [PNG #png]],
+                                           drop-det +] 
+                               ] >,
+			 SUBCAT <! !> ],
+                   CONT #cont,
+                   UNIAGR #uniagr
+                 ], 
+             nonloc undef-nonlocs,
+             lex    +,
+             phrase -
+           ],
+    ARGS < letter-phrase &
+           [ SYNSEM.LOC [ CAT.HEAD.CAS.MORPH-CASE #cas,
+			  CONT #cont &
+			     [ hook.INDEX [PNG #png & 3-n-g] ],
+                          UNIAGR #uniagr],
+             key-arg + ] > ].
+

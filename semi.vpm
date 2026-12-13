@@ -1,0 +1,229 @@
+;;;
+;;; a first attempt at mapping (systematically) between the grammar-internal
+;;; name space (where, for example, there may be reasons to group sets of index
+;;; properties in nested feature structures) and the external, SEM-I compliant
+;;; interface.
+;;;
+
+;;;
+;;; the correspondence between grammar-internal types and the one-letter codes
+;;; encoding value types on MRS variables: the type mapping, conceptually, is
+;;; applied parallel to the property mapping, i.e. context conditions in rules
+;;; below should be cast in the appropriate name space.
+;;;
+
+
+event          <> e
+ref-ind        <> x
+individual     <> i
+handle         <> h
+;;
+;; _fix_me_
+;; in creating an MRS from a parse result, the ERG deliberately makes the top
+;; handle unbound, i.e. always makes the MRS read-out generate a new variable;
+;; the code hard-wires the variable type to `h' _prior_ to VPM application, so
+;; we need to provide an identity mapping for `h'.  personally, i must say, i
+;; would prefer either the grammar or the code putting a full-blown =q there,
+;; such that ERG MRSs go back to communicating which EP ranked highest during
+;; composition.  even if formally equivalent (in terms of scope resolution),
+;; that information is needed at times, e.g. in transfer.      (22-jan-09; oe)
+;;
+h              <> h
+;non_event      <> p
+anti >> u
+mrs-thing      >> u
+mrs-thing      << u
+
+
+
+;;;
+;;; from here on, sets of rules that map one or more properties into one or
+;;; more properties: for each correspondence, values are compared to sub-rules
+;;; in order, until the first match: at that point, output values are inserted
+;;; into the result set of properties.  processing of rules continues against
+;;; the original properties, so that there could be multiple matches: the `PN'
+;;; to `PERS' and `NUM' decomposition, thus, could also be done in two separate
+;;; rule sets.  at the end of the day, however, only properties resulting from
+;;; successful matches will be in the output, i.e. everything not explicitly
+;;; carried over will be deleted.
+;;;
+
+
+E.TENSE E.MOOD  : TENSE MOOD 
+  no_tense no_mood <> untensed !
+  present indicative <> pres indicative
+  present subjunctive <> pres subjunctive
+  present indicative+subjunctive <> pres !
+  past indicative <> past indicative
+  past subjunctive <> past subjunctive
+  past indicative+subjunctive <> past !
+  future indicative <> fut indicative
+  future subjunctive <> fut subjunctive
+  future indicative+subjunctive <> fut !
+  cond subjunctive <> cond subjunctive
+  no_tense imperative <> ! imp
+  no_tense imperative << untensed imp
+  finite * >> tensed !
+  finite mood << tensed ! 
+  none no_mood <> none !
+  * * >> ! !
+  none no_mood << * * 
+  none no_mood << [e] [e] 
+
+
+  
+E.PERFECTIVE : PERF
++ <> +
+- >> !
+- << [e]
+
+
+
+
+E.STATIVE : STAT
+  +       <> +
+  -       <> -
+  *       >> !
+  -       << [e]
+
+
+PNG.PN : PERS NUM
+  1s  <> 1 sg
+  1p  <> 1 pl
+  1   <> 1 !
+  1   << 1 *
+  2s  <> 2 sg
+  2p  <> 2 pl
+  2   <> 2 !
+  2   << 2 *
+  3s  <> 3 sg
+  3p  <> 3 pl
+  pl <> ! pl
+  sg <> ! sg
+  3   <> 3 !
+  3   << 3 *
+  !   << * *
+  *   >> ! !
+
+PNG.GEND : GEND
+  mas <> m
+  fem <> f
+  neu <> n
+  mas-neu <> m-or-n
+  mas-fem <> m-or-f
+  fem-neu <> f-or-n
+  * >> !
+  ! << *
+
+MASS-UNIT : MASS-UNIT
+  * >> !
+  ! << *
+
+--SIND : --SIND
+  * >> !
+  ! << *
+
+
+
+
+PSORT : PSORT
+  * >> !
+  ! << *
+
+;;; This should  be derivable from the MRS, once we have moved to parg_d_rel
+;;; (permits representation of impersonal passives = unbound ARG2) 
+
+--PSV : --PSV
+  ppsv <> ppsv
+  ipsv <> ipsv
+  dpsv <> dpsv
+  apsv <> apsv
+  psv+ <> psv+
+  non-apsv <> non-apsv
+  * >> !
+  psv- << [e]
+
+;;; These should actually  be derived from MRS 
+
+--TPC : --TPC 
+ * >> !
+ ! << *
+
+;;; tpc-isect <> tpc-isect 
+;;; tpc-scop <> tpc-scop
+;;; tpc-mod <> tpc-mod
+;;; tpc-event <> tpc-event
+;;; tpc-subj  >> tpc-subj-or-comp 
+;;; tpc-comp  >> tpc-subj-or-comp 
+;;; tpc-subj-or-comp  << tpc-subj-or-comp 
+;;; tpc-subj_or_-  << tpc-subj_or_- 
+;;; tpc-subj  << tpc-subj 
+;;; tpc-comp  << tpc-comp 
+;;; tpc >> !
+;;; tpc- >> !
+;;; tpc-non-event-non-mod << *
+;;; tpc-non-event-non-mod << [e]
+
+
+
+
+E.--ZU : --ZU
++ <> +
+- >> !
+- << [e]
+
+
+
+;;; ;;; This is derived from the MRS:
+;;; ;;; 
+
+--TOP : --TOP
+   * >> !
+   ! << *
+
+
+--BND : --BND
+  * >> !
+  ! << *
+
+--CAS : --CAS
+   * >> !
+   ! << *
+
+--COH : --COH
+  * >> !
+  ! << *  
+
+--PUNCT : --PUNCT
+  * >> !
+  ! << *
+
+--SUB : --SUB
+   * >> ! 
+   ! << *
+
+;;; ;;; Does not exist in GG:
+;;; PRONTYPE : PRONTYPE
+;;;   ! << *
+
+;;; GRIND : GRIND
+;;;   ! << *
+
+;;; DITCH : DITCH
+;;;       * >> !
+
+SF : SF
+  comm             <> comm
+  ques             <> ques
+  prop-or-like     <> prop
+  basic-prop       >> prop
+  basic-wh-ques    >> ques
+  basic-pol-ques   >> ques
+  wh-ques          >> ques
+  pol-ques         >> ques
+  basic-comm       >> comm
+  prop-or-ques     <> prop-or-ques
+  prop-or-pol-ques >> prop-or-ques
+  *                >> prop
+  prop             << *
+  prop             << [e]

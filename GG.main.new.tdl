@@ -1,0 +1,38 @@
+anbrechen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "brech" >,
+   SYNSEM.LKEYS [ --COMPOPT -,
+                    --SUBJOPT -,
+                    --VCOMPFORM an-sp-form,
+                    --VCOMPKEY "_an_x_sel_rel",
+                    KEYFORM haben-auxf,
+                    KEYREL "_an+brechen_v_n-a-haben_rel",
+                    KEYSORT situation,
+                    MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+
+interessieren_refl_fuer := refl-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "interessier" >,
+   SYNSEM.LKEYS [   --COMPAGR a-n-g,
+                    --COMPFORM fuer-pform,
+                    --COMPOPT -,
+                    --SUBJOPT -,
+                    KEYREL "_interessieren_v_n-für-refl-haben_rel",
+                    MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+
+
+neapolitanisch-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "neapolitanisch" >,
+   SYNSEM.LKEYS [ KEYREL "_neapolitanisch_a_rel",
+                    KEYSORT anything,
+                    MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+neapolitanisch-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "neapolitanisch" >,
+   SYNSEM.LKEYS [ KEYREL "_neapolitanisch_a_rel",
+                    KEYSORT anything,
+                    MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].

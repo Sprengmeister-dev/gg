@@ -1,0 +1,774 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Author: 
+;;; 2005-2013 Berthold Crysmann
+
+;;; Auxiliary verbs and copulae
+
+haben_aux_rule := act_per_tr &
+		  [ CONTEXT [ RELS <! 
+				    [PRED "~_v_.*haben_",
+				     ARG0 #ev & [E [PERFECTIVE +]],
+				     ARG1 [PNG #png]] !> ],
+		    FLAGS [TRIGGER "haben-aux-gen",
+			   TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+					       MORPH <! [HEAD.FIN [UNIAGR.PNG #png ]] !> ] ]].
+
+
+
+sein_aux_rule := act_per_tr &
+		  [ CONTEXT [ RELS <! 
+				    [PRED "~(_v_.*sein_|_[ap]_)",
+				     ARG0 #ev & [E [PERFECTIVE +]],
+				     ARG1 [PNG #png]] !> ],
+		    FLAGS [TRIGGER "sein-aux-gen",
+			   TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+					       MORPH <! [HEAD.FIN [UNIAGR.PNG #png ]] !> ] ]].
+
+
+werden_aux_rule := act_per_tr &
+		   [ CONTEXT [ RELS <! 
+				     [PRED "~_[vap]_",
+				      ARG0 #ev & [E [TENSE future+cond]],
+				      ARG1 [PNG #png]] !> ],
+		     FLAGS [TRIGGER "werden-aux-gen",
+			    TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						MORPH <! [HEAD.FIN [UNIAGR.PNG #png ]] !> ] ]].
+
+
+sein_pas_rule := pas_per_tr  &
+		 [ CONTEXT [ RELS <! [ARG2 [PNG #png]],
+				   [ PRED "~_v_",
+				     ARG0  #ev & [E  #e & [stative +]]] !> ],
+		   FLAGS [TRIGGER "sein-pas-gen", 
+			  TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+					      MORPH <! [HEAD.FIN [UNIAGR.PNG #png ]] !> ]]].
+
+werden_pas_rule := pas_per_tr  &
+		   [ CONTEXT [ RELS <! [ARG2 [PNG #png]],
+				     [ PRED "~_v_",
+				       ARG0  #ev & [E  [stative -]]] !> ],
+		     FLAGS [TRIGGER "werden-pas-gen",
+ 			    TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+ 						MORPH <! [HEAD.FIN [UNIAGR.PNG #png ]] !> ]]].
+
+cop_sein_rule := act_per_tr &
+	    [ CONTEXT [ RELS <! 
+			      [PRED "~_a_",
+			       ARG0 #ev & [E  #e ],
+			       ARG1 [PNG #png]] !> ],
+	      FLAGS [TRIGGER "sein-cop-gen", 
+		     TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+					 MORPH <! [HEAD.FIN [E #e,
+							     UNIAGR.PNG #png ]] !> ]]].
+
+cop_sein_pp_rule := act_per_tr &
+	    [ CONTEXT [ RELS <! 
+			      [PRED "~_p_",
+			       ARG0 #ev & [E  #e],
+			       ARG1 [PNG #png]] !> ],
+	      FLAGS [TRIGGER "sein-cop-pp-gen", 
+		     TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+					 MORPH <! [HEAD.FIN [E #e,
+							     UNIAGR.PNG #png ]] !> ]]].
+
+
+;;; 
+
+haben_aux_3sg_rule := act_tr &
+		      [ CONTEXT [ RELS <! 
+					[PRED "~_v_([dagh]|expl).*haben_",
+					 ARG0 #ev & [E [PERFECTIVE +]]] !> ],
+			FLAGS [TRIGGER "haben-aux-gen",
+			       TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						   MORPH <! [HEAD.FIN [UNIAGR.PNG 3-s-g ]] !> ] ]].
+
+
+
+sein_aux_h_rule := act_tr &
+		   [ CONTEXT [ RELS <! 
+				     [PRED "~(_v_[hadg].*sein_|_[ap]_)",
+				      ARG0 #ev & [E [PERFECTIVE +]]] !> ],
+		     FLAGS [TRIGGER "sein-aux-gen",
+			    TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						MORPH <! [HEAD.FIN [UNIAGR.PNG 3-s-g ]] !> ] ]].
+
+
+werden_aux_3sg_rule := act_tr &
+		       [ CONTEXT [ RELS <! 
+					 [PRED "~_[vap]_([dagh]|expl)?",
+					  ARG0 #ev & [E [TENSE future+cond]]] !> ],
+			 FLAGS [TRIGGER "werden-aux-gen",
+				TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						    MORPH <! [HEAD.FIN [UNIAGR.PNG 3-s-g ]] !> ] ]].
+
+
+sein_pas_impers_rule := pas_tr  &
+			[ FILTER [RELS <! [ARG0 #i] !>],
+			  CONTEXT [RELS <! [ARG2 #i],
+					  [ PRED "~_v_",
+					    ARG0  #ev & [E  #e & [stative +]]] !> ],
+			  FLAGS [TRIGGER "sein-pas-gen", 
+				 TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						     MORPH <! [HEAD.FIN [UNIAGR.PNG 3-s-g ]] !> ]]].
+
+werden_pas_impers_rule := pas_tr  &
+			  [ FILTER [RELS <! [ARG0 #i] !>],
+			    CONTEXT [RELS <! [ARG2 #i ],
+					    [ PRED "~_v_",
+					      ARG0  #ev & [E  [stative -]]] !> ],
+			    FLAGS [TRIGGER "werden-pas-gen",
+				   TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						       MORPH <! [HEAD.FIN [UNIAGR.PNG 3-s-g ]] !> ]]].
+
+sein_pas_h_rule := pas_h_tr  &
+			[ CONTEXT [ RELS <! [],
+					  [ PRED "~_v_",
+					    ARG0  #ev & [E  #e & [stative +]]] !> ],
+			  FLAGS [TRIGGER "sein-pas-gen", 
+				 TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						     MORPH <! [HEAD.FIN [UNIAGR.PNG 3-s-g ]] !> ]]].
+
+werden_pas_h_rule := pas_h_tr  &
+			  [ CONTEXT [RELS <! [],
+					    [ PRED "~_v_",
+					      ARG0  #ev & [E  [stative -]]] !> ],
+			    FLAGS [TRIGGER "werden-pas-gen",
+				   TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						       MORPH <! [HEAD.FIN [UNIAGR.PNG 3-s-g ]] !> ]]].
+
+cop_sein_h_rule := act_h_tr &
+	    [ CONTEXT [ RELS <! 
+			      [PRED "~_a_",
+			       ARG0 #ev & [E  #e]] !> ],
+	      FLAGS [TRIGGER "sein-cop-gen", 
+		     TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+					 MORPH <! [HEAD.FIN [E #e,
+							     UNIAGR.PNG 3-s-g ]] !> ]]].
+
+cop_sein_pp_h_rule := act_h_tr &
+		      [ CONTEXT [ RELS <! 
+					[PRED "~_p_",
+					 ARG0 #ev & [E  #e]] !> ],
+			FLAGS [TRIGGER "sein-cop-pp-gen", 
+			       TRIGGER-CONSTRAINT [SYNSEM.LOC.CONT.HOOK.INDEX #ev,
+						   MORPH <! [HEAD.FIN [E #e,
+								       UNIAGR.PNG 3-s-g ]] !> ]]].
+
+
+;;; Expletives and inherent reflexives
+
+
+pos-es-rule := generator_rule &
+	       [ CONTEXT [RELS <! [PRED #p & topic_d_rel,
+				   ARG2 #i & individual]
+				!>],
+		 FLAGS [SUBSUME <#p>,
+			EQUAL <#i>,
+			TRIGGER "es-expl"] ].
+
+
+es-expl-nom-rule := generator_rule &
+		[ CONTEXT [RELS <! [LBL #h & handle,
+				    ARG0 event ,
+				    PRED "~_[av]_.*expl"] !>],
+		 FLAGS [TRIGGER "es-expl-nom"] ].
+
+ueberlassen-expl-acc-rule := generator_rule &
+		[CONTEXT [RELS <! [LBL #h & handle,
+				    ARG0 event ,
+				    PRED "_überlassen_v_n-expl-d-h-haben_rel"] !>],
+		 FLAGS [TRIGGER "es-expl-acc"] ].
+
+geniessen-expl-acc-rule := generator_rule &
+		[CONTEXT [RELS <! [LBL #h & handle,
+				    ARG0 event ,
+				    PRED "_genießen_v_n-h-expl-haben_rel"] !>],
+		 FLAGS [TRIGGER "es-expl-acc"] ].
+
+
+belassen-expl-acc-rule := generator_rule &
+		[CONTEXT [RELS <! [LBL #h & handle,
+				    ARG0 event ,
+				    PRED "_belassen_v_.*bei.*expl-haben_rel"] !>],
+		 FLAGS [TRIGGER "es-expl-acc"] ].
+
+bringen-es-expl-acc-rule := generator_rule &
+		[CONTEXT [RELS <! [LBL #h & handle,
+				    ARG0 event ,
+				    PRED "_bringen_v_.*auf.*expl-haben_rel"] !>],
+		 FLAGS [TRIGGER "es-expl-acc"] ].
+
+
+mich_refl_rule := generator_rule &
+			    [ CONTEXT [ RELS <! [ARG1.PNG 1-s-g,
+						 ARG0 [--psv psv-],
+						 PRED "~_v_.*refl.*_rel"] !> ],
+			      FLAGS.TRIGGER "mich-refl" ].
+
+mir_refl_rule := generator_rule &
+			    [ CONTEXT [ RELS <! [ARG1.PNG 1-s-g,
+						 ARG0 [--psv psv-],
+						 PRED "~_v_.*refl.*_rel"] !> ],
+			      FLAGS.TRIGGER "mir-refl" ].
+
+dich_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG1.PNG 2-s-g,
+		       ARG0 [--psv psv-],
+		       PRED "~_v_.*refl.*_rel"] !> ],
+    FLAGS.TRIGGER "dich-refl" ].
+
+dir_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG1.PNG 2-s-g,
+		       ARG0 [--psv psv-],
+		       PRED "~_v_.*refl.*_rel"] !> ],
+    FLAGS.TRIGGER "dir-refl" ].
+
+
+sich_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG1.PNG 3-n-g,
+		       PRED "~_v_.*refl.*_rel"] !> ],
+    FLAGS.TRIGGER "sich-refl" ].
+
+lassen_mich_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG0.--SIND 1s,
+		       PRED "_lassen_v_n-refl-modal-haben_rel"] !> ],
+    FLAGS.TRIGGER "mich-refl" ].
+
+lassen_dich_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG0.--SIND 2s,
+		       PRED "_lassen_v_n-refl-modal-haben_rel"] !> ],
+    FLAGS.TRIGGER "dich-refl" ].
+
+lassen_uns_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG0.--SIND 1p,
+		       PRED "_lassen_v_n-refl-modal-haben_rel"] !> ],
+    FLAGS.TRIGGER "uns-refl" ].
+
+lassen_euch_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG0.--SIND 2p,
+		       PRED "_lassen_v_n-refl-modal-haben_rel"] !> ],
+    FLAGS.TRIGGER "euch-refl" ].
+
+lassen_sich_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG0.--SIND 3,
+		       PRED "_lassen_v_n-refl-modal-haben_rel"] !> ],
+    FLAGS.TRIGGER "sich-refl" ].
+
+sich-einig_refl_rule := generator_rule &
+  [ CONTEXT [ RELS <! [ARG1.PNG 3-n-g,
+		       ARG0 [--psv psv-],
+		       PRED "_einig_a_rel"] !> ],
+    FLAGS.TRIGGER "sich-refl" ].
+
+
+uns_refl_rule := generator_rule &
+		  [ CONTEXT [ RELS <! [ARG1.PNG 1-p-g,
+				       ARG0 [--psv psv-],
+				       PRED "~_v_.*refl.*_rel"] !> ],
+		    FLAGS.TRIGGER "uns-refl" ].
+
+euch_refl_rule := generator_rule &
+		  [ CONTEXT [ RELS <! [ARG1.PNG 2-p-g,
+				       ARG0 [--psv psv-],
+				       PRED "~_v_.*refl.*_rel"] !> ],
+		    FLAGS.TRIGGER "euch-refl" ].
+
+
+
+da_rp_rule_arg2 := generator_rule &
+[ CONTEXT [ RELS <! [PRED "_jen_q_rel",
+		     ARG0 #x,
+		     RSTR #h],
+		  [LBL #h,
+		   PRED "abstr_nom_rel",
+		   ARG0 #x],
+		  [ARG2 #x,
+		   PRED "~_p_sel_rel"] !> ],
+FLAGS.TRIGGER "da-rpronoun" ].
+
+
+
+
+
+;;; Comparatives
+
+comp-am-mod-rule := generator_rule &
+	       [ CONTEXT [RELS <! 
+				[LBL #h,
+				 PRED "~_a_",
+				 ARG0 event & [e.tense none],
+				 ARG1 event], 
+				[PRED "super_rel",
+				 ARG1 #h,
+				 ARG0 event & [e.tense none]] !>],
+		 FLAGS.TRIGGER "am-super" ].
+
+
+comp-am-prd-rule := generator_rule &
+	       [ CONTEXT [RELS <! 
+				[LBL #h,
+				 PRED "~_a_",
+				 ARG0 event & [e.tense real_tense]], 
+				[PRED "super_rel",
+				 ARG1 #h,
+				 ARG0 event & [e.tense none]] !>],
+		 FLAGS.TRIGGER "am-super" ].
+
+
+;;; Selected for prepositions
+
+#|
+von_pas_pp_rule := generator_rule &
+		   [ CONTEXT [ RELS <! [ARG1 #x & ref-ind,
+					ARG0 event & [--psv psv+,
+						      e.stative -], 
+					PRED "~_v_"],
+				     [arg0 #x] !> ],
+		     FLAGS [SUBSUME <#x>,
+			    TRIGGER "von_sdepr-appr" ]].
+
+durch_pas_pp_rule := generator_rule &
+		   [ CONTEXT [ RELS <! [ARG1 #x & ref-ind,
+					ARG0 event & [--psv psv+,
+						      e.stative -], 
+					PRED "~_v_"],
+				     [arg0 #x] !> ],
+		     FLAGS [SUBSUME <#x>,
+			    TRIGGER "durch-appr"] ].
+
+
+von_participle_pp_rule := generator_rule &
+		   [ CONTEXT [ RELS <! [LBL #h,
+					PRED "~_n_",
+					ARG0 #x],
+				     [LBL #h,
+				      ARG1 #y & ref-ind,
+				      ARG2 #x & ref-ind,
+				      ARG0 event , 
+				      PRED "~_v_"],
+				     [arg0 #y,
+				      PRED "~_n_"] !> ],
+		     FLAGS [SUBSUME <#x,#y>,
+			    TRIGGER "von_sdepr-appr" ]].
+
+durch_participle_pp_rule := generator_rule &
+		   [ CONTEXT [ RELS <! [LBL #h,
+					PRED "~_n_",
+					ARG0 #x],
+				     [LBL #h,
+				      ARG1 #y & ref-ind,
+				      ARG2 #x & ref-ind,
+				      ARG0 event , 
+				      PRED "~_v_"],
+				     [arg0 #y,
+				      PRED "~_n_"] !> ],
+		     FLAGS [SUBSUME <#x,#y>,
+			    TRIGGER "durch-appr" ]].
+|#
+
+#|
+ab_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*ab-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "ab-adv" ].
+
+
+abseits_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*abseits-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "abseits_prep-prep-comp" ].
+
+
+abzüglich_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*abzüglich-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "abzueglich-prep-comp" ].
+
+
+als_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*als-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "als_sprep-kokom" ].
+
+
+an_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*an-.*(haben|sein)_rel|_a_an_rel"] !> ],
+FLAGS.TRIGGER "an-appr" ].
+
+
+a_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*à-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "a-prep-comp" ].
+
+
+auf_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*auf-.*(haben|sein)_rel|_a_auf_rel"] !> ],
+FLAGS.TRIGGER "auf-appr" ].
+
+
+aus_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*aus-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "aus-appr" ].
+
+
+ausgenommen_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*ausgenommen-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "ausgenommen-prep-comp" ].
+
+
+bei_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*bei-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "bei-appr" ].
+
+
+bis_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*bis-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "bis-appr" ].
+
+
+durch_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*durch-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "durch-appr" ].
+
+
+entgegen_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*entgegen-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "entgegen-prep-comp" ].
+
+
+für_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*für-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "fuer-appr" ].
+
+
+gegen_pp_rule := generator_rule &
+[ CONTEXT [ RELS <! [PRED "~_v_.*gegen-.*(haben|sein)_rel"] !> ],
+FLAGS.TRIGGER "gegen-appr" ].
+
+
+hinter_pp_rule := generator_rule &
+		  [ CONTEXT [ RELS <! [PRED "~_v_.*hinter-.*(haben|sein)_rel"] !> ],
+		    FLAGS.TRIGGER "hinter-appr" ].
+
+
+in_pp_rule := generator_rule &
+	      [ CONTEXT [ RELS <! [PRED "~_v_.*in-.*(haben|sein)_rel"] !> ],
+		FLAGS.TRIGGER "in-appr" ].
+
+
+inbegriffen_pp_rule := generator_rule &
+		       [ CONTEXT [ RELS <! [PRED "~_v_.*inbegriffen-.*(haben|sein)_rel"] !> ],
+			 FLAGS.TRIGGER "inbegriffen-prep-comp" ].
+
+
+jenseits_pp_rule := generator_rule &
+		    [ CONTEXT [ RELS <! [PRED "~_v_.*jenseits-.*(haben|sein)_rel"] !> ],
+		      FLAGS.TRIGGER "jenseits-prep-comp" ].
+
+
+mit_pp_rule := generator_rule &
+	       [ CONTEXT [ RELS <! [PRED "~_v_.*mit-.*(haben|sein)_rel|_a_mit_rel"] !> ],
+		 FLAGS.TRIGGER "mit-appr" ].
+
+
+mittels_pp_rule := generator_rule &
+		   [ CONTEXT [ RELS <! [PRED "~_v_.*mittels-.*(haben|sein)_rel"] !> ],
+		     FLAGS.TRIGGER "mittels-appr" ].
+
+
+nach_pp_rule := generator_rule &
+		[ CONTEXT [ RELS <! [PRED "~_v_.*nach-.*(haben|sein)_rel"] !> ],
+		  FLAGS.TRIGGER "nach_sdepr-adv" ].
+
+
+neben_pp_rule := generator_rule &
+		 [ CONTEXT [ RELS <! [PRED "~_v_.*neben-.*(haben|sein)_rel"] !> ],
+		   FLAGS.TRIGGER "neben-appr" ].
+
+
+über_pp_rule := generator_rule &
+		[ CONTEXT [ RELS <! [PRED "~_v_.*über-.*(haben|sein)_rel"] !> ],
+		  FLAGS.TRIGGER "ueber-appr" ].
+
+
+um_pp_rule := generator_rule &
+	      [ CONTEXT [ RELS <! [PRED "~_v_.*um-.*(haben|sein)_rel"] !> ],
+		FLAGS.TRIGGER "um-appr" ].
+
+
+unter_pp_rule := generator_rule &
+		 [ CONTEXT [ RELS <! [PRED "~_v_.*unter-.*(haben|sein)_rel"] !> ],
+		   FLAGS.TRIGGER "unter-appr" ].
+
+
+von_pp_rule := generator_rule &
+	       [ CONTEXT [ RELS <! [PRED "~_v_.*von-.*(haben|sein)_rel"] !> ],
+		 FLAGS.TRIGGER "von_sdepr-appr" ].
+
+
+vor_pp_rule := generator_rule &
+	       [ CONTEXT [ RELS <! [PRED "~_v_.*vor-.*(haben|sein)_rel"] !> ],
+		 FLAGS.TRIGGER "vor-adv" ].
+
+
+wegen_pp_rule := generator_rule &
+		 [ CONTEXT [ RELS <! [PRED "~_v_.*wegen-.*(haben|sein)_rel"] !> ],
+		   FLAGS.TRIGGER "wegen-appo" ].
+
+
+wider_pp_rule := generator_rule &
+		 [ CONTEXT [ RELS <! [PRED "~_v_.*wider-.*(haben|sein)_rel"] !> ],
+		   FLAGS.TRIGGER "wider-appr" ].
+
+
+zugunsten_pp_rule := generator_rule &
+		     [ CONTEXT [ RELS <! [PRED "~_v_.*zugunsten-.*(haben|sein)_rel"] !> ],
+		       FLAGS.TRIGGER "zugunsten-appr" ].
+
+
+zuungunsten_pp_rule := generator_rule &
+		       [ CONTEXT [ RELS <! [PRED "~_v_.*zuungunsten-.*(haben|sein)_rel"] !> ],
+			 FLAGS.TRIGGER "zuungunsten-appr" ].
+
+
+zuzüglich_pp_rule := generator_rule &
+		     [ CONTEXT [ RELS <! [PRED "~_v_.*zuzüglich-.*(haben|sein)_rel"] !> ],
+		       FLAGS.TRIGGER "zuzueglich-appr" ].
+
+
+zwecks_pp_rule := generator_rule &
+		  [ CONTEXT [ RELS <! [PRED "~_v_.*zwecks-.*(haben|sein)_rel"] !> ],
+		    FLAGS.TRIGGER "zwecks-appr" ].
+
+
+zwischen_pp_rule := generator_rule &
+		    [ CONTEXT [ RELS <! [PRED "~_v_.*zwischen-.*(haben|sein)_rel"] !> ],
+		      FLAGS.TRIGGER "zwischen-appr" ].
+
+zu_pp_rule := generator_rule &
+	      [ CONTEXT [ RELS <! [PRED "~_v_.*zu-.*(haben|sein)_rel"] !> ],
+		FLAGS.TRIGGER "zu_sprep-appr" ].
+|#
+
+zu_nt_rule := generator_rule &
+	      [ CONTEXT [ RELS <! [PRED "_zu_p_rel",
+				   ARG2 #x & index],
+				[lbl #l & handle,
+				 ARG0 #x,
+				 PRED "abstr_nom_rel"],
+				[LBL #l,
+				 PRED card_rel,
+				 ARG1 #x]!> ],
+		FLAGS.TRIGGER "zu_sprep-appr" ].
+
+;;; Binary coordinations
+
+entweder-oder_rule := binary_coord_rule &
+ [ CONTEXT [ RELS <! [ PRED "_entweder-oder_coord_rel" ] !> ],
+   FLAGS.TRIGGER "oder-fin-coord" ].
+
+sowohl-als-auch_rule := binary_coord_rule &
+ [ CONTEXT [ RELS <! [ PRED "_sowohl-als-auch_coord_rel" ] !> ],
+   FLAGS.TRIGGER "als-auch-fin-coord" ].
+
+
+weder-noch_rule := binary_coord_rule &
+		   [ CONTEXT [ RELS <! [ PRED "_weder-noch_coord_rel" ] !> ],
+		     FLAGS.TRIGGER "noch-fin-coord" ].
+
+je-desto_rule :=  binary_coord_rule &
+		 [ CONTEXT [ RELS <! [ PRED "_je-desto_coord_rel" ] !> ],
+		   FLAGS.TRIGGER "desto-fin-coord" ].
+
+;;; Infinitival zu
+
+zu-inf-rule_arg1_no_msg := generator_rule &
+	       [ CONTEXT [RELS <! 
+				[LBL #h,
+				 PRED "~_[avp]_",
+				 ARG0 event & [e.tense no_tense]], 
+				 [LBL handle,
+				  PRED "~_[va]_(?!modal)" ,
+				  ARG1 #h,
+				 ARG0 event] !>],
+		 FLAGS [SUBSUME <#h>,
+			TRIGGER "zu-inf-comp" ]].
+
+
+
+zu-inf-rule_arg2_no_msg := generator_rule &
+	       [ CONTEXT [RELS <! 
+				[LBL #h,
+				 PRED "~_[avp]_",
+				 ARG0 event & [e.tense no_tense]], 
+				 [LBL handle,
+				  PRED "~_haben_v_modal_rel" ,
+				  ARG0 event,
+				  ARG2 #h,
+				 ARG0 event] !>],
+		 FLAGS.TRIGGER "zu-inf-comp" ].
+
+
+zu-inf-rule_n_arg1 := generator_rule &
+		      [ CONTEXT [RELS <! 
+				       [LBL #h & handle,
+					PRED "~_[avp]_",
+					ARG0  event & [e.tense no_tense]], 
+				       [ARG0 index,
+					PRED "~_n_",
+					ARG1 #h & handle] !>],
+			FLAGS [SUBSUME <#h>,
+			       TRIGGER "zu-inf-comp" ]].
+
+um-zu-inf-rule :=  generator_rule &
+		    [ CONTEXT [RELS <! [PRED "~_(um|anstatt|statt|ohne)_x_rel",
+					ARG2 #h],
+				     [LBL #h,
+				      PRED "~_[avp]_",
+				      ARG0 #e & event & [e.tense no_tense]] !> ],
+		      FLAGS.TRIGGER "zu-inf-comp" ].
+
+zu-inf-rule := 
+	       generator_rule &
+	       [CONTEXT.RELS <! [PRED "~(_[avp]_|coord_)",
+				 ARG0 #0 & event & [E [--ZU +]]] !>,
+		FLAGS [SUBSUME <#0>,
+		       TRIGGER "zu-inf-comp"]].
+
+
+
+
+
+;;; Complementisers
+
+dass_arg1_rule := complementiser_arg1_tr & 
+		  [CONTEXT.RELS <! [],
+				 [ARG0 [SF prop]] !>,
+		   FLAGS.TRIGGER "dass-comp"].
+
+dass_arg2_rule := complementiser_arg2_tr & 
+		  [CONTEXT.RELS <! [],
+				 [ARG0 [SF prop]] !>,
+		   FLAGS.TRIGGER "dass-comp"].
+
+dass_arg3_rule := complementiser_arg3_tr & 
+		  [CONTEXT.RELS <! [],
+				 [ARG0 [SF prop]] !>,
+		   FLAGS.TRIGGER "dass-comp"].
+
+ob_arg1_rule := complementiser_arg1_tr & 
+		  [CONTEXT.RELS <! [],
+				 [ARG0 [SF ques]] !>,
+		   FLAGS.TRIGGER "ob-comp"].
+
+ob_arg2_rule := complementiser_arg2_tr & 
+		  [CONTEXT.RELS <! [],
+				 [ARG0 [SF ques]] !>,
+		   FLAGS.TRIGGER "ob-comp"].
+
+ob_arg3_rule := complementiser_arg3_tr & 
+		  [CONTEXT.RELS <! [],
+				 [ARG0 [SF ques]] !>,
+		   FLAGS.TRIGGER "ob-comp"].
+
+;;; Relative pronouns 
+
+der_s-mf_rel_rule := 
+		     relative_tr &
+		     [ CONTEXT [ RELS <! [ ARG0 [png p-s-mf & 
+						    [pn sg,
+						     gend mas-fem]] ],
+				       [ ] !> ],
+		       FLAGS.TRIGGER "der-relp" ].
+
+
+die_fem_rel_rule := 
+		    relative_tr &
+		     [ CONTEXT [ RELS <! [ ARG0 [png p-s-f ] ],
+				       [ ] !> ],
+		       FLAGS.TRIGGER "die-relp" ].
+
+
+die_pl_rel_rule := 
+		   relative_tr &
+		   [ CONTEXT [ RELS <! [ ARG0 [png p-p-g ] ],
+				     [ ] !> ],
+		     FLAGS.TRIGGER "die-relp" ].
+
+den_rel_rule := 
+		relative_tr &
+		[ CONTEXT [ RELS <! [ ARG0 [png p-s-m ] ],
+				  [ ] !> ],
+		  FLAGS.TRIGGER "den-relp-mas-sg-acc" ].
+
+
+dem_rel_rule := 
+		relative_tr &
+		[ CONTEXT [ RELS <! [ ARG0 [png p-s-m ] ],
+				  [ ] !> ],
+		  FLAGS.TRIGGER "dem-relp-mas-sg-dat" ].
+
+
+das_rel_rule :=
+	       relative_tr &
+	       [ CONTEXT [ RELS <! [ ARG0 [png p-s-n ] ],
+				 [ ] !> ],
+		 FLAGS.TRIGGER "das-relp-neu-sg-na" ].
+
+
+denen_p_rel_rule := 
+		    relative_tr &
+		    [ CONTEXT [ RELS <! [ ARG0 [png p-p-g ] ],
+				      [ ] !> ],
+		      FLAGS.TRIGGER "denen-relp" ].
+
+
+
+derer_fem_rel_rule := 
+		      relative_genitive_tr &
+		      [ CONTEXT [ RELS <! [ ARG0 [png p-s-f ] ],
+					[],
+					[]
+					!> ],
+			FLAGS.TRIGGER "derer-relp" ].
+
+
+derer_pl_rel_rule := 
+		     relative_genitive_tr &
+		     [ CONTEXT [ RELS <! [ ARG0 [png p-p-g ] ],
+				       [],
+				       []
+					!> ],
+			FLAGS.TRIGGER "derer-relp" ].
+
+
+
+
+dessen_gen_rel_rule := 
+		      relative_genitive_tr &
+		      [ CONTEXT [ RELS <! [ ARG0 [png p-s-mn ] ],
+					[],
+					[]
+					!> ],
+			FLAGS.TRIGGER "dessen-relp" ].
+
+dessen_poss_rel_rule := 
+		      relative_possessive_tr &
+		      [ CONTEXT [ RELS <! [ ARG0 [png p-s-mn ] ],
+					[],
+					[]
+					!> ],
+			FLAGS.TRIGGER "dessen-relp" ].
+
+deren_fem_rel_rule := 
+		      relative_possessive_tr &
+		      [ CONTEXT [ RELS <! [ ARG0 [png p-s-f ] ],
+					[],
+					[]
+					!> ],
+			FLAGS.TRIGGER "deren-relp" ].
+
+deren_pl_rel_rule := 
+		      relative_possessive_tr &
+		      [ CONTEXT [ RELS <! [ ARG0 #x & [png p-p-g ] ],
+					[],
+					[]
+					!> ],
+			FLAGS.TRIGGER "deren-relp" ].

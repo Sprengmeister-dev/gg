@@ -1,0 +1,30 @@
+;;; -*- Mode: TDL-*- 
+
+;;; Authors: 
+;;; 2004-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+vpm := "semi.vpm".
+
+include "general".
+
+
+;; name of type containing quick check structure
+qc-structure-unif := $qc_unif_set_pack.
+;qc-structure-subs := $qc_subs_trad_pack.
+
+spanning-only-rules := $head-filler-get-rpunct-msgpred-rule $imp-get-rpunct-msgpred $coord-get-rpunct-msgpred-rule.
+
+packing := true.
+
+packing-restrictor :=  RELS HCONS SLASH  _CAS  V1  ALTKEY SELF ACTIVE INERT  LEE LOR --RELH --RELI --UCOMPS ARG2 ARG3 ARG4 MAL.  
+
+;;
+;; Tokenizer settings
+;;
+case-sensitive.               ; be case sensitive in string and yy tokenizer
+;trivial-tokenizer.            ; for Lingo-style tokenizer "string"
+
+sm := "tgrp.mem".

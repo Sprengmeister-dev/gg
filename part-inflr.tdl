@@ -1,0 +1,1081 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 2005-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+dicht_part_infl_rule :=
+%prefix (* dicht)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form dicht-sp-form,
+							    cont.key.pred "_dicht_x_sel_rel"]], ...>]>].
+
+
+gering_part_infl_rule :=
+%prefix (* gering)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gering-sp-form,
+							    cont.key.pred "_gering_x_sel_rel"]], ...>]>].
+
+daneben_part_infl_rule :=
+%prefix (* daneben)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form daneben-sp-form,
+							    cont.key.pred "_daneben_x_sel_rel"]], ...>]>].
+
+aufrecht_part_infl_rule :=
+%prefix (* aufrecht)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form aufrecht-sp-form,
+							    cont.key.pred "_aufrecht_x_sel_rel"]], ...>]>].
+
+fallen_part_infl_rule :=
+%prefix (* hervor)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form fallen-sp-form,
+							    cont.key.pred "_fallen_x_sel_rel"]], ...>]>].
+
+dagegen_part_infl_rule :=
+%prefix (* dagegen)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form dagegen-sp-form,
+							    cont.key.pred "_dagegen_x_sel_rel"]], ...>]>].
+
+hängen_part_infl_rule :=
+%prefix (* hängen)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hängen-sp-form,
+							    cont.key.pred "_hängen_x_sel_rel"]], ...>]>].
+
+vorüber_part_infl_rule :=
+%prefix (* vorüber)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vorüber-sp-form,
+							    cont.key.pred "_vorueber_x_sel_rel"]], ...>]>].
+
+wach_part_infl_rule :=
+%prefix (* wach)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wach-sp-form,
+							    cont.key.pred "_wach_x_sel_rel"]], ...>]>].
+
+not_part_infl_rule :=
+%prefix (* not)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form not-sp-form,
+							    cont.key.pred "_not_x_sel_rel"]], ...>]>].
+
+leer_part_infl_rule :=
+%prefix (* leer)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form leer-sp-form,
+							    cont.key.pred "_leer_x_sel_rel"]], ...>]>].
+
+irre_part_infl_rule :=
+%prefix (* irre)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form irre-sp-form,
+							    cont.key.pred "_irre_x_sel_rel"]], ...>]>].
+hervor_part_infl_rule :=
+%prefix (* hervor)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hervor-sp-form,
+							    cont.key.pred "_hervor_x_sel_rel"]], ...>]>].
+
+herab_part_infl_rule :=
+%prefix (* herab)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form herab-sp-form,
+							    cont.key.pred "_herab_x_sel_rel"]], ...>]>].
+
+allein_part_infl_rule :=
+%prefix (* allein)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form allein-sp-form,
+							    cont.key.pred "_allein_x_sel_rel"]], ...>]>].
+
+wiederher_part_infl_rule :=
+%prefix (* wiederher)
+	particle-lrule &
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form allein-sp-form,
+							    cont.key.pred "_wiederher_x_sel_rel"]], ...>]>].
+
+bekannt_part_infl_rule :=
+%prefix (* bekannt)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bekannt-sp-form,
+cont.key.pred "_bekannt_x_sel_rel"]]>]>].
+
+bekannt-vc_part_infl_rule :=
+%prefix (* bekannt)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bekannt-sp-form,
+cont.key.pred "_bekannt_x_vc-sel_rel"]], []>]>].
+
+richtig_part_infl_rule :=
+%prefix (* richtig)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form richtig-sp-form,
+cont.key.pred "_richtig_x_sel_rel"]], ...>]>].
+
+dazwischen_part_infl_rule :=
+%prefix (* dazwischen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form dazwischen-sp-form,
+cont.key.pred "_dazwischen_x_sel_rel"]], ...>]>].
+
+hinzu_part_infl_rule :=
+%prefix (* hinzu)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinzu-sp-form,
+cont.key.pred "_hinzu_x_sel_rel"]], ...>]>].
+
+schwer_part_infl_rule :=
+%prefix (* schwer)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form schwer-sp-form,
+cont.key.pred "_schwer_x_sel_rel"]], ...>]>].
+
+zufrieden_part_infl_rule :=
+%prefix (* zufrieden)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zufrieden-sp-form,
+cont.key.pred "_zufrieden_x_sel_rel"]], ...>]>].
+
+runter_part_infl_rule :=
+%prefix (* runter)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form runter-sp-form,
+cont.key.pred "_runter_x_sel_rel"]], ...>]>].
+
+weiter_part_infl_rule :=
+%prefix (* weiter)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form weiter-sp-form,
+cont.key.pred "_weiter_x_sel_rel"]], ...>]>].
+
+verloren_part_infl_rule :=
+%prefix (* verloren)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form verloren-sp-form,
+cont.key.pred "_verloren_x_sel_rel"]], ...>]>].
+
+flott_part_infl_rule :=
+%prefix (* flott)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form flott-sp-form,
+cont.key.pred "_flott_x_sel_rel"]], ...>]>].
+
+statt_part_infl_rule :=
+%prefix (* statt)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form statt-sp-form,
+cont.key.pred "_statt_x_sel_rel"]], ...>]>].
+
+platt_part_infl_rule :=
+%prefix (* platt)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form platt-sp-form,
+cont.key.pred "_platt_x_sel_rel"]], ...>]>].
+
+sport_part_infl_rule :=
+%prefix (* sport)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form sport-sp-form,
+cont.key.pred "_sport_x_sel_rel"]], ...>]>].
+
+herum_part_infl_rule :=
+%prefix (* herum)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form herum-sp-form,
+cont.key.pred "_herum_x_sel_rel"]], ...>]>].
+
+bergauf_part_infl_rule :=
+%prefix (* bergauf)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bergauf-sp-form,
+cont.key.pred "_bergauf_x_sel_rel"]], ...>]>].
+
+spazieren_part_infl_rule :=
+%prefix (* spazieren)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form spazieren-sp-form,
+cont.key.pred "_spazieren_x_sel_rel"]], ...>]>].
+
+kennen_part_infl_rule :=
+%prefix (* kennen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form kennen-sp-form,
+cont.key.pred "_kennen_x_sel_rel"]], ...>]>].
+
+zuvor_part_infl_rule :=
+%prefix (* zuvor)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zuvor-sp-form,
+cont.key.pred "_zuvor_x_sel_rel"]], ...>]>].
+
+bevor_part_infl_rule :=
+%prefix (* bevor)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bevor-sp-form,
+cont.key.pred "_bevor_x_sel_rel"]], ...>]>].
+
+empor_part_infl_rule :=
+%prefix (* empor)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form empor-sp-form,
+cont.key.pred "_empor_x_sel_rel"]], ...>]>].
+
+drauf_part_infl_rule :=
+%prefix (* drauf)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form drauf-sp-form,
+cont.key.pred "_drauf_x_sel_rel"]], ...>]>].
+
+stark_part_infl_rule :=
+%prefix (* stark)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form stark-sp-form,
+cont.key.pred "_stark_x_sel_rel"]], ...>]>].
+
+locker_part_infl_rule :=
+%prefix (* locker)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form locker-sp-form,
+cont.key.pred "_locker_x_sel_rel"]], ...>]>].
+
+davon_part_infl_rule :=
+%prefix (* davon)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form davon-sp-form,
+cont.key.pred "_davon_x_sel_rel"]], ...>]>].
+
+vorher_part_infl_rule :=
+%prefix (* vorher)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vorher-sp-form,
+cont.key.pred "_vorher_x_sel_rel"]], ...>]>].
+
+einher_part_infl_rule :=
+%prefix (* einher)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form einher-sp-form,
+cont.key.pred "_einher_x_sel_rel"]], ...>]>].
+
+sicher_part_infl_rule :=
+%prefix (* sicher)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form sicher-sp-form,
+cont.key.pred "_sicher_x_sel_rel"]], ...>]>].
+
+krumm_part_infl_rule :=
+%prefix (* krumm)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form krumm-sp-form,
+cont.key.pred "_krumm_x_sel_rel"]], ...>]>].
+
+breit_part_infl_rule :=
+%prefix (* breit)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form breit-sp-form,
+cont.key.pred "_breit_x_sel_rel"]], ...>]>].
+
+ueberein_part_infl_rule :=
+%prefix (* überein)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form ueberein-sp-form,
+cont.key.pred "_ueberein_x_sel_rel"]], ...>]>].
+
+preis_part_infl_rule :=
+%prefix (* preis)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form preis-sp-form,
+cont.key.pred "_preis_x_sel_rel"]], ...>]>].
+
+stehen_part_infl_rule :=
+%prefix (* stehen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form stehen-sp-form,
+cont.key.pred "_stehen_x_sel_rel"]], ...>]>].
+
+still_part_infl_rule :=
+%prefix (* still)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form still-sp-form,
+cont.key.pred "_still_x_sel_rel"]], ...>]>].
+
+recht_part_infl_rule :=
+%prefix (* recht)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form recht-sp-form,
+cont.key.pred "_recht_x_sel_rel"]], ...>]>].
+
+herein_part_infl_rule :=
+%prefix (* herein)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form herein-sp-form,
+cont.key.pred "_herein_x_sel_rel"]], ...>]>].
+
+hinein_part_infl_rule :=
+%prefix (* hinein)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinein-sp-form,
+cont.key.pred "_hinein_x_sel_rel"]], ...>]>].
+
+vorwaerts_part_infl_rule :=
+%prefix (* vorwärts)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vorwaerts-sp-form,
+cont.key.pred "_vorwaerts_x_sel_rel"]], ...>]>].
+
+wunder_part_infl_rule :=
+%prefix (* wunder)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wunder-sp-form,
+cont.key.pred "_wunder_x_sel_rel"]], ...>]>].
+
+wieder_part_infl_rule :=
+%prefix (* wieder)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wieder-sp-form,
+cont.key.pred "_wieder_x_sel_rel"]], ...>]>].
+
+nieder_part_infl_rule :=
+%prefix (* nieder)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form nieder-sp-form,
+cont.key.pred "_nieder_x_sel_rel"]], ...>]>].
+
+herauf_part_infl_rule :=
+%prefix (* herauf)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form herauf-sp-form,
+cont.key.pred "_herauf_x_sel_rel"]], ...>]>].
+
+schief_part_infl_rule :=
+%prefix (* schief)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form schief-sp-form,
+cont.key.pred "_schief_x_sel_rel"]], ...>]>].
+
+unter_part_infl_rule :=
+%prefix (* unter)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form unter-sp-form,
+cont.key.pred "_unter_x_sel_rel"]], ...>]>].
+
+rueber_part_infl_rule :=
+%prefix (* rüber)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form rueber-sp-form,
+cont.key.pred "_rueber_x_sel_rel"]], ...>]>].
+
+umher_part_infl_rule :=
+%prefix (* umher)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form umher-sp-form,
+cont.key.pred "_umher_x_sel_rel"]], ...>]>].
+
+daher_part_infl_rule :=
+%prefix (* daher)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form daher-sp-form,
+cont.key.pred "_daher_x_sel_rel"]], ...>]>].
+
+ueber_part_infl_rule :=
+%prefix (* über)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form ueber-sp-form,
+cont.key.pred "_ueber_x_sel_rel"]], ...>]>].
+
+essen_part_infl_rule :=
+%prefix (* essen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form essen-sp-form,
+cont.key.pred "_essen_x_sel_rel"]], ...>]>].
+
+bogen_part_infl_rule :=
+%prefix (* bogen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bogen-sp-form,
+cont.key.pred "_bogen_x_sel_rel"]], ...>]>].
+
+gegen_part_infl_rule :=
+%prefix (* gegen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gegen-sp-form,
+cont.key.pred "_gegen_x_sel_rel"]], ...>]>].
+
+offen_part_infl_rule :=
+%prefix (* offen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form offen-sp-form,
+cont.key.pred "_offen_x_sel_rel"]], ...>]>].
+
+herunter_part_infl_rule :=
+%prefix (* herunter)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form herunter-sp-form,
+cont.key.pred "_herunter_x_sel_rel"]], ...>]>].
+
+hinunter_part_infl_rule :=
+%prefix (* hinunter)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinunter-sp-form,
+cont.key.pred "_hinunter_x_sel_rel"]], ...>]>].
+
+zurueck_part_infl_rule :=
+%prefix (* zurück)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zurueck-sp-form,
+cont.key.pred "_zurueck_x_sel_rel"]], ...>]>].
+
+dabei_part_infl_rule :=
+%prefix (* dabei)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form dabei-sp-form,
+cont.key.pred "_dabei_x_sel_rel"]], ...>]>].
+
+rueck_part_infl_rule :=
+%prefix (* rück)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form rueck-sp-form,
+cont.key.pred "_rueck_x_sel_rel"]], ...>]>].
+
+voran_part_infl_rule :=
+%prefix (* voran)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form voran-sp-form,
+cont.key.pred "_voran_x_sel_rel"]], ...>]>].
+
+heran_part_infl_rule :=
+%prefix (* heran)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form heran-sp-form,
+cont.key.pred "_heran_x_sel_rel"]], ...>]>].
+
+durch_part_infl_rule :=
+%prefix (* durch)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form durch-sp-form,
+cont.key.pred "_durch_x_sel_rel"]], ...>]>].
+
+brach_part_infl_rule :=
+%prefix (* brach)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form brach-sp-form,
+cont.key.pred "_brach_x_sel_rel"]], ...>]>].
+
+flach_part_infl_rule :=
+%prefix (* flach)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form flach-sp-form,
+cont.key.pred "_flach_x_sel_rel"]], ...>]>].
+
+zugute_part_infl_rule :=
+%prefix (* zugute)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zugute-sp-form,
+cont.key.pred "_zugute_x_sel_rel"]], ...>]>].
+
+durcheinander_part_infl_rule :=
+%prefix (* durcheinander)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form durcheinander-sp-form,
+cont.key.pred "_durcheinander_x_sel_rel"]], ...>]>].
+
+zunichte_part_infl_rule :=
+%prefix (* zunichte)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zunichte-sp-form,
+cont.key.pred "_zunichte_x_sel_rel"]], ...>]>].
+
+vorlieb_part_infl_rule :=
+%prefix (* vorlieb)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vorlieb-sp-form,
+cont.key.pred "_vorlieb_x_sel_rel"]], ...>]>].
+
+inline_part_infl_rule :=
+%prefix (* inline)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form inline-sp-form,
+cont.key.pred "_inline_x_sel_rel"]], ...>]>].
+
+zuende_part_infl_rule :=
+%prefix (* zuende)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zuende-sp-form,
+cont.key.pred "_zuende_x_sel_rel"]], ...>]>].
+
+auseinander_part_infl_rule :=
+%prefix (* auseinander)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form auseinander-sp-form,
+cont.key.pred "_auseinander_x_sel_rel"]], ...>]>].
+
+aufeinander_part_infl_rule :=
+%prefix (* aufeinander)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form aufeinander-sp-form,
+cont.key.pred "_aufeinander_x_sel_rel"]], ...>]>].
+
+wasserski_part_infl_rule :=
+%prefix (* wasserski)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wasserski-sp-form,
+cont.key.pred "_wasserski_x_sel_rel"]], ...>]>].
+
+zusammen_part_infl_rule :=
+%prefix (* zusammen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zusammen-sp-form,
+cont.key.pred "_zusammen_x_sel_rel"]], ...>]>].
+
+vorbei_part_infl_rule :=
+%prefix (* vorbei)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vorbei-sp-form,
+cont.key.pred "_vorbei_x_sel_rel"]], ...>]>].
+
+herbei_part_infl_rule :=
+%prefix (* herbei)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form herbei-sp-form,
+cont.key.pred "_herbei_x_sel_rel"]], ...>]>].
+
+hinterher_part_infl_rule :=
+%prefix (* hinterher)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinterher-sp-form,
+cont.key.pred "_hinterher_x_sel_rel"]], ...>]>].
+
+hintereinander_part_infl_rule :=
+%prefix (* hintereinander)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hintereinander-sp-form,
+cont.key.pred "_hintereinander_x_sel_rel"]], ...>]>].
+
+zutage_part_infl_rule :=
+%prefix (* zutage)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zutage-sp-form,
+cont.key.pred "_zutage_x_sel_rel"]], ...>]>].
+
+gerade_part_infl_rule :=
+%prefix (* gerade)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gerade-sp-form,
+cont.key.pred "_gerade_x_sel_rel"]], ...>]>].
+
+gegenueber_part_infl_rule :=
+%prefix (* gegenüber)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gegenueber-sp-form,
+cont.key.pred "_gegenueber_x_sel_rel"]], ...>]>].
+
+zurecht_part_infl_rule :=
+%prefix (* zurecht)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zurecht-sp-form,
+cont.key.pred "_zurecht_x_sel_rel"]], ...>]>].
+
+unrecht_part_infl_rule :=
+%prefix (* unrecht)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form unrecht-sp-form,
+cont.key.pred "_unrecht_x_sel_rel"]], ...>]>].
+
+bestehen_part_infl_rule :=
+%prefix (* bestehen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bestehen-sp-form,
+cont.key.pred "_bestehen_x_sel_rel"]], ...>]>].
+
+bereit_part_infl_rule :=
+%prefix (* bereit)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bereit-sp-form,
+cont.key.pred "_bereit_x_sel_rel"]]>]>].
+
+bereit-vc_part_infl_rule :=
+%prefix (* bereit)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bereit-sp-form,
+cont.key.pred "_bereit_x_vc-sel_rel"]], []>]>].
+
+gelegen_part_infl_rule :=
+%prefix (* gelegen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gelegen-sp-form,
+cont.key.pred "_gelegen_x_sel_rel"]], ...>]>].
+
+stecken_part_infl_rule :=
+%prefix (* stecken)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form stecken-sp-form,
+cont.key.pred "_stecken_x_sel_rel"]], ...>]>].
+
+zugrunde_part_infl_rule :=
+%prefix (* zugrunde)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zugrunde-sp-form,
+cont.key.pred "_zugrunde_x_sel_rel"]], ...>]>].
+
+zu_part_infl_rule :=
+%prefix (* zu)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zu-sp-form,
+cont.key.pred "_zu_x_sel_rel"]], ...>]>].
+
+leicht_part_infl_rule :=
+%prefix (* leicht)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form leicht-sp-form,
+cont.key.pred "_leicht_x_sel_rel"]], ...>]>].
+
+um_part_infl_rule :=
+%prefix (* um)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form um-sp-form,
+cont.key.pred "_um_x_sel_rel"]], ...>]>].
+
+an_part_infl_rule :=
+%prefix (* an)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form an-sp-form,
+cont.key.pred "_an_x_sel_rel"]]>]>].
+
+an-vc_part_infl_rule :=
+%prefix (* an)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form an-sp-form,
+cont.key.pred "_an_x_vc-sel_rel"]], []>]>].
+
+da_part_infl_rule :=
+%prefix (* da)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form da-sp-form,
+cont.key.pred "_da_x_sel_rel"]], ...>]>].
+
+ab_part_infl_rule :=
+%prefix (* ab)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form ab-sp-form,
+cont.key.pred "_ab_x_sel_rel"]], ...>]>].
+
+zuteil_part_infl_rule :=
+%prefix (* zuteil)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zuteil-sp-form,
+cont.key.pred "_zuteil_x_sel_rel"]], ...>]>].
+
+gleich_part_infl_rule :=
+%prefix (* gleich)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gleich-sp-form,
+cont.key.pred "_gleich_x_sel_rel"]], ...>]>].
+
+kurz_part_infl_rule :=
+%prefix (* kurz)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form kurz-sp-form,
+cont.key.pred "_kurz_x_sel_rel"]], ...>]>].
+
+zustande_part_infl_rule :=
+%prefix (* zustande)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form zustande-sp-form,
+cont.key.pred "_zustande_x_sel_rel"]], ...>]>].
+
+dazu_part_infl_rule :=
+%prefix (* dazu)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form dazu-sp-form,
+cont.key.pred "_dazu_x_sel_rel"]], ...>]>].
+
+kanu_part_infl_rule :=
+%prefix (* kanu)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form kanu-sp-form,
+cont.key.pred "_kanu_x_sel_rel"]], ...>]>].
+
+wett_part_infl_rule :=
+%prefix (* wett)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wett-sp-form,
+cont.key.pred "_wett_x_sel_rel"]], ...>]>].
+
+wert_part_infl_rule :=
+%prefix (* wert)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wert-sp-form,
+cont.key.pred "_wert_x_sel_rel"]], ...>]>].
+
+fest_part_infl_rule :=
+%prefix (* fest)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form fest-sp-form,
+cont.key.pred "_fest_x_sel_rel"]], ...>]>].
+
+fort_part_infl_rule :=
+%prefix (* fort)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form fort-sp-form,
+cont.key.pred "_fort_x_sel_rel"]], ...>]>].
+
+raus_part_infl_rule :=
+%prefix (* raus)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form raus-sp-form,
+cont.key.pred "_raus_x_sel_rel"]], ...>]>].
+
+entlang_part_infl_rule :=
+%prefix (* entlang)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form entlang-sp-form,
+cont.key.pred "_entlang_x_sel_rel"]], ...>]>].
+
+wahr_part_infl_rule :=
+%prefix (* wahr)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wahr-sp-form,
+cont.key.pred "_wahr_x_sel_rel"]], ...>]>].
+
+quer_part_infl_rule :=
+%prefix (* quer)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form quer-sp-form,
+cont.key.pred "_quer_x_sel_rel"]], ...>]>].
+
+klar_part_infl_rule :=
+%prefix (* klar)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form klar-sp-form,
+cont.key.pred "_klar_x_sel_rel"]], ...>]>].
+
+fern_part_infl_rule :=
+%prefix (* fern)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form fern-sp-form,
+cont.key.pred "_fern_x_sel_rel"]], ...>]>].
+
+rein_part_infl_rule :=
+%prefix (* rein)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form rein-sp-form,
+cont.key.pred "_rein_x_sel_rel"]], ...>]>].
+
+drin_part_infl_rule :=
+%prefix (* drin)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form drin-sp-form,
+cont.key.pred "_drin_x_sel_rel"]], ...>]>].
+
+dran_part_infl_rule :=
+%prefix (* dran)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form dran-sp-form,
+cont.key.pred "_dran_x_sel_rel"]], ...>]>].
+
+heim_part_infl_rule :=
+%prefix (* heim)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form heim-sp-form,
+cont.key.pred "_heim_x_sel_rel"]], ...>]>].
+
+lahm_part_infl_rule :=
+%prefix (* lahm)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form lahm-sp-form,
+cont.key.pred "_lahm_x_sel_rel"]], ...>]>].
+
+hinweg_part_infl_rule :=
+%prefix (* hinweg)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinweg-sp-form,
+cont.key.pred "_hinweg_x_sel_rel"]], ...>]>].
+
+voll_part_infl_rule :=
+%prefix (* voll)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form voll-sp-form,
+cont.key.pred "_voll_x_sel_rel"]], ...>]>].
+
+teil_part_infl_rule :=
+%prefix (* teil)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form teil-sp-form,
+cont.key.pred "_teil_x_sel_rel"]], ...>]>].
+
+wohl_part_infl_rule :=
+%prefix (* wohl)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wohl-sp-form,
+cont.key.pred "_wohl_x_sel_rel"]], ...>]>].
+
+fehl_part_infl_rule :=
+%prefix (* fehl)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form fehl-sp-form,
+cont.key.pred "_fehl_x_sel_rel"]], ...>]>].
+
+fertig_part_infl_rule :=
+%prefix (* fertig)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form fertig-sp-form,
+cont.key.pred "_fertig_x_sel_rel"]], ...>]>].
+
+herueber_part_infl_rule :=
+%prefix (* herüber)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form herueber-sp-form,
+cont.key.pred "_herueber_x_sel_rel"]], ...>]>].
+
+hinueber_part_infl_rule :=
+%prefix (* hinüber)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinueber-sp-form,
+cont.key.pred "_hinueber_x_sel_rel"]], ...>]>].
+
+streitig_part_infl_rule :=
+%prefix (* streitig)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form streitig-sp-form,
+cont.key.pred "_streitig_x_sel_rel"]], ...>]>].
+
+uebrig_part_infl_rule :=
+%prefix (* übrig)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form uebrig-sp-form,
+cont.key.pred "_uebrig_x_sel_rel"]], ...>]>].
+
+frei_part_infl_rule :=
+%prefix (* frei)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form frei-sp-form,
+cont.key.pred "_frei_x_sel_rel"]], ...>]>].
+
+hoch_part_infl_rule :=
+%prefix (* hoch)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hoch-sp-form,
+cont.key.pred "_hoch_x_sel_rel"]], ...>]>].
+
+nach_part_infl_rule :=
+%prefix (* nach)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form nach-sp-form,
+cont.key.pred "_nach_x_sel_rel"]], ...>]>].
+
+aneinander_part_infl_rule :=
+%prefix (* aneinander)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form aneinander-sp-form,
+cont.key.pred "_aneinander_x_sel_rel"]], ...>]>].
+
+rauf_part_infl_rule :=
+%prefix (* rauf)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form rauf-sp-form,
+cont.key.pred "_rauf_x_sel_rel"]], ...>]>].
+
+bescheid_part_infl_rule :=
+%prefix (* bescheid)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bescheid-sp-form,
+cont.key.pred "_bescheid_x_sel_rel"]], ...>]>].
+
+inne_part_infl_rule :=
+%prefix (* inne)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form inne-sp-form,
+cont.key.pred "_inne_x_sel_rel"]], ...>]>].
+
+nahe_part_infl_rule :=
+%prefix (* nahe)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form nahe-sp-form,
+cont.key.pred "_nahe_x_sel_rel"]], ...>]>].
+
+hinreissen_part_infl_rule :=
+%prefix (* hinreissen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinreissen-sp-form,
+cont.key.pred "_hinreissen_x_sel_rel"]], ...>]>].
+
+voraus_part_infl_rule :=
+%prefix (* voraus)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form voraus-sp-form,
+cont.key.pred "_voraus_x_sel_rel"]], ...>]>].
+
+rund_part_infl_rule :=
+%prefix (* rund)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form rund-sp-form,
+cont.key.pred "_rund_x_sel_rel"]], ...>]>].
+
+heraus_part_infl_rule :=
+%prefix (* heraus)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form heraus-sp-form,
+cont.key.pred "_heraus_x_sel_rel"]], ...>]>].
+
+hinaus_part_infl_rule :=
+%prefix (* hinaus)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hinaus-sp-form,
+cont.key.pred "_hinaus_x_sel_rel"]], ...>]>].
+
+leid_part_infl_rule :=
+%prefix (* leid)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form leid-sp-form,
+cont.key.pred "_leid_x_sel_rel"]], ...>]>].
+
+instand_part_infl_rule :=
+%prefix (* instand)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form instand-sp-form,
+cont.key.pred "_instand_x_sel_rel"]], ...>]>].
+
+entgegen_part_infl_rule :=
+%prefix (* entgegen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form entgegen-sp-form,
+cont.key.pred "_entgegen_x_sel_rel"]], ...>]>].
+
+neu_part_infl_rule :=
+%prefix (* neu)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form neu-sp-form,
+cont.key.pred "_neu_x_sel_rel"]], ...>]>].
+
+gut_part_infl_rule :=
+%prefix (* gut)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gut-sp-form,
+cont.key.pred "_gut_x_sel_rel"]], ...>]>].
+
+mit_part_infl_rule :=
+%prefix (* mit)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form mit-sp-form,
+cont.key.pred "_mit_x_sel_rel"]], ...>]>].
+
+los_part_infl_rule :=
+%prefix (* los)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form los-sp-form,
+cont.key.pred "_los_x_sel_rel"]], ...>]>].
+
+bus_part_infl_rule :=
+%prefix (* bus)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bus-sp-form,
+cont.key.pred "_bus_x_sel_rel"]], ...>]>].
+
+aus_part_infl_rule :=
+%prefix (* aus)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form aus-sp-form,
+cont.key.pred "_aus_x_sel_rel"]]>]>].
+
+aus-vc_part_infl_rule :=
+%prefix (* aus)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form aus-sp-form,
+cont.key.pred "_aus_x_vc-sel_rel"]], []>]>].
+
+vor_part_infl_rule :=
+%prefix (* vor)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vor-sp-form,
+cont.key.pred "_vor_x_sel_rel"]]>]>].
+
+vor-vc_part_infl_rule :=
+%prefix (* vor)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vor-sp-form,
+cont.key.pred "_vor_x_vc-sel_rel"]],[]>]>].
+
+her_part_infl_rule :=
+%prefix (* her)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form her-sp-form,
+cont.key.pred "_her_x_sel_rel"]], ...>]>].
+
+dar_part_infl_rule :=
+%prefix (* dar)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form dar-sp-form,
+cont.key.pred "_dar_x_sel_rel"]], ...>]>].
+
+rum_part_infl_rule :=
+%prefix (* rum)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form rum-sp-form,
+cont.key.pred "_rum_x_sel_rel"]], ...>]>].
+
+ran_part_infl_rule :=
+%prefix (* ran)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form ran-sp-form,
+cont.key.pred "_ran_x_sel_rel"]], ...>]>].
+
+hin_part_infl_rule :=
+%prefix (* hin)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form hin-sp-form,
+cont.key.pred "_hin_x_sel_rel"]], ...>]>].
+
+ein_part_infl_rule :=
+%prefix (* ein)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form ein-sp-form,
+cont.key.pred "_ein_x_sel_rel"]]>]>].
+
+ein-vc_part_infl_rule :=
+%prefix (* ein)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form ein-sp-form,
+cont.key.pred "_ein_x_vc-sel_rel"]], []>]>].
+
+ski_part_infl_rule :=
+%prefix (* ski)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form ski-sp-form,
+cont.key.pred "_ski_x_sel_rel"]], ...>]>].
+
+bei_part_infl_rule :=
+%prefix (* bei)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form bei-sp-form,
+cont.key.pred "_bei_x_sel_rel"]], ...>]>].
+
+weg_part_infl_rule :=
+%prefix (* weg)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form weg-sp-form,
+cont.key.pred "_weg_x_sel_rel"]], ...>]>].
+
+auf_part_infl_rule :=
+%prefix (* auf)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form auf-sp-form,
+cont.key.pred "_auf_x_sel_rel"]], ...>]>].
+
+rad_part_infl_rule :=
+%prefix (* rad)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form rad-sp-form,
+cont.key.pred "_rad_x_sel_rel"]], ...>]>].
+
+gefangen_part_infl_rule :=
+%prefix (* gefangen)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gefangen-sp-form,
+cont.key.pred "_gefangen_x_sel_rel"]], ...>]>].
+

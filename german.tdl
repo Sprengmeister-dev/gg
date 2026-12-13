@@ -1,0 +1,16 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;; top level load file for PET 9/00 uc@coli.uni-sb.de
+
+;;; Authors: 
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+:include "common".
+
+
+
+:begin :instance.
+:include "pet/qc".
+:end :instance.

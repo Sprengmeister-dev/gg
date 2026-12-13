@@ -1,0 +1,50 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+--i-type := *avm* & [--i *top*]. 
+
+args-type := *avm* & [
+   ARGS *list*
+  ].
+
+head-type := *avm* & [
+             HEAD *top* ].
+
+infl-type := *avm* & [
+  INFL *top*
+  ].
+
+key-arg-type := *avm* & [
+  key-arg bool
+  ].
+
+log-subj-type := *avm* & [
+  log-subj index 
+  ].
+
+
+region-type := *avm* & [
+  region zahl_region
+  ].
+
+sort-type := *avm* & [
+  sort *sort*
+  ].
+
+stem-type := *avm* & [
+  lr_stem *top*
+  ].
+
+subj-type := *avm* & [
+  subj *list* 
+  ].
+
+
+vform-type := *avm* &
+  [ vform vform].

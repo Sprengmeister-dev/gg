@@ -1,0 +1,14 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+topic-drop-comp-rule := topic-drop-rule.
+
+topic-drop-adj-rule := adj-topic-drop-rule.
+

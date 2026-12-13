@@ -1,0 +1,6314 @@
+als_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+als_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+als_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+als_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+als_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+als_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+als_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+als_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+als_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _als_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+als_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+als_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+als_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-als-.*(haben|sein)_rel|_a_als_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _als_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _als_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+an_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+an_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+an_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+an_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+an_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+an_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+an_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+an_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+an_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _an_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+an_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+an_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+an_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-an-.*(haben|sein)_rel|_a_an_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _an_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _an_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+aus_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+aus_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+aus_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+aus_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+aus_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+aus_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+aus_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+aus_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+aus_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _aus_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+aus_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+aus_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+aus_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-aus-.*(haben|sein)_rel|_a_aus_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _aus_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _aus_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+ausserhalb_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ausserhalb_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ausserhalb_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ausserhalb_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ausserhalb_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ausserhalb_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ausserhalb_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ausserhalb_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ausserhalb_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ausserhalb_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+ausserhalb_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+ausserhalb_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+ausserhalb_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-ausserhalb-.*(haben|sein)_rel|_a_ausserhalb_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ausserhalb_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+bei_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bei_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bei_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bei_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bei_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bei_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bei_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bei_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bei_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bei_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+bei_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+bei_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+bei_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-bei-.*(haben|sein)_rel|_a_bei_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bei_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bei_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+bis-zu_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bis-zu_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bis-zu_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bis-zu_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bis-zu_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bis-zu_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bis-zu_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+bis-zu_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+bis-zu_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _bis-zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+bis-zu_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+bis-zu_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+bis-zu_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-bis-zu-.*(haben|sein)_rel|_a_bis-zu_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _bis-zu_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+durch_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+durch_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+durch_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+durch_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+durch_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+durch_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+durch_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+durch_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+durch_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _durch_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+durch_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+durch_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+durch_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-durch-.*(haben|sein)_rel|_a_durch_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _durch_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _durch_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+fuer_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+fuer_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+fuer_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+fuer_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+fuer_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+fuer_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+fuer_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+fuer_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+fuer_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _fuer_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+fuer_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+fuer_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+fuer_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-für-.*(haben|sein)_rel|_a_für_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _fuer_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+gegen_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gegen_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gegen_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gegen_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gegen_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gegen_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gegen_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gegen_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gegen_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gegen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+gegen_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+gegen_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+gegen_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-gegen-.*(haben|sein)_rel|_a_gegen_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gegen_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+gen_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gen_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gen_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gen_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gen_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gen_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gen_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+gen_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+gen_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _gen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+gen_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+gen_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+gen_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-gen-.*(haben|sein)_rel|_a_gen_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _gen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _gen_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+hinter_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+hinter_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+hinter_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+hinter_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+hinter_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+hinter_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+hinter_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+hinter_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+hinter_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _hinter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+hinter_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+hinter_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+hinter_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-hinter-.*(haben|sein)_rel|_a_hinter_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _hinter_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+in_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+in_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+in_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+in_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+in_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+in_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+in_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+in_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+in_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _in_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+in_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+in_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+in_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-in-.*(haben|sein)_rel|_a_in_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _in_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _in_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+mit_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+mit_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+mit_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+mit_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+mit_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+mit_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+mit_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+mit_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+mit_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _mit_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+mit_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+mit_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+mit_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-mit-.*(haben|sein)_rel|_a_mit_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _mit_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _mit_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+nach_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+nach_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+nach_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+nach_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+nach_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+nach_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+nach_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+nach_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+nach_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _nach_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+nach_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+nach_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+nach_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-nach-.*(haben|sein)_rel|_a_nach_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _nach_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _nach_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+ueber_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ueber_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ueber_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ueber_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ueber_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ueber_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ueber_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+ueber_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+ueber_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _ueber_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+ueber_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+ueber_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+ueber_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-über-.*(haben|sein)_rel|_a_über_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _ueber_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+um_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+um_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+um_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+um_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+um_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+um_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+um_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+um_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+um_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _um_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+um_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+um_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+um_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-um-.*(haben|sein)_rel|_a_um_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _um_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _um_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+unter_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+unter_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+unter_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+unter_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+unter_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+unter_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+unter_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+unter_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+unter_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _unter_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+unter_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+unter_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+unter_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-unter-.*(haben|sein)_rel|_a_unter_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _unter_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _unter_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+von_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+von_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+von_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+von_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+von_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+von_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+von_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+von_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+von_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _von_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+von_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+von_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+von_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-von-.*(haben|sein)_rel|_a_von_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _von_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _von_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+vor_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+vor_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+vor_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+vor_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+vor_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+vor_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+vor_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+vor_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+vor_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _vor_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+vor_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+vor_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+vor_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-vor-.*(haben|sein)_rel|_a_vor_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _vor_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _vor_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+zu_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zu_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zu_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zu_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zu_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zu_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zu_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zu_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zu_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zu_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+zu_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+zu_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+zu_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-zu-.*(haben|sein)_rel|_a_zu_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zu_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zu_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+zwischen_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zwischen_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zwischen_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zwischen_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zwischen_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zwischen_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zwischen_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+zwischen_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+zwischen_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _zwischen_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+zwischen_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+zwischen_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+zwischen_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-zwischen-.*(haben|sein)_rel|_a_zwischen_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _zwischen_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+
+auf_arg1_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+auf_arg2_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+auf_arg3_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG1 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+auf_arg1_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+auf_arg2_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+auf_arg3_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG2 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+auf_arg1_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG1 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+auf_arg2_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG2 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+auf_arg3_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l0,
+		     ARG0 #e0,
+		     ARG3 #x & ref-ind], 
+		  [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		   LBL #l1,
+		   ARG0 #e1,
+		   ARG3 #x & ref-ind], 
+		  [PRED message_m_rel,
+		   LBL #h,
+		   TPC #x
+		   ],
+		  [LBL #h,
+		   ARG0 #x]
+		  !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x],
+	       [PRED _auf_p_sel_rel,
+		ARG0  pevent & [E no_tam],
+		ARG2 #x]
+	       !>].
+
+
+
+auf_arg1_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+auf_arg2_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l,
+		     ARG0 #0,
+		     ARG2 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0  pevent & [E no_tam],
+		  ARG2 #x]
+	       !>].
+
+auf_arg3_pp_rule := fully_monotonic_mtr &
+[ CONTEXT [ RELS <! [PRED "~_v_[ngdah]-[ngdah]-auf-.*(haben|sein)_rel|_a_auf_rel",
+		     LBL #l,
+		     ARG3 #x & ref-ind] !> ],
+  FLAGS.SUBSUME <#x>,
+  FILTER.RELS <! [PRED _auf_p_sel_rel,
+		  ARG2 #x] !>,
+  OUTPUT.RELS <! [PRED _auf_p_sel_rel,
+		  ARG0 event & [E no_tam],
+		  ARG2 #x] !>].
+
+

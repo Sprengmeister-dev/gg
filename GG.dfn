@@ -1,0 +1,29 @@
+id	name		sym
+orth	orthography		str-rawlst
+unifs	mclass	(synsem lkeys mclass)	sym
+unifs	head	(synsem loc cat head)	sym
+unifs	orthography	(morph list first stem)	str-lst
+unifs	type	nil	sym
+unifs	keyagr	(synsem lkeys keyagr)	sym
+unifs	keyagr2	(synsem lkeys keyagr2)	sym
+unifs	keyform	(synsem lkeys keyform)	mixed
+unifs	keyrel	(synsem lkeys keyrel)	mixed
+unifs	keysort	(synsem lkeys keysort)	sym
+unifs	keytag	(synsem lkeys keytag)	mixed
+unifs	alt2keyrel	(synsem lkeys alt2keyrel)	mixed
+unifs	altkeyrel	(synsem lkeys altkeyrel)	mixed
+unifs	subjagr	(synsem lkeys --subjagr)	sym
+unifs	subjform	(synsem lkeys --subjform)	mixed
+unifs	subjkey	(synsem lkeys --subjkey)	mixed
+unifs	subjopt	(synsem lkeys --subjopt)	sym
+unifs	compagr	(synsem lkeys --compagr)	sym
+unifs	compform	(synsem lkeys --compform)	mixed
+unifs	compkey	(synsem lkeys --compkey)	mixed
+unifs	compopt	(synsem lkeys --compopt)	sym
+unifs	ocompagr	(synsem lkeys --ocompagr)	sym
+unifs	ocompform	(synsem lkeys --ocompform)	mixed
+unifs	ocompkey	(synsem lkeys --ocompkey)	mixed
+unifs	ocompopt	(synsem lkeys --ocompopt)	sym
+unifs	vcompform	(synsem lkeys --vcompform)	mixed
+unifs	vcompkey	(synsem lkeys --vcompkey)	mixed
+unifs	trait	(tokens +list)	sym

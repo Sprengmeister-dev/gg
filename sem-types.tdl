@@ -1,0 +1,322 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+anfang-mitte-ende_n_rel := predsort.
+
+_anfang_n_rel := anfang-mitte-ende_n_rel.
+_mitte_n_rel := anfang-mitte-ende_n_rel.
+_ende_n_rel := anfang-mitte-ende_n_rel.
+
+
+montag_rel := named_day_rel &
+              [ PRED "dofw_rel",
+		CARG "Montag"].
+
+dienstag_rel := named_day_rel &
+              [ PRED "dofw_rel",
+		CARG "Dienstag"].
+mittwoch_rel := named_day_rel &
+              [ PRED "dofw_rel",
+		CARG "Mittwoch"].
+donnerstag_rel := named_day_rel &
+              [ PRED "dofw_rel",
+		CARG "Donnertag"].
+freitag_rel := named_day_rel &
+              [ PRED "dofw_rel",
+		CARG "Freitag"].
+samstag_rel := named_day_rel &
+              [ PRED "dofw_rel",
+		CARG "Sonnabend"].
+sonntag_rel := named_day_rel &
+              [ PRED "dofw_rel",
+		CARG "Sonntag"].
+
+
+
+
+wochenende_rel := temp_rel &
+		  [PRED "_Wochende_n_rel",
+		   ARG0.SORT time ].
+
+januar_rel := mofy_rel &
+              [CARG  "Jan" ].
+
+februar_rel := mofy_rel &
+              [ CARG "Feb" ].
+
+maerz_rel := mofy_rel &
+              [ CARG "Mar" ].
+
+april_rel := mofy_rel &
+              [ CARG "Apr" ].
+
+mai_rel := mofy_rel &
+              [ CARG "May" ].
+
+juni_rel := mofy_rel &
+              [ CARG "Jun" ].
+
+juli_rel := mofy_rel &
+              [ CARG "Jul" ].
+
+august_rel := mofy_rel &
+              [ CARG "Aug" ].
+
+september_rel := mofy_rel &
+              [ CARG "Sep" ].
+
+oktober_rel := mofy_rel &
+              [ CARG "Oct" ].
+
+november_rel := mofy_rel &
+              [ CARG "Nov" ].
+
+dezember_rel := mofy_rel &
+              [ CARG "Dec" ].
+
+
+morgen_n_rel := day-part-rel & 
+		[PRED "_Morgen_n_rel"].
+
+vormittag_rel := day-part-rel & 
+		[PRED "_Vormittag_n_rel"].
+
+mittag_rel := day-part-rel  & 
+		[PRED "_Mittag_n_rel"].
+
+nachmittag_rel := day-part-rel  & 
+		[PRED "_Nachmittag_n_rel"].
+
+abend_rel := day-part-rel  & 
+		[PRED "_Abend_n_rel"].
+
+nacht_rel := day-part-rel & 
+		[PRED "_Nacht_n_rel"].
+
+fruehe_rel := day-part-rel & 
+		[PRED "_Frühe_n_rel"].
+
+feiertag_rel := std-day-rel & 
+		[PRED "_Feiertag_n_rel"].
+
+werktag_rel := std-day-rel & 
+		[PRED "_Werktag_n_rel"].
+
+mal_n_rel := non_abstr_nom_rel & [pred "_Mal_n_rel"].
+
+werden_rel := arg-1-rel &
+	      support_rel &
+	      [PRED "_werden_v_sein_rel",
+	       ARG0 event & [
+		    SORT situation 
+		    ]].
+
+bleiben_rel := arg-1-rel &
+	      support_rel &
+	      [PRED "_bleiben_v_sein_rel",
+	       ARG0 event & [
+		    SORT situation 
+		    ]].
+
+
+dm_rel := currency_rel & [pred "_dm_n_currency_rel"].
+
+dollar_rel := currency_rel & [pred "_dollar_n_currency_rel"].
+
+euro_rel := currency_rel  & [pred "_euro_n_currency_rel"].
+
+franc_rel  := currency_rel  & [pred "_franc_n_currency_rel"].
+
+mark_rel := currency_rel  & [pred "_mark_n_currency_rel"].
+
+rubel_rel := currency_rel  & [pred "_rubel_n_currency_rel"].
+
+prozent_rel := currency_rel  & [pred "_prozent_n_rel"].
+
+
+a_rel :=  prep-mod-rel & [pred "_à_p_rel"].
+
+ab_rel :=  prep-mod-rel & [pred "_ab_p_rel"].
+
+abseits_prep_rel :=  prep-mod-rel & [pred "_abseits_p_rel"].
+
+abzueglich_rel :=  prep-mod-rel & [pred "_abzüglich_p_rel"].
+
+als_rel :=  prep-mod-rel & [pred "_als_p_rel"].
+
+an_rel :=  prep-mod-rel & [pred "_an_p_rel"].
+
+angesichts_rel :=  prep-mod-rel & [pred "_angesichts_p_rel"].
+
+anhand_rel :=  prep-mod-rel & [pred "_anhand_p_rel"].
+
+anlaesslich_rel :=  prep-mod-rel & [pred "_anlässlich_p_rel"].
+
+anstatt_rel :=  prep-mod-rel & [pred "_anstatt_p_rel"].
+
+anstelle_rel :=  prep-mod-rel & [pred "_anstelle_p_rel"].
+
+auf_rel :=  prep-mod-rel & [pred "_auf_p_rel"].
+
+aufgrund_rel :=  prep-mod-rel & [pred "_aufgrund_p_rel"].
+
+aus_prep_rel :=  prep-mod-rel & [pred "_aus_p_rel"].
+
+ausgenommen_rel :=  prep-mod-rel & [pred "_ausgenommen_p_rel"].
+
+ausser_rel :=  prep-mod-rel & [pred "_außer_p_rel"].
+
+ausserhalb_rel :=  prep-mod-rel & [pred "_außerhalb_p_rel"].
+
+
+bei_rel :=  prep-mod-rel & [pred "_bei_p_rel"].
+
+betreffens_rel :=  prep-mod-rel & [pred "_betreffens_p_rel"].
+
+bezueglich_rel :=  prep-mod-rel & [pred "_bezüglich_p_rel"].
+
+binnen_rel :=  prep-mod-rel & [pred "_binnen_p_rel"].
+
+bis_rel :=  prep-mod-rel & [pred "_bis_p_rel"].
+
+drinnen_rel :=  prep-mod-rel & [pred "_drinnen_p_rel"].
+
+durch_rel :=  prep-mod-rel & [pred "_durch_p_rel"].
+
+
+einschliesslich_rel :=  prep-mod-rel & [pred "_einschließlich_p_rel"].
+
+entgegen_rel :=  prep-mod-rel & [pred "_entgegen_p_rel"].
+
+entlang_rel :=  prep-mod-rel & [pred "_entlang_p_rel"].
+
+fuer_rel :=  prep-mod-rel & [pred "_für_p_rel"].
+
+gegen_rel :=  prep-mod-rel & [pred "_gegen_p_rel"].
+
+contra_rel :=  prep-mod-rel & [pred "_contra_p_rel"].
+
+gegenueber_rel :=  prep-mod-rel & [pred "_gegenüber_p_rel"].
+
+gemaess_rel :=  prep-mod-rel & [pred "_gemäß_p_rel"].
+
+halber_rel :=  prep-mod-rel & [pred "_halber_p_rel"].
+
+hinter_rel :=  prep-mod-rel & [pred "_hinter_p_rel"].
+
+in_rel :=  prep-mod-rel & [pred "_in_p_rel"].
+
+inbegriffen_rel :=  prep-mod-rel & [pred "_inbegriffen_p_rel"].
+
+infolge_rel :=  prep-mod-rel & [pred "_infolge_p_rel"].
+
+inklusive_rel :=  prep-mod-rel & [pred "_inklusive_p_rel"].
+
+innerhalb_rel :=  prep-mod-rel & [pred "_innerhalb_p_rel"].
+
+jenseits_rel :=  prep-mod-rel & [pred "_jenseits_p_rel"].
+
+diesseits_rel :=  prep-mod-rel & [pred "_diesseits_p_rel"].
+
+laut_prep_rel :=  prep-mod-rel & [pred "_laut_p_rel"].
+
+mangels_rel :=  prep-mod-rel & [pred "_mangels_p_rel"].
+
+noerdlich_rel :=  prep-mod-rel & [pred "_nördlich_p_rel"].
+
+mit_rel :=  prep-mod-rel & [pred "_mit_p_rel"].
+
+mittels_rel :=  prep-mod-rel & [pred "_mittels_p_rel"].
+
+nach_rel :=  prep-mod-rel & [pred "_nach_p_rel"].
+
+naechst_sprep_rel :=  prep-mod-rel & [pred "_nächst_p_rel"].
+
+neben_rel :=  prep-mod-rel & [pred "_neben_p_rel"].
+
+oestlich_rel :=  prep-mod-rel & [pred "_östlich_p_rel"].
+
+ohne_rel :=  prep-mod-rel & [pred "_ohne_p_rel"].
+
+per_rel :=  prep-mod-rel & [pred "_per_p_rel"].
+
+plus_rel :=  prep-mod-rel & [pred "_plus_p_rel"].
+
+pro_rel :=  prep-mod-rel & [pred "_pro_p_rel"].
+
+samt_rel :=  prep-mod-rel & [pred "_samt_p_rel"].
+
+seit_rel :=  prep-mod-rel & [pred "_seit_p_rel"].
+
+seitens_rel :=  prep-mod-rel & [pred "_seitens_p_rel"].
+
+statt_rel :=  prep-mod-rel & [pred "_statt_p_rel"].
+
+suedlich_rel := prep-mod-rel & [pred "_südlich_p_rel"].
+
+trotz_rel :=  prep-mod-rel & [pred "_trotz_p_rel"].
+
+ungeachtet_rel :=  prep-mod-rel & [pred "_ungeachtet_p_rel"].
+
+ueber-um-unter-prep-mod-rel := prep-mod-rel .
+
+ueber_rel := ueber-um-unter-prep-mod-rel & [pred "_über_p_rel"].
+
+um_rel := ueber-um-unter-prep-mod-rel & [pred "_um_p_rel"].
+
+unter_rel := ueber-um-unter-prep-mod-rel & [pred "_unter_p_rel"].
+
+via_rel :=  prep-mod-rel & [pred "_via_p_rel"].
+
+von_rel :=  prep-mod-rel & [pred "_von_p_rel"].
+
+von_an_rel :=  prep-mod-rel & [pred "_von-an_p_rel"].
+
+von_aus_rel :=  prep-mod-rel & [pred "_von-aus_p_rel"].
+
+vor_rel :=  prep-mod-rel & [pred "_vor_p_rel"].
+
+vorbehaltlich_rel :=  prep-mod-rel & [pred "_vorbehaltlich_p_rel"].
+
+waehrend_prep_rel :=  prep-mod-rel & [pred "_während_p_rel"].
+
+wegen_rel :=  prep-mod-rel & [pred "_wegen_p_rel"].
+
+westlich_rel :=  prep-mod-rel & [pred "_westlich_p_rel"].
+
+wider_rel :=  prep-mod-rel & [pred "_wider_p_rel"].
+
+zufolge_rel :=  prep-mod-rel & [pred "_zufolge_p_rel"].
+
+zugunsten_rel :=  prep-mod-rel & [pred "_zugunsten_p_rel"].
+
+zuungunsten_rel :=  prep-mod-rel & [pred "_zuungunsten_p_rel"].
+
+
+zuzueglich_rel :=  prep-mod-rel & [pred "_zuzüglich_p_rel"].
+
+
+zu_prep_rel :=  prep-mod-rel & [pred "_zu_p_rel"].
+
+zuliebe_rel :=  prep-mod-rel & [pred "_zuliebe_p_rel"].
+
+zwecks_rel :=  prep-mod-rel & [pred "_zwecks_p_rel"].
+
+
+zwischen_rel :=  prep-mod-rel & [pred "_zwischen_p_rel"].
+
+
+
+abstr-prep-mod-rel := prep-mod-rel.
+
+von_bis_rel := two-prep-mod-rel & [pred "_von-bis_p_rel"].
+
+
+
+

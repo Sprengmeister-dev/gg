@@ -1,0 +1,48 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+;;; 2007      Nicolai Kilian
+
+;;; Copyright: DFKI GmbH
+
+enge-apposition-rule := enge-apposition-rule-type.
+
+lockere-apposition-rule1-nodash := lockere-apposition-rule-type1-nodash.
+
+lockere-apposition-rule1-dash := lockere-apposition-rule-type1-dash.
+
+lockere-apposition-casagr-rule2-1-nodash := lockere-apposition-cas-agree-rule-type2-1-nodash.
+
+lockere-apposition-casagr-rule2-1-dash := lockere-apposition-cas-agree-rule-type2-1-dash.
+
+lockere-apposition-nomin-rule2-1-nodash := lockere-apposition-nominat-rule-type2-1-nodash.
+
+lockere-apposition-nomin-rule2-1-dash := lockere-apposition-nominat-rule-type2-1-dash.
+
+lockere-apposition-rule2-2-nodash := lockere-apposition-rule-type2-2-nodash.
+
+lockere-apposition-rule2-2-dash := lockere-apposition-rule-type2-2-dash.
+
+;lockere-appositive-adjp-rule := lockere-appositive-adjp-rule-type.
+
+appos-twodash := appos-dash-rule-type1.
+
+appos-onedash := appos-dash-rule-type2.
+
+complex-ne := complex-ne-rule-type.
+
+
+
+
+
+
+#|
+lockere-apposition-nomin-rule2-2-nodash := lockere-apposition-nominat-rule-type2-2-nodash.
+
+lockere-apposition-casagr-rule2-2-nodash := lockere-apposition-cas-agree-rule-type2-2-nodash.
+|#
+
+

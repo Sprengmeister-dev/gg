@@ -1,0 +1,105 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Author: 
+;;; 2007 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+sel_prep_del_tpc_rule := fully_monotonic_mtr &
+			  [INPUT.RELS <! [PRED #pred,
+					  LBL #l,
+					  ARG0 #0,
+					  MARG #marg,
+					  TPC #tpc,
+					  PSV #psv ], 
+				       [PRED prep-sel-rel,
+					ARG0 #tpc,
+					ARG2 #x & ref-ind] !>,
+			   FLAGS.SUBSUME <#tpc>,
+			   CONTEXT.RELS <!  !>,
+			   OUTPUT.RELS <! [PRED #pred,
+					   LBL #l,
+					   ARG0 #0, 
+					   MARG #marg,
+					   TPC #x,
+					   PSV #psv ] !> ].
+
+
+sel_prep_del_rule := fully_monotonic_mtr &
+		     [INPUT.RELS <! [PRED prep-sel-rel] !>,
+		      OUTPUT.RELS <!  !> ].
+
+
+		 
+#|
+del_relh_arg1ind_rule :=
+		fully_monotonic_mtr &
+		[INPUT.RELS <! [PRED #pred, 
+				ARG0 #0 & ref-ind,
+				ARG1 #1 & ref-ind,
+				LBL #l,
+				--RELH #h & handle,
+				--RELI #i 
+				] !>,
+		 FLAGS.SUBSUME <#h,#i,#1>,
+		 CONTEXT.RELS <! [ARG0 #1] !>,
+		 FILTER.RELS <! [PRED "relh_mark",
+				 LBL #l,
+				 ARG0 #0 ] !>,
+		 OUTPUT.RELS <! [PRED #pred,
+				 ARG0 #0,
+				 LBL #l,
+				 ARG1 #1],
+			      [PRED "relh_mark",
+			       LBL #l,
+			       ARG0 #0 ] !> ].
+
+del_relh_arg1handle_rule :=
+			   fully_monotonic_mtr &
+			   [INPUT.RELS <! [PRED #pred, 
+					   ARG0 #0 & ref-ind,
+					   ARG1 #1 & handle,
+					   LBL #l,
+					   --RELH #h & handle,
+					   --RELI #i 
+						] !>,
+			    FLAGS.SUBSUME <#h,#i,#1>,
+			    FILTER.RELS <! [PRED "relh_mark",
+					    LBL #l,
+					    ARG0 #0 ] !>,
+			    CONTEXT.RELS <! [LBL #1,
+					     PRED message_m_rel] !>,
+			    OUTPUT.RELS <! [PRED #pred,
+					    ARG0 #0,
+					    LBL #l,
+					    ARG1 #1 ],
+					 [PRED "relh_mark",
+					  LBL #l,
+					  ARG0 #0] !> ].
+
+
+del_relh_rule :=
+		fully_monotonic_mtr &
+		[INPUT.RELS <! [PRED #pred, 
+				ARG0 #0 & ref-ind,
+				LBL #l,
+				--RELH #h & handle,
+				--RELI #i
+				] !>,
+		 FLAGS.SUBSUME <#h,#i>,
+		 FILTER.RELS <! [PRED "relh_mark",
+				 LBL #l,
+				 ARG0 #0 ] !>,
+		 OUTPUT.RELS <! [PRED #pred,
+				 ARG0 #0,
+				 LBL #l ],
+			      [PRED "relh_mark",
+			       LBL #l,
+			       ARG0 #0 ] !> ].
+
+del_relh_mark_rule :=
+		     fully_monotonic_mtr &
+		     [INPUT.RELS <! [PRED "relh_mark"] !>,
+		      OUTPUT.RELS <! !>].
+|#

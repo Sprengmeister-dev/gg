@@ -1,0 +1,19 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+left-dislocation-rule :=
+			left-dislocation-rule.
+
+
+
+rc-left-dislocation-rule :=
+			   rc-left-dislocation-rule.
+
+

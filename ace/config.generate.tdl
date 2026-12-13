@@ -1,0 +1,17 @@
+maxent-model              := "../tgrp.g.mem".
+generation-fixup-rules  :=  ../generation.mtr .
+
+
+mrs-deleted-roles := 
+     CFROM CTO VTYPE ORD DAY TITLE MONTH DIM NAMED VREF VALUE PSORT PCASE YEAR  
+;; starting here, mrs deleted roles left over from old ACE config file
+  WLINK PARAMS.
+
+generation-packing-restrictor :=
+;;;  --TPC
+  RELS HCONS KEY ALTKEY _SLASH I _CAS LEE _V1-HD MESSAGE.
+
+
+:include "./config.tdl".
+
+index-accessibility-filtering := enabled.

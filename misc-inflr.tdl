@@ -1,0 +1,217 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 2005-2006 Berthold Crysmann
+
+;;; Copyright: DFKI GmbH
+
+
+rp-pron-slash_infl_rule :=
+%suffix (durch durch) (für für) (gegen gegen) (mit mit) (um drum) (von von) (zwischen zwischen) (an dran) (über drüber) (nach nach) (auf drauf) (in drin) (bei bei) (zu zu) (vor vor) (aus draus)
+			  rp-pron-slash-rule-type &
+			  [needs-affix +].
+
+rp-pron-full_infl_rule :=
+%suffix (durch dadurch) (für dafür) (gegen dagegen) (mit damit) (um darum) (von davon) (zwischen dazwischen) (an daran)  (über darüber) (nach danach) (auf darauf) (in darin) (bei dabei) (zu dazu) (vor davor) (aus daraus)
+			 rp-da-pron-full-rule-type &
+			 [needs-affix +].
+
+rp-hier-pron-full_infl_rule :=
+%suffix (durch hierdurch) (für hierfür) (gegen hiergegen) (mit hiermit) (von hiervon)  (über hierrüber) (in hierdrin) (bei hierbei) (zu hierzu) (vor hiervor) (aus hierdraus) (auf hierdrauf) (an hierdran)
+			 rp-hier-pron-full-rule-type &
+			 [needs-affix +].
+
+rp-pron-full-short-colloq_infl_rule :=
+%suffix (um drum) (an dran) (über drüber) (auf drauf) (in drin) (aus draus)
+			 rp-da-pron-full-rule-type &
+			 [needs-affix +].
+
+rp-pron-full-long-colloq_infl_rule :=
+%suffix (um dadrum) (an dadran) (über dadrüber) (auf dadrauf) (in dadrin) (aus dadraus)
+			 rp-da-pron-full-rule-type &
+			 [needs-affix +].
+
+
+
+cardinal_infl_rule :=
+%suffix (do_not_apply_this_rule____ do_not_apply_this_rule____)
+		     card_infl_lrule & 
+		     [needs-affix +,
+		      ARGS < [ MORPH <! [ head CARDINAL ] !>
+				     ] > 
+				  ].
+
+dx-ein-null_infl_rule :=
+%suffix (dein dein) (ein ein) (euer euer) (ihr ihr) (irgendein irgendein) (kein kein) (mein mein) (sein sein) (unser unser) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-null & [MCLASS dclass-closed-null]] !>
+         ] > 
+  ].
+
+dx-ein-es_infl_rule :=
+%suffix (do_not_apply_this_rule____ do_not_apply_this_rule____)
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-es ] !>
+         ] > 
+  ].
+
+dx-ein-es-agr-es2-type_infl_rule :=
+%suffix (dein deines) (ein eines) (euer eueres) (euer euers) (ihr ihres) (ihr ihrs) (irgendein irgendeines) (jemand jemandes) (kein keines) (mein meines) (niemand niemandes) (sein seines) (unser unseres) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-es-agr-es2-type ] !>
+         ] > 
+  ].
+
+dx-ein-es-agr-es1-type_infl_rule :=
+%suffix (dein deines) (ein eines) (euer eueres) (ihr ihres) (jemand jemandes) (kein keines) (mein meines) (niemand niemandes) (sein seines) (unser unseres) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-es-agr-es1-type ] !>
+         ] > 
+  ].
+
+
+dx-ein-er-agr-er1-type_infl_rule :=
+%suffix (dein deiner) (ein einer) (euer euerer) (ihr ihrer) (jemand jemander) (kein keiner) (mein meiner) (niemand niemander) (sein seiner) (unser unserer) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-er-agr-er1-type ] !>
+         ] > 
+  ].
+
+
+dx-ein-er-agr-er3-type_infl_rule :=
+%suffix (dein deiner) (ein einer) (euer euerer) (ihr ihrer) (irgendein irgendeiner) (jemand jemander) (kein keiner) (mein meiner) (niemand niemander) (sein seiner) (unser unserer) (unser unsrer)
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-er-agr-er3-type ] !>
+         ] > 
+  ].
+
+DX-EIN-EM_infl_rule :=
+%suffix (dein deinem) (ein einem) (euer euerem) (ihr ihrem) (irgendein irgendeinem) (jemand jemandem) (kein keinem) (mein meinem) (niemand niemandem) (sein seinem) (unser unserem) (unser unserm) (unser unsrem) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head DX-EIN-EM ] !>
+         ] > 
+  ].
+
+dx-ein-e_infl_rule :=
+%suffix (dein deine) (ein eine) (euer euere) (ihr ihre) (irgendein irgendeine) (jemand jemande) (kein keine) (mein meine) (niemand niemande) (sein seine) (unser unsere) (unser unsre) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-e ] !>
+         ] > 
+  ].
+
+dx-ein-en_infl_rule :=
+%suffix (dein deinen) (ein einen) (euer eueren) (ihr ihren) (irgendein irgendeinen) (jemand jemanden) (kein keinen) (mein meinen) (niemand niemanden) (sein seinen) (unser unseren) (unser unsern) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-ein-en ] !>
+         ] > 
+  ].
+
+dx-def-es_infl_rule :=
+%suffix (dies dieses) (einig einiges) (etlich etliches) (jed jedes) (jeglich jegliches) (jen jenes) (letzt letztes) (manch manches) (nächst nächstes) (uebernächst uebernächstes) (viel vieles) (welch welches) (wieviel wievieles) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-def-es ] !>
+         ] > 
+  ].
+
+dx-def-er_infl_rule :=
+%suffix (all aller) (d-det der) (dies dieser) (einig einiger) (etlich etlicher) (irgendwelch irgendwelcher) (jed jeder) (jeglich jeglicher) (jen jener) (letzt letzter) (manch mancher) (mehrer mehrerer) (nächst nächster) (uebernächst uebernächster) (viel vieler) (welch welcher) (wieviel wievieler) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-def-er ] !>
+         ] > 
+  ].
+
+DX-DEF-EM_infl_rule :=
+%suffix (all allem) (d-det dem) (d-jenig demjenigen) (d-selb demselben) (dies diesem) (einig einigem) (etlich etlichem) (jed jedem) (jeglich jeglichem) (jen jenem) (letzt letztem) (manch manchem) (nächst nächstem) (uebernächst uebernächstem) (viel vielem) (welch welchem) (wieviel wievielem) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head DX-DEF-EM ] !>
+         ] > 
+  ].
+
+dx-def-e_infl_rule :=
+%suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (manch manche) (mehrer mehrere) (nächst nächste) (uebernächst uebernächste) (viel viele) (welch welche) (wieviel wieviele) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-def-e ] !>
+         ] > 
+  ].
+
+dx-def-en_infl_rule :=
+%suffix (all allen) (d-det den) (d-jenig denjenigen) (d-selb denselben) (dies diesen) (einig einigen) (etlich etlichen) (irgendwelch irgendwelchen) (jed jeden) (jeglich jeglichen) (jen jenen) (letzt letzten) (manch manchen) (mehrer mehreren) (nächst nächsten) (uebernächst uebernächsten) (viel vielen) (welch welchen) (wieviel wievielen) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-def-en ] !>
+         ] > 
+  ].
+
+dx-def-das_infl_rule :=
+%suffix (d-det das) (d-jenig dasjenige) (d-selb dasselbe) (d-selb selbe) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head DX-DEF-DAS ] !>
+         ] > 
+  ].
+
+dx-def-des_infl_rule :=
+%suffix (d-det des) (d-jenig desjenigen) (d-selb desselben) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head DX-DEF-DES ] !>
+         ] > 
+  ].
+
+dx-def-der-x-e_infl_rule :=
+%suffix (d-jenig derjenige) (d-selb derselbe) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head DX-DEF-DER-X-E ] !>
+         ] > 
+  ].
+
+dx-def-der-x-en_infl_rule :=
+%suffix (d-jenig derjenigen) (d-selb derselben) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head dx-def-der-x-en ] !>
+         ] > 
+  ].
+
+dx-def-die-x-e_infl_rule :=
+%suffix (d-jenig diejenige) (d-selb dieselbe) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head DX-DEF-DIE-X-E ] !>
+         ] > 
+  ].
+
+dx-def-die-x-en_infl_rule :=
+%suffix (d-jenig diejenigen) (d-selb dieselben) 
+  dx_infl_lrule & [needs-affix +,
+  ARGS < [ MORPH <! [ head DX-DEF-DIE-X-EN ] !>
+         ] > 
+  ].
+
+
+old2new_pre_prefix_infl_rule :=
+%prefix (miss miß)
+		    pre_infl_lrule & 
+		    [needs-affix +,
+		     new-orth -,
+		     args < stem-or-lex-sign & [new-orth +]>].
+
+
+old2new_pre_infl_rule :=
+%suffix (f ph) (fier phier)
+		    pre_infl_lrule & 
+		    [needs-affix +,
+		     new-orth -,
+		     args <stem-or-lex-sign & [new-orth +]>].
+
+
+old2new_sign_infl_rule :=
+%suffix (ss ß) (f ph) 
+		    old2new_infl_sign & 
+		    [needs-affix +,
+		     new-orth -,
+		     args <stem-or-lex-sign & [new-orth +]>].
+
+old2new_post_infl_rule :=
+%suffix (ss ß) (sst ßt) (sste ßte) (ssten ßten) (sstest ßtest)
+		    old2new_post_infl_lrule & 
+		    [needs-affix +,
+		     new-orth -,
+		     args < [morph <! [head.mclass vclass-irr] !>,
+			     new-orth +]>].
+

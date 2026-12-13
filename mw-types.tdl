@@ -1,0 +1,1383 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+;;; 2007      Nicolai Kilian
+
+;;; Copyright: DFKI GmbH
+
+
+
+		    
+
+inf-zu-rule-type :=  
+		     mw-complex-2-underived-derived-rule & 
+		     [synsem non-fin-verb-synsem & 
+			     [loc [ cat [ head [     --zu -,
+						     mod      #mod,
+						     subj     #subj,
+						     aux      #aux,
+						     flip     #flip,
+						     LOG-SUBJ #li,
+						     vform inf-sm
+							      ],
+					  subcat #sc,
+					  vcomp  #vc,
+					  ucomps #uc
+					       ],
+				    erg      #erg,
+				    cont #cont & [ hook [INDEX #i & event & [e [tense no_tense]],
+							 ltop #h],
+						   KEY #k,
+						   RELS #l,
+						   HCONS #hcons,
+						   MODCONT #modcont ]
+					],
+			      nonloc #nonloc,
+			      lex +,
+			      phrase - ],
+		      lr lr-syntax_min & [LR_INFLECTED +],
+		      morph <! [head #mh ] !>,
+		      ARGS < zu-dummy & [MORPH <!  [ stem < "zu" > ] !>,
+					 key-arg +
+					       ],
+			     lexical-sign & 
+			     [morph <! [head #mh ]!>,
+			      synsem non-fin-verb-synsem & 
+				    [loc [ cat [ head [ --zu +,
+							vform zu-bse-sm,
+							mod      #mod,
+							subj     #subj,
+							aux      #aux,
+							flip     #flip,
+							LOG-SUBJ #li
+							      ],
+						 subcat #sc,
+						 vcomp #vc,
+						 ucomps #uc],
+					   erg      #erg,
+					   cont  #cont & [ hook [INDEX #i & 
+								       [e [--zu +,
+									   tense no_tense,
+									   mood no_mood]],
+								 ltop #h],
+							   KEY #k,
+							   RELS #l,
+							   HCONS #hcons,
+							   MODCONT #modcont
+								]
+					       ],
+				     nonloc #nonloc,
+				     lex +,
+				     phrase -
+					 ],
+			      lr lr-syntax_min
+				    ]
+			     
+			     >       
+			     ]. 
+
+
+participle-zu-rule-type :=  
+		     --tpc-nonloc-reent &
+		     mw-complex-2-underived-derived-rule & 
+		     [synsem adj-non-prd-synsem & 
+			     [loc [ cat [ head [mod      #mod,
+						subj     #subj
+							 ],
+					  subcat #sc,
+					  vcomp  <>,
+					  ucomps #uc
+					       ],
+				    cont #cont & [ hook [INDEX #i & event & [e [tense none]],
+							 ltop #h],
+						   KEY #k,
+						   RELS #l,
+						   HCONS #hcons,
+						   MODCONT #modcont ]
+					],
+			      nonloc #nonloc,
+			      lex +,
+			      phrase - ],
+		      lr lr-syntax_min & [LR_INFLECTED +],
+		      morph <! [head #mh ] !>,
+		      ARGS < zu-dummy & [synsem #vc,
+					 MORPH <!  [ stem < "zu" > ] !>,
+					 key-arg +
+					       ],
+			     lexical-sign & 
+			     [morph <! [head #mh ]!>,
+			      synsem [loc [ cat [ head adj-head & [ mod      #mod,
+								    subj     #subj
+									     ],
+						 subcat #sc,
+						 vcomp < #vc >,
+						 ucomps #uc],
+					   cont  #cont & [ hook [INDEX #i & 
+								       [e [tense none,
+									   mood no_mood]],
+								 ltop #h],
+							   KEY #k,
+							   RELS #l,
+							   HCONS #hcons,
+							   MODCONT #modcont
+								]
+					       ],
+				     nonloc #nonloc,
+				     lex +,
+				     phrase -
+					 ],
+			      lr lr-syntax_min
+				    ]
+			     
+			     >       
+			     ]. 
+
+
+comp-am-lex :=
+	      mw-complex-2-underived-derived-rule &
+	      comparable-sign.
+
+
+
+comp-am-adv-lex :=
+		  mw-complex-2-underived-derived-rule &
+		  collect-constr-2-liszt & 
+		  mod-adv-sign.
+
+
+
+
+mw-complex-2-rule-collect-constr-2-liszt :=
+  mw-complex-2-rule & 
+  collect-constr-2-liszt.
+
+mw-complex-3-rule-collect-constr-3-liszt :=
+  mw-complex-3-rule & 
+  collect-constr-3-liszt.
+
+mw-complex-2-rule-collect-2-liszt :=
+  mw-complex-2-rule   & 
+  collect-2-liszt.
+
+cle-binary-rule-collect-2-liszt :=
+  cle-binary-rule   & 
+  collect-2-liszt.
+
+complete-cle-binary-rule-collect-2-liszt :=
+  cle-binary-rule-collect-2-liszt & [
+  synsem complete-synsem & [
+         que <! !>
+         ]
+  ].
+
+cle-binary-rule-collect-constr-2-liszt :=
+  cle-binary-rule &
+  collect-constr-2-liszt.
+
+mw-complex-2-rule-mod-adv-sign :=
+  mw-complex-2-rule   & 
+  collect-2-liszt     &
+  mod-adv-sign.
+
+
+
+interjection2-lex :=
+  mw-complex-underived-2-rule &
+  mw-interjection-sign.
+
+interjection3-lex :=
+  mw-complex-underived-3-rule &
+  mw-interjection-sign.
+
+
+q-tag-2-lex :=
+  mw-complex-underived-2-rule &
+  mw-q-tag-sign.
+
+super-ein-bisschen-lex :=
+   mw-complex-underived-2-rule &
+                         [ ARGS <[ SYNSEM.LOC.CONT.KEY.PRED "_ein_q_rel",
+				   MORPH <! [ STEM < "ein" >,
+                                              head dx-ein-null
+                                                   ] !>],
+                                 [morph <!
+                                         [ 
+                 head px-all
+                 ] !>]>
+   ].
+
+ein-bisschen-non-nominal-lex :=
+  super-ein-bisschen-lex & [
+  ARGS <[MORPH <! [ head dx-ein-null ] !>],
+           [] >
+  ].
+
+ein-bisschen-lex :=
+   ein-bisschen-non-nominal-lex &
+   [  
+       synsem pre-grad-adv-synsem
+   ].
+
+ein-bisschen-mod-lex :=
+   ein-bisschen-non-nominal-lex &
+   [  
+       synsem complete-mod-grad-synsem
+   ].
+
+ein-bisschen-mass-grad-det-lex :=
+   super-ein-bisschen-lex &
+   [  ARGS <[MORPH <! morph-type & [
+             head [
+                    INFL #infl & [                                                 
+                         NP-LPE   - 
+                         ]
+                  ]
+             ] !>], []>,
+    synsem mass-grad-det-synsem & [
+           loc.cat.head.infl #infl
+           ]
+   ].
+
+
+ein-paar-det-lex :=
+   mw-complex-underived-2-rule &
+   [ ARGS <[SYNSEM det-lex-synsem & [LOC.CONT.--KEY "_ein_q_rel"],
+	    MORPH <! morph-type & 
+		   [STEM < "ein" >,
+		    head dx-ein-null & [
+		    INFL.NP-LPE   - 
+		    ]] !>], 
+	   [key-arg +,
+	    SYNSEM count-noun-synsem & 
+		    [LOC.CONT.--KEY "_ein-paar_q_rel"],
+	    morph <![ STEM < "paar" >
+			   ]
+		   !>]>,
+     synsem det-synsem & [
+	   loc.cat.head.infl.uniagr.png p-p-g
+	   ]
+   ].
+
+
+uhrzeit-2-1 :=
+  mw-complex-underived-2-rule &
+  [  ARGS <[MORPH <!  
+               [ HEAD px-all-or-ax-pos-null
+               ] !>],
+           [morph <!
+                   [ 
+                 HEAD cardinal-stunden-eins-or-not-1 & 
+                 [ VALUE #val ]
+               ] !>]>,
+       synsem complete-ref-comp-noun-synsem & [
+              loc [ 
+                    cont mrs &
+                       [ KEY #key & computed_ctime_rel &
+                             [ HOUR #val,
+			       LBL #nhand,
+			       ARG0 #index ],
+			hook [INDEX #index,
+			      ltop #handel],
+			RELS <! #key,
+				 udef_rel &
+				 [ LBL #handel,
+			           ARG0 #index,
+				   RSTR #nhand
+                                   ] !>,
+			HCONS <!  !>
+                  ],
+                    uniagr nda-n-g
+              ] ]
+ ].
+
+
+uhrzeit-2-1-v-mod :=
+  mw-complex-underived-2-rule &
+  [  ARGS <[MORPH <!  
+               [ HEAD px-all-or-ax-pos-null
+               ] !>],
+           [morph <!
+               [ 
+                 HEAD cardinal-stunden-eins-or-not-1 & 
+                      [ VALUE #val ]
+               ] !>]>,
+       synsem complete-verb-mod-pp-synsem & [
+              loc.cont mod-pp-sem-type &
+                       [ KEY #key,
+                         RELS <! #key &
+                                um_rel &
+                                [ ARG2 #arg ],
+                                ctime_rel &
+                                [ ARG0 #arg &
+                                       [ SORT time ],
+                                  LBL #thand,
+                                  HOUR #val ],
+				udef_rel &
+				[ ARG0 #arg,
+				  RSTR #thand
+				   ] !>,
+                         HCONS <!  !>
+                        ] 
+              ]
+ ].
+
+uhrzeit-2-1-n-mod :=
+  mw-complex-underived-2-rule &
+                    [  args <[MORPH <!  
+                                     [ HEAD px-all-or-ax-pos-null
+                                            ] !>],
+                             [morph <!
+                                     [ 
+                 HEAD cardinal-stunden-eins-or-not-1 & 
+                 [ VALUE #val ]
+                 ] !>]>,
+                       synsem complete-noun-mod-pp-synsem & [
+              loc.cont mod-pp-sem-type &
+                       [ KEY #key,
+                         RELS <! #key &
+                                um_rel &
+                                [ ARG2 #arg ],
+                                ctime_rel &
+                                [ ARG0 #arg &
+                                       [ SORT time ],
+                                  LBL #thand,
+                                  HOUR #val ],
+				udef_rel &
+				[ ARG0 #arg,
+				  RSTR #thand ] !>,
+                         HCONS <!  !>
+                        ] 
+              ]
+ ].
+
+;; Instance has to specify PRED of prep
+minute-hour-rule := 
+		    self-less-rule-type &
+		    collect-constr-3-liszt &
+		    [args <[signpunct [lpunct #lpunct ,
+				       rpunct no_punct,
+				       punctpair no_ppair],
+			    synsem cardinal-number-synsem & 
+				  [loc.cont.modcont [hook [ltop #mlbl,
+							   index #marg0]]]
+				  ],
+			   [signpunct [rpunct no_punct,
+				       punctpair no_ppair],
+			    synsem full-noun-mod-preposition-synsem &
+				  [loc.cont.key [LBL #ltop,
+						 ARG0 event & [e no_tam],
+						 ARG1 #ind,
+						 ARG2 #marg0]],
+			    lr.basic +],
+			   [signpunct [rpunct #rpunct],
+			    synsem complete-ref-comp-noun-synsem &
+				  [loc [cont [hook [ltop #ltop,
+						    index #ind],
+					      key #key & [pred "clock_time_rel"]]]]]
+			   >,
+		     signpunct [lpunct #lpunct,
+			    rpunct #rpunct],
+		     synsem complete-ref-comp-noun-synsem & 
+			  [loc [cat.spr <>,
+				cont [key #key,
+				      hook [ltop #ltop,
+					    index #ind]]],
+			   nonloc undef-nonlocs],
+		     c-cont  [RELS <! 
+				    [PRED "_minute_n_rel",
+				     LBL #mlbl,
+				     ARG0 #marg0],
+				    quant-rel &
+				    [PRED "udef_q_rel",
+				     ARG0 #marg0,
+				     RSTR #r]
+				    !>,
+			      HCONS <! qeq & [HARG #r,
+					      LARG #mlbl]!>
+				   ]].
+		    
+
+
+
+hour-minute-rule := 
+		    self-less-rule-type &
+		    collect-constr-2-liszt &
+		    inher-nonloc2 &
+		    cle-binary-rule &
+		    [args <[signpunct [punctpair no_ppair,
+				       rpunct no_punct_min],
+			    synsem complete-ref-comp-noun-synsem &
+				      [loc [cont [hook [ltop #ltop,
+							index #ind],
+						  key #key & [pred "clock_time_rel"]]]]],
+			   [synsem cardinal-number-synsem & 
+				   [loc.cont.modcont [hook [ltop #mlbl,
+							    index #marg0]]]
+				   ]
+				   >,
+		     synsem complete-ref-comp-noun-synsem & 
+			  [loc [cat.spr <>,
+				cont [hook [ltop #ltop,
+					    index #ind],
+				      key #key],
+				coord -]],
+		     c-cont  [RELS <! [LBL #ltop,
+				       PRED "_nach_p_rel",
+				       ARG0 event & [e no_tam],
+				       ARG1 #ind,
+				       ARG2 #marg0],
+				    [PRED "_minute_n_rel",
+				     LBL #mlbl,
+				     ARG0 #marg0],
+				    quant-rel &
+				    [PRED "udef_q_rel",
+				     ARG0 #marg0,
+				     RSTR #r]
+				    !>,
+			      HCONS <! qeq & [HARG #r,
+					      LARG #mlbl]!>
+				   ]].
+
+clocktime-v-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key.pred "clock_time_rel"] ]]]>,
+			synsem complete-verb-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					 [ HOOK [INDEX #arg0,
+						 LTOP #l,
+						 XARG #arg1],
+					   KEY #key &
+						um_rel &
+						[ LBL #l,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <!  !>]].
+
+
+
+
+
+clocktime-n-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key.pred "clock_time_rel"] ]]]>,
+			synsem complete-noun-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					  [ HOOK [INDEX #arg0,
+						 LTOP #l,
+						 XARG #arg1],
+					   KEY #key &
+						um_rel &
+						[ LBL #l,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <! !>]].
+
+year-v-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem ref-comp-noun-synsem &
+				      [loc [cat.spr <[loc.cont.--key "udef_q_rel"]>,
+					    uniagr a-n-g,
+					    cont [hook [ltop #l,
+							index #arg2],
+						  key.pred "yofc_rel"] ]]]>,
+			synsem complete-verb-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					 [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key, [pred "udef_q_rel",
+					       lbl handle,
+					       ARG0 #arg2,
+					       BODY handle,
+					       RSTR #h] !>,
+				HCONS <! qeq & [harg #h,
+						larg #l] !>]].
+
+
+
+
+year-n-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem ref-comp-noun-synsem &
+				      [loc [cat.spr <[loc.cont.--key "udef_q_rel"]>,
+					    uniagr a-n-g,
+					    cont [hook [ltop #l,
+							index #arg2],
+						  key.pred "yofc_rel"] ]]]>,
+			synsem complete-noun-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					  [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key, [pred "udef_q_rel",
+					       lbl handle,
+					       ARG0 #arg2,
+					       RSTR #h] !>,
+				HCONS <! qeq & [harg #h, 
+						larg #l] !>]].
+
+
+month-v-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key mofy_rel] ]]]>,
+			synsem complete-verb-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					 [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <!  !>]].
+
+
+
+
+month-n-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [cat.spr <>,
+					    uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key mofy_rel] ]]]>,
+			synsem complete-noun-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					  [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <!  !>]].
+
+
+day-v-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key day_rel] ]]]>,
+			synsem complete-verb-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					 [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <!  !>]].
+
+
+
+
+day-n-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [cat.spr <>,
+					    uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key day_rel] ]]]>,
+			synsem complete-noun-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					  [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <!  !>]].
+
+
+time-v-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key time_rel] ]]]>,
+			synsem complete-verb-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					 [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <!  !>]].
+
+
+
+
+time-n-mod-rule :=
+		       self-less-rule-type &
+		       collect-constr-1-liszt &
+		       inher-nonloc &
+		       cle-unary-rule &
+		       [args <[synsem complete-ref-comp-noun-synsem &
+				      [loc [cat.spr <>,
+					    uniagr a-n-g,
+					    cont [hook [index #arg2],
+						  key time_rel] ]]]>,
+			synsem complete-noun-mod-pp-synsem & 
+			     [loc [ coord na_or_-,
+				    cont mod-pp-sem-type &
+					  [ HOOK [INDEX #arg0,
+						 LTOP #t,
+						 XARG #arg1],
+					   KEY #key &
+						[ PRED "unspec_temp_rel",
+						  LBL #t,
+						  ARG1 #arg1,
+						  ARG0 #arg0, 
+						  ARG2 #arg2 ]]]],
+			c-cont [RELS <! #key !>,
+				HCONS <!  !>]].
+
+#|
+
+year-n-mod-rule :=
+		  self-less-rule-type &
+		  collect-constr-1-liszt &
+		  inher-nonloc &
+		  [args <[synsem complete-synsem &
+				 [loc [cat.head cardinal-number-head,
+				       cont [hook.index #arg2,
+					     key mofy_rel ] ]]]>,
+		   synsem complete-noun-mod-pp-synsem & 
+			[loc [ coord na_or_-,
+			       cont mod-pp-sem-type &
+				     [ HOOK [INDEX #arg0,
+					     LTOP #l,
+					     XARG #arg1],
+				       KEY #key &
+					    in_rel &
+					    [ LBL #l,
+					      ARG1 #arg1,
+					      ARG0 #arg0, 
+					      ARG2 #arg2 ]]]],
+		   c-cont [RELS <! #key !>,
+			   HCONS <! !>]].
+|#
+
+#|
+;; ein uhr
+uhrzeit-2-2 :=
+  mw-complex-2-rule &
+  [  args <[MORPH <! [ HEAD cardinal-stunden-ein-or-not-1 &
+                     [ VALUE #val ]
+			    ]!>,
+	    SYNSEM.loc.cont.key.carg #val],
+	   [synsem.loc.cont.key [pred "_uhr_n_rel"],
+	    lr [lr_inflected -],
+	    morph <!
+                   [ STEM < "Uhr" >,
+                     key-arg + 
+                          ]
+                   !>]>,
+       synsem complete-verb-mod-pp-synsem & [
+              loc [ cont mod-pp-sem-type &
+                       [ KEY #key,
+			 HOOK [XARG #arg1,
+			       INDEX #arg0
+				    ],
+                         RELS <! #key &
+			       um_rel &
+			       [ ARG1 #arg1,
+				 ARG0 #arg0, 
+				 ARG2 #arg ],
+			       time_carg_rel &
+			       [ PRED "clock_time_rel",
+				 ARG0 #arg &
+				      [ SORT time ],
+				 CARG #val,
+				 LBL #thand ],
+				udef_rel &
+				[ PRED "udef_q_rel",
+				  ARG0 #arg,
+				  RSTR #thand ] !>,
+                         HCONS <!  !>
+                        ] 
+                  ]
+              ]
+].
+
+
+
+
+
+uhrzeit-3-1-viertel-vor-nach-sieben :=
+  mw-complex-underived-3-rule-prep-2-rule &
+  [  args <[MORPH <!  [ STEM < "viertel" >,
+                 HEAD px-all
+                      ]!>],
+           [morph <!
+                   [ 
+                 HEAD px-all
+               ] !>],
+           [morph <!
+                   [ 
+                 HEAD cardinal-stunden-eins-or-not-1 &
+                 [ VALUE #val ]
+                 ] !>]>,
+       synsem  complete-ref-comp-noun-synsem & [
+               loc [ 
+                     cont mrs &
+                        [ KEY #key & computed_ctime_rel &
+                              [ ARG0 #index &
+				     [ SORT time ],
+				LBL #nhand,
+                                HOUR #val,
+                                MINUTE "15"
+                                     ],
+                          hook [ltop #handel,
+				INDEX #index],
+                          RELS <! #key,
+				 udef_rel &
+				 [ LBL #handel,
+			           ARG0 #index,
+				   RSTR #nhand
+				    ] !>,
+			HCONS <!  !>
+                         ],
+                     uniagr nda-n-g
+                   ]
+                ]
+    ].
+
+uhrzeit-3-1-drei-vor-nach-sieben :=
+				   mw-complex-underived-3-rule-prep-2-rule &
+				   [  ARGS <[MORPH <!  
+                                                    [ 
+		     HEAD cardinal-minuten-eins-or-not-1 &
+		     [ VALUE #minuteval1] ] !>],
+                                            [morph <!
+						    [ 
+		 HEAD px-all
+                 ] !>],
+                                            [morph <!
+						    [ 
+		 HEAD cardinal-stunden-eins-or-not-1 &
+                      [ VALUE #val ]
+               ] !>]>,
+       synsem  complete-ref-comp-noun-synsem & [
+               loc [ 
+                     cont mrs &
+		     [ KEY #key & computed_ctime_rel &
+			   [ ARG0 #index &
+				  [ SORT time ],
+			     LBL #nhand,
+			     HOUR #val,
+			     MINUTE #minuteval1 ],
+		       hook [ltop #handel,
+			     INDEX #index],
+		       RELS <! #key,
+			     udef_rel &
+			     [ LBL #handel,
+			       ARG0 #index,
+			       RSTR #nhand ] !>,
+		       HCONS <!  !>
+			   ],
+		     uniagr nda-n-g
+		     ]
+	       ]
+					   ].
+
+
+uhrzeit-3-3 :=
+  mw-complex-3-rule &
+              [  args <[MORPH <! [ 
+                HEAD cardinal-stunden-ein-or-not-1 &
+                [ VALUE #hourval ]
+                ] !>],
+                       [morph <!
+               [ STEM < "uhr" >,
+                 key-arg + 
+               ] !>],
+                       [morph <!
+                               [ 
+                 HEAD cardinal-minuten-eins &
+                 [ VALUE #minuteval ]
+                 ] 
+                               !>]>,
+       synsem complete-verb-mod-pp-synsem & [
+              loc.cont mod-pp-sem-type &
+                       [ KEY #key,
+                         RELS <! #key &
+                                um_rel &
+                                [ ARG2 #arg ],
+                                ctime_rel &
+                                [ ARG0 #arg &
+                                       [ SORT time ],
+                                  LBL #thand,
+                                  HOUR #hourval,    
+                                  MINUTE #minuteval ],
+				udef_rel &
+				[ ARG0 #arg,
+				  RSTR #thand ] !>,
+                         HCONS <!  !>
+                        ]
+              ]
+].
+
+|#
+
+anfang-naechster-woche-1-type :=
+  inher-anc-binary &
+  inher-nonloc2 &				
+  cle-binary-rule-collect-constr-2-liszt & 
+[synsem complete-ref-comp-noun-synsem & 
+	[loc [ cat.head.cas #cas,
+	       coord -,
+	       cont [ hook [index [png #png
+					 ]],
+		      KEY #key
+			   ],
+		 uniagr #uniagr & [png #png]
+			    ],
+	 lex -
+         ],
+  ARGS < [ synsem [loc [ cat.head.cas #cas,
+                      CONT common-noun-sem-type &
+                           [ hook [index [png #png
+                             ]],
+                             KEY #key ],
+                        UNIAGR #uniagr
+                      ],
+		   lex +],
+	   key-arg + ],
+	 sign &
+         [ SYNSEM ref-comp-noun-synsem & [
+		  loc [ cat.subcat [list #last & *null*,
+                                    last #last] ,
+                        cont.hook.index.sort time
+                      ]
+                  ]
+         ]
+       >
+
+            
+    ].  
+
+
+anfang-naechster-woche-2-type :=
+				inher-nonloc2 &				
+				inher-anc-binary &				
+				cle-binary-rule-collect-constr-2-liszt & 
+				[synsem complete-time-mod-noun-synsem & 
+					[loc [ cat  [ head [ cas #cas,
+							     MOD.loc.CONT.hook #modcont
+								 ]
+							   ],
+					       coord -,
+					       cont [KEY #key,
+						     hook.index [png #png
+								     ],
+						     MODCONT.hook #modcont
+							 ],
+					       uniagr #uniagr] ,
+					 lex -],
+				 ARGS < 
+					[ synsem [loc [ cat.head.cas #cas,
+							CONT common-noun-sem-type &
+								     [ hook [index [png #png]
+										   ],
+								       KEY #key],
+							UNIAGR #uniagr
+								     ],
+						  lex +],
+					  key-arg + ],
+					sign &
+					
+					[
+					  SYNSEM ref-comp-noun-synsem & 
+						 [LOC.cat.SUBCAT <! !>  ] ]
+					>
+
+					
+    ].  
+
+
+
+anfang-naechster-woche-1-spr :=
+  anfang-naechster-woche-1-type  & [
+  synsem.loc.cont [ hook [INDEX #index1,
+			  ltop #uhand1],
+		    KEY.ARG2 #possr1 ],
+  C-CONT [ RELS <!
+                      udef_rel &
+                      [ ARG0 #index1,
+                        LBL #uhand1,
+                        RSTR #handle1 ],
+                      quant-rel &
+                      [ PRED "udef_q_rel",
+                        ARG0 #possr1,
+                        RSTR #arghandle] 
+                      !>,
+           HCONS <!  !> ],
+  ARGS < [ synsem.loc.CONT.hook [ INDEX #index1,
+				  ltop #handle1 ] ],
+         [ SYNSEM.LOC [ cat.spr < det-synsem & [
+                                         loc.cat [ head.infl.np-decl strong,
+                                                   drop-det   - 
+                                                 ]
+                                        ]
+                                         >,
+			CONT.hook [ INDEX #possr1 &
+                                          [ SORT time ],
+				    ltop #arghandle ] ] 
+         ]
+       >
+
+            
+    ].  
+
+anfang-naechster-woche-1-no-spr :=
+  anfang-naechster-woche-1-type & [
+  synsem.loc.cont [ hook [INDEX #index2,
+			  ltop #uhand2],
+		    KEY.ARG2 #possr2 ],
+  C-CONT [ RELS <! udef_rel &
+                      [ PRED "udef_q_rel",
+			ARG0 #index2,
+                        LBL #uhand2,
+                        RSTR #handle2 ] !>,
+           HCONS <! !> ],
+  ARGS < [ synsem.loc.CONT.hook [ INDEX #index2,
+				  ltop #handle2],
+         key-arg + ],
+         sign &
+
+         [ SYNSEM.LOC [ cat.spr <>,
+                        CONT [ hook [INDEX #possr2]] 
+                      ] ]
+       >
+
+            
+    ].  
+
+
+
+
+anfang-naechster-woche-2-spr :=
+			       anfang-naechster-woche-2-type & 
+			       [synsem.loc.cont [ hook [INDEX #index1,
+							ltop #uhand1],
+						  KEY.ARG2 #possr1,
+						  MODCONT.HOOK [ INDEX #modind1,
+								 ltop #modhand1] ],
+				C-CONT [ RELS <!
+					       udef_rel &
+					       [ ARG0 #index1,
+						 LBL #uhand1,
+						 RSTR #handle1 ],
+					       quant-rel &
+					       [ PRED "udef_q_rel",
+						 ARG0 #possr1,
+						 RSTR #arghandle],
+					       unspec_mod_rel &
+					       [ LBL #modhand1,
+						 ARG1 #modind1,
+						 ARG2 #index1 ]
+					       !>,
+					 HCONS <!  !> ],
+				ARGS < [ synsem.loc.CONT.hook [ INDEX #index1,
+								ltop #handle1],
+					 key-arg + ],
+				       sign &
+				       [ SYNSEM.LOC [ cat.spr < det-synsem & [
+					 loc.cat [ head.infl.np-decl strong,
+						   drop-det   - 
+								     ]
+					 ]
+								>,
+						      CONT.hook [INDEX #possr1,
+								 ltop #arghandle] ] ]
+       >
+
+            
+    ].  
+
+anfang-naechster-woche-2-no-spr :=
+				  anfang-naechster-woche-2-type & 
+				  [synsem.loc.cont [hook [INDEX #index2,
+							  ltop #uhand2],
+						    KEY.ARG2 #possr2,
+						    MODCONT.HOOK [ INDEX #modind2,
+								   ltop #modhand2] ],
+				   C-CONT [ RELS <! udef_rel &
+						  [ PRED "udef_q_rel",
+						    ARG0 #index2,
+						    LBL #uhand2,
+						    RSTR #handle2
+							 ],
+						  unspec_mod_rel &
+						  [ PRED "unspec_mod_rel",
+						    LBL #modhand2,
+						    ARG1 #modind2,
+						    ARG2 #index2 ] !>,
+					    HCONS <!  !> ],
+				   ARGS < [ synsem.loc.CONT.hook [ INDEX #index2,
+								   ltop #handle2 ]
+								 ],
+					  [ SYNSEM.LOC [ cat [ spr <>,
+							       SUBCAT <! !> ],
+							 CONT.hook [ INDEX #possr2] ] ]
+					  >
+						   ].  
+
+nach-hause :=
+	     mw-complex-underived-2-prep-rule &
+	     [  args <[MORPH <!  
+                              [ STEM < "nach" >,
+				head px-all   ] !>],
+		      [morph <!
+                              [ STEM < "haus" >,
+				head [infl.uniagr d-s-n ],
+				key-arg +
+				     ]
+			      !>]>,
+		synsem complete-synsem & 
+		     [loc.cont mod-pp-sem-type &
+			       [ KEY #key &
+				     nach_rel &
+				     [ ARG2 #arg,
+				       PSORT  directional-adj ],
+				 RELS <! #key,
+				       udef_rel &
+				       [ ARG0 #arg,
+					 RSTR #thand ],
+				       std_nom_rel &
+				       [ PRED "_haus_n_rel",
+					 ARG0 #arg & 
+					      [ SORT nongeo_location ],
+					 LBL #thand ] !>,
+				 HCONS <!  !> ]
+			       ]
+		     ].
+
+;; zu dritt, zu viert
+zu-n-t := 
+	  mw-complex-2-rule &
+	  collect-constr-2-liszt &
+	  [lr [lr_inflected +],
+	   c-cont [rels <! #key,
+			 udef_rel &
+			 [ PRED "udef_q_rel",
+			   ARG0 #ind,
+			   RSTR #thand ],
+			 abstr_nom_rel &
+			 [ PRED "abstr_nom_rel",
+			   ARG0 #ind,
+			   LBL #thand ] !>,
+		   hcons <! !> ],
+	   synsem complete-synsem & 
+		  [loc.cont prep-sem-type &
+			    [ KEY #key &
+				  prep-rel &
+				  [ PRED "_zu_p_à_rel",
+				    LBL #hand,
+				    ARG0 event,
+				    ARG2 #ind ],
+			      hook.ltop #hand],
+		   lex +,
+		   phrase -],
+	   ARGS < lexical-sign   & 
+		  [MORPH <!  [ STEM <"zu"> ] !>,
+		   SYNSEM complement-preposition-synsem],
+		  
+		  zu-ord-infl-lrule & 
+		  [synsem cardinal-number-synsem & 
+			  [loc.cont [ MODCONT.HOOK [ INDEX #ind,
+						     ltop #thand ]
+						   ],
+			   lex-complete -],
+		   morph <! [head cardinal] !>,
+		   key-arg +] 
+		  >
+	      ]. 
+
+zu-n-t-mod := 
+	      zu-n-t & 
+	      [synsem [loc.cont mod-pp-sem-type & 
+				[key.arg0.e no_tam] 
+				],
+	       ARGS < [ ],
+		      [synsem cardinal-number-synsem] >
+		      ]. 
+
+
+punkt-acht-1-mod :=
+  mw-complex-underived-2-rule &
+  [  args <[MORPH <! [ STEM <"punkt">,
+                 HEAD [INFL.UNIAGR nda-s-m],
+                 key-arg + 
+                ] !>],
+           [morph <!
+                   [ STEM <string>,
+                     HEAD cardinal-stunden-eins-or-not-1 & 
+                          [ VALUE #val ]
+                          ]
+                 
+                   !>]>,
+       synsem complete-synsem & [
+              loc.cont mod-pp-sem-type &
+                       [ KEY #key,
+                         RELS <! #key &
+                                um_rel &
+                                [ ARG2 #arg ],
+                                ctime_rel &
+                                [ ARG0 #arg &
+                                       [ SORT time ],
+                                  LBL #thand,
+                                  HOUR #val,
+                                  MINUTE "00" ],
+				udef_rel &
+				[ ARG0 #arg,
+				  RSTR #thand ] !>,
+                         HCONS <!  !>
+                             ] 
+              ]
+].
+
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;								;;
+;;			MULTI-WORD-LEXEMES			;;
+;;								;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+
+
+
+multi-word-lexeme      := 
+                          lexical-nonloc-default &
+                          *rule*.
+
+default-multi-word-lexeme := multi-word-lexeme &
+                             lexical-syn-defaults.
+
+mw-two-morph-lex-sign	  := multi-word-lexeme &
+			     [ MORPH <! #m1, #m2 !>,
+			       ARGS  < #m1 & morph-type, 
+				       #m2 & morph-type> ].
+
+
+
+mw-three-morph-lex-sign	  := multi-word-lexeme &
+			     [ MORPH <! #m1, #m2, #m3 !> ,
+			       ARGS < #m1 & morph-type, 
+				      #m2 & morph-type,
+				      #m3 & morph-type > ].
+
+default-mw-two-morph-lex-sign	  := lexical-syn-defaults &
+                                     mw-two-morph-lex-sign.
+
+default-mw-three-morph-lex-sign	  := lexical-syn-defaults &
+                                     mw-three-morph-lex-sign.
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;								;;
+;;			MULTI-WORD-RULES			;;
+;;								;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+
+mw-complex-rule := 
+  grammar-or-mw-rule & 
+  lexical-nonloc-default &
+  lexical-syn-defaults & 
+		   [synsem.loc.anc [self <! !>,
+				    active <! !>,
+				    inert <! !>]].
+
+mw-complex-2-lexical-rule := 
+  binary-grammar-or-mw-rule &
+  no-commapair-binary-rule-type & [ morph <! #1,#2 !>,
+  ARGS < lexical-sign & [morph #1], lexical-sign & [morph #2]>
+  ].
+
+
+mw-complex-2-rule      := mw-complex-rule &
+                          mw-complex-2-lexical-rule &
+			  [SYNSEM [LEX +,
+				   PHRASE -]]. 
+
+mw-complex-2-underived-derived-rule      := 
+					    mw-complex-rule &
+                                            binary-grammar-or-mw-rule &
+					    apply-left-sister-rpunct+paired-no-semicol-rule-type &
+					    [SYNSEM [LEX +,
+						     PHRASE -],
+					     SIGNPUNCT [ PUNCTPAIR #punctpair,
+                                                          PAIRED ppair_min,
+							  --COORDPAIRED #coordpaired,
+							  INFPUNCT.--RIGHT_INFCOMMA #rinfcomma ],
+                                              ARGS < [ lr.basic +
+							       ],
+						    lexical-sign & 
+						    [ SIGNPUNCT [ PUNCTPAIR #punctpair,
+	                                                          --COORDPAIRED #coordpaired,
+								  INFPUNCT.--RIGHT_INFCOMMA #rinfcomma ] ] >]. 
+
+mw-complex-2-sign-stem-rule := 
+			       mw-complex-rule &
+			       binary-grammar-or-mw-rule &
+			       [SYNSEM [LEX +,
+					PHRASE -],
+				ARGS < lexical-sign,
+				       stem
+				       >]. 
+
+
+mw-complex-underived-2-rule :=
+  mw-complex-2-rule & [
+  ARGS < [ lr.basic +
+         ],
+         [ lr.basic +
+         ] >
+  ].
+
+mw-complex-underived-3-rule :=
+  mw-complex-3-rule & [
+  ARGS < [ lr.basic +
+         ],
+         [ lr.basic +
+         ],
+         [ lr.basic +
+         ] >
+  ].
+
+mw-complex-underived-2-int-rule :=
+  mw-complex-underived-2-rule & [
+  ARGS < [
+         synsem interjection-synsem
+         ], [] >
+  ].
+
+
+;; im Grunde, vor Ort, von daher
+mw-complex-underived-2-prep-rule :=
+  mw-complex-underived-2-rule & [
+  ARGS < [
+         synsem complement-preposition-synsem
+         ], [] >
+  ].
+
+
+coord-mw-complex-2-rule := mw-complex-2-lexical-rule &
+			   [SYNSEM [LEX +,
+				    PHRASE -]]. 
+
+mw-complex-3-rule      := mw-complex-rule &
+                          ternary-grammar-or-mw-rule    &
+                          [SYNSEM [LEX +,
+				   PHRASE -],
+			   morph <! #1,#2,#3 !>,
+			   ARGS < lexical-sign & 
+				  [ morph #1,
+				    lr.basic +
+					  ], 
+				  lexical-sign &
+				  [ morph #2,
+				    lr.basic +
+					  ], 
+				  lexical-sign & 
+				  [ morph #3,
+				    lr.basic +
+					  ]>
+				  ]. 
+
+
+mw-complex-underived-3-rule-prep-2-rule :=
+  mw-complex-3-rule & [
+  ARGS < [],
+         [
+         synsem complement-preposition-synsem
+         ], [] >
+  ].
+
+

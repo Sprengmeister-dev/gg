@@ -1,0 +1,129 @@
+;;; -*- Mode: TDL; Coding: utf-8 -*- 
+
+
+;;; Authors: 
+;;; 1997-2000 Walter Kasper & Stefan Müller
+;;; 2000-2002 Stefan Müller
+;;; 2002-2006 Berthold Crysmann
+;;; 2007      Nicolai Kilian
+
+;;; Copyright: DFKI GmbH
+
+
+:begin :type.
+:include "lkb/extra.tdl". 
+:include "sorts.tdl". 
+:include "some-tdl-built-ins.tdl".
+:include "intro-types.tdl".
+:include "morph.tdl".
+:include "ont.tdl".
+:include "mrsbasic.tdl".
+:include "sem-types.tdl".
+:include "synsem-types.tdl".
+:include "linking-types.tdl".
+:include "lexsem-types.tdl".
+:include "types.tdl".
+:include "incoh-types.tdl".
+:include "principles.tdl".
+:include "rule-types.tdl".
+:include "letter-rule-types.tdl".
+:include "lkb-list-types.tdl".
+:include "cross-list-types.tdl".
+:include "opt-list-types.tdl".
+:include "lex-rule-types.tdl".
+:include "sp-types.tdl".
+:include "mw-types.tdl".
+:include "le-types.tdl".
+:include "pn.tdl".
+:include "punctswitch.tdl".
+:include "tmt.tdl".
+:end :type.
+
+
+;;
+;; grammar rules and lexical rules (instances of status rule)
+;;
+
+:begin :instance :status lex-rule.
+:include "lex-rules.tdl".
+:include "opt-coh-lex-rules.tdl".
+:include "general-inflr".
+:include "noun-inflr".
+:include "verb-inflr".
+:include "irr-spelling-verb-inflr".
+:include "participle-inflr-pet".
+:include "adj-inflr".
+:include "part-inflr".
+:include "misc-inflr".
+:include "card-inflr".
+:include "punct-inflr".
+;:include "MAL-inflr.tdl".
+;:include "MAL-lex-rules.tdl". 
+:end :instance.
+
+:begin :instance :status rule.
+:include "mw-rules.tdl".
+:include "schemata.tdl".
+:include "aux-flip-schemata.tdl".
+:include "topic-drop-comp-schemata.tdl".
+:include "interj-q-tag-schemata.tdl".
+:include "left-dislocation-schema.tdl".
+:include "pvp-schemata.tdl".
+:include "appo.tdl".
+:include "relx-schemata.tdl".
+:include "sgf-schemata.tdl".
+:include "letter-rules.tdl".
+;:include "MAL-schemata.tdl". 
+:end :instance.
+
+
+;;
+;; chart mapping rules
+;;
+
+:begin :instance :status token-mapping-rule.
+:include "tmr.tdl".
+:end :instance.
+
+:begin :instance :status lexical-filtering-rule.
+:end :instance.
+
+
+;;
+;; native and generic lexical entries
+;;
+
+:begin :instance :status lex-entry.
+:include "tiger-nouns.tdl".
+:include "tiger-ne.tdl".
+:include "tiger-adj.tdl".
+:include "tiger-verbs.tdl".
+:include "lexicon.tdl".
+:include "GG.main.skip".
+:end :instance.
+
+:begin :instance :status generic-lex-entry.
+:include "gen-lex.tdl".
+:end :instance.
+
+
+;;
+;; parse-tree labels (instances)
+;;
+
+:begin :instance.
+:include "parse-nodes".
+:end :instance.
+
+
+;;
+;; start symbols of the grammar (instances)
+;;
+
+:begin :instance.
+:include "roots".
+:end :instance.
+
+:begin :instance.
+:include "pet/qc".
+:end :instance.
