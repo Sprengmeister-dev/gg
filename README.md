@@ -45,6 +45,7 @@ GG 1313 restores readings lost in the previous version. On 387 targeted inputs t
 - [Punctuation, question tags and coordination](docs/punctuation.md)
 - [Perfect auxiliaries and object states](docs/participles.md)
 - [PP attachment in auxiliary chains](docs/adjunction.md)
+- [Negation and scope in *warum* questions](docs/warum/README.md) · German report with 171 test cases and replication scripts
 - [Regression data, expected counts and replication](tests/README.md)
 
 In GG 1312 the PP attachment change reduced 1,183 derivations to 623 on 88 targeted inputs. The per-sentence sets of MRS structures were unchanged. This comparison uses the intermediate grammar after the first five changes as its baseline. The samples do not establish general coverage. Testing focuses on parsing with ACE. Generation, the LKB and PET have not been validated for this fork.

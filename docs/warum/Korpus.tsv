@@ -1,0 +1,15 @@
+Datei	Satz-ID	Fragewort	Kopfindex Fragewort	Kopfindex nicht	gemeinsamer Kopf
+gsd-train.conllu	train-s299	Warum	7	7	7
+gsd-train.conllu	train-s1035	warum	13	7	–
+gsd-train.conllu	train-s1868	warum	11	11,39	11
+gsd-train.conllu	train-s1869	warum	15	15	15
+gsd-train.conllu	train-s5260	weshalb,weshalb	48,62	51	–
+hdt.conllu	hdt-s959	Warum	9	14	–
+hdt.conllu	hdt-s6707	Warum	3	10	–
+hdt.conllu	hdt-s7265	warum	19	19	19
+hdt.conllu	hdt-s102648	Warum	14	14,58	14
+hdt.conllu	hdt-s102801	weswegen	17	10	–
+hdt.conllu	hdt-s104542	warum	10	13	–
+hdt.conllu	hdt-s107363	warum	18	26	–
+hdt.conllu	hdt-s108192	warum	14	5	–
+hdt.conllu	hdt-s108231	warum	18	18	18

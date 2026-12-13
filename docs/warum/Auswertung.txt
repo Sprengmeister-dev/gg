@@ -1,0 +1,32 @@
+Alle drei inneren Bäume ergeben nach Versetzen genau eines Labels Gruppe 2.
+Signaturen bei synthetischen verneinten Tests, ohne Vollverb haben:
+GG1311 direkt einfach {'A': 14, '–': 2}
+GG1311 direkt zusammengesetzt {'AI': 14, '–': 2}
+GG1311 eingebettet einfach {'I': 14, '–': 2}
+GG1311 eingebettet zusammengesetzt {'AI': 14, '–': 2}
+GG1314 direkt einfach {'A': 14, '–': 2}
+GG1314 direkt zusammengesetzt {'AI': 14, '–': 2}
+GG1314 eingebettet einfach {'I': 14, '–': 2}
+GG1314 eingebettet zusammengesetzt {'AI': 14, '–': 2}
+F direkt einfach {'A': 14, '–': 2}
+F direkt zusammengesetzt {'AI': 14, '–': 2}
+F eingebettet einfach {'AI': 14, '–': 2}
+F eingebettet zusammengesetzt {'AI': 14, '–': 2}
+E direkt einfach {'A': 14, '–': 2}
+E direkt zusammengesetzt {'I': 14, '–': 2}
+E eingebettet einfach {'I': 14, '–': 2}
+E eingebettet zusammengesetzt {'AI': 14, '–': 2}
+Kontrollen einschließlich Vollverb haben:
+GG1311 Tests / geparst / Bäume / Gruppen 171 146 664 342
+Zielsatz Counter({'I': 3, 'A': 2})
+GG1314 Tests / geparst / Bäume / Gruppen 171 152 558 272
+Zielsatz Counter({'I': 3, 'A': 1})
+F Tests / geparst / Bäume / Gruppen 171 152 767 301
+Zielsatz Counter({'I': 3, 'A': 3})
+E Tests / geparst / Bäume / Gruppen 171 152 507 229
+Zielsatz Counter({'I': 3})
+F Gruppen entfernt / ergänzt 0 29
+E Gruppen entfernt / ergänzt 43 0
+direkt Labelpaare 14 von 14
+eingebettet Labelpaare 14 von 14
+Bei Löschung aller I ohne Alternative: 14 von 56

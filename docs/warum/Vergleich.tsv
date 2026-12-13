@@ -1,0 +1,65 @@
+Set	Form	Tempus	Satz	GG1311	GG1314	F	E	Paar_GG1314
+1	direkt	Präsens	Warum sagst du es mir nicht?	A	A	A	A	0
+1	eingebettet	Präsens	Ich frage mich, warum du es mir nicht sagst.	I	I	AI	I	0
+1	direkt	Präteritum	Warum sagtest du es mir nicht?	A	A	A	A	0
+1	eingebettet	Präteritum	Ich frage mich, warum du es mir nicht sagtest.	I	I	AI	I	0
+1	direkt	Perfekt	Warum hast du es mir nicht gesagt?	AI	AI	AI	I	1
+1	eingebettet	Perfekt	Ich frage mich, warum du es mir nicht gesagt hast.	AI	AI	AI	AI	1
+1	direkt	Plusquamperfekt	Warum hattest du es mir nicht gesagt?	AI	AI	AI	I	1
+1	eingebettet	Plusquamperfekt	Ich frage mich, warum du es mir nicht gesagt hattest.	AI	AI	AI	AI	1
+2	direkt	Präsens	Warum sagst du das nicht?	A	A	A	A	0
+2	eingebettet	Präsens	Ich frage mich, warum du das nicht sagst.	I	I	AI	I	0
+2	direkt	Präteritum	Warum sagtest du das nicht?	A	A	A	A	0
+2	eingebettet	Präteritum	Ich frage mich, warum du das nicht sagtest.	I	I	AI	I	0
+2	direkt	Perfekt	Warum hast du das nicht gesagt?	AI	AI	AI	I	1
+2	eingebettet	Perfekt	Ich frage mich, warum du das nicht gesagt hast.	AI	AI	AI	AI	1
+2	direkt	Plusquamperfekt	Warum hattest du das nicht gesagt?	AI	AI	AI	I	1
+2	eingebettet	Plusquamperfekt	Ich frage mich, warum du das nicht gesagt hattest.	AI	AI	AI	AI	1
+3	direkt	Präsens	Warum siehst du ihn nicht?	A	A	A	A	0
+3	eingebettet	Präsens	Ich frage mich, warum du ihn nicht siehst.	I	I	AI	I	0
+3	direkt	Präteritum	Warum sahst du ihn nicht?	A	A	A	A	0
+3	eingebettet	Präteritum	Ich frage mich, warum du ihn nicht sahst.	I	I	AI	I	0
+3	direkt	Perfekt	Warum hast du ihn nicht gesehen?	AI	AI	AI	I	1
+3	eingebettet	Perfekt	Ich frage mich, warum du ihn nicht gesehen hast.	AI	AI	AI	AI	1
+3	direkt	Plusquamperfekt	Warum hattest du ihn nicht gesehen?	AI	AI	AI	I	1
+3	eingebettet	Plusquamperfekt	Ich frage mich, warum du ihn nicht gesehen hattest.	AI	AI	AI	AI	1
+4	direkt	Präsens	Warum liest du das Buch nicht?	A	A	A	A	0
+4	eingebettet	Präsens	Ich frage mich, warum du das Buch nicht liest.	I	I	AI	I	0
+4	direkt	Präteritum	Warum lasest du das Buch nicht?	A	A	A	A	0
+4	eingebettet	Präteritum	Ich frage mich, warum du das Buch nicht lasest.	I	I	AI	I	0
+4	direkt	Perfekt	Warum hast du das Buch nicht gelesen?	AI	AI	AI	I	1
+4	eingebettet	Perfekt	Ich frage mich, warum du das Buch nicht gelesen hast.	AI	AI	AI	AI	1
+4	direkt	Plusquamperfekt	Warum hattest du das Buch nicht gelesen?	AI	AI	AI	I	1
+4	eingebettet	Plusquamperfekt	Ich frage mich, warum du das Buch nicht gelesen hattest.	AI	AI	AI	AI	1
+5	direkt	Präsens	Warum schläft er nicht?	A	A	A	A	0
+5	eingebettet	Präsens	Ich frage mich, warum er nicht schläft.	I	I	AI	I	0
+5	direkt	Präteritum	Warum schlief er nicht?	A	A	A	A	0
+5	eingebettet	Präteritum	Ich frage mich, warum er nicht schlief.	I	I	AI	I	0
+5	direkt	Perfekt	Warum hat er nicht geschlafen?	AI	AI	AI	I	1
+5	eingebettet	Perfekt	Ich frage mich, warum er nicht geschlafen hat.	AI	AI	AI	AI	1
+5	direkt	Plusquamperfekt	Warum hatte er nicht geschlafen?	AI	AI	AI	I	1
+5	eingebettet	Plusquamperfekt	Ich frage mich, warum er nicht geschlafen hatte.	AI	AI	AI	AI	1
+6	direkt	Präsens	Warum kommt er nicht?	A	A	A	A	0
+6	eingebettet	Präsens	Ich frage mich, warum er nicht kommt.	I	I	AI	I	0
+6	direkt	Präteritum	Warum kam er nicht?	A	A	A	A	0
+6	eingebettet	Präteritum	Ich frage mich, warum er nicht kam.	I	I	AI	I	0
+6	direkt	Perfekt	Warum ist er nicht gekommen?	AI	AI	AI	I	1
+6	eingebettet	Perfekt	Ich frage mich, warum er nicht gekommen ist.	AI	AI	AI	AI	1
+6	direkt	Plusquamperfekt	Warum war er nicht gekommen?	AI	AI	AI	I	1
+6	eingebettet	Plusquamperfekt	Ich frage mich, warum er nicht gekommen war.	AI	AI	AI	AI	1
+7	direkt	Präsens	Warum hilft er ihr nicht?	A	A	A	A	0
+7	eingebettet	Präsens	Ich frage mich, warum er ihr nicht hilft.	I	I	AI	I	0
+7	direkt	Präteritum	Warum half er ihr nicht?	A	A	A	A	0
+7	eingebettet	Präteritum	Ich frage mich, warum er ihr nicht half.	I	I	AI	I	0
+7	direkt	Perfekt	Warum hat er ihr nicht geholfen?	AI	AI	AI	I	1
+7	eingebettet	Perfekt	Ich frage mich, warum er ihr nicht geholfen hat.	AI	AI	AI	AI	1
+7	direkt	Plusquamperfekt	Warum hatte er ihr nicht geholfen?	AI	AI	AI	I	1
+7	eingebettet	Plusquamperfekt	Ich frage mich, warum er ihr nicht geholfen hatte.	AI	AI	AI	AI	1
+8	direkt	Präsens	Warum fragt sie ihn nicht?	–	–	–	–	0
+8	eingebettet	Präsens	Ich frage mich, warum sie ihn nicht fragt.	–	–	–	–	0
+8	direkt	Präteritum	Warum fragte sie ihn nicht?	–	–	–	–	0
+8	eingebettet	Präteritum	Ich frage mich, warum sie ihn nicht fragte.	–	–	–	–	0
+8	direkt	Perfekt	Warum hat sie ihn nicht gefragt?	–	–	–	–	0
+8	eingebettet	Perfekt	Ich frage mich, warum sie ihn nicht gefragt hat.	–	–	–	–	0
+8	direkt	Plusquamperfekt	Warum hatte sie ihn nicht gefragt?	–	–	–	–	0
+8	eingebettet	Plusquamperfekt	Ich frage mich, warum sie ihn nicht gefragt hatte.	–	–	–	–	0

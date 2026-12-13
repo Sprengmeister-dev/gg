@@ -1,0 +1,172 @@
+Set	Verb	Form	Tempus	nicht	Satz	Bäume	Gruppen	A	I	P	K	X
+1	sagen	direkt	Präsens	1	Warum sagst du es mir nicht?	1	1	1	0	0	0	0
+1	sagen	direkt	Präsens	0	Warum sagst du es mir?	1	1	0	0	1	0	0
+1	sagen	eingebettet	Präsens	1	Ich frage mich, warum du es mir nicht sagst.	2	1	0	1	0	0	0
+1	sagen	eingebettet	Präsens	0	Ich frage mich, warum du es mir sagst.	2	1	0	0	1	0	0
+1	sagen	direkt	Präteritum	1	Warum sagtest du es mir nicht?	1	1	1	0	0	0	0
+1	sagen	direkt	Präteritum	0	Warum sagtest du es mir?	1	1	0	0	1	0	0
+1	sagen	eingebettet	Präteritum	1	Ich frage mich, warum du es mir nicht sagtest.	2	1	0	1	0	0	0
+1	sagen	eingebettet	Präteritum	0	Ich frage mich, warum du es mir sagtest.	2	1	0	0	1	0	0
+1	sagen	direkt	Perfekt	1	Warum hast du es mir nicht gesagt?	4	2	1	1	0	0	0
+1	sagen	direkt	Perfekt	0	Warum hast du es mir gesagt?	2	1	0	0	1	0	0
+1	sagen	eingebettet	Perfekt	1	Ich frage mich, warum du es mir nicht gesagt hast.	8	2	1	1	0	0	0
+1	sagen	eingebettet	Perfekt	0	Ich frage mich, warum du es mir gesagt hast.	4	1	0	0	1	0	0
+1	sagen	direkt	Plusquamperfekt	1	Warum hattest du es mir nicht gesagt?	4	2	1	1	0	0	0
+1	sagen	direkt	Plusquamperfekt	0	Warum hattest du es mir gesagt?	2	1	0	0	1	0	0
+1	sagen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum du es mir nicht gesagt hattest.	8	2	1	1	0	0	0
+1	sagen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum du es mir gesagt hattest.	4	1	0	0	1	0	0
+2	sagen	direkt	Präsens	1	Warum sagst du das nicht?	1	1	1	0	0	0	0
+2	sagen	direkt	Präsens	0	Warum sagst du das?	1	1	0	0	1	0	0
+2	sagen	eingebettet	Präsens	1	Ich frage mich, warum du das nicht sagst.	2	1	0	1	0	0	0
+2	sagen	eingebettet	Präsens	0	Ich frage mich, warum du das sagst.	2	1	0	0	1	0	0
+2	sagen	direkt	Präteritum	1	Warum sagtest du das nicht?	1	1	1	0	0	0	0
+2	sagen	direkt	Präteritum	0	Warum sagtest du das?	1	1	0	0	1	0	0
+2	sagen	eingebettet	Präteritum	1	Ich frage mich, warum du das nicht sagtest.	2	1	0	1	0	0	0
+2	sagen	eingebettet	Präteritum	0	Ich frage mich, warum du das sagtest.	2	1	0	0	1	0	0
+2	sagen	direkt	Perfekt	1	Warum hast du das nicht gesagt?	4	2	1	1	0	0	0
+2	sagen	direkt	Perfekt	0	Warum hast du das gesagt?	2	1	0	0	1	0	0
+2	sagen	eingebettet	Perfekt	1	Ich frage mich, warum du das nicht gesagt hast.	8	2	1	1	0	0	0
+2	sagen	eingebettet	Perfekt	0	Ich frage mich, warum du das gesagt hast.	4	1	0	0	1	0	0
+2	sagen	direkt	Plusquamperfekt	1	Warum hattest du das nicht gesagt?	4	2	1	1	0	0	0
+2	sagen	direkt	Plusquamperfekt	0	Warum hattest du das gesagt?	2	1	0	0	1	0	0
+2	sagen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum du das nicht gesagt hattest.	8	2	1	1	0	0	0
+2	sagen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum du das gesagt hattest.	4	1	0	0	1	0	0
+3	sehen	direkt	Präsens	1	Warum siehst du ihn nicht?	1	1	1	0	0	0	0
+3	sehen	direkt	Präsens	0	Warum siehst du ihn?	1	1	0	0	1	0	0
+3	sehen	eingebettet	Präsens	1	Ich frage mich, warum du ihn nicht siehst.	2	1	0	1	0	0	0
+3	sehen	eingebettet	Präsens	0	Ich frage mich, warum du ihn siehst.	2	1	0	0	1	0	0
+3	sehen	direkt	Präteritum	1	Warum sahst du ihn nicht?	1	1	1	0	0	0	0
+3	sehen	direkt	Präteritum	0	Warum sahst du ihn?	1	1	0	0	1	0	0
+3	sehen	eingebettet	Präteritum	1	Ich frage mich, warum du ihn nicht sahst.	2	1	0	1	0	0	0
+3	sehen	eingebettet	Präteritum	0	Ich frage mich, warum du ihn sahst.	2	1	0	0	1	0	0
+3	sehen	direkt	Perfekt	1	Warum hast du ihn nicht gesehen?	4	2	1	1	0	0	0
+3	sehen	direkt	Perfekt	0	Warum hast du ihn gesehen?	2	1	0	0	1	0	0
+3	sehen	eingebettet	Perfekt	1	Ich frage mich, warum du ihn nicht gesehen hast.	8	2	1	1	0	0	0
+3	sehen	eingebettet	Perfekt	0	Ich frage mich, warum du ihn gesehen hast.	4	1	0	0	1	0	0
+3	sehen	direkt	Plusquamperfekt	1	Warum hattest du ihn nicht gesehen?	4	2	1	1	0	0	0
+3	sehen	direkt	Plusquamperfekt	0	Warum hattest du ihn gesehen?	2	1	0	0	1	0	0
+3	sehen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum du ihn nicht gesehen hattest.	8	2	1	1	0	0	0
+3	sehen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum du ihn gesehen hattest.	4	1	0	0	1	0	0
+4	lesen	direkt	Präsens	1	Warum liest du das Buch nicht?	1	1	1	0	0	0	0
+4	lesen	direkt	Präsens	0	Warum liest du das Buch?	1	1	0	0	1	0	0
+4	lesen	eingebettet	Präsens	1	Ich frage mich, warum du das Buch nicht liest.	2	1	0	1	0	0	0
+4	lesen	eingebettet	Präsens	0	Ich frage mich, warum du das Buch liest.	2	1	0	0	1	0	0
+4	lesen	direkt	Präteritum	1	Warum lasest du das Buch nicht?	1	1	1	0	0	0	0
+4	lesen	direkt	Präteritum	0	Warum lasest du das Buch?	1	1	0	0	1	0	0
+4	lesen	eingebettet	Präteritum	1	Ich frage mich, warum du das Buch nicht lasest.	2	1	0	1	0	0	0
+4	lesen	eingebettet	Präteritum	0	Ich frage mich, warum du das Buch lasest.	2	1	0	0	1	0	0
+4	lesen	direkt	Perfekt	1	Warum hast du das Buch nicht gelesen?	6	4	3	1	0	0	0
+4	lesen	direkt	Perfekt	0	Warum hast du das Buch gelesen?	3	2	0	0	2	0	0
+4	lesen	eingebettet	Perfekt	1	Ich frage mich, warum du das Buch nicht gelesen hast.	12	4	2	2	0	0	0
+4	lesen	eingebettet	Perfekt	0	Ich frage mich, warum du das Buch gelesen hast.	6	2	0	0	2	0	0
+4	lesen	direkt	Plusquamperfekt	1	Warum hattest du das Buch nicht gelesen?	6	4	3	1	0	0	0
+4	lesen	direkt	Plusquamperfekt	0	Warum hattest du das Buch gelesen?	3	2	0	0	2	0	0
+4	lesen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum du das Buch nicht gelesen hattest.	12	4	2	2	0	0	0
+4	lesen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum du das Buch gelesen hattest.	6	2	0	0	2	0	0
+5	schlafen	direkt	Präsens	1	Warum schläft er nicht?	1	1	1	0	0	0	0
+5	schlafen	direkt	Präsens	0	Warum schläft er?	1	1	0	0	1	0	0
+5	schlafen	eingebettet	Präsens	1	Ich frage mich, warum er nicht schläft.	2	1	0	1	0	0	0
+5	schlafen	eingebettet	Präsens	0	Ich frage mich, warum er schläft.	2	1	0	0	1	0	0
+5	schlafen	direkt	Präteritum	1	Warum schlief er nicht?	1	1	1	0	0	0	0
+5	schlafen	direkt	Präteritum	0	Warum schlief er?	1	1	0	0	1	0	0
+5	schlafen	eingebettet	Präteritum	1	Ich frage mich, warum er nicht schlief.	2	1	0	1	0	0	0
+5	schlafen	eingebettet	Präteritum	0	Ich frage mich, warum er schlief.	2	1	0	0	1	0	0
+5	schlafen	direkt	Perfekt	1	Warum hat er nicht geschlafen?	4	2	1	1	0	0	0
+5	schlafen	direkt	Perfekt	0	Warum hat er geschlafen?	2	1	0	0	1	0	0
+5	schlafen	eingebettet	Perfekt	1	Ich frage mich, warum er nicht geschlafen hat.	8	2	1	1	0	0	0
+5	schlafen	eingebettet	Perfekt	0	Ich frage mich, warum er geschlafen hat.	4	1	0	0	1	0	0
+5	schlafen	direkt	Plusquamperfekt	1	Warum hatte er nicht geschlafen?	4	2	1	1	0	0	0
+5	schlafen	direkt	Plusquamperfekt	0	Warum hatte er geschlafen?	2	1	0	0	1	0	0
+5	schlafen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum er nicht geschlafen hatte.	8	2	1	1	0	0	0
+5	schlafen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum er geschlafen hatte.	4	1	0	0	1	0	0
+6	kommen	direkt	Präsens	1	Warum kommt er nicht?	1	1	1	0	0	0	0
+6	kommen	direkt	Präsens	0	Warum kommt er?	1	1	0	0	1	0	0
+6	kommen	eingebettet	Präsens	1	Ich frage mich, warum er nicht kommt.	2	1	0	1	0	0	0
+6	kommen	eingebettet	Präsens	0	Ich frage mich, warum er kommt.	2	1	0	0	1	0	0
+6	kommen	direkt	Präteritum	1	Warum kam er nicht?	1	1	1	0	0	0	0
+6	kommen	direkt	Präteritum	0	Warum kam er?	1	1	0	0	1	0	0
+6	kommen	eingebettet	Präteritum	1	Ich frage mich, warum er nicht kam.	2	1	0	1	0	0	0
+6	kommen	eingebettet	Präteritum	0	Ich frage mich, warum er kam.	2	1	0	0	1	0	0
+6	kommen	direkt	Perfekt	1	Warum ist er nicht gekommen?	4	2	1	1	0	0	0
+6	kommen	direkt	Perfekt	0	Warum ist er gekommen?	2	1	0	0	1	0	0
+6	kommen	eingebettet	Perfekt	1	Ich frage mich, warum er nicht gekommen ist.	8	2	1	1	0	0	0
+6	kommen	eingebettet	Perfekt	0	Ich frage mich, warum er gekommen ist.	4	1	0	0	1	0	0
+6	kommen	direkt	Plusquamperfekt	1	Warum war er nicht gekommen?	4	2	1	1	0	0	0
+6	kommen	direkt	Plusquamperfekt	0	Warum war er gekommen?	2	1	0	0	1	0	0
+6	kommen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum er nicht gekommen war.	8	2	1	1	0	0	0
+6	kommen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum er gekommen war.	4	1	0	0	1	0	0
+7	helfen	direkt	Präsens	1	Warum hilft er ihr nicht?	1	1	1	0	0	0	0
+7	helfen	direkt	Präsens	0	Warum hilft er ihr?	1	1	0	0	1	0	0
+7	helfen	eingebettet	Präsens	1	Ich frage mich, warum er ihr nicht hilft.	2	1	0	1	0	0	0
+7	helfen	eingebettet	Präsens	0	Ich frage mich, warum er ihr hilft.	2	1	0	0	1	0	0
+7	helfen	direkt	Präteritum	1	Warum half er ihr nicht?	1	1	1	0	0	0	0
+7	helfen	direkt	Präteritum	0	Warum half er ihr?	1	1	0	0	1	0	0
+7	helfen	eingebettet	Präteritum	1	Ich frage mich, warum er ihr nicht half.	2	1	0	1	0	0	0
+7	helfen	eingebettet	Präteritum	0	Ich frage mich, warum er ihr half.	2	1	0	0	1	0	0
+7	helfen	direkt	Perfekt	1	Warum hat er ihr nicht geholfen?	4	2	1	1	0	0	0
+7	helfen	direkt	Perfekt	0	Warum hat er ihr geholfen?	2	1	0	0	1	0	0
+7	helfen	eingebettet	Perfekt	1	Ich frage mich, warum er ihr nicht geholfen hat.	8	2	1	1	0	0	0
+7	helfen	eingebettet	Perfekt	0	Ich frage mich, warum er ihr geholfen hat.	4	1	0	0	1	0	0
+7	helfen	direkt	Plusquamperfekt	1	Warum hatte er ihr nicht geholfen?	4	2	1	1	0	0	0
+7	helfen	direkt	Plusquamperfekt	0	Warum hatte er ihr geholfen?	2	1	0	0	1	0	0
+7	helfen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum er ihr nicht geholfen hatte.	8	2	1	1	0	0	0
+7	helfen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum er ihr geholfen hatte.	4	1	0	0	1	0	0
+8	fragen	direkt	Präsens	1	Warum fragt sie ihn nicht?	0	0	0	0	0	0	0
+8	fragen	direkt	Präsens	0	Warum fragt sie ihn?	0	0	0	0	0	0	0
+8	fragen	eingebettet	Präsens	1	Ich frage mich, warum sie ihn nicht fragt.	0	0	0	0	0	0	0
+8	fragen	eingebettet	Präsens	0	Ich frage mich, warum sie ihn fragt.	0	0	0	0	0	0	0
+8	fragen	direkt	Präteritum	1	Warum fragte sie ihn nicht?	0	0	0	0	0	0	0
+8	fragen	direkt	Präteritum	0	Warum fragte sie ihn?	0	0	0	0	0	0	0
+8	fragen	eingebettet	Präteritum	1	Ich frage mich, warum sie ihn nicht fragte.	0	0	0	0	0	0	0
+8	fragen	eingebettet	Präteritum	0	Ich frage mich, warum sie ihn fragte.	0	0	0	0	0	0	0
+8	fragen	direkt	Perfekt	1	Warum hat sie ihn nicht gefragt?	0	0	0	0	0	0	0
+8	fragen	direkt	Perfekt	0	Warum hat sie ihn gefragt?	0	0	0	0	0	0	0
+8	fragen	eingebettet	Perfekt	1	Ich frage mich, warum sie ihn nicht gefragt hat.	0	0	0	0	0	0	0
+8	fragen	eingebettet	Perfekt	0	Ich frage mich, warum sie ihn gefragt hat.	0	0	0	0	0	0	0
+8	fragen	direkt	Plusquamperfekt	1	Warum hatte sie ihn nicht gefragt?	0	0	0	0	0	0	0
+8	fragen	direkt	Plusquamperfekt	0	Warum hatte sie ihn gefragt?	0	0	0	0	0	0	0
+8	fragen	eingebettet	Plusquamperfekt	1	Ich frage mich, warum sie ihn nicht gefragt hatte.	0	0	0	0	0	0	0
+8	fragen	eingebettet	Plusquamperfekt	0	Ich frage mich, warum sie ihn gefragt hatte.	0	0	0	0	0	0	0
+K	Lexem	-	-	1	Wieso hast du es mir nicht gesagt?	4	2	1	1	0	0	0
+K	Lexem	-	-	1	Weshalb hast du es mir nicht gesagt?	4	2	1	1	0	0	0
+K	Lexem	-	-	1	Weswegen hast du es mir nicht gesagt?	4	2	1	1	0	0	0
+K	Lexem	-	-	1	Wieso sagst du es mir nicht?	1	1	1	0	0	0	0
+K	Lexem	-	-	1	Weshalb sagst du es mir nicht?	1	1	1	0	0	0	0
+K	Lexem	-	-	1	Weswegen sagst du es mir nicht?	1	1	1	0	0	0	0
+K	Position	-	-	1	Warum hast du es nicht mir gesagt?	4	2	0	1	0	1	0
+K	Position	-	-	1	Warum hast du mir das nicht gesagt?	4	2	1	1	0	0	0
+K	Position	-	-	1	Warum hast du mir nicht das gesagt?	4	2	0	1	0	1	0
+K	Position	-	-	1	Warum hast du nicht mich gefragt?	0	0	0	0	0	0	0
+K	Position	-	-	1	Warum hast du mich nicht gefragt?	0	0	0	0	0	0	0
+K	Position	-	-	1	Warum hast du es mir gestern nicht gesagt?	4	4	2	2	0	0	0
+K	Position	-	-	1	Warum hast du es mir nicht gestern gesagt?	12	6	4	2	0	0	0
+K	Position	-	-	1	Warum sagst du es mir heute nicht?	2	2	2	0	0	0	0
+K	Position	-	-	1	Warum sagst du es mir nicht heute?	4	4	4	0	0	0	0
+K	Modal	-	-	1	Warum kannst du es mir nicht sagen?	4	4	0	2	0	0	2
+K	Modal	-	-	1	Warum willst du es mir nicht sagen?	4	4	0	2	0	0	2
+K	Modal	-	-	1	Warum musst du es mir nicht sagen?	4	4	0	2	0	0	2
+K	Modal	-	-	1	Warum wirst du es mir nicht sagen?	4	2	1	1	0	0	0
+K	Modal	-	-	1	Warum hast du es mir nicht sagen können?	9	5	1	2	0	0	2
+K	Modal	-	-	1	Warum hat er nicht kommen können?	9	5	1	2	0	0	2
+K	Passiv	-	-	1	Warum wurde es mir nicht gesagt?	4	2	1	1	0	0	0
+K	Passiv	-	-	1	Warum ist es mir nicht gesagt worden?	9	2	1	1	0	0	0
+K	Passiv	-	-	1	Warum wurde er nicht gesehen?	4	2	1	1	0	0	0
+K	Passiv	-	-	1	Warum ist er nicht gesehen worden?	9	2	1	1	0	0	0
+K	Prädikat	-	-	1	Warum ist er nicht müde?	2	2	0	1	0	0	1
+K	Prädikat	-	-	1	Warum war er nicht müde?	2	2	0	1	0	0	1
+K	Prädikat	-	-	1	Warum ist er nicht müde gewesen?	6	3	1	1	0	0	1
+K	Partikel	-	-	1	Warum rufst du mich nicht an?	1	1	0	1	0	0	0
+K	Partikel	-	-	1	Warum hast du mich nicht angerufen?	6	4	3	1	0	0	0
+K	Einbettung	-	-	1	Ich weiss nicht, warum du es mir gesagt hast.	2	1	0	0	0	0	1
+K	Einbettung	-	-	1	Ich weiss, warum du es mir nicht gesagt hast.	8	2	1	1	0	0	0
+K	Einbettung	-	-	1	Ich weiss, warum du es mir nicht sagst.	2	1	0	1	0	0	0
+K	Einbettung	-	-	1	Ich weiss nicht, warum du es mir nicht gesagt hast.	4	2	0	0	0	0	2
+K	Einbettung	-	-	1	Warum glaubst du, dass er nicht kommt?	4	2	0	1	0	0	1
+K	Andere	-	-	1	Wann hast du es mir nicht gesagt?	4	2	0	0	0	0	2
+K	Andere	-	-	1	Wo hast du es mir nicht gesagt?	4	2	0	0	0	0	2
+K	Andere	-	-	1	Wie hast du es mir nicht gesagt?	6	3	0	0	0	0	3
+K	Andere	-	-	1	Was hast du mir nicht gesagt?	2	1	0	0	0	0	1
+K	Andere	-	-	1	Wem hast du es nicht gesagt?	2	1	0	0	0	0	1
+K	Andere	-	-	1	Warum nicht?	0	0	0	0	0	0	0
+K	Literatur	-	-	1	Warum hat Geraldine ihr Fahrrad nicht repariert?	24	16	12	4	0	0	0
+K	Literatur	-	-	1	Warum hast du die Reifen nicht gewechselt?	16	12	10	2	0	0	0

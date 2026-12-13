@@ -1,0 +1,43 @@
+Warum hast du es mir nicht gesagt?
+GG 1314   ACE 0.9.34
+W = isect-slash-intro-vfin, N = scop-h, E = eps-vcomp-0 (von unten nach oben)
+Baum 1    Gruppe 1 I    EWN     LBL(Grund) h8     LBL(nicht) h1     h26 qeq h8
+Baum 2    Gruppe 1 I    WEN     LBL(Grund) h8     LBL(nicht) h1     h26 qeq h8
+Baum 3    Gruppe 1 I    WNE     LBL(Grund) h8     LBL(nicht) h1     h26 qeq h8
+Baum 4    Gruppe 2 A    NEW     LBL(Grund) h1     LBL(nicht) h1     h25 qeq h27
+
+Gruppe 1    Baum 1
+
+[ LTOP: h0 INDEX: e2 [ e TENSE: pres MOOD: indicative PERF: + --PSV: non-apsv SF: ques ]
+RELS: <
+  [ "wh_q_rel"<-1:-1> LBL: h4 ARG0: x5 RSTR: h6 body: h7 ]
+  [ "_cause_a_rel"<0:5> LBL: h8 ARG1: e2 ARG0: e9 [ e TENSE: none --PSV: non-apsv SF: ques ] ARG2: x5 ]
+  [ "reason"<-1:-1> LBL: h10 ARG0: x5 ]
+  [ "_pron_n_ppro_rel"<11:13> LBL: h11 ARG0: x12 [ x PERS: 2 NUM: sg ] ]
+  [ "pronoun_q_rel"<-1:-1> LBL: h13 ARG0: x12 RSTR: h14 body: h15 ]
+  [ "_pron_n_ppro_rel"<14:16> LBL: h16 ARG0: x17 [ x PERS: 3 NUM: sg GEND: n ] ]
+  [ "pronoun_q_rel"<-1:-1> LBL: h18 ARG0: x17 RSTR: h19 body: h20 ]
+  [ "_pron_n_rel"<17:20> LBL: h21 ARG0: x22 [ x PERS: 1 NUM: sg ] ]
+  [ "pronoun_q_rel"<-1:-1> LBL: h23 ARG0: x22 RSTR: h24 body: h25 ]
+  [ "_neg_a_rel"<21:26> LBL: h1 ARG1: h26 ARG0: e27 [ e TENSE: none STAT: - SF: prop ] ]
+  [ "_sagen_v_n-a-d-haben_rel"<27:34> LBL: h8 ARG1: x12 ARG0: e2 ARG2: x17 ARG3: x22 ]
+  [ focus_d_rel<-1:-1> LBL: h1 ARG1: e2 ARG0: e28 [ e SF: prop ] ARG2: e9 ] >
+HCONS: < h0 qeq h1 h6 qeq h10 h14 qeq h11 h19 qeq h16 h24 qeq h21 h26 qeq h8 > ]
+
+Gruppe 2    Baum 4
+
+[ LTOP: h0 INDEX: e2 [ e TENSE: pres MOOD: indicative PERF: + --PSV: non-apsv SF: ques ]
+RELS: <
+  [ "wh_q_rel"<-1:-1> LBL: h4 ARG0: x5 RSTR: h6 body: h7 ]
+  [ "_cause_a_rel"<0:5> LBL: h1 ARG1: e2 ARG0: e8 [ e TENSE: none --PSV: non-apsv SF: ques ] ARG2: x5 ]
+  [ "reason"<-1:-1> LBL: h9 ARG0: x5 ]
+  [ "_pron_n_ppro_rel"<11:13> LBL: h10 ARG0: x11 [ x PERS: 2 NUM: sg ] ]
+  [ "pronoun_q_rel"<-1:-1> LBL: h12 ARG0: x11 RSTR: h13 body: h14 ]
+  [ "_pron_n_ppro_rel"<14:16> LBL: h15 ARG0: x16 [ x PERS: 3 NUM: sg GEND: n ] ]
+  [ "pronoun_q_rel"<-1:-1> LBL: h17 ARG0: x16 RSTR: h18 body: h19 ]
+  [ "_pron_n_rel"<17:20> LBL: h20 ARG0: x21 [ x PERS: 1 NUM: sg ] ]
+  [ "pronoun_q_rel"<-1:-1> LBL: h22 ARG0: x21 RSTR: h23 body: h24 ]
+  [ "_neg_a_rel"<21:26> LBL: h1 ARG1: h25 ARG0: e26 [ e TENSE: none STAT: - SF: prop ] ]
+  [ "_sagen_v_n-a-d-haben_rel"<27:34> LBL: h27 ARG1: x11 ARG0: e2 ARG2: x16 ARG3: x21 ]
+  [ focus_d_rel<-1:-1> LBL: h1 ARG1: e2 ARG0: e28 [ e SF: prop ] ARG2: e8 ] >
+HCONS: < h0 qeq h1 h6 qeq h9 h13 qeq h10 h18 qeq h15 h23 qeq h20 h25 qeq h27 > ]
