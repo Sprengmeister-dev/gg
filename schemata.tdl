@@ -192,6 +192,8 @@ imp-subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
 h-ucomp := h-uc-rule-type & [head-dtr.synsem.loc.coord bool,
 			     non-head-dtr.synsem.loc.sgf sgf-lee- ].
 
+comparative-standard := comparative-standard-rule-type.
+
 h-comp := h-comp-rule-type.
 
 #|

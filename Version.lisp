@@ -3,4 +3,4 @@
 ;;; SPDX-License-Identifier: LGPLLR
 (in-package :common-lisp-user)
 
-(defparameter *grammar-version* "GG (1314)")
+(defparameter *grammar-version* "GG (1315)")

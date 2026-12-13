@@ -74,6 +74,8 @@ local-type := *avm*.
 local_min := 
 	     local-type & 
 	     [--LOCAL-HOST *top*,
+	      --COMPARISON *top*,
+	      --SUBJECT-ONLY bool,
 	      --LOW-ADJ *top*,
 	      ADJ-ORTH token_case,
 	      cat cat_min,

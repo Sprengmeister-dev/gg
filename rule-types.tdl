@@ -1373,6 +1373,36 @@ head-non-cluster-rule-type :=
               ]
   ].
 
+;;; A local subject-oriented standard for an uninflected comparative.
+;;; The degree EP introduced by adj-comp-lrule must actually be on
+;;; RELS. A type-compatible open value on a participle is insufficient.
+;;; Like degree modification, preserve PHRASE for predicative VCOMP.
+;;; LEX + on the head and LEX - on the mother allow just one standard.
+comparative-standard-rule-type :=
+  bin-headed-inher-rule-type &
+  inher-ltops & inher-anc-binary & self-less-rule-type &
+  head-first-rule &
+  no-commapair-binary-rule-type &
+  got-no-rpunct-msgpred-rule-type &
+  [ SYNSEM [ LEX -, PHRASE #phrase, V2 #v2,
+             LOC [ CAT #cat, --COMPARISON #comp, ADJ-ORTH #orth, ADJUNCTION #adj,
+                   _THIRD -, SGF #sgf, CONT.MODCONT #mod ] ],
+    HEAD-DTR [ KEY-ARG +, VF -, LR.BASIC na_or_-,
+               MORPH.LIST.FIRST.HEAD amorph-head & [ CPR comp-uninfl ],
+               SYNSEM [ LEX +, PHRASE #phrase, V2 #v2,
+                        LOC [ --COMPARISON #comp & mod-relation &
+                                [ PRED "comp_rel", LBL #l, ARG0 #degree, ARG2 #standard ],
+                              CAT #cat & [ HEAD prd-adj-or-non-prd-adv-head,
+                                           VCOMP <>, SUBCAT.LIST <> ],
+                              ADJ-ORTH #orth, ADJUNCTION #adj,
+                              _THIRD -, SGF #sgf,
+                              CONT [ MODCONT #mod, RELS.LIST.FIRST #comp ] ] ] ],
+    NON-HEAD-DTR [ VF -,
+                   SYNSEM comp-pp-synsem &
+                     [ LOC [ CAT.HEAD.PFORM als_sprep-pform,
+                             UNIAGR n-n-g,
+                             CONT.HOOK [ INDEX #standard, LTOP #l, XARG #degree ] ] ] ] ].
+
 head-non-c-non-spr-rule-type :=
   head-non-spr-rule-type &
   head-non-c-rule-type.

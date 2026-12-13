@@ -13316,6 +13316,7 @@ als-wenn := mod-and-vlast-clause-le &
    TOKENS.+LIST *native-trait-list* ].
 
 als_sprep-kokom := comp-prep-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--SUBJECT-ONLY - ] &
  [ MORPH.LIST.FIRST.STEM < "als" >,
    SYNSEM.LKEYS [ KEYAGR *top*,
                     KEYFORM als_sprep-pform,
@@ -267098,7 +267099,10 @@ mammutturnieren-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
+;; Generalising man is restricted to subject position. A bare
+;; standard of comparison is not the subject of a finite clause.
 man-pis := pers-pron-le &
+ [ SYNSEM.LOC.--SUBJECT-ONLY + ] &
  [ MORPH.LIST.FIRST.STEM < "man" >,
    SYNSEM.LKEYS [ KEYAGR n-s-g,
                     KEYAGR2 3-n-g,
@@ -372256,6 +372260,7 @@ sehr-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sehr_sadx-adv := intersect-a-adv-v-grad-part-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.--COMPARISON *undef* ] &
  [ MORPH.LIST.FIRST.STEM < "sehr" >,
    SYNSEM.LKEYS [ KEYREL "_sehr_a_rel",
                     MCLASS pclass ],

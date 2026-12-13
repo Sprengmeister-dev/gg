@@ -5718,7 +5718,10 @@ reg-keyform-lex := reg-morph-le &
 
 
 
+;; A simple stem supplies no degree relation. Comparative morphology
+;; introduces one on its output, leaving the input stem unchanged.
 reg-morph-le := stem-or-lex-sign &
+                [ SYNSEM.LOC.--COMPARISON *undef* ] &
 		[synsem [loc.anc [self <! !>,
 				  active <! !>,
 				  inert <! !>],

@@ -1,5 +1,11 @@
 # Changelog
 
+## GG 1315 · 2026-12-13
+
+Independent changes by Nicolai Kilian.
+
+- Support [local nominal comparisons](docs/comparatives.md) with *als* in adverbial and predicative uses. Add 400 regression inputs.
+
 ## GG 1314 · 2026-12-13 · development
 
 Independent changes by Nicolai Kilian. See the [research note](docs/imperatives.md) for evidence and limits.
