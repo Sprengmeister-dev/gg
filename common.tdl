@@ -39,6 +39,7 @@
 :include "pn.tdl".
 :include "punctswitch.tdl".
 :include "quoted-types.tdl".
+:include "compound-types.tdl".
 :end :type.
 
 
@@ -79,6 +80,8 @@
 :include "opt-coh-lex-rules.tdl".
 :include "general-inflr.tdl".
 :include "noun-inflr.tdl".
+:include "compound-inflr.tdl".
+:include "compound-check-inflr.tdl".
 :include "verb-inflr.tdl".
 :include "irr-spelling-verb-inflr.tdl".
 :include "participle-inflr-pet.tdl".

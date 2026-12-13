@@ -6,6 +6,8 @@ Compile the image following the [build instructions](../README.md#parse-a-senten
 python3 tests/regression.py --ace /path/to/ace build/gg.dat
 ```
 
+[Nominal compounds](compounds.py) adds 92 targeted sentences, 271 [linking element probes](compound_joins.py) and a novel combination for every licensed left form. It checks the ACE derivation, linked MRS arguments and quantifier restrictions, inflection, agreement, lexical priority and name contexts. The [research note](../docs/compounds.md) explains the additional corpus measurements.
+
 The runner uses only the Python standard library. It checks 88 attachment examples, 17 controls and 23 semantic checks, including punctuation errors, a river name, tags, clause coordination and selected MRS predicates. The parser runs with the native grammar, without lexical retry or display preferences. A resource limit or an incomplete run fails the test.
 
 The [Swiss spelling and inflection checks](swiss.py) add 61 inputs, including paired MRS comparisons and a derivation check for the reflexive reading of *sich über etwas unterhalten*.

@@ -23517,7 +23517,7 @@ anwendertyp-n := count-noun-le &
 
 anwendung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Anwendung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_anwendung_n_rel",
                     KEYSORT act_thing_poly,
@@ -35453,7 +35453,7 @@ ausfuehrlichkeit-n := count-noun-le &
 
 ausfuehrung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ausführung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_ausführung_n_rel",
                     KEYSORT anything,
@@ -64971,6 +64971,13 @@ bildungsgipfel-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_Bildungsgipfel_n_rel",
                     MCLASS nclass-2 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gutschein-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gutschein" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                  KEYREL "_gutschein_n_rel", KEYSORT thing,
+                  MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
 bildungsgutschein-n := count-noun-le &
@@ -122205,7 +122212,7 @@ erkenntniswert-n := count-noun-le &
 
 erkennung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Erkennung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_erkennung_n_rel",
                     KEYSORT anything,
@@ -125389,7 +125396,7 @@ erstellen-v13 := trans-nerg-str-verb-le &
 
 erstellung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Erstellung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_erstellung_n_rel",
                     KEYSORT action_sit,
@@ -220710,7 +220717,7 @@ kampanien-n := proper-noun-le &
 
 kampf-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kampf" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kampf_n_rel",
                     KEYSORT action_sit,
@@ -322781,7 +322788,7 @@ pornografisch-isect := intersect-adv-le &
 
 pornographie-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Pornographie" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_pornographie_n_rel",
                     KEYSORT abstract,
@@ -368302,7 +368309,7 @@ schuttmasse-n := count-noun-le &
 
 schutz-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schutz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_schutz_n_rel",
                     KEYSORT situation,
@@ -386658,7 +386665,7 @@ speichertechnologie-n := count-noun-le &
 
 speicherung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Speicherung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_speicherung_n_rel",
                     KEYSORT situation,
@@ -425925,7 +425932,7 @@ uebertragen-v-6754 := trans-nerg-str-verb-le &
 
 uebertragung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Übertragung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_Übertragung_n_rel",
                     KEYSORT abstr_sit_poly,
@@ -428819,7 +428826,7 @@ umwandeln_in-i := np-np-acc-pp-particle-verb-le &
 
 umwandlung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Umwandlung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_umwandlung_n_rel",
                     KEYSORT anything,
@@ -445964,7 +445971,7 @@ verarbeiten-var := trans-nerg-str-verb-le &
 
 verarbeitung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verarbeitung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_verarbeitung_n_rel",
                     KEYSORT action_sit,
@@ -452904,7 +452911,7 @@ verlosung-n := count-noun-le &
 
 verlust-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verlust" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_verlust_n_rel",
                     KEYSORT situation,
@@ -472659,7 +472666,7 @@ ward-ne := proper-noun-name-le &
 
 ware-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ware" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_ware_n_rel",
                     KEYSORT object,

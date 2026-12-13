@@ -313,6 +313,7 @@ orth-type := *avm*  &
 	     [ORTH orthog].
 
 stem-or-lex-sign :=
+                   [ --NN-SITE *avm* ] &
 		   stem-or-sign & 
 		   orth-type &
 		   [ORTH #orth,

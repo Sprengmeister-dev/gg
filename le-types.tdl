@@ -5730,6 +5730,7 @@ reg-morph-le := stem-or-lex-sign &
 
 
 reg-noun-morph-le :=
+                    [ --NN-SITE #site, SYNSEM.LOC.CONT.HOOK #site ] &
 		    reg-morph-le &
 		    [synsem.lkeys.mclass nclass & [u #u],
 		     lr [u #u]].

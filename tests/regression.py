@@ -7,6 +7,8 @@ import re
 import subprocess
 
 import capitalization
+import compounds
+import compound_joins
 import imperatives
 import questions
 import swiss
@@ -102,8 +104,12 @@ def main():
             errors.append(f'{sentence}  Check capitalization in {len(readings)} readings.')
     errors.extend(swiss.check(parse(args.ace, args.image, swiss.SENTENCES, trees=True)))
     errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
+    errors.extend(compounds.check(parse(args.ace, args.image, compounds.SENTENCES, trees=True)))
+    errors.extend(compound_joins.check(parse, args.ace, args.image))
+    errors.extend(compounds.productivity(parse, args.ace, args.image))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f'Passed {len(compounds.SENTENCES)} compound cases and the productive stem inventory.')
     print(f'Passed {len(questions.SENTENCES)} PP and question cases.')
     print(f'Passed {len(swiss.SENTENCES)} spelling and inflection cases.')
     print(f'Passed {len(cases)} attachment cases with {len(CONTROLS)} controls, '

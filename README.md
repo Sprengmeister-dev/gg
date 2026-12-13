@@ -6,6 +6,8 @@ GG is a broad-coverage German grammar in the Head-driven Phrase Structure Gramma
 
 **License** · Original GG copyright DFKI GmbH and respective contributors. GG and the changes here are freely licensed under the [Lesser General Public License for Linguistic Resources (LGPLLR)](LICENSE), without warranty. Individual authorship notices are preserved in the source files.
 
+[Kompositamorphologie](docs/compounds.md) · Wortbildung, semantische Struktur und Korpusvergleich für GG 1314.
+
 ## Parse a sentence
 
 With ACE 0.9.34 on your path, run these commands from the repository root. Use a UTF-8 locale. Compiled images depend on the ACE build and architecture.
@@ -17,7 +19,7 @@ echo 'Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?' | ace -g
 python3 tests/regression.py build/gg.dat
 ```
 
-On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The eight patches in the ACE repository are already applied here.
+On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The thirteen patches in the ACE repository are already applied here.
 
 ## What changes in a parse?
 

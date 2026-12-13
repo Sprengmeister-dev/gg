@@ -1,0 +1,55 @@
+;;; Nominal stem compounding. SPDX-License-Identifier: LGPLLR
+;;; Keep ref-comp-noun-synsem as the modification target, but avoid
+;;; common-noun-sem-type's singleton RELS constraint.
+compound-noun-synsem := ref-comp-noun-synsem &
+  [ LOC.CONT nominal-sign-sem-type ].
+
+;;; A unary lexical construction with one listed combining form.
+;;; The right stem supplies CAT, inflection and referential HOOK.
+;;; --NN-SITE starts at that hook and moves left for the next step.
+;;; Matching U against MCLASS.U orders compounding before umlaut.
+compound-stem-lrule := spell-lrule & basic-punct-lrule & constr-type &
+  [ NEEDS-AFFIX +,
+    --NN-SITE hook_min & [ LTOP #left, INDEX #y ],
+    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS alphabetic ] >,
+    LR #lr & [ LR_INFLECTED -, U #umlaut ],
+    MORPH <! [ HEAD #mh, STEM #st, --STEM #st ] !>,
+    SYNSEM compound-noun-synsem &
+      [ LKEYS #keys, LEX #lex, LEX-COMPLETE #complete, NONLOC #nl, QUE #que,
+        LOC [ CAT #cat, UNIAGR #agr, ANC #anc, ADJUNCTION #adj,
+              CONT [ MODCONT #mc, KEY #key, HOOK #hook,
+                     RELS [ LIST #rels, LAST #rend ],
+                     HCONS [ LIST #hcs, LAST #hend ] ] ] ],
+    C-CONT [ RELS [ LIST #in & < [ PRED "compound_rel", LBL #lbl,
+                                    ARG0 event & [ E no_tam ], ARG1 #x, ARG2 #y ],
+                                  reg-nom-rel & [ LBL #left, ARG0 #y ],
+                                  [ PRED "udef_q_rel", ARG0 #y, RSTR #r ] . #rend >,
+                    LAST #rend ],
+             HCONS [ LIST #hin & < qeq & [ HARG #r, LARG #left ] . #hend >,
+                     LAST #hend ] ],
+    ARGS < stem-or-lex-sign &
+      [ --NN-SITE hook_min & [ LTOP #lbl, INDEX #x ],
+        LR #lr, MORPH <! [ HEAD #mh ] !>,
+        SYNSEM noun-synsem &
+         [ LKEYS #keys & [ MCLASS nclass & [ U #umlaut ] ], LEX #lex, LEX-COMPLETE #complete, NONLOC #nl, QUE #que,
+           LOC [ CAT #cat, UNIAGR #agr, ANC #anc, ADJUNCTION #adj,
+                 CONT [ MODCONT #mc, KEY #key & reg-nom-rel,
+                        HOOK #hook,
+                        RELS [ LIST #rels, LAST #in ],
+                        HCONS [ LIST #hcs, LAST #hin ] ] ] ] ] > ].
+
+;;; A non-productive diagnostic. The ordinary nominal inflection rules
+;;; check the right stem. The filter removes this edge before syntax.
+;;; A non-hook site prevents another left form from building on it.
+closed-join-site := *avm*.
+unlicensed-join-synsem := noun-synsem.
+unlicensed-join-lrule := spell-lrule & basic-punct-lrule &
+  [ NEEDS-AFFIX +, --NN-SITE closed-join-site,
+    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS alphabetic ] >,
+    LR #lr & [ LR_INFLECTED -, U #u ],
+    MORPH <! [ HEAD #mh, STEM #st, --STEM #st ] !>,
+    SYNSEM unlicensed-join-synsem & [ LOC #loc, LKEYS #keys ],
+    ARGS < stem-or-lex-sign &
+      [ --NN-SITE hook_min, LR #lr, MORPH <! [ HEAD #mh ] !>,
+        SYNSEM noun-synsem & [ LOC #loc & [ CONT.KEY reg-nom-rel ],
+                              LKEYS #keys & [ MCLASS nclass & [ U #u ] ] ] ] > ].

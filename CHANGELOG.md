@@ -4,6 +4,7 @@
 
 Independent changes by Nicolai Kilian. See the [research note](docs/imperatives.md) for evidence and limits.
 
+- Add [right-headed nominal stem compounding](docs/compounds.md), 455 licensed combining forms, MRS links, lexical and spelling constraints, and regression tests. Increase the ACE freezer limit to 390 MiB.
 - Reuse the existing particle and prefield analyses for imperatives. Specify agreement for overt addressees including *einer*, *jemand* and *alle*.
 - Add conventional surprise senses for *ansehen*, *anschauen* and *angucken*, with a local SF value in the MRS output.
 - Extend short imperative forms and correct valence for *zusehen*, *zuhören* and *aufgeben*.

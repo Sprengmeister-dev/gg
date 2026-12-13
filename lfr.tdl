@@ -51,6 +51,62 @@ native_stag_null+native_stag_cons := lexical_filtering_rule &
 
 
 ;;
+;; A missing or extra s in a high-confidence family is evidence against
+;; a guessed nominal after a determiner. Preserve native entries, genuine
+;; competing segmentations, quotations and appositional name contexts.
+unlikely_join_guess_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ SYNSEM.LOC.CAT.HEAD det-head ],
+             [ LR.LR_INFLECTED +, SYNSEM unlicensed-join-synsem,
+               ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$ ] >,
+  +INPUT < [ SYNSEM.LOC.CAT.HEAD noun-head,
+             TOKENS.+LIST < [ +TRAIT generic_trait, +FORM ^[[:upper:]][[:lower:]]+[[:punct:]]?$ ] > ] >,
+  +OUTPUT < >, +POSITION "C1<I1, C2@I1" ].
+
+discard_join_diagnostic_lfr := lexical_filtering_rule &
+[ +INPUT < [ SYNSEM unlicensed-join-synsem,
+             ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$ ] >,
+  +OUTPUT < > ].
+
+;; Preserve the generic name path for close apposition after a
+;; classifier. Require compatible case and singular number so an
+;; adjacent plural object remains available to the verb.
+compound_appositive_name_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +,
+               SYNSEM count-noun-synsem &
+                 [ LOC.UNIAGR [ PNG 3-s-g, CAS #case ],
+                   LKEYS.KEYREL ^_(firma|unternehmen|gesellschaft|konzern|verlag|hotel|restaurant|laden-n|verein|theater|zeitung|zeitschrift|gaststätte|geschäft|marke|projekt|initiative|organisation)_n_rel$ ] ],
+             [ TOKENS.+LIST < [ +TRAIT generic_trait ] >,
+               SYNSEM.LOC.CONT.KEY.PRED named_rel ] >,
+  +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
+             SYNSEM compound-noun-synsem & [ LOC.UNIAGR [ PNG 3-s-g, CAS #case ] ] ] >,
+  +OUTPUT < >, +POSITION "C1<I1, C2@I1" ].
+
+;; Preserve the mention path for a single word in paired quotes.
+quoted_mention_before_compound_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ TOKENS.+LIST.FIRST.+FORM ^[„“»«＂]$ ],
+             [ TOKENS.+LIST.FIRST.+FORM ^[“”«»＂]$ ] >,
+  +INPUT < [ ORTH [ FIRST ^[[:lower:]]+[[:upper:]].*$,
+                     CLASS.+CASE capitalized+mention ],
+             SYNSEM compound-noun-synsem ] >,
+  +OUTPUT < >, +POSITION "C1<I1<C2" ].
+
+;; Prefer a stored noun or proper name in the same cell.
+stored_noun_before_compound_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +,
+               TOKENS.+LIST < [ +TRAIT native_trait ] >,
+               SYNSEM common-noun-synsem-sem ] >,
+  +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
+             SYNSEM compound-noun-synsem ] >,
+  +OUTPUT < >, +POSITION "I1@C1" ].
+
+stored_name_before_compound_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +,
+               TOKENS.+LIST < [ +TRAIT native_trait ] >,
+               SYNSEM.LOC.CONT.KEY.PRED named_rel ] >,
+  +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
+             SYNSEM compound-noun-synsem ] >,
+  +OUTPUT < >, +POSITION "I1@C1" ].
+
 noun_generic_non_ne+native_lfr := lexical_filtering_rule &
 [ +CONTEXT < [LR.LR_INFLECTED +,
               SYNSEM.LOC.CAT.HEAD noun-head, 
@@ -404,9 +460,29 @@ strict_case_second_lower_lfr := lexical_filtering_rule &
 strict_case_acronym_lfr := case_filter &
 [ +INPUT < [ ORTH [ CLASS.+CASE capitalized+lower, FIRST ^[[:upper:]]{2,3}[[:punct:]]*$ ] ] > ].
 
+;; ACE reconstructs a prefixed stem as e.g. sprachErkennung. Internal
+;; capitals are spelling evidence on simple lexemes, not on that trace.
 strict_case_internal_cap_lfr := case_filter &
-[ +INPUT < [ ORTH [ CLASS.+CASE non_mixed,
+[ +INPUT < [ SYNSEM.LOC.CONT.KEY.PRED named_rel,
+             ORTH [ CLASS.+CASE non_mixed,
                     FIRST ^[[:lower:]]+[[:upper:]][[:alpha:]]*[[:punct:]]*$ ] ] > ].
+
+strict_case_internal_cap_noun_lfr := case_filter &
+[ +INPUT < [ SYNSEM common-noun-synsem-sem,
+             ORTH [ CLASS.+CASE non_mixed,
+                    FIRST ^[[:lower:]]+[[:upper:]][[:alpha:]]*[[:punct:]]*$ ] ] > ].
+
+strict_case_compound_lower_lfr := lower_case_filter &
+[ +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
+             SYNSEM compound-noun-synsem ] > ].
+
+strict_case_compound_mixed_lfr := case_filter &
+[ +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
+             SYNSEM compound-noun-synsem, ORTH.CLASS.+CASE mixed ] > ].
+
+strict_case_compound_upper_lfr := case_filter &
+[ +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
+             SYNSEM compound-noun-synsem, ORTH.CLASS.+CASE capitalized+upper ] > ].
 
 strict_case_mixed_lfr := case_filter &
 [ +INPUT < [ ORTH [ CLASS.+CASE mixed, FIRST ^[[:alpha:]][[:lower:]]+[[:punct:]]*$ ] ] > ].
