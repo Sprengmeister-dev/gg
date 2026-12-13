@@ -1,9 +1,15 @@
 ;;; -*- Coding: utf-8 -*-
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors:
 ;;; 2007 Nicolai Kilian
 
 ;;; Copyright: DFKI GmbH
+
+punct_ellipsis_orule :=
+%suffix (!. !.…)
+punctuation_period_rule.
 
 punct_period_orule :=
 %suffix (!. !..) 
@@ -55,7 +61,15 @@ punctuation_lparen_rule.
 
 punct_rparen_orule :=
 %suffix (!b !b\))
-punctuation_rparen_rule.
+punctuation_rparen_rule & [ SIGNPUNCT.PAREN.MSGPRED prop ].
+
+punct_question_rparen_orule :=
+%suffix (!. !.\?\))
+gg-inner-rparen & [ SIGNPUNCT.PAREN.MSGPRED punct-ques ].
+
+punct_exclamation_rparen_orule :=
+%suffix (!. !.\!\))
+gg-inner-rparen & [ SIGNPUNCT.PAREN.MSGPRED punct-prop-comm ].
 
 ; word_dot_to_period_punct_orule :=  
 ; %suffix (. .) (_generic_ord_ _generic_ord_.) (… …)

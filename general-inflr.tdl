@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 2005-2006 Berthold Crysmann
@@ -44,13 +46,13 @@
 %(letter-set  (!e bcfghjklpqrsvwxzß)) 
 
 ; w/o .,!?;:
-%(letter-set (!. abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]+\)"'))
+%(letter-set (!. abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]+\)"'“”»«＂))
 
 ; w/o .,!?;:)
-%(letter-set (!b abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]+"'))
+%(letter-set (!b abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]+"'“”»«＂))
 
 ; w/o ,!?;:
-%(letter-set (!, abcdefghijklmnopqrstuvwxyzßäöüéà0123456789._–]+"'))
+%(letter-set (!, abcdefghijklmnopqrstuvwxyzßäöüéà0123456789._–]+"'“”»«＂))
 
 ;Alphanum 
 %(letter-set (!a abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_+))
@@ -59,7 +61,7 @@
 %(letter-set (!g \)-–))
 
 ; Alphanum + . + '")]
-%(letter-set (!o abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]\)"'.))
+%(letter-set (!o abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]\)"'.“”»«＂))
 
 ; Alphanum + .,!? + '")]
 %(letter-set (!p abcdefghijklmnopqrstuvwxyzßäöüéà0123456789,.?!]\)+"'))

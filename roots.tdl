@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 
 ;;; Authors: 
@@ -34,6 +36,7 @@ utterance-v-scnd :=
 
 
 utterance-non-v :=
+                  [ RESTR-COLL.EMBEDDED-ONLY - ] &
 		  sign & 
 		  [signpunct.rpunct  clause_or_no_punct_min,
 		   synsem complete-synsem & 

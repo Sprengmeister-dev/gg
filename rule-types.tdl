@@ -92,7 +92,7 @@ basic_v1-commun-parenth-rule-type := collect-constr-2-liszt &
 								      MODCONT #modcont ]],
 							 NONLOC #nonloc ],
 						MALRULE.MAL-COMMA-INFL - ],
-					      [ SYNSEM [ LOC [ CAT [ HEAD initial_+_fin-verb-head,
+					      [ SYNSEM [ LOC [ CAT [ HEAD gg-attribution-head,
 								     SUBCAT <! v2-comp-or-comp-synsem !>,
 								     SUBJ < > ]],
 							 NONLOC.SLASH <! !>,
@@ -150,7 +150,7 @@ basic-v1paren-dash-rule-type := collect-constr-1b-liszt &
 				  LR lr-syntax_min & [ LR_INFLECTED + ],
 				  ARGS [ FIRST dash-le & [ SIGNPUNCT.LPUNCT #lpunct ],
 					 REST.FIRST [ 
-						 SYNSEM [ LOC [ CAT #cat & [ HEAD initial_+_fin-verb-head,
+						 SYNSEM [ LOC [ CAT #cat & [ HEAD gg-attribution-head,
 									     SUBCAT <! v2-comp-or-comp-synsem !>,
 									     SUBJ < > ],
 								ADJUNCTION #adj,

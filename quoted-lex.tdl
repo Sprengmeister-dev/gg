@@ -1,0 +1,109 @@
+;;; Added by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+quote-de-open := gg-open-le &
+ [ MORPH.LIST.FIRST.STEM < "„" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "de",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-de-close := gg-close-le &
+ [ MORPH.LIST.FIRST.STEM < "“" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "de",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-de-speech-open := gg-speech-open-le &
+ [ MORPH.LIST.FIRST.STEM < ":„" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "de",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-de-suspend := gg-suspend-le &
+ [ MORPH.LIST.FIRST.STEM < "_suspend_“" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "de",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-en-open := gg-open-le &
+ [ MORPH.LIST.FIRST.STEM < "“" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "en",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-en-close := gg-close-le &
+ [ MORPH.LIST.FIRST.STEM < "”" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "en",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-en-speech-open := gg-speech-open-le &
+ [ MORPH.LIST.FIRST.STEM < ":“" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "en",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-en-suspend := gg-suspend-le &
+ [ MORPH.LIST.FIRST.STEM < "_suspend_”" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "en",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-book-open := gg-open-le &
+ [ MORPH.LIST.FIRST.STEM < "»" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "book",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-book-close := gg-close-le &
+ [ MORPH.LIST.FIRST.STEM < "«" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "book",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-book-speech-open := gg-speech-open-le &
+ [ MORPH.LIST.FIRST.STEM < ":»" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "book",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-book-suspend := gg-suspend-le &
+ [ MORPH.LIST.FIRST.STEM < "_suspend_«" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "book",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ch-open := gg-open-le &
+ [ MORPH.LIST.FIRST.STEM < "«" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ch",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ch-close := gg-close-le &
+ [ MORPH.LIST.FIRST.STEM < "»" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ch",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ch-speech-open := gg-speech-open-le &
+ [ MORPH.LIST.FIRST.STEM < ":«" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ch",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ch-suspend := gg-suspend-le &
+ [ MORPH.LIST.FIRST.STEM < "_suspend_»" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ch",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ascii-open := gg-open-le &
+ [ MORPH.LIST.FIRST.STEM < "＂" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ascii",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ascii-close := gg-close-le &
+ [ MORPH.LIST.FIRST.STEM < "＂" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ascii",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ascii-speech-open := gg-speech-open-le &
+ [ MORPH.LIST.FIRST.STEM < ":＂" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ascii",
+   TOKENS.+LIST *native-trait-list* ].
+
+quote-ascii-suspend := gg-suspend-le &
+ [ MORPH.LIST.FIRST.STEM < "_suspend_＂" >,
+   SYNSEM.LOC.CAT.HEAD.QPAIR "ascii",
+   TOKENS.+LIST *native-trait-list* ].
+
+wie-attribution-marker := *dummy* &
+ [ SYNSEM.LKEYS.MCLASS pclass, MORPH.LIST.FIRST.STEM < "wie" >,
+   SYNSEM.LOC.CAT.HEAD gg-as-head, TOKENS.+LIST *native-trait-list* ].
+
+report-colon := gg-delimiter-le &
+ [ MORPH.LIST.FIRST.STEM < "_report_colon_" >, SYNSEM.LOC.CAT.HEAD gg-colon-head,
+   TOKENS.+LIST *native-trait-list* ].

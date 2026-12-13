@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -4035,7 +4037,9 @@ super-particle-verb-synsem :=
 
 root-head := head.
 
-initial_+_fin-verb-head :=
+gg-attribution-head := head.
+
+initial_+_fin-verb-head := gg-attribution-head &
 			  initial_+-or-eps-verb-head &
 			  v1-head &
 			  initial_+_noncomp-head &

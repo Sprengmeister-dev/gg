@@ -1,0 +1,49 @@
+;;; Added by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+quoted-constituent := gg-basic-quote.
+quoted-before-punct := gg-plain-quote &
+ [ SIGNPUNCT #p,
+   ARGS < [], [ SIGNPUNCT.RPUNCT no_punct_min ],
+          [ SIGNPUNCT #p & [ RPUNCT comma_or_clause_or_semicol_min ] ] > ].
+quoted-sentence := basic-additional-get-rpunct-msgpred-rule-type &
+ [ SYNSEM.V2 v2, ARGS < gg-plain-quote &
+   [ SYNSEM.V2 v2, SIGNPUNCT.RPUNCT clause_or_no_punct_min ] > ].
+direct-speech := gg-report-complement &
+ [ ARGS < [], head-filler-rule-type, [] >,
+   SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
+direct-question := gg-report-complement &
+ [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ] ].
+
+so-attribution := gg-attribution &
+ [ ARGS < [ SYNSEM.LOC.CAT.HEAD so-dummy-head ],
+          [ SYNSEM.LOC.CAT.HEAD initial_+_fin-verb-head ] > ].
+wie-attribution := gg-attribution &
+ [ ARGS < [ SYNSEM.LOC.CAT.HEAD gg-as-head ],
+          [ SYNSEM.LOC.CAT.HEAD initial_-_fin-verb-head ] > ].
+
+parenthetical-clause := gg-bracketed-clause &
+ [ SIGNPUNCT [ RPUNCT #right, PAIRED #pp, PUNCTPAIR #pair ],
+   ARGS < [], [ SIGNPUNCT [ RPUNCT #right & clause_punct_min, PAIRED #pp, PUNCTPAIR #pair ] ] > ].
+
+medial-parenthetical-clause := gg-bracketed-clause &
+ [ SIGNPUNCT #host,
+   ARGS < [ SIGNPUNCT #host ], [ SIGNPUNCT.RPUNCT paren_punct_min ] > ].
+
+quoted-title := gg-title.
+title-apposition := gg-supplement &
+ [ SIGNPUNCT #p, C-CONT.RELS.LIST.FIRST.PRED "title_rel",
+   ARGS < [ SYNSEM saturated-ref-noun-synsem ], gg-title & [ SIGNPUNCT #p ] > ].
+
+interrupted-report := gg-interruption.
+dash-clause := gg-dash-aside.
+dash-parenthesis := gg-supplement &
+ [ SIGNPUNCT #host, C-CONT.RELS.LIST.FIRST.PRED "parenthesis_rel",
+   ARGS < [ SYNSEM [ LEX +, PHRASE - ], SIGNPUNCT #host ], gg-dash-aside > ].
+
+nominal-attribution := gg-nominal-attribution.
+
+colon-statement := gg-colon-complement &
+ [ ARGS < [], head-filler-rule-type >,
+   SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
+colon-question := gg-colon-complement &
+ [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ] ].

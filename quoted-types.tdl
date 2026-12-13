@@ -1,0 +1,145 @@
+;;; Added by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+;;; Balanced quotation, independent of the valence of the quoted constituent.
+gg-quote-head := dummy-head & [ QPAIR string ].
+gg-open-head := gg-quote-head.
+gg-speech-open-head := gg-quote-head.
+gg-suspend-head := gg-quote-head.
+gg-close-head := gg-quote-head & possib-sent-final-head.
+
+gg-delimiter-le := punct-dummy &
+ [ SYNSEM.LKEYS.MCLASS pclass, SIGNPUNCT no_sign_punct ].
+gg-open-le := gg-delimiter-le & [ SYNSEM.LOC.CAT.HEAD gg-open-head ].
+gg-speech-open-le := gg-delimiter-le & [ SYNSEM.LOC.CAT.HEAD gg-speech-open-head ].
+gg-suspend-le := gg-delimiter-le & [ SYNSEM.LOC.CAT.HEAD gg-suspend-head ].
+gg-close-le := gg-delimiter-le & [ SYNSEM.LOC.CAT.HEAD gg-close-head ].
+
+gg-delimited := ternary-sign &
+ [ LR lr-syntax_min,
+   ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD gg-quote-head & [ QPAIR #pair ] ],
+          [ SYNSEM.LEX-COMPLETE +, RESTR-COLL.SPANNING-ONLY - ],
+          [ SYNSEM.LOC.CAT.HEAD gg-close-head & [ QPAIR #pair ] ] > ].
+
+gg-quoted-phrase := gg-delimited &
+ [ RESTR-COLL.GOT-RPUNCT-MSGPRED #got, SYNSEM #synsem & [ LEX-COMPLETE + ], VF #vf,
+   ARGS < [], [ SYNSEM #synsem, VF #vf, RESTR-COLL.GOT-RPUNCT-MSGPRED #got ], [] > ].
+
+gg-plain-quote := gg-quoted-phrase &
+ [ ARGS < [ SYNSEM.LOC.CAT.HEAD gg-open-head ], [], [] > ].
+
+gg-inner-punct := gg-quoted-phrase &
+ [ SIGNPUNCT #p,
+   ARGS < [], [ SIGNPUNCT #p ], [ SIGNPUNCT.RPUNCT no_punct_min ] > ].
+
+gg-basic-quote := gg-plain-quote & gg-inner-punct.
+
+;; The colon opens a complement. Only the matrix verb can license it.
+gg-colon-head := dummy-head.
+gg-report := grammar-rule &
+ [ SYNSEM [ LOC [ CAT.HEAD.EXTRA na_or_+, SGF sgf-lor-lee-,
+                  ANC anc-inher & [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
+                  CONT #cont, ADJUNCTION unmodifiable ],
+            NONLOC #nl, QUE #que, CAT-CHANGE +, LEX -, PHRASE +,
+            PUNCT.--LEFT_SISTER_RPUNCT no_punct_min ],
+   RESTR-COLL [ GOT-RPUNCT-MSGPRED -, EMBEDDED-ONLY + ],
+   SIGNPUNCT [ PUNCTPAIR #pair, PAIRED #pair, RPUNCT period_punct_min & [ MSGPRED prop ] ],
+   ARGS < [ KEY-ARG + ],
+          [ SYNSEM complete-comp-fin-verb-synsem &
+            [ V2 v2, LOC.CONT #cont & [ HOOK.INDEX.SF #force ], NONLOC #nl, QUE #que ],
+            RESTR-COLL.SPANNING-ONLY -,
+            SIGNPUNCT.RPUNCT clause_punct_min & [ MSGPRED #force ] ], ... > ].
+
+;; A regular binary rule would identify --PUNCT on both daughters.
+;; Here the complement and the host must retain independent force.
+gg-colon-complement := gg-report &
+ [ LR lr-syntax_min, ARGS < sign & [ SYNSEM.LOC.CAT.HEAD gg-colon-head ], sign > ].
+
+gg-report-complement := gg-report & gg-delimited &
+ [ ARGS < [ SYNSEM.LOC.CAT.HEAD gg-speech-open-head ], [],
+          [ SIGNPUNCT.RPUNCT no_punct_min ] > ].
+
+;; Markers select a finite projection with its clausal argument still open.
+;; Only the existing attribution schemata consume the resulting head.
+gg-as-head := dummy-head.
+gg-marked-parenth-head := gg-attribution-head.
+gg-attribution := binary-sign &
+ [ LR lr-syntax_min, SIGNPUNCT [ LPUNCT #lp, PAREN #pa, RPUNCT #rp, PUNCTPAIR #pp, PAIRED #pd ],
+   SYNSEM [ LOC [ CAT [ HEAD gg-marked-parenth-head, SUBCAT #val, SUBJ <> ], CONT #cont ],
+            NONLOC #nl, V2 non_v2, LEX -, PHRASE +, LEX-COMPLETE + ],
+   ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD dummy-head, SIGNPUNCT.LPUNCT #lp ],
+          [ SYNSEM [ LOC [ CAT [ SUBJ <>, SUBCAT #val & <! v2-comp-or-comp-synsem !> ],
+                           CONT #cont ], NONLOC #nl & [ SLASH <! !> ], V2 non_v2 ],
+            SIGNPUNCT [ LPUNCT advers_comma_punct_min, PAREN #pa, RPUNCT #rp, PUNCTPAIR #pp, PAIRED #pd ] ] > ].
+
+;; Inside a parenthesis the terminal mark belongs to the embedded clause.
+;; A single suffix consumes the adjacent pair so --PUNCT stays available
+;; to the host, even when its verb and the aside have different forces.
+gg-inner-rparen := punctuation_rparen_rule & punctuation_possib_sent_fin_rule &
+ [ ARGS < [ SIGNPUNCT.RPUNCT no_punct_min ] > ].
+
+;; Preserve host valence and connect the two semantic indices. The
+;; construction determines the predicate and the punctuation boundary.
+gg-supplement := head-first-rule & head-constr-2-rule &
+ inher-left-sister-pnctpr-binary-rule-type &
+ [ SYNSEM [ LOC [ CAT #cat, UNIAGR #agr, ANC #anc, CONT.HOOK #hook ],
+            NONLOC #nl, LEX #lex, PHRASE #ph, LEX-COMPLETE +, QUE #que ],
+   C-CONT [ RELS <! [ LBL #lbl, ARG0 event,
+                      ARG1 #ref, ARG2 #embedded ] !>, HCONS <! !> ],
+   ARGS < [ SYNSEM [ LOC [ CAT #cat, UNIAGR #agr, ANC #anc,
+                           CONT.HOOK #hook & [ INDEX #ref, LTOP #lbl ] ],
+                     NONLOC #nl, LEX #lex, PHRASE #ph, LEX-COMPLETE +, QUE #que ],
+            SIGNPUNCT.RPUNCT no_punct_min ],
+          [ SYNSEM complete-comp-fin-verb-synsem &
+            [ V2 v2, LOC.CONT.HOOK.INDEX #embedded ],
+            KEY-ARG +, RESTR-COLL.SPANNING-ONLY - ] > ].
+
+gg-bracketed-clause := gg-supplement &
+ [ SIGNPUNCT [ LPUNCT #left, PAREN #outer ],
+   C-CONT.RELS.LIST.FIRST.PRED "parenthesis_rel",
+   ARGS < [ SYNSEM [ LEX +, PHRASE - ], SIGNPUNCT [ LPUNCT #left, PAREN #outer ] ],
+          [ SIGNPUNCT [ LPUNCT paren_punct_min, PAREN paren_punct_min & [ MSGPRED #inner ] ],
+            SYNSEM.LOC.CONT.HOOK.INDEX.SF #inner ] > ].
+
+gg-title := gg-plain-quote &
+ [ RESTR-COLL.EMBEDDED-ONLY +,
+   SIGNPUNCT #p,
+   ARGS < [], [ SYNSEM complete-comp-fin-verb-synsem & [ V2 v2, LOC.CONT.HOOK.INDEX.SF #sf ],
+                SIGNPUNCT.RPUNCT qmark_or_excl_mark_min & [ MSGPRED #sf ] ],
+          [ SIGNPUNCT #p & [ RPUNCT comma_or_clause_or_semicol_min ] ] > ].
+
+;; The interrupted material need not itself form a constituent. The
+;; surrounding quotation spans the whole utterance including this aside.
+gg-interruption := ternary-sign &
+ [ LR lr-syntax_min & [ LR_INFLECTED + ],
+   SIGNPUNCT [ LPUNCT no_punct_min, PAREN no_punct_min, PUNCTPAIR ppair_min ],
+   SYNSEM [ LOC [ CAT [ HEAD gg-marked-parenth-head, SUBJ <>, SUBCAT #val ], CONT #cont ],
+            NONLOC #nl, V2 non_v2, LEX -, PHRASE +, LEX-COMPLETE + ],
+   ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD gg-suspend-head & [ QPAIR #pair ],
+            SIGNPUNCT.RPUNCT comma_punct_min ],
+          [ SYNSEM [ LOC [ CONT #cont, CAT [ HEAD initial_+_fin-verb-head, SUBJ <>,
+                                       SUBCAT #val & <! v2-comp-or-comp-synsem !> ] ],
+                            NONLOC #nl & [ SLASH <! !> ], V2 non_v2 ],
+            SIGNPUNCT [ LPUNCT advers_comma_punct_min, RPUNCT comma_punct_min ] ],
+          [ SYNSEM.LOC.CAT.HEAD gg-open-head & [ QPAIR #pair ] ] > ].
+
+gg-dash-aside := ternary-sign &
+ [ LR lr-syntax_min, SYNSEM #syn, RESTR-COLL [ SPANNING-ONLY -, GOT-RPUNCT-MSGPRED - ],
+   SIGNPUNCT no_sign_punct,
+   ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD dash-head ],
+          [ SYNSEM #syn & complete-comp-fin-verb-synsem & [ V2 v2, LOC.CONT.HOOK.INDEX.SF prop ],
+            SIGNPUNCT [ LPUNCT advers_comma_punct_min, RPUNCT no_punct_min,
+                        PAREN advers_comma_punct_min ] ],
+          [ SYNSEM.LOC.CAT.HEAD dash-head, SIGNPUNCT.RPUNCT dash_punct_min ] > ].
+
+gg-nominal-attribution := binary-sign & collect-constr-1b-liszt &
+ [ LR lr-syntax_min,
+   SYNSEM [ LOC [ CAT [ HEAD gg-marked-parenth-head, SUBJ <>, SUBCAT <! v2-comp-or-comp-synsem !> ],
+                  CONT.HOOK [ INDEX #ev, LTOP #h ] ],
+            NONLOC.SLASH <! !>, V2 non_v2, LEX -, PHRASE +, LEX-COMPLETE + ],
+   C-CONT [ RELS <! [ PRED "udef_communicat_rel", LBL #h, ARG0 #ev & event, ARG1 #source ] !>,
+            HCONS <! !> ],
+   SIGNPUNCT #p,
+   ARGS < [ SYNSEM.LOC.CAT.HEAD so-dummy-head, KEY-ARG + ],
+          [ SYNSEM saturated-ref-noun-synsem &
+            [ LOC [ CAT.HEAD.CAS struc-nom & [ MORPH-CASE nom-val ], CONT.HOOK.INDEX #source ] ],
+            SIGNPUNCT #p ] > ].

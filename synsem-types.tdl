@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -254,7 +256,7 @@ stem-or-sign :=
 		[root -,
 		 poss-aff bool].
 
-restr-coll_min := *avm*.
+restr-coll_min := *avm* & [ EMBEDDED-ONLY bool ].
 
 restr-coll_min1 := restr-coll_min &
 		   [ got-rpunct-msgpred bool ].

@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 
 ;;; Authors: 
@@ -36,6 +38,7 @@
 :include "le-types.tdl".
 :include "pn.tdl".
 :include "punctswitch.tdl".
+:include "quoted-types.tdl".
 :end :type.
 
 
@@ -98,6 +101,7 @@
 :include "relx-schemata.tdl".
 :include "sgf-schemata.tdl".
 :include "letter-rules.tdl".
+:include "quoted-rules.tdl".
 :end :instance.
 
 
@@ -108,6 +112,7 @@
 :begin :instance :status lex-entry.
 ;:include "tiger.tdl".
 :include "lexicon.tdl".
+:include "quoted-lex.tdl".
 :include "GG.main.new.tdl".
 :include "GG.main.skip.tdl".
 ;:include "tiger-nouns.tdl".
