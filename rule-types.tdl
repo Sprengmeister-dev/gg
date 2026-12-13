@@ -1410,7 +1410,8 @@ uc-h-rule-type :=
 ;; A modifier preserves its head's spelling (e.g. sehr muede).
 ;; Keep it outside CAT, which is shared in adjective coordination.
 general-h-a-rule-type :=
-                        [ SYNSEM.LOC.ADJ-ORTH #orth,
+                        [ NON-HEAD-DTR.SYNSEM.LOC.ADJ-ORTH modifier_case,
+                          SYNSEM.LOC.ADJ-ORTH #orth,
                           HEAD-DTR.SYNSEM.LOC.ADJ-ORTH #orth ] &
 			self-less-rule-type &
 			inher-anc-binary &

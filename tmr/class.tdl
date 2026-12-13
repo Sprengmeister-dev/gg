@@ -57,6 +57,33 @@ tag_onset_tmr := token_case_tmt &
               +ID #id, +FROM #from, +TO #to ] >,
   +POSITION "C1<I1, O1@I1" ].
 
+;; A quoted sentence following a colon starts afresh. A bare colon
+;; can also introduce a lower-case list, so only mark an upper-case
+;; continuation as a sentence start in that case.
+strict_case_quotation_initial_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ":" ], [ +FORM ^[„“»«＂]$ ] >,
+  +INPUT < [ +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "C1<C2<I1, O1@I1" ].
+
+;; A quoted title or independent clause can also start inside a
+;; sentence. Keep lower-case quotation fragments in their own context.
+strict_case_title_initial_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[„“»«＂]$ ], [ +FORM ^[[:alpha:]].*$ ] >,
+  +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string,
+             +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "C1<I1<C2, O1@I1" ].
+
+strict_case_report_initial_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ":" ] >,
+  +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "C1<I1, O1@I1" ].
+
 non_initial_tmr := token_case_tmt &
 [ +CONTEXT < [+FORM ^.*[^[:punct:]].*$ ] >,
   +INPUT < [ +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
@@ -73,6 +100,27 @@ initial_tmr := one_one_token_case_tmt &
 ;; definitions below `token_case' for details).  `alphanumeric' introduces 
 ;; +CASE, so the REs in the rules below presuppose an alphanumeric token.
 ;;
+;; Keep single-word mentions available to the name fallback (e.g. Hallo).
+strict_case_mention_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[„“»«＂]$ ], [ +FORM ^[“”«»＂]$ ] >,
+  +INPUT < [ +FORM ^[[:upper:]][[:lower:]]+$, +CARG non_string,
+             +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS.+CASE capitalized+mention, +CARG anti_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "C1<I1<C2, O1@I1" ].
+
+;; Address forms are still capitalized. Only pronominal and possessive
+;; readings can use the exception, never a homographic verb or adverb.
+strict_case_address_tmr := one_one_token_case_tmt &
+[ +INPUT < [ +FORM ^(Sie|Ihnen|Ihr(e[mnsr]?)?|Du|Dich|Dir|Dein(e[mnsr]?)?|Euch|Eu(er|e?re[mnsr]?))$,
+             +CLASS [ +INITIAL - ], +CARG non_string ] >,
+  +OUTPUT < [ +CLASS.+CASE capitalized+address, +CARG anti_string ] > ].
+
+strict_case_medial_tmr := one_one_token_case_tmt &
+[ +INPUT < [ +FORM ^[[:upper:]][[:lower:]]+$,
+             +CLASS [ +INITIAL - ], +CARG non_string ] >,
+  +OUTPUT < [ +CLASS.+CASE capitalized+ordinary, +CARG anti_string ] > ].
+
 capitalized+lower_tmr := one_one_token_case_tmt &
 [ +INPUT < [ +FORM ^[[:upper:]][[:lower:][:digit:]._-]+$, 
              +CARG non_string ] >,

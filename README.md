@@ -23,6 +23,8 @@ On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sp
 
 | Input | What to inspect |
 | --- | --- |
+| *Lest das mal!* | Both readings use the particle *mal*. The imperative has `SF: comm`. |
+| *Lest das Mal!* | All five readings use the noun *Mal*. |
 | *Nun sieh mal einer an!* | A conventional exclamation with imperative morphology and SF surprise. |
 | *Nun sieh mal einer das an!* | A request with *das* as the object. |
 | *Heute ist der Mann extrem müde.* | One tree. *Extrem* and *müde* form an adjective phrase. The state holds of the man and *heute* locates it in time. |
@@ -33,6 +35,8 @@ On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sp
 | *Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?* | Seven attachment readings. The Explorer can show the two with the woman as perceiver first. |
 
 ## Research and replication
+
+GG checks [capitalization](docs/capitalization.md) by default alongside `strictpunct`. The checks run inside the grammar. The companion ACE fork can switch them off for a comparison with `--ignore-case` or the **Aa** button in Explorer.
 
 GG 1314 adds [imperatives and expressions of surprise](docs/imperatives.md). The same targeted sample now has 360 inputs with at least one analysis.
 

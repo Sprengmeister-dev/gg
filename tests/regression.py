@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 
+import capitalization
 import imperatives
 from temporal import EDGES, matches
 
@@ -58,7 +59,8 @@ def main():
     args = parser.parse_args()
     with (HERE / 'attachment.tsv').open(encoding='utf8') as stream:
         cases = list(csv.DictReader(stream, delimiter='\t'))
-    tests = [(c['sentence'], int(c['after']), '') for c in cases] + CONTROLS
+    counts = capitalization.ATTACHMENT_COUNTS
+    tests = [(c['sentence'], counts.get(c['sentence'], int(c['after'])), '') for c in cases] + CONTROLS
     rows = parse(args.ace, args.image, [s for s, _, _ in tests])
     errors = []
     for (sentence, count, contains), readings in zip(tests, rows):
@@ -75,6 +77,8 @@ def main():
         if sum(token in mrs for mrs in result) != count:
             errors.append(f'{key}  Expected {count} readings with {token}.')
     for (sentence, _, _), readings in zip(tests, rows):
+        if sentence in counts and any('_gefahr_n_rel' in r for r in readings):
+            errors.append(f'{sentence}  Unexpected noun reading of gefahren.')
         if 'von der Brücke aus' in sentence and not any('_von-aus_p_rel' in mrs for mrs in readings):
             errors.append(f'{sentence}  Missing viewpoint.')
     unique = {'Heute ist der Mann extrem müde.', 'Der Mann ist heute extrem müde.',
@@ -90,9 +94,14 @@ def main():
     for sentence, readings in zip(commands, parse(args.ace, args.image, commands)):
         if not imperatives.check(sentence, readings):
             errors.append(f'{sentence}  Check imperative force, valence or roles in {len(readings)} readings.')
+    spelling = capitalization.SENTENCES
+    for sentence, readings in zip(spelling, parse(args.ace, args.image, spelling)):
+        if not capitalization.check(sentence, readings):
+            errors.append(f'{sentence}  Check capitalization in {len(readings)} readings.')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'Passed {len(cases)} attachment cases with {len(CONTROLS)} controls, {len(EDGES)} temporal and {len(commands)} imperative cases.')
+    print(f'Passed {len(cases)} attachment cases with {len(CONTROLS)} controls, '
+          f'{len(EDGES)} temporal, {len(commands)} imperative and {len(spelling)} capitalization cases.')
 
 
 if __name__ == '__main__':

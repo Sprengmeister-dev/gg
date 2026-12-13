@@ -3496,12 +3496,18 @@ q-pron-cardinal-le :=
 			       loc.cont [rels <! [],[],
 					       [ pred #alt2 ] !> ] ]].
 
-prefix-le :=
+;; Particles normally pattern with ordinary modifiers. Leave the
+;; spelling open for the lexical variants recht/Recht and unrecht/Unrecht.
+prefix-le := variable-prefix-le &
+             [ TOKENS.+LIST.FIRST.+CLASS.+CASE modifier_case ].
+
+variable-prefix-le :=
 	    sp-lex &
 	    [synsem [loc.cat.head.sp-form #form,
 		     lkeys.keyform #form]].
 
 prefix_+vc-le :=
+                [ TOKENS.+LIST.FIRST.+CLASS.+CASE modifier_case ] &
 	    sp-lex_+vc &
 	    [synsem [loc.cat.head.sp-form #form,
 		     lkeys.keyform #form]].

@@ -141,13 +141,21 @@ numeric := alphanumeric.
 ;;
 token_case := *sort*.
 capitalized := token_case.
-non_capitalized := token_case.
+;; Attributive adjectives use ordinary spelling. The more specific
+;; medial class is introduced only by the strict token rules.
+modifier_case := token_case.
+non_capitalized := modifier_case.
 mixed := token_case.
 non_mixed := token_case.
-capitalized+mixed := capitalized & mixed.
+capitalized+mixed := capitalized & mixed & modifier_case.
 capitalized+non_mixed := capitalized & non_mixed.
 capitalized+lower := capitalized+non_mixed.
-capitalized+upper := capitalized+non_mixed.
+capitalized+upper := capitalized+non_mixed & modifier_case.
+capitalized+initial := capitalized+lower & modifier_case.
+capitalized+medial := capitalized+lower.
+capitalized+address := capitalized+medial.
+capitalized+ordinary := capitalized+medial.
+capitalized+mention := capitalized+lower.
 non_capitalized+mixed := non_capitalized & mixed.
 non_capitalized+lower := non_capitalized & non_mixed.
 
@@ -322,3 +330,23 @@ add_ord_tmt := token_mapping_rule &
 ;;; lexical filtering rules; not much use of the type hierarchy yet
 ;;;
 lexical_filtering_rule := chart_mapping_rule.
+
+;; Compare lexical analyses with the original token after inflection,
+;; before syntactic parsing. Restrict these tests to alphabetic words.
+case_filter := lexical_filtering_rule &
+[ +INPUT < [ ORTH.CLASS alphabetic ] >, +OUTPUT < >, +POSITION "" ].
+
+lower_case_filter := case_filter &
+[ +INPUT < [ ORTH.CLASS.+CASE non_capitalized+lower ] > ].
+
+upper_case_filter := case_filter &
+[ +INPUT < [ ORTH.CLASS [ +INITIAL -, +CASE capitalized ] ] > ].
+
+ordinary_cap_filter := upper_case_filter &
+[ +INPUT < [ ORTH.CLASS.+CASE capitalized+ordinary ] > ].
+
+known_word_filter := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +, ORTH.CLASS alphabetic,
+               TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+  +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait ] > ] >,
+  +OUTPUT < >, +POSITION "I1@C1" ].

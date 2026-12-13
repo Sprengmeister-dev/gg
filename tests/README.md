@@ -12,6 +12,20 @@ For every grammar change, run the full suite and add a focused regression case w
 
 In [attachment.tsv](attachment.tsv), *before* means the grammar after the [participles change](https://github.com/Sprengmeister-dev/gg/commit/9a48513f7c83705175e740f16018c4a0406749b4) and *after* means GG 1312. Both count raw trees. The *groups* column records the shared number of distinct canonical MRS structures. Two inputs failed to parse with both grammars and remain in this suite as observations. They are not negative grammaticality judgments.
 
+## Capitalization
+
+The standard runner also checks [60 spelling cases](capitalization.py). It keeps the historical PP table intact. The two sentences with *gefahren* now require 31 trees each and reject every noun reading of *gefahren*.
+
+To compare the 387 temporal inputs, 88 attachment inputs and 65 imperative inputs, run from the companion ACE fork with the complete GG checkout beside it. The comparison checks [all changed rows](capitalization-changes.tsv), rejecting any unexpected change in tree counts, coverage or canonical MRS sets for the other inputs.
+
+```sh
+mkdir -p build/gg-before-case
+git -C ../gg archive 5d30a83 | tar -x -C build/gg-before-case
+build/ace -g build/gg-before-case/ace/config.parse.tdl -G build/gg-before-case.dat
+build/ace -g ../gg/ace/config.parse.tdl -G build/gg.dat
+python3 apple-silicon/check_capitalization.py build/gg-before-case.dat build/gg.dat --tests ../gg/tests
+```
+
 ## Compare GG 1312 and GG 1313
 
 The [comparison table](temporal-comparison.tsv) records raw tree counts, group counts and both set differences per sentence. To repeat it, use a full Git checkout of GG at tag `gg-1313` and run from the sibling ACE fork.
@@ -50,8 +64,10 @@ To reproduce the [fixed sample](imperative-comparison.tsv) and [focused comparis
 mkdir -p build/gg-1313
 git -C ../gg archive gg-1313 | tar -x -C build/gg-1313
 build/ace -g build/gg-1313/ace/config.parse.tdl -G build/gg-1313.dat
-build/ace -g ../gg/ace/config.parse.tdl -G build/gg.dat
-python3 apple-silicon/check_imperatives.py build/gg-1313.dat build/gg.dat --tests ../gg/tests
+mkdir -p build/gg-imperatives
+git -C ../gg archive 5d30a83 | tar -x -C build/gg-imperatives
+build/ace -g build/gg-imperatives/ace/config.parse.tdl -G build/gg-imperatives.dat
+python3 apple-silicon/check_imperatives.py build/gg-1313.dat build/gg-imperatives.dat --tests ../gg/tests
 ```
 
 The last two columns count removed and added canonical MRS groups per input. The [research note](../docs/imperatives.md) explains which declines are intentional and where the grammar is still conservative.

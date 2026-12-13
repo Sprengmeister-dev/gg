@@ -91165,7 +91165,7 @@ deutsch_n-n := count-noun-le &
                     KEYAGR c-n-n,
                     KEYREL "_deutsch-n_n_rel",
                     KEYSORT field,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
 deutschbau-ne := proper-noun-le &
@@ -257526,6 +257526,15 @@ lesekompetenz-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
+lesen-n := deverbal-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Lesen" >,
+   SYNSEM.LKEYS [ --SUBJOPT +,
+                    ALTKEYREL "_lesen_n_rel",
+                    KEYAGR c-s-n,
+                    KEYSORT action_sit,
+                    MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
 lesen-in := np-pp-verb-le &
  [ MORPH.LIST.FIRST.STEM < "les" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
@@ -337340,7 +337349,7 @@ recht-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-recht-sp_-vc := prefix-le &
+recht-sp_-vc := variable-prefix-le &
  [ MORPH.LIST.FIRST.STEM < "recht" >,
    SYNSEM.LKEYS [ KEYFORM recht-sp-form,
                     KEYREL "_recht_x_sel_rel",
@@ -437064,7 +437073,7 @@ unrecht-isect-prd := adj-np-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unrecht-sp_-vc := prefix-le &
+unrecht-sp_-vc := variable-prefix-le &
  [ MORPH.LIST.FIRST.STEM < "unrecht" >,
    SYNSEM.LKEYS [ KEYFORM unrecht-sp-form,
                     KEYREL "_unrecht_x_sel_rel",

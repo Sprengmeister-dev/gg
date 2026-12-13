@@ -303,3 +303,113 @@ generic_left_punct_lfr := lexical_filtering_rule &
 
 
 
+
+;; Apply before removing mismatched native readings. Otherwise a known
+;; word written with a stray capital can reappear as an invented name
+;; or a guessed word of a different category in tagged input.
+;; Unknown names, quoted words and non-alphabetic tokens stay available.
+strict_case_known_medial_lfr := known_word_filter &
+[ +CONTEXT < [ ORTH.CLASS.+CASE capitalized+medial ] > ].
+
+strict_case_known_mixed_lfr := known_word_filter &
+[ +CONTEXT < [ ORTH.CLASS.+CASE mixed ] > ].
+
+strict_case_known_caps_lfr := known_word_filter &
+[ +CONTEXT < [ ORTH.CLASS.+CASE capitalized+upper ] > ].
+
+;; A tagger may propose another word class for a known noun or
+;; proper name. Do not let that guess rescue an uncapitalized token.
+strict_case_lower_guess_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +, ORTH.CLASS alphabetic,
+               TOKENS.+LIST < [ +TRAIT native_trait ] >,
+               SYNSEM.LOC.CAT.HEAD noun-head ] >,
+  +INPUT < [ TOKENS.+LIST < [ +CLASS alphabetic & [ +CASE non_capitalized+lower ],
+                              +TRAIT generic_trait ] > ] >,
+  +OUTPUT < >, +POSITION "I1@C1" ].
+
+strict_case_initial_lfr := lower_case_filter &
+[ +INPUT < [ ORTH.CLASS.+INITIAL + ] > ].
+
+strict_case_noun_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM common-noun-synsem ] > ].
+
+strict_case_name_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM.LOC [ CAT.HEAD noun-head, CONT.KEY [ PRED named_rel, CARG ^[[:alpha:]].*$ ] ] ] > ].
+
+strict_case_capital_stem_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD noun-head, ORTH.FIRST ^[[:upper:]].*$ ] > ].
+
+strict_case_verb_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD verb-head ] > ].
+
+strict_case_adv_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD adv-head ] > ].
+
+strict_case_prd-adj_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD prd-adj-head ] > ].
+
+strict_case_prep_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD prep-head ] > ].
+
+strict_case_complementizer_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD complementizer-head ] > ].
+
+strict_case_basic-coord_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD basic-coord-head ] > ].
+
+strict_case_q-tag_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD q-tag-head ] > ].
+
+strict_case_pron_lfr := ordinary_cap_filter &
+[ +INPUT < [ SYNSEM personal-pronoun-synsem ] > ].
+
+strict_case_reflexive_lfr := ordinary_cap_filter &
+[ +INPUT < [ SYNSEM refl-pronoun-synsem ] > ].
+
+strict_case_expletive_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM expl-noun-synsem ] > ].
+
+strict_case_deictic_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM d-pron-synsem ] > ].
+
+strict_case_det_lfr := ordinary_cap_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD det-head ] > ].
+
+strict_case_she_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM personal-pronoun-synsem & [ LOC.UNIAGR.PNG 3-s-f ] ] > ].
+
+strict_case_quantifier_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM quantifier-np-synsem ] > ].
+
+strict_case_wh_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM q-pron-noun-syn ] > ].
+
+strict_case_relative_lfr := upper_case_filter &
+[ +INPUT < [ SYNSEM rel-pron-np-synsem ] > ].
+
+;; Compare the second word of lexical combinations such as nach Hause
+;; with its own token, even if the combination starts the sentence.
+strict_case_second_noun_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.FIRST ^[[:upper:]][[:alpha:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.FIRST.+CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_second_lower_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.FIRST ^[[:lower:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.FIRST.+CLASS alphabetic & [ +CASE capitalized ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+;; Only short initialisms here. GG also stores longer surnames and
+;; place names in block capitals, e.g. LANGE and DRESDEN.
+strict_case_acronym_lfr := case_filter &
+[ +INPUT < [ ORTH [ CLASS.+CASE capitalized+lower, FIRST ^[[:upper:]]{2,3}[[:punct:]]*$ ] ] > ].
+
+strict_case_internal_cap_lfr := case_filter &
+[ +INPUT < [ ORTH [ CLASS.+CASE non_mixed,
+                    FIRST ^[[:lower:]]+[[:upper:]][[:alpha:]]*[[:punct:]]*$ ] ] > ].
+
+strict_case_mixed_lfr := case_filter &
+[ +INPUT < [ ORTH [ CLASS.+CASE mixed, FIRST ^[[:alpha:]][[:lower:]]+[[:punct:]]*$ ] ] > ].
+
+strict_case_allcaps_lfr := case_filter &
+[ +INPUT < [ ORTH [ CLASS.+CASE capitalized+upper, FIRST ^[[:alpha:]][[:lower:]]+[[:punct:]]*$ ] ] > ].
