@@ -392,7 +392,15 @@ imp-object-pl-h := imp-object-filler-rule &
     [ SYNSEM.LOC.CONT.HOOK.INDEX.--SIND 2p,
       SIGNPUNCT.RPUNCT qmark_or_excl_mark_min ].
 
-wh-h := wh-h-rule-type.
+;; Both rules inherit QUE, SLASH, question force and punctuation.
+;; Only an event-valued filler can itself bear SF. A fronted nominal
+;; supplies the referent queried by the clause.
+wh-h := wh-h-rule-type &
+    [ NON-HEAD-DTR.SYNSEM.LOC.CONT [ HOOK.INDEX.SF #sf, --MSGPRED #sf ] ].
+
+wh-np-h := wh-h-rule-type &
+    [ NON-HEAD-DTR.SYNSEM ref-noun-synsem &
+          [ LOC.CONT.HOOK.INDEX ref-ind ] ].
 
 rel-clause := extraction-rel-clause-rule-type.
 

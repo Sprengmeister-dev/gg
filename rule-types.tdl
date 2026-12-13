@@ -1387,6 +1387,10 @@ headed-unary-non-valence-rule-type :=
 
 
 c-h-rule-type :=
+                ;; A participle can retain a dative complement. Saturating
+                ;; it preserves the secondary predicate's host.
+                [ SYNSEM.LOC.CAT.--SEC-HOST #host,
+                  HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #host ] &
                 general-h-c-rule-type &
                 head-last-rule & 
                 strict-non-extraposed-rule-type &
@@ -1457,6 +1461,8 @@ general-h-a-rule-type :=
 ;; Only a locally combined modifier receives this host. A filler
 ;; linked through SLASH has a MOD target but no local sister here.
 general-h-isect-rule-type :=
+    [ NON-HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--FRAME-OK #frame,
+      HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--TOPIC-FRAME #frame ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.--LOCAL-HOST #local,
       HEAD-DTR.SYNSEM.LOC.CAT.HEAD #local ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #ev,
@@ -1859,8 +1865,6 @@ wh-h-rule-type := wh-no-nonloc-headed-binary-rule-type &
 			   synsem 
 				   [loc #filler-local & 
 					[cat.head  no-eps-head,
-					 CONT [HOOK.INDEX.SF  #sf ,
-					       --MSGPRED #sf],
 					 anc anc-inher ],
 				    nonloc undef-nonlocs & 
 					[_slash <! !> & [last *null*]]   
@@ -3009,6 +3013,8 @@ v-extra-a-rule-type :=
 
 
 super-adj-slash-intro-rule :=
+    [ SYNSEM [ NONLOC.SLASH.LIST.FIRST.CONT.HOOK.INDEX.--FRAME-OK #frame,
+               LOC.CONT.HOOK.INDEX.--TOPIC-FRAME #frame ] ] &
     [ SYNSEM [ NONLOC.SLASH.LIST.FIRST.CAT.--SEC-HOST #e,
                LOC.CONT.HOOK.INDEX #e ] ] &
 			     cle-unary-rule &

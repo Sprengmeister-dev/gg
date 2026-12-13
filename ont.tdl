@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
 ;;; 2000-2002 Stefan Müller
@@ -11,7 +14,10 @@
 sem-sort := *sort*.
 
 relsort := sem-sort.
-ontology := relsort.
+;;; In the narrowly marked speech frames, people, information and fields
+;;; default to topics. Other sorts allow a source, path or channel reading.
+;;; Leave this open on the supertype. The test runs at adjunct attachment.
+ontology := relsort & [ --FRAME-GROUND bool ].
 
 
 anything := ontology.
@@ -95,7 +101,7 @@ meet_infoc_poly := non-agentive.
 
 info_thing_poly := non-agentive.
 
-information_poly := act_info_poly & human_info_poly & field_info_poly & info_thing_poly &
+information_poly := [ --FRAME-GROUND - ] & act_info_poly & human_info_poly & field_info_poly & info_thing_poly &
                     inst_human_info_poly.
 
 
@@ -109,7 +115,7 @@ mass-property := mass-abstract & property.
 non-mass-property := non-mass-abstract & property.
 
 
-field := non-mass-abstract & field_sit_poly & field_info_poly & prop_field_poly.
+field := [ --FRAME-GROUND - ] & non-mass-abstract & field_sit_poly & field_info_poly & prop_field_poly.
 symbol_infoc_poly := abstract.
 info_content := symbol_infoc_poly & information_poly & communicat_result_poly &
                 meet_infoc_poly & inst_human_infoc_poly.
@@ -208,7 +214,7 @@ non-mass-food := food & count-thing & non-mass-food_meet_poly.
 
 vehicle := count-thing & vehicle_ngloc_poly &
            inst_human_vehicle_poly. ;;; name clash
-human := inst_human_poly & abstr_human_poly & human_ngloc_poly & 
+human := [ --FRAME-GROUND - ] & inst_human_poly & abstr_human_poly & human_ngloc_poly &
          ilcp_human_poly & human_instr_poly & human_meet_poly & 
          human_info_poly & human_sit_poly.
 

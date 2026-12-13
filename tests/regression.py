@@ -8,6 +8,7 @@ import subprocess
 
 import capitalization
 import imperatives
+import questions
 import swiss
 from temporal import EDGES, matches
 
@@ -100,8 +101,10 @@ def main():
         if not capitalization.check(sentence, readings):
             errors.append(f'{sentence}  Check capitalization in {len(readings)} readings.')
     errors.extend(swiss.check(parse(args.ace, args.image, swiss.SENTENCES, trees=True)))
+    errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f'Passed {len(questions.SENTENCES)} PP and question cases.')
     print(f'Passed {len(swiss.SENTENCES)} spelling and inflection cases.')
     print(f'Passed {len(cases)} attachment cases with {len(CONTROLS)} controls, '
           f'{len(EDGES)} temporal, {len(commands)} imperative and {len(spelling)} capitalization cases.')

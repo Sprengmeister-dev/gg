@@ -10,6 +10,8 @@ The runner uses only the Python standard library. It checks 88 attachment exampl
 
 The [Swiss spelling and inflection checks](swiss.py) add 61 inputs, including paired MRS comparisons and a derivation check for the reflexive reading of *sich über etwas unterhalten*.
 
+The [53 PP and question cases](questions.py) check role sharing and lexical selection. Run `python3 tests/pp_valence.py` separately to list lexical candidates for [manual review](../docs/topics.md). Pass a source directory to audit a different GG revision.
+
 For every grammar change, run the full suite and add a focused regression case with a positive or negative control. Where roles or attachments matter, check the required links in the same reading. The [temporal tests](temporal.py) also require a constituent covering *extrem müde* in the two word orders. This detects regressions even when other analyses survive. Derivation checks use ACE's standard output with trees enabled.
 
 In [attachment.tsv](attachment.tsv), *before* means the grammar after the [participles change](https://github.com/Sprengmeister-dev/gg/commit/9a48513f7c83705175e740f16018c4a0406749b4) and *after* means GG 1312. Both count raw trees. The *groups* column records the shared number of distinct canonical MRS structures. Two inputs failed to parse with both grammars and remain in this suite as observations. They are not negative grammaticality judgments.
@@ -24,8 +26,10 @@ To compare the 387 temporal inputs, 88 attachment inputs and 65 imperative input
 mkdir -p build/gg-before-case
 git -C ../gg archive 5d30a83 | tar -x -C build/gg-before-case
 build/ace -g build/gg-before-case/ace/config.parse.tdl -G build/gg-before-case.dat
-build/ace -g ../gg/ace/config.parse.tdl -G build/gg.dat
-python3 apple-silicon/check_capitalization.py build/gg-before-case.dat build/gg.dat --tests ../gg/tests
+mkdir -p build/gg-after-case
+git -C ../gg archive d578f3d | tar -x -C build/gg-after-case
+build/ace -g build/gg-after-case/ace/config.parse.tdl -G build/gg-after-case.dat
+python3 apple-silicon/check_capitalization.py build/gg-before-case.dat build/gg-after-case.dat --tests ../gg/tests
 ```
 
 ## Compare GG 1312 and GG 1313

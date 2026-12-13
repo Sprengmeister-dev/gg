@@ -3101,20 +3101,6 @@ abkommen_von-i-v-84 := np-pp-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-abkommen_von-i-v13 := np-pp-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "komm" >,
-   SYNSEM.LKEYS [ --COMPAGR d-n-g,
-                    --COMPFORM von-pform,
-                    --COMPOPT -,
-                    --SUBJOPT -,
-                    --VCOMPFORM ab-sp-form,
-                    --VCOMPKEY "_ab_x_sel_rel",
-                    KEYFORM sein-auxf,
-                    KEYREL "_ab+kommen_v_n-von-sein_rel",
-                    KEYSORT ment_communicat_poly,
-                    MCLASS vclass-irr ],
-   TOKENS.+LIST *native-trait-list* ].
-
 abkommensgegner-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Abkommensgegner" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
@@ -6298,20 +6284,6 @@ abweichen_von-i-v-273 := np-pp-particle-verb-le &
                     KEYFORM sein-auxf,
                     KEYREL "_ab+weichen_v_n-von-sein_rel",
                     KEYSORT situation,
-                    MCLASS vclass-irr ],
-   TOKENS.+LIST *native-trait-list* ].
-
-abweichen_von-i-v13 := np-pp-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "weich" >,
-   SYNSEM.LKEYS [ --COMPAGR d-n-g,
-                    --COMPFORM von-pform,
-                    --COMPOPT -,
-                    --SUBJOPT -,
-                    --VCOMPFORM ab-sp-form,
-                    --VCOMPKEY "_ab_x_sel_rel",
-                    KEYFORM sein-auxf,
-                    KEYREL "_ab+weichen_v_n-von-sein_rel",
-                    KEYSORT ment_communicat_poly,
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -86646,6 +86618,7 @@ dartmouth-ne := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 darueber-pav-mod := pron-mod-pp-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--FRAME-OK - ] &
  [ MORPH.LIST.FIRST.STEM < "darüber" >,
    SYNSEM.LKEYS [ KEYREL ueber_rel,
                     KEYSORT any-adj,
@@ -87598,6 +87571,7 @@ daviscupkollege-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 davon-pav-mod := pron-mod-pp-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--FRAME-OK - ] &
  [ MORPH.LIST.FIRST.STEM < "davon" >,
    SYNSEM.LKEYS [ KEYREL von_rel,
                     KEYSORT any-adj,
@@ -338883,7 +338857,10 @@ redefreiheit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; Bare reden and reden mit compete with the selected von / über frames.
+;;; Keep the latter distinct: dative von and accusative über.
 reden-itr := intrans-nerg-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--TOPIC-FRAME + ] &
  [ MORPH.LIST.FIRST.STEM < "red" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -338893,6 +338870,7 @@ reden-itr := intrans-nerg-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 reden-mit-v-5561 := np-pp-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--TOPIC-FRAME + ] &
  [ MORPH.LIST.FIRST.STEM < "red" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPFORM mit-pform,
@@ -338924,19 +338902,6 @@ reden-von-v-5565 := np-pp-verb-le &
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_reden_v_n-von-haben_rel",
-                    KEYSORT communicat_sit,
-                    MCLASS vclass-reg_+g ],
-   TOKENS.+LIST *native-trait-list* ].
-
-reden_about-var := np-pp-verb-le &
- [ MORPH.LIST.FIRST.STEM < "red" >,
-   SYNSEM.LKEYS [ --COMPAGR da-n-g,
-                    --COMPFORM ueber-von-pform,
-                    --COMPKEY _ueber-von_p_sel_rel,
-                    --COMPOPT -,
-                    --SUBJOPT -,
-                    KEYFORM haben-auxf,
-                    KEYREL "_reden_v_n-über-haben_rel",
                     KEYSORT communicat_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
@@ -355723,7 +355688,10 @@ sagen-dat-var := np-scomp-v2-np-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; Saying something does not by itself establish an object state.
+;;; Apply the same condition when an addressee is expressed.
 sagen-ditr-var := ditrans-nerg-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
  [ MORPH.LIST.FIRST.STEM < "sag" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --OCOMPAGR d-n-g,
@@ -355743,7 +355711,7 @@ sagen-int := np-int-clause-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-sagen-tr-var := trans-nerg-str-verb-le &
+sagen-tr-var := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "sag" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -398336,19 +398304,6 @@ stimmen-vvfin := intrans-theme-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-stimmen_think_about-var := np-pp-verb-le &
- [ MORPH.LIST.FIRST.STEM < "stimm" >,
-   SYNSEM.LKEYS [ --COMPAGR a-n-g,
-                    --COMPFORM fuer-gegen-pform,
-                    --COMPKEY _fuer-gegen_p_sel_rel,
-                    --COMPOPT -,
-                    --SUBJOPT -,
-                    KEYFORM haben-auxf,
-                    KEYREL "_stimmen_v_n-für-gegen-haben_rel",
-                    KEYSORT situation,
-                    MCLASS vclass-reg_+g ],
-   TOKENS.+LIST *native-trait-list* ].
-
 stimmenanteil-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stimmenanteil" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
@@ -411071,20 +411026,6 @@ teilnahmevoraussetzung-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_Teilnahmevoraussetzung_n_rel",
                     MCLASS nclass-9 ],
-   TOKENS.+LIST *native-trait-list* ].
-
-teilnehmen-an-i-v-6516 := np-pp-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "nehm" >,
-   SYNSEM.LKEYS [ --COMPAGR d-n-g,
-                    --COMPFORM an-pform,
-                    --COMPOPT -,
-                    --SUBJOPT -,
-                    --VCOMPFORM teil-sp-form,
-                    --VCOMPKEY "_teil_x_sel_rel",
-                    KEYFORM haben-auxf,
-                    KEYREL "_teil+nehmen_v_n-an-haben_rel",
-                    KEYSORT meeting_sit,
-                    MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
 teilnehmen_an-i-var := np-pp-particle-verb-le &
@@ -424003,6 +423944,7 @@ ueber-appr := comp-prep-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ueber-appr-dir-mod := wechsel-prep-le &
+ [ SYNSEM.LOC.CONT [ HOOK.INDEX.--FRAME-OK #frame, KEY.ARG2.SORT.--FRAME-GROUND #frame ] ] &
  [ MORPH.LIST.FIRST.STEM < "über" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
                     KEYREL "_ueber_p_dir_rel",
@@ -464822,6 +464764,7 @@ volvo-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 vom-apprart := mod-def-prep-le &
+ [ SYNSEM.LOC.CONT [ HOOK.INDEX.--FRAME-OK #frame, KEY.ARG2.SORT.--FRAME-GROUND #frame ] ] &
  [ MORPH.LIST.FIRST.STEM < "vom" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-mn,
                     KEYREL "_von_p_rel",
@@ -464910,6 +464853,7 @@ von_sdepr-appr-mod-n := noun-mod-prep-le &
    TOKENS.+LIST *native-trait-list* ].
 
 von_sdepr-appr-mod-v := verb-mod-prep-le &
+ [ SYNSEM.LOC.CONT [ HOOK.INDEX.--FRAME-OK #frame, KEY.ARG2.SORT.--FRAME-GROUND #frame ] ] &
  [ MORPH.LIST.FIRST.STEM < "von" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL von_rel,
@@ -487848,6 +487792,7 @@ worueber-rp-pp := relpron-pron-pp-le &
    TOKENS.+LIST *native-trait-list* ].
 
 worueber_dra-pwav := q-pron-adv-sym-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--FRAME-OK - ] &
  [ MORPH.LIST.FIRST.STEM < "worüber" >,
    SYNSEM.LKEYS [ ALTKEYREL "thing_rel",
                     KEYREL "_ueber_a_rel",
@@ -487894,6 +487839,7 @@ wovon-rp-pp := relpron-pron-pp-le &
    TOKENS.+LIST *native-trait-list* ].
 
 wovon_dra-pwav := q-pron-adv-sym-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--FRAME-OK - ] &
  [ MORPH.LIST.FIRST.STEM < "wovon" >,
    SYNSEM.LKEYS [ ALTKEYREL "thing_rel",
                     KEYREL "_von_a_rel",

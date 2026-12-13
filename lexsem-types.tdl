@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
 ;;; 2000-2002 Stefan Müller
@@ -1559,7 +1562,10 @@ d-pron-comp-pp-sem-type :=
 	   [pred "abstr_nom_rel"], [] !>].
 
 
+;;; Link the questioned referent to the selected preposition, as in
+;;; an overt PP. The PP event remains available for focus and SF.
 wh-pron-comp-pp-sem-type :=
+                           [ KEY.ARG2 #ind, ALTKEY.ARG0 #ind ] &
 			   pron-comp-pp-sem-type &
 			   wh-all-sem-temp &
 			   [ RELS <! [], [ PRED "thing_rel" ], [] !>].
