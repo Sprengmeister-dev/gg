@@ -1,4 +1,6 @@
 ;;; -*- mode: fundamental; coding: utf-8; indent-tabs-mode: t; -*-
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;;
 ;;; another shot at a finite-state language for preprocessing, normalization,
@@ -76,6 +78,8 @@
 >xml
 >latex
 >ascii
+;; Normalize before quote processing separates the clitic.
+!\b([Ss]timmt)’s\b			\1's
 >wiki
 
 ;;

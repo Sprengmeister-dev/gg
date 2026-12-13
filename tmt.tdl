@@ -1,4 +1,6 @@
 ;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 
 
@@ -122,7 +124,7 @@ meas_noun_ne := named_entity.
 ;; and (c) whether or not a token appears utterance-initial.
 ;;
 non_ne := token_class &
-[ +INITIAL luk ].
+[ +INITIAL luk, +TAG-ONSET bool ].
 non_alphanumeric := non_ne.
 alphanumeric := non_ne &
 [ +CASE token_case ].

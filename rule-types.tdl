@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -2845,129 +2847,47 @@ interjection-rule-coord := interjection-rule &
   ] > ].
 |#
 
-#|
-q-tag-rule :=
-	     collect-constr-2-liszt &  
-	     non-head-dtr-sign &
-	     headed-phrasal-sign &
-	     inher-anc-binary &
-	     [ synsem complete-synsem &
-		      [ loc [ cat.head turn-seq-head,
-			      coord -
-                 ],
-             lex -,
-             phrase +,
-             v2  #v2 
-           ],
-	       head-dtr #hd,
-	       NON-HEAD-DTR #non-head,
-  ARGS < #hd & [
-         synsem complete-synsem & [ 
-                  v2 #v2
-                ]
-         ],
-         #non-head &
-         [ synsem q-tag-synsem-syn &
-                  [ 
-                    lex +
-                  ],
-           key-arg +
-         ]
-	 >
-		      ].
+;;; Bind the tag's question to the entire host via a scoped MRS argument.
+;;; The tag contributes the relation; the host keeps its own sentence force.
+confirmation-tag-rule := collect-constr-2-liszt &
+  non-head-dtr-sign & headed-phrasal-sign & inher-anc-binary &
+  get-rpunct-msgpred-rule-type & attach-left-comma-rule-type &
+  [ SYNSEM complete-synsem &
+      [ LOC [ CAT.HEAD turn-seq-head, COORD -,
+              CONT [ HOOK [ LTOP #top, INDEX #question & [ SF pol-ques ] ],
+                     KEY #key ] ],
+        LEX -, PHRASE +, V2 #v2 ],
+    RESTR-COLL.SPANNING-ONLY +,
+    HEAD-DTR #host, NON-HEAD-DTR #tag,
+    C-CONT [ RELS <! !>, HCONS <! qeq & [ HARG #scope, LARG #body ] !> ],
+    ARGS < #host & [ SYNSEM complete-synsem &
+                       [ V2 #v2, NONLOC contains-no-slash,
+                         LOC.CONT.HOOK.LTOP #body ] ],
+           #tag & init_punctuation_qmark_rule &
+                  [ TOKENS.+LIST.FIRST.+CLASS.+TAG-ONSET +,
+                    SYNSEM q-tag-synsem-syn &
+                      [ LEX +, LOC.CONT [ HOOK [ LTOP #top, INDEX #question ],
+                                          KEY #key & [ PRED "q-tag", ARG1 #scope ] ] ],
+                    KEY-ARG + ] > ].
 
+;;; Keep the four host classes disjoint. In GG 1311 a completed V1 question
+;;; has already passed through yes-no-q-rule and carries V2 v2.
+q-tag-rule-decl-imp := confirmation-tag-rule &
+  [ ARGS < head-filler-rule-type &
+             [ SYNSEM [ LOC [ CAT.HEAD initial_+_fin-verb-head,
+                              CONT.HOOK.INDEX.SF prop-or-comm ], V2 v2 ] ], [] > ].
 
-basic-q-tag-rule-decl-imp := q-tag-rule & 		
-		       [ SYNSEM.LOC.CONT [ hook [ltop #h0,
-						 INDEX #qi],
-					   KEY #key,
-					   MODCONT #modcont ],
-			 NON-HEAD-DTR.SYNSEM.LOC.CONT 
-					 [hook [ltop #h0,
-						index #qi],
-					  KEY.ARG1 #i 
-					      ],
-			 HEAD-DTR [c-cont [MESSAGE #subm,
-					   RELS.list <#subm, ...>],  
-				   SYNSEM.LOC.CONT 
-					  [hook [ltop #h2],
-					   MESSAGE #subm & 
-						[pred prop_imp_m_rel,
-						 arg0 #i,
-						 LBL #h2],
-					   KEY #key,
-					   MODCONT #modcont ]],
-			 C-CONT [RELS <! #m & [PRED int_m_rel,
-					       LBL #h0,
-					       arg0 #i,
-					       marg #h2]!>,
-				 HCONS <! !>],
-			 args <[synsem [loc.cat.head initial_+_fin-verb-head,
-					v2 v2
-						     ]
-				       ] , []> ].
+q-tag-rule-quest := confirmation-tag-rule &
+  [ ARGS < yes-no-q-rule, [ SYNSEM.LOC.CONT.KEY.CARG "oder_nicht" ] > ].
 
-q-tag-rule-decl-imp := basic-q-tag-rule-decl-imp &
-		       get-rpunct-msgpred-rule-type &
-		       attach-left-comma-rule-type.
+q-tag-rule-non-v := confirmation-tag-rule &
+  [ ARGS < [ VF -, SYNSEM.LOC.CAT [ HEAD prd-adj-head & non-verbal-root-head,
+                                    SUBCAT <! !> & [ LAST *null* ], VCOMP <> ] ], [] > ].
 
-basic_q-tag-rule-quest := q-tag-rule & 
-		    [ SYNSEM.LOC.CONT [ hook[ltop #h0,
-					     INDEX #tagi],
-					KEY #key,
-					MODCONT #modcont ],
-		      NON-HEAD-DTR.SYNSEM.LOC.CONT 
-				      [hook [index #tagi,
-					     ltop #h2],
-				       key.arg1 #i],
-		      HEAD-DTR.SYNSEM.LOC.CONT 
-				      [hook [ltop #h2,
-					     INDEX #i & [e imp+prs-ind+pst]],
-				       KEY #key,
-				       MODCONT #modcont ],
-		      C-CONT [RELS <! #m & [pred  int_m_rel,
-					    LBL #h0,
-					    ARG0 event & #i,
-					    marg #h2]!>,
-			      HCONS <!  !>],
-		      args <[synsem [
-	loc.cat.head initial_+_fin-verb-head,
-				     v2 non_v2
-	]
-				    ] , []> ].
-
-
-q-tag-rule-quest := basic_q-tag-rule-quest &
-		    get-rpunct-msgpred-rule-type &
-		    attach-left-comma-rule-type.
-
-basic-q-tag-rule-non-v := q-tag-rule & [C-CONT [RELS <! !>,
-					   HCONS <! !>],
-				  ARGS < [
-  synsem.loc [ cat.head non-verbal-root-head,
-            ]
- ], [] > ].
-
-
-q-tag-rule-non-v := basic-q-tag-rule-non-v &
-		    get-rpunct-msgpred-rule-type &
-		    attach-left-comma-rule-type.
-
-basic-q-tag-rule-coord := q-tag-rule & [
-  C-CONT [RELS <! !>,
-	  HCONS <! !> ], 
-  ARGS < [
-  synsem.loc [ cat.head basic-coord-head & [ 
-                        spec complete-synsem,
-                        coordform normal-coord
-                        ],
-            ]
- ], [] > ].
-
-q-tag-rule-coord := basic-q-tag-rule-coord &
-		    get-rpunct-msgpred-rule-type &
-		    attach-left-comma-rule-type.
-|#
+q-tag-rule-coord := confirmation-tag-rule &
+  [ ARGS < basic-coordination-rule-type &
+             [ SYNSEM [ LOC [ CAT.HEAD initial_+_fin-verb-head,
+                              CONT.HOOK.INDEX.SF prop-or-comm ], V2 v2 ] ], [] > ].
 
 extraposition-rule-type :=
   headed-binary-rule & [

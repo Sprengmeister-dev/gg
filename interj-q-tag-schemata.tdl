@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -16,6 +18,8 @@ interjection-rule-non-v := interjection-rule-non-v.
 
 interjection-rule-coord := interjection-rule-coord.
 
+|#
+
 q-tag-rule  := q-tag-rule-decl-imp.
 
 q-tag-rule-v-fst := q-tag-rule-quest.
@@ -23,5 +27,3 @@ q-tag-rule-v-fst := q-tag-rule-quest.
 q-tag-rule-non-v := q-tag-rule-non-v.
 
 q-tag-rule-coord := q-tag-rule-coord.
-
-|#

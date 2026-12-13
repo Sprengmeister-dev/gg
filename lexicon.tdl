@@ -1,3 +1,5 @@
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 Collage-Station-ne := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "College-", "Station"  >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
@@ -296792,10 +296794,10 @@ nicht-verstehen-n := count-noun-le &
 
 nicht_wahr-itj := q-tag-le &
  [ MORPH.LIST.FIRST.STEM < "nicht", "wahr" >,
-   SYNSEM.LKEYS [ KEYREL "excl_x_rel",
+   SYNSEM.LKEYS [ KEYREL "q-tag",
                     KEYTAG "nicht_wahr",
                     MCLASS pclass ],
-   TOKENS.+LIST *native-trait-list* ].
+   TOKENS.+LIST *native-trait-list* & [ REST.FIRST.+CLASS.+CASE non_capitalized+lower ] ].
 
 nichtarierin-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Nichtarierin" >,
@@ -303286,7 +303288,7 @@ oder-nd := proper-noun-det-le &
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT geo_location,
                     KEYTAG "oder" ],
-   TOKENS.+LIST *native-trait-list* ].
+   TOKENS.+LIST *native-trait-list* & [ FIRST.+CLASS.+CASE capitalized ] ].
 
 oder-q-tag := q-tag-le &
  [ MORPH.LIST.FIRST.STEM < "oder" >,
@@ -303297,10 +303299,10 @@ oder-q-tag := q-tag-le &
 
 oder_nicht-itj := q-tag-le &
  [ MORPH.LIST.FIRST.STEM < "oder", "nicht" >,
-   SYNSEM.LKEYS [ KEYREL "excl_x_rel",
+   SYNSEM.LKEYS [ KEYREL "q-tag",
                     KEYTAG "oder_nicht",
                     MCLASS pclass ],
-   TOKENS.+LIST *native-trait-list* ].
+   TOKENS.+LIST *native-trait-list* & [ REST.FIRST.+CLASS.+CASE non_capitalized+lower ] ].
 
 oder_so-itj := q-tag-le &
  [ MORPH.LIST.FIRST.STEM < "oder", "so" >,
@@ -503806,3 +503808,9 @@ zürcher-unflex-att := adj-non-prd-unflex-le &
    SYNSEM.LKEYS [ KEYREL "_üppig_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
+
+stimmts-q-tag := q-tag-le &
+ [ MORPH.LIST.FIRST.STEM < "stimmt's" >,
+   SYNSEM [ LKEYS [ KEYREL "q-tag", KEYTAG "stimmt's", MCLASS pclass ],
+            LOC.CONT.HOOK.INDEX.SF pol-ques ],
+   TOKENS.+LIST *native-trait-list* & [ FIRST.+FORM "stimmt's?" ] ].
