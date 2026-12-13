@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 2005-2006 Berthold Crysmann
@@ -188,6 +190,7 @@ old2new_pre_prefix_infl_rule :=
 %prefix (miss miß)
 		    pre_infl_lrule & 
 		    [needs-affix +,
+		     TOKENS.+LIST.FIRST.+TRAIT direct_trait,
 		     new-orth -,
 		     args < stem-or-lex-sign & [new-orth +]>].
 
@@ -196,6 +199,7 @@ old2new_pre_infl_rule :=
 %suffix (f ph) (fier phier)
 		    pre_infl_lrule & 
 		    [needs-affix +,
+		     TOKENS.+LIST.FIRST.+TRAIT direct_trait,
 		     new-orth -,
 		     args <stem-or-lex-sign & [new-orth +]>].
 
@@ -204,6 +208,7 @@ old2new_sign_infl_rule :=
 %suffix (ss ß) (f ph) 
 		    old2new_infl_sign & 
 		    [needs-affix +,
+		     TOKENS.+LIST.FIRST.+TRAIT direct_trait,
 		     new-orth -,
 		     args <stem-or-lex-sign & [new-orth +]>].
 
@@ -211,6 +216,7 @@ old2new_post_infl_rule :=
 %suffix (ss ß) (sst ßt) (sste ßte) (ssten ßten) (sstest ßtest)
 		    old2new_post_infl_lrule & 
 		    [needs-affix +,
+		     TOKENS.+LIST.FIRST.+TRAIT direct_trait,
 		     new-orth -,
 		     args < [morph <! [head.mclass vclass-irr] !>,
 			     new-orth +]>].

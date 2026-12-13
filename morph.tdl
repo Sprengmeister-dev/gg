@@ -1885,6 +1885,10 @@ vclass-reg_-g := vclass-reg & [p -].
 
 vclass-irr := vclass.
 
+;; Strong inseparable derivatives share finite alternations with the
+;; base verb, but cannot take the base verb's ge- participle.
+vclass-irr-no-ge := vclass-irr & [ p - ].
+
 ; Adj classes
 
 ;; Restrict adjective-derived manner readings. Temporal particles such

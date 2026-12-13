@@ -9,6 +9,7 @@ Independent changes by Nicolai Kilian. See the [research note](docs/imperatives.
 - Extend short imperative forms and correct valence for *zusehen*, *zuhören* and *aufgeben*.
 - Add 65 regression cases and repeat the previous 387-input comparison.
 - Check capitalization during parsing. The [capitalization study](docs/capitalization.md) includes 60 regression cases and a comparison of 540 inputs before and after this change.
+- Support [Swiss spelling and irregular participles](docs/swiss.md), correct auxiliary selection and add 61 regression inputs.
 
 ## GG 1313 · 2026-12-13
 

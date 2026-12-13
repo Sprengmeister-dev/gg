@@ -1,4 +1,6 @@
 ;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
@@ -16,3 +18,16 @@ downcase_tmr := one_one_form_tmt &
              +TRAIT native_trait, +CLASS non_ne, +TNT null_tnt, +STAG #stag ] > ,
   +OUTPUT < [ +FORM "${lc(I1:+FORM:1)}", +STAG #stag] > ].
 
+
+;; Swiss ss can also stand for ß. Preserve the original lookup path
+;; (Masse vs. Maße), case, lexical CARG and source span. Do this after
+;; downcasing, without creating any extra guessed name or POS tokens.
+swiss_ss_tmr := swiss_variant_tmt &
+[ +CONTEXT < [ +FORM ^([^ß]*)ss([^ß]*)$ ] >,
+  +OUTPUT < [ +FORM "${C1:+FORM:1}ß${C1:+FORM:2}" ] > ].
+
+;; Also try the first site in Süsswasser, Wasserstrasse and overlapping
+;; triples like Grossstadt. At most two alternatives per original token.
+swiss_first_ss_tmr := swiss_variant_tmt &
+[ +CONTEXT < [ +FORM ^([^ß]*?)ss(s[^ß]*|[^ß]*ss[^ß]*)$ ] >,
+  +OUTPUT < [ +FORM "${C1:+FORM:1}ß${C1:+FORM:2}" ] > ].

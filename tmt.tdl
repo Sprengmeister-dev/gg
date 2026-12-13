@@ -350,3 +350,17 @@ known_word_filter := lexical_filtering_rule &
                TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait ] > ] >,
   +OUTPUT < >, +POSITION "I1@C1" ].
+
+;; Swiss lookup alternatives retain their surface token properties.
+;; Only direct dictionary lookup may feed the legacy old spelling rules.
+swiss_trait := native_trait.
+direct_trait := native_trait.
+
+swiss_variant_tmt := token_mapping_rule &
+[ +CONTEXT < [ +TRAIT native_trait, +CLASS #class & non_ne,
+               +ID #id, +FROM #from, +TO #to, +CARG #carg,
+               +PRED #p, +TNT #tnt, +STAG #stag, +MAL #mal ] >,
+  +OUTPUT < [ +TRAIT swiss_trait, +CLASS #class,
+              +ID #id, +FROM #from, +TO #to, +CARG #carg,
+              +PRED #p, +TNT #tnt, +STAG #stag, +MAL #mal ] >,
+  +POSITION "O1@C1" ].
