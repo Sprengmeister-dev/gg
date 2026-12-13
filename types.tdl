@@ -2208,7 +2208,7 @@ prep-or-postp-head :=
   noun-or-prep-or-postp-head &
   extrapos_head.
 
-prep-head :=
+prep-head := [ --PP-ADJ nf-pp ] &
   prep-or-postp-head &
   noun-or-prep-head.
 

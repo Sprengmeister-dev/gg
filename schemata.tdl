@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -245,7 +247,9 @@ vcomp-participle := vc-participle-rule &
 		     head-dtr [synsem.loc.cat [subcat.list <>,
 					       vcomp <[loc.cat.subcat.list #sc]>]]].
 
-vcomp-h-0 := vc-head-rule & 
+vcomp-h-0 := vc-head-rule &
+    [ NON-HEAD-DTR.SYNSEM.LOC.--LOW-ADJ.--OVERT-FORM #vf,
+      HEAD-DTR.SYNSEM.LOC.CAT.HEAD.VFORM #vf ] &
                          [synsem.loc.cat.subcat.list #sc,
                           head-dtr [synsem.loc.cat [subcat.list <>,
                                                  vcomp <[loc.cat.subcat.list #sc]>]]].
@@ -273,7 +277,9 @@ vcomp-h-4 := vc-head-rule &
 
 h-isect := h-isect-rule.
 
-isect-h := isect-h-rule.
+isect-h := isect-h-rule &
+    [ SYNSEM.LOC.--LOW-ADJ #pp,
+      NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--PP-ADJ #pp ].
 
 scop-h := scop-h-rule.
 
@@ -553,7 +559,10 @@ eps-vcomp-1:= eps-vc-rule-1+ &
 
 
 
-eps-vcomp-0 := restr-eps-vc-rule & 
+;;; The finite auxiliary is in the left bracket. Allow the PP above
+;;; this step, where it still modifies the very same event.
+eps-vcomp-0 := restr-eps-vc-rule &
+    [ ARGS.FIRST.SYNSEM.LOC.--LOW-ADJ.--OVERT-FORM *undef* ] &
                  [synsem.loc.cat [head.v1.cat [subj *eps-1-list*,
                                               subcat.list <>],
                                   subcat.list #sc & *eps-3-list*],

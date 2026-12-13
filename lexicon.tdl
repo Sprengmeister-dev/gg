@@ -53,14 +53,17 @@ JoeBob-ne := proper-noun-name-le &
 
 
 haben-aux-gen := haben-temp-le &
+ [ SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.--LOW-ADJ nf-aux ] &
  [ MORPH.LIST.FIRST.STEM < "hab" >,
    TOKENS.+LIST *native-trait-list* ].
 
 sein-aux-gen := sein-perfect-le &
+ [ SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.--LOW-ADJ nf-aux ] &
  [ MORPH.LIST.FIRST.STEM < "sei" >,
    TOKENS.+LIST *native-trait-list* ].
 
 werden-aux-gen := werden-aux-le &
+ [ SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.--LOW-ADJ nf-aux ] &
  [ MORPH.LIST.FIRST.STEM < "werd" >,
    TOKENS.+LIST *native-trait-list* ].
 
@@ -70,6 +73,7 @@ sein-pas-gen := sein-pas-le &
    TOKENS.+LIST *native-trait-list* ].
 
 werden-pas-gen := werden-pas-le &
+ [ SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.--LOW-ADJ nf-aux ] &
  [ MORPH.LIST.FIRST.STEM < "werd" >,
    TOKENS.+LIST *native-trait-list* ].
 

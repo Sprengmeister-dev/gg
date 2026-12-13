@@ -10,9 +10,18 @@
 
 ;;; Copyright: DFKI GmbH
 
+;;; Normal form for PP attachment in transparent verb clusters.
+;;; The meet of nf-pp and nf-aux requires an overt finite selector.
+;;; A fronted phrase has no local selector, so its form stays open.
+nf-site := *avm* & [ --OVERT-FORM *top* ].
+nf-aux := nf-site.
+nf-pp := nf-site.
+nf-pp-aux := nf-pp & nf-aux & [ --OVERT-FORM fin-sm ].
+
 head := 
 	--zu-type &
-	[_V1-HD *top*,
+	[--PP-ADJ *top*,
+	 _V1-HD *top*,
 	 mod     *top*,
 	 v1      *top*,
 	 prd     bool,
@@ -58,7 +67,8 @@ local-type := *avm*.
 
 local_min := 
 	     local-type & 
-	     [ADJ-ORTH token_case,
+	     [--LOW-ADJ *top*,
+	      ADJ-ORTH token_case,
 	      cat cat_min,
 	      cont *avm*].
 
