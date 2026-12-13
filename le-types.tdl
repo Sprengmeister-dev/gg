@@ -1007,6 +1007,13 @@ trans-nerg-str-verb-le :=
 nonresult-transitive-le := trans-nerg-str-verb-le &
     [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ].
 
+;;; Activity senses for which an object state with lexical haben
+;;; requires an independent patient. Only the secondary-predicate rule
+;;; transmits the host's positive state demand to --STATE-OK.
+independent-state-transitive-le := trans-nerg-str-verb-le &
+    [ SYNSEM.LOC.CONT [ HOOK.INDEX.--STATE.--STATE-OK #independent,
+                        KEY.ARG2.--INDEPENDENT-PATIENT #independent ] ].
+
 trans-nerg-str-no-refl-verb-le :=
 				 trans-nerg-str-verb-le &
 				 [SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind].

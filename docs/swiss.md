@@ -16,6 +16,6 @@ A review of lexical stems, inflection classes and participle suffixes identified
 
 ## Verification
 
-Run the [regression suite](../tests/README.md). The 61 new inputs compare raw MRS multisets for spelling pairs after removing character offsets. They also check historical alternatives, auxiliary selection, capitalization, comma placement and malformed participles. In the target sentence one derivation must combine interrogative *wissen*, *worüber*, reflexive *sich*, the topic-selecting verb and the perfect. Both spellings have four trees. The other three use the transitive entry. These tests preserve the distinction for further valence work.
+Run the [regression suite](../tests/README.md). The 61 new inputs compare raw MRS multisets for spelling pairs after removing character offsets. They also check historical alternatives, auxiliary selection, capitalization, comma placement and malformed participles. In the target sentence one derivation must combine interrogative *wissen*, *worüber*, reflexive *sich*, the topic-selecting verb and the perfect. At 5e9469c both spellings had four trees. The [reflexive object-state change](reflexive-state.md) retains three trees in two groups.
 
 The 540 inputs from imperative-comparison.tsv, attachment.tsv and imperative-cases.tsv retained 490 successful parses and 1,658 trees. The MRS multiset for each input matched the baseline. This comparison measures stability on previously tested inputs, not coverage in a representative Swiss corpus.

@@ -3,7 +3,7 @@ import re
 
 TARGET = 'Ich weiß nicht, worüber sie sich unterhalten haben.'
 PAIRS = {
-    TARGET: 4,
+    TARGET: 3,
     'Ich weiß es nicht.': 1,
     'Weiß er das?': 1,
     'Er weiß, dass sie isst.': 4,
@@ -78,6 +78,11 @@ def check(rows):
         if len(results[text]) != count or meanings(results[text]) != meanings(results[alt]):
             yield f'{text} / {alt} Expected {count} matching MRSs.'
     for text in (TARGET, TARGET.replace('ß', 'ss')):
+        if any('haben-t ' in row or 'parg_d_rel' in row for row in results[text]):
+            yield f'{text} Spurious reflexive object state.'
+        if sum('unterhalten-v-6898 ' in row and 'haben-aux-gen ' in row
+               for row in results[text]) != 2:
+            yield f'{text} Expected both transitive perfect derivations.'
         required = ('wissen-int ', 'worueber-pav-mod ', 'sich-refl ', 'unterhalten_ueber-var ',
                     'perfective-non-fin-lrule ', '_unterhalten_v_n-refl-über-haben_rel')
         if not any(all(tag in row for tag in required) for row in results[text]):

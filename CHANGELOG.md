@@ -10,6 +10,7 @@ Independent changes by Nicolai Kilian. See the [research note](docs/imperatives.
 - Add 65 regression cases and repeat the previous 387-input comparison.
 - Check capitalization during parsing. The [capitalization study](docs/capitalization.md) includes 60 regression cases and a comparison of 540 inputs before and after this change.
 - Support [Swiss spelling and irregular participles](docs/swiss.md), correct auxiliary selection and add 61 regression inputs.
+- Restrict the [reflexive object-state reading](docs/reflexive-state.md) of transitive *unterhalten* while retaining both perfect readings.
 
 ## GG 1313 · 2026-12-13
 

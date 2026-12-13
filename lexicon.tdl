@@ -438435,7 +438435,7 @@ unterhalt-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unterhalten-v-6898 := trans-nerg-str-verb-le &
+unterhalten-v-6898 := independent-state-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "unterhalt" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,

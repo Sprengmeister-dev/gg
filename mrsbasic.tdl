@@ -24,8 +24,11 @@ modal-type := *avm* &
  [ MODAL bool ].
 
 
+;;; Keep this on individual to avoid coercing an unbound patient to
+;;; ref-ind. Only refl_ind rules out an independent patient here.
 individual :=
 	     handle_or_individual &
+	     [ --INDEPENDENT-PATIENT bool ] &
 	     --top-type &
 	     --bnd-type &
 	     sort-type &  [--sind *sort*,
@@ -211,7 +214,7 @@ qeq := outscopes &
 ref-ind := index & ref-ind-or-event.
 expl-ind := index.
 
-refl_ind := ref-ind.
+refl_ind := ref-ind & [ --INDEPENDENT-PATIENT - ].
 non_refl_ind := ref-ind.
 
 ref-ind-or-event := individual. 
