@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -1232,7 +1234,10 @@ participle-bse-rule :=
 
 
 
+;; Secondary predicates modify a verbal host. A copula projecting
+;; another adjective cannot supply a second host.
 secondary-predication-lrule :=
+                              [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD verb-head & [ _V1-HD.PRD - ] ] &
 			      *constr-lrule* &
 			      basic-punct-lrule &
 			      inher-nonloc &
@@ -1991,7 +1996,10 @@ norm-adj-non-prd-lrule-comp :=
 			      norm-adj-non-prd-lrule &
 			      adj-comp-flex-lrule.
 
+;; Inflection alone supplies no list separator. Punctuation suffixes
+;; introduce a new right boundary. Leave final force underspecified.
 adj-inflr :=
+            [ SIGNPUNCT.RPUNCT.--COORD-SEP - ] &
 	    spell-lrule &
 	    basic-punct-lrule &
 	    lexical-sign &
@@ -2019,6 +2027,8 @@ adj-inflr :=
 		    ].
 
 attr-adj-inflr :=
+                 [ MORPH.LIST.FIRST.STEM.CLASS.+CASE #orth,
+                   SYNSEM.LOC.ADJ-ORTH #orth ] &
 		 adj-inflr &
 		 [synsem.loc.cont.hook.xarg [--cas.first #cas ,
 					     png   #png],

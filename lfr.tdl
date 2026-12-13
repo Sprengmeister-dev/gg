@@ -1,4 +1,6 @@
 ;;; -*- Mode: tdl; Coding: utf-8; indent-tabs-mode: nil; -*-
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;;
 ;;; upon completion of `lexical parsing' (i.e. application of lexical rules
@@ -111,6 +113,18 @@ verb_generic_non_ne+native_lfr := lexical_filtering_rule &
   +POSITION "I1@C1" ].
 
 
+
+;;
+;; Remove a capitalized name on a lowercase token only if another
+;; native entry covers the same span. Keep mixed-case brand names.
+lowercase-native-name_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+  +INPUT < [ TOKENS.+LIST < [ +CLASS.+CASE non_capitalized+lower,
+                              +TRAIT native_trait ] >,
+             SYNSEM.LOC.CONT.KEY [ PRED named_rel,
+                                   CARG ^[[:upper:]][[:alpha:]]+$ ] ] >,
+  +OUTPUT < >,
+  +POSITION "I1@C1" ].
 
 ;;
 ;; a native name, however, should suppress generic names, even NE ones.  this

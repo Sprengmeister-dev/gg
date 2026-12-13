@@ -534,7 +534,11 @@ np-n1-head-rule-type :=
 					].
 
 
+;; Preserve spelling across the silent noun. Only a silent determiner
+;; relays it to the bare NP, leaving overtly determined ellipses free.
 empty-noun-modifier-rule-type :=
+                                [ SYNSEM.LOC.ADJ-ORTH #orth,
+                                  ARGS.FIRST.SYNSEM.LOC.ADJ-ORTH #orth ] &
 				inher-anc-unary &
 				inher-nonloc-unheaded-unary-rule  &
 				self-less-rule-type &
@@ -592,6 +596,8 @@ price-pp-noun-rule-type :=
   ].
 
 empty-det-rule-type :=
+                      [ SYNSEM.LOC.ADJ-ORTH #orth,
+                        ARGS.FIRST.SYNSEM.LOC.ADJ-ORTH #orth ] &
 		      anc-intro-sign &
 		      inher-anc-unary &
 		      headed-unary-rule &
@@ -919,19 +925,20 @@ v1-s-rule-type :=
 		   cf-s-rule-type &
 		   no-commapair-binary-rule-type &
 		   [head-dtr [synsem.loc [cont [hook.index #e,
-						rels.list <[], ... >],
+						rels gg-content-verb-rels],
 					  cat [head initial_+_fin-verb-head & [aux -],
 					       subcat.list <[loc [cont.hook.index #e,
 								  cat.head eps-verb-head ]]>]]]].
 
+;; Require an empty lexical contribution and a shared LTOP. Requiring
+;; AUX + as well would exclude mixed coordinations under CAT sharing.
 aux-s-rule-type := cf-s-rule-type &
 		   no-commapair-binary-rule-type &
 		   [synsem.loc.cat.--ucomps #--uc,
 	            head-dtr [synsem.loc [cont [hook [index #e,
 						      ltop #l],
 						rels <! !>],
-					  cat [head initial_+_fin-verb-head &
-						    [aux +],
+					  cat [head initial_+_fin-verb-head,
 					       subcat.list <[loc [cont.hook [index #e,
 									     ltop #l],
 								  cat.head eps-verb-head ]]>]]],
@@ -1280,7 +1287,10 @@ coord-comp-nonfin-rule-type := coord-comp-rule-type &
 									  mood #m ] ] ]
 			      ].
 
+;; Finite clauses already have their own coordination rule. PRD alone
+;; is underspecified on finite verbs and would let them enter both paths.
 coord-comp-prd-rule-type := coord-comp-rule-type &
+                             [ NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD non-verbal-head ] &
 			     [synsem [ loc [coord na,
 					  uniagr._cas <#c . case-list>],
 				       PUNCT.--LEFT_SISTER_RPUNCT non_v2 ],
@@ -1391,7 +1401,11 @@ uc-h-rule-type :=
                  non-head-dtr [synsem saturated-synsem
                           ]].
 
+;; A modifier preserves its head's spelling (e.g. sehr muede).
+;; Keep it outside CAT, which is shared in adjective coordination.
 general-h-a-rule-type :=
+                        [ SYNSEM.LOC.ADJ-ORTH #orth,
+                          HEAD-DTR.SYNSEM.LOC.ADJ-ORTH #orth ] &
 			self-less-rule-type &
 			inher-anc-binary &
                         headed-binary-rule &
@@ -1658,12 +1672,17 @@ filler-head-get-rpunct-msgpred-rule-type := basic-additional-get-rpunct-msgpred-
 					    [ SYNSEM.V2 v2,
 					      ARGS < head-filler-rule-type & [SYNSEM.V2 v2]  > ].
                                   
+;; A V2 coordination gets its sentence force via coord-get-rpunct-msgpred.
 imp-get-rpunct-msgpred-rule-type := basic-additional-get-rpunct-msgpred-rule-type &
+                                             [ ARGS.FIRST.SYNSEM.V2 non_v2 ] &
 					     [ ARGS < [synsem.loc.CONT.HOOK.INDEX.SF comm,
 						       RESTR-COLL.got-rpunct-msgpred -
 						       ] > ].
 
+;; V2 coordination cannot inherit command force from an ambiguous
+;; final verb. Imperatives have their own force rule.
 coord-get-rpunct-msgpred-rule-type := basic-additional-get-rpunct-msgpred-rule-type &
+                                      [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ] &
 				      [ SYNSEM.V2 v2,
 					ARGS < basic-coordination-rule-type & [SYNSEM.V2 v2]> ].
 
@@ -2442,6 +2461,7 @@ recursive-ev-coord-rule-type := temp-coordination-rule-type &
   ].
 
 recursive-ev-coord-punct-rule-type := recursive-ev-coord-rule-type &
+                                      [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--COORD-SEP + ] &
 				      attach-left-comma-or-semicol-rule-type.
 
 recursive-nom-coord-rule-type :=

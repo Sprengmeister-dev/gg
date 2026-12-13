@@ -353311,6 +353311,13 @@ rund-sp_-vc := prefix-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
+;; Approximation inside an NP, including after an overt determiner.
+rund_card := pre-grad-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "rund" >,
+   SYNSEM [ LOC.CAT.HEAD.MOD cardinal-number-synsem,
+            LKEYS [ KEYREL "_rund_ungef_a_rel", MCLASS pclass ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
 rund_np := dim-grad-np-abbrev-le &
  [ MORPH.LIST.FIRST.STEM < "rund" >,
    SYNSEM.LKEYS [ KEYREL "_rund_ungef_a_rel",

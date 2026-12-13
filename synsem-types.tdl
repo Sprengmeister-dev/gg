@@ -12,7 +12,8 @@
 
 head := 
 	--zu-type &
-	[mod     *top*,
+	[_V1-HD *top*,
+	 mod     *top*,
 	 v1      *top*,
 	 prd     bool,
 	 extra   luk,
@@ -57,7 +58,8 @@ local-type := *avm*.
 
 local_min := 
 	     local-type & 
-	     [cat cat_min,
+	     [ADJ-ORTH token_case,
+	      cat cat_min,
 	      cont *avm*].
 
 local_min0 := 
@@ -440,7 +442,7 @@ basic_no_sign_punct := signpunct &
 
 no_sign_punct := basic_no_sign_punct & punctswitch.
 
-basic_punct_mark_min := *avm*.
+basic_punct_mark_min := *avm* & [ --COORD-SEP bool ].
 
 basic_punct_mark_min1 := basic_punct_mark_min &
 			 [ PUNCTACCURACY punctaccuracy ].

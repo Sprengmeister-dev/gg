@@ -3705,7 +3705,11 @@ copula-verb-lex :=
 
 
 
+;; Bare adjective nominalizations in an identity clause need nominal
+;; spelling. Overt determiners and lexical nouns do not pass this signal.
 copula-id-lex-synsem-syn :=
+  [ LOC.CAT [ SUBJ.FIRST.LOC.ADJ-ORTH capitalized,
+              SUBCAT.LIST.FIRST.LOC.ADJ-ORTH capitalized ] ] &
   copula-verb-synsem & [
   loc.cat [  subj   < saturated-ref-comp-noun-synsem & [ 
                            loc [cat [ head.cas struc-case,
@@ -3772,7 +3776,14 @@ copula-pp-lex :=
   ] ].
 
 
+;; The tail of a difference list can acquire the complement's relations.
+;; Mark the lexical contribution on the list itself, outside the CAT
+;; shared by conjuncts. A copula can then coordinate with a full verb.
+gg-empty-verb-rels := *diff-list* & <! !>.
+gg-content-verb-rels := *diff-list* & [ LIST < [], ... > ].
+
 copula-kopula-lex :=
+  [ SYNSEM.LOC.CONT.RELS gg-empty-verb-rels ] &
   copula-verb-lex &
   [ synsem copula-synsem-sem &
            [ loc [ cat [ subj #subj,
@@ -6576,7 +6587,10 @@ post-grad-verb-mod-adv-head :=
                              post-grad-adv-head.
 
 
+;; Attach degree modifiers to the predicate. The epsilon verb in
+;; the split verb construction already projects that same predicate.
 intersect-a-adv-v-grad-part-syn :=
+                                  [ LOC.CAT.HEAD.MOD.LOC.CAT.HEAD._V1-HD.PRD - ] &
 				  saturated-modifier-synsem & 
 				  [loc.cat.head grad-adv-head ].
 

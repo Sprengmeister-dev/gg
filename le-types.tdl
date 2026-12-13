@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 2005-2006 Berthold Crysmann
@@ -220,7 +222,9 @@ iterative-adv-le := iterative-adv-lex &
 		    [ synsem [ loc.cont.altkey.carg #num,
 			       lkeys.keytag #num ] ].
 
-basic-temp-adv-le := 
+;; Avoid a second attachment to the projection of a predicative AP.
+basic-temp-adv-le :=
+                     [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD._V1-HD.PRD - ] &
 		     intersect-adv-lex &
 		     reg-keyrel-lex.
 
