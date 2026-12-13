@@ -982,6 +982,10 @@ trans-nerg-str-verb-le :=
 						  arg2 #ref2 ]
 						 ]]]].
 
+;;; This sense supplies no result state of its object on its own.
+nonresult-transitive-le := trans-nerg-str-verb-le &
+    [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ].
+
 trans-nerg-str-no-refl-verb-le :=
 				 trans-nerg-str-verb-le &
 				 [SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind].

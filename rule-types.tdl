@@ -1448,6 +1448,8 @@ general-h-a-rule-type :=
                                 ].
 
 general-h-isect-rule-type :=
+    [ NON-HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #ev,
+      HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX #ev ] &
 			    head-mod-liszt-2-rule &
 			    general-h-a-rule-type & 
 			    inher-ltops &
@@ -1459,7 +1461,11 @@ general-h-isect-rule-type :=
 							     LTOP #t,
 							     INDEX #i]]]. 
 
+;;; Scope preserves the controller. An intersective modifier can
+;;; instead form a frame adjunct, as in "so gesehen".
 general-h-scop-rule-type :=
+    [ SYNSEM.LOC.CAT.--SEC-HOST #host,
+      HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #host ] &
 			    head-mod-liszt-2-rule &
 			    general-h-a-rule-type & 
 			    [synsem.loc.cont [hook [XARG #xarg,
@@ -2984,6 +2990,8 @@ v-extra-a-rule-type :=
 
 
 super-adj-slash-intro-rule :=
+    [ SYNSEM [ NONLOC.SLASH.LIST.FIRST.CAT.--SEC-HOST #e,
+               LOC.CONT.HOOK.INDEX #e ] ] &
 			     cle-unary-rule &
 			     self-less-rule-type &
 			     inher-anc-slash &

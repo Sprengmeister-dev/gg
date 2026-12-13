@@ -104,6 +104,10 @@ wie-attribution-marker := *dummy* &
  [ SYNSEM.LKEYS.MCLASS pclass, MORPH.LIST.FIRST.STEM < "wie" >,
    SYNSEM.LOC.CAT.HEAD gg-as-head, TOKENS.+LIST *native-trait-list* ].
 
+list-colon := gg-delimiter-le &
+ [ MORPH.LIST.FIRST.STEM < "_list_colon_" >, SYNSEM.LOC [ CAT.HEAD gg-list-colon-head, CONT [ RELS <! !>, HCONS <! !> ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
 report-colon := gg-delimiter-le &
  [ MORPH.LIST.FIRST.STEM < "_report_colon_" >, SYNSEM.LOC.CAT.HEAD gg-colon-head,
    TOKENS.+LIST *native-trait-list* ].

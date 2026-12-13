@@ -42,6 +42,24 @@ dash-parenthesis := gg-supplement &
 
 nominal-attribution := gg-nominal-attribution.
 
+;; A supplementary adjective coordination follows a complete V2 clause.
+colon-adjective-list := gg-list-supplement &
+ [ LR lr-syntax_min,
+   RESTR-COLL.SPANNING-ONLY -,
+   SIGNPUNCT [ LPUNCT #lp, PAREN #pa, RPUNCT #rp, PAIRED #pp, PUNCTPAIR #pair ],
+   SYNSEM complete-synsem &
+          [ LOC [ CAT #cat, COORD #coord, CONT.HOOK #hook ], LEX -, PHRASE +, V2 v2 ],
+   C-CONT [ RELS <! [ PRED "parenthesis_rel", LBL #lbl, ARG0 event,
+                      ARG1 #host, ARG2 #list ] !>, HCONS <! !> ],
+   ARGS < head-filler-rule-type & [ SYNSEM complete-synsem &
+                   [ V2 v2, LOC [ CAT #cat & [ HEAD initial_+_fin-verb-head ], COORD #coord,
+                                 CONT.HOOK #hook & [ LTOP #lbl, INDEX #host & [ SF prop ] ] ] ],
+            SIGNPUNCT [ LPUNCT #lp, PAREN #pa, RPUNCT no_punct_min ] ],
+          [ SYNSEM.LOC.CAT.HEAD gg-list-colon-head, KEY-ARG + ],
+          basic-coordination-rule-type & [ SYNSEM complete-synsem &
+                   [ LOC [ CAT.HEAD prd-adj-head, COORD +, CONT.HOOK.INDEX #list ] ],
+            SIGNPUNCT [ RPUNCT #rp & period_punct_min, PAIRED #pp, PUNCTPAIR #pair ] ] > ].
+
 colon-statement := gg-colon-complement &
  [ ARGS < [], head-filler-rule-type >,
    SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].

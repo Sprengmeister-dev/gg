@@ -54623,7 +54623,7 @@ beobachten-pcv13 := np-scomp-nerg-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-beobachten-v13 := trans-nerg-str-verb-le &
+beobachten-v13 := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "beobacht" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -119898,7 +119898,7 @@ erblich-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-erblicken-v-2985 := trans-nerg-str-verb-le &
+erblicken-v-2985 := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "erblick" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -199623,7 +199623,7 @@ hoeren_auf-vvfin := np-pp-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-hoeren_trans-vvfin := trans-nerg-str-verb-le &
+hoeren_trans-vvfin := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "hör" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -224898,7 +224898,7 @@ kennen-sp_-vc := prefix-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-kennen-var := trans-nerg-str-verb-le &
+kennen-var := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "kenn" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -258660,7 +258660,7 @@ liebeler-ne := proper-noun-name-le &
                     KEYTAG "Liebeler" ],
    TOKENS.+LIST *native-trait-list* ].
 
-lieben-v13 := trans-nerg-str-verb-le &
+lieben-v13 := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "lieb" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -372075,7 +372075,7 @@ sehen-s-var := np-scomp-v2-nerg-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-sehen-trans-var := trans-nerg-str-verb-le &
+sehen-trans-var := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "seh" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,

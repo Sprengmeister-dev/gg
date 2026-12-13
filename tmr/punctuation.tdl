@@ -123,6 +123,20 @@ report_colon_tmr := token_mapping_rule &
                +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
    +POSITION "I1<I2<C1, O1@I1, O2@I2, O3@I1, O3@I2" ].
 
+;; A lowercase continuation can introduce a predicative list.
+list_colon_tmr := token_mapping_rule &
+ [ +CONTEXT < [ +FORM ^[[:lower:]].*$ ] >,
+   +INPUT < #left & [ +FORM ^([[:alpha:]]+)$, +FROM #a, +ID [ LIST #i, LAST #j ],
+                      +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ],
+            [ +FORM ":", +FROM #b, +TO #end, +ID #id & [ LIST #j, LAST #k ],
+              +CLASS #class, +TRAIT #trait, +PRED #pred, +CARG #carg, +TNT #tnt, +STAG #stag ] >,
+   +OUTPUT < #left,
+             [ +FORM "_list_colon_", +FROM #b, +TO #end, +ID #id,
+               +CLASS #class, +TRAIT #trait, +PRED #pred, +CARG #carg, +TNT #tnt, +STAG #stag ],
+             [ +FORM "${I1:+FORM:1}:", +FROM #a, +TO #end, +ID [ LIST #i, LAST #k ],
+               +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
+   +POSITION "I1<I2<C1, O1@I1, O2@I2, O3@I1, O3@I2" ].
+
 prefix_punctuation_tmr := two_one_final_form_tmt &
 [ +INPUT < [ +FORM ^([[({‘]+)$ ],
            [ +FORM ^(.+)$ ] >,

@@ -33,6 +33,9 @@ gg-inner-punct := gg-quoted-phrase &
 
 gg-basic-quote := gg-plain-quote & gg-inner-punct.
 
+gg-list-colon-head := dummy-head.
+gg-list-supplement := ternary-sign & collect-constr-3-liszt & get-rpunct-msgpred-rule-type.
+
 ;; The colon opens a complement. Only the matrix verb can license it.
 gg-colon-head := dummy-head.
 gg-report := grammar-rule &

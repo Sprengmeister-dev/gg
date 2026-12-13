@@ -24,7 +24,7 @@ subj-head :=
   subj-type.
 
 
-cat_min := *avm*.
+cat_min := *avm* & [ --SEC-HOST *top* ].
 cat_min0 := cat_min & head-type.
 cat_min1 := cat_min0  &
 	    subj-type  &

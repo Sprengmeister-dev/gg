@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 
 
@@ -43,6 +45,8 @@ wuerde-hv-vmfin := intrans-nerg-verb-le &
    TOKENS.+LIST.FIRST.+TRAIT native_trait ].
 
 haben-t := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CONT.KEY [ ARG0.--STATE [ --STATE-HOLDER #obj, --STATE-REQ + ],
+                         ARG2 #obj ] ] &
  [ MORPH.LIST.FIRST.STEM < "hab" >,
    SYNSEM [ LKEYS [ MCLASS vclass-irr,
 		    --COMPOPT -,

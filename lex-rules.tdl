@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -133,7 +135,13 @@ prd-secondary-predication-lrule :=
 			      [ARGS <[SYNSEM adj-prd-synsem & [LOC.CAT.HEAD [PRD +]]]>].
 
 
+;;; With lexical haben, the passive participle describes the object's
+;;; state. Keep this off the shared rule for adjectival depictives.
 participle-secondary-predication-lrule :=
+    [ SYNSEM.LOC.CAT.--SEC-HOST.--STATE
+          [ --STATE-REQ #state, --STATE-HOLDER #holder ],
+      ARGS.FIRST.SYNSEM.LOC.CONT.HOOK
+          [ INDEX.--STATE.--STATE-OK #state, XARG #holder ] ] &
 			      secondary-predication-lrule &
 			      [ARGS <[SYNSEM.LOC.CAT.HEAD mod-participle-head ]>].
 
