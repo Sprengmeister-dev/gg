@@ -73,7 +73,8 @@ local-type := *avm*.
 
 local_min := 
 	     local-type & 
-	     [--LOCAL-HOST *top*,
+	     [--GF-CONTRAST bool,
+              --LOCAL-HOST *top*,
 	      --COMPARISON *top*,
 	      --SUBJECT-ONLY bool,
               --BINDER-PNG *top*,

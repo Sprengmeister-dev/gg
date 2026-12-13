@@ -3630,7 +3630,9 @@ lexical-nerg-intr-verb-synsem :=
   lexical-nerg-intr-or-lex-verb-synsem &
   intr-verb-synsem.
 
+;;; An underspecified GF already unifies under ordinary coordination.
 log-subj-nerg-intr-or-lex-verb-synsem :=
+  [ LOC.CAT.SUBJ.FIRST.LOC.--GF-CONTRAST - ] &
   log-subj-verb-synsem & 
   lexical-nerg-intr-or-lex-verb-synsem.
 

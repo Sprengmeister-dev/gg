@@ -72,7 +72,7 @@ schreiben-var := actor-transitive-le &
             LOC [ CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind,
                   CONT.RELS cc-selection &
                     [ --SECOND-ACTOR.LOC.CONT.HOOK.INDEX.SORT human,
-                      --SECOND-THEME.LOC.CONT.HOOK.INDEX non_refl_ind ] ] ],
+                      --SECOND-THEME.LOC.CONT.HOOK.INDEX non_refl_ind & [ --FREE-OBJECT + ] ] ] ],
    TOKENS.+LIST.FIRST.+TRAIT native_trait ].
 
 ;;; Entry still needs debugging: 

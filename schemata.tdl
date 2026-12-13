@@ -424,6 +424,7 @@ rel-clause := extraction-rel-clause-rule-type.
 int-clause := extraction-int-clause-rule-type.
 
 coord :=
+        [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ] &
 	coordination-rule-type & 
 	[synsem [ loc [ cat #cat,
 			cont [key #key,

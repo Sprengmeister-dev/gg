@@ -1068,7 +1068,7 @@ independent-state-transitive-le := trans-nerg-str-verb-le &
 trans-nerg-str-no-refl-verb-le :=
 				 trans-nerg-str-verb-le &
 				 [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX non_refl_ind,
-                    CONT.RELS cc-selection & [ --SECOND-THEME.LOC.CONT.HOOK.INDEX non_refl_ind ] ] ].
+                    CONT.RELS cc-selection & [ --SECOND-THEME.LOC.CONT.HOOK.INDEX non_refl_ind & [ --FREE-OBJECT + ] ] ] ].
 
 trans-nerg-str-active-verb-le :=
 				trans-nerg-str-verb-le &

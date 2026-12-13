@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1318. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1319. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -10,6 +10,7 @@ import capitalization
 import comparatives
 import compounds
 import coord_ellipsis
+import coord_series
 import compound_joins
 import hoehle
 import imperatives
@@ -108,6 +109,7 @@ def main():
             errors.append(f'{sentence}  Check capitalization in {len(readings)} readings.')
     errors.extend(swiss.check(parse(args.ace, args.image, swiss.SENTENCES, trees=True)))
     errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
+    errors.extend(coord_series.check(parse(args.ace, args.image, coord_series.SENTENCES, trees=True)))
     errors.extend(hoehle.check(parse(args.ace, args.image, hoehle.SENTENCES, trees=True)))
     errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
@@ -117,6 +119,7 @@ def main():
     errors.extend(compounds.productivity(parse, args.ace, args.image))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f'Passed {len(coord_series.SENTENCES)} extended coordination cases.')
     print(f'Passed {len(hoehle.SENTENCES)} Höhle coordination cases.')
     print(f'Passed {len(coord_ellipsis.SENTENCES)} coordination ellipsis cases.')
     print(f'Passed {len(nominal_support.SENTENCES)} nominal support and motion cases.')

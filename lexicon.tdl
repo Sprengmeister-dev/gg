@@ -111083,6 +111083,20 @@ eintreten-i-v-2774 := intrans-nerg-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
+eintreten-fuer-i := np-pp-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "tret" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g,
+                    --COMPFORM fuer-pform,
+                    --COMPOPT -,
+                    --SUBJOPT -,
+                    --VCOMPFORM ein-sp-form,
+                    --VCOMPKEY "_ein_x_sel_rel",
+                    KEYFORM sein-auxf,
+                    KEYREL "_ein+treten_v_n-für-sein_rel",
+                    KEYSORT action_sit,
+                    MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
 eintreten_in-i := np-pp-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "tret" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,

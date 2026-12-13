@@ -65,3 +65,69 @@ split-vp-subject := cc-between-subject.
 split-vp-aux := cc-between-aux.
 split-vp-left := cc-left-part.
 coord-split-vp := cc-split-vp.
+
+series-und := cc-list-marker & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM und-coord ].
+series-oder := cc-list-marker & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM oder-coord ].
+series-pair := cc-list-pair.
+series-comma := cc-comma-row & [ SYNSEM.LOC.CAT.HEAD cc-medial ].
+remnant-comma := cc-comma-row & [ SYNSEM.LOC.CAT.HEAD cc-bare-pair & [ --PARALLEL [ --VERB-R #v, --TARGET #v ] ] ].
+series-v2 := cc-series-v2.
+series-final := cc-series-final & [ SYNSEM.LOC.CAT.HEAD.--PARALLEL.--ORDER cc-vlast-gap ].
+series-share := cc-series-share.
+
+parts-second := cc-parts-second.
+parts-pred-right := cc-parts-pred-right.
+parts-pred-left := cc-parts-pred-left.
+parts-first := cc-parts-first.
+parts-aux := cc-parts-aux.
+coord-parts := cc-parts-clause.
+
+series-inverse-comma := cc-delimited &
+ [ SYNSEM.LOC.CAT.HEAD cc-inverse-medial & [ --PARALLEL [ --OBJ-R #o, --SUBJ-R #s ] ],
+   ARGS < [ SYNSEM #o ], [ SYNSEM #s ] > ].
+series-inverse := cc-inverse-series.
+series-recipient-comma := cc-delimited &
+ [ SYNSEM.LOC.CAT.HEAD cc-dat-medial & [ --PARALLEL cc-transfer & [ --SUBJ-R #s, --DAT-R #d ] ],
+   ARGS < [ SYNSEM #s ], [ SYNSEM #d ] > ].
+series-recipient := cc-extend-right &
+ [ SYNSEM.LOC.CAT.HEAD cc-dat-medial & [ --PARALLEL cc-transfer & [ --DAT-R #d ] ],
+   ARGS < [ SYNSEM.LOC.CAT.HEAD cc-medial-start ], [ SYNSEM #d ] > ].
+series-transfer-pair := cc-transfer-row.
+series-transfer := cc-transfer-series.
+
+coord-atb-internal := cc-nom-atb & [ --NOM-L.CAT.GF gf-obj, --NOM-R.CAT.GF gf-subj ].
+coord-atb-external := cc-nom-atb & [ --NOM-L.CAT.GF gf-subj, --NOM-R.CAT.GF gf-obj ].
+coord-final-internal := cc-nom-final & [ --NOM-L.CAT.GF gf-obj, --NOM-R.CAT.GF gf-subj ].
+coord-final-external := cc-nom-final & [ --NOM-L.CAT.GF gf-subj, --NOM-R.CAT.GF gf-obj ].
+
+periphery-verb := cc-edge-verb.
+periphery-subject := cc-edge-embedded.
+periphery-dass := cc-edge-dass.
+periphery-report := cc-edge-report.
+periphery-main := cc-edge-front &
+ [ SYNSEM.LOC.CAT.HEAD cc-edge-v2, ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD cc-edge-body ].
+periphery-embedding := cc-edge-front &
+ [ SYNSEM.LOC.CAT.HEAD cc-edge-cp, ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD cc-edge-matrix ].
+periphery-und := cc-edge-join & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM und-coord ].
+periphery-oder := cc-edge-join & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM oder-coord ].
+periphery-pair := cc-edge-bind &
+ [ SYNSEM.LOC.CAT.HEAD cc-linked-v2, ARGS.FIRST.SYNSEM.LOC.CAT.HEAD cc-edge-v2 ].
+periphery-complements := cc-edge-bind &
+ [ SYNSEM.LOC.CAT.HEAD cc-linked-cp, ARGS.FIRST.SYNSEM.LOC.CAT.HEAD cc-edge-cp ].
+coord-particle-edge := cc-edge-particle.
+coord-verbal-edge := cc-edge-final.
+
+cluster-gap := cc-cluster-gap.
+cluster-part := cc-cluster-part.
+cluster-right := cc-cluster-right.
+cluster-share := cc-cluster-share.
+
+series-aux-comma := cc-series-aux-comma.
+series-aux := cc-series-aux-marker.
+series-aux-pair := cc-extend-right &
+ [ SYNSEM.LOC.CAT.HEAD cc-medial-perfect & [ --PARALLEL.--OBJ-R #o ],
+   ARGS < [ SYNSEM.LOC.CAT.HEAD cc-medial-aux ], [ SYNSEM #o ] > ].
+series-perfect := cc-aux-series.
+series-predicate-comma := cc-series-predicate-comma.
+series-predicate := cc-series-predicate-marker.
+series-object := cc-object-series.

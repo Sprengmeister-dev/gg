@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## GG 1319 · 2026-12-13
+
+Independent changes by Nicolai Kilian.
+
+- Add [recursive coordination](docs/coord-series.md), auxiliary gaps with distinct participles, nominative sharing across lexical functions and combined nominal and verbal sharing. Add 311 regression inputs.
+
 ## GG 1318 · 2026-12-13
 
 Independent changes by Nicolai Kilian.

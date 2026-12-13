@@ -211,10 +211,10 @@ qeq := outscopes &
 
 
 
-ref-ind := index & ref-ind-or-event.
+ref-ind := index & ref-ind-or-event & [ --FREE-OBJECT bool ].
 expl-ind := index.
 
-refl_ind := ref-ind & [ --INDEPENDENT-PATIENT - ].
+refl_ind := ref-ind & [ --INDEPENDENT-PATIENT -, --FREE-OBJECT - ].
 non_refl_ind := ref-ind.
 
 ref-ind-or-event := individual. 
