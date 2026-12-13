@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## GG 1318 · 2026-12-13
+
+Independent changes by Nicolai Kilian.
+
+- Extend [coordination after Höhle](docs/hoehle.md) to embedded gapping, shared final verbs, split conjuncts and subject gaps. Add 136 regression inputs.
+
 ## GG 1317 · 2026-12-13
 
 Independent changes by Nicolai Kilian.

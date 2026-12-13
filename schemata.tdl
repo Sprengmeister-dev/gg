@@ -33,7 +33,9 @@ v1-paren-twodash := v1-paren-twodash-rule-type &
 
 np-nbar := np-n1-head-rule-type.
 
-det-nbar := det-n1-head-rule-type.
+;;; Retain the determiner's syncretism before syntactic case resolution.
+det-nbar := det-n1-head-rule-type &
+ [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
 
 empty-noun-modifier-rule :=
   empty-noun-modifier-rule-type &
@@ -101,6 +103,7 @@ rel-clause-proj :=
 
 
 empty-det-proper-noun :=
+  [ SYNSEM.--NAME-MOD #p, ARGS.FIRST.SYNSEM.PHRASE #p ] &
 			empty-det-rule-type &
 			[poss-aff #poss-aff, 
 			 c-cont.rels <! [PRED "udef_q_rel"] !>, 
@@ -198,7 +201,7 @@ h-ucomp := h-uc-rule-type & [head-dtr.synsem.loc.coord bool,
 
 comparative-standard := comparative-standard-rule-type.
 
-h-comp := h-comp-rule-type.
+h-comp := [ NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & h-comp-rule-type.
 
 #|
 h-subj-corr := h-subj-corr-rule-type.
@@ -215,13 +218,16 @@ coord-comp-non-v := normal-coord-comp-non-v-rule-type.
 
 coord-comp-rel := coord-comp-rel-clause-rule-type.
 
-coord-comp-fin := coord-comp-fin-rule-type.
+coord-comp-fin := coord-comp-fin-rule-type &
+ [ SYNSEM.LOC.SGF.--TAIL #tail, NON-HEAD-DTR.SYNSEM.LOC.SGF.--TAIL #tail,
+   HEAD-DTR.SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CONT.HOOK.INDEX.SF #force,
+   NON-HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.SF #force ].
 
 coord-comp-nonfin := coord-comp-nonfin-rule-type.
 
 coord-comp-prd := coord-comp-prd-rule-type.
 
-comp-h := c-h-rule-type.
+comp-h := [ NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & c-h-rule-type.
 
 ucomp-h := uc-h-rule-type.
 
@@ -294,13 +300,16 @@ scop-h := scop-h-rule.
 h-extra-isect := h-extra-isect-rule.
 h-extra-scop := h-extra-scop-rule.
 
-v-scop := v-scop-rule.
+v-scop := v-scop-rule &
+ [ SYNSEM.--LAST-SCOPE < #pred >, NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED #pred ].
 
-v1-term-noscop := v_ini_term_no_scop_rule.
+v1-term-noscop := v_ini_term_no_scop_rule & [ SYNSEM.--LAST-SCOPE <> ].
 
-v1-term-scop := v_ini_term_scop_rule.
+v1-term-scop := v_ini_term_scop_rule &
+ [ SYNSEM.--LAST-SCOPE #m, ARGS.FIRST.SYNSEM.--LAST-SCOPE #m ].
 
 subj-slash-intro :=
+ [ SYNSEM.LOC [ SGF.--TAIL #tail, CAT.SUBCAT.LIST #tail ] ] &
 			subj-slash-intro-rule.
 
 comp-slash-intro :=
@@ -380,6 +389,7 @@ imp-get-rpunct-msgpred := imp-get-rpunct-msgpred-rule-type & [signpunct.rpunct c
 coord-get-rpunct-msgpred := coord-get-rpunct-msgpred-rule-type.
 
 filler-h := head-filler-rule-type &
+ [ SYNSEM.--LAST-SCOPE #m, HEAD-DTR.SYNSEM.--LAST-SCOPE #m ] &
     [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
 
 ;; Require the adjunct to modify this event, not a lower predicate
@@ -405,6 +415,7 @@ wh-h := wh-h-rule-type &
     [ NON-HEAD-DTR.SYNSEM.LOC.CONT [ HOOK.INDEX.SF #sf, --MSGPRED #sf ] ].
 
 wh-np-h := wh-h-rule-type &
+    [ SYNSEM.LOC.SGF.--WH-ARG *cons* ] &
     [ NON-HEAD-DTR.SYNSEM ref-noun-synsem &
           [ LOC.CONT.HOOK.INDEX ref-ind ] ].
 

@@ -102,7 +102,8 @@ local :=
 
 
 
-sgf-type := *avm* & [lor *list*,
+sgf-type := *avm* & [--LEFT-PAIR basic_punctpair_min, --LEFT-SCOPE *top*, --MIXED bool, --TAIL *top*, --WH-ARG *top*,
+                     lor *list*,
                      lee *list*].
 
 sgf-lor- := sgf-type & [lor <>].
@@ -204,6 +205,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
+          [ --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,

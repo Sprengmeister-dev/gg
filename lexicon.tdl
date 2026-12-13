@@ -13324,7 +13324,7 @@ als_sprep-kokom := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-als_subord := mod-if-vlast-clause-le &
+als_subord := mixed-order-subordinator-le &
  [ MORPH.LIST.FIRST.STEM < "als" >,
    SYNSEM.LKEYS [ KEYREL "_als-subord_x_rel",
                     MCLASS pclass ],
@@ -23702,7 +23702,7 @@ anzeige-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 anzeigen-i := trans-nerg-str-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "anzeig" >,
+ [ MORPH.LIST.FIRST.STEM < "zeig" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     --VCOMPFORM an-sp-form,
@@ -85854,6 +85854,15 @@ damaszener-unflex-att := adj-non-prd-unflex-le &
    SYNSEM.LKEYS.KEYREL "_Damaszener_a_rel",
    TOKENS.+LIST *native-trait-list* ].
 
+tante-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Tante" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                    KEYAGR c-n-f,
+                    KEYREL "_tante_n_rel",
+                    KEYSORT human,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
 dame-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Dame" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
@@ -127157,6 +127166,7 @@ erübrigen-r-v := intrans-refl-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 es-acc-pis := pers-pron-top-_le &
+ [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "es" >,
    SYNSEM.LKEYS [ KEYAGR a-s-n,
                     KEYAGR2 3-n-g,
@@ -127192,6 +127202,7 @@ es-expl-nom := es-expl-sign &
    TOKENS.+LIST *native-trait-list* ].
 
 es-nom-pis := pers-pron-le &
+ [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "es" >,
    SYNSEM.LKEYS [ KEYAGR n-s-n,
                     KEYAGR2 3-n-g,
@@ -128220,6 +128231,7 @@ eu-weit-isect-prd := adj-prd-le &
    TOKENS.+LIST *native-trait-list* ].
 
 euch-pis := pers-pron-le &
+ [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "euch" >,
    SYNSEM.LKEYS [ KEYAGR da-p-g,
                     KEYAGR2 2-n-g,
@@ -153574,6 +153586,16 @@ fuerth-ne := proper-noun-name-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n,
                     KEYSORT geo_location,
                     KEYTAG "Fürth" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+traenken-v := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "tränk" >,
+   SYNSEM.LKEYS [ --COMPOPT -,
+                    --SUBJOPT -,
+                    KEYFORM haben-auxf,
+                    KEYREL "_tränken_v_n-a-haben_rel",
+                    KEYSORT action_sit,
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 fuettern-v-3725 := trans-nerg-str-verb-le &
@@ -186555,6 +186577,15 @@ haschisch-n := mass-noun-le &
                     KEYREL "_haschisch_n_rel",
                     KEYSORT substance,
                     MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ochse-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ochse" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                    KEYAGR c-n-m,
+                    KEYREL "_ochse_n_rel",
+                    KEYSORT animal,
+                    MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
 hase-n := count-noun-le &
@@ -248436,6 +248467,15 @@ lacanschüler-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
+weinen-v1 := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wein" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                    KEYFORM haben-auxf,
+                    KEYREL "_weinen_v_n-haben_rel",
+                    KEYSORT action_sit,
+                    MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 lachen-v1 := intrans-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "lach" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
@@ -303328,7 +303368,7 @@ oder-fin-coord := fin-non_advers-coord-conj-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-oder-kon := ev-non_advers-coord-conj-le &
+oder-kon := sgf-coord-conj-le &
  [ MORPH.LIST.FIRST.STEM < "oder" >,
    SYNSEM.LKEYS [ KEYFORM oder-coord,
                     KEYREL "_oder_coord_rel",
@@ -377366,6 +377406,7 @@ sids-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sie-pis-fem := pers-pron-le &
+ [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "sie" >,
    SYNSEM.LKEYS [ KEYAGR na-n-g,
                     KEYAGR2 3-s-f,
@@ -377375,6 +377416,7 @@ sie-pis-fem := pers-pron-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sie-pis-pl := pers-pron-le &
+ [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "sie" >,
    SYNSEM.LKEYS [ KEYAGR na-n-g,
                     KEYAGR2 3-p-g,
@@ -382717,9 +382759,9 @@ sondermuellsammlung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-sondern-kon := ev-coord-conj-le &
+sondern-kon := corrective-conj-le &
  [ MORPH.LIST.FIRST.STEM < "sondern" >,
-   SYNSEM.LKEYS [ KEYFORM normal-coord,
+   SYNSEM.LKEYS [ KEYFORM corrective-coord,
                     KEYREL "_sondern_coord_rel",
                     KEYSORT anything,
                     MCLASS pclass ],
@@ -437330,6 +437372,7 @@ unruhig-isect-prd := adj-prd-le &
    TOKENS.+LIST *native-trait-list* ].
 
 uns-pis := pers-pron-le &
+ [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "uns" >,
    SYNSEM.LKEYS [ KEYAGR da-p-g,
                     KEYAGR2 1-n-g,
@@ -478245,7 +478288,7 @@ wenk-ne := proper-noun-name-le &
                     KEYTAG "WENK" ],
    TOKENS.+LIST *native-trait-list* ].
 
-wenn := mod-if-vlast-clause-le &
+wenn := mixed-order-subordinator-le &
  [ MORPH.LIST.FIRST.STEM < "wenn" >,
    SYNSEM.LKEYS [ KEYREL "_wenn_x_rel",
                     MCLASS pclass ],

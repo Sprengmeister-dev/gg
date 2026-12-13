@@ -598,6 +598,7 @@ price-pp-noun-rule-type :=
   ].
 
 empty-det-rule-type :=
+                      [ SYNSEM.--CASE-CUE - ] &
                       [ SYNSEM.LOC.ADJ-ORTH #orth,
                         ARGS.FIRST.SYNSEM.LOC.ADJ-ORTH #orth ] &
 		      anc-intro-sign &

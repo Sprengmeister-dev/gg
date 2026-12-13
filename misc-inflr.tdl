@@ -96,7 +96,7 @@ DX-EIN-EM_infl_rule :=
 
 dx-ein-e_infl_rule :=
 %suffix (dein deine) (ein eine) (euer euere) (ihr ihre) (irgendein irgendeine) (jemand jemande) (kein keine) (mein meine) (niemand niemande) (sein seine) (unser unsere) (unser unsre) 
-  dx_infl_lrule & [needs-affix +,
+  dx_infl_lrule & [SYNSEM.--CASE-CUE -, needs-affix +,
   ARGS < [ MORPH <! [ head dx-ein-e ] !>
          ] > 
   ].
@@ -131,7 +131,7 @@ DX-DEF-EM_infl_rule :=
 
 dx-def-e_infl_rule :=
 %suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (manch manche) (mehrer mehrere) (nächst nächste) (uebernächst uebernächste) (viel viele) (welch welche) (wieviel wieviele) 
-  dx_infl_lrule & [needs-affix +,
+  dx_infl_lrule & [SYNSEM.--CASE-CUE -, needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-e ] !>
          ] > 
   ].
@@ -145,7 +145,7 @@ dx-def-en_infl_rule :=
 
 dx-def-das_infl_rule :=
 %suffix (d-det das) (d-jenig dasjenige) (d-selb dasselbe) (d-selb selbe) 
-  dx_infl_lrule & [needs-affix +,
+  dx_infl_lrule & [SYNSEM.--CASE-CUE -, needs-affix +,
   ARGS < [ MORPH <! [ head DX-DEF-DAS ] !>
          ] > 
   ].
@@ -173,7 +173,7 @@ dx-def-der-x-en_infl_rule :=
 
 dx-def-die-x-e_infl_rule :=
 %suffix (d-jenig diejenige) (d-selb dieselbe) 
-  dx_infl_lrule & [needs-affix +,
+  dx_infl_lrule & [SYNSEM.--CASE-CUE -, needs-affix +,
   ARGS < [ MORPH <! [ head DX-DEF-DIE-X-E ] !>
          ] > 
   ].

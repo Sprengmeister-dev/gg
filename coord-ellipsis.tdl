@@ -22,3 +22,46 @@ sharing-verb := cc-right-verb.
 sharing-object := cc-shared-object.
 sharing-left := cc-left-verb.
 coord-shared-object := cc-with-object.
+
+gapping-final := cc-gap-final.
+sharing-final := cc-share-final.
+final-objects := cc-final-object.
+coord-final-gap := cc-final-clause.
+
+object-und := cc-open-object & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM und-coord ].
+object-oder := cc-open-object & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM oder-coord ].
+object-pair := cc-inverse-right.
+inverse-subjects := cc-inverse-left.
+inverse-finite := cc-inverse-verb.
+coord-fronted-gap := cc-fronted.
+
+split-subject := cc-split-subject.
+split-object := cc-split-tail.
+remnant-aber := cc-open &
+ [ SYNSEM.PUNCT.--LEFT_SISTER_RPUNCT advers_comma_punct_min & [ PUNCTACCURACY strictpunct ],
+   SIGNPUNCT.--LEFT_SISTER_PAIRED.FIRST no_ppair_min,
+   ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM aber-coord ].
+split-weder := cc-first-marker & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM weder-coord ].
+split-sowohl := cc-first-marker & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM sowohl-coord ].
+split-marker := cc-last-marker.
+split-pair := cc-split-base & [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD cc-suffix ].
+coord-correlative := cc-correlative.
+
+recipient-right := cc-recipient-right.
+theme-right := cc-theme-right.
+theme-left := cc-theme-left.
+recipient-left := cc-recipient-left.
+gapping-transfer := cc-three-v2.
+theme-first := cc-theme-first.
+gapping-three-final := cc-three-gap.
+final-recipient := cc-final-recipient.
+shared-three-final := cc-three-share.
+before-dative := cc-before-dative.
+before-subject := cc-before-subject.
+coord-shared-theme := cc-shared-theme-clause.
+
+split-vp-right := cc-right-part.
+split-vp-subject := cc-between-subject.
+split-vp-aux := cc-between-aux.
+split-vp-left := cc-left-part.
+coord-split-vp := cc-split-vp.

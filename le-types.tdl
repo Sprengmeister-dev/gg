@@ -997,7 +997,13 @@ trans-refl-nerg-particle-verb-le :=
 								     arg2 #ref2 ]
 								    ]]]].
 
-trans-nerg-str-verb-le :=   
+;;; A locally bound personal reflexive gets person/number from its
+;;; subject even if that subject is realised in the other conjunct.
+local-object-binder := verb-reg-subj-lex &
+ [ SYNSEM.LOC.CAT [ SUBJ.FIRST.LOC.CONT.HOOK.INDEX.PNG #png,
+                     SUBCAT.LIST.FIRST.--LOCAL-BINDER #png ] ].
+
+trans-nerg-str-verb-le := local-object-binder &
 			trans-nerg-str-verb-lex & 
 			verb-reg-subj-lex &
 			reg-comp-lex &
@@ -1085,7 +1091,7 @@ trans-nerg-str-particle-verb-le :=
 							  ]]]].
 
 
-trans-nerg-lex-verb-le :=   
+trans-nerg-lex-verb-le := local-object-binder &
 			trans-nerg-lex-verb-lex & 
 			verb-reg-subj-lex &
 			reg-comp-lex &
@@ -3434,7 +3440,16 @@ fin-advers-coord-conj-le := fin-coord-conj-le & advers-coord-lex.
 			    ].
 nom-coord-conj-le := *nom-coord-conj-le*.
 
+;;; Corrective sondern is distinct from the final member of the
+;;; paired nicht ... sondern conjunction. Only SGF requires this gate.
+corrective-coord := normal-coord & advers-coord.
+corrective-conj-le := sgf-coord-lex & reg-keyrel-keysort-lex & advers-coord-lex &
+ [ SYNSEM [ LKEYS.KEYFORM corrective-coord,
+            LOC [ CAT.HEAD.COORDFORM corrective-coord, COORD corrective-coord,
+                  SGF [ --LEFT-PAIR no_ppair_min, --LEFT-SCOPE < "_neg_a_rel" > ] ] ] ].
+
 sgf-coord-conj-le :=
+ [ SYNSEM.LOC.SGF.--LEFT-PAIR ppair_min ] &
 		    sgf-coord-lex & 
 		    reg-keyrel-keysort-lex &
 		    non_advers-coord-lex &
@@ -3468,7 +3483,12 @@ fin-coord-conj-le :=
 				    keyform #coordform]
 				 ]].
 
-mod-if-vlast-clause-le :=
+;;; Only the conditional/temporal introducers select a mixed-order
+;;; clause as well as the regular final clause (Höhle 1990).
+mod-if-vlast-clause-le := mixed-order-subordinator-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.SGF.--MIXED - ].
+
+mixed-order-subordinator-le :=
 			 subordination-vlast-sub-sign-lex &
 			 reg-keyrel-lex.
 			 
@@ -3479,6 +3499,7 @@ mod-if-v2-clause-le :=
 
 
 mod-and-vlast-clause-le :=
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.SGF.--MIXED - ] &
 			  subordination-vlast-and-sign-lex &
 			  reg-keyrel-lex.
 
@@ -3567,6 +3588,7 @@ prefix_+vc-le :=
 
 
 non-mod-comp-le :=
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.SGF.--MIXED - ] &
 		  non-mod-comp-lex & 
 		  comma-sign &
 		  [ synsem [loc [cat.head.cform #form,
