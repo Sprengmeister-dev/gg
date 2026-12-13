@@ -1,0 +1,76 @@
+"""Validate an ACE parse image of GG 1312. Requires Python 3.9 or later."""
+import argparse
+import csv
+import os
+from pathlib import Path
+import re
+import subprocess
+
+HERE = Path(__file__).resolve().parent
+CONTROLS = [
+    ('Der Hund schläft.', 1, '_schlafen_v_'),
+    ('Der Hund schläft, oder?', None, '"q-tag"'),
+    ('Der Mann sieht die Frau mit dem Fernglas, nicht wahr?', 3, '"q-tag"'),
+    ('Der Hund schläft, stimmt’s?', None, '"q-tag"'),
+    ('Die Oder fließt.', None, '_fließen_v_'),
+    ('Peter schläft – er ist müde.', 1, '_müde_a_'),
+    ('Er ist sehr müde.', 1, '_sehr_'),
+    ('Er fragt: „Kommst du?“', None, 'SF: ques'),
+    ('Peter liest „das Buch“.', None, '_buch_n_'),
+    ('Peter liest „das Buch».', 0, ''),
+    ('Peter schläft weil er müde ist.', 0, ''),
+    ('Peter schläft, weil er müde ist.', None, '_schlafen_v_'),
+]
+
+
+def parse(ace, image, sentences):
+    cmd = [ace, '-g', image, '-T', '-n', '501', '--timeout', '12',
+           '--max-chart-megabytes', '900', '--max-unpack-megabytes', '900']
+    proc = subprocess.run(cmd, input='\n'.join(sentences)+'\n', capture_output=True,
+                          env=dict(os.environ, LC_ALL='en_US.UTF-8'), encoding='utf8', check=True)
+    if re.search('RAM limit|exhausted|taking too long|too much RAM', proc.stderr):
+        raise RuntimeError(proc.stderr)
+    rows = []
+    for line in proc.stdout.splitlines():
+        if line.startswith(('SENT:', 'SKIP:')):
+            rows.append([])
+        elif line.startswith('[ LTOP:'):
+            rows[-1].append(line)
+    if len(rows) != len(sentences) or any(len(r) >= 501 for r in rows):
+        raise RuntimeError('Incomplete ACE output')
+    return rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--ace', default='ace')
+    parser.add_argument('image', type=Path)
+    args = parser.parse_args()
+    with (HERE / 'attachment.tsv').open(encoding='utf8') as stream:
+        cases = list(csv.DictReader(stream, delimiter='\t'))
+    tests = [(c['sentence'], int(c['after']), '') for c in cases] + CONTROLS
+    rows = parse(args.ace, args.image, [s for s, _, _ in tests])
+    errors = []
+    for (sentence, count, contains), readings in zip(tests, rows):
+        if count is not None and len(readings) != count:
+            errors.append(f'{sentence}  Expected {count} readings, got {len(readings)}.')
+        if contains and not any(contains in r for r in readings):
+            errors.append(f'{sentence}  Missing {contains!r}.')
+    # Check the selected and explicit viewpoint readings in the live MRS.
+    for key, token, count in [('Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?',
+                               '_von_p_sel_rel', 2),
+                              ('Wird der Mann die Frau mit dem Fernglas gesehen haben?',
+                               '_haben_v_n-a-haben_rel', 0)]:
+        result = rows[[s for s, _, _ in tests].index(key)]
+        if sum(token in mrs for mrs in result) != count:
+            errors.append(f'{key}  Expected {count} readings with {token}.')
+    for (sentence, _, _), readings in zip(tests, rows):
+        if 'von der Brücke aus' in sentence and not any('_von-aus_p_rel' in mrs for mrs in readings):
+            errors.append(f'{sentence}  Missing viewpoint.')
+    if errors:
+        raise SystemExit('\n'.join(errors))
+    print(f'Passed {len(cases)} attachment cases and {len(CONTROLS)} controls.')
+
+
+if __name__ == '__main__':
+    main()
