@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -40,6 +42,8 @@ prop-comm := prop-or-comm & punct-prop-comm.
 prop-like := prop-or-like & prop-comm.
 prop := basic-prop & prop-like.
 comm := basic-comm & prop-comm.
+;; A conventional exclamation with imperative syntax and punctuation.
+surprise := comm.
 
 ques := prop-or-ques.
 basic-wh-ques := ques.

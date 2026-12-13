@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1313. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1314. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -6,6 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 
+import imperatives
 from temporal import EDGES, matches
 
 HERE = Path(__file__).resolve().parent
@@ -85,9 +86,13 @@ def main():
             errors.append(f'{sentence}  Expected one tree, got {len(readings)}.')
         if not any(matches(line, EDGES[sentence]) for line in readings):
             errors.append(f'{sentence}  Missing required roles or adjective phrase in {len(readings)} trees.')
+    commands = imperatives.SENTENCES
+    for sentence, readings in zip(commands, parse(args.ace, args.image, commands)):
+        if not imperatives.check(sentence, readings):
+            errors.append(f'{sentence}  Check imperative force, valence or roles in {len(readings)} readings.')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'Passed {len(cases)} attachment cases with {len(CONTROLS)} controls and {len(EDGES)} semantic tests.')
+    print(f'Passed {len(cases)} attachment cases with {len(CONTROLS)} controls, {len(EDGES)} temporal and {len(commands)} imperative cases.')
 
 
 if __name__ == '__main__':

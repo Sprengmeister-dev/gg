@@ -1,4 +1,6 @@
 ;;;
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 ;;; a first attempt at mapping (systematically) between the grammar-internal
 ;;; name space (where, for example, there may be reasons to group sets of index
 ;;; properties in nested feature structures) and the external, SEM-I compliant
@@ -213,6 +215,7 @@ E.--ZU : --ZU
 ;;;       * >> !
 
 SF : SF
+  surprise         <> surprise
   comm             <> comm
   ques             <> ques
   prop-or-like     <> prop

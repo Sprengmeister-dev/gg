@@ -808,7 +808,6 @@ general-h-s-rule-type :=
                         general-valence-rule-type &
 			no-commapair-binary-rule-type &
                         [synsem.loc [sgf sgf-lor+ & [lor <#sind>],
-				     cont.hook.index.SF  prop-or-ques,
                                      cat [subj <>,
 					  --ucomps #--uc,
 					  ucomps #uc,
@@ -1112,13 +1111,15 @@ basic-v1-imp-rule-type :=
 								 --oind [--bnd -],
 								 ltop #l]
 								],
-						     adjunction #adjunction],
-						LEX +,
-						PHRASE -]]>
-			      ].
+						     adjunction #adjunction] ] ] > ].
 
-imp-rule-type := 
-		 basic-v1-imp-rule-type.
+;; Adjunct extraction keeps its host lexical. A complement gap instead
+;; builds a phrase. Only that one local step may precede subject closure.
+imp-rule-type := basic-v1-imp-rule-type &
+    [ ARGS < [ SYNSEM [ LEX +, PHRASE - ] ] > ].
+
+imp-comp-gap-rule-type := basic-v1-imp-rule-type &
+    [ ARGS < comp-slash-intro-rule > ].
 
 
 v-fin-imp-rule-type := 
@@ -1780,11 +1781,15 @@ head-filler-rule-type := no-nonloc-headed-binary-rule-type &
 				 >
 				 ].
 
+imp-object-filler-rule := head-filler-rule-type &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm, --TPC tpc-comp ],
+   NON-HEAD-DTR.SYNSEM ref-noun-synsem & [ LOC.UNIAGR gda-n-g ] ].
+
 no-nonloc-headed-binary-rule-type :=
 				    headed-binary-rule & 
 				    no-ltops-headed-rule &
 				    collect-constr-2-liszt &
-				    [ SYNSEM [LOC.CONT [hook [index #ev & [SF prop-or-ques],
+				    [ SYNSEM [LOC.CONT [hook [index #ev,
 							      ltop #l]],
 					      QUE <! !>],
 				      NON-HEAD-DTR [vf +,
@@ -2954,6 +2959,7 @@ extraposition-rule-type :=
   ].
 
 h-extra-s-rule-type :=
+                      [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ] &
                       extraposition-rule-type &
                       general-h-s-rule-type &
                       [synsem.loc.cat.extra-poss x_c-,
@@ -3485,6 +3491,8 @@ super-eps-rule :=
 
 
 
+;; syn_tense covers present+past and the tenseless imperative.
+;; Keep the separate particle extraction and third-construction rules.
 eps-vc-rule-part :=
 		   inher-nonloc &
 		   inher-anc-unary &
@@ -3506,7 +3514,7 @@ eps-vc-rule-part :=
 				       --ucomps <#hook>,
 				       vcomp  #mom-vcomp & *vc-eps-list*
 					    ],
-				 cont.hook.index  #ev & [e [tense present+past,
+				 cont.hook.index  #ev & [e [tense syn_tense,
 							    perfective -],
 							 --psv psv-]
 					]
@@ -3918,7 +3926,9 @@ inher-anc-pvp-rule :=
 
 
 
+;; Expletive es cannot fill an imperative prefield.
 pos-es :=
+         [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ] &
 	 mw-complex-rule &
 	 collect-constr-2-liszt &
          basic-binary-punct-rule &

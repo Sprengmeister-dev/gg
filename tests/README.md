@@ -39,3 +39,19 @@ python3 apple-silicon/check_adjunction.py build/before.dat build/gg.dat
 ```
 
 The comparison retains predicates, argument links, variable properties and scope constraints while ignoring variable names, character offsets and relation order. The intended result is 86 of 88 inputs parsed, 1,183 trees reduced to 623 and all 450 groups retained.
+
+## GG 1314 imperatives
+
+The standard runner includes [65 imperative and control cases](imperatives.py). It checks sentence force and linked MRS variables for literal commands and conventional exclamations, including the effect of inserting a single object. Negative cases include number, case and punctuation mismatches.
+
+To reproduce the [fixed sample](imperative-comparison.tsv) and [focused comparison](imperative-cases.tsv), use a full GG checkout at `../gg` beside the matching ACE fork. Run from the ACE directory.
+
+```sh
+mkdir -p build/gg-1313
+git -C ../gg archive gg-1313 | tar -x -C build/gg-1313
+build/ace -g build/gg-1313/ace/config.parse.tdl -G build/gg-1313.dat
+build/ace -g ../gg/ace/config.parse.tdl -G build/gg.dat
+python3 apple-silicon/check_imperatives.py build/gg-1313.dat build/gg.dat --tests ../gg/tests
+```
+
+The last two columns count removed and added canonical MRS groups per input. The [research note](../docs/imperatives.md) explains which declines are intentional and where the grammar is still conservative.

@@ -453,14 +453,15 @@ relpron-pron-pp-le := relpron-pron-pp-lex &
 		      reg-keysort-lex.
 
 
-quantifier-np-le := quantifier-np-lex &
+quantifier-np-le := base-quantifier-np-le & [ SYNSEM.--ADDRESS *undef* ].
+base-quantifier-np-le := quantifier-np-lex &
 		    reg-keyrel-lex &
 		    [ synsem [ lkeys [ altkeyrel #quant,
 				       keyagr #agr ],
 			       loc [ uniagr #agr,
 				     cont.altkey.pred #quant ] ] ].
 
-quantifier-np-top-_le := 
+quantifier-np-top-_le := [ SYNSEM.--ADDRESS *undef* ] &
 			 quantifier-np-lex &
 			 reg-keyrel-lex &
 			 [ synsem [ lkeys [ altkeyrel #quant,
@@ -470,7 +471,8 @@ quantifier-np-top-_le :=
 					  cont.altkey.pred #quant ] ] ].
 
 
-flex-quantifier-np-le := flex-quantifier-np-lex &
+flex-quantifier-np-le := base-flex-quantifier-np-le & [ SYNSEM.--ADDRESS *undef* ].
+base-flex-quantifier-np-le := flex-quantifier-np-lex &
 			 reg-keyrel-lex &
 			 [ synsem [ lkeys [ altkeyrel #quant,
 					    keyagr #agr ],
@@ -483,7 +485,7 @@ pers-pron-le := personal-pronoun-lex &
 				   keyagr2 #agr2 ],
 			   loc [ uniagr #agr & [ PNG #agr2 ] ] ] ].
 
-2per-pers-pron-le := personal-pronoun-lex &
+2per-pers-pron-le := personal-pronoun-lex & [ SYNSEM.--ADDRESS *undef* ] &
 		reg-key-lex &
 		[ synsem [ lkeys [ keyagr #agr,
 				   keyagr2 #agr2 & [_per [1 <! !>,
@@ -856,6 +858,14 @@ intrans-nerg-verb-le :=
 				loc [cat [auxf #form,
 					  subj <[loc.cont.hook.index #ref]>],
 				     cont.key.arg1 #ref]]].
+
+;; Conventional surprise. With a silent subject the address map stays
+;; unlinked. With an overt subject only the masculine singular "einer"
+;; can satisfy the map. The particle is still selected by the verb.
+surprise-particle-verb-le := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.HEAD.FIN [ E imp, UNIAGR.PNG 2-s-g ],
+   SYNSEM.LOC [ CAT.SUBJ.FIRST.--ADDRESS imp-one & [ --AGR-REF 3-s-m ],
+                CONT.HOOK.INDEX [ E imp, SF surprise ] ] ].
 
 intrans-nerg-particle-verb-le :=
 				intrans-nerg-particle-verb-lex &

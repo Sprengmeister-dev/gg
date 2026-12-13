@@ -397,7 +397,20 @@ MAL-pers-SILR-lrule-type := SILR-lrule &
 
 
 pers-SILR-lrule-type := general-pers-SILR-lrule-type &
+            [ SYNSEM.LOC.CAT.LOG-SUBJ.PNG #agr,
+              MORPH.LIST.FIRST.HEAD.FIN.UNIAGR.PNG #agr ] &
 			SILR-lrule.
+
+;; Imperatives addressed to an individual or a group. The subject itself
+;; supplies the mapping. No change to case, argument linking or other moods.
+imp-addr-silr-type := SILR-lrule &
+ [ MORPH <! [ HEAD.FIN [ E imp, UNIAGR.PNG #form ] ] !>,
+   SYNSEM.LOC [ CONT.HOOK.INDEX.SF comm,
+                CAT [ LOG-SUBJ.PNG #png, SUBJ < quantifier-np-synsem &
+                   [ --ADDRESS imp-address & [ --AGR-IMP #form, --AGR-REF #png ],
+                     LOC [ CAT.HEAD.CAS struc-nom,
+                           UNIAGR n-n-g & [ CAS struc-nom, PNG #png ],
+                           CONT.HOOK.INDEX.PNG #png ] ] > ] ] ].
 
 general-unpers-SILR-lrule-type :=
    general-SILR-lrule & [
@@ -2874,4 +2887,3 @@ punctuation_rparen_rule := basic_punctuation_rule &
 
 punct-lrule-noarg-lrule := lrule &
 			 [ LR.PUNCT-LR-ARG non-punct-lr-arg ].
-

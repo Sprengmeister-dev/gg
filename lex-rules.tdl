@@ -19,6 +19,8 @@ pers-silr-lrule := pers-SILR-lrule-type &
 		   [synsem.loc.cont.hook.index.e #e,
 		    morph <! [head.fin.e #e] !>].
 
+imp-addr-silr := imp-addr-silr-type.
+
 non-fin-silr-lrule := non-fin-SILR-lrule.
 
 perfective-non-fin-lrule := perfective-non-fin-lrule.

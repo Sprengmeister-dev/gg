@@ -194,14 +194,28 @@ infl_lrule :=
 	      ARGS <[lr.reorder #reorder]>
 	      ].
 
-;;;--sind.png #png,
-					     
-vx_fin_infl_lrule := 
+;; Finite forms share inflection and inflectional person/number.
+;; Imperatives defer subject agreement to the subject insertion rules.
+;; The addressee is local. Question punctuation is incompatible, even
+;; when the command is a conjunct with its own event index.
+vx_fin_infl_lrule := vx_personal_base_infl_lrule &
+  [ SYNSEM.LOC.CAT.LOG-SUBJ.PNG #png,
+    ARGS.FIRST.MORPH.LIST.FIRST.HEAD.FIN.UNIAGR.PNG #png ].
+
+vx_imp_infl_lrule := vx_personal_base_infl_lrule &
+  [ SYNSEM.LOC [ CAT.SUBJ < [ NONLOC contains-no-slash ] >,
+                 CONT.HOOK.INDEX [ SF comm, --PUNCT prop+imp-punct ] ],
+    ARGS.FIRST.MORPH.LIST.FIRST.HEAD.FIN.E imp ].
+
+vx_imp_irr_infl_lrule := vx_imp_infl_lrule &
+  [ ARGS.FIRST.SYNSEM.LKEYS.MCLASS vclass-irr ].
+
+vx_personal_base_infl_lrule :=
 		     infl_lrule &
 		     stem &
 		     [needs-affix +,
 		      synsem.loc [cat [head.--sub #sub,
-				       log-subj.png #png],
+				       log-subj.png p-n-g],
 				  cont [key [arg0 #ev],
 				       hook.index #ev & event & [--sind #pn,
 								 --sub #sub,
@@ -212,7 +226,7 @@ vx_fin_infl_lrule :=
 		      ARGS <[morph <! [head vmorph-fin-head & [fin [e [tense #tense,
 								       mood #mood,
 								       perfective #perf],
-								    uniagr [png #png & [pn #pn]],
+								    uniagr [png [pn #pn]],
 								    --psv #psv]]]!>,
 			     LR.LR_INFLECTED -]>].
 
@@ -772,8 +786,16 @@ complete-comp-noun-synsem :=
 
 
 
-ref-noun-synsem := 
+;; Only a selected imperative addressee links --AGR-IMP to the inflection
+;; and --AGR-REF to the nominative. Ordinary subjects retain full agreement.
+imp-address := *avm* & [ --AGR-IMP 2-n-g, --AGR-REF 3-n-g ].
+imp-one := imp-address & [ --AGR-IMP 2-s-g, --AGR-REF 3-s-mf ].
+imp-someone := imp-address & [ --AGR-IMP 2-s-g, --AGR-REF 3-s-g ].
+imp-all := imp-address & [ --AGR-IMP 2-p-g, --AGR-REF 3-p-g ].
+
+ref-noun-synsem :=
   noun-synsem & [
+  --ADDRESS *top*,
   loc case-png-agr-local & 
   [ cat.head ref-noun-head,
     CONT.KEY relation ]

@@ -1,4 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 2005-2006 Berthold Crysmann
@@ -10,7 +12,7 @@
 
 vx-pres-sg-imp-2_suffix_infl_rule := 
 %suffix (_ _) (* e) (e e) (!cel !cle)  
-				     vx_fin_infl_lrule & 
+				     vx_imp_infl_lrule &
 				     [synsem.loc.cont.hook.index [sf comm],
 				      morph <! [head vmorph-head &
 						     [mclass vclass-reg,
@@ -19,7 +21,7 @@ vx-pres-sg-imp-2_suffix_infl_rule :=
 
 vx-pres-sg-imp-2-base_suffix_infl_rule := 
 %suffix (_ _) (!t !t) (!v!m !v!m) (!r!m !r!m) (!vh!m !vh!m) (!c!c !c!c) (!i !i) (!s !s) (ch ch)  
-				     vx_fin_infl_lrule & 
+				     vx_imp_infl_lrule &
 				     [synsem.loc.cont.hook.index [sf comm],
 				      morph <! [head vmorph-head &
 						     [mclass vclass-reg,
@@ -30,7 +32,7 @@ vx-pres-sg-imp-2-base_suffix_infl_rule :=
 
 vx-imp-pl-2_suffix_infl_rule :=  
 %suffix (_ _) (!t !tt) (!v!m !v!mt) (!r!m !r!mt) (!vh!m !vh!mt) (mm mmt) (nn nnt) (!v !vt) (!s !st) (!d !det) (!l!m !l!met) (!ch!m !ch!met)
-				 vx_fin_infl_lrule & 
+				 vx_imp_infl_lrule &
 				 [synsem.loc.cont.hook.index [sf comm],
 				  morph <! [head vmorph-head &
 						 [mclass vclass-reg,

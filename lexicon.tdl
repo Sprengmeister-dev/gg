@@ -11968,7 +11968,8 @@ alle-d := det-le &
                     MCLASS dclass-closed ],
    TOKENS.+LIST *native-trait-list* ].
 
-alle-qnp := flex-quantifier-np-le &
+alle-qnp := base-flex-quantifier-np-le &
+ [ SYNSEM.--ADDRESS imp-all ] &
  [ MORPH.LIST.FIRST.STEM < "all" >,
    SYNSEM.LKEYS [ ALTKEYREL "_all_q_rel",
                     KEYAGR c-p-g,
@@ -18429,6 +18430,16 @@ angucken-i-pcv13 := np-scomp-nerg-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
+angucken-surprise-var := surprise-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "guck" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  --VCOMPFORM an-sp-form,
+                  --VCOMPKEY "_an_x_sel_rel",
+                  KEYREL "_an+gucken_v_surprise_rel",
+                  KEYSORT ment_act_poly,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 angucken-i-var := trans-nerg-str-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "guck" >,
    SYNSEM.LKEYS [ --COMPOPT -,
@@ -20935,6 +20946,16 @@ anschauen-i-refl-var := ditrans-nerg-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
+anschauen-surprise-var := surprise-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  --VCOMPFORM an-sp-form,
+                  --VCOMPKEY "_an_x_sel_rel",
+                  KEYREL "_an+schauen_v_surprise_rel",
+                  KEYSORT ment_act_poly,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 anschauen-i-var := trans-nerg-str-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "schau" >,
    SYNSEM.LKEYS [ --COMPOPT -,
@@ -21237,6 +21258,16 @@ ansehen-i-var := trans-refl-nerg-particle-verb-le &
 		  KEYREL "_an+sehen_v_n-a-drefl-haben_rel",
 		  KEYSORT ment_act_poly,
 		  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ansehen-surprise-var := surprise-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "seh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  --VCOMPFORM an-sp-form,
+                  --VCOMPKEY "_an_x_sel_rel",
+                  KEYREL "_an+sehen_v_surprise_rel",
+                  KEYSORT ment_act_poly,
+                  MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
 ansehen-tr-var := trans-nerg-str-particle-verb-le &
@@ -31503,6 +31534,17 @@ aufgabenverteilung-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_Aufgabenverteilung_n_rel",
                     MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aufgeben-intr := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  --VCOMPFORM auf-sp-form,
+                  --VCOMPKEY "_auf_x_sel_rel",
+                  KEYFORM haben-auxf,
+                  KEYREL "_auf+geben_v_n-haben_rel",
+                  KEYSORT situation,
+                  MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
 aufgeben-i-v13 := trans-nerg-str-particle-verb-le &
@@ -106631,7 +106673,8 @@ eineinhalbtaegig-var-prd := adj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-einen-qnp := flex-quantifier-np-le &
+einen-qnp := base-flex-quantifier-np-le &
+ [ SYNSEM.--ADDRESS imp-one ] &
  [ MORPH.LIST.FIRST.STEM < "ein" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR c-s-g,
@@ -212890,7 +212933,8 @@ irgendjemand-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-irgendjemand-qnp := quantifier-np-le &
+irgendjemand-qnp := base-quantifier-np-le &
+ [ SYNSEM.--ADDRESS imp-someone ] &
  [ MORPH.LIST.FIRST.STEM < "irgendjemand" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -216175,7 +216219,8 @@ jemand-flex-qnp := flex-quantifier-np-le &
                     MCLASS dclass-closed ],
    TOKENS.+LIST *native-trait-list* ].
 
-jemand-qnp := quantifier-np-le &
+jemand-qnp := base-quantifier-np-le &
+ [ SYNSEM.--ADDRESS imp-someone ] &
  [ MORPH.LIST.FIRST.STEM < "jemand" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -497101,6 +497146,19 @@ zuhilfenahme-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
+zuhoeren-dat := trans-nerg-lex-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "hör" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
+                  --COMPOPT -,
+                  --SUBJOPT -,
+                  --VCOMPFORM zu-sp-form,
+                  --VCOMPKEY "_zu_x_sel_rel",
+                  KEYFORM haben-auxf,
+                  KEYREL "_zu+hören_v_n-d-haben_rel",
+                  KEYSORT ment_act_poly,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 zuhoeren-i-v-8137 := intrans-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "hör" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
@@ -500483,6 +500541,17 @@ zuschußmodell-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
+zusehen-intr := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "seh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  --VCOMPFORM zu-sp-form,
+                  --VCOMPKEY "_zu_x_sel_rel",
+                  KEYFORM haben-auxf,
+                  KEYREL "_zu+sehen_v_n-haben_rel",
+                  KEYSORT situation,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
 zusehen-i-pcv13 := np-scomp-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "seh" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
@@ -500495,14 +500564,15 @@ zusehen-i-pcv13 := np-scomp-nerg-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-zusehen-i-v13 := trans-nerg-str-particle-verb-le &
+zusehen-i-v13 := trans-nerg-lex-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "seh" >,
-   SYNSEM.LKEYS [ --COMPOPT -,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
+                    --COMPOPT -,
                     --SUBJOPT -,
                     --VCOMPFORM zu-sp-form,
                     --VCOMPKEY "_zu_x_sel_rel",
                     KEYFORM haben-auxf,
-                    KEYREL "_zu+sehen_v_n-a-haben_rel",
+                    KEYREL "_zu+sehen_v_n-d-haben_rel",
                     KEYSORT anything,
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].

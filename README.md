@@ -1,8 +1,8 @@
-# GG 1313 · German Grammar
+# GG 1314 · German Grammar
 
-**Deutsche HPSG für ACE.** GG 1313 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
+**Deutsche HPSG für ACE.** GG 1314 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
 
-GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1313 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
+GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1314 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
 
 **License** · Original GG copyright DFKI GmbH and respective contributors. GG and the changes here are freely licensed under the [Lesser General Public License for Linguistic Resources (LGPLLR)](LICENSE), without warranty. Individual authorship notices are preserved in the source files.
 
@@ -17,12 +17,14 @@ echo 'Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?' | ace -g
 python3 tests/regression.py build/gg.dat
 ```
 
-On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The seven patches in the ACE repository are already applied here.
+On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The eight patches in the ACE repository are already applied here.
 
 ## What changes in a parse?
 
 | Input | What to inspect |
 | --- | --- |
+| *Nun sieh mal einer an!* | A conventional exclamation with imperative morphology and SF surprise. |
+| *Nun sieh mal einer das an!* | A request with *das* as the object. |
 | *Heute ist der Mann extrem müde.* | One tree. *Extrem* and *müde* form an adjective phrase. The state holds of the man and *heute* locates it in time. |
 | *Heute ist die Sitzung.* | *Heute* itself supplies the predicate. |
 | *Der Mann sieht die Frau mit dem Fernglas, nicht wahr?* | The question tag takes scope over the assertion. Both speech acts retain their own force. |
@@ -31,6 +33,8 @@ On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sp
 | *Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?* | Seven attachment readings. The Explorer can show the two with the woman as perceiver first. |
 
 ## Research and replication
+
+GG 1314 adds [imperatives and expressions of surprise](docs/imperatives.md). The same targeted sample now has 360 inputs with at least one analysis.
 
 GG 1313 restores readings lost in the previous version. On 387 targeted inputs the number with at least one parse rose from 335 to 351. The comparison also checks which semantic structures changed. See the [temporal attachment study](docs/temporal.md) for scope and limitations.
 

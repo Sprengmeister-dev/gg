@@ -1,5 +1,14 @@
 # Changelog
 
+## GG 1314 · 2026-12-13 · development
+
+Independent changes by Nicolai Kilian. See the [research note](docs/imperatives.md) for evidence and limits.
+
+- Reuse the existing particle and prefield analyses for imperatives. Specify agreement for overt addressees including *einer*, *jemand* and *alle*.
+- Add conventional surprise senses for *ansehen*, *anschauen* and *angucken*, with a local SF value in the MRS output.
+- Extend short imperative forms and correct valence for *zusehen*, *zuhören* and *aufgeben*.
+- Add 65 regression cases and repeat the previous 387-input comparison.
+
 ## GG 1313 · 2026-12-13
 
 Independent changes by Nicolai Kilian, described in the [research note](docs/temporal.md).

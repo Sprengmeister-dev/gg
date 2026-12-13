@@ -184,8 +184,10 @@ n-mod-gen-np :=
 np-to-det := np-to-det-rule-type.
 
 
-h-subj := h-s-rule-type.
-subj-h := s-h-rule-type.
+h-subj := h-s-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
+subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
+imp-h-subj := h-s-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
+imp-subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
 
 h-ucomp := h-uc-rule-type & [head-dtr.synsem.loc.coord bool,
 			     non-head-dtr.synsem.loc.sgf sgf-lee- ].
@@ -371,8 +373,24 @@ imp-get-rpunct-msgpred := imp-get-rpunct-msgpred-rule-type & [signpunct.rpunct c
 
 coord-get-rpunct-msgpred := coord-get-rpunct-msgpred-rule-type.
 
-filler-h :=
-  head-filler-rule-type.
+filler-h := head-filler-rule-type &
+    [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
+
+;; Require the adjunct to modify this event, not a lower predicate
+;; with its own subject inside a raising construction.
+imp-filler-h := head-filler-rule-type &
+    [ SYNSEM.LOC.CONT.HOOK.INDEX #e & [ E imp, SF comm ],
+      NON-HEAD-DTR.SYNSEM.LOC [ CAT.HEAD verb-modifier-head,
+                                 CONT [ MODCONT isect-modcont, KEY.ARG1 #e ] ] ].
+
+imp-object-h := imp-object-filler-rule &
+    [ SYNSEM.LOC.CONT.HOOK.INDEX.--SIND 2s ].
+
+;; The plural is often syncretic with 3sg indicative. The written
+;; grammar currently licenses this marked order with an exclamation.
+imp-object-pl-h := imp-object-filler-rule &
+    [ SYNSEM.LOC.CONT.HOOK.INDEX.--SIND 2p,
+      SIGNPUNCT.RPUNCT qmark_or_excl_mark_min ].
 
 wh-h := wh-h-rule-type.
 
@@ -596,6 +614,7 @@ eps-part_+vc-0 := eps-vc-rule-part &
 		   args <[synsem.loc.cat.head._vc sp-form_+]>].
 
 imperative := imp-rule-type.
+imp-comp-gap := imp-comp-gap-rule-type.
 
 
 
