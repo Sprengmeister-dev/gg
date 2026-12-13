@@ -1,3 +1,5 @@
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 ;;; files to load
 
 grammar-top               := "../german.tdl".
@@ -30,6 +32,7 @@ lex-carg-path             := SYNSEM LOC CONT KEY CARG.
 lex-pred-path             := SYNSEM LOC CONT KEY PRED.
 rule-rels-path            := C-CONT RELS.
 label-path                := LABEL-NAME.
+recursive-label-path-in-label := SYNSEM LOC.
 recursive-label-path-in-sign := SYNSEM NONLOC SLASH LIST FIRST.
 
 
