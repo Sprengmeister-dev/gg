@@ -20,7 +20,13 @@ nf-pp-aux := nf-pp & nf-aux & [ --OVERT-FORM fin-sm ].
 
 head := 
 	--zu-type &
-	[--PP-ADJ *top*,
+	[--NONSGF-TPC *top*,
+	 --TIME-PRED bool,
+	 --TIME-FRONT bool,
+	 --POST-TIME bool,
+	 --ADJ-PRD *top*,
+	 --VERBAL-PRD *top*,
+	 --PP-ADJ *top*,
 	 _V1-HD *top*,
 	 mod     *top*,
 	 v1      *top*,
@@ -67,7 +73,8 @@ local-type := *avm*.
 
 local_min := 
 	     local-type & 
-	     [--LOW-ADJ *top*,
+	     [--LOCAL-HOST *top*,
+	      --LOW-ADJ *top*,
 	      ADJ-ORTH token_case,
 	      cat cat_min,
 	      cont *avm*].

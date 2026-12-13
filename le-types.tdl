@@ -16,6 +16,9 @@ adj-prd-le := simple-ref-subj-adj-prd-lex &
 	      reg-keyrel-keysort-lex &
 	      reg-adj-morph-le.
 
+;; Time predicates such as "heute" in "Die Sitzung ist heute".
+time-pred-le := adj-prd-le & [ SYNSEM.LOC.CAT.HEAD.--TIME-PRED + ].
+
 adj-prd-abbrev-le := simple-ref-subj-adj-prd-lex &
 		     reg-keyrel-keysort-lex &
 		     dotted_sign.
@@ -208,7 +211,12 @@ basic-intersect-adv-le :=
 			  reg-keyrel-lex & [lr [u #u],
 				      morph <! [head.mclass.u #u] !>].
 
-intersect-adv-le := basic-intersect-adv-le.
+;; Attach a local adjectival modifier to the AP before raising.
+;; A fronted temporal predicate supplies no local manner host.
+intersect-adv-le := basic-intersect-adv-le &
+   [ SYNSEM [ LKEYS.MCLASS.--POST-CLASS #post,
+              LOC [ CAT.HEAD.--POST-TIME #post,
+                    --LOCAL-HOST._V1-HD.--ADJ-PRD - ] ] ].
 
 intersect-adv-abbrev-le := basic-intersect-adv-le &
 			   dotted_sign.
@@ -222,9 +230,12 @@ iterative-adv-le := iterative-adv-lex &
 		    [ synsem [ loc.cont.altkey.carg #num,
 			       lkeys.keytag #num ] ].
 
-;; Avoid a second attachment to the projection of a predicative AP.
+;; At local attachment the temporal modifier can attach to the AP.
+;; A fronted modifier needs the gap on the raised projection instead.
+;; Keep the block on verbal predicates where a lower gap is available.
 basic-temp-adv-le :=
-                     [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD._V1-HD.PRD - ] &
+                     [ SYNSEM.LOC [ --LOCAL-HOST._V1-HD.PRD -,
+                                    CAT.HEAD.MOD.LOC.CAT.HEAD._V1-HD.--VERBAL-PRD - ] ] &
 		     intersect-adv-lex &
 		     reg-keyrel-lex.
 
@@ -3243,14 +3254,16 @@ card-coord-conj-le :=
 					]
 				    ]].
 
+;; Keep the topic restriction on the conjunction until the coordination
+;; rule knows whether a predicative complement shares the clause index.
 *ev-coord-conj-le* :=
 		   non-sgf-coord-lex & 
 		   reg-keyrel-keysort-lex &
 		   [synsem [lkeys [keyform #coordform],
-			    loc [ cat [ head.coordform #coordform
+			    loc [ cat [ head [ coordform #coordform, --NONSGF-TPC #tpc ]
 						       ],
 				  coord #coordform,
-				  cont.hook.index.--tpc tpc-
+				  cont.hook.index.--tpc #tpc
 			       ]
 				  ]].
 
@@ -3426,6 +3439,7 @@ post-grad-adv-le := post-grad-adv-lex &
 		    reg-keyrel-lex. 
 
 intersect-a-adv-v-grad-part-le :=
+                                 [ SYNSEM.LOC.CAT.HEAD.--POST-TIME - ] &
 				 intersect-a-adv-v-grad-part-lex & 
 				 reg-keyrel-lex.
 				 

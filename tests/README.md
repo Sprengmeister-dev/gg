@@ -6,11 +6,27 @@ Compile the image following the [build instructions](../README.md#parse-a-senten
 python3 tests/regression.py --ace /path/to/ace build/gg.dat
 ```
 
-The runner uses only the Python standard library. It checks 88 attachment examples and 12 controls, including punctuation errors, a river name, tags, clause coordination and selected MRS predicates. The parser runs with the native grammar, without lexical retry or display preferences. A resource limit or an incomplete run fails the test.
+The runner uses only the Python standard library. It checks 88 attachment examples, 17 controls and 23 semantic checks, including punctuation errors, a river name, tags, clause coordination and selected MRS predicates. The parser runs with the native grammar, without lexical retry or display preferences. A resource limit or an incomplete run fails the test.
+
+For every grammar change, run the full suite and add a focused regression case with a positive or negative control. Where roles or attachments matter, check the required links in the same reading. The [temporal tests](temporal.py) also require a constituent covering *extrem müde* in the two word orders. This detects regressions even when other analyses survive. Derivation checks use ACE's standard output with trees enabled.
 
 In [attachment.tsv](attachment.tsv), *before* means the grammar after the [participles change](https://github.com/Sprengmeister-dev/gg/commit/9a48513f7c83705175e740f16018c4a0406749b4) and *after* means GG 1312. Both count raw trees. The *groups* column records the shared number of distinct canonical MRS structures. Two inputs failed to parse with both grammars and remain in this suite as observations. They are not negative grammaticality judgments.
 
-## Check full semantic equivalence
+## Compare GG 1312 and GG 1313
+
+The [comparison table](temporal-comparison.tsv) records raw tree counts, group counts and both set differences per sentence. To repeat it, use a full Git checkout of GG at tag `gg-1313` and run from the sibling ACE fork.
+
+```sh
+mkdir -p build/gg-1312
+git -C ../gg archive gg-1312 | tar -x -C build/gg-1312
+build/ace -g build/gg-1312/ace/config.parse.tdl -G build/gg-1312.dat
+build/ace -g ../gg/ace/config.parse.tdl -G build/gg.dat
+python3 apple-silicon/check_temporal.py build/gg-1312.dat build/gg.dat --table ../gg/tests/temporal-comparison.tsv
+```
+
+See the [analysis](../docs/temporal.md) for how to interpret the removed groups.
+
+## Check full semantic equivalence in the PP study
 
 The standalone test checks raw counts and selected semantic facts. For full per-sentence equality use the [ACE comparison script](https://github.com/Sprengmeister-dev/ace/blob/codex/ace-0.9.34-apple-silicon/apple-silicon/check_adjunction.py). With this Git checkout in a directory named `gg` beside the built ACE fork, run from the ACE repository root. The source checkout needs the intermediate commits.
 

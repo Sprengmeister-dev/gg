@@ -1,5 +1,15 @@
 # Changelog
 
+## GG 1313 · 2026-12-13
+
+Independent changes by Nicolai Kilian, described in the [research note](docs/temporal.md).
+
+- Restore temporal adjunct extraction over predicative adjectives. Preserve *Die Sitzung ist heute* and the low attachment of *extrem* in *Heute ist der Mann extrem müde*.
+- Distinguish a fronted temporal predicate from a time adjunct. Limit spurious postposed modifiers while retaining particles such as *schon*.
+- Allow fronting with coordinated predicates, including *Heute ist der Mann krank oder müde*.
+- Retain the separator between compound stems until token mapping has considered overlapping joins. This repairs *Preis - Leistungs - Verhältnis* in pretokenized text.
+- Extend the suite from 100 to 128 cases with tests for shared semantic arguments and the two-word adjective phrase. Add a separate [387-input comparison](tests/temporal-comparison.tsv).
+
 ## GG 1312 · 2026-12-13
 
 Independent adaptation by Nicolai Kilian. Each step below is a separate commit. The supplied ACE configuration continues to use `strictpunct`.

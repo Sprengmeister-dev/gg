@@ -3055,6 +3055,7 @@ adj-or-adv-head :=
 
   
 adj-head :=
+  [ PRD #prd, --ADJ-PRD #prd ] &
   adj-or-adv-head & 
   adj-or-verb-head &
   subj-head.
@@ -3206,7 +3207,9 @@ simple-mw-adj-lex :=
 
 
 
+;; Project PRD onto the temporal attachment guard for verbs only.
 verb-head :=
+            [ PRD #prd, --VERBAL-PRD #prd ] &
 	    subj-type &
 	    prd-adj-or-verb-head        & 
 	    participle-or-verb-head &

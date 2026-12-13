@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; Klaus Netter
 ;;; 1997-2000 Walter Kasper & Stefan Müller
@@ -1862,7 +1865,7 @@ uml := *sort*.
 
 mclass-type := *avm* & [mclass mclass].
  
-mclass := lr-infl-type. 
+mclass := lr-infl-type & [ --POST-CLASS bool ].
 
 n-or-a-class := mclass & umlaut-type & uniagr-type.
 
@@ -1884,7 +1887,9 @@ vclass-irr := vclass.
 
 ; Adj classes
 
-aclass := n-or-a-class & [lr_inflected -].
+;; Restrict adjective-derived manner readings. Temporal particles such
+;; as "schon" or "wieder" still combine with a fronted time predicate.
+aclass := n-or-a-class & [lr_inflected -, --POST-CLASS -].
 
 aclass_+u := aclass & [u +].
 

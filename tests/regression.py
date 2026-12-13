@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1312. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1313. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -6,8 +6,15 @@ from pathlib import Path
 import re
 import subprocess
 
+from temporal import EDGES, matches
+
 HERE = Path(__file__).resolve().parent
 CONTROLS = [
+    ('Das Preis - Leistungs - Verhältnis stimmt.', None, '"compound_rel"'),
+    ('Das Preis-Leistungs-Verhältnis stimmt.', None, '"compound_rel"'),
+    ('Peter - mein Bruder - schläft.', 1, '_schlafen_v_'),
+    ('Peter schläft - er ist müde.', 1, '_endash_coord_rel'),
+    ('Er ist heute müde.', 1, '_müde_a_rel'),
     ('Der Hund schläft.', 1, '_schlafen_v_'),
     ('Der Hund schläft, oder?', None, '"q-tag"'),
     ('Der Mann sieht die Frau mit dem Fernglas, nicht wahr?', 3, '"q-tag"'),
@@ -23,9 +30,11 @@ CONTROLS = [
 ]
 
 
-def parse(ace, image, sentences):
+def parse(ace, image, sentences, *, trees=False):
     cmd = [ace, '-g', image, '-T', '-n', '501', '--timeout', '12',
            '--max-chart-megabytes', '900', '--max-unpack-megabytes', '900']
+    if trees:
+        cmd.remove('-T')
     proc = subprocess.run(cmd, input='\n'.join(sentences)+'\n', capture_output=True,
                           env=dict(os.environ, LC_ALL='en_US.UTF-8'), encoding='utf8', check=True)
     if re.search('RAM limit|exhausted|taking too long|too much RAM', proc.stderr):
@@ -67,9 +76,18 @@ def main():
     for (sentence, _, _), readings in zip(tests, rows):
         if 'von der Brücke aus' in sentence and not any('_von-aus_p_rel' in mrs for mrs in readings):
             errors.append(f'{sentence}  Missing viewpoint.')
+    unique = {'Heute ist der Mann extrem müde.', 'Der Mann ist heute extrem müde.',
+              'Heute ist der Mann sehr müde.', 'Gestern war Peter krank.',
+              'Heute ist der Mann krank oder müde.', 'Heute ist die Sitzung.',
+              'Die Sitzung ist heute.'}
+    for sentence, readings in zip(EDGES, parse(args.ace, args.image, EDGES, trees=True)):
+        if sentence in unique and len(readings) != 1:
+            errors.append(f'{sentence}  Expected one tree, got {len(readings)}.')
+        if not any(matches(line, EDGES[sentence]) for line in readings):
+            errors.append(f'{sentence}  Missing required roles or adjective phrase in {len(readings)} trees.')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'Passed {len(cases)} attachment cases and {len(CONTROLS)} controls.')
+    print(f'Passed {len(cases)} attachment cases with {len(CONTROLS)} controls and {len(EDGES)} semantic tests.')
 
 
 if __name__ == '__main__':

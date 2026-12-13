@@ -413,7 +413,10 @@ general-unpers-SILR-lrule-type :=
 unpers-SILR-lrule-type := general-unpers-SILR-lrule-type &
 			  SILR-lrule.
 			  
+;; The finite verb retains the temporal status of its extracted predicate.
 pvp-lrule :=
+            [ SYNSEM.LOC.CAT.HEAD.--TIME-FRONT #time,
+              ARGS.FIRST.SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.CAT.HEAD.--TIME-PRED #time ] &
 	    stem &
 	    post-infl-lrule &
 	    fin-verb-flex &
@@ -1237,6 +1240,7 @@ participle-bse-rule :=
 ;; Secondary predicates modify a verbal host. A copula projecting
 ;; another adjective cannot supply a second host.
 secondary-predication-lrule :=
+                              [ SYNSEM.LOC.CAT.HEAD.--POST-TIME - ] &
                               [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD verb-head & [ _V1-HD.PRD - ] ] &
 			      *constr-lrule* &
 			      basic-punct-lrule &

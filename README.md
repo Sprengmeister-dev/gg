@@ -1,8 +1,8 @@
-# GG 1312 · German Grammar
+# GG 1313 · German Grammar
 
-**Deutsche HPSG für ACE.** GG 1312 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
+**Deutsche HPSG für ACE.** GG 1313 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
 
-GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1312 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
+GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1313 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
 
 **License** · Original GG copyright DFKI GmbH and respective contributors. GG and the changes here are freely licensed under the [Lesser General Public License for Linguistic Resources (LGPLLR)](LICENSE), without warranty. Individual authorship notices are preserved in the source files.
 
@@ -17,12 +17,14 @@ echo 'Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?' | ace -g
 python3 tests/regression.py build/gg.dat
 ```
 
-On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The six patches in the ACE repository are already applied here.
+On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The seven patches in the ACE repository are already applied here.
 
 ## What changes in a parse?
 
 | Input | What to inspect |
 | --- | --- |
+| *Heute ist der Mann extrem müde.* | One tree. *Extrem* and *müde* form an adjective phrase. The state holds of the man and *heute* locates it in time. |
+| *Heute ist die Sitzung.* | *Heute* itself supplies the predicate. |
 | *Der Mann sieht die Frau mit dem Fernglas, nicht wahr?* | The question tag takes scope over the assertion. Both speech acts retain their own force. |
 | *Peter schläft – er ist müde.* | One derivation for two coordinated clauses. |
 | *Er hat das Fenster geöffnet.* | The perfect and a description of the window's state remain available. |
@@ -30,11 +32,13 @@ On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sp
 
 ## Research and replication
 
+GG 1313 restores readings lost in the previous version. On 387 targeted inputs the number with at least one parse rose from 335 to 351. The comparison also checks which semantic structures changed. See the [temporal attachment study](docs/temporal.md) for scope and limitations.
+
 - [Punctuation, question tags and coordination](docs/punctuation.md)
 - [Perfect auxiliaries and object states](docs/participles.md)
 - [PP attachment in auxiliary chains](docs/adjunction.md)
 - [Regression data, expected counts and replication](tests/README.md)
 
-The last grammar step reduced 1,183 derivations to 623 on 88 targeted inputs. The per-sentence sets of MRS structures were unchanged. This comparison uses the intermediate grammar after the first five changes as its baseline. The samples do not establish general coverage. Testing focuses on parsing with ACE. Generation, the LKB and PET have not been validated for this fork.
+In GG 1312 the PP attachment change reduced 1,183 derivations to 623 on 88 targeted inputs. The per-sentence sets of MRS structures were unchanged. This comparison uses the intermediate grammar after the first five changes as its baseline. The samples do not establish general coverage. Testing focuses on parsing with ACE. Generation, the LKB and PET have not been validated for this fork.
 
-The [GG 1311 snapshot](https://github.com/Sprengmeister-dev/gg/tree/gg-1311) and [GG 1312 release](https://github.com/Sprengmeister-dev/gg/tree/gg-1312) are available as separate tags. The [comparison](https://github.com/Sprengmeister-dev/gg/compare/gg-1311...gg-1312) shows each change.
+The [GG 1312 release](https://github.com/Sprengmeister-dev/gg/tree/gg-1312), [GG 1311 snapshot](https://github.com/Sprengmeister-dev/gg/tree/gg-1311) and [GG 1313 release](https://github.com/Sprengmeister-dev/gg/tree/gg-1313) are available as separate tags. The [comparison](https://github.com/Sprengmeister-dev/gg/compare/gg-1312...gg-1313) shows each change.

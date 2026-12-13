@@ -1227,7 +1227,10 @@ coord-comp-rule-type := general-h-c-rule-type &
 			 ARGS < [ SIGNPUNCT.PAIRED ppair_min ], 
 				 [SYNSEM.LOC.CONT.HOOK._LTOPS <! !> & [LAST <>] ] > ].
 
+;; Ordinary non-SGF coordination retains tpc-. The predicative rule
+;; leaves it open for extraction, e.g. "Heute ist er krank oder müde".
 coord-comp-non-v-rule-type := coord-comp-rule-type &
+    [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--NONSGF-TPC tpc- ] &
 			      [synsem.loc [cont [hook [xarg #xarg,
 						       ltop #t],
 						 modcont [--scopal #scopal]],
@@ -1250,6 +1253,7 @@ coord-comp-rel-clause-rule-type := coord-comp-non-v-rule-type &
 
 
 coord-comp-fin-rule-type := coord-comp-rule-type &
+    [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--NONSGF-TPC tpc- ] &
                    [synsem [ loc [cont.hook [ltop #t],
 				  coord na,
 				  uniagr._cas <#c . case-list>],
@@ -1269,6 +1273,7 @@ coord-comp-fin-rule-type := coord-comp-rule-type &
 		    ].
 
 coord-comp-nonfin-rule-type := coord-comp-rule-type &
+    [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--NONSGF-TPC tpc- ] &
 			     [synsem [ loc [coord na,
 					  uniagr._cas <#c . case-list>],
 				       PUNCT.--LEFT_SISTER_RPUNCT non_v2 ],
@@ -1447,7 +1452,11 @@ general-h-a-rule-type :=
                                          ]
                                 ].
 
+;; Only a locally combined modifier receives this host. A filler
+;; linked through SLASH has a MOD target but no local sister here.
 general-h-isect-rule-type :=
+    [ NON-HEAD-DTR.SYNSEM.LOC.--LOCAL-HOST #local,
+      HEAD-DTR.SYNSEM.LOC.CAT.HEAD #local ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #ev,
       HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX #ev ] &
 			    head-mod-liszt-2-rule &
@@ -1555,7 +1564,10 @@ v_ini_term_scop_rule := v_ini_term &
 		   
 
 
+;; Check right-hand modifiers of a fronted time predicate locally.
 h-isect-rule := general-h-isect-rule-type &
+                [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--TIME-FRONT #time,
+                  NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--POST-TIME #time ] &
 		no-commapair-binary-rule-type &
 		non-extraposed-rule-type &
 		head-first-rule &

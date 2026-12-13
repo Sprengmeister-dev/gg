@@ -168664,7 +168664,7 @@ gestern-adv := temp-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-gestern-prd := adj-prd-le &
+gestern-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "gestern" >,
    SYNSEM.LKEYS [ KEYREL "_gestern_a_rel",
                     KEYSORT anything,
@@ -194667,7 +194667,7 @@ heute-adv := temp-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-heute-prd := adj-prd-le &
+heute-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "heute" >,
    SYNSEM.LKEYS [ KEYREL "_heute_a_rel",
                     KEYSORT anything,
@@ -216491,7 +216491,7 @@ jetzt-adv := temp-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-jetzt-prd := adj-prd-le &
+jetzt-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "jetzt" >,
    SYNSEM.LKEYS [ KEYREL "_jetzt_a_rel",
                     KEYSORT anything,
@@ -285236,7 +285236,7 @@ morgan-ne := proper-noun-le &
                     KEYTAG "Morgan" ],
    TOKENS.+LIST *native-trait-list* ].
 
-morgen-prd := adj-prd-le &
+morgen-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "morgen" >,
    SYNSEM.LKEYS [ KEYREL "_morgen_a_rel",
                     KEYSORT anything,
@@ -289827,7 +289827,7 @@ nachher-adv := temp-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-nachher-prd := adj-prd-le &
+nachher-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "nachher" >,
    SYNSEM.LKEYS [ KEYREL "_nachher_a_rel",
                     KEYSORT anything,
@@ -295746,7 +295746,7 @@ neulich-adv := temp-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-neulich-prd := adj-prd-le &
+neulich-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "neulich" >,
    SYNSEM.LKEYS [ KEYREL "_neulich_a_rel",
                     KEYSORT anything,
@@ -466491,7 +466491,7 @@ vorgestern-adv := temp-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorgestern-prd := adj-prd-le &
+vorgestern-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "vorgestern" >,
    SYNSEM.LKEYS [ KEYREL "_vorgestern_a_rel",
                     KEYSORT anything,
@@ -466714,7 +466714,7 @@ vorhin-adv := temp-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorhin-prd := adj-prd-le &
+vorhin-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "vorhin" >,
    SYNSEM.LKEYS [ KEYREL "_vorhin_a_rel",
                     KEYSORT anything,
@@ -503692,7 +503692,7 @@ zürcher-unflex-att := adj-non-prd-unflex-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-übermorgen-prd := adj-prd-le &
+übermorgen-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "übermorgen" >,
    SYNSEM.LKEYS [ KEYREL "_übermorgen_a_rel",
                     KEYSORT anything,
@@ -503801,7 +503801,7 @@ zürcher-unflex-att := adj-non-prd-unflex-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-überübermorgen-prd := adj-prd-le &
+überübermorgen-prd := time-pred-le &
  [ MORPH.LIST.FIRST.STEM < "überübermorgen" >,
    SYNSEM.LKEYS [ KEYREL "_überübermorgen_a_rel",
                     KEYSORT anything,
