@@ -115,7 +115,11 @@ empty-det-proper-noun :=
 				     ].
 
 
+;;; Only a singular zero article relays the silent head's gender.
+;;; Plurals, lexical heads and overt determiners remain independent.
 empty-det-sg :=
+  [ SYNSEM.LOC.--BARE-SG-GENDER #gender,
+    ARGS.FIRST.SYNSEM.LOC.--ADJ-N-GENDER #gender ] &
 	       empty-det-rule-type &
 	       [c-cont.rels <! [PRED "udef_q_rel"] !>, 
 		ARGS < [ synsem.loc [ cont.key non_carg_rel,

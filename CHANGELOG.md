@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+## GG 1316 · 2026-12-13
+
+Independent changes by Nicolai Kilian.
+
+- Constrain [bare adjective readings and motion arguments](docs/nominal-support.md). Distinguish a course from a result, add *Sturm laufen*, restore the adverbial reading of *lauter* and add 182 regression inputs.
+
 ## GG 1315 · 2026-12-13
 
 Independent changes by Nicolai Kilian.

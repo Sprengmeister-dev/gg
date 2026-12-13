@@ -6,6 +6,8 @@ Compile the image following the [build instructions](../README.md#parse-a-senten
 python3 tests/regression.py --ace /path/to/ace build/gg.dat
 ```
 
+[Nominal support and motion](nominal_support.py) adds 182 inputs, including a 112-item grid, licensing controls and checks for the object of a resultative. See the [research note](../docs/nominal-support.md).
+
 [Comparatives](comparatives.py) adds 400 inputs covering nominal standards, case, punctuation, morphology, and MRS argument sharing. See the [research note](../docs/comparatives.md).
 
 [Nominal compounds](compounds.py) adds 92 targeted sentences, 271 [linking element probes](compound_joins.py) and a novel combination for every licensed left form. It checks the ACE derivation, linked MRS arguments and quantifier restrictions, inflection, agreement, lexical priority and name contexts. The [research note](../docs/compounds.md) explains the additional corpus measurements.

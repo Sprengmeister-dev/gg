@@ -536,7 +536,9 @@ np-n1-head-rule-type :=
 
 ;; Preserve spelling across the silent noun. Only a silent determiner
 ;; relays it to the bare NP, leaving overtly determined ellipses free.
+;;; Only the silent nominal head exports the adjective's gender.
 empty-noun-modifier-rule-type :=
+  [ SYNSEM.LOC [ UNIAGR.PNG.GEND #gender, --ADJ-N-GENDER #gender ] ] &
                                 [ SYNSEM.LOC.ADJ-ORTH #orth,
                                   ARGS.FIRST.SYNSEM.LOC.ADJ-ORTH #orth ] &
 				inher-anc-unary &

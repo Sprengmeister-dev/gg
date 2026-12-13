@@ -78,6 +78,8 @@ local_min :=
 	      --SUBJECT-ONLY bool,
 	      --LOW-ADJ *top*,
 	      ADJ-ORTH token_case,
+              --ADJ-N-GENDER *top*,
+              --BARE-SG-GENDER *top*,
 	      cat cat_min,
 	      cont *avm*].
 

@@ -477,7 +477,10 @@ place_rel := non_abstr_nom_rel & [pred "place_rel"].
 
 non_abstr_nom_rel_or_adj_rel := pred-type.
 
-adj-rel := 
+;;; A potential result is a property of a particular predicate.
+;;; Coordinated adjectives share HEAD but keep distinct relations.
+adj-rel :=
+           [ --MOTION-RESULT bool ] &
 	   arg-1-rel &
 	   dim_rel &
 	   non_abstr_nom_rel_or_adj_rel &

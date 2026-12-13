@@ -12,7 +12,14 @@
 
 
 
-adj-prd-le := simple-ref-subj-adj-prd-lex &
+;;; A selected result is a property of the raised object. Retain
+;;; the same predicative lexical entry for ordinary predication.
+adj-prd-le := basic-property-adj-le &
+  [ SYNSEM.LOC.CONT.KEY.--MOTION-RESULT - ].
+motion-result-adj-le := basic-property-adj-le &
+  [ SYNSEM.LOC.CONT.KEY.--MOTION-RESULT + ].
+
+basic-property-adj-le := simple-ref-subj-adj-prd-lex &
 	      reg-keyrel-keysort-lex &
 	      reg-adj-morph-le.
 
@@ -1002,6 +1009,37 @@ trans-nerg-str-verb-le :=
 				       cont [key [arg1 #ref1,
 						  arg2 #ref2 ]
 						 ]]]].
+
+;;; Select independent reference only on reviewed participant roles.
+;;; An overt noun or determiner satisfies this by construction.
+;;; The independently nominal neuter and the plural remain available.
+individual-actor-le := verb-reg-subj-lex &
+  [ SYNSEM.LOC.CAT.SUBJ.FIRST.LOC.--BARE-SG-GENDER neu ].
+
+actor-transitive-le := individual-actor-le & trans-nerg-str-verb-le.
+actor-nonresult-le := individual-actor-le & nonresult-transitive-le.
+
+;;; The dative is a recipient, distinct from the external participant.
+recipient-dative-verb-le := trans-nerg-lex-verb-le & individual-actor-le &
+  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--BARE-SG-GENDER neu ].
+
+;;; A measured path or performance is distinct from an animate patient.
+course-object-verb-le := actor-transitive-le &
+  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC
+    [ --BARE-SG-GENDER neu, CONT.HOOK.INDEX.SORT.--COURSE + ] ].
+
+;;; The affected referent supplies the subject of the result AP.
+;;; The inherited raising frame links the AP label by qeq.
+motion-result-verb-le :=
+  object-raising-adj-verb-lex & individual-actor-le &
+  [ SYNSEM.LOC [ CAT.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #runner,
+                 CONT.KEY.ARG1 #runner ] ] &
+  [ SYNSEM.LOC.CAT
+    [ SUBCAT.LIST.FIRST.LOC [ --BARE-SG-GENDER neu,
+                             CONT.HOOK.INDEX.SORT.--COURSE - ],
+      VCOMP.FIRST.LOC [ CAT.HEAD.SUBJ.FIRST ref-comp-noun-synsem,
+                        CONT.KEY adj-rel & [ --MOTION-RESULT + ],
+                        --COMPARISON *undef* ] ] ].
 
 ;;; This sense supplies no result state of its object on its own.
 nonresult-transitive-le := trans-nerg-str-verb-le &

@@ -59,7 +59,7 @@ haben-t := trans-nerg-str-verb-le &
             LOC.CAT.HEAD.PASSIVE psv- ],
    TOKENS.+LIST.FIRST.+TRAIT native_trait ].
 
-schreiben-var := trans-nerg-str-verb-le &
+schreiben-var := actor-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "schreib" >,
    SYNSEM [ LKEYS [ MCLASS vclass-irr,
 		    --COMPOPT -,

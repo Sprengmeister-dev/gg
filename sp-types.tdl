@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; 2005-2006 Berthold Crysmann
 
@@ -32,6 +35,7 @@ los-sp-form := sp-form_+.
 mit-sp-form := sp-form_+.
 nach-sp-form := sp-form_+.
 raus-sp-form := sp-form_+.
+sturm-sp-form := sp-form_+.
 recht-sp-form := sp-form_+.
 unrecht-sp-form := sp-form_+.
 rein-sp-form := sp-form_+.
