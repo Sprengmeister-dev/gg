@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -17,7 +17,7 @@ relsort := sem-sort.
 ;;; In the narrowly marked speech frames, people, information and fields
 ;;; default to topics. Other sorts allow a source, path or channel reading.
 ;;; Leave this open on the supertype. The test runs at adjunct attachment.
-ontology := relsort & [ --FRAME-GROUND bool, --COURSE bool ].
+ontology := relsort & [ --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool ].
 
 
 anything := ontology.
@@ -214,7 +214,7 @@ non-mass-food := food & count-thing & non-mass-food_meet_poly.
 
 vehicle := count-thing & vehicle_ngloc_poly &
            inst_human_vehicle_poly. ;;; name clash
-human := [ --FRAME-GROUND -, --COURSE - ] & inst_human_poly & abstr_human_poly & human_ngloc_poly &
+human := [ --FRAME-GROUND -, --COURSE -, --CLAIM -, --OCCURRENCE - ] & inst_human_poly & abstr_human_poly & human_ngloc_poly &
          ilcp_human_poly & human_instr_poly & human_meet_poly & 
          human_info_poly & human_sit_poly.
 

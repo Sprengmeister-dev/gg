@@ -24,9 +24,9 @@ before	after	groups	sentence
 18	7	7	Ist der Mann von der Frau mit dem Fernglas gesehen worden?
 0	0	0	Wird der Mann von der Frau mit dem Fernglas gesehen worden sein, oder?
 25	7	7	Wird der Mann von der Frau mit dem Fernglas gesehen worden sein, oder nicht?
-36	24	7	Ich glaube, dass der Mann von der Frau mit dem Fernglas gesehen worden ist.
-8	8	3	Ich glaube, dass der Mann von der Frau gesehen wird.
-6	6	2	Ich glaube, dass der Mann mit dem Fernglas gesehen wird.
+36	12	7	Ich glaube, dass der Mann von der Frau mit dem Fernglas gesehen worden ist.
+8	4	3	Ich glaube, dass der Mann von der Frau gesehen wird.
+6	3	2	Ich glaube, dass der Mann mit dem Fernglas gesehen wird.
 3	3	2	Von der Frau wird der Mann gesehen.
 2	2	2	Von der Frau gesehen wird der Mann.
 1	1	1	Mit dem Fernglas gesehen wird der Mann.
@@ -74,7 +74,7 @@ before	after	groups	sentence
 6	4	4	Gestern hat Peter im Garten geschlafen.
 4	4	4	Peter hat die Frau gestern nicht gesehen.
 4	2	2	Die Tür ist von Peter geöffnet worden.
-28	10	8	Die Tür wird von Peter mit dem Schlüssel geöffnet worden sein.
+28	8	6	Die Tür wird von Peter mit dem Schlüssel geöffnet worden sein.
 4	2	2	Das Buch ist von der Frau geschrieben worden.
 197	101	65	Der Brief ist von der Frau von Berlin nach Hamburg geschickt worden.
 21	15	12	Der Mann wurde von der Frau von der Brücke aus gesehen.

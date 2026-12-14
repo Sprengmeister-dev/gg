@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## GG 1320 · 2026-12-14
+
+Independent changes by Nicolai Kilian on 2026-12-14.
+
+- [Reduce ambiguity in embedded clauses and coordination](docs/ambiguity.md). Distinguish the source and content of a belief, allow predicative complements and constrain the occurrence sense of *eintreten*.
+- Preserve possessive marking across postmodification and prefer direct attachment of locally selected *dass* and *ob* clauses. Add 63 regression inputs.
+
 ## GG 1319 · 2026-12-13
 
 Independent changes by Nicolai Kilian.

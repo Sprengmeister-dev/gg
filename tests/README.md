@@ -6,6 +6,8 @@ Compile the image following the [build instructions](../README.md#parse-a-senten
 python3 tests/regression.py --ace /path/to/ace build/gg.dat
 ```
 
+[Ambiguity and valence](ambiguity.py) checks 63 inputs, including shared material, roles in secondary predication, complement attachment and negative controls. See the [analysis and measurements](../docs/ambiguity.md).
+
 [Coordination series](coord_series.py) adds 311 inputs. Six configurations across 14 verb frames yield 84 positive cases and 168 case mismatches. The remaining 59 cover longer chains, argument links, shared material and controls. See the [research note](../docs/coord-series.md).
 
 [Coordination after Höhle](hoehle.py) adds 136 inputs for embedded gaps, shared arguments, split conjuncts and finite clauses with subject gaps. See the [research note](../docs/hoehle.md).

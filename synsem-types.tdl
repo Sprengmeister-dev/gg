@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -23,6 +23,7 @@ head :=
 	[--NONSGF-TPC *top*,
 	 --TIME-PRED bool,
 	 --TIME-FRONT bool,
+	 --V-INITIAL bool,
 	 --POST-TIME bool,
 	 --ADJ-PRD *top*,
 	 --VERBAL-PRD *top*,
@@ -206,7 +207,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
-          [ --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --LAST-SCOPE *top* ] &
+          [ --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,

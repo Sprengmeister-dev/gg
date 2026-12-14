@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -191,7 +191,7 @@ n-mod-gen-np :=
 np-to-det := np-to-det-rule-type.
 
 
-h-subj := h-s-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
+h-subj := h-s-rule-type & [ SYNSEM.--DIRECT-CP + ] & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
 subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
 imp-h-subj := h-s-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
 imp-subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
@@ -201,7 +201,8 @@ h-ucomp := h-uc-rule-type & [head-dtr.synsem.loc.coord bool,
 
 comparative-standard := comparative-standard-rule-type.
 
-h-comp := [ NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & h-comp-rule-type.
+h-comp := [ SYNSEM [ --DIRECT-CP #v, LOC.CAT.HEAD.--V-INITIAL #v ],
+            NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & h-comp-rule-type.
 
 #|
 h-subj-corr := h-subj-corr-rule-type.
@@ -232,7 +233,12 @@ comp-h := [ NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & c
 ucomp-h := uc-h-rule-type.
 
 h-subj-extraposed := h-extra-s-rule-type & [head-dtr.key-arg +].
-h-comp-extraposed := h-extra-c-rule-type & [non-head-dtr.key-arg +].
+;;; Prefer direct attachment immediately after subject saturation or
+;;; subject extraction with a verb-initial head. Do not pass this signal
+;;; through an intervening extraposition or the right verbal bracket.
+h-comp-extraposed := h-extra-c-rule-type &
+ [ HEAD-DTR.SYNSEM.--DIRECT-CP #d,
+   NON-HEAD-DTR [ KEY-ARG +, SYNSEM.--DIRECT-CP #d ] ].
 h-ucomp-extraposed := h-extra-uc-rule-type & [non-head-dtr.key-arg +].
 
 #|
@@ -289,7 +295,8 @@ vcomp-h-4 := vc-head-rule &
                           head-dtr [synsem.loc.cat [subcat.list <#4>,
                                                  vcomp <[loc.cat.subcat.list <#1,#2,#3 .#sc>]>]]].
 
-h-isect := h-isect-rule.
+;;; A following modifier cannot supply a missing possessive affix.
+h-isect := h-isect-rule & [ POSS-AFF #p, HEAD-DTR.POSS-AFF #p ].
 
 isect-h := isect-h-rule &
     [ SYNSEM.LOC.--LOW-ADJ #pp,
@@ -309,6 +316,8 @@ v1-term-scop := v_ini_term_scop_rule &
  [ SYNSEM.--LAST-SCOPE #m, ARGS.FIRST.SYNSEM.--LAST-SCOPE #m ].
 
 subj-slash-intro :=
+ ;;; Subject extraction adds no modifier. Its input is unmodified.
+ [ SYNSEM [ --DIRECT-CP #v, LOC [ CAT.HEAD.--V-INITIAL #v, ADJUNCTION unmodified ] ] ] &
  [ SYNSEM.LOC [ SGF.--TAIL #tail, CAT.SUBCAT.LIST #tail ] ] &
 			subj-slash-intro-rule.
 
@@ -654,7 +663,8 @@ aux-s := aux-s-rule-type.
 
 v1-s := v1-s-rule-type.
 
-comp-s := comp-s-rule-type.
+comp-s := comp-s-rule-type &
+ [ SYNSEM.--DIRECT-CP #d, HEAD-DTR.SYNSEM.--DIRECT-CP #d ].
 
 ;third-to-pvp-rule := third-to-pvp-rule.
 

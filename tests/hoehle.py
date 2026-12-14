@@ -122,7 +122,7 @@ def check(rows):
             yield f'{text} Missing {rule}.'
         if text in SGF:
             continue
-        if text in FEED and len(readings) != (2 if text.startswith('Ich glaube') else 1):
+        if text in FEED and len(readings) != 1:
             yield f'{text} Unexpected number of readings ({len(readings)}).'
         for row in matches:
             try:

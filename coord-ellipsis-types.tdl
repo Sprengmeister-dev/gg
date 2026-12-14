@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*-
-;;; Nicolai Kilian, 2026-12-13, independent GG fork.
+;;; Nicolai Kilian, 2026-12-14, independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; A local record connects two predications. Its right semantic scope
@@ -550,10 +550,10 @@ cc-series-common := cc-core & coord-mrs-binary-rule & got-no-rpunct-msgpred-rule
 
 cc-series-link := cc-series-common &
  [ SYNSEM.LOC.CAT.HEAD.--PARALLEL cc-same-verb &
-         [ --OBJ-R.LOC.CONT.HOOK.INDEX [ SORT.--COURSE #course, --FREE-OBJECT #free ] ],
+         [ --OBJ-R.LOC.CONT.HOOK.INDEX [ SORT [ --COURSE #course, --CLAIM #claim ], --FREE-OBJECT #free ] ],
    ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.--PARALLEL cc-same-verb &
        [ --SUBJ-R.LOC.--BARE-SG-GENDER neu,
-         --OBJ-R.LOC.CONT.HOOK.INDEX [ SORT.--COURSE #course, --FREE-OBJECT #free ],
+         --OBJ-R.LOC.CONT.HOOK.INDEX [ SORT [ --COURSE #course, --CLAIM #claim ], --FREE-OBJECT #free ],
          --VERB-R #v ],
    C-CONT.RELS.LIST < #v . *list* > ].
 

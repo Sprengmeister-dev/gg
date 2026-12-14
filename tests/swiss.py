@@ -6,7 +6,7 @@ PAIRS = {
     TARGET: 3,
     'Ich weiß es nicht.': 1,
     'Weiß er das?': 1,
-    'Er weiß, dass sie isst.': 4,
+    'Er weiß, dass sie isst.': 3,
     'Die Straße ist groß.': 1,
     'Die Großstadt ist groß.': 1,
     'Die Wasserstraße ist lang.': 1,
@@ -53,7 +53,7 @@ NEGATIVE = [
 ]
 COUNTS = {
     'Der Mann muss schlafen.': 1,
-    'Ich glaube, dass er morgen kommt.': 4,
+    'Ich glaube, dass er morgen kommt.': 2,
     'Der Mann ist hässlich.': 1,
     'Der Mann ist häßlich.': 1,
     'Der Mann ist bewusstlos.': 1,

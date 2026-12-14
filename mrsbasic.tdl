@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -62,7 +62,7 @@ secondary-state := *avm* &
 event := 
 	 ref-ind-or-event & 
 	 e-type &
-	 [SF iforce, --STATE *top* ].
+	 [SF iforce, --STATE *top*, --DASS-HOST *top* ].
 
 
 

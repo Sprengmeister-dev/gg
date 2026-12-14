@@ -1,4 +1,4 @@
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 Collage-Station-ne := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "College-", "Station"  >,
@@ -86810,12 +86810,17 @@ dash := dash-le &
    TOKENS.+LIST *native-trait-list* ].
 
 dass-comp := prop-non-mod-comp-le &
+ [ SYNSEM.--DIRECT-CP - ] &
  [ MORPH.LIST.FIRST.STEM < "dass" >,
    SYNSEM.LKEYS [ KEYFORM dass-cf,
 		  MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; Free final/consecutive "dass" follows a complete predicate. Only
+;;; this use checks for additional modification on a stative host.
 dass-mod := mod-and-vlast-clause-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC
+     [ CAT.SUBCAT.LIST <>, ADJUNCTION #a, CONT.HOOK.INDEX.--DASS-HOST #a ] ] &
  [ MORPH.LIST.FIRST.STEM < "dass" >,
    SYNSEM.LKEYS [ KEYREL "dass_final",
                     MCLASS pclass ],
@@ -111062,7 +111067,9 @@ eintreibung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; "Geschehen" takes an eventuality, unlike entering a room or supporting a cause.
 eintreten-i-v-2770 := intrans-erg-particle-verb-le &
+ [ SYNSEM.LOC.CAT.SUBJ.FIRST.LOC.CONT.HOOK.INDEX.SORT.--OCCURRENCE + ] &
  [ MORPH.LIST.FIRST.STEM < "tret" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     --VCOMPFORM ein-sp-form,
@@ -172307,6 +172314,7 @@ glauben-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 glauben-tr-dat-var := trans-nerg-lex-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPOPT -,
@@ -172317,7 +172325,12 @@ glauben-tr-dat-var := trans-nerg-lex-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; An accusative denotes what is believed. A personal source is dative.
+;;; Leave the source, clausal complement and prepositional frames independent.
 glauben-tr-var := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.SORT.--CLAIM +,
+                CONT.RELS cc-selection & [ --SECOND-THEME.LOC.CONT.HOOK.INDEX.SORT.--CLAIM + ] ] ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -172327,7 +172340,47 @@ glauben-tr-var := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; The source and the content may both be overt. Neither is optional
+;;; in these frames, since the shorter frames are independent entries.
+glauben-ditr := ditrans-nerg-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ SYNSEM.LOC [ CAT.SUBCAT.LIST.REST.FIRST.LOC.CONT.HOOK.INDEX.SORT.--CLAIM +,
+                CONT.RELS cc-selection & [ --SECOND-THEME.LOC.CONT.HOOK.INDEX.SORT.--CLAIM + ] ],
+   MORPH.LIST.FIRST.STEM < "glaub" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -, --SUBJOPT -,
+                   KEYREL "_glauben_v_n-a-d-haben_rel", KEYSORT mental_sit,
+                   MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+glauben-source-clause := np-scomp-v2-np-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ MORPH.LIST.FIRST.STEM < "glaub" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -, --SUBJOPT -,
+                   KEYREL "_glauben_v_n-h-d-haben_rel", KEYSORT mental_sit,
+                   MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; In "Ich glaubte Peter tot", Peter is the subject of the predication.
+glauben-raising := object-raising-adj-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "glaub" >,
+   SYNSEM.LKEYS [ KEYREL "_glauben_v_n-h-haben_rel", KEYSORT mental_sit,
+                   MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+glauben-location := object-raising-location-le &
+ [ MORPH.LIST.FIRST.STEM < "glaub" >,
+   SYNSEM.LKEYS [ KEYREL "_glauben_v_n-h-haben_rel", KEYSORT mental_sit,
+                   MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+glauben-correlate := correlate-clause-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "glaub" >,
+   SYNSEM.LKEYS [ KEYREL "_glauben_v_n-h-haben_rel", KEYSORT mental_sit,
+                   MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 glauben-var := np-scomp-v2-nerg-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -301932,6 +301985,7 @@ oase-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ob-comp := ques-non-mod-comp-le &
+ [ SYNSEM.--DIRECT-CP - ] &
  [ MORPH.LIST.FIRST.STEM < "ob" >,
    SYNSEM.LKEYS [ KEYFORM ob-cf,
 		  MCLASS pclass ],

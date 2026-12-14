@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -4077,7 +4077,7 @@ root-head := head.
 
 gg-attribution-head := head.
 
-initial_+_fin-verb-head := gg-attribution-head &
+initial_+_fin-verb-head := gg-attribution-head & [ --V-INITIAL + ] &
 			  initial_+-or-eps-verb-head &
 			  v1-head &
 			  initial_+_noncomp-head &
@@ -7447,8 +7447,14 @@ fin-coord-lex :=
 
 
 
+;;; Distribute the content requirement over both nominal conjuncts.
+;;; Their semantic sorts, agreement and referents remain independent.
 nom-coord-lex :=
-		coord-lex & 
+                [ SYNSEM.LOC.CONT.KEY
+                    [ ARG0.SORT [ --CLAIM #c, --OCCURRENCE #o ],
+                      L-INDEX.SORT [ --CLAIM #c, --OCCURRENCE #o ],
+                      R-INDEX.SORT [ --CLAIM #c, --OCCURRENCE #o ] ] ] &
+                coord-lex &
 		[synsem.loc [cat [head.spec.loc.cont.hook [index #lind & [mass-unit #mu]],
 				  subcat <! [loc.cont.hook [index #rind & [mass-unit #mu]]] !>], 
 			     cont [rels <! [lbl #larg,

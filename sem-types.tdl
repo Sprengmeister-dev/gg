@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
 ;;; 2000-2002 Stefan Müller
@@ -150,7 +153,9 @@ abzueglich_rel :=  prep-mod-rel & [pred "_abzüglich_p_rel"].
 
 als_rel :=  prep-mod-rel & [pred "_als_p_rel"].
 
-an_rel :=  prep-mod-rel & [pred "_an_p_rel"].
+;;; Predicative spatial relations that can supply a believed location.
+locative-prd-rel := prep-mod-rel.
+an_rel :=  locative-prd-rel & [pred "_an_p_rel"].
 
 angesichts_rel :=  prep-mod-rel & [pred "_angesichts_p_rel"].
 
@@ -162,7 +167,7 @@ anstatt_rel :=  prep-mod-rel & [pred "_anstatt_p_rel"].
 
 anstelle_rel :=  prep-mod-rel & [pred "_anstelle_p_rel"].
 
-auf_rel :=  prep-mod-rel & [pred "_auf_p_rel"].
+auf_rel :=  locative-prd-rel & [pred "_auf_p_rel"].
 
 aufgrund_rel :=  prep-mod-rel & [pred "_aufgrund_p_rel"].
 
@@ -175,7 +180,7 @@ ausser_rel :=  prep-mod-rel & [pred "_außer_p_rel"].
 ausserhalb_rel :=  prep-mod-rel & [pred "_außerhalb_p_rel"].
 
 
-bei_rel :=  prep-mod-rel & [pred "_bei_p_rel"].
+bei_rel :=  locative-prd-rel & [pred "_bei_p_rel"].
 
 betreffens_rel :=  prep-mod-rel & [pred "_betreffens_p_rel"].
 
@@ -210,7 +215,7 @@ halber_rel :=  prep-mod-rel & [pred "_halber_p_rel"].
 
 hinter_rel :=  prep-mod-rel & [pred "_hinter_p_rel"].
 
-in_rel :=  prep-mod-rel & [pred "_in_p_rel"].
+in_rel :=  locative-prd-rel & [pred "_in_p_rel"].
 
 inbegriffen_rel :=  prep-mod-rel & [pred "_inbegriffen_p_rel"].
 
@@ -238,7 +243,7 @@ nach_rel :=  prep-mod-rel & [pred "_nach_p_rel"].
 
 naechst_sprep_rel :=  prep-mod-rel & [pred "_nächst_p_rel"].
 
-neben_rel :=  prep-mod-rel & [pred "_neben_p_rel"].
+neben_rel :=  locative-prd-rel & [pred "_neben_p_rel"].
 
 oestlich_rel :=  prep-mod-rel & [pred "_östlich_p_rel"].
 
@@ -280,7 +285,7 @@ von_an_rel :=  prep-mod-rel & [pred "_von-an_p_rel"].
 
 von_aus_rel :=  prep-mod-rel & [pred "_von-aus_p_rel"].
 
-vor_rel :=  prep-mod-rel & [pred "_vor_p_rel"].
+vor_rel :=  locative-prd-rel & [pred "_vor_p_rel"].
 
 vorbehaltlich_rel :=  prep-mod-rel & [pred "_vorbehaltlich_p_rel"].
 
