@@ -17,7 +17,11 @@ relsort := sem-sort.
 ;;; In the narrowly marked speech frames, people, information and fields
 ;;; default to topics. Other sorts allow a source, path or channel reading.
 ;;; Leave this open on the supertype. The test runs at adjunct attachment.
-ontology := relsort & [ --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool ].
+ontology := relsort & [ --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool, --ASK *top*, --AMOUNT-MOD bool ].
+
+;;; Private restrictions on nominal arguments of fragen. A missing
+;;; value leaves the interpretation open for lexically underspecified NPs.
+ask-selection := *avm* & [ --ASK-CONTENT bool, --ASK-TARGET bool, --ASK-REL bool ].
 
 
 anything := ontology.
@@ -155,7 +159,7 @@ mass-time := mass & time.
 count-time := count & time.
 
 object := abstr_object_poly & inst_object_poly & ilcp_object_poly & ngloc_object_poly.
-location := entity & time_location_poly.
+location := [ --ASK.--ASK-CONTENT - ] & entity & time_location_poly.
 
 
 mass-location := mass & location.
@@ -187,10 +191,10 @@ mass-nongeo_location := mass-location & nongeo_location.
 non-mass-nongeo_location := non-mass-location & nongeo_location.
 
 
-agentive := object & abstr_agentive_poly.
+agentive := [ --ASK.--ASK-CONTENT - ] & object & abstr_agentive_poly.
 
 non-agentive-object := object & non-agentive-entity.
-thing := non-agentive-object & abstr_thing_poly & act_thing_poly & ngloc_thing_poly & thing_time_poly & info_thing_poly.
+thing := [ --ASK.--ASK-CONTENT - ] & non-agentive-object & abstr_thing_poly & act_thing_poly & ngloc_thing_poly & thing_time_poly & info_thing_poly.
 
 mass-thing := thing & mass.
 
@@ -306,3 +310,7 @@ exclusive-adj := relational-adj.
 
 
 
+
+;;; A quantity word can express question content or modify another
+;;; predicate (etwas spaeter). Asking itself has no such degree scale.
+asking_sit := communicat_sit & [ --AMOUNT-MOD - ].

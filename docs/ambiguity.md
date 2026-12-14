@@ -6,6 +6,8 @@ GG 1320, 14. Dezember 2026. Vergleich mit GG 1319. Die Zahlen beziehen sich auf 
 
 Die [Analyse des gemeinsamen rechten Randes](coord-series.md) liefert genau einmal die erwartete Struktur. Ich glaube, dass Karl für die grosse Lösung eintritt. Maria glaubt, dass Heinz für die kleine Lösung eintritt. Beide Teilsätze nutzen das ausgesprochene *Lösung eintritt*. Sie beziehen sich auf zwei Lösungen und zwei Ereignisse.
 
+Der [Folgeversuch mit Pronomen](pronouns.md) untersucht die verbleibenden freien *dass*-Sätze.
+
 ## Wo die Mehrdeutigkeit entsteht
 
 In 924 der 969 alten Ableitungen hatte das zweite *glaubt* ein nominales Akkusativobjekt. Der Parser konnte *Maria* mit einer anderen Gruppe koordinieren und als Teil des geglaubten Inhalts ausgeben. Der folgende *dass*-Satz wurde frei angeschlossen. In 528 Ableitungen trat zusätzlich oder unabhängig ein unbegründeter Genitiv auf, etwa *[Heinz für die] kleine Lösung*. Diese Mengen überschneiden sich.

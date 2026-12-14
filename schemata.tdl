@@ -316,6 +316,7 @@ v1-term-scop := v_ini_term_scop_rule &
  [ SYNSEM.--LAST-SCOPE #m, ARGS.FIRST.SYNSEM.--LAST-SCOPE #m ].
 
 subj-slash-intro :=
+ [ SYNSEM.--DASS-CUE #c, HEAD-DTR.SYNSEM.--DASS-CUE #c ] &
  ;;; Subject extraction adds no modifier. Its input is unmodified.
  [ SYNSEM [ --DIRECT-CP #v, LOC [ CAT.HEAD.--V-INITIAL #v, ADJUNCTION unmodified ] ] ] &
  [ SYNSEM.LOC [ SGF.--TAIL #tail, CAT.SUBCAT.LIST #tail ] ] &
@@ -430,7 +431,8 @@ wh-np-h := wh-h-rule-type &
 
 rel-clause := extraction-rel-clause-rule-type.
 
-int-clause := extraction-int-clause-rule-type.
+;;; Like ob, an immediately selected wh clause has a direct parse.
+int-clause := extraction-int-clause-rule-type & [ SYNSEM.--DIRECT-CP - ].
 
 coord :=
         [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ] &
@@ -565,7 +567,11 @@ recursive-ev-coord-none :=
 			     ARGS <[SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE none]],
 				   [SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE none]]>].
 
+;;; An implicit list preserves whether the item after its comma
+;;; is a projected free relative. Explicit und/oder is independent.
 recursive-nom-coord :=
+    [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-REL #rel,
+      ARGS.REST.FIRST.RESTR-COLL.REL-CLAUSE-PROJ #rel ] &
 		      recursive-nom-coord-punct-rule-type.
 pos-es :=
 	 pos-es & 
@@ -615,6 +621,7 @@ eps-vcomp-1:= eps-vc-rule-1+ &
 ;;; The finite auxiliary is in the left bracket. Allow the PP above
 ;;; this step, where it still modifies the very same event.
 eps-vcomp-0 := restr-eps-vc-rule &
+    [ SYNSEM.--DASS-CUE #c, ARGS.FIRST.SYNSEM.--DASS-CUE #c ] &
     [ ARGS.FIRST.SYNSEM.LOC.--LOW-ADJ.--OVERT-FORM *undef* ] &
                  [synsem.loc.cat [head.v1.cat [subj *eps-1-list*,
                                               subcat.list <>],
@@ -685,7 +692,7 @@ reorder-3-2 :=
                   [synsem.loc.cat.subcat.list <#1,#3 & [loc.cat.opt -],#2 . #sc>,
                    args.first.synsem.loc.cat.subcat.list <#1,#2,#3 .#sc>].
 
-v1-fin-lrule-no-rb := v1-fin-lrule-no-rb.
+v1-fin-lrule-no-rb := v1-fin-lrule-no-rb & [ SYNSEM.--DASS-CUE - ].
 
 v1-fin-lrule-rb := v1-fin-lrule-rb.
 

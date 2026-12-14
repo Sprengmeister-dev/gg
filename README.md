@@ -1,8 +1,8 @@
-# GG 1320 · German Grammar
+# GG 1321 · German Grammar
 
-**Deutsche HPSG für ACE.** GG 1320 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
+**Deutsche HPSG für ACE.** GG 1321 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
 
-GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1320 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
+GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1321 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
 
 **License** · Original GG copyright DFKI GmbH and respective contributors. GG and the changes here are freely licensed under the [Lesser General Public License for Linguistic Resources (LGPLLR)](LICENSE), without warranty. Individual authorship notices are preserved in the source files.
 
@@ -25,7 +25,7 @@ echo 'Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?' | ace -g
 python3 tests/regression.py build/gg.dat
 ```
 
-On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The nineteen patches in the ACE repository are already applied here.
+On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The twenty-one patches in the ACE repository are already applied here.
 
 ## What changes in a parse?
 
@@ -49,6 +49,8 @@ On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sp
 ## Research and replication
 
 GG checks [capitalization](docs/capitalization.md) by default alongside `strictpunct`. The checks run inside the grammar. The companion ACE fork can switch them off for a comparison with `--ignore-case` or the **Aa** button in Explorer.
+
+GG 1321 adds [accusative objects and embedded questions with *fragen*](docs/fragen.md) and [limits free *dass* clauses in pronoun readings](docs/pronouns.md).
 
 GG 1320 adds [valence and attachment constraints](docs/ambiguity.md) for complex coordinations and embedded clauses.
 

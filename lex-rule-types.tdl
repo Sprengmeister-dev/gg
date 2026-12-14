@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -1589,6 +1589,7 @@ incoh-to-coh-lrule := incoh-to-coh-transport-rule &
 
 
 reorder-lrule :=
+    [ SYNSEM.--DASS-CUE #cue, ARGS.FIRST.SYNSEM.--DASS-CUE #cue ] &
 		headed-unary-rule & 
 		[synsem verb-synsem & 
 			[loc [ erg #erg,

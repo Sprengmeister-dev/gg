@@ -1,12 +1,14 @@
 # Regression tests
 
+[asking.py](asking.py) checks 119 cases for *fragen*. It inspects lexical entries and argument links in the relative clause, active and passive questions and an embedded wh clause. See [the analysis](../docs/fragen.md).
+
 Compile the image following the [build instructions](../README.md#parse-a-sentence) and run
 
 ```sh
 python3 tests/regression.py --ace /path/to/ace build/gg.dat
 ```
 
-[Ambiguity and valence](ambiguity.py) checks 63 inputs, including shared material, roles in secondary predication, complement attachment and negative controls. See the [analysis and measurements](../docs/ambiguity.md).
+[Ambiguity and valence](ambiguity.py) checks 94 inputs, including shared material, roles in secondary predication, complement attachment and negative controls. See the [initial measurements](../docs/ambiguity.md) and [pronoun follow-up](../docs/pronouns.md).
 
 [Coordination series](coord_series.py) adds 311 inputs. Six configurations across 14 verb frames yield 84 positive cases and 168 case mismatches. The remaining 59 cover longer chains, argument links, shared material and controls. See the [research note](../docs/coord-series.md).
 

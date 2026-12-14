@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -9,7 +9,7 @@
 
 ;;; Copyright: DFKI GmbH
 
-fin-lrule := fin-lrule.
+fin-lrule := fin-lrule & [ SYNSEM.--DASS-CUE - ].
 
 unpers-silr-lrule := unpers-SILR-lrule-type & 
 		     [synsem.loc.cont.hook.index.e #e,
@@ -23,7 +23,7 @@ imp-addr-silr := imp-addr-silr-type.
 
 non-fin-silr-lrule := non-fin-SILR-lrule.
 
-perfective-non-fin-lrule := perfective-non-fin-lrule.
+perfective-non-fin-lrule := perfective-non-fin-lrule & [ SYNSEM.--DASS-CUE - ].
 
 tensed-non-fin-lrule := tensed-non-fin-lrule.
 
@@ -133,6 +133,7 @@ unpers-passiv-lrule :=
 
 
 prd-secondary-predication-lrule :=
+    [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ] &
 			      secondary-predication-lrule &
 			      [ARGS <[SYNSEM adj-prd-synsem & [LOC.CAT.HEAD [PRD +]]]>].
 

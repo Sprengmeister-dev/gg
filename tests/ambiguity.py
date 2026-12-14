@@ -7,9 +7,14 @@ EDGE = {
         ('Maria', 'Heinz', 'Lösung', 7), ('Peter', 'Heinz', 'Lösung', 7),
         ('Anna', 'Heinz', 'Lösung', 7), ('Maria', 'Peter', 'Lösung', 7),
         ('Maria', 'Heinz', 'Partei', 7), ('Paul', 'Hans', 'Lösung', 7),
-        ('sie', 'er', 'Lösung', 85),
+        ('sie', 'er', 'Lösung', 13), ('sie', 'er', 'Partei', 13),
+        ('sie', 'Heinz', 'Lösung', 13), ('Maria', 'er', 'Lösung', 7),
     ]
 }
+PRONOUN_EDGE = next(s for s in EDGE if 'und sie glaubt, dass er' in s and 'Lösung' in s)
+EDGE[PRONOUN_EDGE.replace(' und ', ' oder ')] = 13
+EDGE[PRONOUN_EDGE.replace('große', 'grosse')] = 13
+
 # If the object is human, its role in the proposition must be recovered.
 RAISING = {
     'Ich glaubte den Mann tot.': '_tot_a_rel',
@@ -56,7 +61,41 @@ POSITIVE = {
     'Karl und Maria treten ein.': 'eintreten-i-v-2774',
     'Karl tritt für die große Lösung ein.': 'eintreten-fuer-i',
 }
+# A dative source can accompany selected content. A temporal or
+# spatial frame and negation alone cannot license another free clause.
+SOURCE = [
+    'Er glaubt ihr immer, dass sie kommt.',
+    'Er glaubt ihr sehr, dass sie kommt.',
+    'Er glaubt ihr in Berlin, dass sie kommt.',
+    'Er glaubt ihr wirklich, dass sie kommt.',
+    'Er glaubt ihr nicht, dass sie kommt.',
+    'Ich glaube, dass er ihr glaubt, dass sie kommt.',
+    'Ich glaube, dass er ihr heute glaubt, dass sie kommt.',
+    'Ich glaube, dass er ihr nicht glaubt, dass sie kommt.',
+]
+RESULT = [
+    'Er glaubt ihr dermaßen, dass er ihr alles gibt.',
+    'Er glaubt die Geschichte so sehr, dass er ihr alles gibt.',
+    'Er glaubt ihr heute so sehr, dass er ihr alles gibt.',
+    'Er glaubt ihr so wenig, dass er ihr nicht hilft.',
+    'Er hat ihr so sehr geglaubt, dass er ihr alles gab.',
+    'Ich glaube, dass er ihr so sehr glaubt, dass er ihr alles gibt.',
+    'Ich glaube, dass er so sehr der Frau glaubt, dass er ihr alles gibt.',
+]
+POSITIVE.update({
+    'Ich glaube sie.': 'glauben-tr-var',
+    'Ich glaube, dass er die Nachricht und sie glaubt.': 'glauben-tr-var',
+    'Ich glaube ihr.': 'glauben-tr-dat-var',
+    'Er tritt ein.': 'eintreten-i-v-2770',
+    'Er glaubt ihr, sodass er ihr hilft.': 'sodass-subord',
+    'Er glaubt ihr, so dass er ihr hilft.': 'so-dass',
+})
 NEGATIVE = [
+    'Ich glaube, dass er sie glaubt, dass sie kommt.',
+    'Ich glaube, dass er sie in Berlin glaubt, dass sie kommt.',
+    'Ich glaube, dass er in Berlin sie glaubt, dass sie kommt.',
+    'Ich glaube, dass er sie heute glaubt, dass sie kommt.',
+    'Er glaubt sie in Berlin, dass sie kommt.',
     'Ich glaube den Mann.', 'Den Mann glaube ich.', 'Ich glaube die Frau.',
     'Ich glaube die Geschichte und Maria.', 'Ich glaube Maria und die Geschichte.',
     'Ich glaube ihm den Mann.', 'Ich glaube den Mann für Maria.',
@@ -65,7 +104,7 @@ NEGATIVE = [
     'Peter glaubt die Geschichte, Maria den Bericht und Karl den Mann.',
     'Ich glaube dass er kommt.', 'Ich glaube ihm dass er kommt.',
 ]
-SENTENCES = [*EDGE, *RAISING, *LOCAL, *POSITIVE, *NEGATIVE]
+SENTENCES = [*EDGE, *RAISING, *LOCAL, *POSITIVE, *SOURCE, *RESULT, *NEGATIVE]
 
 
 def check(rows):
@@ -84,9 +123,24 @@ def check(rows):
             for r in hits:
                 for error in validate(s, 'coord-verbal-edge', 2, r):
                     yield f'{s} {error}'
-            if s.startswith('Ich glaube, dass Karl') and ' und sie ' not in s and any(
+                eps = list(predicates(r))
+                for pronoun, verb in [('sie', '_glauben_v_'), ('er', '_ein+treten_v_')]:
+                    if pronoun not in s.split():
+                        continue
+                    start = s.index(' ' + pronoun + ' ') + 1
+                    span = f'{start}:{start + len(pronoun)}'
+                    ref, = [e['ARG0'] for e in eps if e['span'] == span and e['name'] == '_pron_n_ppro_rel']
+                    if not any(e['name'].startswith(verb) and e.get('ARG1') == ref for e in eps):
+                        yield f'{s} Wrong subject for {verb}'
+            if any(
                     ' glauben-tr-var ' in r or ' np-to-det ' in r or ' dass-mod ' in r for r in rs):
                 yield f'{s} Spurious nominal, genitive or purpose reading'
+        if s in SOURCE and any(' glauben-source-clause ' not in r or ' dass-mod ' in r for r in rs):
+            yield f'{s} Unexpected free dass or lost dative source'
+        if s in RESULT and not any(' dass-mod ' in r for r in rs):
+            yield f'{s} Lost result clause'
+        if s == 'Er tritt ein.' and not any(' eintreten-i-v-2774 ' in r for r in rs):
+            yield f'{s} Lost literal entry'
         if s in LOCAL:
             if len(rs) != 1 or ' h-comp-extraposed ' in rs[0] or ' dass-mod ' in rs[0]:
                 yield f'{s} Expected one directly selected complement'

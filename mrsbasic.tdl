@@ -59,6 +59,11 @@ secondary-state := *avm* &
       --STATE-REQ bool,
       --STATE-OK bool ].
 
+;;; Only events selecting or hosting free dass need this record.
+;;; Avoid a separate feature on every event in the chart.
+free-dass-host := *avm* &
+    [ --DASS-ADJ adjunction, --DASS-REQ bool ].
+
 event := 
 	 ref-ind-or-event & 
 	 e-type &

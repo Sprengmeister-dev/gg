@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## GG 1321 · 2026-12-14
+
+Independent changes by Nicolai Kilian on 2026-12-14.
+
+- [Extend *fragen*](docs/fragen.md) to one and two accusatives and to an addressee with an embedded question. Add 119 regression cases covering argument roles, case, extraction, coordination, passive and punctuation.
+- [Constrain free *dass* clauses](docs/pronouns.md) with belief predicates while preserving pronoun reference, selected content and degree correlates. Add 31 regression cases.
 
 ## GG 1320 · 2026-12-14
 

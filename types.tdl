@@ -2584,6 +2584,7 @@ post-verb-mod-postp-head :=
 
 
 modifying-prep-or-postp-synsem :=
+  [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] &
   modifier-synsem &
   prep-or-postp-synsem     & [
   loc [cat [ head mod-prep-or-postp-head,
@@ -7451,9 +7452,9 @@ fin-coord-lex :=
 ;;; Their semantic sorts, agreement and referents remain independent.
 nom-coord-lex :=
                 [ SYNSEM.LOC.CONT.KEY
-                    [ ARG0.SORT [ --CLAIM #c, --OCCURRENCE #o ],
-                      L-INDEX.SORT [ --CLAIM #c, --OCCURRENCE #o ],
-                      R-INDEX.SORT [ --CLAIM #c, --OCCURRENCE #o ] ] ] &
+                    [ ARG0.SORT [ --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
+                      L-INDEX.SORT [ --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
+                      R-INDEX.SORT [ --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ] ] ] &
                 coord-lex &
 		[synsem.loc [cat [head.spec.loc.cont.hook [index #lind & [mass-unit #mu]],
 				  subcat <! [loc.cont.hook [index #rind & [mass-unit #mu]]] !>], 

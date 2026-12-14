@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -737,7 +737,10 @@ inher-ltops := headed-rule &
 	       
 
 
+;;; Arguments and scopal modification preserve any degree correlate.
+;;; In particular, a subject does not by itself license a free dass-clause.
 super-general-valence-rule-type :=
+    [ SYNSEM.--DASS-CUE #cue, HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
 				  inher-ltops &
 				  bin-headed-inher-rule-type & 
 				  [synsem [ loc [ _third -,
@@ -1494,6 +1497,9 @@ general-h-a-rule-type :=
 ;; Only a locally combined modifier receives this host. A filler
 ;; linked through SLASH has a MOD target but no local sister here.
 general-h-isect-rule-type :=
+    ;;; The modifier sees the head through MOD. Neutral classes pass
+    ;;; its existing value, other modifiers may license a result.
+    [ SYNSEM.--DASS-CUE #cue, NON-HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--FRAME-OK #frame,
       HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--TOPIC-FRAME #frame ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.--LOCAL-HOST #local,
@@ -1514,6 +1520,7 @@ general-h-isect-rule-type :=
 ;;; Scope preserves the controller. An intersective modifier can
 ;;; instead form a frame adjunct, as in "so gesehen".
 general-h-scop-rule-type :=
+    [ SYNSEM.--DASS-CUE #cue, HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
     [ SYNSEM.LOC.CAT.--SEC-HOST #host,
       HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #host ] &
 			    head-mod-liszt-2-rule &
@@ -1532,6 +1539,7 @@ general-h-scop-rule-type :=
 ;;; Need to set lowest handle
 
 v-ini-scop-rule-type :=
+    [ SYNSEM.--DASS-CUE #cue, HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
 		       collect-2-liszt &
 		       general-h-a-rule-type & 
 		       head-first-rule &
@@ -2174,6 +2182,7 @@ vc-participle-rule :=
 					    ].
 
 vc-head-rule :=
+    [ SYNSEM.--DASS-CUE #cue, HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
 	       vc-rule-type & 
 	       head-last-rule &
 	       no-commapair-binary-rule-type &

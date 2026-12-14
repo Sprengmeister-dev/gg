@@ -220,10 +220,15 @@ basic-intersect-adv-le :=
 
 ;; Attach a local adjectival modifier to the AP before raising.
 ;; A fronted temporal predicate supplies no local manner host.
-intersect-adv-le := basic-intersect-adv-le &
+local-intersect-adv-le := basic-intersect-adv-le &
    [ SYNSEM [ LKEYS.MCLASS.--POST-CLASS #post,
               LOC [ CAT.HEAD.--POST-TIME #post,
                     --LOCAL-HOST._V1-HD.--ADJ-PRD - ] ] ].
+
+;;; Bare manner and frequency adverbs preserve the current value.
+;;; A degree modifier may still license the larger phrase (so fest).
+intersect-adv-le := local-intersect-adv-le &
+   [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ].
 
 intersect-adv-abbrev-le := basic-intersect-adv-le &
 			   dotted_sign.
@@ -241,6 +246,7 @@ iterative-adv-le := iterative-adv-lex &
 ;; A fronted modifier needs the gap on the raised projection instead.
 ;; Keep the block on verbal predicates where a lower gap is available.
 basic-temp-adv-le :=
+                     [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ] &
                      [ SYNSEM.LOC [ --LOCAL-HOST._V1-HD.PRD -,
                                     CAT.HEAD.MOD.LOC.CAT.HEAD._V1-HD.--VERBAL-PRD - ] ] &
 		     intersect-adv-lex &
@@ -2352,6 +2358,32 @@ np-int-clause-np-particle-verb-le :=
 						   ]
 					    ].
 
+
+;;; A question does not confer a result state on the addressee.
+;;; The passive is independent of secondary predication with haben.
+ask-nominal-le := verb-reg-subj-lex &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX
+    [ --STATE.--STATE-OK -,
+      --DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] ].
+
+ask-one-np-le := ask-nominal-le & trans-nerg-str-verb-le.
+ask-two-np-le := ask-nominal-le & ditrans-nerg-verb-le.
+
+;;; An addressee and an embedded question. The same clause type as
+;;; fragen without an addressee selects both ob and interrogative wh.
+np-acc-int-clause-verb-le := subcat-closed-verb-lex &
+  verb-reg-subj-lex & reg-ocomp-comp-lex &
+  [ SYNSEM log-subj-nerg-ditrans-verb-synsem & aux-haben-verb-synsem &
+           no-particle-verb-synsem & main-verb-synsem-sem &
+    [ LOC [ CAT [ SUBJ < saturated-ref-comp-noun-synsem &
+                            [ LOC.CONT.HOOK.INDEX #speaker ] >,
+                  SUBCAT <! int-clause-synsem & [ LOC.CONT.HOOK.LTOP #question ],
+                            saturated-ref-comp-noun-synsem &
+                            [ LOC [ CAT [ HEAD.CAS struc-acc, GF gf-obj ],
+                                    UNIAGR a-n-g & [ CAS struc-acc ],
+                                    CONT.HOOK.INDEX #hearer & non_refl_ind &
+                                          [ SORT agentive & [ --ASK.--ASK-TARGET + ], --FREE-OBJECT + ] ] ] !> ],
+            CONT.KEY [ ARG1 #speaker, ARG2 #hearer, ARG3 #question ] ] ] ].
 
 np-np-scomp-verb-le :=
 		      np-np-scomp-verb-lex & 

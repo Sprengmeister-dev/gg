@@ -86816,11 +86816,12 @@ dass-comp := prop-non-mod-comp-le &
 		  MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-;;; Free final/consecutive "dass" follows a complete predicate. Only
-;;; this use checks for additional modification on a stative host.
+;;; Selected clauses do not need a degree correlate. Free dass on a
+;;; belief predicate requires a potential result trigger in its projection.
 dass-mod := mod-and-vlast-clause-le &
- [ SYNSEM.LOC.CAT.HEAD.MOD.LOC
-     [ CAT.SUBCAT.LIST <>, ADJUNCTION #a, CONT.HOOK.INDEX.--DASS-HOST #a ] ] &
+ [ SYNSEM.LOC.CAT.HEAD.MOD
+     [ --DASS-CUE #cue, LOC [ CAT.SUBCAT.LIST <>, ADJUNCTION #a,
+                              CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ #a, --DASS-REQ #cue ] ] ] ] &
  [ MORPH.LIST.FIRST.STEM < "dass" >,
    SYNSEM.LKEYS [ KEYREL "dass_final",
                     MCLASS pclass ],
@@ -90268,7 +90269,7 @@ derart-adv := pre-grad-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-derartig-isect := intersect-adv-le &
+derartig-isect := local-intersect-adv-le &
  [ MORPH.LIST.FIRST.STEM < "derartig" >,
    SYNSEM.LKEYS [ KEYREL "_derartig_a_rel",
                     MCLASS aclass ],
@@ -90387,7 +90388,7 @@ derlei-isect := intersect-adv-le &
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-dermassen-sa := intersect-adv-le &
+dermassen-sa := local-intersect-adv-le &
  [ MORPH.LIST.FIRST.STEM < "dermaßen" >,
    SYNSEM.LKEYS [ KEYREL "_dermaßen_a_rel",
                     MCLASS pclass ],
@@ -108034,6 +108035,7 @@ einigermassen_sadx-var := intersect-adv-le &
    TOKENS.+LIST *native-trait-list* ].
 
 einiges-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "einiges" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -128171,12 +128173,14 @@ etwaig-isect-att := adj-non-prd-le &
    TOKENS.+LIST *native-trait-list* ].
 
 etwas-adv := intersect-a-adv-v-grad-part-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.HOOK.INDEX.SORT.--AMOUNT-MOD + ] &
  [ MORPH.LIST.FIRST.STEM < "etwas" >,
    SYNSEM.LKEYS [ KEYREL "_etwas_a_rel",
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
 etwas-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "etwas" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -145399,6 +145403,7 @@ folgendermassen-adv := intersect-adv-le &
    TOKENS.+LIST *native-trait-list* ].
 
 folgendes := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "folgendes" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -147699,12 +147704,36 @@ fragebogen-n := count-noun-le &
                     MCLASS nclass-2_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; A single overt accusative can be the addressee or the content.
+;;; Keep the omitted role implicit. No optional object duplicates
+;;; the intransitive or the frames with selected PP and clause.
+fragen-np := ask-one-np-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-REL -,
+   MORPH.LIST.FIRST.STEM < "frag" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -,
+                  KEYFORM haben-auxf, KEYREL "_fragen_v_n-a-haben_rel",
+                  KEYSORT asking_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The structural accusative denotes the addressee. The question
+;;; retains lexical accusative under passivization.
+fragen-double := ask-two-np-le &
+ [ SYNSEM.LOC.CAT [ SUBJ.FIRST.LOC.CONT.HOOK.INDEX.PNG #png,
+                    SUBCAT.LIST.REST.FIRST.--LOCAL-BINDER #png ],
+   MORPH.LIST.FIRST.STEM < "frag" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --OCOMPAGR a-n-g, --OCOMPOPT -, --SUBJOPT -,
+                  --COMPSORT agentive & [ --ASK.--ASK-TARGET + ],
+                  --OCOMPSORT.--ASK.--ASK-CONTENT +,
+                  KEYREL "_fragen_v_n-a-a-haben_rel",
+                  KEYSORT asking_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 fragen-i-var-itr := intrans-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "frag" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_fragen-nach_v_n-haben_rel",
-                    KEYSORT communicat_sit,
+                    KEYSORT asking_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -147713,7 +147742,7 @@ fragen-int-i := np-int-clause-verb-le &
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYREL "_fragen_v_n-h-haben_rel",
-                    KEYSORT communicat_sit,
+                    KEYSORT asking_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -147722,7 +147751,7 @@ fragen-refl-int-i := np-refl-int-clause-verb-le &
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYREL "_fragen_v_refl-haben_rel",
-                    KEYSORT communicat_sit,
+                    KEYSORT asking_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -147734,7 +147763,7 @@ fragen-um-v-3644 := np-pp-verb-le &
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_fragen_v_n-um-haben_rel",
-                    KEYSORT communicat_sit,
+                    KEYSORT asking_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -147746,7 +147775,7 @@ fragen_nach-op-var := np-pp-verb-le &
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_fragen_v_n-nach-haben_rel",
-                    KEYSORT communicat_sit,
+                    KEYSORT asking_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -147758,19 +147787,18 @@ fragen_nach-p-var := np-np-acc-pp-verb-le &
                     --OCOMPOPT -,
                     --SUBJOPT -,
                     KEYREL "_fragen_v_n-a-nach-haben_rel",
-                    KEYSORT communicat_sit,
+                    KEYSORT asking_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-fragen_np-ob-s := np-np-scomp-verb-le &
+fragen-np-int := np-acc-int-clause-verb-le &
  [ MORPH.LIST.FIRST.STEM < "frag" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
                     --COMPOPT -,
-                    --OCOMPFORM ob-cf,
                     --OCOMPOPT -,
                     --SUBJOPT -,
                     KEYREL "_fragen_v_n-a-h-haben_rel",
-                    KEYSORT communicat_sit,
+                    KEYSORT asking_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -172314,7 +172342,7 @@ glauben-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 glauben-tr-dat-var := trans-nerg-lex-verb-le &
- [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPOPT -,
@@ -172328,7 +172356,7 @@ glauben-tr-dat-var := trans-nerg-lex-verb-le &
 ;;; An accusative denotes what is believed. A personal source is dative.
 ;;; Leave the source, clausal complement and prepositional frames independent.
 glauben-tr-var := trans-nerg-str-verb-le &
- [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.SORT.--CLAIM +,
                 CONT.RELS cc-selection & [ --SECOND-THEME.LOC.CONT.HOOK.INDEX.SORT.--CLAIM + ] ] ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
@@ -172343,7 +172371,7 @@ glauben-tr-var := trans-nerg-str-verb-le &
 ;;; The source and the content may both be overt. Neither is optional
 ;;; in these frames, since the shorter frames are independent entries.
 glauben-ditr := ditrans-nerg-verb-le &
- [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ SYNSEM.LOC [ CAT.SUBCAT.LIST.REST.FIRST.LOC.CONT.HOOK.INDEX.SORT.--CLAIM +,
                 CONT.RELS cc-selection & [ --SECOND-THEME.LOC.CONT.HOOK.INDEX.SORT.--CLAIM + ] ],
    MORPH.LIST.FIRST.STEM < "glaub" >,
@@ -172353,7 +172381,7 @@ glauben-ditr := ditrans-nerg-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 glauben-source-clause := np-scomp-v2-np-verb-le &
- [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -, --SUBJOPT -,
                    KEYREL "_glauben_v_n-h-d-haben_rel", KEYSORT mental_sit,
@@ -172362,12 +172390,14 @@ glauben-source-clause := np-scomp-v2-np-verb-le &
 
 ;;; In "Ich glaubte Peter tot", Peter is the subject of the predication.
 glauben-raising := object-raising-adj-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ KEYREL "_glauben_v_n-h-haben_rel", KEYSORT mental_sit,
                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 glauben-location := object-raising-location-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ KEYREL "_glauben_v_n-h-haben_rel", KEYSORT mental_sit,
                    MCLASS vclass-reg_+g ],
@@ -172380,7 +172410,7 @@ glauben-correlate := correlate-clause-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 glauben-var := np-scomp-v2-nerg-verb-le &
- [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST modified ] &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ MORPH.LIST.FIRST.STEM < "glaub" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -204919,6 +204949,7 @@ ihm-pis := pers-pron-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ihn-pis := pers-pron-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ MORPH.LIST.FIRST.STEM < "ihn" >,
    SYNSEM.LKEYS [ KEYAGR a-s-m,
                     KEYAGR2 3-n-g,
@@ -212963,6 +212994,7 @@ irgend-etwas-pis := unflex-det-le &
    TOKENS.+LIST *native-trait-list* ].
 
 irgend-etwas-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "irgend", "etwas" >,
    SYNSEM.LKEYS [ ALTKEYREL "_irgendein_q_rel",
                     KEYAGR nda-s-n,
@@ -212997,6 +213029,7 @@ irgendetwas-pis := unflex-det-le &
    TOKENS.+LIST *native-trait-list* ].
 
 irgendetwas-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "irgendetwas" >,
    SYNSEM.LKEYS [ ALTKEYREL "_irgendein_q_rel",
                     KEYAGR nda-s-n,
@@ -213015,6 +213048,7 @@ irgendjemand-n := count-noun-le &
 
 irgendjemand-qnp := base-quantifier-np-le &
  [ SYNSEM.--ADDRESS imp-someone ] &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ MORPH.LIST.FIRST.STEM < "irgendjemand" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -213041,6 +213075,7 @@ irgendwas-pis := unflex-det-le &
    TOKENS.+LIST *native-trait-list* ].
 
 irgendwas-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "irgendwas" >,
    SYNSEM.LKEYS [ ALTKEYREL "_irgendein_q_rel",
                     KEYAGR na-s-n,
@@ -216121,6 +216156,7 @@ jeder-flex-qnp := flex-quantifier-np-le &
    TOKENS.+LIST *native-trait-list* ].
 
 jedermann-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ MORPH.LIST.FIRST.STEM < "jedermann" >,
    SYNSEM.LKEYS [ ALTKEYREL "_all_q_rel",
                     KEYAGR nda-s-n,
@@ -216292,6 +216328,7 @@ jemals-scopal := scopal-adv-le &
    TOKENS.+LIST *native-trait-list* ].
 
 jemand-flex-qnp := flex-quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ MORPH.LIST.FIRST.STEM < "jemand" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR c-n-g,
@@ -216300,6 +216337,7 @@ jemand-flex-qnp := flex-quantifier-np-le &
    TOKENS.+LIST *native-trait-list* ].
 
 jemand-qnp := base-quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ SYNSEM.--ADDRESS imp-someone ] &
  [ MORPH.LIST.FIRST.STEM < "jemand" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
@@ -297315,6 +297353,7 @@ nichtregierungsorganisation-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 nichts-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "nichts" >,
    SYNSEM.LKEYS [ ALTKEYREL "_kein_q_rel",
                     KEYAGR na-s-n,
@@ -298069,6 +298108,7 @@ niemand-d := det-le &
    TOKENS.+LIST *native-trait-list* ].
 
 niemand-flex-qnp := flex-quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ MORPH.LIST.FIRST.STEM < "niemand" >,
    SYNSEM.LKEYS [ ALTKEYREL "_kein_q_rel",
                     KEYAGR nda-s-m,
@@ -298077,6 +298117,7 @@ niemand-flex-qnp := flex-quantifier-np-le &
    TOKENS.+LIST *native-trait-list* ].
 
 niemand-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ MORPH.LIST.FIRST.STEM < "niemand" >,
    SYNSEM.LKEYS [ ALTKEYREL "_kein_q_rel",
                     KEYAGR nda-s-m,
@@ -298594,6 +298635,7 @@ nivellierung-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 nix-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "nix" >,
    SYNSEM.LKEYS [ ALTKEYREL "_kein_q_rel",
                     KEYAGR nda-s-n,
@@ -372386,6 +372428,7 @@ sehr-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sehr_sadx-adv := intersect-a-adv-v-grad-part-le &
+ [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ] &
  [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.--COMPARISON *undef* ] &
  [ MORPH.LIST.FIRST.STEM < "sehr" >,
    SYNSEM.LKEYS [ KEYREL "_sehr_a_rel",
@@ -376699,6 +376742,7 @@ sibylle-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sich-pis := refl-pers-pron-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ] &
  [ MORPH.LIST.FIRST.STEM < "sich" >,
    SYNSEM.LKEYS [ KEYAGR da-n-g,
@@ -377474,6 +377518,7 @@ sids-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sie-pis-fem := pers-pron-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "sie" >,
    SYNSEM.LKEYS [ KEYAGR na-n-g,
@@ -377484,6 +377529,7 @@ sie-pis-fem := pers-pron-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sie-pis-pl := pers-pron-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "sie" >,
    SYNSEM.LKEYS [ KEYAGR na-n-g,
@@ -381209,6 +381255,7 @@ soetwas-pis := unflex-det-le &
    TOKENS.+LIST *native-trait-list* ].
 
 soetwas-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "soetwas" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -383988,6 +384035,7 @@ sowas-pis := unflex-det-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sowas-qnp := quantifier-np-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "sowas" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -473243,12 +473291,14 @@ warze-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 was-adv := intersect-a-adv-v-grad-part-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.HOOK.INDEX.SORT.--AMOUNT-MOD + ] &
  [ MORPH.LIST.FIRST.STEM < "was" >,
    SYNSEM.LKEYS [ KEYREL "etwas",
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
 was-qnp := quantifier-np-top-_le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-TARGET - ] &
  [ MORPH.LIST.FIRST.STEM < "was" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR nda-s-n,
@@ -478156,6 +478206,7 @@ wem-rp := unflex-rel-pron-np-le &
    TOKENS.+LIST *native-trait-list* ].
 
 wen-qnp := quantifier-np-top-_le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-CONTENT - ] &
  [ MORPH.LIST.FIRST.STEM < "wen" >,
    SYNSEM.LKEYS [ ALTKEYREL "_indef_q_rel",
                     KEYAGR a-s-m,
