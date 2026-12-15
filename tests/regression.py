@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1325. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1326. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -14,6 +14,8 @@ import secondary
 import predicate_roles
 import capitalization
 import comparatives
+import degree_judge
+import lexical_expansion
 import compounds
 import coord_ellipsis
 import coord_series
@@ -128,6 +130,8 @@ def main():
     errors.extend(hoehle.check(parse(args.ace, args.image, hoehle.SENTENCES, trees=True)))
     errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
+    errors.extend(lexical_expansion.check(parse(args.ace, args.image, lexical_expansion.SENTENCES, trees=True)))
+    errors.extend(degree_judge.check(parse(args.ace, args.image, degree_judge.SENTENCES, trees=True)))
     errors.extend(comparatives.check(parse(args.ace, args.image, comparatives.SENTENCES, trees=True)))
     errors.extend(compounds.check(parse(args.ace, args.image, compounds.SENTENCES, trees=True)))
     errors.extend(compound_joins.check(parse, args.ace, args.image))

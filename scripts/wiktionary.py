@@ -2,6 +2,7 @@
 import argparse
 import collections
 import csv
+from functools import lru_cache
 import gzip
 import hashlib
 import json
@@ -100,6 +101,14 @@ def entries():
 GENDERS = {"masculine":"m", "feminine":"f", "neuter":"n"}
 BLOCKED = {"obsolete", "misspelling", "archaic", "nonstandard", "alt-of", "form-of"}
 SINGLE = re.compile(r"[A-Za-zäöüßÄÖÜéÉèáàâêîôûçñ]{2,}")
+# GG splits internal hyphens after the hyphen. Only import full,
+# alphabetic components with stable boundaries across all cells.
+HYPHEN = re.compile(r"[A-ZÄÖÜ][A-Za-zÄÖÜäöüß]*(?:-[A-Za-zÄÖÜäöüß]+){1,4}")
+
+def multi_noun(w):
+    return bool(HYPHEN.fullmatch(w) and all(len(t) > 1 or t.isupper() for t in w.split("-")))
+
+
 # No argument slots inside the fixed string. The verb is inflected by GG.
 # The particle sign contributes the required complement, never a free NP.
 IDIOMS = {
@@ -167,7 +176,10 @@ def noun_forms(w, forms):
             return None, set()
         numbers.append(number)
         for form in set.union(*cells):
-            if not SINGLE.fullmatch(form) or not form[0].isupper():
+            if multi_noun(w):
+                if not multi_noun(form) or form.split("-")[:-1] != w.split("-")[:-1]:
+                    return None, set()
+            elif not SINGLE.fullmatch(form) or not form[0].isupper():
                 return None, set()
             code = "".join(c for c,cell in zip("ngda", cells) if form in cell)
             if code == "ngda":
@@ -210,47 +222,117 @@ def adjective(w,tags,forms,examples):
     comp = slots[frozenset(["comparative"])]
     sup = slots[frozenset(["superlative"])]
     cls = "aclass-st" if comp == {w+"er"} and sup == {"am "+w+"sten"} else "aclass_-u_-s"
+    if comp == {w+"er"} and sup and "am "+w+"sten" in sup:
+        cls = "aclass-st"
     result = []
     if strong and "predicative-only" not in tags:
         result.append(("adj-non-prd-le",cls))
-    if copula and "attributive-only" not in tags:
+    # Also recognize separated predication, e.g. "ist die Lösung
+    # sinnvoll". Require the uninflected form at the clause boundary.
+    copula = copula or re.search(r"\b(?:ist|sind|war|waren|bleibt|bleiben) (?:[\w-]+ ){1,6}"+w+r"(?=[.!?,;]|$)",examples)
+    if (copula or (strong and w.endswith(("frei","reif","fähig","los")) and examples)) and "attributive-only" not in tags:
         result.append(("adj-prd-le",cls))
     return result
 
 
-def verb(w,tags,forms,examples,gloss):
-    if not w.endswith("en") or tags.intersection({"separable","reflexive","impersonal","auxiliary",
-                                                  "modal","irregular","ditransitive"}):
+# Lexicographic frame decisions for the pinned dump. Sense numbers
+# are local to the entry, starting at 1. Morphology must still agree.
+REVIEWED = {
+    "a": {"abfertigen": (1,2,4), "abhören": (1,2,3,4), "ausforschen": (1,2,3),
+          "dekodieren": (1,2), "demolieren": (1,), "durchsuchen": (1,),
+          "enkodieren": (1,), "erbosen": (1,), "missen": (1,2),
+          "nachalarmieren": (1,), "nachbessern": (1,2), "unterbinden": (1,), "verschrecken": (1,),
+          "vollstrecken": (1,), "vortäuschen": (1,), "ölen": (1,2,3)},
+    "i": {"boomen": (1,), "murren": (1,2), "nachlassen": (1,),
+          "ruckeln": (1,2), "weiterarbeiten": (1,), "zappeln": (1,)},
+    "s": {"davonkommen": (1,), "einbrechen": (1,2,4,5)},
+    "ad": {"übermitteln": (1,), "zusichern": (1,), "anlasten": (1,2)},
+}
+FRAMES = {(lemma,i):frame for frame,group in REVIEWED.items()
+          for lemma,indices in group.items() for i in indices}
+
+
+@lru_cache(maxsize=1)
+def strong_forms():
+    """Require agreement with the irregular inflection rules of this GG."""
+    forms = collections.defaultdict(set)
+    pairs = set()
+    for line in (ROOT/"irr-spelling-verb-inflr.tdl").read_text().splitlines():
+        if ":=" in line:
+            rule = line.split()[0]
+        if line.startswith("%suffix"):
+            for stem,f in re.findall(r"\(([a-zäöüß]+) ([a-zäöüß]+)\)",line):
+                forms[stem].add(f)
+                if rule.startswith("VX-SUP-PERF-"):
+                    pairs.add((stem,f))
+    # ACE applies suffix rules to inseparable derivatives as well.
+    for stem,_ in pairs:
+        for base in tuple(forms):
+            if stem != base and stem.endswith(base) and stem[:-len(base)] in {"be","er","ver","ent","zer","unter","über"}:
+                forms[stem].update(stem[:-len(base)]+f for f in forms[base])
+    return {key:forms[key[0]] for key in pairs}
+
+
+def verb(w,tags,forms,examples,gloss,particle="",reviewed=None):
+    if not w.endswith(("en","ern","eln")) or tags.intersection({"separable","reflexive","impersonal","auxiliary",
+                                                  "modal","ditransitive"}):
         return
-    stem = w[:-2]
+    stem = w[:-1] if w.endswith(("ern","eln")) else w[:-2]
     slots = paradigm(forms)
     # The stem-final consonant controls epenthesis and the 2sg ending.
     dental = stem.endswith(("d","t"))
     sec = "est" if dental else "t" if stem.endswith(("s","z","x","ß")) else "st"
     third = "et" if dental else "t"
     past = third+"e"
-    if not examples or not all(slots[frozenset(keys.split())] == {stem+end} for keys,end in
-        [("present ich","e"),("present du",sec),("present er sie es",third),
-         ("past ich",past),("subjunctive-ii ich",past)]):
+    if not examples and not reviewed:
         return
+    first = {stem+"e"}
+    if stem.endswith("el"):
+        first.add(stem[:-2]+"le")
+    regular = bool(first & slots[frozenset(["present","ich"])]) and all(
+        stem+end in slots[frozenset(keys.split())] for keys,end in
+        [("present du",sec),("present er sie es",third),
+         ("past ich",past),("subjunctive-ii ich",past)])
     part = slots[frozenset(["participle-2","perfect"])]
-    if part not in ({stem+third},{"ge"+stem+third}) or slots[frozenset(["auxiliary","perfect"])] != {"haben"}:
+    aux = "sein" if reviewed=="s" else "haben"
+    if len(part)!=1 or slots[frozenset(["auxiliary","perfect"])] != {aux}:
         return
-    cls = "vclass-reg_"+("+" if part == {"ge"+stem+third} else "-")+"g"
-    if tags.intersection({"transitive","intransitive"}) == {"transitive"}:
-        if w not in ACCUSATIVE and re.search(r"\b(jemandem|jemandes|sich|einander|einer Sache)\b",gloss):
-            return
-        # A transitivity label alone is insufficient. Look for accusative
-        # evidence or passive use in the examples of this very sense.
-        if w not in ACCUSATIVE and not (
-                re.search(r"\b(jemanden|etwas)\b",gloss) or
-                re.search(r"\b"+stem+r"(?:e|st|t|te|ten|en) (?:den|einen|ihn|mich|dich)\b",examples)
-                or re.search(r"\b(?:wurde|wird|wurden|werden) (?:\w+ ){0,4}"+next(iter(part))+r"\b",examples)):
+    participle = next(iter(part))
+    if regular and part in ({stem+third},{"ge"+stem+third}):
+        cls = "vclass-reg_"+("+" if part == {"ge"+stem+third} else "-")+"g"
+    elif (stem,participle) in strong_forms() and all(
+            slots[frozenset(key.split())] & strong_forms()[stem,participle]
+            for key in ("present er sie es","past ich")):
+        cls = "vclass-irr" if participle.startswith("ge") else "vclass-irr-no-ge"
+    else:
+        return
+    if reviewed=="s":
+        return ("intrans-erg-verb-le",stem,cls,"v_n-sein","--SUBJOPT -")
+    if reviewed=="i":
+        return ("intrans-nerg-verb-le",stem,cls,"v_n-haben","--SUBJOPT -, KEYFORM haben-auxf")
+    if reviewed=="ad":
+        return ("ditrans-nerg-verb-le",stem,cls,"v_n-a-d-haben",
+                "--SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT +, KEYFORM haben-auxf")
+    if reviewed=="a":
+        return ("trans-nerg-str-verb-le",stem,cls,"v_n-a-haben",
+                "--COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf")
+    frame = tags.intersection({"transitive","intransitive"})
+    direct = re.search(r"\b(jemanden|etwas)\b",gloss)
+    governed = re.search(r"\b(jemandem|jemandes|sich|einander|einer Sache)\b",gloss)
+    overt = re.search(r"\b"+stem+r"(?:e|st|t|te|ten|en) (?:den|einen|ihn|mich|dich)\b",examples)
+    passive = re.search(r"\b(?:wurde|wird|wurden|werden) (?:\w+ ){0,4}"+particle+participle+r"\b",examples)
+    relative_object = re.search(r"\b(?:den|ihn|einen) (?:kann|soll|muss|will|werde) (?:\w+ ){1,4}"+particle+w+r"\b",examples,re.I)
+    if frame == {"transitive"} or (not frame and (overt or passive or relative_object or
+            re.match(r"^(?:jemanden|etwas|einen [A-ZÄÖÜ])",gloss))):
+        if w not in ACCUSATIVE and ((governed and not (relative_object or re.match(r"^jemanden\b",gloss))) or not (direct or overt or passive or relative_object or
+                re.match(r"^einen [A-ZÄÖÜ]",gloss))):
             return
         return ("actor-transitive-le" if w in ACCUSATIVE else "trans-nerg-str-verb-le",
                 stem, cls, "v_n-a-haben", "--COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf")
-    if tags.intersection({"transitive","intransitive"}) == {"intransitive"} and re.search(
-            r"\b(?:ich|er|sie|wir|du|[A-ZÄÖÜ]\w+) "+stem+r"(?:e|st|t|te|ten|en)[.!?]",examples,re.I):
+    if frame == {"intransitive"} and (re.search(
+            r"\b(?:ich|er|sie|wir|du|[A-ZÄÖÜ]\w+) "+stem+r"(?:e|st|t|te|ten|en) "+particle+r"[.!?]",examples,re.I) or
+            re.search(
+            r"\b(?:ich|er|sie|wir|du|[A-ZÄÖÜ]\w+) "+stem+r"(?:e|st|t|te|ten|en)[.!?]",examples,re.I)):
         return ("intrans-nerg-verb-le",stem,cls,"v_n-haben","--SUBJOPT -, KEYFORM haben-auxf")
 
 
@@ -285,6 +367,16 @@ def summarize():
 
 def generate(ace, image, covered=None):
     known = existing()
+    # A name, an adverb or a clausal predicate is not evidence for an
+    # attributive adjective. Recover only the missing distribution.
+    attributives = set()
+    for block in (ROOT/"lexicon.tdl").read_text().split("\n\n"):
+        if "adj-" in block and ("non-prd" in block or "att" in block.split(":=")[0]):
+            attributives.update(re.findall(r'STEM < "([^"]+)" >',block))
+    particle_keys = dict(re.findall(
+        r'\bSTEM\s*< "([a-zäöüß]+)" >,\s+SYNSEM.LKEYS \[ KEYFORM ([a-z]+)-sp-form,\s+KEYREL "_\2_x_sel_rel"',
+        (ROOT/"lexicon.tdl").read_text()))
+
     if covered is None:
         covered = probe(ace, image, known)
     decisions, signs, table, meanings, paradigms = [], {}, set(), {}, {}
@@ -304,12 +396,16 @@ def generate(ace, image, covered=None):
             record("historical-or-variant")
             continue
         words = w.split(" ")
-        if not (SINGLE.fullmatch(w) or (pos in ("adv","phrase","intj","name") and
+        if not (SINGLE.fullmatch(w) or (pos=="noun" and multi_noun(w)) or (pos in ("adv","phrase","intj","name") and
                 2 <= len(words) <= 7 and all(SINGLE.fullmatch(t) for t in words))):
             record("orthography")
             continue
-        if w.casefold() in known or w.casefold() in old_multi or (
-                pos == "verb" and w.endswith("en") and w[:-2].casefold() in known):
+        missing_attr = (pos == "adj" and w.islower() and w.casefold() in known
+                        and w not in attributives and len(w) >= 4)
+        reviewed_verb = pos=="verb" and any(w in group for group in REVIEWED.values())
+        if not (missing_attr or reviewed_verb) and (w.casefold() in known or w.casefold() in old_multi
+                or w.replace("-", "- ").casefold() in old_multi or (
+                pos == "verb" and w.endswith("en") and w[:-2].casefold() in known)):
             record("GG")
             continue
         if w in covered and pos != "verb":
@@ -334,7 +430,7 @@ def generate(ace, image, covered=None):
                 continue
         records = {}
         selected_rows = set()
-        for glosses,usage,topics,examples in senses:
+        for sense_id,(glosses,usage,topics,examples) in enumerate(senses,1):
             tags = set(labels+usage)
             if tags & BLOCKED or not glosses:
                 continue
@@ -368,6 +464,16 @@ def generate(ace, image, covered=None):
                 # Irregular tables are keyed by stem, not by predicate.
                 # Distinct paradigms of homonyms must not share an inflection.
                 # A private key is reachable only via an attested surface form.
+                if multi_noun(w):
+                    # ACE irregular tables index a single token. Encode the
+                    # same case sets directly for multi-token surface forms.
+                    surface = {original.lower():original for original,_,_ in forms}
+                    for form,rule,_ in sorted(restricted):
+                        agr = rule.removeprefix("nx-dict-")+"-g"
+                        add("dict-singular-noun-le" if undetermined else "mass-noun-le" if mass else "count-noun-le",
+                            surface[form].replace("-", "- "), "nclass-hyphen & [ UNIAGR "+agr+" ]", "n", sort,
+                            ("" if mass else "--SUBJOPT -, ")+"KEYAGR c-n-"+gender[0])
+                    continue
                 stem = w.lower()
                 if paradigms.setdefault(stem,restricted) != restricted:
                     stem += "~"+hashlib.sha256(repr(sorted(restricted)).encode()).hexdigest()[:12]
@@ -389,25 +495,32 @@ def generate(ace, image, covered=None):
             elif pos == "adj" and w.islower():
                 reason = "adjective-paradigm"
                 for typ,cls in adjective(w,tags,forms,sample):
-                    add(typ,w,cls,"a","anything")
+                    if not missing_attr or typ=="adj-non-prd-le":
+                        add(typ,w,cls,"a","anything")
             elif pos == "verb" and w.islower():
                 reason = "frame-unreviewed"
+                reviewed = FRAMES.get((w,sense_id))
+                if reviewed_verb and not reviewed:
+                    continue
                 particle = ""
                 third = [f.split(" ") for f,t,pr in forms if "present" in t and "er" in pr]
-                if len(third)==1 and len(third[0])==2 and third[0][1] in particles and w.startswith(third[0][1]):
+                if len(third)==1 and len(third[0])==2 and particle_keys.get(third[0][1],third[0][1]) in particles and w.startswith(third[0][1]):
                     particle = third[0][1]
+                if not particle and any(len(parts)>1 for parts in third):
+                    continue
                 if particle:
                     reduced = [(f[:-len(particle)-1] if f.endswith(" "+particle) else
                                 f[len(particle):] if "participle-2" in t and f.startswith(particle) else f,t,pr)
                                for f,t,pr in forms]
-                    result = verb(w[len(particle):], tags-{"separable"},reduced,sample,text)
+                    result = verb(w[len(particle):], tags-{"separable"},reduced,sample,text,particle,reviewed)
                 else:
-                    result = verb(w,tags,forms,sample,text)
+                    result = verb(w,tags,forms,sample,text,reviewed=reviewed)
                 if result:
                     typ,stem,cls,frame,extra = result
                     if particle:
                         typ = typ.replace("-verb-le","-particle-verb-le")
-                        extra += f', --VCOMPFORM {particle}-sp-form, --VCOMPKEY "_{particle}_x_sel_rel"'
+                        key = particle_keys.get(particle,particle)
+                        extra += f', --VCOMPFORM {key}-sp-form, --VCOMPKEY "_{key}_x_sel_rel"'
                     add(typ,stem,cls,frame,"action_sit" if w in ACCUSATIVE else "situation",extra)
             elif pos == "phrase" and w in FIXED:
                 stem,aux = FIXED[w]
@@ -422,7 +535,11 @@ def generate(ace, image, covered=None):
                 add(kind+"-adv-le",w,"pclass" if kind=="scopal" else "aclass","a")
             elif pos=="adv" and w.islower() and not tags.intersection({"interrogative","relative","pronoun"}):
                 reason="adverb-scope"
-                if w.endswith(("weise","lings","wärts","halber","maßen","massen","seits","orts")) or re.match(r"(auf .* Weise|mit .* Art)",text):
+                if w in {"überdies","obendrein","zudem","außerdem","verständlicherweise","bekanntlich"}:
+                    add("scopal-adv-le",w,"pclass","a")
+                elif w in {"unisono","dichtauf","rundum","hellauf","wärmstens"}:
+                    add("intersect-adv-le",w,"aclass","a")
+                elif w.endswith(("weise","lings","wärts","halber","maßen","massen","seits","orts")) or re.match(r"(auf .* Weise|mit .* Art)",text):
                     add("intersect-adv-le",w,"aclass","a")
                 elif re.search(r"\b(?:täglich|wöchentlich|jährlich|morgens|abends|gestern|Zeitpunkt|zeitlich|immer wieder)\b",text):
                     add("temp-adv-le",w,"aclass","a")
@@ -438,7 +555,7 @@ def generate(ace, image, covered=None):
                 if pos=="verb" and "-particle-" in typ:
                     lemma = particle+"+"+lemma[len(particle):]
                 code = hashlib.sha256((w+pos+text).encode()).hexdigest()[:10]
-                if freq[w,pos]>1 or len(senses)>1:
+                if missing_attr or freq[w,pos]>1 or len(senses)>1:
                     lemma += "-w"+code
                 pred = f"_{lemma}_{frame}_rel" if frame else ""
                 if pred:
@@ -457,6 +574,8 @@ def generate(ace, image, covered=None):
                 # Preserve each grammatical entry with the same meaning.
                 if is_noun:
                     ident += "-"+gender[0]+"-"+hashlib.sha256(stem.encode()).hexdigest()[:10]
+                if cls.startswith("nclass-hyphen"):
+                    ident += "-"+cls.split()[-2]
                 signs[ident]=(w, f'{ident} := {typ} &\n [ MORPH.LIST.FIRST.STEM < "{literal}" >,\n'
                     f'   SYNSEM.LKEYS [ {", ".join(keys)} ],\n   TOKENS.+LIST {tokens} ].\n')
         if len(signs)>before:

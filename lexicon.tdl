@@ -120381,19 +120381,19 @@ erdrosselung-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 erdrueckend-isect := intersect-adv-le &
- [ MORPH.LIST.FIRST.STEM < "edrückend" >,
+ [ MORPH.LIST.FIRST.STEM < "erdrückend" >,
    SYNSEM.LKEYS [ KEYREL "_erdrückend_a_rel",
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
 
 erdrueckend-isect-att := adj-non-prd-le &
- [ MORPH.LIST.FIRST.STEM < "edrückend" >,
+ [ MORPH.LIST.FIRST.STEM < "erdrückend" >,
    SYNSEM.LKEYS [ KEYREL "_erdrückend_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
 erdrueckend-isect-prd := adj-prd-le &
- [ MORPH.LIST.FIRST.STEM < "edrückend" >,
+ [ MORPH.LIST.FIRST.STEM < "erdrückend" >,
    SYNSEM.LKEYS [ KEYREL "_erdrückend_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
@@ -295485,14 +295485,14 @@ neu-adja-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "neu" >,
    SYNSEM.LKEYS [ KEYREL "_neu_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u_-s ],
+                    MCLASS aclass-st ],
    TOKENS.+LIST *native-trait-list* ].
 
 neu-adja-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "neu" >,
    SYNSEM.LKEYS [ KEYREL "_neu_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u_-s ],
+                    MCLASS aclass-st ],
    TOKENS.+LIST *native-trait-list* ].
 
 neu-anspach-ne := proper-noun-name-le &
@@ -295522,7 +295522,7 @@ neu-isect := intersect-adv-le &
  [ MORPH.LIST.FIRST.STEM < "neu" >,
    SYNSEM.LKEYS [ KEYREL "_neu_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u_-s ],
+                    MCLASS aclass-st ],
    TOKENS.+LIST *native-trait-list* ].
 
 neu-isenburg-ne := proper-noun-name-le &
@@ -457197,7 +457197,7 @@ verstaendlich-isect-prd := adj-prd-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verstaendlicherweise-scopal := scopal-adv-le &
- [ MORPH.LIST.FIRST.STEM < "verständicherweise" >,
+ [ MORPH.LIST.FIRST.STEM < "verständlicherweise" >,
    SYNSEM.LKEYS [ KEYREL "_verständlicherweise_a_rel",
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
@@ -501724,7 +501724,7 @@ zwangsvollstreckung-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 zwangsweise-adv := intersect-adv-le &
- [ MORPH.LIST.FIRST.STEM < "zangsweise" >,
+ [ MORPH.LIST.FIRST.STEM < "zwangsweise" >,
    SYNSEM.LKEYS [ KEYREL "_zwangsweise_a_rel",
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
@@ -504072,3 +504072,487 @@ stimmts-q-tag := q-tag-le &
 
 wann-time := wh-time-lex &
  [ MORPH.LIST.FIRST.STEM < "wann" >, TOKENS.+LIST *native-trait-list* ].
+
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+
+nebst-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "nebst" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, KEYREL nebst_rel,
+                  KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+inmitten-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "inmitten" >,
+   SYNSEM.LKEYS [ --COMPAGR g-n-g, KEYREL inmitten_rel,
+                  KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+euro-symbol-n := currency-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "€" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-m, KEYREL euro_rel, KEYSORT thing, MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+alles-in-allem-scopal := scopal-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "alles", "in", "allem" >,
+   SYNSEM.LKEYS [ KEYREL "_alles+in+allem_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Reciprocal adverb and evaluative adverb.
+untereinander-recip := recip-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "untereinander" >,
+   SYNSEM.LKEYS [ KEYREL "_unter_a_rel", KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+waermstens-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "wärmstens" >,
+   SYNSEM.LKEYS [ KEYREL "_wärmstens_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Relational adjectives, properties and lexicalized participles.
+;;; Select the distribution independently. No productive comparison
+;;; without evidence for a degree paradigm.
+
+lizenzrechtlich-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "lizenzrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_lizenzrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+lizenzrechtlich-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "lizenzrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_lizenzrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vertragsrechtlich-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vertragsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_vertragsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vertragsrechtlich-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "vertragsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_vertragsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+mietrechtlich-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mietrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_mietrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+mietrechtlich-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "mietrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_mietrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+versicherungsrechtlich-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "versicherungsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_versicherungsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+versicherungsrechtlich-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "versicherungsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_versicherungsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frühbörslich-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "frühbörslich" >,
+   SYNSEM.LKEYS [ KEYREL "_frühbörslich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frühbörslich-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "frühbörslich" >,
+   SYNSEM.LKEYS [ KEYREL "_frühbörslich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorbörslich-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorbörslich" >,
+   SYNSEM.LKEYS [ KEYREL "_vorbörslich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorbörslich-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "vorbörslich" >,
+   SYNSEM.LKEYS [ KEYREL "_vorbörslich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+algorithmisch-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "algorithmisch" >,
+   SYNSEM.LKEYS [ KEYREL "_algorithmisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+algorithmisch-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "algorithmisch" >,
+   SYNSEM.LKEYS [ KEYREL "_algorithmisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+soziodemographisch-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "soziodemographisch" >,
+   SYNSEM.LKEYS [ KEYREL "_soziodemographisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+soziodemographisch-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "soziodemographisch" >,
+   SYNSEM.LKEYS [ KEYREL "_soziodemographisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+soziodemografisch-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "soziodemografisch" >,
+   SYNSEM.LKEYS [ KEYREL "_soziodemografisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+soziodemografisch-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "soziodemografisch" >,
+   SYNSEM.LKEYS [ KEYREL "_soziodemografisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+tagesaktuell-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tagesaktuell" >,
+   SYNSEM.LKEYS [ KEYREL "_tagesaktuell_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+tagesaktuell-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tagesaktuell" >,
+   SYNSEM.LKEYS [ KEYREL "_tagesaktuell_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wochenaktuell-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wochenaktuell" >,
+   SYNSEM.LKEYS [ KEYREL "_wochenaktuell_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wochenaktuell-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wochenaktuell" >,
+   SYNSEM.LKEYS [ KEYREL "_wochenaktuell_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+marktaktuell-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "marktaktuell" >,
+   SYNSEM.LKEYS [ KEYREL "_marktaktuell_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+marktaktuell-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "marktaktuell" >,
+   SYNSEM.LKEYS [ KEYREL "_marktaktuell_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+forschungsnah-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "forschungsnah" >,
+   SYNSEM.LKEYS [ KEYREL "_forschungsnah_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+forschungsnah-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "forschungsnah" >,
+   SYNSEM.LKEYS [ KEYREL "_forschungsnah_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kundennah-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kundennah" >,
+   SYNSEM.LKEYS [ KEYREL "_kundennah_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kundennah-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kundennah" >,
+   SYNSEM.LKEYS [ KEYREL "_kundennah_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+marktreif-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "marktreif" >,
+   SYNSEM.LKEYS [ KEYREL "_marktreif_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+marktreif-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "marktreif" >,
+   SYNSEM.LKEYS [ KEYREL "_marktreif_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+entscheidungsreif-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "entscheidungsreif" >,
+   SYNSEM.LKEYS [ KEYREL "_entscheidungsreif_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+entscheidungsreif-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "entscheidungsreif" >,
+   SYNSEM.LKEYS [ KEYREL "_entscheidungsreif_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+druckreif-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "druckreif" >,
+   SYNSEM.LKEYS [ KEYREL "_druckreif_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+druckreif-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "druckreif" >,
+   SYNSEM.LKEYS [ KEYREL "_druckreif_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gästeorientiert-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gästeorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_gästeorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gästeorientiert-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gästeorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_gästeorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+umweltorientiert-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umweltorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_umweltorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+umweltorientiert-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umweltorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_umweltorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ergebnisorientiert-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ergebnisorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_ergebnisorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ergebnisorientiert-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ergebnisorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_ergebnisorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bedarfsorientiert-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bedarfsorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_bedarfsorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bedarfsorientiert-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bedarfsorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_bedarfsorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+jugendgefährdend-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "jugendgefährdend" >,
+   SYNSEM.LKEYS [ KEYREL "_jugendgefährdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+jugendgefährdend-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "jugendgefährdend" >,
+   SYNSEM.LKEYS [ KEYREL "_jugendgefährdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+umweltgefährdend-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umweltgefährdend" >,
+   SYNSEM.LKEYS [ KEYREL "_umweltgefährdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+umweltgefährdend-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umweltgefährdend" >,
+   SYNSEM.LKEYS [ KEYREL "_umweltgefährdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+lebensgefährdend-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "lebensgefährdend" >,
+   SYNSEM.LKEYS [ KEYREL "_lebensgefährdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+lebensgefährdend-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "lebensgefährdend" >,
+   SYNSEM.LKEYS [ KEYREL "_lebensgefährdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+tauschwütig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tauschwütig" >,
+   SYNSEM.LKEYS [ KEYREL "_tauschwütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+tauschwütig-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tauschwütig" >,
+   SYNSEM.LKEYS [ KEYREL "_tauschwütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kaufwütig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kaufwütig" >,
+   SYNSEM.LKEYS [ KEYREL "_kaufwütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kaufwütig-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kaufwütig" >,
+   SYNSEM.LKEYS [ KEYREL "_kaufwütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reisewütig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "reisewütig" >,
+   SYNSEM.LKEYS [ KEYREL "_reisewütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reisewütig-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "reisewütig" >,
+   SYNSEM.LKEYS [ KEYREL "_reisewütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+schreibwütig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schreibwütig" >,
+   SYNSEM.LKEYS [ KEYREL "_schreibwütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+schreibwütig-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schreibwütig" >,
+   SYNSEM.LKEYS [ KEYREL "_schreibwütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+halbtransparent-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "halbtransparent" >,
+   SYNSEM.LKEYS [ KEYREL "_halbtransparent_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+halbtransparent-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "halbtransparent" >,
+   SYNSEM.LKEYS [ KEYREL "_halbtransparent_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+schwülwarm-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schwülwarm" >,
+   SYNSEM.LKEYS [ KEYREL "_schwülwarm_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+schwülwarm-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schwülwarm" >,
+   SYNSEM.LKEYS [ KEYREL "_schwülwarm_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+empfangbar-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "empfangbar" >,
+   SYNSEM.LKEYS [ KEYREL "_empfangbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+empfangbar-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "empfangbar" >,
+   SYNSEM.LKEYS [ KEYREL "_empfangbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+dekodierbar-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dekodierbar" >,
+   SYNSEM.LKEYS [ KEYREL "_dekodierbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+dekodierbar-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dekodierbar" >,
+   SYNSEM.LKEYS [ KEYREL "_dekodierbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+durchsuchbar-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "durchsuchbar" >,
+   SYNSEM.LKEYS [ KEYREL "_durchsuchbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+durchsuchbar-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "durchsuchbar" >,
+   SYNSEM.LKEYS [ KEYREL "_durchsuchbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unausgereift-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unausgereift" >,
+   SYNSEM.LKEYS [ KEYREL "_unausgereift_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unausgereift-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unausgereift" >,
+   SYNSEM.LKEYS [ KEYREL "_unausgereift_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ausgereift-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgereift" >,
+   SYNSEM.LKEYS [ KEYREL "_ausgereift_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ausgereift-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgereift" >,
+   SYNSEM.LKEYS [ KEYREL "_ausgereift_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abgespeckt-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abgespeckt" >,
+   SYNSEM.LKEYS [ KEYREL "_abgespeckt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abgespeckt-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abgespeckt" >,
+   SYNSEM.LKEYS [ KEYREL "_abgespeckt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+überlastet-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überlastet" >,
+   SYNSEM.LKEYS [ KEYREL "_überlastet_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+überlastet-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überlastet" >,
+   SYNSEM.LKEYS [ KEYREL "_überlastet_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+überlebensnotwendig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überlebensnotwendig" >,
+   SYNSEM.LKEYS [ KEYREL "_überlebensnotwendig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+überlebensnotwendig-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überlebensnotwendig" >,
+   SYNSEM.LKEYS [ KEYREL "_überlebensnotwendig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verschiedensprachig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verschiedensprachig" >,
+   SYNSEM.LKEYS [ KEYREL "_verschiedensprachig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verschiedensprachig-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verschiedensprachig" >,
+   SYNSEM.LKEYS [ KEYREL "_verschiedensprachig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gleichsprachig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gleichsprachig" >,
+   SYNSEM.LKEYS [ KEYREL "_gleichsprachig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gleichsprachig-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gleichsprachig" >,
+   SYNSEM.LKEYS [ KEYREL "_gleichsprachig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gefühlt-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gefühlt" >,
+   SYNSEM.LKEYS [ KEYREL "_gefühlt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+stündig-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stündig" >,
+   SYNSEM.LKEYS [ KEYREL "_stündig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+imstande-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "imstande" >,
+   SYNSEM.LKEYS [ KEYREL "_imstande_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wortgenau-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wortgenau" >,
+   SYNSEM.LKEYS [ KEYREL "_wortgenau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wortgenau-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wortgenau" >,
+   SYNSEM.LKEYS [ KEYREL "_wortgenau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wortgenau-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "wortgenau" >,
+   SYNSEM.LKEYS [ KEYREL "_wortgenau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+detailgenau-property-att := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "detailgenau" >,
+   SYNSEM.LKEYS [ KEYREL "_detailgenau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+detailgenau-property-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "detailgenau" >,
+   SYNSEM.LKEYS [ KEYREL "_detailgenau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+detailgenau-property-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "detailgenau" >,
+   SYNSEM.LKEYS [ KEYREL "_detailgenau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].

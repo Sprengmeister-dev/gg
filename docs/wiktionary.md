@@ -1,4 +1,6 @@
-# GG 1325 · Vom Stichwort zum HPSG-Zeichen
+# Vom Stichwort zum HPSG-Zeichen
+
+Dieser Bericht dokumentiert die Ausgangsversion GG 1325. Die [Erweiterungen in GG 1326](lexical-coverage.md) betreffen auch die Auswahlregeln und die nachfolgenden Bestandszahlen.
 
 Die GG lädt den Wörterbuchimport beim Kompilieren über `common.tdl` und
 `ace/config.tdl`. Der Explorer benötigt für die Lesartenerklärungen

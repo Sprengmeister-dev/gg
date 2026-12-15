@@ -61,8 +61,9 @@ card_or_year_ne_tmr := ne_tmt &
 ;; any sequence of digits, with optional sign and optional decimal comma 
 ;;; (German).
 ;;
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
 card_ne_1_tmr := ne_tmt &
-[ +INPUT < [ +FORM ^[+-±~]?[1-9][0-9]*$ ] >,
+[ +INPUT < [ +FORM ^[+-±~]?(0|[1-9][0-9]*)$ ] >,
   +OUTPUT < [ +CLASS card_ne ] > ].
 
 ;;

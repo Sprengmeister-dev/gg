@@ -326,3 +326,7 @@ von_bis_rel := two-prep-mod-rel & [pred "_von-bis_p_rel"].
 
 
 
+
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+nebst_rel := prep-mod-rel & [ PRED "_nebst_p_rel" ].
+inmitten_rel := prep-mod-rel & [ PRED "_inmitten_p_rel" ].

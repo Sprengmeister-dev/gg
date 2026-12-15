@@ -40,8 +40,9 @@ vx-imp-pl-2_suffix_infl_rule :=
 						       uniagr c-p-g & [png 2-p-g ]  ]]] !> ].
 
 ;;; Non-imperatives
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
 vx-pres-pl-1-3_suffix_infl_rule := 
-%suffix (_ _) (!l !len) (!m !men) (h hen) (!ce!r !ce!rn) (!c!r !c!ren) (!c!uer !c!ueren) (!i!r !i!ren) (ie!r ie!ren) (!i !ien) 
+%suffix (_ _) (!l !len) (!m !men) (h hen) (!ce!r !ce!rn) (!c!r !c!ren) (auer auern) (euer euern) (!c!uer !c!ueren) (!i!r !i!ren) (ie!r ie!ren) (!i !ien)
 				   vx_pres+past_infl_lrule & 
 				   [morph <! [head vmorph-head &
 						   [mclass vclass-reg,
@@ -196,7 +197,7 @@ vx-sup-perf_suffix_infl_rule :=
 
 
 vx-sup-bare_suffix_infl_rule :=
-%suffix (_ _) (!l !len) (!m !men) (h hen) (!ce!r !ce!rn) (!c!r !c!ren) (!c!uer !c!ueren) (!i!r !i!ren) (ie!r ie!ren) (!i !ien) (tu tun) (sei sein) (müss müssen)
+%suffix (_ _) (!l !len) (!m !men) (h hen) (!ce!r !ce!rn) (!c!r !c!ren) (auer auern) (euer euern) (!c!uer !c!ueren) (!i!r !i!ren) (ie!r ie!ren) (!i !ien) (tu tun) (sei sein) (müss müssen)
 			       vx_nonfin_infl_lrule &
 			       [needs-affix +,
 				lr [lr_inflected +],

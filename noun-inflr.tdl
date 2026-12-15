@@ -1,4 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
 
 ;;; Authors: 
 ;;; 2005-2006 Berthold Crysmann
@@ -452,3 +453,9 @@ nx-dict-a-p_infl_rule :=
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR a-p-g ] ] ] !> ] > ].
+
+;;; The dictionary specifies the syncretic case set on each full form.
+nx-hyphen_infl_rule := nx_final_infl_lrule &
+ [ NEEDS-AFFIX -, MORPH <! [ STEM #s ] !>,
+   ARGS < [ MORPH <! [ STEM #s, HEAD nxmorph-head &
+          [ MCLASS nclass-hyphen ] ] !> ] > ].

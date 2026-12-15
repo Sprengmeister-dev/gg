@@ -715,3 +715,9 @@ v1-fin-lrule-no-rb := v1-fin-lrule-no-rb & [ SYNSEM.--DASS-CUE - ].
 
 v1-fin-lrule-rb := v1-fin-lrule-rb.
 
+
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+judge-zu := judge-pre-degree-rule & [ NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_zu_a_rel" ].
+judge-allzu := judge-pre-degree-rule & [ NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_allzu_a_rel" ].
+judge-genug := judge-post-degree-rule &
+ [ NON-HEAD-DTR.SYNSEM.LOC [ CAT.HEAD post-head-ad-adj-head, CONT.KEY.PRED "_genug_a_rel" ] ].

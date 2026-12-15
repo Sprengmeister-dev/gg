@@ -2279,3 +2279,6 @@ vx-sup-zu		:= vmorph-inf-head &
 
 ; Only the dictionary tables license these forms, including identity pairs.
 nclass-dict := nclass & [u -].
+
+;;; Explicit surface paradigm for multi-token nouns (Nicolai Kilian, LGPLLR).
+nclass-hyphen := nclass & [ u - ].

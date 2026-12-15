@@ -1449,7 +1449,11 @@ uc-h-rule-type :=
 
 ;; A modifier preserves its head's spelling (e.g. sehr muede).
 ;; Keep it outside CAT, which is shared in adjective coordination.
-general-h-a-rule-type :=
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+;;; Ordinary modification preserves valence. Degree modification can
+;;; additionally license the dative of the judge on the resulting AP.
+general-h-a-rule-type := basic-h-a-rule-type & head-non-c-rule-type.
+basic-h-a-rule-type :=
                         [ NON-HEAD-DTR.SYNSEM.LOC.ADJ-ORTH modifier_case,
                           SYNSEM.LOC.ADJ-ORTH #orth,
                           HEAD-DTR.SYNSEM.LOC.ADJ-ORTH #orth ] &
@@ -1457,7 +1461,7 @@ general-h-a-rule-type :=
 			inher-anc-binary &
                         headed-binary-rule &
 			inher-nonloc2 &
-                        head-non-valence-rule-type & 
+                        head-non-spr-rule-type & head-non-cluster-rule-type &
 			got-no-rpunct-msgpred-rule-type &
 			[synsem [ loc [_third -,
 				       cat [no_adj #no_adj],
@@ -1496,7 +1500,8 @@ general-h-a-rule-type :=
 
 ;; Only a locally combined modifier receives this host. A filler
 ;; linked through SLASH has a MOD target but no local sister here.
-general-h-isect-rule-type :=
+general-h-isect-rule-type := basic-h-isect-rule-type & general-h-a-rule-type.
+basic-h-isect-rule-type :=
     [ SYNSEM.--CLUSTER-ADJ #a, HEAD-DTR.SYNSEM.--CLUSTER-ADJ #a ] &
     ;;; The modifier sees the head through MOD. Neutral classes pass
     ;;; its existing value, other modifiers may license a result.
@@ -1508,7 +1513,7 @@ general-h-isect-rule-type :=
     [ NON-HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #ev,
       HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX #ev ] &
 			    head-mod-liszt-2-rule &
-			    general-h-a-rule-type & 
+			    basic-h-a-rule-type &
 			    inher-ltops &
 			    [SYNSEM.LOC.CONT [HOOK [XARG #xarg,
 						    LTOP #t]],
@@ -4400,3 +4405,20 @@ apply-left-sister-rpunct-no-semicol-rule-type :=
 apply-left-sister-rpunct+paired-no-semicol-rule-type := 
   apply-left-sister-rpunct+paired-rule-type &
   apply-left-sister-rpunct-no-semicol-rule-type.
+
+;;; The judge belongs to the degree relation, not to the adjective.
+;;; Require an unmodified positive predicate, no inherited complement
+;;; and an overt dative. Standard argument attraction handles V2.
+judge-degree-rule := basic-h-isect-rule-type &
+    no-commapair-binary-rule-type & non-extraposed-rule-type &
+    [ SYNSEM.LOC.CAT [ SUBJ #subj, UCOMPS #uc, --UCOMPS #uu,
+        SUBCAT <! saturated-ref-comp-noun-synsem &
+                  [ LOC [ UNIAGR d-n-g, CAT [ _DROP -, OPT - ],
+                          CONT.HOOK.INDEX #judge ] ] !> ],
+      HEAD-DTR [ MORPH.LIST.FIRST.HEAD amorph-head & [ CPR pos-comp-uninfl ],
+                 SYNSEM [ LEX +, LOC.CAT [ HEAD prd-adj-head,
+                     SUBJ #subj, UCOMPS #uc, --UCOMPS #uu, SUBCAT.LIST <> ] ] ],
+      NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY judge-gradual-rel & [ ARG2 #judge ] ].
+judge-pre-degree-rule := judge-degree-rule & head-last-rule &
+  [ NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD pre-head-ad-adj-head ].
+judge-post-degree-rule := judge-degree-rule & head-first-rule.

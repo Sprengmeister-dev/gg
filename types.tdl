@@ -6507,7 +6507,9 @@ pre-head-ad-adj-head :=
   ad-adj-head &
   pre-head-modifier-head.
 
-post-head-ad-adj-head :=
+;;; A postposed degree particle can bear final punctuation (LGPLLR,
+;;; Nicolai Kilian, 2026-12-15). A preposed degree particle cannot.
+post-head-ad-adj-head := possib-sent-final-head &
   ad-adj-head &
   post-head-modifier-head.
 

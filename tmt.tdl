@@ -94,6 +94,9 @@ non_string := string.
 token_class := *sort*.
 no_class := token_class.
 named_entity := token_class.
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+technical_prefix := named_entity.
+clock_reading := named_entity.
 proper_ne := named_entity.
 file_ne := proper_ne.
 url_ne := proper_ne.

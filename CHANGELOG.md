@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1326 · 2026-12-15
+
+Independent changes by Nicolai Kilian. Extend the dictionary import to inflected hyphenated nouns, more predicate frames and adjective uses. Support technical identifiers, clock readings and additional inflection patterns. License an overt dative judge on predicative degree phrases and link the judge to the degree in MRS. See the [study, limitations and regression tests](docs/lexical-coverage.md). Dictionary derivatives remain under CC BY-SA 4.0.
+
 ## GG 1325 · 2026-12-15
 
 Independent changes by Nicolai Kilian. The [German Wiktionary import](docs/wiktionary.md) adds 122,599 lexical entries, including 57 verbal idioms, to the grammar. It supplies inflection data and sense glosses for the Explorer. The derived dictionary files use CC BY-SA 4.0. The linked report describes selection criteria, attribution, regression tests and remaining coverage gaps.

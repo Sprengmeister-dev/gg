@@ -107,3 +107,7 @@ The last two columns count removed and added canonical MRS groups per input. The
 ## GG 1325 dictionary
 
 Run `python3 tests/wiktionary.py --forms --ace PATH_TO_ACE IMAGE` from the grammar directory to check the generated tables, sample 2,500 forms and test sentences and idioms. See [the import notes](../docs/wiktionary.md).
+
+## GG 1326
+
+The main regression command also checks degree–judge links, clock readings, lexical identities, irregular forms and negative controls. The [coverage study](../docs/lexical-coverage.md) explains the separate UD benchmark.

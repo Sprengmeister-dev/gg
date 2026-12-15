@@ -1,4 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
 
 ;;; Authors: 
 ;;; 2002-2009 Berthold Crysmann
@@ -304,3 +305,15 @@ generic_ordinal := numeric-ordinal-number-le &
    SYNSEM.LKEYS [ KEYAGR c-n-g,
 		  KEYAGR2 p-n-g,
 		  KEYTAG #carg ] ].
+
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+
+clock-reading-lex := clocktime-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "_clock_reading_" >,
+   SYNSEM.LKEYS [ KEYREL "clock_time_hour_minute_rel", KEYTAG #time ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #time, +CLASS clock_reading ] > ].
+
+technical-prefix-lex := adj-non-prd-unflex-le &
+ [ MORPH.LIST.FIRST.STEM < "_technical_prefix_" >,
+   SYNSEM.LKEYS [ KEYREL #pred, KEYSORT anything ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +PRED #pred, +CLASS technical_prefix ] > ].

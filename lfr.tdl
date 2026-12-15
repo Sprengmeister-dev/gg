@@ -1,4 +1,5 @@
 ;;; -*- Mode: tdl; Coding: utf-8; indent-tabs-mode: nil; -*-
+;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
 ;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
@@ -548,3 +549,7 @@ strict_case_mixed_lfr := case_filter &
 
 strict_case_allcaps_lfr := case_filter &
 [ +INPUT < [ ORTH [ CLASS.+CASE capitalized+upper, FIRST ^[[:alpha:]][[:lower:]]+[[:punct:]]*$ ] ] > ].
+
+strict_case_hyphen_noun_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM common-noun-synsem-sem &
+    [ LKEYS.MCLASS nclass-hyphen, LOC.CAT.HEAD noun-head ] ] > ].

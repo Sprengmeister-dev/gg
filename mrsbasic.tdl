@@ -813,3 +813,6 @@ _zwischen_p_sel_rel:= dat-prep-sel-rel.
 _gen_p_sel_rel:= acc-prep-sel-rel.
 _bis-zu_p_sel_rel:= dat-prep-sel-rel.
 _als_p_sel_rel:= prep-sel-rel.
+
+;;; Degree with an explicit judge (Nicolai Kilian, 2026-12-15, LGPLLR).
+judge-gradual-rel := gradual_rel & arg-2-rel & [ ARG2 ref-ind ].
