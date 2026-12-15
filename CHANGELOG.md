@@ -1,5 +1,11 @@
 # Changelog
 
+## GG 1324 · 2026-12-15
+
+Independent changes by Nicolai Kilian on 2026-12-15.
+
+- [Interrogative follow-ups and wh lists](docs/wh-coordination.md). Add 127 cases for event sharing, modifier coordination and punctuation.
+
 ## GG 1323 · 2026-12-15
 
 Independent changes by Nicolai Kilian on 2026-12-15.

@@ -504069,3 +504069,6 @@ stimmts-q-tag := q-tag-le &
    SYNSEM [ LKEYS [ KEYREL "q-tag", KEYTAG "stimmt's", MCLASS pclass ],
             LOC.CONT.HOOK.INDEX.SF pol-ques ],
    TOKENS.+LIST *native-trait-list* & [ FIRST.+FORM "stimmt's?" ] ].
+
+wann-time := wh-time-lex &
+ [ MORPH.LIST.FIRST.STEM < "wann" >, TOKENS.+LIST *native-trait-list* ].

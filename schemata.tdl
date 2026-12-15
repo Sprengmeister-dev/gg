@@ -573,7 +573,10 @@ recursive-ev-coord-no_tense :=
 			     ARGS <[SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE no_tense]],
 				   [SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE no_tense]]>].
 
+;;; Untensed modifier lists cannot obtain question status from just
+;;; one member. The wh-series rule checks each open value locally.
 recursive-ev-coord-none :=
+                            [ SYNSEM.QUE <! !> ] &
 			    recursive-ev-coord-punct-rule-type & 
 			    [SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE none],
 			     ARGS <[SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE none]],

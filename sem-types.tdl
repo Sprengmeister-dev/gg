@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -145,7 +145,8 @@ prozent_rel := currency_rel  & [pred "_prozent_n_rel"].
 
 a_rel :=  prep-mod-rel & [pred "_à_p_rel"].
 
-ab_rel :=  prep-mod-rel & [pred "_ab_p_rel"].
+wh-boundary-rel := prep-mod-rel.
+ab_rel :=  wh-boundary-rel & [pred "_ab_p_rel"].
 
 abseits_prep_rel :=  prep-mod-rel & [pred "_abseits_p_rel"].
 
@@ -188,7 +189,7 @@ bezueglich_rel :=  prep-mod-rel & [pred "_bezüglich_p_rel"].
 
 binnen_rel :=  prep-mod-rel & [pred "_binnen_p_rel"].
 
-bis_rel :=  prep-mod-rel & [pred "_bis_p_rel"].
+bis_rel :=  wh-boundary-rel & [pred "_bis_p_rel"].
 
 drinnen_rel :=  prep-mod-rel & [pred "_drinnen_p_rel"].
 
@@ -257,7 +258,7 @@ pro_rel :=  prep-mod-rel & [pred "_pro_p_rel"].
 
 samt_rel :=  prep-mod-rel & [pred "_samt_p_rel"].
 
-seit_rel :=  prep-mod-rel & [pred "_seit_p_rel"].
+seit_rel :=  wh-boundary-rel & [pred "_seit_p_rel"].
 
 seitens_rel :=  prep-mod-rel & [pred "_seitens_p_rel"].
 

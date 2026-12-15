@@ -2770,7 +2770,7 @@ punctuation_semicol_rule := punctuation_suffix_rule &
 
 super_basic_comma_rule := basic_punctuation_rule &
   [ SIGNPUNCT [ LPUNCT #lpunct,
-                RPUNCT comma_punct_min,
+                RPUNCT comma_punct_min & [ --OVERT-COMMA + ],
 		PAIRED no_ppair_min,
 		PAREN #paren,
 		--COORDPAIRED no_ppair_min,

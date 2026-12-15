@@ -462,7 +462,7 @@ infpunct := infpunct_min1 & [ --LEFT_INFCOMMA basic_punct_mark_min ].
 
 basic_no_sign_punct := signpunct & 
 		       [ LPUNCT advers_comma_punct_min,
-			 RPUNCT no_punct_min,
+			 RPUNCT no_punct_min & [ --OVERT-COMMA - ],
 			 PAIRED ppair_min,
 			 PUNCTPAIR no_ppair_min,
 			 PAREN advers_comma_punct_min,
@@ -476,7 +476,7 @@ no_sign_punct := basic_no_sign_punct & punctswitch.
 pp-junction := *avm* & [ --LOCAL-SITE bool, --PP-NONLOCAL bool ].
 pp-contiguous := pp-junction & [ --LOCAL-SITE #s, --PP-NONLOCAL #s ].
 
-basic_punct_mark_min := *avm* & [ --COORD-SEP bool, --PP-JUNCTION *top* ].
+basic_punct_mark_min := *avm* & [ --OVERT-COMMA bool, --COORD-SEP bool, --PP-JUNCTION *top* ].
 
 basic_punct_mark_min1 := basic_punct_mark_min &
 			 [ PUNCTACCURACY punctaccuracy ].

@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1323. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1324. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -23,6 +23,7 @@ import imperatives
 import nominal_support
 import questions
 import swiss
+import wh_coordination
 from temporal import EDGES, matches
 
 HERE = Path(__file__).resolve().parent
@@ -120,6 +121,7 @@ def main():
     errors.extend(attachment_roots.check(parse(args.ace, args.image, attachment_roots.SENTENCES, trees=True)))
     errors.extend(secondary.check(parse(args.ace, args.image, secondary.SENTENCES, trees=True)))
     errors.extend(predicate_roles.check(parse(args.ace, args.image, predicate_roles.SENTENCES, trees=True)))
+    errors.extend(wh_coordination.check(parse(args.ace, args.image, wh_coordination.SENTENCES, trees=True)))
     errors.extend(asking.check(parse(args.ace, args.image, asking.SENTENCES, trees=True)))
     errors.extend(ambiguity.check(parse(args.ace, args.image, ambiguity.SENTENCES, trees=True)))
     errors.extend(coord_series.check(parse(args.ace, args.image, coord_series.SENTENCES, trees=True)))
@@ -136,6 +138,7 @@ def main():
     print(f'Passed {len(attachment_roots.SENTENCES)} PP attachment and relative clause cases.')
     print(f'Passed {len(secondary.SENTENCES)} secondary predicate cases.')
     print(f'Passed {len(predicate_roles.SENTENCES)} bare role and modifier position cases.')
+    print(f'Passed {len(wh_coordination.SENTENCES)} wh-coordination and punctuation cases.')
     print(f'Passed {len(asking.SENTENCES)} fragen cases.')
     print(f'Passed {len(ambiguity.SENTENCES)} ambiguity and valence cases.')
     print(f'Passed {len(coord_series.SENTENCES)} extended coordination cases.')

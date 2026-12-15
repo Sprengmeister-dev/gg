@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*-
-;;; Nicolai Kilian, 2026-12-14, independent GG fork.
+;;; Nicolai Kilian, 2026-12-15, independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; A local record connects two predications. Its right semantic scope
@@ -724,7 +724,7 @@ cc-edge-report := cc-boundary & inher-punctpair-binary-rule-type &
  [ SYNSEM.LOC.CAT.HEAD cc-edge-matrix &
         [ --SIDE #side & [ --MATRIX #v & [ ARG2 #h ], --TOPIC.LOC #s, --ACT.LBL #h ] ],
    ARGS < v1-fin-lrule-no-rb &
-        [ SIGNPUNCT.RPUNCT comma_punct_min & [ PUNCTACCURACY strictpunct ],
+        [ SIGNPUNCT.RPUNCT comma_punct_min & [ --OVERT-COMMA +, PUNCTACCURACY strictpunct ],
           SYNSEM [ NONLOC contains-no-slash,
             LOC [ CAT [ SUBJ < [ LOC #s ] >, VCOMP <>, UCOMPS <>,
                         SUBCAT <! v2-comp-or-comp-synsem & [ LOC.CAT.HEAD.CFORM dass-cf ] !> ],
@@ -856,3 +856,98 @@ cc-series-predicate-comma := cc-delimited & cc-series-predicate &
 
 cc-series-predicate-marker := cc-extend-right & cc-series-predicate &
  [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD cc-medial-start ].
+
+;;; 2026-12-15. A second wh modifier asks about the SAME event.
+;;; The conjunction relates two questions. Only the overt predicate
+;;; introduces participants, tense, polarity and event identity.
+wh-modifier-synsem := complete-mod-adv-synsem & wh-syn.
+wh-tail-head := head & [ --WH-LINK conjunction_rel, --WH-HOST event ].
+wh-tail-adv-head := wh-tail-head.
+wh-tail-pp-head := wh-tail-head.
+wh-tail-rule := unheaded-binary-rule & no-commapair-binary-rule-type &
+ collect-2-liszt & got-no-rpunct-msgpred-rule-type &
+ [ SYNSEM [ LOC [ CAT.HEAD wh-tail-head & [ --WH-LINK #c, --WH-HOST #e ],
+                  COORD na, CONT.HOOK._LTOPS <! !> ],
+            PUNCT.--LEFT_SISTER_RPUNCT #left, LEX -, QUE <! !>, V2 non_v2 ],
+   ARGS < [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA -, PUNCTACCURACY strictpunct ],
+            SYNSEM [ LEX +, PUNCT.--LEFT_SISTER_RPUNCT #left,
+                     LOC [ CAT.HEAD coord-head & [ COORDFORM und-coord ],
+                           CONT [ KEY #c & [ R-INDEX #q, R-HNDL #h ],
+                                  RELS <! #c !> ] ] ] ],
+          [ KEY-ARG +, SYNSEM saturated-synsem &
+            [ NONLOC contains-no-slash & [ REL <! !> ], QUE [ LIST *cons*, LAST *null* ],
+              LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD verb-head,
+                    CONT.KEY [ LBL #h, ARG0 #q & event, ARG1 #e & event ] ] ] ] > ].
+
+wh-followup-rule := unheaded-binary-rule & no-commapair-binary-rule-type &
+ collect-2-liszt & get-rpunct-msgpred-rule-type &
+ [ SYNSEM complete-comp-fin-verb-synsem &
+    [ LPER #l, RPER +, V2 v2, PHRASE +, LEX -, QUE <! !>,
+      LOC [ CAT.HEAD initial_+_fin-verb-head, COORD +, SGF sgf-lor-lee-,
+            ADJUNCTION unmodifiable,
+            ANC anc-inher & [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
+            CONT [ KEY #c, HOOK [ INDEX #i & event & [ SF ques ],
+                                  LTOP #top, _LTOPS <! !> ] ] ] ],
+   SIGNPUNCT.RPUNCT qmark_or_excl_mark_min & [ MSGPRED punct-ques ],
+   ARGS < wh-h-rule-type &
+          [ SIGNPUNCT.RPUNCT comma_or_no_punct_min & [ PUNCTACCURACY strictpunct ],
+            SYNSEM [ LPER #l, LOC.CONT.HOOK [ INDEX #e, LTOP #h ] ] ],
+          [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD wh-tail-head &
+            [ --WH-HOST #e, --WH-LINK #c & [ ARG0 #i, LBL #top, L-INDEX #e, L-HNDL #h ] ] ] > ].
+
+;;; Cross-category conjuncts share the event they modify, never
+;;; their case, QUE index or syntactic category.
+wh-mixed-rule := unheaded-binary-rule & collect-2-liszt &
+ no-commapair-binary-rule-type & got-no-rpunct-msgpred-rule-type &
+ [ SYNSEM wh-modifier-synsem &
+     [ LEX -, V2 non_v2, LPER #l, RPER #r,
+       LOC [ CAT.HEAD.MOD verb-synsem, COORD +,
+             CONT [ KEY #c, HOOK [ INDEX #i, LTOP #h, XARG #e, _LTOPS <! !> ],
+                    MODCONT isect-modcont & [ HOOK [ INDEX #e, LTOP #h ] ] ] ] ],
+   ARGS < [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA -, PUNCTACCURACY strictpunct ],
+            SYNSEM saturated-synsem &
+              [ LPER #l, NONLOC contains-no-slash & [ REL <! !> ],
+                QUE [ LIST *cons*, LAST *null* ],
+                LOC [ COORD -, CAT.HEAD.MOD.LOC.CAT.HEAD verb-head,
+                      CONT.KEY [ ARG0 #a & event, ARG1 #e, LBL #ha ] ] ] ],
+          [ KEY-ARG +, SYNSEM [ RPER #r, LOC.CAT.HEAD wh-tail-head &
+              [ --WH-HOST #e, --WH-LINK #c & [ LBL #h, ARG0 #i, L-INDEX #a, L-HNDL #ha ] ] ] ] > ].
+
+;;; Right branching. Only a coordinated tail can receive a list prefix.
+wh-series-rule := unheaded-binary-rule & collect-constr-2-liszt &
+ inher-punctpair-binary-rule-type & inher-left-sister-pnctpr-binary-rule-type &
+ got-no-rpunct-msgpred-rule-type &
+ [ SYNSEM wh-modifier-synsem &
+     [ LPER #l, RPER #r, LEX -, PHRASE +, V2 non_v2,
+       LOC [ CAT.HEAD.MOD verb-synsem, COORD +, ANC anc-inher &
+              [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
+              CONT [ KEY #c, MODCONT isect-modcont & [ HOOK [ INDEX #x, LTOP #h ] ],
+                     HOOK [ INDEX #i, XARG #x, LTOP #h, _LTOPS <! !> ] ] ] ],
+   C-CONT [ RELS <! #c & conjunction_rel &
+     [ PRED "implicit_coord_rel", ARG0 #i & event, LBL #h, L-INDEX #a,
+       R-INDEX #b, L-HNDL #ha, R-HNDL #hb ] !>, HCONS <! !> ],
+   ARGS < [ SIGNPUNCT.RPUNCT comma_punct_min & [ --OVERT-COMMA +, PUNCTACCURACY strictpunct ],
+            SYNSEM saturated-synsem &
+             [ LPER #l, NONLOC contains-no-slash & [ REL <! !> ],
+               QUE [ LIST *cons*, LAST *null* ],
+               LOC [ CAT.HEAD [ MOD.LOC.CAT.HEAD verb-head, PRD - ], COORD -,
+                     CONT.KEY [ ARG0 #a, ARG1 #x & event, LBL #ha ] ] ] ],
+          [ KEY-ARG +, SYNSEM [ RPER #r, QUE [ LIST *cons*, LAST *null* ],
+            LOC [ CAT.HEAD adv-head, COORD +, CONT.KEY conjunction_rel, CONT.HOOK [ INDEX #b, XARG #x, LTOP #hb ] ] ] ] > ].
+
+wh-time-head := possib-sent-final-head.
+wh-time-synsem := wh-pron-synsem-sem & wh-syn.
+wh-time-lex := adv-morph &
+ [ SYNSEM wh-time-synsem &
+    [ LOC [ CAT.HEAD wh-time-head, CONT.ALTKEY.PRED "time_rel" ] ] ].
+wh-boundary-rule := unheaded-binary-rule & collect-2-liszt &
+ no-commapair-binary-rule-type & got-no-rpunct-msgpred-rule-type &
+ [ SYNSEM wh-modifier-synsem &
+   [ LEX -, V2 non_v2, LPER #l, RPER #r,
+     LOC [ CAT.HEAD.MOD verb-synsem, COORD -,
+       CONT [ KEY #rel, HOOK [ INDEX #q, LTOP #h, XARG #e, _LTOPS <! !> ],
+              MODCONT isect-modcont & [ HOOK [ INDEX #e, LTOP #h ] ] ] ] ],
+   ARGS < [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA -, PUNCTACCURACY strictpunct ],
+            SYNSEM [ LEX +, LPER #l, LOC [ CAT.HEAD prep-head,
+               CONT.KEY #rel & wh-boundary-rel & [ ARG0 #q, LBL #h, ARG1 #e & event, ARG2 #t ] ] ] ],
+          [ KEY-ARG +, SYNSEM [ RPER #r, LOC [ CAT.HEAD wh-time-head, CONT.HOOK.INDEX #t ] ] ] > ].

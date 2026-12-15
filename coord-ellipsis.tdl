@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*-
-;;; Nicolai Kilian, 2026-12-13, independent GG fork.
+;;; Nicolai Kilian, 2026-12-15, independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 remnant-und := cc-open & [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM und-coord ].
@@ -131,3 +131,16 @@ series-perfect := cc-aux-series.
 series-predicate-comma := cc-series-predicate-comma.
 series-predicate := cc-series-predicate-marker.
 series-object := cc-object-series.
+
+wh-tail-adv := wh-tail-rule & [ SYNSEM.LOC.CAT.HEAD wh-tail-adv-head ] & [ ARGS < [], [ SYNSEM.LOC.CAT.HEAD adv-head ] > ].
+wh-tail-pp := wh-tail-rule & [ SYNSEM.LOC.CAT.HEAD wh-tail-pp-head ] & [ ARGS < [], [ SYNSEM.LOC.CAT.HEAD prep-head & [ PRD - ] ] > ].
+wh-followup := wh-followup-rule.
+wh-tail-ap := wh-tail-rule & [ ARGS < [], [ SYNSEM.LOC.CAT.HEAD adj-head & [ PRD - ] ] > ].
+
+wh-series := wh-series-rule.
+wh-boundary := wh-boundary-rule.
+
+wh-adv-pp := wh-mixed-rule &
+ [ ARGS < [ SYNSEM.LOC.CAT.HEAD adv-head ], [ SYNSEM.LOC.CAT.HEAD wh-tail-pp-head ] > ].
+wh-pp-adv := wh-mixed-rule &
+ [ ARGS < [ SYNSEM.LOC.CAT.HEAD prep-head & [ PRD - ] ], [ SYNSEM.LOC.CAT.HEAD wh-tail-adv-head ] > ].
