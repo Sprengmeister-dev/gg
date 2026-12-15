@@ -103,3 +103,7 @@ python3 apple-silicon/check_imperatives.py build/gg-1313.dat build/gg-imperative
 The last two columns count removed and added canonical MRS groups per input. The [research note](../docs/imperatives.md) explains which declines are intentional and where the grammar is still conservative.
 
 [Wh coordination](wh_coordination.py) tests 127 inputs, including 48 permutations, with separate checks for punctuation, independent unknowns and a shared event index. See [the analysis](../docs/wh-coordination.md).
+
+## GG 1325 dictionary
+
+Run `python3 tests/wiktionary.py --forms --ace PATH_TO_ACE IMAGE` from the grammar directory to check the generated tables, sample 2,500 forms and test sentences and idioms. See [the import notes](../docs/wiktionary.md).

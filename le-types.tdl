@@ -6123,3 +6123,13 @@ pas-bekommen-inf-le := -pvp-lex &
 		 bekommen-pas-le &
 		 [synsem.loc.cat.head.flip -,
 		  morph <! [head vx-sup-bare] !>].
+
+; A singular paradigm alone does not distinguish mass from count.
+; Keep SORT open and require a determiner until bare use is supported.
+dict-singular-synsem := oblig-intr-det-ref-comp-noun-synsem-syn & common-noun-synsem-sem.
+
+dict-singular-noun-le := form-noun-flex & lexical-sign & nocomma-sign &
+ nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+ [ SYNSEM dict-singular-synsem &
+   [ NONLOC undef-nonlocs_min, QUE <! !>, LOC.CONT [ KEY std_nom_rel,
+     HOOK.INDEX.MASS-UNIT - ] ] ].

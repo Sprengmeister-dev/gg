@@ -338,3 +338,117 @@ nx-generic_infl_rule :=
 					  [mclass nclass-generic & 
 						  [uniagr c-n-g ]]]!>]>].
 
+
+; Attested case syncretism. Identity pairs also come from wiktionary.tab.
+
+nx-dict-c-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR c-s-g ] ] ] !> ] > ].
+
+nx-dict-nda-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR nda-s-g ] ] ] !> ] > ].
+
+nx-dict-n-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR n-s-g ] ] ] !> ] > ].
+
+nx-dict-g-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR g-s-g ] ] ] !> ] > ].
+
+nx-dict-d-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR d-s-g ] ] ] !> ] > ].
+
+nx-dict-a-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR a-s-g ] ] ] !> ] > ].
+
+nx-dict-gda-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR gda-s-g ] ] ] !> ] > ].
+
+nx-dict-na-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR na-s-g ] ] ] !> ] > ].
+
+nx-dict-gd-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR gd-s-g ] ] ] !> ] > ].
+
+nx-dict-da-s_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR da-s-g ] ] ] !> ] > ].
+
+nx-dict-c-p_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR c-p-g ] ] ] !> ] > ].
+
+nx-dict-nga-p_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR nga-p-g ] ] ] !> ] > ].
+
+nx-dict-d-p_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR d-p-g ] ] ] !> ] > ].
+
+nx-dict-n-p_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR n-p-g ] ] ] !> ] > ].
+
+nx-dict-g-p_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR g-p-g ] ] ] !> ] > ].
+
+nx-dict-a-p_infl_rule :=
+%suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-dict & [ UNIAGR a-p-g ] ] ] !> ] > ].

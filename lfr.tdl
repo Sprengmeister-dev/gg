@@ -398,8 +398,17 @@ strict_case_capital_stem_lfr := lower_case_filter &
 strict_case_verb_lfr := upper_case_filter &
 [ +INPUT < [ SYNSEM.LOC.CAT.HEAD verb-head ] > ].
 
+; A multiword adverb may start with a noun (Hals über Kopf).
 strict_case_adv_lfr := upper_case_filter &
-[ +INPUT < [ SYNSEM.LOC.CAT.HEAD adv-head ] > ].
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD adv-head, ORTH.FIRST ^[[:lower:]].*$ ] > ].
+
+; Do not filter semantically empty items such as infinitival zu and expletive es.
+strict_case_dict_noun_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM common-noun-synsem-sem &
+    [ LKEYS.MCLASS nclass-dict, LOC.CAT.HEAD noun-head ] ] > ].
+
+strict_case_upper_initial_component_lfr := lower_case_filter &
+[ +INPUT < [ ORTH [ FIRST ^[[:upper:]].*$, REST *cons* ] ] > ].
 
 strict_case_prd-adj_lfr := upper_case_filter &
 [ +INPUT < [ SYNSEM.LOC.CAT.HEAD prd-adj-head ] > ].
@@ -453,6 +462,56 @@ strict_case_second_noun_lfr := lexical_filtering_rule &
 strict_case_second_lower_lfr := lexical_filtering_rule &
 [ +INPUT < [ ORTH.REST.FIRST ^[[:lower:]]+[[:punct:]]*$,
              TOKENS.+LIST.REST.FIRST.+CLASS alphabetic & [ +CASE capitalized ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_3_noun_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.FIRST ^[[:upper:]][[:alpha:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_3_lower_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.FIRST ^[[:lower:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE capitalized ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_4_noun_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.FIRST ^[[:upper:]][[:alpha:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_4_lower_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.FIRST ^[[:lower:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE capitalized ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_5_noun_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.REST.FIRST ^[[:upper:]][[:alpha:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_5_lower_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.REST.FIRST ^[[:lower:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE capitalized ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_6_noun_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.REST.REST.FIRST ^[[:upper:]][[:alpha:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_6_lower_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.REST.REST.FIRST ^[[:lower:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE capitalized ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_7_noun_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.REST.REST.REST.FIRST ^[[:upper:]][[:alpha:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+  +OUTPUT < >, +POSITION "" ].
+
+strict_case_7_lower_lfr := lexical_filtering_rule &
+[ +INPUT < [ ORTH.REST.REST.REST.REST.REST.REST.FIRST ^[[:lower:]]+[[:punct:]]*$,
+             TOKENS.+LIST.REST.REST.REST.REST.REST.REST.FIRST.+CLASS alphabetic & [ +CASE capitalized ] ] >,
   +OUTPUT < >, +POSITION "" ].
 
 ;; Only short initialisms here. GG also stores longer surnames and

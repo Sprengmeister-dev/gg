@@ -190,3 +190,5 @@ sp-form_+ := sp-form.
 
 sp-form_- := sp-form.
 sp-form := *sort*.
+; The selected predicate distinguishes the fixed complements of idioms.
+dict-sp-form := sp-form_+.

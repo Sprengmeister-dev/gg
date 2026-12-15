@@ -12,7 +12,7 @@ variable-property-mapping := "../semi.vpm".
 generation-trigger-rules  := "../trigger.mtr".
 version                   := "../Version.lisp".
 
-irregular-forms           := ../nx-irregs.tab ../nx-old.tab ../ax-pos-e-irregs.tab.
+irregular-forms           := ../nx-irregs.tab ../nx-old.tab ../ax-pos-e-irregs.tab ../wiktionary.tab.
 irregular-form-rule-suffix := _INFL_RULE.
 
 semantic-interface        := "../gg.smi".
@@ -215,7 +215,7 @@ lattice-mapping-context-path := +CONTEXT.
 lattice-mapping-position-path := +POSITION.
 
 ;; GG is big.
-freezer-megabytes := 448.
+freezer-megabytes := 850.
 
 ; below here are not technically settings, but types that ACE needs to import that PET (owner of english.tdl) doesn't need.
 

@@ -139,7 +139,18 @@ ax-comp_infl_rule :=
 
 
 ax-super_infl_rule := 
-%suffix (* st) (!c !cest) (!vr !vrst) (!i!c !i!cest) (!m !mst)  (ck ckst) (cht chtest) (ckt cktest) (scht schtest) (al alst) (ell ellst) (ig igst) (lich lichst)  (kret kretest) (gut best) (größ größt)   
+%suffix (* st)
+			 adj-super-inflr &
+			 [needs-affix +,
+			  args < [ lr [u -],
+				   morph <! [ head amorph-head &
+						   [CPR super,
+						    mclass aclass-super ]] !>
+				      ] >
+				      ].
+
+ax-super-alternant_infl_rule :=
+%suffix (!c !cest) (!i!c !i!cest) (cht chtest) (ckt cktest) (scht schtest) (kret kretest) (gut best) (größ größt)
 			 adj-super-inflr & 
 			 [needs-affix +,
 			  args < [ lr [u -],

@@ -1905,7 +1905,12 @@ aclass_+c := aclass.
 
 aclass_-s := aclass_-c.
 
-aclass_+s := aclass_-c.
+; Regular -st and the wider legacy inventory share the simple suffix.
+; The regular paradigm also licenses -er, but no epenthetic -est.
+aclass-super := aclass.
+aclass-st := aclass-super & [u -].
+aclass-st-comp := aclass-st & aclass_+c.
+aclass_+s := aclass_-c & aclass-super.
 
 aclass_+u_+c := aclass_+u & aclass_+c.
 
@@ -2271,3 +2276,6 @@ vx-sup-zu		:= vmorph-inf-head &
 			   [ --zu -,
 			     vform inf-sm ].
 
+
+; Only the dictionary tables license these forms, including identity pairs.
+nclass-dict := nclass & [u -].

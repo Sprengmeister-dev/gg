@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1325 · 2026-12-15
+
+Independent changes by Nicolai Kilian. The [German Wiktionary import](docs/wiktionary.md) adds 122,599 lexical entries, including 57 verbal idioms, to the grammar. It supplies inflection data and sense glosses for the Explorer. The derived dictionary files use CC BY-SA 4.0. The linked report describes selection criteria, attribution, regression tests and remaining coverage gaps.
+
 ## GG 1324 · 2026-12-15
 
 Independent changes by Nicolai Kilian on 2026-12-15.
