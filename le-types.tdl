@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -370,6 +370,10 @@ unflex-rel-pron-np-le := unflex-rel-pron-np-lex &
 			 reg-keysort-lex &
 			 [ synsem [ lkeys.keyagr #agr & [png 3-n-g],
 				    loc.uniagr #agr ] ].
+
+;;; D-relatives can modify an antecedent or participate in a larger
+;;; construction. They do not by themselves constitute an utterance.
+d-relative-np-le := unflex-rel-pron-np-le & [ RESTR-COLL.EMBEDDED-ONLY + ].
 
 unflex-rel-pron-det-le := unflex-rel-pron-det-lex &
 			  [ synsem [ lkeys.keyagr2 #agr,

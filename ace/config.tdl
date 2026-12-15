@@ -41,6 +41,8 @@ invent-ltop := yes.
 ;; parsing-roots             := root_informal root_frag.
 ;parsing-roots             := root_strict root_informal root_frag root_inffrag.
 parsing-roots             := utterance-v-scnd utterance-non-v utterance-turn-seq utterance-coord utterance-int-clause.
+;;; Used only when no ordinary reading survives unpacking.
+fallback-parsing-roots := fragment-d-relative.
 ;root_strict root_frag.
 generation-roots          := utterance-v-scnd utterance-non-v utterance-turn-seq utterance-coord utterance-int-clause.
 ;generation-roots          := root_strict.

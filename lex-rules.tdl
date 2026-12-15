@@ -310,8 +310,6 @@ indef-prep-noun-to-verb-mod-lrule :=
    ].
 
 full-prep-noun-to-verb-mod-lrule :=
-   [ SYNSEM.LOC.CAT.HEAD.--PP-EXTRA #extra,
-     ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--PP-EXTRA #extra ] &
    clex-lrule & [
    synsem full-adj-or-verb-mod-preposition-synsem & [
           loc [ cat [head.mod.loc.cat.head adj-or-participle-or-verb-head,

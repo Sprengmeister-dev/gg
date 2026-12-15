@@ -57,8 +57,8 @@ COUNTS = {
     'Der Mann ist hässlich.': 1,
     'Der Mann ist häßlich.': 1,
     'Der Mann ist bewusstlos.': 1,
-    'Er kommt aus Russland.': 5,
-    'Er kommt aus Rußland.': 5,
+    'Er kommt aus Russland.': 3,
+    'Er kommt aus Rußland.': 3,
     'Der Abschlussbericht ist lang.': 1,
     'Das ist ein bisschen viel.': 2,
 }

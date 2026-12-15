@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- [Local PP attachment and D-relative short answers](docs/garten.md). Add 13 regression cases.
+
 ## GG 1322 · 2026-12-15
 
 Independent changes by Nicolai Kilian on 2026-12-15.

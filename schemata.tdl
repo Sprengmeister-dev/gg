@@ -85,6 +85,8 @@ empty-noun-modifier-rule :=
 
 
 rel-clause-proj :=
+               [ RESTR-COLL.EMBEDDED-ONLY #dependent,
+                 ARGS.FIRST.RESTR-COLL.EMBEDDED-ONLY #dependent ] &
                rs-proj-rule-type & 
                [synsem complete-synsem & 
                        [loc [ cat.head #rp-head & [mod *undef*],
@@ -432,7 +434,9 @@ wh-np-h := wh-h-rule-type &
     [ NON-HEAD-DTR.SYNSEM ref-noun-synsem &
           [ LOC.CONT.HOOK.INDEX ref-ind ] ].
 
-rel-clause := extraction-rel-clause-rule-type.
+rel-clause := extraction-rel-clause-rule-type &
+   [ RESTR-COLL.EMBEDDED-ONLY #dependent,
+     ARGS.FIRST.RESTR-COLL.EMBEDDED-ONLY #dependent ].
 
 ;;; Like ob, an immediately selected wh clause has a direct parse.
 int-clause := extraction-int-clause-rule-type & [ SYNSEM.--DIRECT-CP - ].

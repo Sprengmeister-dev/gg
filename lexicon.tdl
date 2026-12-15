@@ -86675,7 +86675,7 @@ das-np-neu-sg-na := unflex-d-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-das-relp-neu-sg-na := unflex-rel-pron-np-le &
+das-relp-neu-sg-na := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "das" >,
    SYNSEM.LKEYS [ KEYAGR na-s-n,
                     KEYSORT anything,
@@ -89177,7 +89177,7 @@ dem-np-mas-sg-dat := unflex-d-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-dem-relp-mas-sg-dat := unflex-rel-pron-np-le &
+dem-relp-mas-sg-dat := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "dem" >,
    SYNSEM.LKEYS [ KEYAGR d-s-mn,
                     KEYSORT anything,
@@ -89663,7 +89663,7 @@ den-np-mas-sg-acc := unflex-d-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-den-relp-mas-sg-acc := unflex-rel-pron-np-le &
+den-relp-mas-sg-acc := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "den" >,
    SYNSEM.LKEYS [ KEYAGR a-s-m,
                     KEYSORT anything,
@@ -89684,7 +89684,7 @@ denen-np := unflex-d-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-denen-relp := unflex-rel-pron-np-le &
+denen-relp := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "denen" >,
    SYNSEM.LKEYS [ KEYAGR d-p-g,
                     KEYSORT anything,
@@ -90249,7 +90249,7 @@ der-np := unflex-d-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-der-relp := unflex-rel-pron-np-le &
+der-relp := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "der" >,
    SYNSEM.LKEYS [ KEYAGR n-s-m+gd-s-f,
                     KEYSORT anything,
@@ -90367,7 +90367,7 @@ derer-np-pl := unflex-d-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-derer-relp := unflex-rel-pron-np-le &
+derer-relp := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "derer" >,
    SYNSEM.LKEYS [ KEYAGR g-n-f+g-p-g,
                     KEYSORT anything,
@@ -90755,7 +90755,7 @@ dessen-relp-det-mn-sg-gen := unflex-rel-pron-det-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-dessen-relp-mn-sg-gen := unflex-rel-pron-np-le &
+dessen-relp-mn-sg-gen := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "dessen" >,
    SYNSEM.LKEYS [ KEYAGR g-s-mn,
                     KEYSORT anything,
@@ -92587,7 +92587,7 @@ die-np-pl := unflex-d-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-die-relp := unflex-rel-pron-np-le &
+die-relp := d-relative-np-le &
  [ MORPH.LIST.FIRST.STEM < "die" >,
    SYNSEM.LKEYS [ KEYAGR na-n-f+na-p-g,
                     KEYSORT anything,
@@ -289210,7 +289210,6 @@ nach-wie-vor-av := intersect-adv-le &
    TOKENS.+LIST *native-trait-list* ].
 
 nach_sdepr-adv := comp-prep-le &
- [ SYNSEM.LOC.CAT.HEAD.--PP-EXTRA - ] &
  [ MORPH.LIST.FIRST.STEM < "nach" >,
    SYNSEM.LKEYS [ KEYAGR d-n-g,
                     KEYFORM nach-pform,
@@ -289219,7 +289218,6 @@ nach_sdepr-adv := comp-prep-le &
    TOKENS.+LIST *native-trait-list* ].
 
 nach_sdepr-adv-mod := mod-prep-le &
- [ SYNSEM.LOC.CAT.HEAD.--PP-EXTRA - ] &
  [ MORPH.LIST.FIRST.STEM < "nach" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL nach_rel,

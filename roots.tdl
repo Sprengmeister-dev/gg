@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -44,6 +44,15 @@ utterance-non-v :=
 		   vf -,
 		   lr lr-syntax
 			  ].
+
+
+;;; A projected D-relative can be a short answer. Keep this root
+;;; separate from ordinary nominal utterances and reported clauses.
+fragment-d-relative := sign &
+ [ RESTR-COLL [ EMBEDDED-ONLY +, REL-CLAUSE-PROJ + ],
+   SIGNPUNCT.RPUNCT clause_or_no_punct_min,
+   SYNSEM complete-synsem & [ LOC [ CAT.HEAD noun-head, CONT.KEY abstr_nom_rel ] ],
+   VF -, LR lr-syntax ].
 
 utterance-int-clause :=
  sign & [

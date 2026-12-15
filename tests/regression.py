@@ -9,6 +9,7 @@ import subprocess
 import ambiguity
 import asking
 import asking_attachment
+import attachment_roots
 import capitalization
 import comparatives
 import compounds
@@ -31,7 +32,7 @@ CONTROLS = [
     ('Er ist heute müde.', 1, '_müde_a_rel'),
     ('Der Hund schläft.', 1, '_schlafen_v_'),
     ('Der Hund schläft, oder?', None, '"q-tag"'),
-    ('Der Mann sieht die Frau mit dem Fernglas, nicht wahr?', 3, '"q-tag"'),
+    ('Der Mann sieht die Frau mit dem Fernglas, nicht wahr?', 2, '"q-tag"'),
     ('Der Hund schläft, stimmt’s?', None, '"q-tag"'),
     ('Die Oder fließt.', None, '_fließen_v_'),
     ('Peter schläft – er ist müde.', 1, '_müde_a_'),
@@ -71,7 +72,7 @@ def main():
     args = parser.parse_args()
     with (HERE / 'attachment.tsv').open(encoding='utf8') as stream:
         cases = list(csv.DictReader(stream, delimiter='\t'))
-    counts = capitalization.ATTACHMENT_COUNTS
+    counts = {**capitalization.ATTACHMENT_COUNTS, **attachment_roots.ATTACHMENT_COUNTS}
     tests = [(c['sentence'], counts.get(c['sentence'], int(c['after'])), '') for c in cases] + CONTROLS
     rows = parse(args.ace, args.image, [s for s, _, _ in tests])
     errors = []
@@ -113,6 +114,7 @@ def main():
     errors.extend(swiss.check(parse(args.ace, args.image, swiss.SENTENCES, trees=True)))
     errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
     errors.extend(asking_attachment.check(parse(args.ace, args.image, asking_attachment.SENTENCES, trees=True)))
+    errors.extend(attachment_roots.check(parse(args.ace, args.image, attachment_roots.SENTENCES, trees=True)))
     errors.extend(asking.check(parse(args.ace, args.image, asking.SENTENCES, trees=True)))
     errors.extend(ambiguity.check(parse(args.ace, args.image, ambiguity.SENTENCES, trees=True)))
     errors.extend(coord_series.check(parse(args.ace, args.image, coord_series.SENTENCES, trees=True)))
@@ -126,6 +128,7 @@ def main():
     if errors:
         raise SystemExit('\n'.join(errors))
     print(f'Passed {len(asking_attachment.SENTENCES)} PP attachment and passive cases.')
+    print(f'Passed {len(attachment_roots.SENTENCES)} PP attachment and relative clause cases.')
     print(f'Passed {len(asking.SENTENCES)} fragen cases.')
     print(f'Passed {len(ambiguity.SENTENCES)} ambiguity and valence cases.')
     print(f'Passed {len(coord_series.SENTENCES)} extended coordination cases.')

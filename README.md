@@ -1,5 +1,7 @@
 # GG 1322 · German Grammar
 
+[Aktueller Entwicklungsstand](docs/garten.md) · Lokale Präpositionalgruppen und freie Relativsätze. Für Kurzantworten wie *Die ich meine.* wird die neue ACE-Option `fallback-parsing-roots` benötigt.
+
 **Deutsche HPSG für ACE.** GG 1322 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
 
 GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1322 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).

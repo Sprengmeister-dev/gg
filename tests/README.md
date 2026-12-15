@@ -1,5 +1,7 @@
 # Regression tests
 
+[attachment_roots.py](attachment_roots.py) checks 13 cases covering local PP roles, extraposition and embedded relatives. The ACE suite tests root selection for independent answers.
+
 [asking_attachment.py](asking_attachment.py) adds 56 PP and passive cases. It verifies selected topics and event modifiers, both attachment heights after an embedded clause, overt punctuation, the patient in double-object passives and the controller of a true depictive. See [the follow-up](../docs/fragen-anbindung.md).
 
 [asking.py](asking.py) checks 119 cases for *fragen*. It inspects lexical entries and argument links in the relative clause, active and passive questions and an embedded wh clause. See [the analysis](../docs/fragen.md).

@@ -2296,7 +2296,7 @@ comp-prep-or-postp-head :=
   pform-head            &
   lex-case-type.
 
-comp-prep-head :=
+comp-prep-head := [ --PP-EXTRA - ] &
 		 comp-prep-or-postp-head &
 		 prep-head &
 		 possib-sent-final-head.
@@ -2518,7 +2518,8 @@ post-adj-or-verb-mod-prep-or-postp-head :=
                                      post-a-v-mod-head.
 
 
-adj-or-verb-mod-prep-head :=
+;;; Ordinary prepositional modifiers have a local attachment site.
+adj-or-verb-mod-prep-head := [ --PP-EXTRA - ] &
   adj-or-verb-mod-prep-or-postp-head &
   prep-head.
 
