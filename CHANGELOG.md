@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased
+## GG 1323 · 2026-12-15
+
+Independent changes by Nicolai Kilian on 2026-12-15.
 
 - [License bare predicate roles and intervening complements](docs/secondary.md). Distinguish copular *geworden* and passive *worden*. Add 48 tests.
 

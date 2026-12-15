@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1322. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1323. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
