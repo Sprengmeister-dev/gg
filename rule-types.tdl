@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -1633,7 +1633,16 @@ isect-h-rule := general-h-isect-rule-type &
 
 
 
-h-extra-isect-rule :=
+;;; Require a local host ending with a nominal argument or an
+;;; initial verb. A preceding clausal complement can close a domain.
+;;; This normal form never imposes a PP role or a lexical reading.
+pp-extra-site := headed-binary-rule &
+   [ HEAD-DTR [ SYNSEM.--PP-SITE #local,
+                SIGNPUNCT.RPUNCT.--PP-JUNCTION pp-junction &
+                    [ --LOCAL-SITE #local, --PP-NONLOCAL #extra ] ],
+     NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--PP-EXTRA #extra ].
+
+h-extra-isect-rule := pp-extra-site &
 		     extraposition-rule-type &
 		     general-h-isect-rule-type & 
 		     apply-left-sister-rpunct-no-semicol-rule-type &
@@ -3013,7 +3022,7 @@ h-extra-s-rule-type :=
 		       head-dtr.synsem.loc.cat.extra-poss x_c+,
 		       non-head-dtr.synsem.loc.uniagr n-n-g].
                       
-h-extra-c-rule-type :=
+h-extra-c-rule-type := pp-extra-site &
                         extraposition-rule-type &
                         general-h-c-rule-type &
 		        apply-left-sister-rpunct-no-semicol-rule-type &

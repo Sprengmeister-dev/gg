@@ -1,0 +1,360 @@
+Serie	Satz	Bäume vorher	Bäume nachher	MRS vorher	MRS nachher	MRS entfallen	MRS hinzu
+Kontraste	Er fragte mich nach dem Weg.	4	2	2	2	0	0
+Kontraste	Er fragt mich nach dem Preis.	4	2	2	2	0	0
+Kontraste	Sie fragt ihn nach dem Weg.	4	2	2	2	0	0
+Kontraste	Er fragte nach dem Weg.	4	2	2	2	0	0
+Kontraste	Er fragte mich nach dem Essen.	6	4	4	4	0	0
+Kontraste	Sie fragte mich nach der Sitzung.	4	2	2	2	0	0
+Kontraste	Sie fragte mich nach dem Konzert.	4	2	2	2	0	0
+Kontraste	Nach dem Essen fragte er mich.	2	2	2	2	0	0
+Kontraste	Nach dem Weg fragte er mich.	2	2	2	2	0	0
+Kontraste	Er hat mich nach dem Weg gefragt.	3	3	3	3	0	0
+Kontraste	Er hat mich gefragt nach dem Weg.	3	3	2	2	0	0
+Kontraste	Er hat mich gefragt, nach dem Weg.	3	3	2	2	0	0
+Kontraste	Ich glaube, dass er mich nach dem Weg fragte.	2	2	2	2	0	0
+Kontraste	Ich glaube, dass er mich fragte nach dem Weg.	3	3	3	3	0	0
+Kontraste	Wer fragte mich nach dem Weg?	4	2	2	2	0	0
+Kontraste	Wen fragte er nach dem Weg?	4	2	2	2	0	0
+Kontraste	Wurde ich nach dem Weg gefragt?	2	2	2	2	0	0
+Kontraste	Ich wurde nach dem Weg gefragt.	2	2	2	2	0	0
+Kontraste	Ich wurde gefragt nach dem Weg.	3	3	2	2	0	0
+Kontraste	Er fragte mich nach dem Essen nach dem Weg.	17	10	9	9	0	0
+Kontraste	Er fragte mich nach dem Weg nach dem Essen.	15	10	9	9	0	0
+Kontraste	Er fragte mich nach dem Essen, ob ich komme.	2	1	1	1	0	0
+Kontraste	Er fragte mich nach dem Weg und dem Preis.	4	2	2	2	0	0
+Kontraste	Er fragte mich nach dem Weg und nach dem Preis.	4	2	2	2	0	0
+Kontraste	Er fragte mich, nach dem Weg.	2	2	2	2	0	0
+Kontraste	Er fragte mich gestern nach dem Weg.	4	4	4	4	0	0
+Kontraste	Er fragte mich nach dem Weg gestern.	4	4	4	4	0	0
+Kontraste	Er fragte mich etwas nach dem Essen.	2	1	1	1	0	0
+Kontraste	Er fragte ihn nach der Zeit.	10	6	5	5	0	0
+Kontraste	Worauf wartest du?	2	2	2	2	0	0
+Kontraste	Er sucht nach dem Schlüssel.	4	3	3	3	0	0
+Kontraste	Er sucht nach dem Essen.	6	5	5	5	0	0
+Kontraste	Er fuhr nach Berlin.	11	8	3	3	0	0
+Kontraste	Er ging nach Hause.	3	3	2	2	0	0
+Kontraste	Er schläft nach dem Essen.	2	1	1	1	0	0
+Kontraste	Er schlief nach der Arbeit.	2	1	1	1	0	0
+Kontraste	Er schlief nach dem langen Weg.	2	1	1	1	0	0
+Kontraste	Er schlief nach dem Weg.	2	1	1	1	0	0
+Kontraste	Sie kam nach dem Essen.	5	4	4	4	0	0
+Kontraste	Er hat geschlafen nach dem Essen.	2	2	1	1	0	0
+Kontraste	Ich glaube, dass er schlief nach dem Essen.	2	2	2	2	0	0
+Kontraste	Er sehnt sich nach der Frau.	2	1	1	1	0	0
+Kontraste	Er fragt nach dir.	4	2	2	2	0	0
+Kontraste	Er fragt mich danach.	3	2	2	2	0	0
+Kontraste	Wonach fragte er mich?	1	1	1	1	0	0
+Kontraste	Was wurde ich gefragt?	3	1	3	1	2	0
+Kontraste	Was wurde er gefragt?	3	1	3	1	2	0
+Kontraste	Was wurde sie gefragt?	4	1	4	1	3	0
+Kontraste	Was wurdest du gefragt?	2	1	2	1	1	0
+Kontraste	Was wurden wir gefragt?	2	1	2	1	1	0
+Kontraste	Ich wurde etwas gefragt.	3	1	3	1	2	0
+Kontraste	Er wurde das gefragt.	3	1	3	1	2	0
+Kontraste	Das wurde er gefragt.	3	1	3	1	2	0
+Kontraste	Ich wurde nichts gefragt.	3	1	3	1	2	0
+Kontraste	Ich wurde gefragt.	1	1	1	1	0	0
+Kontraste	Er wurde gefragt, ob ich komme.	1	1	1	1	0	0
+Kontraste	Was bin ich gefragt worden?	2	1	2	1	1	0
+Kontraste	Was wird er gefragt werden?	3	1	3	1	2	0
+Kontraste	Was wurde ich gestern gefragt?	6	2	6	2	4	0
+Kontraste	Was wurde ich von ihm gefragt?	8	4	8	4	4	0
+Kontraste	Wer wurde was gefragt?	6	2	6	2	4	0
+Kontraste	Was hast du mich gefragt?	1	1	1	1	0	0
+Kontraste	Was wurde ich?	2	2	2	2	0	0
+Kontraste	Ich wurde Lehrer.	1	1	1	1	0	0
+Kontraste	Was wurde er später?	2	2	2	2	0	0
+Kontraste	Er wurde verletzt.	1	1	1	1	0	0
+Kontraste	Er wurde müde.	1	1	1	1	0	0
+Kontraste	Er wurde bekannt.	2	2	2	2	0	0
+Kontraste	Er wurde verletzt Weltmeister.	1	1	1	1	1	1
+Kontraste	Er wurde verletzt zum Arzt gebracht.	1	1	1	1	0	0
+Kontraste	Er kam verletzt nach Hause.	2	2	2	2	0	0
+Kontraste	Er ist gefragt.	1	1	1	1	0	0
+Kontraste	Er ist sehr gefragt.	1	1	1	1	0	0
+Kontraste	Er ist ein gefragter Mann.	2	2	2	2	0	0
+Kontraste	Der gefragte Mann antwortete.	1	1	1	1	0	0
+Kontraste	Er war gefragt.	1	1	1	1	0	0
+Kontraste	Er wird gefragt.	1	1	1	1	0	0
+Kontraste	Er wird sehr gefragt.	1	1	1	1	0	0
+Kontraste	Das ist gefragt.	1	1	1	1	0	0
+Kontraste	Er ist als Lehrer gefragt.	2	2	1	1	0	0
+Kontraste	Er wurde oft gefragt.	2	2	1	1	0	0
+Kontraste	Ich wurde gestern gefragt.	2	2	2	2	0	0
+Kontraste	Er wurde das schon gefragt.	4	2	3	1	2	0
+Kontraste	Gefragt wurde ich nicht.	1	1	1	1	0	0
+Kontraste	Sie wurde gefragt, wo sie wohnt.	1	1	1	1	0	0
+Kontraste	Die Frau, die ich nach dem Weg fragte, sah mich.	2	2	2	2	0	0
+Kontraste	Der Mann, der mich nach dem Weg fragte, sah mich.	2	2	2	2	0	0
+Kontraste	Ich frage mich, ob er kommt.	2	2	2	2	0	0
+Kontraste	Er fragt mich nach den Weg.	0	0	0	0	0	0
+Kontraste	Er fragt mir nach dem Weg.	0	0	0	0	0	0
+Kontraste	Er fragt mich nach dem Weg, nicht wahr?	4	2	2	2	0	0
+Kontraste	Er hat mich gefragt, wo ich wohne.	1	1	1	1	0	0
+Kontraste	Ich habe das Buch gelesen.	2	2	2	2	0	0
+Kontraste	Was wurde ich gesehen?	2	0	2	0	2	0
+Kontraste	Er wurde krank Lehrer.	2	2	2	2	0	0
+Kontraste	Er wurde Lehrer gefragt.	1	0	1	0	1	0
+Kontraste	Ich wurde plötzlich gefragt.	3	3	2	2	0	0
+Kontraste	Was wurde Karl gefragt?	3	1	3	1	2	0
+Kontraste	Welchen Namen wurde er gefragt?	1	1	1	1	0	0
+Kontraste	Ich wurde den Namen gefragt.	1	1	1	1	0	0
+Kontraste	Was wird man gefragt?	3	1	3	1	2	0
+Kontraste	Was wird er gefragt?	3	1	3	1	2	0
+Kontraste	Er wurde nach dem Weg gefragt.	2	2	2	2	0	0
+Kontraste	Er wurde damals Lehrer.	1	1	1	1	0	0
+Kontraste	Er wurde müde Lehrer.	3	3	3	3	0	0
+Kontraste	Was wurde ich damals?	2	2	2	2	0	0
+Kontraste	Was wurde ich damals gefragt?	4	2	3	1	2	0
+Kontraste	Er fragte mich, ob ich nach dem Essen komme.	4	4	4	4	0	0
+Kontraste	Sie kommt nach der Arbeit nach Hause.	13	11	9	9	0	0
+Kontraste	Er fragt mich nach der Schule.	4	2	2	2	0	0
+Kontraste	Ich frage ihn nach seiner Meinung.	4	2	2	2	0	0
+Kontraste	Er fragt nach dem Weg nach Berlin.	22	13	7	7	0	0
+Variation	Er fragt mich nach dem Weg.	4	2	2	2	0	0
+Variation	Er fragt mich nach der Arbeit.	5	3	3	3	0	0
+Variation	Er fragt mich nach dem Gespräch.	4	2	2	2	0	0
+Variation	Er fragt mich nach dem Mann.	4	2	2	2	0	0
+Variation	Er fragt mich nach Berlin.	6	4	2	2	0	0
+Variation	Er fragt mich nach dir.	4	2	2	2	0	0
+Variation	Ich frage ihn nach dem Weg.	4	2	2	2	0	0
+Variation	Ich frage ihn nach der Arbeit.	5	3	3	3	0	0
+Variation	Ich frage ihn nach dem Gespräch.	4	2	2	2	0	0
+Variation	Ich frage ihn nach dem Preis.	4	2	2	2	0	0
+Variation	Ich frage ihn nach dem Mann.	4	2	2	2	0	0
+Variation	Ich frage ihn nach Berlin.	6	4	2	2	0	0
+Variation	Ich frage ihn nach dir.	4	2	2	2	0	0
+Variation	Er sieht sie nach dem Weg.	4	2	2	2	0	0
+Variation	Er sieht sie nach der Arbeit.	4	2	2	2	0	0
+Variation	Er sieht sie nach dem Gespräch.	4	2	2	2	0	0
+Variation	Er sieht sie nach dem Preis.	4	2	2	2	0	0
+Variation	Er sieht sie nach dem Mann.	4	2	2	2	0	0
+Variation	Er sieht sie nach Berlin.	8	6	2	2	0	0
+Variation	Er sieht sie nach dir.	4	2	2	2	0	0
+Variation	Er wartet nach dem Weg.	2	1	1	1	0	0
+Variation	Er wartet nach der Arbeit.	2	1	1	1	0	0
+Variation	Er wartet nach dem Gespräch.	2	1	1	1	0	0
+Variation	Er wartet nach dem Preis.	2	1	1	1	0	0
+Variation	Er wartet nach dem Mann.	2	1	1	1	0	0
+Variation	Er wartet nach Berlin.	4	3	1	1	0	0
+Variation	Er wartet nach dir.	2	1	1	1	0	0
+Variation	Er sucht nach dem Weg.	2	1	1	1	0	0
+Variation	Er sucht nach der Arbeit.	4	3	3	3	0	0
+Variation	Er sucht nach dem Gespräch.	2	1	1	1	0	0
+Variation	Er sucht nach dem Preis.	2	1	1	1	0	0
+Variation	Er sucht nach dem Mann.	2	1	1	1	0	0
+Variation	Er sucht nach Berlin.	3	2	2	2	0	0
+Variation	Er sucht nach dir.	2	1	1	1	0	0
+Variation	Er fährt nach dem Weg.	6	3	2	2	0	0
+Variation	Er fährt nach der Arbeit.	7	4	3	3	0	0
+Variation	Er fährt nach dem Gespräch.	6	3	2	2	0	0
+Variation	Er fährt nach dem Preis.	6	3	2	2	0	0
+Variation	Er fährt nach dem Mann.	6	3	2	2	0	0
+Variation	Er fährt nach Berlin.	11	8	3	3	0	0
+Variation	Er fährt nach dir.	6	3	2	2	0	0
+Variation	Er geht nach dem Weg.	2	1	1	1	0	0
+Variation	Er geht nach der Arbeit.	2	1	1	1	0	0
+Variation	Er geht nach dem Gespräch.	2	1	1	1	0	0
+Variation	Er geht nach dem Preis.	2	1	1	1	0	0
+Variation	Er geht nach dem Mann.	2	1	1	1	0	0
+Variation	Er geht nach Berlin.	4	3	1	1	0	0
+Variation	Er geht nach dir.	2	1	1	1	0	0
+Variation	Er riecht nach dem Weg.	0	0	0	0	0	0
+Variation	Er riecht nach der Arbeit.	1	1	1	1	0	0
+Variation	Er riecht nach dem Gespräch.	0	0	0	0	0	0
+Variation	Er riecht nach dem Preis.	0	0	0	0	0	0
+Variation	Er riecht nach dem Mann.	0	0	0	0	0	0
+Variation	Er riecht nach Berlin.	1	1	1	1	0	0
+Variation	Er riecht nach dir.	0	0	0	0	0	0
+Variation	Er fragte die Frau nach dem Weg.	5	3	3	3	0	0
+Variation	Er fragte die Frau nach der Arbeit.	7	5	5	5	0	0
+Variation	Er fragte die Frau nach dem Gespräch.	5	3	3	3	0	0
+Variation	Er fragte die Frau nach dem Preis.	5	3	3	3	0	0
+Variation	Er fragte die Frau nach dem Mann.	5	3	3	3	0	0
+Variation	Er fragte die Frau nach Berlin.	8	6	3	3	0	0
+Variation	Er fragte die Frau nach dir.	5	3	3	3	0	0
+Variation	Sie fragt nach dem Weg.	4	2	2	2	0	0
+Variation	Sie fragt nach der Arbeit.	12	10	10	10	0	0
+Variation	Sie fragt nach dem Gespräch.	4	2	2	2	0	0
+Variation	Sie fragt nach dem Preis.	4	2	2	2	0	0
+Variation	Sie fragt nach dem Mann.	4	2	2	2	0	0
+Variation	Sie fragt nach Berlin.	9	7	5	5	0	0
+Variation	Sie fragt nach dir.	4	2	2	2	0	0
+Variation	Sie sehnt sich nach dem Weg.	2	1	1	1	0	0
+Variation	Sie sehnt sich nach der Arbeit.	2	1	1	1	0	0
+Variation	Sie sehnt sich nach dem Gespräch.	2	1	1	1	0	0
+Variation	Sie sehnt sich nach dem Preis.	2	1	1	1	0	0
+Variation	Sie sehnt sich nach dem Mann.	2	1	1	1	0	0
+Variation	Sie sehnt sich nach Berlin.	2	1	1	1	0	0
+Variation	Sie sehnt sich nach dir.	2	1	1	1	0	0
+Variation	Er kam nach dem Weg.	3	2	2	2	0	0
+Variation	Er kam nach der Arbeit.	4	3	3	3	0	0
+Variation	Er kam nach dem Gespräch.	3	2	2	2	0	0
+Variation	Er kam nach dem Preis.	3	2	2	2	0	0
+Variation	Er kam nach dem Mann.	3	2	2	2	0	0
+Variation	Er kam nach Berlin.	5	4	2	2	0	0
+Variation	Er kam nach dir.	3	2	2	2	0	0
+Variation	Er griff nach dem Weg.	4	2	2	2	0	0
+Variation	Er griff nach der Arbeit.	5	3	3	3	0	0
+Variation	Er griff nach dem Gespräch.	4	2	2	2	0	0
+Variation	Er griff nach dem Preis.	4	2	2	2	0	0
+Variation	Er griff nach dem Mann.	4	2	2	2	0	0
+Variation	Er griff nach Berlin.	7	5	3	3	0	0
+Variation	Er griff nach dir.	4	2	2	2	0	0
+Variation	Er hat mich gefragt nach der Arbeit.	3	3	2	2	0	0
+Variation	Er hat mich gefragt nach dem Gespräch.	3	3	2	2	0	0
+Variation	Er hat mich gefragt nach dem Preis.	3	3	2	2	0	0
+Variation	Er hat mich gefragt nach dem Mann.	3	3	2	2	0	0
+Variation	Er hat mich gefragt nach Berlin.	5	5	2	2	0	0
+Variation	Er hat mich gefragt nach dir.	3	3	2	2	0	0
+Variation	Ich glaube, dass sie kam nach dem Weg.	2	2	2	2	0	0
+Variation	Ich glaube, dass sie kam nach der Arbeit.	2	2	2	2	0	0
+Variation	Ich glaube, dass sie kam nach dem Gespräch.	2	2	2	2	0	0
+Variation	Ich glaube, dass sie kam nach dem Preis.	2	2	2	2	0	0
+Variation	Ich glaube, dass sie kam nach dem Mann.	2	2	2	2	0	0
+Variation	Ich glaube, dass sie kam nach Berlin.	4	4	2	2	0	0
+Variation	Ich glaube, dass sie kam nach dir.	2	2	2	2	0	0
+Variation	Wer fragt ihn nach dem Weg.	0	0	0	0	0	0
+Variation	Wer fragt ihn nach der Arbeit.	0	0	0	0	0	0
+Variation	Wer fragt ihn nach dem Gespräch.	0	0	0	0	0	0
+Variation	Wer fragt ihn nach dem Preis.	0	0	0	0	0	0
+Variation	Wer fragt ihn nach dem Mann.	0	0	0	0	0	0
+Variation	Wer fragt ihn nach Berlin.	0	0	0	0	0	0
+Variation	Wer fragt ihn nach dir.	0	0	0	0	0	0
+Variation	Ich wurde gefragt nach der Arbeit.	5	3	4	2	2	0
+Variation	Ich wurde gefragt nach dem Gespräch.	3	3	2	2	0	0
+Variation	Ich wurde gefragt nach dem Preis.	3	3	2	2	0	0
+Variation	Ich wurde gefragt nach dem Mann.	3	3	2	2	0	0
+Variation	Ich wurde gefragt nach Berlin.	7	5	4	2	2	0
+Variation	Ich wurde gefragt nach dir.	3	3	2	2	0	0
+Variation	Er hat gefragt nach dem Weg.	3	3	2	2	0	0
+Variation	Er hat gefragt nach der Arbeit.	3	3	2	2	0	0
+Variation	Er hat gefragt nach dem Gespräch.	3	3	2	2	0	0
+Variation	Er hat gefragt nach dem Preis.	3	3	2	2	0	0
+Variation	Er hat gefragt nach dem Mann.	3	3	2	2	0	0
+Variation	Er hat gefragt nach Berlin.	5	5	2	2	0	0
+Variation	Er hat gefragt nach dir.	3	3	2	2	0	0
+Variation	Er schläft nach dem Weg.	2	1	1	1	0	0
+Variation	Er schläft nach der Arbeit.	2	1	1	1	0	0
+Variation	Er schläft nach dem Gespräch.	2	1	1	1	0	0
+Variation	Er schläft nach dem Preis.	2	1	1	1	0	0
+Variation	Er schläft nach dem Mann.	2	1	1	1	0	0
+Variation	Er schläft nach Berlin.	4	3	1	1	0	0
+Variation	Er schläft nach dir.	2	1	1	1	0	0
+Variation	Er wurde gefragt.	1	1	1	1	0	0
+Variation	Er wurde überrascht.	1	1	1	1	0	0
+Variation	Er wurde gesehen.	1	1	1	1	0	0
+Variation	Er wurde überzeugt.	2	2	2	2	0	0
+Variation	Er wurde Lehrer verletzt.	1	1	1	1	1	1
+Variation	Er wurde Lehrer überrascht.	1	1	1	1	1	1
+Variation	Er wurde Lehrer bekannt.	2	2	2	2	1	1
+Variation	Er wurde Lehrer gesehen.	1	0	1	0	1	0
+Variation	Er wurde Lehrer überzeugt.	3	3	3	3	1	1
+Variation	Er wurde Lehrer müde.	2	2	2	2	0	0
+Variation	Er ist verletzt.	3	3	3	3	0	0
+Variation	Er ist überrascht.	1	1	1	1	0	0
+Variation	Er ist bekannt.	2	2	2	2	0	0
+Variation	Er ist gesehen.	1	1	1	1	0	0
+Variation	Er ist überzeugt.	2	2	2	2	0	0
+Variation	Er ist müde.	1	1	1	1	0	0
+Variation	Er kam verletzt.	1	1	1	1	0	0
+Variation	Er kam gefragt.	1	1	1	1	0	0
+Variation	Er kam überrascht.	1	1	1	1	0	0
+Variation	Er kam bekannt.	2	2	2	2	0	0
+Variation	Er kam gesehen.	1	1	1	1	0	0
+Variation	Er kam überzeugt.	3	3	3	3	0	0
+Variation	Er kam müde.	2	2	2	2	0	0
+Variation	Er wird verletzt.	1	1	1	1	0	0
+Variation	Er wird überrascht.	1	1	1	1	0	0
+Variation	Er wird bekannt.	2	2	2	2	0	0
+Variation	Er wird gesehen.	1	1	1	1	0	0
+Variation	Er wird überzeugt.	2	2	2	2	0	0
+Variation	Er wird müde.	1	1	1	1	0	0
+Variation	Er wurde damals verletzt.	2	2	1	1	0	0
+Variation	Er wurde damals gefragt.	2	2	1	1	0	0
+Variation	Er wurde damals überrascht.	2	2	1	1	0	0
+Variation	Er wurde damals bekannt.	3	3	2	2	0	0
+Variation	Er wurde damals gesehen.	2	2	1	1	0	0
+Variation	Er wurde damals überzeugt.	3	3	2	2	0	0
+Variation	Er wurde damals müde.	1	1	1	1	0	0
+Variation	Er war verletzt.	3	3	3	3	0	0
+Variation	Er war überrascht.	1	1	1	1	0	0
+Variation	Er war bekannt.	2	2	2	2	0	0
+Variation	Er war gesehen.	1	1	1	1	0	0
+Variation	Er war überzeugt.	2	2	2	2	0	0
+Variation	Er war müde.	1	1	1	1	0	0
+Variation	So wurde er verletzt.	4	4	3	3	0	0
+Variation	So wurde er gefragt.	4	4	3	3	0	0
+Variation	So wurde er überrascht.	4	4	3	3	0	0
+Variation	So wurde er bekannt.	6	6	5	5	0	0
+Variation	So wurde er gesehen.	4	4	3	3	0	0
+Variation	So wurde er überzeugt.	7	7	6	6	0	0
+Variation	So wurde er müde.	3	3	3	3	0	0
+Variation	Er wurde zum Arzt gebracht verletzt.	1	1	1	1	0	0
+Variation	Er wurde zum Arzt gebracht gefragt.	1	1	1	1	0	0
+Variation	Er wurde zum Arzt gebracht überrascht.	1	1	1	1	0	0
+Variation	Er wurde zum Arzt gebracht bekannt.	1	1	1	1	0	0
+Variation	Er wurde zum Arzt gebracht gesehen.	1	1	1	1	0	0
+Variation	Er wurde zum Arzt gebracht überzeugt.	1	1	1	1	0	0
+Variation	Er wurde zum Arzt gebracht müde.	0	0	0	0	0	0
+Variation	Was wurde ich eigentlich gefragt?	10	4	8	2	6	0
+Variation	Was wurde ich so gefragt?	11	7	10	6	4	0
+Variation	Was wurde ich von dem Mann gefragt?	8	4	8	4	4	0
+Variation	Was wurde ich genau gefragt?	9	5	8	4	4	0
+Variation	Was wurde ich wohl gefragt?	13	5	11	3	8	0
+Variation	Was wurde ich schon gefragt?	4	2	3	1	2	0
+Variation	Er wurde gefragt Lehrer.	1	0	1	0	1	0
+Variation	Er wurde verletzt Lehrer.	1	1	1	1	1	1
+Variation	Er wurde gut bezahlt Lehrer.	3	3	3	3	2	2
+Variation	Er wurde schlecht bezahlt Lehrer.	2	2	2	2	2	2
+Variation	Er wurde frisch verheiratet Lehrer.	2	2	2	2	2	2
+Variation	Er wurde begeistert Lehrer.	4	4	4	4	2	2
+Variation	Er wurde ungefragt Lehrer.	2	2	2	2	0	0
+Variation	Er wurde betrunken Lehrer.	0	0	0	0	0	0
+Variation	Er wurde bekannt Lehrer.	2	2	2	2	1	1
+Variation	Er wurde gut vorbereitet Lehrer.	3	3	3	3	2	2
+Variation	Er wurde hoch bezahlt Lehrer.	2	2	2	2	2	2
+Variation	Er wurde gefeiert Lehrer.	1	1	1	1	1	1
+Variation	Er wurde überraschend Lehrer.	3	3	3	3	1	1
+Rahmen	So gesehen hat er ein Problem.	4	4	4	4	0	0
+Rahmen	Er hat so gesehen ein Problem.	2	2	2	2	0	0
+Rahmen	Von hier aus gesehen hat er ein Problem.	0	0	0	0	0	0
+Rahmen	Von dort gesehen hat er ein Problem.	0	0	0	0	0	0
+Rahmen	Von ihm gefragt hat sie keine Antwort.	6	6	6	6	0	0
+Rahmen	Von ihm gefragt, hat sie keine Antwort.	3	3	3	3	0	0
+Rahmen	Der Mann hat die Frau von ihm gesehen.	3	3	3	3	0	0
+Rahmen	Er hat den Mann von der Frau gesehen.	3	3	3	3	0	0
+Rahmen	Von ihr gefragt wurde er rot.	4	4	4	4	0	0
+Rahmen	Von ihm gefragt wurde sie Lehrerin.	0	0	0	0	0	0
+Rahmen	Von ihm gefragt, wurde sie Lehrerin.	0	0	0	0	0	0
+Rahmen	Von allen geliebt wurde er Lehrer.	2	1	2	1	1	0
+Rahmen	Er wurde von allen geliebt Lehrer.	3	1	3	1	2	0
+Rahmen	Er wurde von allen geliebt.	2	2	2	2	0	0
+Rahmen	Er wurde von der Frau geliebt.	2	2	2	2	0	0
+Rahmen	Von der Frau geliebt wurde der Mann Lehrer.	2	1	2	1	1	0
+Rahmen	Er war von allen geliebt.	2	2	1	1	0	0
+Rahmen	Von ihr gefragt, sagte er nichts.	0	0	0	0	0	0
+Rahmen	Er hat mich von der Frau gefragt.	2	2	2	2	0	0
+Rahmen	Er hat mich von dem Mann gefragt.	2	2	2	2	0	0
+Rahmen	Er hat den Mann von der Brücke gesehen.	3	3	3	3	0	0
+Rahmen	Von der Brücke gesehen hat er ein Problem.	2	2	2	2	0	0
+Rahmen	So gefragt wurde er Lehrer.	2	2	2	2	0	0
+Rahmen	Als Lehrer war er sehr gefragt.	6	6	5	5	0	0
+Rahmen	Er wurde von der Frau gesehen.	2	2	2	2	0	0
+Rahmen	Was wurde er von der Frau gefragt?	8	4	8	4	4	0
+Rahmen	Was wurde er von ihr gefragt?	8	4	8	4	4	0
+Rahmen	Was wurde er von ihr gestern gefragt?	14	6	14	6	8	0
+Rahmen	Was wurde ich nach dem Essen gefragt?	9	3	9	3	8	2
+Rahmen	Was wurde ich damals von ihr gefragt?	9	5	8	4	4	0
+Rahmen	Von wem wurde er das gefragt?	4	2	3	1	2	0
+Rahmen	Was wurde er in der Schule gefragt?	3	1	3	1	2	0
+Rahmen	Was wurde ich heute gefragt?	6	2	6	2	4	0
+Rahmen	Ich wurde von ihm etwas gefragt.	4	2	4	2	2	0
+Rahmen	Ich wurde etwas von ihm gefragt.	8	4	8	4	4	0
+Rahmen	Er wurde gefragt, nicht wahr?	1	1	1	1	0	0
+Rahmen	Er sollte Lehrer werden.	2	2	2	2	0	0
+Rahmen	Er wurde zum Lehrer ernannt.	1	1	1	1	0	0
+Rahmen	Er wurde von der Frau verletzt.	2	2	2	2	0	0
+Rahmen	Er wurde von ihr verletzt Lehrer.	3	3	3	3	2	2
+Rahmen	Ich habe ihn von der Frau gefragt.	2	2	2	2	0	0
+Rahmen	Er ist von ihr gefragt worden.	2	2	2	2	0	0

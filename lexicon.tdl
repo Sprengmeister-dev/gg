@@ -1,4 +1,4 @@
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 Collage-Station-ne := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "College-", "Station"  >,
@@ -289210,6 +289210,7 @@ nach-wie-vor-av := intersect-adv-le &
    TOKENS.+LIST *native-trait-list* ].
 
 nach_sdepr-adv := comp-prep-le &
+ [ SYNSEM.LOC.CAT.HEAD.--PP-EXTRA - ] &
  [ MORPH.LIST.FIRST.STEM < "nach" >,
    SYNSEM.LKEYS [ KEYAGR d-n-g,
                     KEYFORM nach-pform,
@@ -289218,6 +289219,7 @@ nach_sdepr-adv := comp-prep-le &
    TOKENS.+LIST *native-trait-list* ].
 
 nach_sdepr-adv-mod := mod-prep-le &
+ [ SYNSEM.LOC.CAT.HEAD.--PP-EXTRA - ] &
  [ MORPH.LIST.FIRST.STEM < "nach" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL nach_rel,
@@ -478712,7 +478714,11 @@ werbungskosten_n-n := count-noun-le &
                     MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; A depictive participle with nominal werden must describe
+;;; a state of the individual undergoing the change.
 werd-kopula-np := copula-id-verb-le &
+ [ SYNSEM.LOC.CONT.KEY [ ARG1 #undergoer,
+                         ARG0.--STATE [ --STATE-HOLDER #undergoer, --STATE-REQ + ] ] ] &
  [ MORPH.LIST.FIRST.STEM < "werd" >,
    SYNSEM.LKEYS [ KEYREL "_werden_v_id_rel",
                     MCLASS vclass-irr ],

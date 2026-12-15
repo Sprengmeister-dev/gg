@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1321. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1322. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -8,6 +8,7 @@ import subprocess
 
 import ambiguity
 import asking
+import asking_attachment
 import capitalization
 import comparatives
 import compounds
@@ -111,6 +112,7 @@ def main():
             errors.append(f'{sentence}  Check capitalization in {len(readings)} readings.')
     errors.extend(swiss.check(parse(args.ace, args.image, swiss.SENTENCES, trees=True)))
     errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
+    errors.extend(asking_attachment.check(parse(args.ace, args.image, asking_attachment.SENTENCES, trees=True)))
     errors.extend(asking.check(parse(args.ace, args.image, asking.SENTENCES, trees=True)))
     errors.extend(ambiguity.check(parse(args.ace, args.image, ambiguity.SENTENCES, trees=True)))
     errors.extend(coord_series.check(parse(args.ace, args.image, coord_series.SENTENCES, trees=True)))
@@ -123,6 +125,7 @@ def main():
     errors.extend(compounds.productivity(parse, args.ace, args.image))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f'Passed {len(asking_attachment.SENTENCES)} PP attachment and passive cases.')
     print(f'Passed {len(asking.SENTENCES)} fragen cases.')
     print(f'Passed {len(ambiguity.SENTENCES)} ambiguity and valence cases.')
     print(f'Passed {len(coord_series.SENTENCES)} extended coordination cases.')

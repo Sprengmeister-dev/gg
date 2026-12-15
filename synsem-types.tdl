@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -24,6 +24,8 @@ head :=
 	 --TIME-PRED bool,
 	 --TIME-FRONT bool,
 	 --V-INITIAL bool,
+	 --PP-EXTRA bool,
+	 --NP-EDGE bool,
 	 --POST-TIME bool,
 	 --ADJ-PRD *top*,
 	 --VERBAL-PRD *top*,
@@ -207,7 +209,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
-          [ --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
+          [ --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --PP-SITE bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,
@@ -469,7 +471,12 @@ basic_no_sign_punct := signpunct &
 
 no_sign_punct := basic_no_sign_punct & punctswitch.
 
-basic_punct_mark_min := *avm* & [ --COORD-SEP bool ].
+;;; Local attachment is preferred only at an unmarked juncture.
+;;; Punctuation separates the signals for the host and the PP.
+pp-junction := *avm* & [ --LOCAL-SITE bool, --PP-NONLOCAL bool ].
+pp-contiguous := pp-junction & [ --LOCAL-SITE #s, --PP-NONLOCAL #s ].
+
+basic_punct_mark_min := *avm* & [ --COORD-SEP bool, --PP-JUNCTION *top* ].
 
 basic_punct_mark_min1 := basic_punct_mark_min &
 			 [ PUNCTACCURACY punctaccuracy ].
@@ -551,7 +558,7 @@ clause_or_no_punct_min := clause_or_semicol_or_no_punct_min.
 clause_or_no_punct_min1 := clause_or_no_punct_min & basic_punct_mark_min1.
 clause_or_no_punct := clause_or_no_punct_min1 & basic_punct_mark.
 
-no_punct_min := clause_or_no_punct_min & comma_or_no_punct_min & qmark_or_excl_mark_or_no_punct_min.
+no_punct_min := [ --PP-JUNCTION pp-contiguous ] & clause_or_no_punct_min & comma_or_no_punct_min & qmark_or_excl_mark_or_no_punct_min.
 no_punct_min1 := no_punct_min & basic_punct_mark_min1.
 no_punct := no_punct_min1 & basic_punct_mark.
 

@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -621,7 +621,7 @@ lpe_+_head :=
 
 noun-or-prd-adj-head := head.
 
-noun-head :=
+noun-head := [ --NP-EDGE + ] &
   noun-or-prep-head &
   cas-type          &
   lpe-head          &

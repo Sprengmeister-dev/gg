@@ -1,5 +1,11 @@
 # Changelog
 
+## GG 1322 · 2026-12-15
+
+Independent changes by Nicolai Kilian on 2026-12-15.
+
+- [Prefer local attachment of *nach* and constrain participial predicates of nominal *werden*](docs/fragen-anbindung.md). Preserve PP roles, punctuated supplements and high attachment after embedded clauses. Add 56 regression inputs.
+
 ## GG 1321 · 2026-12-14
 
 Independent changes by Nicolai Kilian on 2026-12-14.

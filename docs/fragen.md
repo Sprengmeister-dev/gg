@@ -2,6 +2,8 @@
 
 GG 1321 · 14. Dezember 2026
 
+[GG 1322 mit dem Folgeversuch zu *nach* und zum Passiv](fragen-anbindung.md) untersucht die beiden unten dokumentierten Mehrdeutigkeiten.
+
 > Der Mann, der mich fragte, sah mich.
 
 Die frühere Grammatik scheiterte schon an *Der Mann fragte mich.* Für *fragen* gab es unter anderem den Gebrauch ohne Objekt, die Verbindung mit *nach* und die Kombination eines Akkusativs mit einem *ob*-Satz. Es fehlte der einfache Akkusativ ohne weitere Ergänzung. Entsprechend konnte *der mich fragte* im Relativsatz keine vollständige Verbalprojektion bilden. Die Kommas und die Relativsatzregel bleiben unverändert.

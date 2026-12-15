@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -191,7 +191,7 @@ n-mod-gen-np :=
 np-to-det := np-to-det-rule-type.
 
 
-h-subj := h-s-rule-type & [ SYNSEM.--DIRECT-CP + ] & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
+h-subj := h-s-rule-type & [ SYNSEM [ --DIRECT-CP +, --PP-SITE + ] ] & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
 subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
 imp-h-subj := h-s-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
 imp-subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
@@ -201,7 +201,10 @@ h-ucomp := h-uc-rule-type & [head-dtr.synsem.loc.coord bool,
 
 comparative-standard := comparative-standard-rule-type.
 
-h-comp := [ SYNSEM [ --DIRECT-CP #v, LOC.CAT.HEAD.--V-INITIAL #v ],
+;;; An NP at the right edge keeps a local PP attachment available.
+;;; Do not infer locality across a completed embedded clause.
+h-comp := [ SYNSEM [ --DIRECT-CP #v, LOC.CAT.HEAD.--V-INITIAL #v, --PP-SITE #np ],
+            NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--NP-EDGE #np,
             NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & h-comp-rule-type.
 
 #|
@@ -318,7 +321,7 @@ v1-term-scop := v_ini_term_scop_rule &
 subj-slash-intro :=
  [ SYNSEM.--DASS-CUE #c, HEAD-DTR.SYNSEM.--DASS-CUE #c ] &
  ;;; Subject extraction adds no modifier. Its input is unmodified.
- [ SYNSEM [ --DIRECT-CP #v, LOC [ CAT.HEAD.--V-INITIAL #v, ADJUNCTION unmodified ] ] ] &
+ [ SYNSEM [ --DIRECT-CP #v, --PP-SITE #v, LOC [ CAT.HEAD.--V-INITIAL #v, ADJUNCTION unmodified ] ] ] &
  [ SYNSEM.LOC [ SGF.--TAIL #tail, CAT.SUBCAT.LIST #tail ] ] &
 			subj-slash-intro-rule.
 

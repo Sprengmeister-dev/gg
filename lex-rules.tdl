@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -310,6 +310,8 @@ indef-prep-noun-to-verb-mod-lrule :=
    ].
 
 full-prep-noun-to-verb-mod-lrule :=
+   [ SYNSEM.LOC.CAT.HEAD.--PP-EXTRA #extra,
+     ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--PP-EXTRA #extra ] &
    clex-lrule & [
    synsem full-adj-or-verb-mod-preposition-synsem & [
           loc [ cat [head.mod.loc.cat.head adj-or-participle-or-verb-head,
