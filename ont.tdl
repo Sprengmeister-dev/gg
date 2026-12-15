@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -17,7 +17,7 @@ relsort := sem-sort.
 ;;; In the narrowly marked speech frames, people, information and fields
 ;;; default to topics. Other sorts allow a source, path or channel reading.
 ;;; Leave this open on the supertype. The test runs at adjunct attachment.
-ontology := relsort & [ --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool, --ASK *top*, --AMOUNT-MOD bool ].
+ontology := relsort & [ --CONTACT-RESULT bool, --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool, --ASK *top*, --AMOUNT-MOD bool ].
 
 ;;; Private restrictions on nominal arguments of fragen. A missing
 ;;; value leaves the interpretation open for lexically underspecified NPs.
@@ -81,7 +81,8 @@ inst_human_info_poly := anything.
 inst_human_infob_poly := inst_human_info_poly.
 inst_human_infoc_poly := inst_human_info_poly.
 inst_human_vehicle_poly := anything.
-inst_human_poly := inst_human_infob_poly & inst_human_vehicle_poly & agentive.
+;;; Social contact alone assigns no result property to the other party.
+inst_human_poly := [ --CONTACT-RESULT - ] & inst_human_infob_poly & inst_human_vehicle_poly & agentive.
 inst_entity_poly := anything.
 inst_object_poly := inst_entity_poly.
 ment_infob_poly := non-agentive-space_time.

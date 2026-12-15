@@ -133,18 +133,22 @@ unpers-passiv-lrule :=
 
 
 prd-secondary-predication-lrule :=
+    ;;; A depictive needs a referential controller, unlike impersonal es.
+    [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD
+        [ --DEPICTIVE +, SUBJ < ref-noun-synsem > ] ] &
     [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ] &
 			      secondary-predication-lrule &
 			      [ARGS <[SYNSEM adj-prd-synsem & [LOC.CAT.HEAD [PRD +]]]>].
 
 
-;;; With lexical haben, the passive participle describes the object's
-;;; state. Keep this off the shared rule for adjectival depictives.
+;;; Lexical haben supplies the object, nominal/PP copulas the subject.
+;;; Separate requirements preserve a caused result with lexical haben
+;;; even if the bare activity provides no depictive state with sein.
 participle-secondary-predication-lrule :=
     [ SYNSEM.LOC.CAT.--SEC-HOST.--STATE
-          [ --STATE-REQ #state, --STATE-HOLDER #holder ],
+          [ --STATE-REQ #state, --COP-REQ #cop, --STATE-HOLDER #holder ],
       ARGS.FIRST.SYNSEM.LOC.CONT.HOOK
-          [ INDEX.--STATE.--STATE-OK #state, XARG #holder ] ] &
+          [ INDEX.--STATE [ --STATE-OK #state, --COP-OK #cop ], XARG #holder ] ] &
 			      secondary-predication-lrule &
 			      [ARGS <[SYNSEM.LOC.CAT.HEAD mod-participle-head ]>].
 

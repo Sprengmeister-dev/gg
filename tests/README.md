@@ -1,5 +1,9 @@
 # Regression tests
 
+[predicate_roles.py](predicate_roles.py) adds 48 cases for bare roles, control, the position of modifiers and the distinction between *geworden* and *worden*.
+
+[secondary.py](secondary.py) checks 175 inputs, including participant links, true depictives, predicative settings and lexical *haben*. See [the analysis](../docs/secondary.md).
+
 [attachment_roots.py](attachment_roots.py) checks 13 cases covering local PP roles, extraposition and embedded relatives. The ACE suite tests root selection for independent answers.
 
 [asking_attachment.py](asking_attachment.py) adds 56 PP and passive cases. It verifies selected topics and event modifiers, both attachment heights after an embedded clause, overt punctuation, the patient in double-object passives and the controller of a true depictive. See [the follow-up](../docs/fragen-anbindung.md).

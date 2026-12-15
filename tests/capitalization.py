@@ -2,9 +2,9 @@
 
 # attachment.tsv is a historical experiment. Four trees in each sentence
 # used the noun Gefahren for the lower-case participle.
-ATTACHMENT_COUNTS = {
-    'Peter ist mit dem Zug nach Berlin gefahren.': 31,
-    'Peter wird mit dem Zug nach Berlin gefahren sein.': 31,
+CAPITALIZED_PARTICIPLES = {
+    'Peter ist mit dem Zug nach Berlin gefahren.',
+    'Peter wird mit dem Zug nach Berlin gefahren sein.',
 }
 
 PARTICLE = ('Lest das mal!', 'Lest das mal.')

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- [License bare predicate roles and intervening complements](docs/secondary.md). Distinguish copular *geworden* and passive *worden*. Add 48 tests.
+
+- [Constrain secondary predication](docs/secondary.md). Add 175 regression inputs covering settings, control, object states and expletives.
+
 - [Local PP attachment and D-relative short answers](docs/garten.md). Add 13 regression cases.
 
 ## GG 1322 · 2026-12-15

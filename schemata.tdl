@@ -123,6 +123,9 @@ empty-det-proper-noun :=
 ;;; Only a singular zero article relays the silent head's gender.
 ;;; Plurals, lexical heads and overt determiners remain independent.
 empty-det-sg :=
+  [ SYNSEM.LOC.--ROLE-PN #pn, RESTR-COLL.EMBEDDED-ONLY #only,
+    ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE
+        [ --ROLE-CASE lex-nom, --ROLE-ONLY #only, --ROLE-SG #pn ] ] &
   [ SYNSEM.LOC.--BARE-SG-GENDER #gender,
     ARGS.FIRST.SYNSEM.LOC.--ADJ-N-GENDER #gender ] &
 	       empty-det-rule-type &
@@ -135,6 +138,7 @@ empty-det-sg :=
 
 
 empty-det-pl :=
+  [ SYNSEM.LOC.--ROLE-PN #pn, ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE.--ROLE-PL #pn ] &
   empty-det-rule-type &
   [c-cont.rels <! [PRED "udef_q_rel"] !>, 
    ARGS < [ synsem.loc [cont.key non_carg_rel,
@@ -321,6 +325,7 @@ v1-term-scop := v_ini_term_scop_rule &
  [ SYNSEM.--LAST-SCOPE #m, ARGS.FIRST.SYNSEM.--LAST-SCOPE #m ].
 
 subj-slash-intro :=
+ [ SYNSEM.--CLUSTER-ADJ #a, HEAD-DTR.SYNSEM.--CLUSTER-ADJ #a ] &
  [ SYNSEM.--DASS-CUE #c, HEAD-DTR.SYNSEM.--DASS-CUE #c ] &
  ;;; Subject extraction adds no modifier. Its input is unmodified.
  [ SYNSEM [ --DIRECT-CP #v, --PP-SITE #v, LOC [ CAT.HEAD.--V-INITIAL #v, ADJUNCTION unmodified ] ] ] &
@@ -627,7 +632,11 @@ eps-vcomp-1:= eps-vc-rule-1+ &
 
 ;;; The finite auxiliary is in the left bracket. Allow the PP above
 ;;; this step, where it still modifies the very same event.
+;;; Only a raised verb forces the lower attachment. A fronted
+;;; temporal can target a raised AP (Heute ist er krank).
+;;; Combining a complement above this step opens a new site.
 eps-vcomp-0 := restr-eps-vc-rule &
+    [ SYNSEM [ --CLUSTER-ADJ #raised, LOC.CAT.HEAD._V1-HD.--VERBAL-PRD #raised ] ] &
     [ SYNSEM.--DASS-CUE #c, ARGS.FIRST.SYNSEM.--DASS-CUE #c ] &
     [ ARGS.FIRST.SYNSEM.LOC.--LOW-ADJ.--OVERT-FORM *undef* ] &
                  [synsem.loc.cat [head.v1.cat [subj *eps-1-list*,

@@ -21,7 +21,7 @@ nf-pp-aux := nf-pp & nf-aux & [ --OVERT-FORM fin-sm ].
 head := 
 	--zu-type &
 	[--NONSGF-TPC *top*,
-	 --TIME-PRED bool,
+	 --TIME-PRED bool, --DEPICTIVE bool,
 	 --TIME-FRONT bool,
 	 --V-INITIAL bool,
 	 --PP-EXTRA bool,
@@ -84,7 +84,7 @@ local_min :=
 	      --LOW-ADJ *top*,
 	      ADJ-ORTH token_case,
               --ADJ-N-GENDER *top*,
-              --BARE-SG-GENDER *top*,
+              --BARE-SG-GENDER *top*, --ROLE-PN *top*,
 	      cat cat_min,
 	      cont *avm*].
 
@@ -209,7 +209,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
-          [ --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --PP-SITE bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
+          [ --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,

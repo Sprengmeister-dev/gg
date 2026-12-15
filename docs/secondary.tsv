@@ -1,0 +1,508 @@
+sentence	before	after	mrs_before	mrs_after	mrs_removed	mrs_added
+Der Mann, der gestern mit seiner Frau in die Stadt gefahren ist, hat mir erzählt, dass er dort einen alten Freund getroffen hat.	248	22	112	5	107	0
+Er hat dort einen alten Freund getroffen.	3	1	3	1	2	0
+Er ist gestern mit seiner Frau in die Stadt gefahren.	30	7	26	5	22	1
+Er hat einen Freund getroffen.	2	1	2	1	1	0
+Er hat eine Entscheidung getroffen.	2	2	2	2	0	0
+Er hat das Ziel getroffen.	2	2	2	2	0	0
+Er hat den Mann schwer getroffen.	6	4	5	3	2	0
+Er hat ihn getroffen.	2	2	2	2	0	0
+Der Mann ist getroffen.	3	3	3	3	0	0
+Der Mann wurde getroffen.	1	1	1	1	0	0
+Er hat den Ball getroffen.	2	2	2	2	0	0
+Er hat eine Wahl getroffen.	2	2	2	2	0	0
+Der Mann ist gestern gefahren.	6	3	4	2	2	0
+Er fährt heute.	4	2	2	1	1	0
+Gestern fuhr er in die Stadt.	6	3	4	2	2	0
+Er spielt dort.	2	1	2	1	1	0
+Er ist dort.	1	1	1	1	0	0
+Ich sehe ihn dort.	2	1	2	1	1	0
+Sie ist hier.	1	1	1	1	0	0
+Er ist jetzt hier.	1	1	1	1	0	0
+Die Sitzung ist heute.	1	1	1	1	0	0
+Das war gestern.	1	1	1	1	0	0
+Er ist in.	1	1	1	1	0	0
+Das ist in.	1	1	1	1	0	0
+Er trinkt den Kaffee kalt.	3	2	3	2	1	0
+Er trinkt den Kaffee heiß.	3	2	3	2	1	0
+Er kam müde nach Hause.	4	4	4	4	0	0
+Sie fand ihn verletzt.	1	1	1	1	0	0
+Er hat die Tür geschlossen.	4	4	4	4	0	0
+Er hat das Fenster geöffnet.	2	2	2	2	0	0
+Ich will den Rechner repariert haben.	2	2	2	2	0	0
+Ich will das Auto in die Garage gefahren haben.	11	11	11	11	0	0
+Er hat das Auto in die Garage gefahren.	8	8	8	8	0	0
+Er wurde in die Stadt gefahren.	6	2	6	2	4	0
+Er ist in die Stadt gefahren.	9	5	7	3	4	0
+Er ist mit seiner Frau in die Stadt gefahren.	19	10	14	5	9	0
+Er ist mit seiner Frau im Garten.	4	4	3	3	0	0
+Er ist verletzt im Garten.	7	7	5	5	1	1
+Er ist verletzt Lehrer.	1	1	1	1	1	1
+Er wurde verletzt Weltmeister.	1	1	1	1	1	1
+Er ist von allen geliebt Lehrer.	3	3	3	3	3	3
+Von allen geliebt ist er Lehrer.	2	2	2	2	2	2
+Er ist geliebt.	1	1	1	1	0	0
+Er ist mit der Arbeit beschäftigt.	10	10	8	8	3	3
+Er ist gut gefahren.	9	9	4	4	0	0
+Er ist gestern mit dem Zug gefahren.	10	3	8	2	6	0
+Peter ist mit dem Zug nach Berlin gefahren.	31	19	13	5	8	0
+Peter wird mit dem Zug nach Berlin gefahren sein.	31	19	13	5	8	0
+Er hat gestern gearbeitet.	2	1	2	1	1	0
+Er hat hier geschlafen.	3	2	2	1	1	0
+Er hat dort einen Freund gesehen.	1	1	1	1	0	0
+Er ist gestern angekommen.	2	1	2	1	1	0
+Er ist gestern nach Berlin geflogen.	4	2	2	1	1	0
+Er ist gestern in die Stadt gelaufen.	8	2	8	2	6	0
+Gestern traf er dort einen Freund.	4	1	4	1	3	0
+Die gestern getroffene Entscheidung ist richtig.	1	1	1	1	0	0
+Der getroffene Mann fiel zu Boden.	0	0	0	0	0	0
+Er ist gestern dort gewesen.	3	2	2	1	1	0
+Er ist hier geblieben.	4	3	3	2	1	0
+Er bleibt dort.	3	2	3	2	1	0
+Peter schläft draußen.	2	1	2	1	1	0
+Er wohnt oben.	2	1	2	1	1	0
+Er sitzt oben.	2	1	2	1	1	0
+Er fährt da.	4	2	2	1	1	0
+Er sieht den Mann müde.	2	2	2	2	0	0
+Er hat die Tür offen.	2	2	2	2	0	0
+Sie hat die Haare kurz.	2	2	2	2	0	0
+Er hat eine Entscheidung zu treffen.	1	1	1	1	0	0
+Er ist getroffen im Krankenhaus.	7	7	5	5	1	1
+Er ist mit dem Auto gefahren.	6	4	4	2	2	0
+Er ist gestern mit dem Auto gefahren.	10	3	8	2	6	0
+Er spielt gestern.	2	1	2	1	1	0
+Er ist gestern.	1	1	1	1	0	0
+Gestern spielt er.	2	1	2	1	1	0
+Er spielt heute.	2	1	2	1	1	0
+Er ist heute.	1	1	1	1	0	0
+Heute spielt er.	2	1	2	1	1	0
+Er spielt jetzt.	2	1	2	1	1	0
+Er ist jetzt.	1	1	1	1	0	0
+Jetzt spielt er.	2	1	2	1	1	0
+Er spielt morgen.	2	1	2	1	1	0
+Er ist morgen.	1	1	1	1	0	0
+Morgen spielt er.	2	1	2	1	1	0
+Er spielt nachher.	2	1	2	1	1	0
+Er ist nachher.	1	1	1	1	0	0
+Nachher spielt er.	2	1	2	1	1	0
+Er spielt neulich.	2	1	2	1	1	0
+Er ist neulich.	1	1	1	1	0	0
+Neulich spielt er.	2	1	2	1	1	0
+Er spielt vorgestern.	2	1	2	1	1	0
+Er ist vorgestern.	1	1	1	1	0	0
+Vorgestern spielt er.	2	1	2	1	1	0
+Er spielt vorhin.	2	1	2	1	1	0
+Er ist vorhin.	1	1	1	1	0	0
+Vorhin spielt er.	2	1	2	1	1	0
+Er spielt übermorgen.	2	1	2	1	1	0
+Er ist übermorgen.	1	1	1	1	0	0
+Übermorgen spielt er.	2	1	2	1	1	0
+Er spielt überübermorgen.	2	1	2	1	1	0
+Er ist überübermorgen.	1	1	1	1	0	0
+Überübermorgen spielt er.	2	1	2	1	1	0
+Er spielt hier.	2	1	2	1	1	0
+Er ist hier.	1	1	1	1	0	0
+Hier spielt er.	2	1	2	1	1	0
+Dort spielt er.	2	1	2	1	1	0
+Er spielt anderswo.	2	1	2	1	1	0
+Er ist anderswo.	1	1	1	1	0	0
+Anderswo spielt er.	2	1	2	1	1	0
+Er spielt draußen.	2	1	2	1	1	0
+Er ist draußen.	1	1	1	1	0	0
+Draußen spielt er.	2	1	2	1	1	0
+Er spielt oben.	2	1	2	1	1	0
+Er ist oben.	1	1	1	1	0	0
+Oben spielt er.	2	1	2	1	1	0
+Er spielt da.	2	1	2	1	1	0
+Er ist da.	2	2	2	2	0	0
+Da spielt er.	2	1	2	1	1	0
+Es ist kalt.	2	2	2	2	0	0
+Es ist heiß.	2	2	2	2	0	0
+Mir ist kalt.	1	1	1	1	0	0
+Sie ist gestern müde nach Hause gekommen.	8	4	8	4	4	0
+Er hat seine Schwester getroffen.	2	1	2	1	1	0
+Er hat einen Mann getroffen.	2	1	2	1	1	0
+Er hat seinen Lehrer getroffen.	2	1	2	1	1	0
+Er hat eine Frau getroffen.	2	1	2	1	1	0
+Er hat die Entscheidung getroffen.	2	2	2	2	0	0
+Er hat die Frau schwer getroffen.	6	4	5	3	2	0
+Eine Entscheidung ist getroffen.	3	3	3	3	0	0
+Er ist glücklich im Garten.	3	3	3	3	0	0
+Er ist verletzt Arzt.	0	1	0	1	0	1
+Er fährt müde in die Stadt.	12	12	10	10	0	0
+Er hat den Wagen in die Garage gefahren.	8	8	8	8	0	0
+Er kam gestern müde nach Hause.	8	4	8	4	4	0
+Er war gestern dort.	1	1	1	1	0	0
+Der Mann ist verletzt.	3	3	3	3	0	0
+Er wurde verletzt.	1	1	1	1	0	0
+Das Wasser ist kalt.	1	1	1	1	0	0
+Er läuft schneller.	1	1	1	1	0	0
+Er hat seinen Freund dort getroffen.	5	2	4	1	3	0
+Er hat die Entscheidung gestern getroffen.	4	2	4	2	2	0
+Der Mann ist schwer getroffen.	9	9	7	7	0	0
+Er hat ihn dort getroffen.	5	3	4	2	2	0
+Die Katze ist draußen.	1	1	1	1	0	0
+Er hat den Freund tief getroffen.	5	3	4	2	2	0
+Er spielt innen.	2	1	2	1	1	0
+Er ist innen.	1	1	1	1	0	0
+Innen spielt er.	2	1	2	1	1	0
+Er spielt daheim.	2	1	2	1	1	0
+Er ist daheim.	1	1	1	1	0	0
+Daheim spielt er.	2	1	2	1	1	0
+Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?	7	7	7	7	0	0
+Wird der Mann von der Frau gesehen worden sein?	3	3	3	3	0	0
+Wird der Mann mit dem Fernglas gesehen worden sein?	2	2	2	2	0	0
+Wird der Mann die Frau mit dem Fernglas gesehen haben?	2	2	2	2	0	0
+Der Mann sieht die Frau mit dem Fernglas.	2	2	2	2	0	0
+Wird der Mann von der Brücke aus gesehen worden sein?	16	16	5	5	0	0
+Wird der Mann von der Brücke gesehen worden sein?	3	3	3	3	0	0
+Der Mann wird von der Frau gesehen.	2	2	2	2	0	0
+Der Mann ist von der Frau gesehen worden.	2	2	2	2	0	0
+Der Mann wird von der Frau gesehen worden sein.	2	2	2	2	0	0
+Der Mann wurde von der Frau mit dem Fernglas gesehen.	4	4	4	4	0	0
+Der Mann ist von der Frau mit dem Fernglas gesehen worden.	4	4	4	4	0	0
+Der Mann wird von der Frau mit dem Fernglas gesehen worden sein.	4	4	4	4	0	0
+Der Mann wurde mit dem Fernglas von der Frau gesehen.	3	3	3	3	0	0
+Wird der Mann mit dem Fernglas von der Frau gesehen worden sein?	7	7	7	7	0	0
+Wird der Mann von der Frau mit dem Fernglas im Garten gesehen worden sein?	19	19	19	19	0	0
+Wird der Mann im Garten von der Frau mit dem Fernglas gesehen worden sein?	18	18	18	18	0	0
+Wird der Mann gestern von der Frau mit dem Fernglas gesehen worden sein?	12	8	4	4	2	2
+Wird der Mann von der Frau mit dem Fernglas nicht gesehen worden sein?	32	32	8	8	0	0
+Wird der Mann von der Frau mit dem Fernglas gesehen werden?	7	7	7	7	0	0
+Wird der Mann von der Frau mit dem Fernglas gesehen?	7	7	7	7	0	0
+Wurde der Mann von der Frau mit dem Fernglas gesehen?	7	7	7	7	0	0
+Ist der Mann von der Frau mit dem Fernglas gesehen worden?	7	7	7	7	0	0
+Wird der Mann von der Frau mit dem Fernglas gesehen worden sein, oder?	0	0	0	0	0	0
+Wird der Mann von der Frau mit dem Fernglas gesehen worden sein, oder nicht?	7	7	7	7	0	0
+Ich glaube, dass der Mann von der Frau mit dem Fernglas gesehen worden ist.	12	12	7	7	0	0
+Ich glaube, dass der Mann von der Frau gesehen wird.	4	4	3	3	0	0
+Ich glaube, dass der Mann mit dem Fernglas gesehen wird.	3	3	2	2	0	0
+Von der Frau wird der Mann gesehen.	3	3	2	2	0	0
+Von der Frau gesehen wird der Mann.	2	2	2	2	0	0
+Mit dem Fernglas gesehen wird der Mann.	1	1	1	1	0	0
+Mit dem Fernglas gesehen hat er die Frau.	1	1	1	1	0	0
+Mit dem Fernglas hat er die Frau gesehen.	2	2	1	1	0	0
+Von der Frau gesehen worden ist der Mann.	2	2	2	2	0	0
+Gesehen worden ist der Mann von der Frau.	4	4	3	3	0	0
+Gesehen hat er die Frau mit dem Fernglas.	3	3	2	2	0	0
+Von der Frau mit dem Fernglas wird der Mann gesehen.	3	3	2	2	0	0
+Von wem ist der Mann gesehen worden?	3	3	1	1	0	0
+Womit ist der Mann gesehen worden?	3	3	1	1	0	0
+Der Mann, der von der Frau gesehen wurde, schläft.	9	9	8	8	0	0
+Die von der Frau mit dem Fernglas gesehenen Männer schlafen.	4	4	4	4	0	0
+Peter hat das Buch im Garten gelesen.	8	8	8	8	0	0
+Peter hat im Garten das Buch gelesen.	4	4	4	4	0	0
+Peter hat im Garten geschlafen.	1	1	1	1	0	0
+Peter hat mit Maria getanzt.	2	2	1	1	0	0
+Peter hat mit der Frau gesprochen.	2	2	2	2	0	0
+Peter hat in Berlin gewohnt.	6	6	6	6	0	0
+Peter hat auf Maria gewartet.	3	3	3	3	0	0
+Peter hat das Fenster geöffnet.	5	5	5	5	0	0
+Peter hat das Fenster weit geöffnet.	15	17	12	12	0	0
+Peter hat das Fenster im Garten geöffnet.	10	10	10	10	0	0
+Peter hat das Fenster gestern geöffnet.	10	7	10	5	5	0
+Er hat den Mann im Garten gesehen und gehört.	3	3	3	3	0	0
+Er hat im Garten geschlafen und im Haus gearbeitet.	2	2	2	2	0	0
+Er hat im Garten geschlafen und gearbeitet.	2	2	2	2	0	0
+Ich habe ihn mit dem Fernglas gesehen und mit dem Handy fotografiert.	3	3	3	3	0	0
+Peter hat die Frau im Garten gesehen und den Mann im Haus gehört.	4	4	4	4	0	0
+Peter hat im Garten gearbeitet und im Haus geschlafen.	2	2	2	2	0	0
+Peter hat gestern gearbeitet und heute geschlafen.	8	2	8	2	6	0
+Peter muss mit dem Fernglas gesehen worden sein.	2	2	2	2	0	0
+Peter wird mit dem Fernglas gesehen werden müssen.	2	2	2	2	0	0
+Peter muss im Garten schlafen.	2	2	2	2	0	0
+Peter hat im Garten schlafen müssen.	2	2	2	2	0	0
+Peter hätte schon gestern kommen müssen.	10	5	6	3	3	0
+Peter hat gestern kommen wollen.	4	2	4	2	2	0
+Peter hat im Garten zu schlafen versucht.	2	2	2	2	0	0
+Peter hat im Garten schlafen wollen.	2	2	2	2	0	0
+Peter hat im Garten zu arbeiten versprochen.	2	2	2	2	0	0
+Peter hat nicht im Garten geschlafen.	2	2	1	1	0	0
+Peter hat im Garten nicht geschlafen.	2	2	1	1	0	0
+Gestern hat Peter im Garten geschlafen.	4	2	4	2	2	0
+Peter hat die Frau gestern nicht gesehen.	4	4	4	2	2	0
+Die Tür ist von Peter geöffnet worden.	2	2	2	2	0	0
+Die Tür wird von Peter mit dem Schlüssel geöffnet worden sein.	8	4	6	4	2	0
+Das Buch ist von der Frau geschrieben worden.	2	2	2	2	0	0
+Der Brief ist von der Frau von Berlin nach Hamburg geschickt worden.	101	33	65	21	44	0
+Der Mann wurde von der Frau von der Brücke aus gesehen.	15	15	12	12	0	0
+Der Mann ist von der Brücke gefallen.	1	1	1	1	0	0
+Der Brief von der Frau ist angekommen.	1	1	1	1	0	0
+Die Frau ist von dem Mann geliebt worden.	2	2	2	2	0	0
+Der Mann ist von der Frau beobachtet worden.	2	2	2	2	0	0
+Peter hat das Bild an die Wand gehängt.	0	0	0	0	0	0
+Die Frau hat das Haus in Berlin gekauft.	18	20	18	20	0	2
+Peter hat sehr gut geschlafen.	5	5	4	4	0	0
+So gesehen hat er ein Problem.	4	4	4	4	0	0
+Ich habe das Zimmer gesehen: hell und sauber.	1	1	1	1	0	0
+Er hat seinen Freund getroffen.	2	1	2	1	1	0
+Ich glaube, dass sie seinen Freund getroffen hat.	2	1	2	1	1	0
+Er hat die Frau getroffen.	2	1	2	1	1	0
+Ich glaube, dass sie die Frau getroffen hat.	6	5	6	5	1	0
+Er hat den Arzt getroffen.	2	1	2	1	1	0
+Ich glaube, dass sie den Arzt getroffen hat.	2	1	2	1	1	0
+Er hat seinen Freund begleitet.	2	1	2	1	1	0
+Ich glaube, dass sie seinen Freund begleitet hat.	2	1	2	1	1	0
+Er hat die Frau begleitet.	2	1	2	1	1	0
+Ich glaube, dass sie die Frau begleitet hat.	6	5	6	5	1	0
+Er hat den Arzt begleitet.	2	1	2	1	1	0
+Ich glaube, dass sie den Arzt begleitet hat.	2	1	2	1	1	0
+Er hat seinen Freund besucht.	2	1	2	1	1	0
+Ich glaube, dass sie seinen Freund besucht hat.	2	1	2	1	1	0
+Er hat die Frau besucht.	2	1	2	1	1	0
+Ich glaube, dass sie die Frau besucht hat.	6	5	6	5	1	0
+Er hat den Arzt besucht.	2	1	2	1	1	0
+Ich glaube, dass sie den Arzt besucht hat.	2	1	2	1	1	0
+Er hat seinen Freund begrüßt.	2	1	2	1	1	0
+Ich glaube, dass sie seinen Freund begrüßt hat.	2	1	2	1	1	0
+Er hat die Frau begrüßt.	2	1	2	1	1	0
+Ich glaube, dass sie die Frau begrüßt hat.	6	5	6	5	1	0
+Er hat den Arzt begrüßt.	2	1	2	1	1	0
+Ich glaube, dass sie den Arzt begrüßt hat.	2	1	2	1	1	0
+Er hat seinen Freund konsultiert.	2	1	2	1	1	0
+Ich glaube, dass sie seinen Freund konsultiert hat.	2	1	2	1	1	0
+Er hat die Frau konsultiert.	2	1	2	1	1	0
+Ich glaube, dass sie die Frau konsultiert hat.	6	5	6	5	1	0
+Er hat den Arzt konsultiert.	2	1	2	1	1	0
+Ich glaube, dass sie den Arzt konsultiert hat.	2	1	2	1	1	0
+Er hat seinen Freund bewundert.	2	1	2	1	1	0
+Ich glaube, dass sie seinen Freund bewundert hat.	2	1	2	1	1	0
+Er hat die Frau bewundert.	2	1	2	1	1	0
+Ich glaube, dass sie die Frau bewundert hat.	6	5	6	5	1	0
+Er hat den Arzt bewundert.	2	1	2	1	1	0
+Ich glaube, dass sie den Arzt bewundert hat.	2	1	2	1	1	0
+Er hat seinen Freund verletzt.	2	2	2	2	0	0
+Ich glaube, dass sie seinen Freund verletzt hat.	2	2	2	2	0	0
+Er hat die Frau verletzt.	2	2	2	2	0	0
+Ich glaube, dass sie die Frau verletzt hat.	6	6	6	6	0	0
+Er hat den Arzt verletzt.	2	2	2	2	0	0
+Ich glaube, dass sie den Arzt verletzt hat.	2	2	2	2	0	0
+Er hat seinen Freund gerettet.	2	2	2	2	0	0
+Ich glaube, dass sie seinen Freund gerettet hat.	2	2	2	2	0	0
+Er hat die Frau gerettet.	2	2	2	2	0	0
+Ich glaube, dass sie die Frau gerettet hat.	6	6	6	6	0	0
+Er hat den Arzt gerettet.	2	2	2	2	0	0
+Ich glaube, dass sie den Arzt gerettet hat.	2	2	2	2	0	0
+Er hat seinen Freund geweckt.	2	2	2	2	0	0
+Ich glaube, dass sie seinen Freund geweckt hat.	2	2	2	2	0	0
+Er hat die Frau geweckt.	2	2	2	2	0	0
+Ich glaube, dass sie die Frau geweckt hat.	6	6	6	6	0	0
+Er hat den Arzt geweckt.	2	2	2	2	0	0
+Ich glaube, dass sie den Arzt geweckt hat.	2	2	2	2	0	0
+Er hat seinen Freund befreit.	2	2	2	2	0	0
+Ich glaube, dass sie seinen Freund befreit hat.	2	2	2	2	0	0
+Er hat die Frau befreit.	2	2	2	2	0	0
+Ich glaube, dass sie die Frau befreit hat.	6	6	6	6	0	0
+Er hat den Arzt befreit.	2	2	2	2	0	0
+Ich glaube, dass sie den Arzt befreit hat.	2	2	2	2	0	0
+Er hat seinen Freund eingeschlossen.	4	4	2	2	0	0
+Ich glaube, dass sie seinen Freund eingeschlossen hat.	4	4	2	2	0	0
+Er hat die Frau eingeschlossen.	4	4	2	2	0	0
+Ich glaube, dass sie die Frau eingeschlossen hat.	12	12	6	6	0	0
+Er hat den Arzt eingeschlossen.	4	4	2	2	0	0
+Ich glaube, dass sie den Arzt eingeschlossen hat.	4	4	2	2	0	0
+Er spielt nebenan.	2	1	2	1	1	0
+Er ist nebenan.	1	1	1	1	0	0
+Nebenan spielt er.	2	1	2	1	1	0
+Er spielt drüben.	2	1	2	1	1	0
+Er ist drüben.	1	1	1	1	0	0
+Drüben spielt er.	2	1	2	1	1	0
+Er spielt auswärts.	2	1	2	1	1	0
+Er ist auswärts.	1	1	1	1	0	0
+Auswärts spielt er.	2	1	2	1	1	0
+Er ist mit seiner Frau gefahren.	6	4	4	2	2	0
+Sie ist gestern gefahren.	6	3	4	2	2	0
+Er ist gefahren.	3	3	2	2	0	0
+Er ist mit seiner Frau geflogen.	1	1	1	1	0	0
+Sie ist gestern geflogen.	2	1	2	1	1	0
+Er ist geflogen.	1	1	1	1	0	0
+Er ist mit seiner Frau gereist.	2	1	2	1	1	0
+Sie ist gestern gereist.	2	1	2	1	1	0
+Er ist gereist.	1	1	1	1	0	0
+Er ist mit seiner Frau geschwommen.	2	1	2	1	1	0
+Sie ist gestern geschwommen.	2	1	2	1	1	0
+Er ist geschwommen.	1	1	1	1	0	0
+Er ist mit seiner Frau geklettert.	3	2	2	1	1	0
+Sie ist gestern geklettert.	4	2	2	1	1	0
+Er ist geklettert.	2	2	1	1	0	0
+Er ist mit seiner Frau geschlendert.	2	1	2	1	1	0
+Sie ist gestern geschlendert.	2	1	2	1	1	0
+Er ist geschlendert.	1	1	1	1	0	0
+Er ist mit seiner Frau geschlittert.	2	1	2	1	1	0
+Sie ist gestern geschlittert.	2	1	2	1	1	0
+Er ist geschlittert.	1	1	1	1	0	0
+Er ist mit seiner Frau gepilgert.	2	1	2	1	1	0
+Sie ist gestern gepilgert.	2	1	2	1	1	0
+Er ist gepilgert.	1	1	1	1	0	0
+Er ist mit seiner Frau flaniert.	2	1	2	1	1	0
+Sie ist gestern flaniert.	2	1	2	1	1	0
+Er ist flaniert.	1	1	1	1	0	0
+Er ist mit seiner Frau gelaufen.	4	3	3	2	1	0
+Sie ist gestern gelaufen.	4	2	4	2	2	0
+Er ist gelaufen.	2	2	2	2	0	0
+Er ist mit seiner Frau angekommen.	2	2	2	2	1	1
+Sie ist gestern angekommen.	2	1	2	1	1	0
+Er ist angekommen.	1	1	1	1	0	0
+Er ist mit seiner Frau eingeschlafen.	2	2	2	2	1	1
+Sie ist gestern eingeschlafen.	2	1	2	1	1	0
+Er ist eingeschlafen.	1	1	1	1	0	0
+Er ist mit seiner Frau aufgewacht.	2	2	2	2	1	1
+Sie ist gestern aufgewacht.	2	1	2	1	1	0
+Er ist aufgewacht.	1	1	1	1	0	0
+Er ist mit seiner Frau gestürzt.	4	4	3	3	1	1
+Sie ist gestern gestürzt.	4	2	4	2	2	0
+Er ist gestürzt.	2	2	2	2	0	0
+Er ist mit seiner Frau verschwunden.	2	2	2	2	1	1
+Sie ist gestern verschwunden.	2	1	2	1	1	0
+Er ist verschwunden.	1	1	1	1	0	0
+Er hat den Mann im Krankenhaus besucht.	4	2	4	2	2	0
+Sie ist gestern von der Reise zurückgekommen.	2	1	2	1	1	0
+Er ist müde angekommen.	3	3	2	2	0	0
+Er hat die Stadt besucht.	2	2	2	2	0	0
+Er hat das Kind verletzt.	2	2	2	2	0	0
+Sie ist schwimmen gegangen.	2	2	2	2	0	0
+Die Kinder sind gestern im Garten gewesen.	0	1	0	1	0	1
+Er hat den Fahrer begrüßt.	2	1	2	1	1	0
+Er ist durch die Stadt geschlendert.	1	1	1	1	0	0
+Sie ist mit ihren Freunden gereist.	4	2	4	2	2	0
+Der Mann ist gestern mit dem Auto gefahren.	10	3	8	2	6	0
+Anna hat ihre Freundin besucht.	16	10	8	6	2	0
+Der Lehrer hat den Schüler begrüßt.	4	3	4	3	1	0
+Der Lehrer hat den Schüler geweckt.	4	4	4	4	0	0
+Maria hat den Arzt konsultiert.	2	1	2	1	1	0
+Der Arzt hat den Patienten gerettet.	4	4	4	4	0	0
+Der Arzt hat die Patientin begleitet.	2	1	2	1	1	0
+Die Frau hat das Krankenhaus besucht.	4	3	4	3	1	0
+Die Frau hat die Universität besucht.	4	3	4	3	1	0
+Ich glaube, dass der Schüler gestern seinen Lehrer besucht hat.	8	2	8	2	6	0
+Morgen wird Peter dort arbeiten.	6	2	4	1	3	0
+Peter kam müde nach Hause.	7	7	7	7	0	0
+Er hat den Kaffee kalt getrunken.	7	5	6	4	2	0
+Der Vater ist mit dem Kind spazieren gegangen.	2	2	2	2	0	0
+Ich glaube, dass Maria gestern mit ihrem Freund gereist ist.	16	6	8	2	6	0
+Heute ist der Termin.	1	1	1	1	0	0
+Das Essen ist kalt.	1	1	1	1	0	0
+Er hielt die Tür offen.	3	3	3	3	0	0
+Er trank seinen Tee heiß.	3	2	3	2	1	0
+Die Kinder sind gestern mit dem Zug gereist.	4	1	4	1	3	0
+Sie fand das Kind schlafend.	3	3	3	3	0	0
+Sie traf ihn gestern in der Stadt.	2	1	2	1	1	0
+Er wurde von seiner Frau in die Stadt gefahren.	14	6	14	6	8	0
+Das Haus ist abgebrannt.	0	0	0	0	0	0
+Die Tür wurde geöffnet.	1	1	1	1	0	0
+Er hat die Arbeit erledigt.	2	2	2	2	0	0
+Max hat die Katze gefüttert.	4	4	4	4	0	0
+Die Frau ist auf dem Sofa eingeschlafen.	2	2	2	2	1	1
+Die Kinder spielen heute nebenan.	4	1	4	1	3	0
+Der Gast hat den Lehrer getroffen.	4	2	4	2	2	0
+Er hat die Schule besucht.	2	2	2	2	0	0
+Er ist verletzt Weltmeister geworden.	0	1	0	1	0	1
+Er ist Weltmeister geworden.	1	1	1	1	1	1
+Er ist Lehrer geworden.	1	1	1	1	1	1
+Er ist müde geworden.	1	1	1	1	0	0
+Er war verletzt Weltmeister geworden.	0	1	0	1	0	1
+Sie ist Weltmeisterin geworden.	3	3	3	3	0	0
+Er wird Weltmeister werden.	1	1	1	1	1	1
+Er ist gestern Weltmeister geworden.	0	1	0	1	0	1
+Er ist verletzt Lehrer geworden.	0	1	0	1	0	1
+Verletzt ist er Weltmeister geworden.	4	7	4	7	4	7
+Er ist Weltmeister verletzt geworden.	1	1	1	1	1	1
+Ich glaube, dass er verletzt Weltmeister geworden ist.	1	1	1	1	1	1
+Ich glaube, dass er Weltmeister geworden ist.	1	1	1	1	1	1
+Er ist der Weltmeister geworden.	4	4	4	4	2	2
+Er ist Weltmeister worden.	1	0	1	0	1	0
+Er ist verletzt worden.	1	1	1	1	0	0
+Er ist verletzt geworden.	0	0	0	0	0	0
+Er hat Weltmeister geworden.	0	0	0	0	0	0
+Er wird verletzt Weltmeister.	1	1	1	1	1	1
+Er ist Weltmeister.	1	1	1	1	1	1
+Er ist verletzt Weltmeister.	1	1	1	1	1	1
+Er wird verletzt Weltmeister werden.	0	1	0	1	0	1
+Er ist krank Weltmeister geworden.	1	2	1	2	1	2
+Er ist mit seiner Frau Weltmeister geworden.	2	2	2	2	2	2
+Er hat gestern den Mann gesehen.	0	1	0	1	0	1
+Er hat gestern das Fenster geöffnet.	2	2	2	2	1	1
+Er hat müde das Fenster geöffnet.	3	4	3	4	0	1
+Er hat verletzt das Spiel gewonnen.	2	4	2	4	0	2
+Er hat gestern geschlafen.	2	1	2	1	1	0
+Er ist gestern müde gewesen.	3	2	2	1	1	0
+Er ist gestern Lehrer gewesen.	0	1	0	1	0	1
+Er hat gestern Fußball gespielt.	2	2	2	2	1	1
+Er ist gestern in die Stadt gefahren.	14	4	12	3	10	1
+Er hat gestern die Frau getroffen.	2	1	2	1	2	1
+Er hat dort die Frau getroffen.	3	1	3	1	2	0
+Er ist heute Vater geworden.	0	1	0	1	0	1
+Ich bin müde Lehrer geworden.	2	2	2	2	2	2
+Er ist krank Lehrer geworden.	1	2	1	2	1	2
+Er war gestern Lehrer geworden.	0	1	0	1	0	1
+Er ist gestern Weltmeister worden.	0	0	0	0	0	0
+Er wurde gestern Weltmeister.	2	1	2	1	2	1
+Er ist Weltmeister gewesen.	1	1	1	1	1	1
+Er ist verletzt Weltmeister gewesen.	0	1	0	1	0	1
+Er ist verletzt worden sein.	0	0	0	0	0	0
+Er ist krank worden.	1	0	1	0	1	0
+Er ist müde worden.	1	0	1	0	1	0
+Er ist Arzt geworden.	0	1	0	1	0	1
+Sie ist verletzt Weltmeisterin geworden.	0	3	0	3	0	3
+Er wird morgen Lehrer werden.	0	1	0	1	0	1
+Er ist gestern im Garten gewesen.	0	1	0	1	0	1
+Er hat verletzt gewonnen.	1	1	1	1	0	0
+Er hat verletzt den Mann gesehen.	0	1	0	1	0	1
+Er hat den Mann verletzt gesehen.	1	1	1	1	0	0
+Er ist gestern eingeschlafen.	2	1	2	1	1	0
+Er ist Lehrer worden.	1	0	1	0	1	0
+Er ist sehr müde geworden.	2	2	2	2	0	0
+Er ist besser geworden.	1	1	1	1	0	0
+Er ist Weltmeister geworden, oder?	1	1	1	1	1	1
+Er ist verletzt Weltmeister geworden, oder?	0	1	0	1	0	1
+Ich bin Lehrer.	1	1	1	1	1	1
+Er ist Lehrer.	1	1	1	1	1	1
+Du bist Lehrer.	1	1	1	1	1	1
+Wir sind Lehrer.	2	2	2	2	0	0
+Ihr seid Lehrer.	1	1	1	1	0	0
+Sie sind Lehrer.	3	3	3	3	0	0
+Er ist Arzt.	0	1	0	1	0	1
+Peter wurde Arzt.	0	1	0	1	0	1
+Maria ist Ärztin geworden.	0	1	0	1	0	1
+Sie ist Mutter geworden.	0	1	0	1	0	1
+Er ist Vater geworden.	0	1	0	1	0	1
+Wir sind Weltmeister geworden.	2	2	2	2	0	0
+Die Mannschaft ist Weltmeister geworden.	1	1	1	1	1	1
+Der Mann wurde Weltmeister.	1	1	1	1	1	1
+Er ist der Lehrer.	2	2	2	2	0	0
+Er hat einen Lehrer gesehen.	1	1	1	1	0	0
+Er hat Lehrer gesehen.	1	1	1	1	0	0
+Er hat Arzt gesehen.	0	0	0	0	0	0
+Er sieht Arzt.	0	0	0	0	0	0
+Arzt schläft.	0	0	0	0	0	0
+Lehrer schläft.	0	0	0	0	0	0
+Lehrer schlafen.	1	1	1	1	0	0
+Er wurde Ärzte.	2	2	2	2	0	0
+Er ist die Ärzte.	2	2	2	2	0	0
+Er wird Lehrer sein.	1	1	1	1	1	1
+Er ist der Vater.	2	2	2	2	0	0
+Er ist gestern Arzt geworden.	0	1	0	1	0	1
+Arzt ist er geworden.	0	1	0	1	0	1
+Er ist guter Lehrer.	1	2	1	2	1	2
+Er ist ein guter Lehrer.	2	2	2	2	0	0
+Arzt.	0	0	0	0	0	0
+Lehrer.	1	1	1	1	0	0
+Ich sah den Arzt.	1	1	1	1	0	0
+Er ist gestern gesund geworden.	3	2	3	2	1	0
+Er ist gestern krank geworden.	3	2	3	2	1	0
+Der Mann ist Arzt und die Frau Lehrerin.	0	0	0	0	0	0
+Er war Lehrer.	1	1	1	1	1	1
+Als Arzt arbeitet er.	1	1	1	1	0	0
+Er ist als Arzt tätig.	2	2	1	1	0	0
+Er arbeitet als Lehrer.	1	1	1	1	0	0
+Der Arzt ist der Lehrer.	2	2	2	2	0	0
+Sie sind Ärzte.	3	3	3	3	0	0
+Er ist Ärzte.	2	2	2	2	0	0
+Er ist Lehrer und Vater.	0	2	0	2	0	2
+Er ist heute in der Schule gewesen.	0	1	0	1	0	1
+Er ist verletzter Weltmeister geworden.	0	3	0	2	0	2
+Er ist verletzt Weltmeister geworden!	0	1	0	1	0	1
+Er hat gestern einen Freund getroffen.	2	1	2	1	2	1
+Gestern hat er den Mann gesehen.	2	1	2	1	1	0
+Er hat den Mann gestern gesehen.	2	1	2	1	1	0
+Sie hat gestern ihre Mutter getroffen.	12	10	12	10	8	6

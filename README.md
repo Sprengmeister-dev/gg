@@ -1,5 +1,7 @@
 # GG 1322 · German Grammar
 
+[Sekundäre Prädikation](docs/secondary.md) · Warum „gestern“ und „dort“ im langen Beispielsatz jeweils nur eine Analyse brauchen.
+
 [Aktueller Entwicklungsstand](docs/garten.md) · Lokale Präpositionalgruppen und freie Relativsätze. Für Kurzantworten wie *Die ich meine.* wird die neue ACE-Option `fallback-parsing-roots` benötigt.
 
 **Deutsche HPSG für ACE.** GG 1322 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.

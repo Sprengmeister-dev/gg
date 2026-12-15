@@ -1497,6 +1497,7 @@ general-h-a-rule-type :=
 ;; Only a locally combined modifier receives this host. A filler
 ;; linked through SLASH has a MOD target but no local sister here.
 general-h-isect-rule-type :=
+    [ SYNSEM.--CLUSTER-ADJ #a, HEAD-DTR.SYNSEM.--CLUSTER-ADJ #a ] &
     ;;; The modifier sees the head through MOD. Neutral classes pass
     ;;; its existing value, other modifiers may license a result.
     [ SYNSEM.--DASS-CUE #cue, NON-HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
@@ -1520,6 +1521,7 @@ general-h-isect-rule-type :=
 ;;; Scope preserves the controller. An intersective modifier can
 ;;; instead form a frame adjunct, as in "so gesehen".
 general-h-scop-rule-type :=
+    [ SYNSEM.--CLUSTER-ADJ #a, HEAD-DTR.SYNSEM.--CLUSTER-ADJ #a ] &
     [ SYNSEM.--DASS-CUE #cue, HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
     [ SYNSEM.LOC.CAT.--SEC-HOST #host,
       HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #host ] &

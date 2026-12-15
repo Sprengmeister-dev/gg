@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -52,12 +52,16 @@ oind-type := *avm* &
 
 anti:= mrs-thing. 
 
-;;; Private agreement for object states. Instantiate the record only
+;;; Private agreement for secondary predicates. Instantiate the record only
 ;;; on events that need it, leaving ordinary events underspecified.
 secondary-state := *avm* &
     [ --STATE-HOLDER individual,
       --STATE-REQ bool,
-      --STATE-OK bool ].
+      --STATE-OK bool,
+      --COP-REQ bool, --COP-OK bool ].
+
+;;; Manner of motion alone supplies no state for a copular host.
+motion-activity-state := secondary-state & [ --COP-OK - ].
 
 ;;; Only events selecting or hosting free dass need this record.
 ;;; Avoid a separate feature on every event in the chart.

@@ -23,8 +23,10 @@ basic-property-adj-le := simple-ref-subj-adj-prd-lex &
 	      reg-keyrel-keysort-lex &
 	      reg-adj-morph-le.
 
-;; Time predicates such as "heute" in "Die Sitzung ist heute".
-time-pred-le := adj-prd-le & [ SYNSEM.LOC.CAT.HEAD.--TIME-PRED + ].
+;;; Pure settings have independent adverbial entries. They remain
+;;; available as complements of a copula and as selected predicates.
+setting-pred-le := adj-prd-le & [ SYNSEM.LOC.CAT.HEAD.--DEPICTIVE - ].
+time-pred-le := setting-pred-le & [ SYNSEM.LOC.CAT.HEAD.--TIME-PRED + ].
 
 adj-prd-abbrev-le := simple-ref-subj-adj-prd-lex &
 		     reg-keyrel-keysort-lex &
@@ -244,11 +246,11 @@ iterative-adv-le := iterative-adv-lex &
 
 ;; At local attachment the temporal modifier can attach to the AP.
 ;; A fronted modifier needs the gap on the raised projection instead.
-;; Keep the block on verbal predicates where a lower gap is available.
+;; The cluster guard blocks adjacency, but allows an intervening complement.
 basic-temp-adv-le :=
                      [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ] &
-                     [ SYNSEM.LOC [ --LOCAL-HOST._V1-HD.PRD -,
-                                    CAT.HEAD.MOD.LOC.CAT.HEAD._V1-HD.--VERBAL-PRD - ] ] &
+                     [ SYNSEM.LOC [ --LOCAL-HOST._V1-HD.--ADJ-PRD -,
+                                    CAT.HEAD.MOD.--CLUSTER-ADJ - ] ] &
 		     intersect-adv-lex &
 		     reg-keyrel-lex.
 
@@ -1063,6 +1065,22 @@ motion-result-verb-le :=
       VCOMP.FIRST.LOC [ CAT.HEAD.SUBJ.FIRST ref-comp-noun-synsem,
                         CONT.KEY adj-rel & [ --MOTION-RESULT + ],
                         --COMPARISON *undef* ] ] ].
+
+;;; Motion activities contrast with changes of state. Preserve the
+;;; individual verb's valence, including course objects and selected PPs.
+motion-activity-lex := verb-reg-subj-lex &
+  [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE motion-activity-state ].
+travel-activity-le := motion-activity-lex & intrans-erg-verb-le.
+transport-activity-le := motion-activity-lex & actor-transitive-le.
+directed-transport-activity-le := motion-activity-lex & np-np-acc-pp-verb-le.
+course-activity-le := motion-activity-lex & course-object-verb-le.
+transitive-motion-activity-le := motion-activity-lex & trans-nerg-str-verb-le.
+
+;;; Contact alone does not change a person or institution.
+;;; Leave other sorts open for abstract results and physical targets.
+contact-transitive-le := trans-nerg-str-verb-le &
+    [ SYNSEM.LOC.CONT [ HOOK.INDEX.--STATE.--STATE-OK #state,
+                        KEY.ARG2.SORT.--CONTACT-RESULT #state ] ].
 
 ;;; This sense supplies no result state of its object on its own.
 nonresult-transitive-le := trans-nerg-str-verb-le &
@@ -2944,7 +2962,13 @@ sein-inf-le :=
 
 
 
-copula-id-verb-le :=
+;;; The holder of an integrated participle on a nominal or PP copula
+;;; is its subject, independent of the category of the complement.
+depictive-copula-lex := sign &
+ [ SYNSEM.LOC [ CAT.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #holder,
+                CONT.HOOK.INDEX.--STATE [ --STATE-HOLDER #holder, --COP-REQ + ] ] ].
+
+copula-id-verb-le := depictive-copula-lex &
 		    copula-id-verb-lex &
 		    reg-keyrel-lex.
 
@@ -3020,6 +3044,12 @@ count-noun-le :=
 		 reg-noun-morph-le &
 		 non-carg-noun-lex &
 		 [synsem.loc.cont [hook.index.mass-unit -]].
+
+;;; Bare roles require the lexical nominative of a predicate.
+;;; Determiners and structural cases do not activate this link.
+role-noun-le := count-noun-le &
+ [ SYNSEM.LOC.CAT.HEAD [ CAS #case,
+     --ROLE [ --ROLE-CASE #case, --ROLE-ONLY +, --ROLE-SG sg, --ROLE-PL pl ] ] ].
 
 generic-count-noun-le := 
 		 std-count-noun-lex &
@@ -4509,7 +4539,7 @@ cop-pp-sein-le :=
 		  [morph <! [head vx-sup-bare] !>].
 
 
-sein-cop-pp-le :=
+sein-cop-pp-le := depictive-copula-lex &
 		 verb-inh-subj-lex &
 		 copula-pp-lex &
 		 [synsem.lkeys.mclass vclass-irr].

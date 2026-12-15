@@ -53,7 +53,7 @@ NEGATIVE = [
 ]
 COUNTS = {
     'Der Mann muss schlafen.': 1,
-    'Ich glaube, dass er morgen kommt.': 2,
+    'Ich glaube, dass er morgen kommt.': 1,
     'Der Mann ist hässlich.': 1,
     'Der Mann ist häßlich.': 1,
     'Der Mann ist bewusstlos.': 1,

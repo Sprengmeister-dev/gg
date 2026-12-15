@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-14 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -1254,7 +1254,7 @@ participle-bse-rule :=
 ;; another adjective cannot supply a second host.
 secondary-predication-lrule :=
                               [ SYNSEM.LOC.CAT.HEAD.--POST-TIME - ] &
-                              [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD verb-head & [ _V1-HD.PRD - ] ] &
+                              [ SYNSEM.LOC.CAT.HEAD.MOD [ --CLUSTER-ADJ -, LOC.CAT.HEAD verb-head & [ _V1-HD.--ADJ-PRD - ] ] ] &
 			      *constr-lrule* &
 			      basic-punct-lrule &
 			      inher-nonloc &

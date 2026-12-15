@@ -10,6 +10,8 @@ import ambiguity
 import asking
 import asking_attachment
 import attachment_roots
+import secondary
+import predicate_roles
 import capitalization
 import comparatives
 import compounds
@@ -72,7 +74,8 @@ def main():
     args = parser.parse_args()
     with (HERE / 'attachment.tsv').open(encoding='utf8') as stream:
         cases = list(csv.DictReader(stream, delimiter='\t'))
-    counts = {**capitalization.ATTACHMENT_COUNTS, **attachment_roots.ATTACHMENT_COUNTS}
+    counts = {**attachment_roots.ATTACHMENT_COUNTS,
+              **secondary.ATTACHMENT_COUNTS}
     tests = [(c['sentence'], counts.get(c['sentence'], int(c['after'])), '') for c in cases] + CONTROLS
     rows = parse(args.ace, args.image, [s for s, _, _ in tests])
     errors = []
@@ -90,7 +93,7 @@ def main():
         if sum(token in mrs for mrs in result) != count:
             errors.append(f'{key}  Expected {count} readings with {token}.')
     for (sentence, _, _), readings in zip(tests, rows):
-        if sentence in counts and any('_gefahr_n_rel' in r for r in readings):
+        if sentence in capitalization.CAPITALIZED_PARTICIPLES and any('_gefahr_n_rel' in r for r in readings):
             errors.append(f'{sentence}  Unexpected noun reading of gefahren.')
         if 'von der Brücke aus' in sentence and not any('_von-aus_p_rel' in mrs for mrs in readings):
             errors.append(f'{sentence}  Missing viewpoint.')
@@ -115,6 +118,8 @@ def main():
     errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
     errors.extend(asking_attachment.check(parse(args.ace, args.image, asking_attachment.SENTENCES, trees=True)))
     errors.extend(attachment_roots.check(parse(args.ace, args.image, attachment_roots.SENTENCES, trees=True)))
+    errors.extend(secondary.check(parse(args.ace, args.image, secondary.SENTENCES, trees=True)))
+    errors.extend(predicate_roles.check(parse(args.ace, args.image, predicate_roles.SENTENCES, trees=True)))
     errors.extend(asking.check(parse(args.ace, args.image, asking.SENTENCES, trees=True)))
     errors.extend(ambiguity.check(parse(args.ace, args.image, ambiguity.SENTENCES, trees=True)))
     errors.extend(coord_series.check(parse(args.ace, args.image, coord_series.SENTENCES, trees=True)))
@@ -129,6 +134,8 @@ def main():
         raise SystemExit('\n'.join(errors))
     print(f'Passed {len(asking_attachment.SENTENCES)} PP attachment and passive cases.')
     print(f'Passed {len(attachment_roots.SENTENCES)} PP attachment and relative clause cases.')
+    print(f'Passed {len(secondary.SENTENCES)} secondary predicate cases.')
+    print(f'Passed {len(predicate_roles.SENTENCES)} bare role and modifier position cases.')
     print(f'Passed {len(asking.SENTENCES)} fragen cases.')
     print(f'Passed {len(ambiguity.SENTENCES)} ambiguity and valence cases.')
     print(f'Passed {len(coord_series.SENTENCES)} extended coordination cases.')

@@ -621,7 +621,11 @@ lpe_+_head :=
 
 noun-or-prd-adj-head := head.
 
-noun-head := [ --NP-EDGE + ] &
+;;; Empty determiners inspect these ports. Only a role lexeme
+;;; connects them to grammatical case and predicate number.
+role-selection := *avm* &
+ [ --ROLE-CASE case, --ROLE-ONLY bool, --ROLE-SG pn, --ROLE-PL pn ].
+noun-head := [ --NP-EDGE +, --ROLE *top* ] &
   noun-or-prep-head &
   cas-type          &
   lpe-head          &
@@ -3737,8 +3741,8 @@ copula-verb-lex :=
 ;; Bare adjective nominalizations in an identity clause need nominal
 ;; spelling. Overt determiners and lexical nouns do not pass this signal.
 copula-id-lex-synsem-syn :=
-  [ LOC.CAT [ SUBJ.FIRST.LOC.ADJ-ORTH capitalized,
-              SUBCAT.LIST.FIRST.LOC.ADJ-ORTH capitalized ] ] &
+  [ LOC.CAT [ SUBJ.FIRST.LOC [ ADJ-ORTH capitalized, UNIAGR.PNG.PN #pn ],
+              SUBCAT.LIST.FIRST.LOC [ ADJ-ORTH capitalized, --ROLE-PN #pn ] ] ] &
   copula-verb-synsem & [
   loc.cat [  subj   < saturated-ref-comp-noun-synsem & [ 
                            loc [cat [ head.cas struc-case,
