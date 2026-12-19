@@ -176,6 +176,11 @@ complete-cle-binary-rule-collect-2-liszt :=
          ]
   ].
 
+;;; Only tight combinations exclude punctuation at the internal boundary.
+;;; Date supplements and other loose time expressions can take a comma.
+contiguous-mw-rule := cle-binary-rule &
+ [ ARGS.FIRST.SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ].
+
 cle-binary-rule-collect-constr-2-liszt :=
   cle-binary-rule &
   collect-constr-2-liszt.
@@ -908,6 +913,7 @@ uhrzeit-3-3 :=
 |#
 
 anfang-naechster-woche-1-type :=
+  contiguous-mw-rule &
   inher-anc-binary &
   inher-nonloc2 &				
   cle-binary-rule-collect-constr-2-liszt & 
@@ -946,6 +952,7 @@ anfang-naechster-woche-1-type :=
 
 
 anfang-naechster-woche-2-type :=
+  contiguous-mw-rule &
 				inher-nonloc2 &				
 				inher-anc-binary &				
 				cle-binary-rule-collect-constr-2-liszt & 
@@ -1386,6 +1393,7 @@ mw-complex-underived-3-rule-prep-2-rule :=
 ;;; A relative calendar day restricts the nominal time interval.
 ;;; The complex adjunct locates the event within that interval.
 deictic-day-part-rule :=
+  contiguous-mw-rule &
  cle-binary-rule-collect-constr-2-liszt &
  [ SYNSEM complete-mod-adv-synsem &
    [ --DASS-CUE #cue, QUE <! !>, NONLOC undef-nonlocs,
@@ -1407,8 +1415,11 @@ deictic-day-part-rule :=
 ;;; Intensify the amount predication in the determiner, preserving
 ;;; the quantifier, its restriction and the selected noun's agreement.
 degree-quantity-det-rule :=
+  contiguous-mw-rule &
  cle-binary-rule-collect-2-liszt &
- [ SYNSEM det-synsem &
+ ; The determiner also needs its noun immediately after the quantity.
+ [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ],
+   SYNSEM det-synsem &
     [ LEX -, NONLOC undef-nonlocs, QUE <! !>,
       LOC [ CAT #cat, UNIAGR #agr, CONT [ HOOK #hook, KEY #q ] ] ],
    ARGS < [ SYNSEM intersect-a-adv-v-grad-part-synsem &

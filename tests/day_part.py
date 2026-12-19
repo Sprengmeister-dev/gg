@@ -12,7 +12,22 @@ NEGATIVE = ['Ich esse heute abend Rotkraut.', 'Ich esse heute Abend sehr das Rot
             'Ich esse heute Abend sehr viel rotkraut.', 'Ich esse heute Abend Hund.',
             'Ich esse heute Abende Rotkraut.', 'Er schläft oft Abend.',
             'Heute Woche esse ich Rotkraut.', 'Ich esse sehr das Rotkraut.']
+NEGATIVE += [
+    'Ich esse heute Abend sehr, viel Rotkraut.',
+    'Ich esse heute Abend sehr, wenig Rotkraut.',
+    'Ich esse heute Abend sehr viel, Rotkraut.',
+    'Ich esse heute, Abend sehr viel Rotkraut.',
+    'Er kommt Anfang, nächster Woche.',
+]
+NEGATIVE += [f'{day.capitalize()}, {part} esse ich sehr viel Rotkraut.'
+             for day in DAYS for part in PARTS]
+# Loose apposition can still yield independent readings for a number and a noun.
+BAD_UNIT = 'Er hat zehn, Euro.'
 POSITIVE = {
+    'Er hat zehn Euro.': 'cardinal-noun',
+    'Er kommt Anfang nächster Woche.': 'no-spr-relational-time-noun-mod',
+    'Er kommt heute Abend, obwohl es regnet.': 'heute-day-part',
+    'Ich esse heute Abend sehr viel Rotkraut, aber er isst wenig.': 'degree-viel-det',
     'Heute Abend ist er sehr müde.': 'heute-day-part',
     'Gestern Abend war ich im Kino.': 'gestern-day-part',
     'Ich esse Rotkraut.': '_rotkraut_n_rel',
@@ -33,12 +48,14 @@ POSITIVE = {
     'Heute esse ich.': '_heute_a_rel',
     'Der Abend ist schön.': '_Abend_n_rel',
 }
-SENTENCES = list(GRID) + NEGATIVE + list(POSITIVE)
+SENTENCES = list(GRID) + NEGATIVE + list(POSITIVE) + [BAD_UNIT]
 
 
 def check(rows):
     errors = []
     for s, readings in zip(SENTENCES, rows):
+        if s == BAD_UNIT and any(' cardinal-noun ' in r for r in readings):
+            errors.append(f'{s} Unit rule crossed a comma.')
         if s in NEGATIVE and readings:
             errors.append(f'{s} Unexpected reading.')
         if s in POSITIVE and not any(POSITIVE[s] in r for r in readings):

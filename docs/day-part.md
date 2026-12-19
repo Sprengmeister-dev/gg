@@ -14,4 +14,10 @@ Die transitiven Einträge für *essen*, *fressen* und *trinken* lassen keine unm
 
 Die beiden aus dem deutschen Wiktionary importierten Bedeutungen von *Rotkraut* und *Blaukraut* als zubereitetes Gemüsegericht erhalten die Sorte `food` und die Stofflesart. Die abweichende Bedeutung von *Blaukraut* als Bezeichnung für Rotkohl bleibt unverändert. Der Importer und das erzeugte Lexikon enthalten dieselbe Änderung.
 
-[Regressionstests mit Rollen- und Skopusbezügen](../tests/day_part.py)
+## Wo darf ein Komma stehen?
+
+Die Regel `contiguous-mw-rule` verlangt, dass der erste Bestandteil ohne Satzzeichen endet. Das gilt für *heute Abend*, *sehr viel*, *sehr wenig*, *Anfang nächster Woche* und die Verbindung von Zahl und Einheit wie in *zehn Euro*. Der zusammengesetzte Determinierer darf auch selbst nicht mit einem Komma enden. Damit scheiden sowohl *sehr, viel Rotkraut* als auch *sehr viel, Rotkraut* aus.
+
+Eine vollständige Zeitangabe darf dagegen vor einem Komma stehen, etwa in *Er kommt heute Abend, obwohl es regnet.* Bei *zehn, Euro* schließt die Beschränkung die Analyse als Mengenangabe aus. Die Grammatik kann *Euro* weiterhin als lockere Apposition analysieren.
+
+[Regressionstests für Zeichensetzung, Rollen und Skopus](../tests/day_part.py)

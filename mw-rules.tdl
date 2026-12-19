@@ -190,6 +190,7 @@ von-bis :=
 
 
 cardinal-noun :=
+  contiguous-mw-rule &
 		cle-binary-rule-collect-constr-2-liszt &
 		[synsem complete-ref-comp-noun-synsem &
 			[ LOC [anc [self <! !>,
