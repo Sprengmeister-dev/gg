@@ -1072,3 +1072,300 @@ zorn-emotion-n := abstract-common-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-m, KEYREL "_zorn_n_rel",
                   KEYSORT abstract, MCLASS nclass-1_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; Independent nominal senses. Preserve clausal and infinitival selectors.
+annahme-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Annahme" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_annahme_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ansicht-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ansicht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_ansicht_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anstrengung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anstrengung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_anstrengung_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anweisung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anweisung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_anweisung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+arbeitsgelegenheit-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Arbeitsgelegenheit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_arbeitsgelegenheit_n_rel",
+                    KEYSORT situation,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bestrebung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bestrebung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_bestrebung_n_rel",
+                    KEYSORT anything,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+betriebsartumschaltung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Betriebsartumschaltung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_betriebsartumschaltung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+dimensionierung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Dimensionierung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_dimensionierung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+eigentumsvorbehalt-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Eigentumsvorbehalt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                    KEYREL "_eigentumsvorbehalt_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+einschraenkung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Einschränkung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_einschränkung_n_rel",
+                    KEYSORT property,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+einsichtnahme-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Einsichtnahme" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_einsichtnahme_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+erwartung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Erwartung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_erwartung_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gebrauchsanweisung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gebrauchsanweisung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_gebrauchsanweisung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+geiselnahme-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Geiselnahme" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_geiselnahme_n_rel",
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gelegenheit-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gelegenheit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_gelegenheit_n_rel",
+                    KEYSORT situation,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gewaehr-nn-scomp-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gewähr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-f,
+                    KEYREL "_gewähr_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-7_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+grossansicht-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Großansicht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_großansicht_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+grundvoraussetzung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Grundvoraussetzung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_grundvoraussetzung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kenntnisnahme-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kenntnisnahme" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_kenntnisnahme_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nachnahme-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Nachnahme" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_nachnahme_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nachteil-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Nachteil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                    KEYREL "_nachteil_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+notwendigkeit-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Notwendigkeit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_notwendigkeit_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+option-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Option" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_option_n_rel",
+                    KEYSORT mental_sit,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verbannung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Verbannung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_verbannung_n_rel",
+                    KEYSORT situation,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vermerk-nn-scomp-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vermerk" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                    KEYREL "_vermerk_n_rel",
+                    KEYSORT communicat_infoc_poly,
+                    MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+voraussetzung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Voraussetzung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_voraussetzung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorbehalt-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vorbehalt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                    KEYREL "_vorbehalt_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorgabe-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vorgabe" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_vorgabe_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorteil-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vorteil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                    KEYREL "_vorteil_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wunder-nn-scomp-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wunder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                    KEYREL "_wunder_n_rel",
+                    KEYSORT abstr_sit_poly,
+                    MCLASS nclass-2_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zugangsvoraussetzung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zugangsvoraussetzung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_zugangsvoraussetzung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zulassungsvoraussetzung-n-independent := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zulassungsvoraussetzung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                    KEYREL "_zulassungsvoraussetzung_n_rel",
+                    KEYSORT abstract,
+                    MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nominal-café-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Café" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_café_n_rel",
+                   KEYSORT institution, MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nominal-reader-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Reader" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_reader_n_rel",
+                   KEYSORT instrument, MCLASS nclass-2_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nominal-chipsatz-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Chipsatz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_chipsatz_n_rel",
+                   KEYSORT instrument, MCLASS nclass-1_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nominal-werft-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Werft" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_werft_n_rel",
+                   KEYSORT institution, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Technical module vs. masculine mathematical Modul.
+modul-component-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Modul" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_modul_n_component_rel",
+                   KEYSORT thing, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unter-eigentumsvorbehalt-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_eigentumsvorbehalt_n_rel" ].
+unter-vorbehalt-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vorbehalt_n_rel" ].
+
+unter-eigentumsvorbehalt-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_eigentumsvorbehalt_n_rel" ].
+unter-vorbehalt-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vorbehalt_n_rel" ].

@@ -70,7 +70,7 @@ def linked(row, chain):
            for p, body in re.findall(r'\[ ([^ <]+)<-?\d+:-?\d+> ([^\]]+)\]', simple)]
     qeq = set(re.findall(r'(h\d+) qeq (h\d+)', simple))
     links = [a for p, a in eps if p == 'compound_rel']
-    if len(links) != len(chain)-1 or len(re.findall(r'\bnn-\w+_infl_rule ', tree)) != len(links):
+    if len(links) != len(chain)-1 or len(re.findall(r'\bnn-[\w-]+_infl_rule ', tree)) != len(links):
         return False
     for right, left in zip(chain, chain[1:]):
         if not any((r['LBL'], r['ARG0'], l['ARG0']) == (c['LBL'], c['ARG1'], c['ARG2'])
@@ -105,7 +105,7 @@ def productivity(parse, ace, image):
     source = (root/'compound-inflr.tdl').read_text()
     words = set(re.findall(r'STEM < "([^"]+)" >', (root/'lexicon.tdl').read_text()))
     forms = re.findall(r'%prefix \(\* (\w+)\)\s+compound-stem-lrule .*?PRED "([^"]+)"', source)
-    assert len(forms) == source.count('_infl_rule :=') > 0
+    assert len(forms) + source.count(' hyphen-join-lrule &') == source.count('_infl_rule :=') > 0
     heads = [('Die','messe'), ('Das','museum'), ('Der','bericht'),
              ('Die','datenbank'), ('Das','projekt'), ('Der','film')]
     test = {}

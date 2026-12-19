@@ -92,6 +92,19 @@ quoted_mention_before_compound_lfr := lexical_filtering_rule &
   +OUTPUT < >, +POSITION "C1<I1<C2" ].
 
 ;; Prefer a stored noun or proper name in the same cell.
+;;; Prefer the stored right head if the same outer modifier and
+;;; agreement are available without another internal decomposition.
+preserve_stored_hyphen_head_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +,
+               SYNSEM compound-noun-synsem &
+                 [ LOC [ UNIAGR #agr,
+                         CONT.RELS.LIST < [ ], [ ], [ PRED #left ], [ ] > ] ] ] >,
+  +INPUT < [ ORTH.FIRST ^.*-.*$,
+             SYNSEM compound-noun-synsem &
+               [ LOC [ UNIAGR #agr,
+                       CONT.RELS.LIST < [ ], [ ], [ ], [ ], [ ], [ PRED #left ], [ ] > ] ] ] >,
+  +OUTPUT < >, +POSITION "I1@C1" ].
+
 stored_noun_before_compound_lfr := lexical_filtering_rule &
 [ +CONTEXT < [ LR.LR_INFLECTED +,
                TOKENS.+LIST < [ +TRAIT native_trait ] >,
@@ -577,3 +590,8 @@ address_before_title_lfr := lexical_filtering_rule &
    +INPUT < [ SYNSEM.LOC.CONT.KEY named_ep & [ CARG ^[[:upper:]][[:lower:]]+$ ],
                TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
    +OUTPUT < >, +POSITION "I1@C1, C1@I1, I1<C2" ].
+
+;;; The acronym keeps its capitals before inflectional -s (PCs).
+ordinary_case_acronym_lfr := case_filter &
+ [ +INPUT < [ ORTH.CLASS.+CASE capitalized+lower,
+              SYNSEM common-noun-synsem-sem & [ LKEYS.KEYREL ^_pc_n_rel$ ] ] > ].

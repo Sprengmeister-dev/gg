@@ -1983,7 +1983,8 @@ nclass_-u := nclass & [U -].
 
 nclass-0 := nclass_-u. 
 
-nclass-1 := 
+nclass-1 := nclass-e-plural.
+nclass-e-plural :=
 	    nclass-pl-1 & 
 	    nclass-1+3+4+5 & 
 	    nclass-1+2+3+4 &
@@ -2010,8 +2011,9 @@ nclass-4 :=
 	    nclass-1+3+4+5 & 
 	    nclass-1+2+3+4.
 
-nclass-5 := 
-	    nclass-pl-5 & 
+nclass-gen-pl-s := nclass-pl-5.
+nclass-5 :=
+            nclass-gen-pl-s &
 	    nclass-1+3+4+5.
 
 nclass-6 := nclass-sg-2 & 
@@ -2294,3 +2296,9 @@ nclass-invariant-sg := nclass-full-form & [ UNIAGR c-s-g ].
 
 ;;; Selected -ismus nouns additionally license a count plural in -ismen.
 nclass-ismus := nclass-full-form & [ --BASE-AGR c-s-m ].
+
+;;; Both -e and -s plurals, with a single shared singular.
+nclass-labor := nclass-e-plural & nclass_-u & nclass_-e.
+
+;;; Service and its masculine compounds allow both genitive realizations.
+nclass-service := nclass-full-form & nclass-gen-pl-s & [ --BASE-AGR c-s-m ].

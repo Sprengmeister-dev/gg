@@ -1821,3 +1821,145 @@ nn-zwangs_infl_rule :=
 nn-ärzte_infl_rule :=
 %prefix (* ärzte)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_arzt_n_rel" ].
+
+nn-mail_infl_rule :=
+%prefix (* mail)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mail_n_rel" ].
+
+;;; Hyphenated combining forms. Each multiword modifier denotes one concept.
+
+nn-hyph-peer-to-peer_infl_rule :=
+%prefix (* peer-to-peer-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_peer-to-peer_n_rel" ].
+
+nn-hyph-set-top_infl_rule :=
+%prefix (* set-top-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_set-top_n_rel" ].
+
+nn-hyph-end-to-end_infl_rule :=
+%prefix (* end-to-end-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_end-to-end_n_rel" ].
+
+nn-hyph-open-source_infl_rule :=
+%prefix (* open-source-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_open-source_n_rel" ].
+
+nn-hyph-client-server_infl_rule :=
+%prefix (* client-server-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_client-server_n_rel" ].
+
+nn-hyph-internet_infl_rule :=
+%prefix (* internet-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_internet_n_rel" ].
+
+nn-hyph-online_infl_rule :=
+%prefix (* online-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_online_n_rel" ].
+
+nn-hyph-news_infl_rule :=
+%prefix (* news-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_news_n_rel" ].
+
+nn-hyph-server_infl_rule :=
+%prefix (* server-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_server_n_rel" ].
+
+nn-hyph-linux_infl_rule :=
+%prefix (* linux-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_linux_n_rel" ].
+
+nn-hyph-dvd_infl_rule :=
+%prefix (* dvd-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dvd_n_rel" ].
+
+nn-hyph-digital_infl_rule :=
+%prefix (* digital-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_digital_n_rel" ].
+
+nn-hyph-web_infl_rule :=
+%prefix (* web-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_web_n_rel" ].
+
+nn-hyph-cloud_infl_rule :=
+%prefix (* cloud-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_cloud_n_rel" ].
+
+nn-hyph-netz_infl_rule :=
+%prefix (* netz-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_netz_n_rel" ].
+
+nn-hyph-smartphone_infl_rule :=
+%prefix (* smartphone-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_smartphone_n_rel" ].
+
+nn-hyph-mobilfunk_infl_rule :=
+%prefix (* mobilfunk-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mobilfunk_n_rel" ].
+
+nn-hyph-datenbank_infl_rule :=
+%prefix (* datenbank-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_datenbank_n_rel" ].
+
+nn-hyph-e-mail_infl_rule :=
+%prefix (* e-mail-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_e-mail_n_rel" ].
+
+nn-hyph-mail_infl_rule :=
+%prefix (* mail-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mail_n_rel" ].
+
+nn-hyph-streaming_infl_rule :=
+%prefix (* streaming-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_streaming_n_rel" ].
+
+nn-hyph-desktop_infl_rule :=
+%prefix (* desktop-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_desktop_n_rel" ].
+
+nn-hyph-bluetooth_infl_rule :=
+%prefix (* bluetooth-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bluetooth_n_rel" ].
+
+nn-hyph-wlan_infl_rule :=
+%prefix (* wlan-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wlan_n_rel" ].
+
+nn-hyph-usb_infl_rule :=
+%prefix (* usb-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_usb_n_rel" ].
+
+nn-hyph-html_infl_rule :=
+%prefix (* html-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_html_n_rel" ].
+
+nn-hyph-pdf_infl_rule :=
+%prefix (* pdf-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pdf_n_rel" ].
+
+nn-hyph-gps_infl_rule :=
+%prefix (* gps-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gps_n_rel" ].
+
+nn-hyph-ki_infl_rule :=
+%prefix (* ki-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ki_n_rel" ].
+
+nn-hyph-vpn_infl_rule :=
+%prefix (* vpn-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vpn_n_rel" ].
+
+nn-hyph-gprs_infl_rule :=
+%prefix (* gprs-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gprs_n_rel" ].
+
+nn-hyph-cd-rom_infl_rule :=
+%prefix (* cd-rom-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_cd-rom_n_rel" ].
+
+nn-hyph-download_infl_rule :=
+%prefix (* download-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_download_n_rel" ].
+
+nn-hyph-upload_infl_rule :=
+%prefix (* upload-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_upload_n_rel" ].

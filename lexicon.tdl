@@ -2909,7 +2909,7 @@ abholservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_abholservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 abholung-n := count-noun-le &
@@ -28263,7 +28263,7 @@ arztservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_arztservice_n_rel",
                     KEYSORT institution,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 arzttermin-n := count-noun-le &
@@ -42296,7 +42296,7 @@ babysitter-service-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_babysitterservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-5 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 babywanne-n := count-noun-le &
@@ -72504,7 +72504,7 @@ bringservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_bringservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 brinkmann-ne := proper-noun-name-le &
@@ -74866,7 +74866,7 @@ buergerservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_bürgerservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 buergerstiftung-n := count-noun-le &
@@ -81449,7 +81449,7 @@ chinesisch-n := count-noun-le &
                     KEYAGR c-n-n,
                     KEYREL "_chinesisch_n_rel",
                     KEYSORT field,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-invariant-sg ],
    TOKENS.+LIST *native-trait-list* ].
 
 chioccioli-ne := proper-noun-name-le &
@@ -95688,7 +95688,7 @@ doctorservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_doctorservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-5 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 documenta-ne := proper-noun-name-le &
@@ -115531,7 +115531,7 @@ energieberatungsservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_energieberatungsservice_n_rel",
                     KEYSORT anything,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 energieeffizienz-n := count-noun-le &
@@ -132819,7 +132819,7 @@ fahrservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_fahrservice_n_rel",
                     KEYSORT anything,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 fahrspuren-n := count-noun-le &
@@ -146561,7 +146561,7 @@ forschungslabor-n := count-noun-le &
                     KEYAGR c-n-n,
                     KEYREL "_forschungslabor_n_rel",
                     KEYSORT institution,
-                    MCLASS nclass-1_-u ],
+                    MCLASS nclass-labor ],
    TOKENS.+LIST *native-trait-list* ].
 
 forschungslandschaft-n := mass-noun-le &
@@ -147374,7 +147374,7 @@ fotolabor-n := count-noun-le &
                     KEYAGR c-n-n,
                     KEYREL "_fotolabor_n_rel",
                     KEYSORT nongeo_location,
-                    MCLASS nclass-1_-u_-e ],
+                    MCLASS nclass-labor ],
    TOKENS.+LIST *native-trait-list* ].
 
 fotomotiv-n := count-noun-le &
@@ -148136,7 +148136,7 @@ franc-n := currency-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYREL franc_rel,
                     KEYSORT thing,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
 francaise-ne := proper-noun-le &
@@ -158300,7 +158300,7 @@ geburtstagsservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_geburtstagsservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 geburtsurkunde-n := count-noun-le &
@@ -223042,7 +223042,7 @@ kartenservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_kartenservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-2_-u ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 kartensicherung-n := count-noun-le &
@@ -227144,7 +227144,7 @@ kinderservice-n := count-noun-le &
                     KEYAGR c-s-m,
                     KEYREL "_kinderservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-3 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 kindersitz-n := count-noun-le &
@@ -246039,13 +246039,13 @@ kundenschutzverordnung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kundenservice-n := count-noun-le &
+kundenservice-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kundenservice" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kundenservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 kundentermin-n := count-noun-le &
@@ -248531,7 +248531,7 @@ labor-n := count-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
                     KEYREL "_labor_n_rel",
-                    MCLASS nclass-1_-u ],
+                    MCLASS nclass-labor ],
    TOKENS.+LIST *native-trait-list* ].
 
 laboratorium-n := count-noun-le &
@@ -314578,12 +314578,12 @@ pc-monitor-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 pc-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Pc" >,
+ [ MORPH.LIST.FIRST.STEM < "PC" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_pc_n_rel",
                     KEYSORT instrument,
-                    MCLASS nclass-1_-u ],
+                    MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
 pc-pionier-n := count-noun-le &
@@ -314954,7 +314954,7 @@ pendant-n := count-noun-le &
                     KEYAGR c-n-n,
                     KEYREL "_pendant_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
 pendelbus-n := count-noun-le &
@@ -372974,7 +372974,7 @@ sekretariatsservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_sekretariatsservice_n_rel",
                     KEYSORT anything,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 sekretariatssitz-n := count-noun-le &
@@ -375724,13 +375724,13 @@ service-industrie-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-service-n := count-noun-le &
+service-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Service" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_service_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 service-team-n := count-noun-le &
@@ -376722,7 +376722,7 @@ shuttle-service-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_shuttle-service_n_rel",
                     KEYSORT situation,
-                    MCLASS nclass-5 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 shuttlebus-n := count-noun-le &
@@ -400301,7 +400301,7 @@ strandservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_strandservice_n_rel",
                     KEYSORT anything,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 strandspaziergang-n := count-noun-le &
@@ -403571,7 +403571,7 @@ stundenservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_stundenservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 stundentafel-n := count-noun-le &
@@ -411843,7 +411843,7 @@ telefonservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_telefonservice_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-2_-u ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 telefonueberwachung-n := count-noun-le &
@@ -414090,7 +414090,7 @@ thailaendisch-n := count-noun-le &
                     KEYAGR c-n-n,
                     KEYREL "_thailändisch_n_rel",
                     KEYSORT field,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-invariant-sg ],
    TOKENS.+LIST *native-trait-list* ].
 
 thailand-nn := proper-noun-le &
@@ -470594,7 +470594,7 @@ waescheservice-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_wäscheservice_n_rel",
                     KEYSORT anything,
-                    MCLASS nclass-10 ],
+                    MCLASS nclass-service ],
    TOKENS.+LIST *native-trait-list* ].
 
 waeschewechsel-n := count-noun-le &

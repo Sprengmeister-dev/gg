@@ -1335,7 +1335,12 @@ fak-trans-det-ref-comp-noun-synsem-syn :=
 
 count-noun-synsem-syn := intr-det-ref-comp-noun-synsem-syn.
 
+;;; Classification by an ordinary noun or a lexical compound. Keep
+;;; the latter's multi-relation semantics out of the singleton type.
+nominal-classifier-synsem := ref-comp-noun-synsem.
+
 count-noun-synsem :=
+  nominal-classifier-synsem &
   count-noun-synsem-syn &
   count-noun-synsem-sem .
 

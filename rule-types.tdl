@@ -3228,8 +3228,10 @@ enge-apposition-rule-type :=
 			    cas-agree-apposition-rule-type &
 			    appos-nodash-mrs-rule-type &
 			    no-commapair-binary-rule-type &
-			    [ ARGS < [ synsem count-noun-synsem & 
-					     [phrase -,
+			    [ ARGS < [ synsem nominal-classifier-synsem &
+					     [ LOC [ CAT.SUBCAT <! !>,
+                                                     CONT.HOOK.INDEX.SORT non-mass ],
+                                               phrase -,
 					      lex    + ]
 					     ],
 				     [ synsem complete-noun-synsem & 

@@ -1,5 +1,12 @@
 # Changelog
 
+## GG 1335 · 2026-12-19
+
+Repair [noun paradigms and independent nominal senses](docs/nominal-heads.md).
+Extend right-headed composition to 34 licensed hyphenated modifiers and retain
+close apposition with names. Include 256 regression cases and UD diagnostics.
+Independent changes by Nicolai Kilian.
+
 ## GG 1334 · 2026-12-19
 
 License [3,083 additional bare abstract noun senses](docs/abstract-nouns.md) and refine singular and plural inflection. Include a sense inventory, corpus extraction script, quantified subject probes and 54 contrasts. Independent changes by Nicolai Kilian.

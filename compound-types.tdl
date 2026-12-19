@@ -1,17 +1,23 @@
 ;;; Nominal stem compounding. SPDX-License-Identifier: LGPLLR
 ;;; Keep ref-comp-noun-synsem as the modification target, but avoid
 ;;; common-noun-sem-type's singleton RELS constraint.
-compound-noun-synsem := ref-comp-noun-synsem &
+compound-noun-synsem := nominal-classifier-synsem &
   [ LOC.CONT nominal-sign-sem-type ].
 
 ;;; A unary lexical construction with one listed combining form.
 ;;; The right stem supplies CAT, inflection and referential HOOK.
 ;;; --NN-SITE starts at that hook and moves left for the next step.
 ;;; Matching U against MCLASS.U orders compounding before umlaut.
-compound-stem-lrule := spell-lrule & basic-punct-lrule & constr-type &
+compound-stem-lrule := nominal-join-lrule &
+  [ TOKENS.+LIST < [ +CLASS alphabetic ] > ].
+
+hyphen-join-lrule := nominal-join-lrule &
+  [ TOKENS.+LIST < [ +CLASS alphanumeric ] > ].
+
+nominal-join-lrule := spell-lrule & basic-punct-lrule & constr-type &
   [ NEEDS-AFFIX +,
     --NN-SITE hook_min & [ LTOP #left, INDEX #y ],
-    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS alphabetic ] >,
+    TOKENS.+LIST < [ +TRAIT native_trait ] >,
     LR #lr & [ LR_INFLECTED -, U #umlaut ],
     MORPH <! [ HEAD #mh, STEM #st, --STEM #st ] !>,
     SYNSEM compound-noun-synsem &

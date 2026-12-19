@@ -128,7 +128,7 @@ nx-g-s+c-p_infl_rule :=
 		   nx_final_infl_lrule &
 		   [needs-affix +,
 		    args <[morph <! [head nxmorph-head & 
-					  [mclass nclass-5 &
+					  [mclass nclass-gen-pl-s &
 						  [uniagr g-n-mn+c-p-mn ]]] !>]>].
 
 nx-c-p_s_infl_rule :=
@@ -466,3 +466,10 @@ nx-ismen_infl_rule :=
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
           [ MCLASS nclass-ismus & [ UNIAGR c-p-m ] ] ] !> ] > ].
+
+nx-labor-s_infl_rule :=
+%suffix (* s)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+      [ MCLASS nclass-labor & [ UNIAGR c-p-n ] ] ] !> ] > ].
