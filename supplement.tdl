@@ -989,3 +989,30 @@ unter-kontrolle-pnc-pred := state-pnc-pred-le &
  [ SYNSEM.LKEYS.--COMPKEY "_kontrolle_n_rel" ].
 unter-verdacht-pnc-pred := state-pnc-pred-le &
  [ SYNSEM.LKEYS.--COMPKEY "_verdacht_n_rel" ].
+
+veranlassen-zu-v := np-np-acc-pp-verb-le &
+ [ SYNSEM.LOC.CONT [ HOOK.INDEX.--STATE.--STATE-OK -,
+                     KEY.ARG3.SORT.--OCCURRENCE + ] ] &
+ [ MORPH.LIST.FIRST.STEM < "veranlass" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPFORM zu-pform,
+                  --OCOMPOPT -, --SUBJOPT -,
+                  KEYREL "_veranlassen_v_n-a-zu-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zur-apprart-comp := comp-def-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "zur" >,
+   SYNSEM.LKEYS [ --COMPAGR d-s-f, KEYAGR d-n-g, KEYFORM zu-pform,
+                   KEYREL _zu_p_sel_rel, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The accusative is the understood subject of the infinitive.
+veranlassen-inf-v := object-control-inf-str-verb-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.REST.FIRST.LOC
+     [ CAT [ HEAD.CAS struc-acc, GF gf-obj ], UNIAGR a-n-g & [ CAS struc-acc ] ] ] &
+ [ MORPH.LIST.FIRST.STEM < "veranlass" >,
+   SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK -,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -,
+                  KEYREL "_veranlassen_v_n-a-h-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].

@@ -118,6 +118,7 @@
 ;:include "tiger.tdl".
 :include "lexicon.tdl".
 :include "supplement.tdl".
+:include "infinitives.tdl".
 :include "wiktionary.tdl".
 :include "quoted-lex.tdl".
 :include "GG.main.new.tdl".

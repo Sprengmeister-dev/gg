@@ -4438,3 +4438,18 @@ support-object-rule := empty-det-rule-type &
      CAT.HEAD.CAS support-acc ],
    C-CONT.RELS <! [ PRED "udef_q_rel" ] !>,
    ARGS.FIRST.SYNSEM.LOC [ CAT.SPR.FIRST.LOC.CAT.DROP-DET -, UNIAGR a-s-g ] ].
+
+singular-determination-rule :=
+  [ SYNSEM [ --QUANTITY-EDGE #free, LOC.CONT.HOOK.INDEX.SORT.--FREE-QUANTITY #free ] ] &
+  [ SYNSEM.LOC.--ROLE-PN #pn, RESTR-COLL.EMBEDDED-ONLY #only,
+    ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE
+        [ --ROLE-CASE lex-nom, --ROLE-ONLY #only, --ROLE-SG #pn,
+          --ROLE-BARE + ] ] &
+  [ SYNSEM.LOC.--BARE-SG-GENDER #gender,
+    ARGS.FIRST.SYNSEM.LOC.--ADJ-N-GENDER #gender ] &
+  empty-det-rule-type &
+  [ C-CONT.RELS <! [ PRED "udef_q_rel" ] !>,
+    ARGS.FIRST.SYNSEM.LOC [ CONT.KEY non_carg_rel, UNIAGR c-s-g ] ].
+
+bare-abstract-subject-rule := singular-determination-rule &
+ [ ARGS.FIRST.SYNSEM.LOC [ UNIAGR n-s-g, CAT.SPR.FIRST.LOC.CAT.DROP-DET - ] ].

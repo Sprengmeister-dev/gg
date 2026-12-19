@@ -6271,3 +6271,9 @@ state-pnc-pred-le := px-p-prfx-form & prep-sign & reg-comp-lex &
       LOC.CONT.KEY pnc-state-rel &
        [ ARG1 [ PNG #agr, SORT #sort ], ARG2.SORT #nsort ] ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; Simple infinitives denote event kinds, including bare singulars.
+infinitive-event-le := deverbal-noun-le &
+ [ SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-n, KEYSORT action_sit,
+                   MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].

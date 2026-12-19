@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1332 · 2026-12-19
+
+Add [infinitive conversion, bare pressure readings and the valence of *veranlassen*](docs/infinitives.md). Include 410 derived nominal entries, selected *zur*, accusative control and regression tests. Independent changes by Nicolai Kilian.
+
 ## GG 1331 · 2026-12-19
 
 Combine relative days with parts of the day and attach degree modifiers to quantity determiners. Update the mass readings of *Rotkraut* and *Blaukraut* in the dictionary and importer. Extend bare singular licensing in prepositional and support verb constructions. See [day parts and quantities](docs/day-part.md) and [bare nominal groups](docs/pnc.md).

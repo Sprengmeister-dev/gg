@@ -1,5 +1,7 @@
 # Regression tests
 
+[infinitives.py](infinitives.py) checks 454 inputs for [infinitive conversion, pressure readings and verb valence](../docs/infinitives.md).
+
 [pnc.py](pnc.py) checks 216 inputs covering selection of bare nominal projections, support verbs, overt determiners, modifier agreement and semantic argument sharing. See the [analysis and corpus audit](../docs/pnc.md).
 
 [proper_names.py](proper_names.py) checks 134 inputs covering contextual Roman numerals, name inflection, agreement, lexical priority, titles, double surnames and MRS arguments. See the [analysis and corpus comparison](../docs/proper-names.md).

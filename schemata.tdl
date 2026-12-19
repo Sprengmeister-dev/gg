@@ -139,22 +139,25 @@ support-abstand := support-object-rule &
 support-bezug := support-object-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bezug_n_rel" ].
 
-empty-det-sg :=
-  [ SYNSEM [ --QUANTITY-EDGE #free, LOC.CONT.HOOK.INDEX.SORT.--FREE-QUANTITY #free ] ] &
-  [ SYNSEM.LOC.--ROLE-PN #pn, RESTR-COLL.EMBEDDED-ONLY #only,
-    ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE
-        [ --ROLE-CASE lex-nom, --ROLE-ONLY #only, --ROLE-SG #pn,
-          --ROLE-BARE + ] ] &
-  [ SYNSEM.LOC.--BARE-SG-GENDER #gender,
-    ARGS.FIRST.SYNSEM.LOC.--ADJ-N-GENDER #gender ] &
-	       empty-det-rule-type &
-	       [c-cont.rels <! [PRED "udef_q_rel"] !>, 
-		ARGS < [ synsem.loc [ cont.key non_carg_rel,
-				      cat.spr < [ loc.cat.drop-det + ] >,
-				      uniagr c-s-g
-					       ]]>].
+empty-det-sg := singular-determination-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CAT.SPR.FIRST.LOC.CAT.DROP-DET + ].
 
-
+bare-druck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_druck_n_pressure_rel" ].
+bare-zeitdruck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_zeitdruck_n_rel" ].
+bare-kostendruck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_kostendruck_n_pressure_rel" ].
+bare-leistungsdruck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_leistungsdruck_n_rel" ].
+bare-konkurrenzdruck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_konkurrenzdruck_n_rel" ].
+bare-leidensdruck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_leidensdruck_n_pressure_rel" ].
+bare-wettbewerbsdruck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_wettbewerbsdruck_n_pressure_rel" ].
+bare-nachfragedruck := bare-abstract-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_nachfragedruck_n_rel" ].
 
 empty-det-pl :=
   [ SYNSEM.LOC.--ROLE-PN #pn, ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE.--ROLE-PL #pn ] &

@@ -445895,7 +445895,9 @@ veranlagungszeitraum-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; The thing arranged is an occurrence, distinct from a person induced to act.
 veranlassen-vvfin := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG2.SORT.--OCCURRENCE + ] &
  [ MORPH.LIST.FIRST.STEM < "veranlass" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,

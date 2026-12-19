@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1331. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1332. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -9,6 +9,7 @@ import subprocess
 import ambiguity
 import bare_singular
 import pnc
+import infinitives
 import proper_names
 import asking
 import asking_attachment
@@ -138,6 +139,7 @@ def main():
     errors.extend(hoehle.check(parse(args.ace, args.image, hoehle.SENTENCES, trees=True)))
     errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
+    errors.extend(infinitives.check(parse(args.ace, args.image, infinitives.SENTENCES)))
     errors.extend(pnc.check(parse(args.ace, args.image, pnc.SENTENCES, trees=True)))
     errors.extend(proper_names.check(parse(args.ace, args.image, proper_names.SENTENCES, trees=True)))
     errors.extend(bare_singular.check(parse(args.ace, args.image, bare_singular.SENTENCES)))
@@ -152,6 +154,7 @@ def main():
         raise SystemExit('\n'.join(errors))
     print(f"Passed {len(day_part.SENTENCES)} day part and quantity cases.")
     print(f"Passed {len(stay.SENTENCES)} stay and modifier cases.")
+    print(f"Passed {len(infinitives.SENTENCES)} conversion, abstract and valence cases.")
     print(f"Passed {len(pnc.SENTENCES)} bare PP and support verb cases.")
     print(f"Passed {len(proper_names.SENTENCES)} proper name cases.")
     print(f"Passed {len(bare_singular.SENTENCES)} bare singular cases.")
