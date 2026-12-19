@@ -458,4 +458,11 @@ nx-dict-a-p_infl_rule :=
 nx-hyphen_infl_rule := nx_final_infl_lrule &
  [ NEEDS-AFFIX -, MORPH <! [ STEM #s ] !>,
    ARGS < [ MORPH <! [ STEM #s, HEAD nxmorph-head &
-          [ MCLASS nclass-hyphen ] ] !> ] > ].
+          [ MCLASS nclass-full-form & [ UNIAGR #agr, --BASE-AGR #agr ] ] ] !> ] > ].
+
+nx-ismen_infl_rule :=
+%suffix (ismus ismen)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +,
+   ARGS < [ MORPH <! [ HEAD nxmorph-head &
+          [ MCLASS nclass-ismus & [ UNIAGR c-p-m ] ] ] !> ] > ].

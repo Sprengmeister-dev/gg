@@ -2286,4 +2286,11 @@ vx-sup-zu		:= vmorph-inf-head &
 nclass-dict := nclass & [u -].
 
 ;;; Explicit surface paradigm for multi-token nouns (Nicolai Kilian, LGPLLR).
-nclass-hyphen := nclass & [ u - ].
+nclass-full-form := nclass & [ U -, --BASE-AGR *top* ].
+nclass-hyphen := nclass-full-form.
+
+;;; Invariant singular paradigms, e.g. des Absolutismus.
+nclass-invariant-sg := nclass-full-form & [ UNIAGR c-s-g ].
+
+;;; Selected -ismus nouns additionally license a count plural in -ismen.
+nclass-ismus := nclass-full-form & [ --BASE-AGR c-s-m ].

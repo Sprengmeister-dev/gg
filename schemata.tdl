@@ -140,7 +140,8 @@ support-bezug := support-object-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bezug_n_rel" ].
 
 empty-det-sg := singular-determination-rule &
- [ ARGS.FIRST.SYNSEM.LOC.CAT.SPR.FIRST.LOC.CAT.DROP-DET + ].
+ [ ARGS.FIRST.SYNSEM.LOC [ ADJUNCTION #mod,
+      CAT.SPR.FIRST.LOC [ CAT.DROP-DET +, --ABSTRACT-MOD #mod ] ] ].
 
 bare-druck := bare-load-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_druck_n_pressure_rel" ].

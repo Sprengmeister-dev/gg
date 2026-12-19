@@ -1054,3 +1054,21 @@ unter-nachfragedruck-pnc-pred := state-pnc-pred-le &
  [ SYNSEM.LKEYS.--COMPKEY "_nachfragedruck_n_rel" ].
 unter-nachfragedruck-fvg := support-pressure-le &
  [ SYNSEM.LKEYS.--COMPKEY "_nachfragedruck_n_rel" ].
+
+hass-emotion-n := abstract-common-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hass" >,
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-m, KEYREL "_hass_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+stolz-emotion-n := abstract-common-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Stolz" >,
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-m, KEYREL "_stolz_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zorn-emotion-n := abstract-common-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zorn" >,
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-m, KEYREL "_zorn_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].

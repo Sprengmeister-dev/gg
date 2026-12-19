@@ -6296,3 +6296,16 @@ direct-pnc-le := mod-indef-prep-le &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.--DIRECT-PNC + ].
 independent-np-noun-le := count-noun-le &
  [ SYNSEM.LOC [ ADJUNCTION unmodified, CONT.HOOK.INDEX.--DIRECT-PNC - ] ].
+
+;;; Independent non-individuating use alongside the inflected paradigm.
+;;; Keep the ontological sort open, including for singular-only lexemes.
+;;; The optional specifier carries the genitive condition to empty-det-sg.
+abstract-common-synsem := intr-det-ref-comp-noun-synsem-syn &
+ common-noun-synsem-sem.
+abstract-common-noun-le := form-noun-flex & lexical-sign & nocomma-sign &
+ nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+ [ SYNSEM abstract-common-synsem &
+   [ LKEYS.--SUBJOPT +, NONLOC undef-nonlocs_min, QUE <! !>,
+     LOC [ ADJUNCTION unmodified, UNIAGR.CAS.MORPH-CASE.--GEN-MOD #gen,
+           CAT.SPR.FIRST.LOC.--ABSTRACT-MOD #gen,
+           CONT [ KEY std_nom_rel, HOOK.INDEX [ MASS-UNIT -, --DIRECT-PNC - ] ] ] ] ].

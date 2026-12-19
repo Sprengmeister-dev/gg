@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1334 · 2026-12-19
+
+License [3,083 additional bare abstract noun senses](docs/abstract-nouns.md) and refine singular and plural inflection. Include a sense inventory, corpus extraction script, quantified subject probes and 54 contrasts. Independent changes by Nicolai Kilian.
+
 ## GG 1333 · 2026-12-19
 
 Allow [bare load readings in all four cases](docs/abstract-case.md), including fronted objects. Distinguish spatial, scalar and state readings, license genitive *trotz* alongside the dative and distinguish perception from result states. Add 248 regression cases. Independent changes by Nicolai Kilian.

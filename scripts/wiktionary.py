@@ -365,7 +365,16 @@ def summarize():
     print(len(by_word),totals)
 
 
+def abstract_nouns():
+    # A lexical decision belongs to one sense, never to every homograph.
+    with (ROOT / "scripts/abstracts.tsv").open(encoding="utf8") as src:
+        return {(row["lemma"], row["predicate"])
+                for row in csv.DictReader(src, delimiter="\t")
+                if row["source"] == "wiktionary"}
+
+
 def generate(ace, image, covered=None):
+    abstracts = abstract_nouns()
     known = existing()
     # A name, an adverb or a clausal predicate is not evidence for an
     # attributive adjective. Recover only the missing distribution.
@@ -576,7 +585,12 @@ def generate(ace, image, covered=None):
                     ident += "-"+gender[0]+"-"+hashlib.sha256(stem.encode()).hexdigest()[:10]
                 if cls.startswith("nclass-hyphen"):
                     ident += "-"+cls.split()[-2]
-                signs[ident]=(w, f'{ident} := {typ} &\n [ MORPH.LIST.FIRST.STEM < "{literal}" >,\n'
+                # Retain entry IDs and the original inflection table.
+                entry_type = typ
+                if (w, pred) in abstracts and typ in ("count-noun-le", "dict-singular-noun-le"):
+                    entry_type = "abstract-common-noun-le"
+                    keys = [key.replace("--SUBJOPT -", "--SUBJOPT +") for key in keys]
+                signs[ident]=(w, f'{ident} := {entry_type} &\n [ MORPH.LIST.FIRST.STEM < "{literal}" >,\n'
                     f'   SYNSEM.LKEYS [ {", ".join(keys)} ],\n   TOKENS.+LIST {tokens} ].\n')
         if len(signs)>before:
             if is_noun:

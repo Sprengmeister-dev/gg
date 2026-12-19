@@ -1,5 +1,7 @@
 # Regression tests
 
+[abstract_nouns.py](abstract_nouns.py) checks [3,083 additional abstract noun senses](../docs/abstract-nouns.md) and 54 case, argument and inflection controls.
+
 [abstract_case.py](abstract_case.py) checks 248 inputs for [case, determiner omission and selection](../docs/abstract-case.md).
 
 [infinitives.py](infinitives.py) checks 454 inputs for [infinitive conversion, pressure readings and verb valence](../docs/infinitives.md).
