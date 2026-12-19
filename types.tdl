@@ -626,7 +626,20 @@ noun-or-prd-adj-head := head.
 role-selection := *avm* &
  [ --ROLE-CASE case, --ROLE-ONLY bool,
    --ROLE-MOD bool, --ROLE-BARE bool, --ROLE-SG pn, --ROLE-PL pn ].
-noun-head := [ --NP-EDGE +, --ROLE *top* ] &
+;;; Distinguish ordinary determination from measurement of a substance
+;;; or eventuality. Only selected senses constrain the unit dimension.
+nominal-spec-selection := *avm* & [ --DIMENSION ontology ].
+ordinary-spec-selection := nominal-spec-selection.
+measure-spec-selection := nominal-spec-selection.
+;;; Carry argument indices through attributive modification. Only an
+;;; object genitive leaves an independent agent for a durch-PP.
+nominal-argument-frame := *avm*.
+ordinary-nominal-frame := nominal-argument-frame.
+inf-gen-frame := nominal-argument-frame & [ GEN-ARG ref-ind ].
+inf-subject-frame := inf-gen-frame.
+inf-object-frame := inf-gen-frame & [ AGENT-ARG ref-ind ].
+
+noun-head := [ --INF-GEN nominal-argument-frame, --NP-EDGE +, --ROLE *top*, --DURATION-UNIT bool, --SPEC-SELECTION nominal-spec-selection ] &
   noun-or-prep-head &
   cas-type          &
   lpe-head          &
@@ -2393,7 +2406,7 @@ full-preposition-or-postposition-synsem :=
 nbar-preposition-synsem := 
   preposition-synsem & [
   loc.cat.subcat <! ref-comp-noun-synsem & [
-                   loc [ cat [ head lpe_-_head,
+                   loc [ cat [ head lpe_-_head & [ --SPEC-SELECTION ordinary-spec-selection ],
                                spr < det-synsem >,
                                subcat <! !>
                              ],

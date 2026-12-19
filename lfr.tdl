@@ -51,6 +51,19 @@ native_stag_null+native_stag_cons := lexical_filtering_rule &
 
 
 
+;;; Block an invented name after a determiner only when there is
+;;; morphological evidence for the wrong suffix on a known stem.
+unlikely_dative_guess_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ SYNSEM.LOC.CAT.HEAD det-head ],
+             [ SYNSEM mismatched-dative-synsem & [ LEX-COMPLETE + ] ] >,
+  +INPUT < [ SYNSEM.LOC.CAT.HEAD noun-head,
+             TOKENS.+LIST < [ +TRAIT generic_trait, +FORM ^[[:upper:]][[:lower:]]+[[:punct:]]?$ ] > ] >,
+  +OUTPUT < >, +POSITION "C1<I1, C2@I1, I1@C2" ].
+
+discard_dative_diagnostic_lfr := lexical_filtering_rule &
+[ +INPUT < [ SYNSEM mismatched-dative-synsem & [ LEX-COMPLETE + ] ] >,
+  +OUTPUT < > ].
+
 ;;
 ;; A missing or extra s in a high-confidence family is evidence against
 ;; a guessed nominal after a determiner. Preserve native entries, genuine
@@ -404,6 +417,39 @@ strict_case_lower_guess_lfr := lexical_filtering_rule &
 strict_case_initial_lfr := lower_case_filter &
 [ +INPUT < [ ORTH.CLASS.+INITIAL + ] > ].
 
+;;; A stored event paraphrase is redundant where productive conversion
+;;; succeeds. Ordinary result and object nouns remain independent.
+productive_event_before_stored_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ SYNSEM inf-conversion-synsem & [ LOC.CONT.ALTKEY.PRED ^_.*_v_.*_rel$ ] ] >,
+  +INPUT < [ SYNSEM nominalized-noun-synsem & [ LOC.CONT.ALTKEY.PRED ^_.*_n_rel$ ] ] >,
+  +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
+
+;;; The outer compound changes SYNSEM but shares its head with the
+;;; converted stem. Case applies to the entire orthographic word.
+strict_case_conversion_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM inf-event-synsem ] > ].
+
+strict_case_event_compound_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM compound-noun-synsem &
+    [ LOC.CONT.RELS.LIST < [ PRED "nominalization_rel" ], ... > ] ] > ].
+
+;;; A licensed full verb (including a selected particle) wins over
+;;; reinterpreting its prefix as an independent nominal modifier.
+conversion_before_split_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ SYNSEM inf-event-synsem ] >,
+  +INPUT < [ SYNSEM compound-noun-synsem & [ LOC.CAT.HEAD.--INF-GEN inf-gen-frame ] ] >,
+  +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
+
+;;; The same preference for verbal events inside a compound. Match the
+;;; immediate left predicate as well as the full token.
+converted_compound_before_stored_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ SYNSEM compound-noun-synsem &
+    [ LOC [ CAT.HEAD.--INF-GEN inf-gen-frame,
+            CONT.RELS.LIST < [ ], [ ], [ ], [ PRED #left ], ... > ] ] ] >,
+  +INPUT < [ SYNSEM compound-noun-synsem &
+    [ LOC.CONT.RELS.LIST < [ ], [ PRED ^_.*_n_rel$ ], [ ], [ PRED #left ], ... > ] ] >,
+  +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
+
 strict_case_noun_lfr := lower_case_filter &
 [ +INPUT < [ SYNSEM common-noun-synsem ] > ].
 
@@ -591,7 +637,7 @@ address_before_title_lfr := lexical_filtering_rule &
                TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
    +OUTPUT < >, +POSITION "I1@C1, C1@I1, I1<C2" ].
 
-;;; The acronym keeps its capitals before inflectional -s (PCs).
+;;; Retain capitals on initialisms with inflectional -s (PCs, CPUs).
 ordinary_case_acronym_lfr := case_filter &
  [ +INPUT < [ ORTH.CLASS.+CASE capitalized+lower,
-              SYNSEM common-noun-synsem-sem & [ LKEYS.KEYREL ^_pc_n_rel$ ] ] > ].
+              SYNSEM common-noun-synsem-sem & [ LKEYS.KEYREL ^_(pc|cpu|jdk|ta)_n_rel$ ] ] > ].

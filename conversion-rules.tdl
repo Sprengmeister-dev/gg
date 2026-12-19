@@ -1,0 +1,37 @@
+;;; Conversion of a bare infinitive after any separable particle.
+convert-intransitive := inf-simple-lrule &
+ [ SYNSEM inf-subject-synsem & nominalized-noun-synsem, ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! !> ].
+convert-pp := inf-pp-lrule.
+convert-transitive := inf-transitive-lrule.
+convert-reflexive-object := inf-simple-lrule &
+ [ SYNSEM inf-object-synsem & [ LOC.CONT.ALTKEY.ARG2 #theme ],
+   ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! lex-saturated-ref-comp-noun-synsem &
+      [ LOC.CONT.HOOK.INDEX #theme & ref-ind ], refl-pronoun-synsem !> ].
+convert-reflexive_infl_rule :=
+%prefix (* sich)
+ inf-sich-lrule & [ ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! refl-pronoun-synsem !> ].
+convert-reflexive-pp_infl_rule :=
+%prefix (* sich)
+ inf-sich-lrule & [ ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! comp-pp-synsem, refl-pronoun-synsem !> ].
+
+convert-sich-selected-pp_infl_rule :=
+%prefix (* sich)
+ inf-selected-pp-lrule &
+ [ NEEDS-AFFIX +,
+   ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! comp-pp-synsem, refl-pronoun-synsem !> ].
+
+;;; Overt reflexive with a remaining nominal complement.
+convert-reflexive-np_infl_rule :=
+%prefix (* sich)
+ inf-sich-lrule &
+ [ SYNSEM.LOC.CONT.ALTKEY.ARG2 #obj,
+   ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! lex-saturated-ref-comp-noun-synsem &
+     [ LOC.CONT.HOOK.INDEX #obj & ref-ind ], refl-pronoun-synsem !> ].
+
+;;; Productive direct reflexive. The same participant occupies both roles.
+convert-self_infl_rule :=
+%prefix (* sich)
+ inf-sich-lrule &
+ [ SYNSEM.LOC.CONT.ALTKEY [ ARG1 #self, ARG2 #self ],
+   ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! saturated-ref-comp-noun-synsem &
+     [ LOC [ CAT.HEAD.CAS struc-acc, CONT.HOOK.INDEX refl_ind ] ] !> ].

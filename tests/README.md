@@ -6,7 +6,9 @@
 
 [abstract_case.py](abstract_case.py) checks 248 inputs for [case, determiner omission and selection](../docs/abstract-case.md).
 
-[infinitives.py](infinitives.py) checks 454 inputs for [infinitive conversion, pressure readings and verb valence](../docs/infinitives.md).
+[conversion.py](conversion.py) checks 64 contrasts involving [productive infinitive conversion](../docs/infinitive-conversion.md), argument sharing, reflexives, compounds and lexical readings.
+
+[infinitives.py](infinitives.py) checks 2,613 inputs for [infinitive conversion, pressure readings and verb valence](../docs/infinitives.md).
 
 [pnc.py](pnc.py) checks 216 inputs covering selection of bare nominal projections, support verbs, overt determiners, modifier agreement and semantic argument sharing. See the [analysis and corpus audit](../docs/pnc.md).
 

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GG · Grammatikdiagnose</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f4f7;color:#162940;font:16px/1.5 system-ui}
+main{max-width:1220px;margin:auto;padding:2vw}h1{font-size:clamp(24px,4vw,40px);margin:0}
+h2{font-size:19px}small,summary{color:#49617a}details,article,aside{background:white;border:1px solid #dfe8ed;border-radius:16px;padding:16px;margin:12px 0;overflow:auto}
+summary,button,select{cursor:pointer}input,button,select{font:inherit;color:inherit;border-radius:10px;border:1px solid #ccdbe3;background:white;padding:8px;max-width:100%}
+button:hover,button.on{background:#daeeff;color:#06427b}section{display:grid;grid-template-columns:34% 1fr;gap:14px}
+nav{display:flex;gap:8px;flex-wrap:wrap}input{flex:1;min-width:160px}aside{max-height:72vh;padding:7px}
+aside button{display:block;text-align:left;width:100%;font-size:14px;border:none;padding:10px;overflow-wrap:anywhere}
+article{overflow-wrap:anywhere}blockquote{margin:14px 0;font-size:21px}
+mark{background:#ffedb9;border-radius:4px}b{color:#005e70}table{width:100%;font-variant-numeric:tabular-nums}
+td{text-align:right;border-bottom:1px solid #eef3f6}td:first-child{text-align:left}
+code{white-space:pre-wrap}p{margin:8px 0}.part{display:inline-block;background:#edf4f9;margin:3px;padding:4px 8px;border-radius:8px}
+@media(max-width:740px){section{display:block}aside{max-height:28vh}}
+</style>
+<main><h1>GG · Grammatikdiagnose</h1>
+<p id="stats"></p>
+<details><summary>Welche Konstruktionen fallen auf?</summary>
+<p>Je Satz und Muster zählt höchstens ein minimaler fehlender Abschnitt. Die Brüche zeigen, wie oft er bei einer prüfbaren Verbindung fehlt. Die letzte Spalte gibt den Überschuss gegenüber erfolgreichen Sätzen derselben Herkunft und Längenklasse an. Nur Gruppen mit mindestens drei erfolgreichen Vergleichssätzen zählen dafür. Der Wert schätzt keine zusätzlich analysierbaren Sätze.</p>
+<table><thead><tr><th>Muster · Pfeil vom Kopf</th><th>Ohne Lesart</th><th>Mit Lesart</th><th>Verglichen</th><th>Überschuss</th></tr></thead><tbody id="ranking"></tbody></table></details>
+<nav><input id="q" placeholder="Satz oder ID suchen" aria-label="Satz oder ID suchen"><select id="filter" aria-label="Status"></select><select id="pattern" aria-label="Konstruktion"></select><button id="reset">Alle zeigen</button></nav>
+<section><aside id="list"></aside><article id="detail" aria-live="polite"></article></section>
+<small>Lokale Analyse · UD German GSD und HDT · ACE · Zeichenpositionen ab 0, Ende exklusiv. Die Markierung zeigt Hypothesen zu Lücken der Grammatik. Sie bewertet die sprachliche Korrektheit der Eingabe nicht.</small></main>
+<script>
+const [rows,ranks]=/*DATA*/;
+const labels={root:"Kein Startsymbol",unpack:"Wurzel ohne Lesart",local:"Lokaler Verdacht",gap:"Ohne passive Abdeckung",full:"Durchgehende Kante",partial:"Nur Teilstücke",unmapped:"Textzuordnung offen",unknown:"Ungeklärt",lex:"Lexikalische Lücke",limit:"Ressourcenlimit",ok:"Mit Lesart",zero:"Ohne Lesart"}
+const hints={root:"Eine Kante überspannt den Satz. Im gepackten Wald akzeptiert kein reguläres Startsymbol eine vollständige Kante.",
+unpack:"Im gepackten Wald gibt es einen Wurzelkandidaten. Beim Entpacken oder der abschließenden Prüfung bleibt keine Lesart übrig.",local:"Beide Teile sind einzeln im Chart vorhanden. Für den gemeinsamen Abschnitt fehlt eine passive Kante. UD und HPSG können unterschiedlich gliedern.",
+gap:"Für die markierten Wörter fehlt eine zuordenbare passive Kante. Lexikalische Filter und die Zuordnung der Zeichenpositionen sind zu prüfen.",
+full:"Eine passive Kante überspannt den Satz. Mögliche Ursachen sind die Anforderungen des Startsymbols oder das Entpacken der Analyse.",
+partial:"Es gibt eine Kette von Teilanalysen. Keine eindeutige lokale Zuordnung.",
+unmapped:"Tokenformen und Originaltext stimmen nicht genau überein.",unknown:"Die vorhandenen Daten reichen für eine Zuordnung nicht aus.",
+limit:"Zeit- oder Speichergrenze erreicht. Grammatische Analyse offen.",ok:"ACE liefert mindestens eine Lesart. Der Satz dient als Vergleich."}
+const el=id=>document.getElementById(id),add=(p,tag,s)=>{const n=document.createElement(tag);n.textContent=s;p.append(n);return n}
+const q=el("q"),filter=el("filter"),pattern=el("pattern"),list=el("list"),detail=el("detail")
+function option(menu,key,s){add(menu,"option",s).value=key}
+option(filter,"","Alle Gruppen")
+for(const key in labels){const n=rows.filter(r=>r.stage===key).length;if(n)option(filter,key,labels[key]+" · "+n)}
+option(filter,"rescued","Treffer nach gezieltem Tausch")
+option(filter,"added","Treffer nach Artikeleinfügung")
+option(pattern,"","Alle lokalen Muster")
+for(const name of [...new Set(rows.flatMap(r=>r.sites.map(s=>s.name)))].sort())option(pattern,name,name)
+for(const x of ranks.filter(x=>x.score>0)){
+ const tr=add(el("ranking"),"tr","")
+ const cell=add(tr,"td","")
+ if([...pattern.options].some(o=>o.value===x.name))add(cell,"button",x.name).onclick=()=>{reset();pattern.value=x.name;update();el("ranking").closest("details").open=false}
+ else cell.textContent=x.name
+ for(const v of [x.miss+"/"+x.zero,x.noise+"/"+x.ok,x.compared,x.score.toLocaleString("de")])add(tr,"td",v)
+}
+function show(r,button){
+ list.querySelector(".on")?.classList.remove("on");button.classList.add("on")
+ detail.replaceChildren();add(detail,"small",r.id+" · "+r.sample+" · "+labels[r.stage])
+ const quote=add(detail,"blockquote",""),chars=Array.from(r.text)
+ const spans=[...r.gaps,...r.sites.map(s=>[s.a,s.b])].sort((a,b)=>a[0]-b[0])
+ let end=0
+ for(const [a,b] of spans){if(b<=end)continue;quote.append(chars.slice(end,a).join(""));add(quote,"mark",chars.slice(Math.max(end,a),b).join(""));end=b}
+ quote.append(chars.slice(end).join(""))
+ add(detail,"p",r.stage==="lex"?"Erste von ACE gemeldete Lücke an Position "+r.position+" · "+r.form:hints[r.stage])
+ if(r.sites.length&&r.stage!=="local")add(detail,"p","Die Markierungen zeigen alternative Teilungen, die eine durchgehende Analyse des Charts nicht verhindert haben.")
+ if(r.lost)add(detail,"p","Aufzeichnung begrenzt. Verworfen wurden "+r.lost+" weitere Ereignisse.")
+ for(const [arm,t] of Object.entries(r.tests)){
+ const p=add(detail,"details","");add(p,"summary",(arm==="target"?"Verdacht":"Kontrolle")+" · "+t.old+" → "+t.new+" · "+labels[t.status])
+ add(p,"p",t.text);add(p,"small","Der Austausch verändert die Bedeutung. Eine Lesart belegt keine bestimmte Ursache.")}
+ for(const t of r.articles){
+ const p=add(detail,"details","");add(p,"summary","Artikel eingefügt · "+t.article+" · "+labels[t.status])
+ add(p,"p",t.text);add(p,"small","Die Einfügung kann eine andere Lesart oder Konstruktion erzeugen.")}
+ if(r.cover.length){add(detail,"h2","Kürzeste Kette passiver Kanten")
+ for(const [a,b,h] of r.cover){const p=add(detail,"span",a<0||b<0?"Zuordnung offen":chars.slice(a,b).join(""));p.className="part";p.title=h.join(", ")}}
+ for(const s of r.sites){
+ add(detail,"h2",s.name+" · "+s.head+" → "+s.dep)
+ add(detail,"b",chars.slice(s.a,s.cut).join("").trim()+" │ "+chars.slice(s.cut,s.b).join(""))
+ if(!s.hits.length){add(detail,"p","Kein aufgezeichneter Typkonflikt an dieser Grenze.");continue}
+ const d=add(detail,"details","");add(d,"summary","Verworfene Regelversuche · "+s.hits.length+" Beispiele")
+ add(d,"small","Ein Konflikt erklärt nur diesen Regelversuch. Die Vergleichszahl zählt erfolgreiche Sätze mit demselben Konflikt an einer überbrückten Grenze.")
+ for(const [n,rule,arg,path,a,b,count] of s.hits){add(d,"p",rule+" · Tochter "+(+arg+1));add(d,"code",path+"\n"+a+" ↔ "+b);add(d,"p","Auch in "+count+" erfolgreichen Sätzen beobachtet.")}}
+}
+function update(){
+ const term=q.value.toLowerCase(),f=filter.value
+ const found=rows.filter(r=>(!f||f===r.stage||f==="added"&&r.articles.some(t=>t.status==="ok")||f==="rescued"&&r.tests.target?.status==="ok")&&(!pattern.value||r.sites.some(s=>s.name===pattern.value))&&(r.id+" "+r.text).toLowerCase().includes(term))
+ el("stats").textContent=found.length+" von "+rows.length+" Eingaben · "+rows.filter(r=>r.stage==="ok").length+" mit Lesart"
+ list.replaceChildren();detail.replaceChildren();list.scrollTop=0
+ for(const r of found){const b=add(list,"button","");add(b,"small",r.id+" · "+labels[r.stage]);add(b,"div",r.text);b.onclick=()=>show(r,b)}
+ list.firstChild?.click()
+}
+function reset(){q.value=filter.value=pattern.value="";update()}
+el("reset").onclick=reset;q.oninput=filter.onchange=pattern.onchange=update
+filter.value="local";if(!filter.value)filter.value="";update()
+</script></html>

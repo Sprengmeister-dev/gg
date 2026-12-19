@@ -1,5 +1,7 @@
 """Distinguish grammatical roles from competing derivations of the same PP."""
 
+from collections import Counter
+
 from coord_series import predicates
 
 
@@ -108,8 +110,16 @@ def check(rows):
         if text in PAIRS or text in AFTER_BRACKET:
             if {role for r in rs for role, _ in attachments(r)} != {'topic', 'modifier'}:
                 yield f'{text} missing topic or modifier'
-            if text in PAIRS and len(rs) != 2:
-                yield f'{text} expected one derivation per role, got {len(rs)}'
+            if text in PAIRS:
+                # Compare attachments within each lexical frame. Essen is also
+                # a meal and both eating frames are independently available.
+                frames = ('_essen_n_rel', '_essen_v_n-haben_rel', '_essen_v_n-a-haben_rel') \
+                    if 'dem Essen' in text else ('',)
+                want = Counter((f, role) for f in frames for role in ('modifier', 'topic'))
+                got = Counter((f, role) for r in rs for f in frames if f in r
+                              for role, _ in attachments(r))
+                if len(rs) != len(want) or got != want:
+                    yield f'{text} expected one derivation per lexical frame and role, got {got}'
             if text in AFTER_BRACKET or ', nach' in text:
                 for rule in ['h-comp-extraposed', 'h-extra-isect']:
                     if not any(f' {rule} ' in r for r in rs):

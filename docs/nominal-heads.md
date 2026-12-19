@@ -142,7 +142,7 @@ selben Satz zusammentreffen.
 | Korpusstatus | GG 1334 | GG 1335 |
 | --- | ---: | ---: |
 | Mindestens eine Analyse | 798 | 826 |
-| Regulär ohne Analyse | 1.207 | 1.175 |
+| Regulär ohne Analyse | 1.207 | 1.176 |
 | Lexikalische Lücke | 142 | 142 |
 | Ressourcenlimit | 52 | 55 |
 

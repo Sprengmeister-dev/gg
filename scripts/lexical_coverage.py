@@ -21,11 +21,14 @@ def corpus(path):
         yield metadata["sent_id"], metadata["text"]
 
 
-def measure(args, jobs):
+def measure(args, jobs, observe=None, *, forest=False):
     worker = local()
     processes = []
     command = [args.ace, "-g", args.image, "-n", "1", "-R", "--timeout", str(args.timeout),
                "--max-chart-megabytes", str(args.memory), "--max-unpack-megabytes", str(args.memory)]
+
+    if forest:
+        command.append('-O')
 
     def parse(job):
         key, text = job
@@ -33,6 +36,10 @@ def measure(args, jobs):
             worker.ace = subprocess.Popen(command, encoding="utf8", stdin=subprocess.PIPE,
                 stdout=subprocess.DEVNULL, stderr=subprocess.PIPE,
                 env=dict(os.environ, LC_ALL="en_US.UTF-8"))
+            # Some ACE type names in diagnostic witnesses contain invalid
+            # UTF-8 (e.g. h\xe3\xa4ngen-sp-form). Preserve the byte escapes
+            # on stderr only. Input and chart boundaries remain unchanged.
+            worker.ace.stderr.reconfigure(errors="backslashreplace")
             processes.append(worker.ace)
         process = worker.ace
         process.stdin.write(text+"\n")
@@ -44,6 +51,8 @@ def measure(args, jobs):
                 break
         else:
             raise RuntimeError(f"ACE stopped at {key}: {''.join(messages)[-500:]}")
+        if observe:
+            observe(key, messages)
         status = "".join(messages)
         missing = re.search(r"lexemes do not span position (\d+) `(.*?)'!", status)
         if missing:

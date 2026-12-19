@@ -151,12 +151,13 @@ nx-gda-s+c-p_infl_rule :=
 						[mclass nclass-6 &
 							[uniagr gda-n-m+c-p-m ]]] !>]>].
 
+; The dative of e-plurals ends in -en, also in Spielen and Fällen.
 nx-d-p_infl_rule :=
-%suffix (e en) (!l !len) (!m !men) (h hen)  (!i !ien) (e!r e!rn) (ier ieren) (nis nissen) 
+%suffix (!c !cen) (e en) (!i !ien) (nis nissen)
 		     nx_final_infl_lrule &
 		     [needs-affix +,
 		      args <[morph <! [head nxmorph-head & 
-					    [mclass nclass-1+7+8 &
+					    [mclass nclass-pl-1 &
 						    [uniagr d-p-g ]]] !>]>].
 
 nx-d-p_ern_infl_rule :=
@@ -177,13 +178,14 @@ nx-c-p_en_infl_rule :=
 						    [uniagr c-p-g ]]] !>]>].
 
 
+; Zero plurals take -n (Lehrern, Müttern) once. Preserve final -n or -s.
 nx-d-p_en_2_infl_rule :=
-%suffix (* en) (e!r e!rn) (ier ieren) (e en) (en en) (!i!r !i!ren) (!c!r !c!ren) (decadeersatz decadeersatzn)		     
+%suffix (el eln) (er ern) (n n) (s s) (e en) (decadeersatz decadeersatzn)
 		     nx_final_infl_lrule &
 		     [needs-affix +,
 		      args <[morph <! [  head nxmorph-head & 
-					      [mclass nclass-2 & 
-						      [uniagr d-p-mn ]]]!>]>].
+					      [mclass nclass-pl-2 &
+						      [uniagr d-p-g ]]]!>]>].
 
 nx-da-s_ns_infl_rule :=
 %suffix (e en) 
@@ -473,3 +475,14 @@ nx-labor-s_infl_rule :=
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-labor & [ UNIAGR c-p-n ] ] ] !> ] > ].
+
+;;; Diagnostic rivals of the licensed forms, never syntactic daughters.
+nx-redundant-dative_infl_rule :=
+%suffix (er eren) (el elen) (en enen)
+    mismatched-dative-lrule &
+    [ ARGS < [ SYNSEM.LKEYS.MCLASS nclass-pl-2 ] > ].
+
+nx-short-dative_infl_rule :=
+%suffix (er ern) (el eln) (!r !renen)
+    mismatched-dative-lrule &
+    [ ARGS < [ SYNSEM.LKEYS.MCLASS nclass-pl-1 ] > ].

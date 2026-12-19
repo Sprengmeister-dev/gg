@@ -27007,7 +27007,7 @@ predicates:
   "_mit+halten_v_n-haben_rel" : ARG0 e, ARG1 p.
   "_mit+kommen_v_n-sein_rel" : ARG0 e, ARG1 p.
   "_mit+kriegen_v_n-a-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
-  "_mit+lieferen_v_n-a-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
+  "_mit+liefern_v_n-a-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_mit+machen_v_n-a-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_mit+machen_v_n-haben_rel" : ARG0 e, ARG1 p.
   "_mit+mischen_v_n-haben_rel" : ARG0 e, ARG1 p.
@@ -35404,6 +35404,7 @@ predicates:
   "_teenageralter_n_rel" : ARG0 x { GEND n, NUM sg }.
   "_teich_n_rel" : ARG0 x { GEND m }.
   "_teig_n_rel" : ARG0 x { GEND m }.
+  "_teil+nehmen_v_n-haben_rel" : ARG0 e, ARG1 p.
   "_teil+nehmen_v_n-an-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_teil_n_rel" : ARG0 x { GEND m }.
   "_teil_x_sel_rel" : ARG0 e, ARG1 i.

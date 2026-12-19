@@ -1,4 +1,10 @@
-# GG 1335 · German Grammar
+# GG 1336 · German Grammar
+
+GG 1336 · [Produktive Infinitivkonversion](docs/infinitive-conversion.md) · Vom Verb zum Nomen mit Genitiv, Präpositionalergänzung und reflexiven Formen.
+
+[Von der Chartdiagnose zur Grammatik](docs/chart-repairs.md) · Dativ Plural, nominalisierte Infinitive, Präpositionalgruppen und Zeitmaße wie *drei Wochen Arrest*.
+
+[Automatische Fehlerlokalisierung](docs/grammar-localization.md) · Chartanalyse, Gegenproben und interaktiver Korpusbericht für 2.199 Eingaben.
 
 GG 1335 · [Nominalflexion, Valenz und Bindestrichkomposita](docs/nominal-heads.md)
 
@@ -28,9 +34,9 @@ GG 1329 · [Eigennamen und römische Zahlen](docs/proper-names.md) · [Prädikat
 
 [GG 1323](docs/garten.md) · Lokale Präpositionalgruppen und freie Relativsätze. Für Kurzantworten wie *Die ich meine.* wird die neue ACE-Option `fallback-parsing-roots` benötigt.
 
-**Deutsche HPSG für ACE.** GG 1335 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
+**Deutsche HPSG für ACE.** GG 1336 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
 
-GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1335 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
+GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1336 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
 
 **License** · Original GG copyright DFKI GmbH and respective contributors. GG and the grammar changes here are licensed under the [Lesser General Public License for Linguistic Resources (LGPLLR)](LICENSE), without warranty. Individual authorship notices are preserved in the source files. The [German Wiktionary data](docs/wiktionary.md) in `wiktionary.tdl`, `wiktionary.tab` and `wiktionary-senses.tsv` are separately attributed to German Wiktionary contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -53,7 +59,7 @@ echo 'Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?' | ace -g
 python3 tests/regression.py build/gg.dat
 ```
 
-On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The GG 1335 tag contains all thirty-six patches and the dictionary data.
+On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The GG 1336 tag contains all thirty-seven patches and the dictionary data.
 
 ## What changes in a parse?
 

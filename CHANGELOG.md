@@ -1,5 +1,15 @@
 # Changelog
 
+## GG 1336 · 2026-12-19
+
+Derive [nominalized infinitives](docs/infinitive-conversion.md) from verbal
+entries and preserve participant roles across genitives, reflexives and
+selected prepositions. Keep 2,569 forms as regression data. Add
+[chart-based error localization](docs/grammar-localization.md) and
+[repairs for nominal and prepositional constructions](docs/chart-repairs.md).
+Constrain punctuation inside quantity and time expressions.
+Independent changes by Nicolai Kilian.
+
 ## GG 1335 · 2026-12-19
 
 Repair [noun paradigms and independent nominal senses](docs/nominal-heads.md).

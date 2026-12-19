@@ -31,7 +31,7 @@ aufrecht_part_infl_rule :=
 							    cont.key.pred "_aufrecht_x_sel_rel"]], ...>]>].
 
 fallen_part_infl_rule :=
-%prefix (* hervor)
+%prefix (* fallen)
 	particle-lrule &
 			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form fallen-sp-form,
 							    cont.key.pred "_fallen_x_sel_rel"]], ...>]>].
@@ -52,7 +52,7 @@ vorüber_part_infl_rule :=
 %prefix (* vorüber)
 	particle-lrule &
 			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form vorüber-sp-form,
-							    cont.key.pred "_vorueber_x_sel_rel"]], ...>]>].
+							    cont.key.pred "_vorüber_x_sel_rel"]], ...>]>].
 
 wach_part_infl_rule :=
 %prefix (* wach)
@@ -98,7 +98,7 @@ allein_part_infl_rule :=
 wiederher_part_infl_rule :=
 %prefix (* wiederher)
 	particle-lrule &
-			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form allein-sp-form,
+			[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wiederher-sp-form,
 							    cont.key.pred "_wiederher_x_sel_rel"]], ...>]>].
 
 bekannt_part_infl_rule :=
@@ -334,6 +334,12 @@ wunder_part_infl_rule :=
 	particle-lrule &
 	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wunder-sp-form,
 cont.key.pred "_wunder_x_sel_rel"]], ...>]>].
+
+wider_part_infl_rule :=
+%prefix (* wider)
+ particle-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CAT.VCOMP.FIRST.LOC
+   [ CAT.HEAD.SP-FORM wider-sp-form, CONT.KEY.PRED "_wider_x_sel_rel" ] ].
 
 wieder_part_infl_rule :=
 %prefix (* wieder)

@@ -40,6 +40,7 @@
 :include "punctswitch.tdl".
 :include "quoted-types.tdl".
 :include "compound-types.tdl".
+:include "conversion-types.tdl".
 :include "coord-ellipsis-types.tdl".
 :end :type.
 
@@ -84,6 +85,7 @@
 :include "compound-inflr.tdl".
 :include "compound-check-inflr.tdl".
 :include "verb-inflr.tdl".
+:include "conversion-rules.tdl".
 :include "irr-spelling-verb-inflr.tdl".
 :include "participle-inflr-pet.tdl".
 :include "adj-inflr.tdl".
@@ -118,7 +120,6 @@
 ;:include "tiger.tdl".
 :include "lexicon.tdl".
 :include "supplement.tdl".
-:include "infinitives.tdl".
 :include "wiktionary.tdl".
 :include "quoted-lex.tdl".
 :include "GG.main.new.tdl".

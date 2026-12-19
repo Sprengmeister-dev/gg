@@ -1,0 +1,76 @@
+;;; Productive infinitive conversion. SPDX-License-Identifier: LGPLLR
+;;; Keep the complement list independent of the category change.
+inf-event-synsem := ref-comp-det-noun-synsem-syn &
+ nominalized-noun-synsem-sem & non-mass-unit-synsem.
+inf-conversion-synsem := inf-event-synsem &
+ [ LOC.CAT.HEAD.--INF-GEN inf-gen-frame ].
+inf-subject-synsem := inf-conversion-synsem &
+ [ LOC [ CAT.HEAD.--INF-GEN inf-subject-frame & [ GEN-ARG #a ], CONT.ALTKEY.ARG1 #a ] ].
+inf-pp-synsem := inf-subject-synsem & pp-noun-synsem-syn.
+inf-object-synsem := inf-conversion-synsem & nominalized-noun-synsem &
+ [ LOC [ CAT.HEAD.--INF-GEN inf-object-frame & [ GEN-ARG #o, AGENT-ARG #a ],
+         CONT.ALTKEY [ ARG1 #a, ARG2 #o ] ] ].
+inf-reflexive-synsem := inf-subject-synsem & nominalized-noun-synsem.
+inf-conversion-lrule := spell-lrule & basic-punct-lrule &
+ lexical-sign & lexical-nonloc-default & noun-flex &
+ reg-keysort-lex & reg-keyagr-lex & nom-reg-subjopt-lex &
+ reg-noun-morph-le & non-carg-noun-lex &
+ [ --NN-SITE #hook, LR [ LR_INFLECTED -, BASIC -, LR_STEM - ],
+   MORPH <! [ STEM #out, --STEM #out ] !>,
+   SYNSEM inf-event-synsem &
+    [ LKEYS [ --SUBJOPT +, KEYAGR c-s-n, KEYSORT action_sit,
+              ALTKEYREL #pred, MCLASS nclass-1_-u_-e ],
+      LOC [ CAT.HEAD [ MASS-NOUN -, --INF-GEN inf-gen-frame ], CONT [ HOOK #hook, KEY [ CFROM #from, CTO #to ],
+                    ALTKEY [ PRED #pred, ARG1 #actor, CFROM #from, CTO #to ] ] ] ],
+   ARGS < stem-or-lex-sign &
+    [ MORPH <! [ HEAD vx-sup-bare ] !>,
+      LR [ LR_INFLECTED +, BASIC + ],
+      SYNSEM [ LOC [ CAT [ HEAD verb-head, VCOMP <>, SUBJ < saturated-ref-comp-noun-synsem &
+                         [ LOC [ CAT.OPT -, CONT.HOOK.INDEX #actor & ref-ind ] ] > ],
+                     CONT.KEY.PRED #pred ] ] ] > ].
+
+inf-simple-lrule := inf-conversion-lrule &
+ [ NEEDS-AFFIX -, MORPH.LIST.FIRST.STEM #s,
+   ARGS.FIRST.MORPH.LIST.FIRST.STEM #s ].
+
+inf-transitive-lrule := inf-simple-lrule &
+ [ SYNSEM inf-object-synsem & [ LOC.CONT.ALTKEY.ARG2 #theme ],
+   ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! saturated-ref-comp-noun-synsem &
+      [ LOC [ CAT.HEAD.CAS struc-acc, CONT.HOOK.INDEX #theme & ref-ind ] ] !> ].
+
+inf-sich-lrule := inf-conversion-lrule &
+ [ NEEDS-AFFIX +, SYNSEM inf-reflexive-synsem ].
+
+;;; A preposition selected by the verb stays obligatory in this reading.
+;;; Share its agreement, PFORM and semantic argument.
+inf-selected-pp-lrule := inf-conversion-lrule &
+ [ SYNSEM inf-pp-synsem &
+    [ LOC [ CAT.SUBCAT <! #pp !>, CONT.ALTKEY.ARG2 #x ] ],
+   ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST #pp & comp-pp-synsem &
+      [ LOC [ CAT.OPT -, CONT.HOOK.INDEX #x & ref-ind ] ] ].
+
+inf-pp-lrule := inf-simple-lrule & inf-selected-pp-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT <! comp-pp-synsem !> ].
+
+;;; The subject remains accessible after the genitive is discharged.
+inf-object-gen-synsem := noun-synsem.
+inf-complete-synsem := noun-synsem.
+
+;;; Genitive arguments are coindexed with the event, not linked via poss.
+inf-genitive-projection := genitive-nominal-projection &
+ [ C-CONT [ RELS <! !>, HCONS <! !> ],
+   HEAD-DTR.SYNSEM.LOC [ CAT.HEAD.--INF-GEN inf-gen-frame & [ GEN-ARG #x ],
+                          CONT.KEY nominalize_rel ],
+   NON-HEAD-DTR.SYNSEM [ LPER +, LOC.CONT.HOOK.INDEX #x ] ].
+
+inf-agent-projection := self-less-rule-type & inher-anc-binary & head-first-rule &
+ head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
+ [ SYNSEM inf-complete-synsem &
+    [ LOC [ CAT [ SPR #spr, SUBCAT <! !>, VCOMP <> ], COORD - ], LEX -, PHRASE + ],
+   C-CONT [ RELS <! !>, HCONS <! !> ],
+   ARGS < [ SYNSEM.LOC [ CAT [ HEAD.--INF-GEN inf-object-frame & [ AGENT-ARG #a ],
+                               SPR #spr & < synsem >, SUBCAT <! !>, VCOMP <> ],
+                         CONT.KEY nominalize_rel ] ],
+          [ SYNSEM comp-pp-synsem &
+            [ LOC [ CAT [ HEAD.PFORM durch-pform, SUBCAT <! !> ],
+                    CONT.HOOK.INDEX #a ] ] ] > ].

@@ -3041,7 +3041,13 @@ moechte-modal-flip-verb-le :=
 
 
 
+;;; The possessor's object denotes a holding (including abstract knowledge).
+;;; A productive infinitive denotes the performance of the event.
+possessive-trans-verb-le := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.--INF-GEN ordinary-nominal-frame ].
+
 deverbal-noun-le :=
+                   [ SYNSEM.LOC.CAT.HEAD.--INF-GEN ordinary-nominal-frame ] &
 		   nominalized-noun-lex &
 		   reg-keysort-lex &
 		   reg-keyagr-lex &
@@ -3107,7 +3113,14 @@ count-noun-mass-unit-le :=
 			   [synsem.loc.cont.hook.index.mass-unit +].
 
 
-time-count-noun-mass-unit-le := 
+time-count-noun-mass-unit-le := temporal-unit-base-le &
+ [ SYNSEM.LOC.CAT.HEAD.--DURATION-UNIT - ].
+
+;;; A day is a unit of duration, a named holiday need not be one.
+duration-unit-le := temporal-unit-base-le &
+ [ SYNSEM [ --MEASURE-BOUND -, LOC.CAT.HEAD.--DURATION-UNIT + ] ].
+
+temporal-unit-base-le :=
 			   time-count-noun-lex &
 			   nom-reg-key-lex &
 			   reg-noun-morph-le &
@@ -6264,19 +6277,15 @@ state-pnc-synsem := prd-preposition-synsem & indef-preposition-synsem &
                                CAT.SPR.FIRST.LOC.CAT.DROP-DET - ] ] !>,
          CONT indef-preposition-sem-type & [ HOOK.LTOP #h,
                                               KEY [ LBL #h, ARG2 #x ] ] ] ].
-state-pnc-pred-le := px-p-prfx-form & prep-sign & reg-comp-lex &
- [ MORPH.LIST.FIRST.STEM < "unter" >,
-   SYNSEM state-pnc-synsem &
+state-pnc-pred-le := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "unter" >, SYNSEM.LOC.CONT.KEY pnc-state-rel ].
+
+bare-state-pred-le := px-p-prfx-form & prep-sign & reg-comp-lex &
+ [ SYNSEM state-pnc-synsem &
     [ LKEYS [ MCLASS pclass, --COMPOPT -, --COMPAGR d-s-g, --SUBJAGR #agr,
               --SUBJSORT #sort, --COMPSORT #nsort ],
-      LOC.CONT.KEY pnc-state-rel &
+      LOC.CONT.KEY prep-mod-rel &
        [ ARG1 [ PNG #agr, SORT #sort ], ARG2.SORT #nsort ] ],
-   TOKENS.+LIST *native-trait-list* ].
-
-;;; Simple infinitives denote event kinds, including bare singulars.
-infinitive-event-le := deverbal-noun-le &
- [ SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-n, KEYSORT action_sit,
-                   MCLASS nclass-1_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; A burden is neither a tradable item nor a spatial landmark.
@@ -6309,3 +6318,140 @@ abstract-common-noun-le := form-noun-flex & lexical-sign & nocomma-sign &
      LOC [ ADJUNCTION unmodified, UNIAGR.CAS.MORPH-CASE.--GEN-MOD #gen,
            CAT.SPR.FIRST.LOC.--ABSTRACT-MOD #gen,
            CONT [ KEY std_nom_rel, HOOK.INDEX [ MASS-UNIT -, --DIRECT-PNC - ] ] ] ] ].
+
+;;; A temporal P licenses the unsaturated singular only for a particular
+;;; lexical anchor. Keep the index of the landmark as ARG2 of the P.
+temporal-pnc-le := pnc-le &
+ [ SYNSEM.LKEYS.--COMPAGR d-s-g ].
+
+in-time-bare-rel := prep-mod-rel & [ PRED "_in_p_time_rel" ].
+in-time-bare-le := temporal-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL in-time-bare-rel, --COMPAGR d-s-g ] ].
+
+zu-time-bare-rel := prep-mod-rel & [ PRED "_zu_p_time_rel" ].
+zu-time-bare-le := temporal-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM.LKEYS [ KEYREL zu-time-bare-rel, --COMPAGR d-s-g ] ].
+
+vor-time-bare-rel := prep-mod-rel & [ PRED "_vor_p_time_rel" ].
+vor-time-bare-le := temporal-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "vor" >,
+   SYNSEM.LKEYS [ KEYREL vor-time-bare-rel, --COMPAGR d-s-g ] ].
+
+seit-time-bare-rel := prep-mod-rel & [ PRED "_seit_p_time_rel" ].
+seit-time-bare-le := temporal-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "seit" >,
+   SYNSEM.LKEYS [ KEYREL seit-time-bare-rel, --COMPAGR d-s-g ] ].
+
+bei-time-bare-rel := prep-mod-rel & [ PRED "_bei_p_time_rel" ].
+bei-time-bare-le := temporal-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "bei" >,
+   SYNSEM.LKEYS [ KEYREL bei-time-bare-rel, --COMPAGR d-s-g ] ].
+
+vor-audience-bare-rel := prep-mod-rel & [ PRED "_vor_p_audience_rel" ].
+vor-audience-bare-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "vor" >,
+   SYNSEM.LKEYS [ KEYREL vor-audience-bare-rel, --COMPAGR d-s-g ] ].
+
+auf-trigger-bare-rel := prep-mod-rel & [ PRED "_auf_p_trigger_rel" ].
+auf-trigger-bare-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "auf" >,
+   SYNSEM.LKEYS [ KEYREL auf-trigger-bare-rel, --COMPAGR a-s-g ] ].
+
+in-circumstance-bare-rel := prep-mod-rel & [ PRED "_in_p_circumstance_rel" ].
+in-circumstance-bare-le := expanded-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL in-circumstance-bare-rel, --COMPAGR d-s-g ] ].
+
+auf-domain-bare-rel := prep-mod-rel & [ PRED "_auf_p_domain_rel" ].
+auf-domain-bare-le := expanded-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "auf" >,
+   SYNSEM.LKEYS [ KEYREL auf-domain-bare-rel, --COMPAGR d-s-g ] ].
+
+in-extent-bare-rel := prep-mod-rel & [ PRED "_in_p_extent_rel" ].
+in-extent-bare-le := expanded-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL in-extent-bare-rel, --COMPAGR d-s-g ] ].
+
+auf-location-bare-rel := prep-mod-rel & [ PRED "_auf_p_loc_rel" ].
+auf-location-bare-le := expanded-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "auf" >,
+   SYNSEM.LKEYS [ KEYREL auf-location-bare-rel, --COMPAGR d-s-g ] ].
+
+in-hoehe-von-rel := prep-mod-rel & [ PRED "_in+höhe+von_p_rel" ].
+
+;;; The deprivation-of-liberty reading is measured in time. It has
+;;; no independent null determiner and does not denote a building.
+duration-content-synsem := intr-det-ref-comp-noun-synsem-syn &
+ common-noun-synsem-sem.
+duration-content-le := form-noun-flex & lexical-sign & nocomma-sign &
+ nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+ [ SYNSEM duration-content-synsem &
+   [ LKEYS [ --SUBJOPT -, KEYSORT time_sit_poly ], NONLOC undef-nonlocs_min, QUE <! !>,
+     LOC [ CAT.HEAD.--SPEC-SELECTION measure-spec-selection & [ --DIMENSION time ],
+           CONT [ KEY std_nom_rel, HOOK.INDEX [ SORT mass, MASS-UNIT -, --DIRECT-PNC - ] ] ] ] ].
+
+;;; Fixed preposition and nominal head. The selected pform keeps the
+;;; bare complement inside its governing verb's argument structure.
+fixed-support-le := support-pnc-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ].
+fixed-transitive-support-le := np-np-acc-pp-verb-le &
+ [ SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPOPT -, --OCOMPAGR a-n-g,
+                  KEYSORT situation ], TOKENS.+LIST *native-trait-list* ].
+in-state-bare-rel := prep-mod-rel & [ PRED "_in_p_state_rel" ].
+zu-result-bare-rel := prep-mod-rel & [ PRED "_zu_p_result_rel" ].
+;;; The PP resolves the sense of stellen. Share the transitive frame
+;;; until the nominal complement is known, including under extraction.
+stellen-support-pform := pform &
+ [ --SUPPORT-PRED predsort, --SUPPORT-RESULT bool ].
+billing-pform := stellen-support-pform &
+ [ --SUPPORT-PRED "_stellen_v_n-a-billing-haben_rel", --SUPPORT-RESULT - ].
+penalty-pform := stellen-support-pform &
+ [ --SUPPORT-PRED "_stellen_v_n-a-penalty-haben_rel" ].
+acceptance-pform := pform.
+overboard-pform := pform.
+heel-pform := pform.
+completion-pform := pform.
+conflict-pform := pform.
+meal-pform := pform.
+memory-pform := pform.
+
+meal-support-le := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM.LKEYS [ KEYFORM meal-pform, --COMPAGR d-s-g, KEYREL _zu_p_sel_rel ] ].
+
+;;; An overt dative alongside a selected PP. Keep the structurally
+;;; accusative theme last on SUBCAT, so the standard passive promotes it.
+recipient-support-synsem := log-subj-nerg-tritrans-verb-synsem & aux-haben-verb-synsem &
+   no-particle-verb-synsem & main-verb-synsem-sem.
+recipient-support-le := subcat-closed-verb-lex & verb-reg-subj-lex &
+ reg-ocomp-lex & reg-comp3-lex &
+ [ SYNSEM recipient-support-synsem &
+   [ LKEYS [ --SUBJOPT -, --OCOMPOPT -, --COMPOPT -, --OCOMPFORM #form ],
+     LOC [ CAT [ SUBJ < saturated-ref-comp-noun-synsem & [ LOC.CONT.HOOK.INDEX #a ] >,
+                 SUBCAT <! comp-pp-synsem &
+                            [ LOC [ CAT.HEAD.PFORM #form, CONT.HOOK.INDEX #p ] ],
+                           lex-saturated-ref-comp-noun-synsem &
+                            [ LOC [ UNIAGR d-n-g, CAT.OPT -, CONT.HOOK.INDEX #r ] ],
+                           saturated-ref-comp-noun-synsem &
+                            [ LOC [ UNIAGR a-n-g & [ CAS struc-acc ],
+                                    CAT [ HEAD.CAS struc-acc, GF gf-obj ],
+                                    CONT.HOOK.INDEX #t ] ] !> ],
+           CONT.KEY [ ARG1 #a, ARG2 #t, ARG3 #p, ARG4 #r ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Dative experiencer of a state with auxiliary sein.
+experiencer-support-synsem := log-subj-nerg-intr-or-lex-verb-synsem & aux-sein-verb-synsem &
+   no-particle-verb-synsem & main-verb-synsem-sem.
+experiencer-support-le := subcat-closed-verb-lex & verb-reg-subj-lex &
+ reg-ocomp-comp-lex &
+ [ SYNSEM experiencer-support-synsem &
+   [ LKEYS [ --SUBJOPT -, --OCOMPOPT -, --COMPOPT -, --OCOMPFORM #form ],
+     LOC [ CAT [ SUBJ < saturated-ref-comp-noun-synsem & [ LOC.CONT.HOOK.INDEX #a ] >,
+                 SUBCAT <! comp-pp-synsem &
+                           [ LOC [ CAT.HEAD.PFORM #form, CONT.HOOK.INDEX #p ] ],
+                           lex-saturated-ref-comp-noun-synsem &
+                           [ LOC [ UNIAGR d-n-g, CONT.HOOK.INDEX #r ] ] !> ],
+           CONT.KEY [ ARG1 #a, ARG2 #r, ARG3 #p ] ] ],
+   TOKENS.+LIST *native-trait-list* ].

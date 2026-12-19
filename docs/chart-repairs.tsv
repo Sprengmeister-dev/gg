@@ -1,0 +1,2200 @@
+id	sample	before	after	stage	current	gaps	covered	pp	joined
+train-s363	control	zero	zero	gap	gap	0-3|48-52			
+train-s517	control	zero	zero	gap	gap	0-3|4-10|34-40|44-51			
+train-s888	control	zero	zero	gap	gap	0-4|5-8			
+train-s1153	control	zero	zero	gap	gap	0-11			
+train-s1199	blind	zero	zero	gap	gap	8-19			
+train-s1329	blind	zero	zero	local	local			27-35	
+train-s2169	blind	zero	zero	local	local			79-95	
+train-s2457	control	zero	zero	gap	gap	93-97			
+train-s2509	blind	zero	ok	gap	ok	97-99	97-99		
+train-s2894	blind	zero	zero	local	local			55-84	
+train-s3700	blind	zero	ok	gap	ok	45-47|106-108	45-47|106-108		
+train-s3727	blind	zero	zero	local	local			76-90	
+train-s3861	control	zero	zero	local	local			184-220	
+train-s4706	control	zero	zero	gap	gap	91-95			
+train-s5354	blind	zero	zero	local	local			178-198	178-198
+train-s6209	blind	zero	zero	local	local			32-40	
+train-s6622	control	zero	zero	local	local			54-74	
+train-s8225	blind	zero	zero	gap	gap	65-71			
+train-s8641	control	zero	ok	gap	ok	53-62	53-62		
+train-s8707	control	zero	zero	local	local			13-28|53-65	53-65
+train-s9752	blind	zero	zero	local	local			104-117	
+train-s10013	blind	zero	zero	gap	gap	88-96			
+train-s10565	blind	zero	zero	local	local			117-132	
+train-s10690	blind	zero	zero	local	local			135-161	135-161
+train-s10750	control	zero	zero	gap	gap	28-30|83-88			
+train-s10971	blind	zero	zero	local	local			76-103	
+train-s11973	control	zero	zero	local	local			32-55	
+train-s11977	blind	zero	zero	local	local			21-28	
+train-s12139	control	zero	zero	gap	gap	85-97			
+train-s12551	blind	zero	zero	gap	gap	118-123			
+train-s12559	control	zero	zero	gap	local	65-68	65-68		
+train-s12602	control	zero	zero	gap	gap	98-110			
+train-s12784	blind	zero	zero	local	local			30-39	30-39
+train-s13013	blind	zero	zero	local	local			48-74	
+dev-s7	dev	zero	zero	local	local			92-108	
+dev-s16	dev	zero	zero	local	local			77-90	77-90
+dev-s33	dev	zero	zero	local	local			37-65	
+dev-s39	dev	zero	zero	gap	local	39-47	39-47		
+dev-s42	dev	zero	zero	local	local			27-37	27-37
+dev-s47	dev	zero	zero	gap	gap	0-3|18-24			
+dev-s49	dev	zero	zero	local	local			15-34	
+dev-s69	dev	zero	zero	gap	gap	35-39			
+dev-s96	dev	zero	zero	gap	gap	61-68			
+dev-s97	dev	zero	zero	local	local			67-88	
+dev-s103	dev	zero	zero	local	local			14-36|56-69	14-36
+dev-s121	dev	zero	zero	gap	full	44-50	44-50		
+dev-s132	dev	zero	zero	local	local			0-36	
+dev-s143	dev	zero	ok	gap	ok	24-27	24-27		
+dev-s160	dev	zero	zero	gap	local	64-72	64-72		
+dev-s161	dev	zero	zero	gap	local	27-29	27-29		
+dev-s162	dev	zero	zero	local	local			44-75	
+dev-s175	dev	zero	zero	local	local			50-86	
+dev-s180	dev	zero	ok	gap	ok	14-24	14-24		
+dev-s183	dev	zero	zero	local	local			35-47	
+dev-s189	dev	zero	zero	gap	gap	55-65			
+dev-s212	dev	zero	zero	local	local			57-70	57-70
+dev-s217	dev	zero	zero	gap	gap	53-55			
+dev-s222	dev	zero	zero	gap	full	14-20	14-20		
+dev-s228	dev	zero	zero	gap	gap	0-6|7-10|11-23|24-27|28-32			
+dev-s241	dev	zero	zero	gap	gap	7-15|16-22			
+dev-s248	dev	zero	zero	gap	gap	5-11|12-18			
+dev-s249	dev	zero	zero	gap	gap	6-9			
+dev-s251	dev	zero	zero	gap	local	21-24	21-24		
+dev-s254	dev	zero	zero	local	partial			111-119	111-119
+dev-s260	dev	zero	zero	local	local			55-74	
+dev-s274	dev	zero	zero	gap	gap	124-127			
+dev-s280	dev	zero	ok	local	ok			53-61	53-61
+dev-s290	dev	zero	zero	local	local			18-32	
+dev-s304	dev	zero	zero	local	local			24-31	24-31
+dev-s305	dev	zero	zero	local	local			54-61	54-61
+dev-s306	dev	zero	zero	gap	gap	116-119			
+dev-s314	dev	zero	ok	gap	ok	44-54	44-54		
+dev-s321	dev	zero	zero	gap	gap	0-4			
+dev-s322	dev	zero	zero	gap	local	89-95	89-95		
+dev-s326	dev	zero	zero	local	local			52-59	52-59
+dev-s346	dev	zero	zero	gap	gap	21-28			
+dev-s351	dev	zero	zero	local	local			28-44	28-44
+dev-s356	dev	zero	zero	gap	gap	65-72			
+dev-s365	dev	zero	zero	gap	gap	41-54			
+dev-s383	dev	zero	zero	local	local			96-104	96-104
+dev-s384	dev	zero	zero	gap	gap	16-24			
+dev-s399	dev	zero	zero	gap	gap	161-164			
+dev-s405	dev	zero	zero	local	local			26-34	26-34
+dev-s422	dev	zero	zero	local	local			19-36	
+dev-s436	dev	zero	zero	gap	gap	33-44			
+dev-s437	dev	zero	zero	gap	gap	29-36			
+dev-s467	dev	zero	zero	gap	gap	47-51|52-56			
+dev-s470	dev	zero	zero	gap	gap	20-24|25-28			
+dev-s493	dev	zero	zero	local	local			45-73	
+dev-s495	dev	zero	zero	gap	gap	3-10			
+dev-s496	dev	zero	zero	gap	gap	11-20			
+dev-s502	dev	zero	zero	local	local			180-196	
+dev-s504	dev	zero	zero	local	local			63-72	63-72
+dev-s508	dev	zero	zero	gap	gap	70-75			
+dev-s512	dev	zero	zero	local	local			46-67	
+dev-s527	dev	zero	zero	local	local			28-42	
+dev-s531	dev	zero	zero	gap	local	71-77|82-90	71-77|82-90		
+dev-s537	dev	zero	zero	gap	gap	136-140			
+dev-s538	dev	zero	zero	local	local			45-78	
+dev-s541	dev	zero	zero	gap	gap	34-35			
+dev-s544	dev	zero	zero	local	local			65-80	
+dev-s552	dev	zero	zero	gap	gap	99-105			
+dev-s560	dev	zero	zero	gap	gap	41-46			
+dev-s577	dev	zero	zero	local	local			13-38	
+dev-s578	dev	zero	zero	local	local			70-85	
+dev-s586	dev	zero	zero	gap	partial	60-67	60-67		
+dev-s587	dev	zero	zero	local	local			197-217	
+dev-s608	dev	zero	zero	gap	gap	66-76			
+dev-s621	dev	zero	zero	gap	gap	3-6			
+dev-s636	dev	zero	zero	gap	gap	163-169			
+dev-s652	dev	zero	zero	local	local			41-57|259-270	259-270
+dev-s654	dev	zero	zero	gap	gap	29-32			
+dev-s657	dev	zero	ok	local	ok			107-125	107-125
+dev-s673	dev	zero	zero	local	local			63-72	
+dev-s686	dev	zero	zero	local	local			62-116	
+dev-s700	dev	zero	zero	gap	gap	21-32			
+dev-s710	dev	zero	zero	local	local			18-42	18-42
+dev-s716	dev	zero	zero	local	local			191-199	191-199
+dev-s746	dev	zero	limit	gap	limit	46-54			
+dev-s771	dev	zero	zero	local	local			80-96	
+dev-s789	dev	zero	zero	gap	gap	21-26|74-84	74-84		
+hdt-s86	dev	zero	zero	gap	local	90-96	90-96		
+hdt-s645	dev	zero	zero	local	local			43-54	
+hdt-s663	dev	zero	zero	local	local			107-134	
+hdt-s713	control	zero	zero	local	local			96-112	96-112
+hdt-s741	blind	zero	zero	local	local			16-39	
+hdt-s789	dev	zero	zero	gap	gap	80-88			
+hdt-s920	dev	zero	ok	local	ok			160-172	160-172
+hdt-s983	dev	zero	zero	gap	full	0-10	0-10		
+hdt-s996	dev	zero	zero	gap	gap	130-133			
+hdt-s1005	blind	zero	zero	local	local			76-97	
+hdt-s1042	blind	zero	zero	local	local			17-33	
+hdt-s1126	dev	zero	ok	local	ok			61-72	61-72
+hdt-s1175	dev	zero	zero	local	local			0-17	
+hdt-s1348	dev	zero	zero	gap	gap	147-149			
+hdt-s1359	dev	zero	zero	gap	gap	22-30			
+hdt-s1468	dev	zero	zero	local	local			53-75	
+hdt-s1525	dev	zero	zero	local	local			0-53	
+hdt-s1649	dev	zero	zero	local	local			8-18	
+hdt-s1776	blind	zero	zero	gap	gap	94-100			
+hdt-s1807	dev	zero	ok	local	ok			64-86	
+hdt-s2126	dev	zero	ok	gap	ok	4-17	4-17		
+hdt-s2376	control	zero	zero	local	local			53-71	
+hdt-s2622	dev	zero	zero	gap	gap	100-109			
+hdt-s2746	dev	zero	zero	gap	local	103-111	103-111		
+hdt-s2763	dev	zero	zero	local	local			4-14	
+hdt-s2813	dev	zero	zero	gap	gap	96-102			
+hdt-s2909	dev	zero	zero	local	local			29-46	
+hdt-s2949	dev	zero	zero	local	local			84-109	
+hdt-s3326	blind	zero	ok	gap	ok	83-85	83-85		
+hdt-s3640	control	zero	zero	gap	full	17-30	17-30		
+hdt-s3770	dev	zero	zero	gap	local	37-39	37-39		
+hdt-s4017	dev	zero	ok	gap	ok	74-76	74-76		
+hdt-s4037	blind	zero	zero	gap	local	23-25	23-25		
+hdt-s4152	blind	zero	zero	gap	local	40-42	40-42		
+hdt-s4250	dev	zero	zero	gap	gap	121-130|148-161	148-161		
+hdt-s4400	dev	zero	zero	gap	local	190-194	190-194		
+hdt-s4483	dev	zero	zero	local	local			59-80	
+hdt-s4484	dev	zero	zero	local	local			4-19	4-19
+hdt-s4592	dev	zero	zero	gap	gap	28-30			
+hdt-s4634	dev	zero	ok	gap	ok	83-85	83-85		
+hdt-s4954	dev	zero	zero	gap	local	245-247	245-247		
+hdt-s4989	dev	zero	ok	gap	ok	52-56	52-56		
+hdt-s5068	dev	zero	zero	gap	local	20-26	20-26		
+hdt-s5134	control	zero	zero	gap	gap	80-88			
+hdt-s5486	control	zero	zero	gap	local	29-37|133-140	29-37|133-140		
+hdt-s5572	blind	zero	zero	gap	gap	85-89			
+hdt-s5661	dev	zero	zero	gap	gap	97-100|141-147			
+hdt-s5758	dev	zero	zero	gap	local	241-247	241-247		
+hdt-s5782	dev	zero	zero	gap	gap	23-32|33-37			
+hdt-s5805	dev	zero	ok	gap	ok	59-66	59-66		
+hdt-s5827	dev	zero	zero	gap	gap	75-78			
+hdt-s6053	dev	zero	zero	local	local			30-46	30-46
+hdt-s6096	blind	zero	zero	gap	gap	178-180			
+hdt-s6115	dev	zero	zero	gap	gap	58-62			
+hdt-s6533	dev	zero	zero	local	local			6-21	
+hdt-s6547	blind	zero	zero	local	local			63-79	
+hdt-s6795	dev	zero	zero	local	local			151-194	
+hdt-s6889	dev	zero	zero	local	local			64-101	
+hdt-s7051	dev	zero	zero	local	local			13-37	
+hdt-s7109	dev	zero	zero	local	local			76-85	
+hdt-s7371	dev	zero	zero	gap	local	36-42	36-42		
+hdt-s7460	dev	zero	zero	local	local			17-38	
+hdt-s7761	control	zero	zero	local	local			68-91	
+hdt-s7776	control	zero	zero	gap	gap	10-12			
+hdt-s7785	control	zero	zero	gap	gap	106-122			
+hdt-s7957	dev	zero	zero	local	local			79-101	
+hdt-s8275	dev	zero	zero	local	local			174-190	
+hdt-s8333	control	zero	zero	local	local			55-62	
+hdt-s8554	dev	zero	zero	gap	gap	8-11			
+hdt-s8679	dev	zero	zero	gap	gap	21-24			
+hdt-s8786	dev	zero	zero	local	local			126-155	
+hdt-s9476	control	zero	ok	local	ok			37-47	37-47
+hdt-s9619	dev	zero	zero	gap	local	14-17	14-17		
+hdt-s9721	dev	zero	zero	local	local			54-68	54-68
+hdt-s102326	dev	zero	zero	local	local			124-132	124-132
+hdt-s102328	dev	zero	zero	local	local			29-54	29-54
+hdt-s102478	dev	zero	ok	gap	ok	66-75	66-75		
+hdt-s102830	dev	zero	zero	gap	gap	79-81|82-85|110-114	79-81|82-85		
+hdt-s103278	dev	zero	zero	gap	gap	23-31			
+hdt-s103297	dev	zero	zero	gap	gap	263-275			
+hdt-s103358	dev	zero	zero	local	local			18-34	
+hdt-s103496	dev	zero	zero	gap	gap	40-43|44-51|52-58			
+hdt-s103539	blind	zero	ok	gap	ok	51-53	51-53		
+hdt-s103760	dev	zero	zero	local	local			105-133	
+hdt-s103772	dev	zero	zero	gap	gap	148-155			
+hdt-s104004	blind	zero	zero	gap	gap	57-61			
+hdt-s104021	blind	zero	zero	gap	local	104-108	104-108		
+hdt-s104085	dev	zero	zero	local	local			91-165	
+hdt-s104146	dev	zero	ok	gap	ok	124-130	124-130		
+hdt-s104216	dev	zero	zero	gap	gap	0-6			
+hdt-s104482	dev	zero	zero	local	local			33-42	
+hdt-s104499	dev	zero	zero	local	local			61-91	
+hdt-s104553	dev	zero	zero	local	local			107-116	107-116
+hdt-s104585	blind	zero	zero	local	local			27-36	
+hdt-s104588	dev	zero	zero	local	local			59-66	
+hdt-s105016	dev	zero	zero	gap	gap	18-21			
+hdt-s105163	dev	zero	zero	gap	gap	81-86			
+hdt-s105330	dev	zero	zero	local	local			34-41	
+hdt-s105333	dev	zero	zero	gap	gap	192-196			
+hdt-s105694	dev	zero	zero	local	local			50-82	
+hdt-s105752	dev	zero	ok	gap	ok	107-109	107-109		
+hdt-s105763	dev	zero	zero	gap	local	171-173	171-173		
+hdt-s105909	control	zero	zero	gap	gap	106-112			
+hdt-s106088	dev	zero	zero	gap	gap	99-112			
+hdt-s106692	dev	zero	zero	local	local			23-38	23-38
+hdt-s106875	blind	zero	zero	local	local			5-21|108-121	
+hdt-s106969	dev	zero	zero	local	local			61-75|169-186|187-198	
+hdt-s107068	dev	zero	zero	local	local			83-94	83-94
+hdt-s107164	dev	zero	zero	local	local			48-65	
+hdt-s107468	dev	zero	zero	gap	gap	68-72|76-81			
+hdt-s107469	control	zero	zero	local	local			130-144	
+hdt-s107524	dev	zero	zero	local	local			35-43	
+hdt-s107587	dev	zero	ok	gap	ok	4-7	4-7		
+hdt-s107678	dev	zero	ok	gap	ok	161-164	161-164		
+hdt-s107679	dev	zero	zero	gap	gap	143-145			
+hdt-s107773	dev	zero	ok	gap	ok	44-47	44-47		
+hdt-s107787	dev	zero	zero	gap	local	126-129	126-129		
+hdt-s107930	dev	zero	zero	gap	gap	52-55			
+hdt-s107988	dev	zero	zero	gap	full	69-71	69-71		
+hdt-s108031	dev	zero	zero	local	local			155-165	155-165
+hdt-s108076	blind	zero	zero	local	local			91-100|119-148	
+hdt-s108295	dev	zero	zero	gap	local	5-8	5-8		
+hdt-s108363	dev	zero	zero	local	local			80-122	
+hdt-s108404	dev	zero	zero	gap	gap	108-111			
+hdt-s108567	dev	zero	zero	local	local			40-53	
+hdt-s108593	dev	zero	zero	gap	gap	43-45			
+hdt-s108947	dev	zero	zero	local	local			50-59	50-59
+hdt-s109058	blind	zero	zero	local	local			22-32|44-56	22-32
+hdt-s109083	control	zero	zero	gap	local	68-72	68-72		
+hdt-s109154	dev	zero	zero	local	local			40-56	
+hdt-s109251	dev	zero	zero	local	local			16-43	
+hdt-s109306	dev	zero	zero	gap	gap	49-55			
+hdt-s109626	blind	zero	zero	gap	local	6-12	6-12		
+hdt-s109651	dev	zero	zero	local	local			5-32	
+hdt-s109654	dev	zero	zero	local	local			12-34	
+hdt-s109805	dev	zero	zero	gap	gap	9-14|17-21			
+hdt-s109818	dev	zero	zero	local	local			0-17	
+hdt-s109834	dev	zero	zero	gap	gap	21-24|44-47			
+hdt-s110002	dev	zero	zero	gap	gap	158-162			
+hdt-s110071	control	zero	zero	gap	gap	74-75			
+hdt-s110110	dev	zero	zero	gap	full	0-3	0-3		
+hdt-s110149	dev	zero	zero	gap	gap	19-25			
+hdt-s110424	dev	zero	zero	local	local			129-153	
+hdt-s110806	dev	zero	zero	gap	local	54-56	54-56		
+hdt-s110828	dev	zero	zero	local	local			73-103	
+hdt-s110850	dev	zero	zero	local	local			15-21	
+hdt-s110857	dev	zero	zero	gap	local	72-78	72-78		
+hdt-s110957	blind	zero	zero	gap	gap	183-186			
+hdt-s111078	dev	zero	zero	local	local			41-48	41-48
+hdt-s111186	dev	zero	zero	local	local			66-94	
+hdt-s111450	dev	zero	zero	gap	gap	16-21			
+hdt-s111814	dev	zero	zero	local	local			21-38	
+train-s5	control	zero	zero	local	local				
+train-s49	control	zero	zero	local	local				
+train-s195	control	zero	zero	local	local				
+train-s199	blind	zero	zero	full	full				
+train-s224	blind	ok	ok	ok	ok				
+train-s357	blind	ok	ok	ok	ok				
+train-s394	control	ok	ok	ok	ok				
+train-s560	blind	ok	ok	ok	ok				
+train-s564	control	ok	ok	ok	ok				
+train-s574	control	ok	ok	ok	ok				
+train-s894	control	ok	ok	ok	ok				
+train-s933	blind	ok	ok	ok	ok				
+train-s1007	control	zero	zero	full	full				
+train-s1019	blind	zero	zero	full	full				
+train-s1098	control	zero	zero	local	local				
+train-s1106	control	ok	ok	ok	ok				
+train-s1179	blind	ok	ok	ok	ok				
+train-s1219	control	ok	ok	ok	ok				
+train-s1279	control	zero	zero	local	local				
+train-s1300	control	zero	zero	local	local				
+train-s1332	control	ok	ok	ok	ok				
+train-s1333	blind	ok	ok	ok	ok				
+train-s1413	blind	ok	ok	ok	ok				
+train-s1432	control	ok	ok	ok	ok				
+train-s1469	blind	lex	lex	lex	lex				
+train-s1607	control	limit	limit	limit	limit				
+train-s1680	control	ok	ok	ok	ok				
+train-s1686	blind	ok	ok	ok	ok				
+train-s1707	blind	zero	zero	local	local				
+train-s1733	control	zero	zero	local	local				
+train-s1808	blind	ok	ok	ok	ok				
+train-s1898	blind	zero	zero	partial	partial				
+train-s1930	control	lex	lex	lex	lex				
+train-s1972	control	zero	zero	local	local				
+train-s2110	control	zero	zero	local	local				
+train-s2122	control	lex	lex	lex	lex				
+train-s2130	blind	zero	zero	full	full				
+train-s2173	control	zero	zero	local	local				
+train-s2203	blind	zero	zero	local	local				
+train-s2313	control	lex	lex	lex	lex				
+train-s2412	blind	ok	ok	ok	ok				
+train-s2428	control	ok	ok	ok	ok				
+train-s2442	control	ok	ok	ok	ok				
+train-s2562	blind	lex	lex	lex	lex				
+train-s2738	blind	lex	lex	lex	lex				
+train-s2760	control	zero	zero	partial	partial				
+train-s2795	control	lex	lex	lex	lex				
+train-s2814	blind	limit	limit	limit	limit				
+train-s2823	control	lex	lex	lex	lex				
+train-s2866	control	ok	ok	ok	ok				
+train-s2887	blind	lex	lex	lex	lex				
+train-s2892	control	zero	zero	local	local				
+train-s2900	control	zero	zero	local	local				
+train-s2990	control	zero	zero	local	local				
+train-s3057	control	lex	lex	lex	lex				
+train-s3119	blind	ok	ok	ok	ok				
+train-s3125	control	ok	ok	ok	ok				
+train-s3151	control	zero	zero	local	local				
+train-s3239	blind	zero	zero	full	full				
+train-s3316	control	limit	limit	limit	limit				
+train-s3384	blind	zero	zero	local	local				
+train-s3458	control	ok	ok	ok	ok				
+train-s3507	blind	ok	ok	ok	ok				
+train-s3613	control	ok	ok	ok	ok				
+train-s3642	control	ok	ok	ok	ok				
+train-s3649	control	lex	lex	lex	lex				
+train-s3741	control	zero	zero	local	local				
+train-s3772	control	ok	ok	ok	ok				
+train-s3867	control	zero	zero	local	local				
+train-s3944	control	lex	lex	lex	lex				
+train-s3996	control	zero	zero	local	local				
+train-s4003	blind	ok	ok	ok	ok				
+train-s4156	control	ok	ok	ok	ok				
+train-s4235	blind	ok	ok	ok	ok				
+train-s4272	blind	ok	ok	ok	ok				
+train-s4386	control	ok	ok	ok	ok				
+train-s4536	blind	zero	zero	local	local				
+train-s4537	control	lex	lex	lex	lex				
+train-s4556	control	ok	ok	ok	ok				
+train-s4878	control	ok	ok	ok	ok				
+train-s5022	control	ok	ok	ok	ok				
+train-s5194	control	ok	ok	ok	ok				
+train-s5477	blind	lex	lex	lex	lex				
+train-s5569	control	lex	lex	lex	lex				
+train-s5594	blind	zero	zero	local	local				
+train-s5599	control	lex	lex	lex	lex				
+train-s5707	blind	ok	ok	ok	ok				
+train-s5733	blind	lex	lex	lex	lex				
+train-s5740	control	lex	lex	lex	lex				
+train-s5758	blind	ok	ok	ok	ok				
+train-s5774	control	zero	zero	full	full				
+train-s5837	control	zero	zero	local	local				
+train-s5839	blind	zero	zero	local	local				
+train-s5901	blind	ok	ok	ok	ok				
+train-s5921	blind	lex	lex	lex	lex				
+train-s5963	control	ok	ok	ok	ok				
+train-s5964	control	zero	zero	local	local				
+train-s5974	blind	ok	ok	ok	ok				
+train-s6000	control	ok	ok	ok	ok				
+train-s6023	control	lex	lex	lex	lex				
+train-s6032	blind	ok	ok	ok	ok				
+train-s6076	blind	zero	zero	full	full				
+train-s6315	blind	ok	ok	ok	ok				
+train-s6343	control	ok	ok	ok	ok				
+train-s6358	control	ok	ok	ok	ok				
+train-s6368	control	zero	ok	local	ok				
+train-s6405	control	ok	ok	ok	ok				
+train-s6428	control	ok	ok	ok	ok				
+train-s6503	blind	zero	zero	local	local				
+train-s6537	blind	ok	ok	ok	ok				
+train-s6580	blind	ok	ok	ok	ok				
+train-s6603	control	lex	lex	lex	lex				
+train-s6678	blind	zero	zero	local	local				
+train-s6715	control	zero	zero	local	local				
+train-s6724	blind	ok	ok	ok	ok				
+train-s6851	blind	ok	ok	ok	ok				
+train-s6857	control	lex	lex	lex	lex				
+train-s6888	control	zero	zero	local	local				
+train-s6923	blind	ok	ok	ok	ok				
+train-s6970	blind	lex	lex	lex	lex				
+train-s7013	blind	ok	ok	ok	ok				
+train-s7029	blind	ok	ok	ok	ok				
+train-s7102	blind	lex	lex	lex	lex				
+train-s7132	blind	ok	ok	ok	ok				
+train-s7145	blind	zero	zero	local	local				
+train-s7153	blind	zero	zero	local	local				
+train-s7184	blind	ok	ok	ok	ok				
+train-s7267	blind	limit	limit	limit	limit				
+train-s7314	blind	ok	ok	ok	ok				
+train-s7334	blind	zero	zero	full	full				
+train-s7447	blind	lex	lex	lex	lex				
+train-s7482	control	lex	lex	lex	lex				
+train-s7539	blind	ok	ok	ok	ok				
+train-s7548	blind	zero	zero	local	local				
+train-s7554	blind	zero	zero	local	local				
+train-s7698	blind	ok	ok	ok	ok				
+train-s7715	blind	ok	ok	ok	ok				
+train-s7816	blind	zero	zero	local	local				
+train-s7886	blind	ok	ok	ok	ok				
+train-s7913	blind	ok	ok	ok	ok				
+train-s7953	control	ok	ok	ok	ok				
+train-s7993	control	ok	ok	ok	ok				
+train-s8045	blind	ok	ok	ok	ok				
+train-s8072	control	zero	zero	full	full				
+train-s8094	blind	lex	lex	lex	lex				
+train-s8116	blind	zero	zero	local	local				
+train-s8128	control	zero	zero	full	full				
+train-s8137	blind	lex	lex	lex	lex				
+train-s8211	control	lex	lex	lex	lex				
+train-s8264	control	lex	lex	lex	lex				
+train-s8265	control	lex	lex	lex	lex				
+train-s8286	control	ok	ok	ok	ok				
+train-s8468	control	zero	zero	full	full				
+train-s8497	blind	zero	zero	local	local				
+train-s8550	control	lex	lex	lex	lex				
+train-s8562	blind	zero	zero	local	local				
+train-s8611	blind	lex	lex	lex	lex				
+train-s8635	blind	zero	zero	local	local				
+train-s8735	control	zero	zero	local	local				
+train-s8736	blind	lex	lex	lex	lex				
+train-s8750	blind	ok	ok	ok	ok				
+train-s8760	blind	lex	lex	lex	lex				
+train-s8779	control	zero	zero	local	local				
+train-s8781	control	ok	ok	ok	ok				
+train-s8945	blind	ok	ok	ok	ok				
+train-s8984	control	zero	zero	local	local				
+train-s9036	blind	lex	lex	lex	lex				
+train-s9052	control	ok	ok	ok	ok				
+train-s9069	control	ok	ok	ok	ok				
+train-s9146	blind	ok	ok	ok	ok				
+train-s9216	control	zero	zero	local	local				
+train-s9269	control	ok	ok	ok	ok				
+train-s9317	control	lex	lex	lex	lex				
+train-s9341	control	ok	ok	ok	ok				
+train-s9423	control	zero	zero	local	local				
+train-s9457	control	ok	ok	ok	ok				
+train-s9474	blind	ok	ok	ok	ok				
+train-s9531	blind	lex	lex	lex	lex				
+train-s9582	blind	zero	zero	local	local				
+train-s9583	blind	lex	lex	lex	lex				
+train-s9588	control	zero	zero	local	local				
+train-s9635	blind	lex	lex	lex	lex				
+train-s9650	blind	limit	limit	limit	limit				
+train-s9657	control	ok	ok	ok	ok				
+train-s9706	blind	zero	zero	local	local				
+train-s9755	control	ok	ok	ok	ok				
+train-s9782	control	ok	ok	ok	ok				
+train-s9808	blind	zero	zero	local	local				
+train-s9860	blind	zero	zero	local	local				
+train-s9914	blind	zero	zero	local	local				
+train-s9923	blind	zero	zero	local	local				
+train-s10071	blind	lex	lex	lex	lex				
+train-s10094	control	lex	lex	lex	lex				
+train-s10164	blind	lex	lex	lex	lex				
+train-s10279	control	zero	zero	local	local				
+train-s10342	control	lex	lex	lex	lex				
+train-s10349	blind	ok	ok	ok	ok				
+train-s10428	control	ok	ok	ok	ok				
+train-s10465	control	zero	zero	local	local				
+train-s10478	control	lex	lex	lex	lex				
+train-s10498	control	zero	zero	local	local				
+train-s10666	control	zero	zero	local	local				
+train-s10752	blind	ok	ok	ok	ok				
+train-s10857	control	ok	ok	ok	ok				
+train-s11061	control	zero	zero	local	local				
+train-s11104	blind	lex	lex	lex	lex				
+train-s11201	control	ok	ok	ok	ok				
+train-s11323	control	zero	zero	local	local				
+train-s11349	blind	ok	ok	ok	ok				
+train-s11376	control	zero	zero	local	local				
+train-s11379	blind	ok	ok	ok	ok				
+train-s11386	control	zero	zero	local	local				
+train-s11486	control	limit	limit	limit	limit				
+train-s11515	blind	limit	limit	limit	limit				
+train-s11527	blind	zero	zero	local	local				
+train-s11639	control	zero	zero	local	local				
+train-s11704	blind	lex	lex	lex	lex				
+train-s11712	blind	ok	ok	ok	ok				
+train-s11783	blind	zero	zero	local	local				
+train-s11806	control	ok	ok	ok	ok				
+train-s11808	control	lex	lex	lex	lex				
+train-s11835	control	lex	lex	lex	lex				
+train-s11887	control	lex	lex	lex	lex				
+train-s11924	blind	zero	zero	local	local				
+train-s11974	control	lex	lex	lex	lex				
+train-s12080	control	ok	ok	ok	ok				
+train-s12083	blind	zero	zero	local	local				
+train-s12175	control	ok	ok	ok	ok				
+train-s12298	blind	lex	lex	lex	lex				
+train-s12309	blind	ok	ok	ok	ok				
+train-s12371	blind	ok	ok	ok	ok				
+train-s12439	control	ok	ok	ok	ok				
+train-s12505	blind	lex	lex	lex	lex				
+train-s12586	blind	lex	lex	lex	lex				
+train-s12665	blind	lex	lex	lex	lex				
+train-s12670	blind	ok	ok	ok	ok				
+train-s12694	blind	lex	lex	lex	lex				
+train-s12704	blind	ok	ok	ok	ok				
+train-s12705	blind	zero	zero	local	local				
+train-s12710	blind	ok	ok	ok	ok				
+train-s12771	control	zero	zero	local	local				
+train-s12842	blind	ok	ok	ok	ok				
+train-s12941	control	zero	zero	local	local				
+train-s12946	blind	ok	ok	ok	ok				
+train-s12960	blind	lex	lex	lex	lex				
+train-s12965	control	zero	zero	local	local				
+train-s13003	blind	zero	zero	local	local				
+train-s13065	control	lex	lex	lex	lex				
+train-s13231	control	lex	lex	lex	lex				
+train-s13300	control	zero	zero	local	local				
+train-s13457	blind	lex	lex	lex	lex				
+train-s13510	control	zero	zero	local	local				
+train-s13515	blind	lex	lex	lex	lex				
+train-s13549	blind	lex	lex	lex	lex				
+train-s13550	control	zero	zero	partial	partial				
+train-s13663	control	ok	ok	ok	ok				
+train-s13698	blind	lex	lex	lex	lex				
+train-s13699	blind	ok	ok	ok	ok				
+train-s13716	control	ok	ok	ok	ok				
+train-s13804	blind	zero	zero	local	local				
+train-s13834	control	ok	ok	ok	ok				
+train-s13873	control	zero	zero	local	local				
+train-s13940	blind	ok	ok	ok	ok				
+train-s13985	blind	ok	ok	ok	ok				
+train-s14033	blind	lex	lex	lex	lex				
+train-s14071	control	ok	ok	ok	ok				
+dev-s1	dev	ok	ok	ok	ok				
+dev-s2	dev	zero	zero	local	local				
+dev-s3	dev	ok	ok	ok	ok				
+dev-s4	dev	zero	zero	local	local				
+dev-s5	dev	ok	ok	ok	ok				
+dev-s6	dev	lex	lex	lex	lex				
+dev-s8	dev	lex	lex	lex	lex				
+dev-s9	dev	zero	zero	local	local				
+dev-s10	dev	ok	ok	ok	ok				
+dev-s11	dev	ok	ok	ok	ok				
+dev-s12	dev	zero	zero	local	local				
+dev-s13	dev	ok	ok	ok	ok				
+dev-s14	dev	zero	zero	local	local				
+dev-s15	dev	ok	ok	ok	ok				
+dev-s17	dev	ok	ok	ok	ok				
+dev-s18	dev	zero	zero	partial	partial				
+dev-s19	dev	zero	zero	local	local				
+dev-s20	dev	ok	ok	ok	ok				
+dev-s21	dev	zero	zero	local	local				
+dev-s22	dev	zero	zero	local	local				
+dev-s23	dev	zero	zero	local	local				
+dev-s24	dev	zero	zero	local	local				
+dev-s25	dev	zero	zero	local	local				
+dev-s26	dev	ok	ok	ok	ok				
+dev-s27	dev	zero	zero	local	local				
+dev-s28	dev	ok	ok	ok	ok				
+dev-s29	dev	ok	ok	ok	ok				
+dev-s30	dev	ok	ok	ok	ok				
+dev-s31	dev	ok	ok	ok	ok				
+dev-s32	dev	ok	ok	ok	ok				
+dev-s34	dev	zero	zero	local	local				
+dev-s35	dev	zero	zero	local	local				
+dev-s36	dev	ok	ok	ok	ok				
+dev-s37	dev	zero	zero	local	local				
+dev-s38	dev	ok	ok	ok	ok				
+dev-s40	dev	ok	ok	ok	ok				
+dev-s41	dev	zero	zero	local	local				
+dev-s43	dev	ok	ok	ok	ok				
+dev-s44	dev	zero	zero	full	full				
+dev-s45	dev	zero	zero	local	local				
+dev-s46	dev	zero	zero	local	local				
+dev-s48	dev	lex	lex	lex	lex				
+dev-s50	dev	zero	zero	local	local				
+dev-s51	dev	zero	zero	full	full				
+dev-s52	dev	ok	ok	ok	ok				
+dev-s53	dev	zero	zero	local	local				
+dev-s54	dev	ok	ok	ok	ok				
+dev-s55	dev	limit	zero	limit	local				
+dev-s56	dev	ok	ok	ok	ok				
+dev-s57	dev	zero	zero	full	full				
+dev-s58	dev	zero	zero	local	local				
+dev-s59	dev	ok	ok	ok	ok				
+dev-s60	dev	ok	ok	ok	ok				
+dev-s61	dev	lex	lex	lex	lex				
+dev-s62	dev	zero	zero	full	full				
+dev-s63	dev	zero	zero	local	local				
+dev-s64	dev	zero	zero	local	local				
+dev-s65	dev	limit	limit	limit	limit				
+dev-s66	dev	ok	ok	ok	ok				
+dev-s67	dev	lex	lex	lex	lex				
+dev-s68	dev	zero	zero	local	local				
+dev-s70	dev	ok	ok	ok	ok				
+dev-s71	dev	zero	zero	local	local				
+dev-s72	dev	ok	ok	ok	ok				
+dev-s73	dev	zero	zero	local	local				
+dev-s74	dev	zero	zero	local	local				
+dev-s75	dev	zero	zero	local	local				
+dev-s76	dev	zero	zero	local	local				
+dev-s77	dev	ok	ok	ok	ok				
+dev-s78	dev	zero	zero	full	full				
+dev-s79	dev	zero	zero	local	local				
+dev-s80	dev	zero	zero	local	local				
+dev-s81	dev	zero	zero	local	local				
+dev-s82	dev	zero	zero	local	local				
+dev-s83	dev	ok	ok	ok	ok				
+dev-s84	dev	zero	zero	local	local				
+dev-s85	dev	zero	zero	local	local				
+dev-s86	dev	ok	ok	ok	ok				
+dev-s87	dev	zero	zero	local	local				
+dev-s88	dev	zero	zero	local	local				
+dev-s89	dev	zero	zero	local	local				
+dev-s90	dev	zero	zero	local	local				
+dev-s91	dev	ok	ok	ok	ok				
+dev-s92	dev	zero	zero	local	local				
+dev-s93	dev	zero	zero	local	local				
+dev-s94	dev	zero	zero	local	local				
+dev-s95	dev	limit	limit	limit	limit				
+dev-s98	dev	zero	zero	local	local				
+dev-s99	dev	zero	zero	local	local				
+dev-s100	dev	ok	ok	ok	ok				
+dev-s101	dev	zero	zero	full	full				
+dev-s102	dev	ok	ok	ok	ok				
+dev-s104	dev	ok	ok	ok	ok				
+dev-s105	dev	ok	ok	ok	ok				
+dev-s106	dev	zero	zero	local	local				
+dev-s107	dev	zero	zero	local	local				
+dev-s108	dev	ok	ok	ok	ok				
+dev-s109	dev	ok	ok	ok	ok				
+dev-s110	dev	ok	ok	ok	ok				
+dev-s111	dev	lex	lex	lex	lex				
+dev-s112	dev	ok	ok	ok	ok				
+dev-s113	dev	lex	lex	lex	lex				
+dev-s114	dev	ok	ok	ok	ok				
+dev-s115	dev	zero	zero	full	full				
+dev-s116	dev	lex	lex	lex	lex				
+dev-s117	dev	zero	zero	local	local				
+dev-s118	dev	zero	zero	local	local				
+dev-s119	dev	ok	ok	ok	ok				
+dev-s120	dev	zero	zero	full	full				
+dev-s122	dev	zero	zero	full	full				
+dev-s123	dev	ok	ok	ok	ok				
+dev-s124	dev	zero	zero	local	local				
+dev-s125	dev	zero	zero	local	local				
+dev-s126	dev	zero	zero	local	local				
+dev-s127	dev	zero	zero	local	local				
+dev-s128	dev	ok	ok	ok	ok				
+dev-s129	dev	ok	ok	ok	ok				
+dev-s130	dev	zero	zero	local	local				
+dev-s131	dev	ok	ok	ok	ok				
+dev-s133	dev	zero	zero	local	local				
+dev-s134	dev	ok	ok	ok	ok				
+dev-s135	dev	zero	zero	local	local				
+dev-s136	dev	zero	zero	local	local				
+dev-s137	dev	ok	ok	ok	ok				
+dev-s138	dev	ok	ok	ok	ok				
+dev-s139	dev	ok	ok	ok	ok				
+dev-s140	dev	ok	ok	ok	ok				
+dev-s141	dev	ok	ok	ok	ok				
+dev-s142	dev	ok	ok	ok	ok				
+dev-s144	dev	zero	zero	full	full				
+dev-s145	dev	zero	zero	local	local				
+dev-s146	dev	zero	zero	full	full				
+dev-s147	dev	zero	zero	local	local				
+dev-s148	dev	zero	zero	local	local				
+dev-s149	dev	zero	zero	full	full				
+dev-s150	dev	lex	lex	lex	lex				
+dev-s151	dev	zero	zero	full	full				
+dev-s152	dev	zero	zero	local	local				
+dev-s153	dev	ok	ok	ok	ok				
+dev-s154	dev	zero	zero	local	local				
+dev-s155	dev	ok	ok	ok	ok				
+dev-s156	dev	lex	lex	lex	lex				
+dev-s157	dev	zero	zero	local	local				
+dev-s158	dev	ok	ok	ok	ok				
+dev-s159	dev	ok	ok	ok	ok				
+dev-s163	dev	zero	zero	full	full				
+dev-s164	dev	zero	zero	local	local				
+dev-s165	dev	zero	zero	local	local				
+dev-s166	dev	ok	ok	ok	ok				
+dev-s167	dev	zero	zero	full	full				
+dev-s168	dev	zero	zero	local	local				
+dev-s169	dev	ok	ok	ok	ok				
+dev-s170	dev	zero	zero	local	local				
+dev-s171	dev	ok	ok	ok	ok				
+dev-s172	dev	ok	ok	ok	ok				
+dev-s173	dev	ok	ok	ok	ok				
+dev-s174	dev	zero	zero	local	local				
+dev-s176	dev	ok	ok	ok	ok				
+dev-s177	dev	ok	ok	ok	ok				
+dev-s178	dev	ok	ok	ok	ok				
+dev-s179	dev	ok	ok	ok	ok				
+dev-s181	dev	ok	ok	ok	ok				
+dev-s182	dev	ok	ok	ok	ok				
+dev-s184	dev	ok	ok	ok	ok				
+dev-s185	dev	lex	lex	lex	lex				
+dev-s186	dev	lex	lex	lex	lex				
+dev-s187	dev	zero	zero	local	local				
+dev-s188	dev	zero	zero	full	full				
+dev-s190	dev	ok	ok	ok	ok				
+dev-s191	dev	zero	zero	local	local				
+dev-s192	dev	limit	limit	limit	limit				
+dev-s193	dev	ok	ok	ok	ok				
+dev-s194	dev	zero	zero	full	full				
+dev-s195	dev	zero	zero	local	local				
+dev-s196	dev	ok	ok	ok	ok				
+dev-s197	dev	zero	zero	full	full				
+dev-s198	dev	limit	limit	limit	limit				
+dev-s199	dev	ok	ok	ok	ok				
+dev-s200	dev	ok	ok	ok	ok				
+dev-s201	dev	ok	ok	ok	ok				
+dev-s202	dev	zero	zero	local	local				
+dev-s203	dev	ok	ok	ok	ok				
+dev-s204	dev	ok	ok	ok	ok				
+dev-s205	dev	ok	ok	ok	ok				
+dev-s206	dev	ok	ok	ok	ok				
+dev-s207	dev	ok	ok	ok	ok				
+dev-s208	dev	ok	ok	ok	ok				
+dev-s209	dev	ok	ok	ok	ok				
+dev-s210	dev	zero	zero	local	local				
+dev-s211	dev	ok	ok	ok	ok				
+dev-s213	dev	ok	ok	ok	ok				
+dev-s214	dev	lex	lex	lex	lex				
+dev-s215	dev	ok	ok	ok	ok				
+dev-s216	dev	ok	ok	ok	ok				
+dev-s218	dev	zero	zero	local	local				
+dev-s219	dev	ok	ok	ok	ok				
+dev-s220	dev	zero	zero	full	full				
+dev-s221	dev	zero	zero	local	local				
+dev-s223	dev	zero	zero	local	local				
+dev-s224	dev	ok	ok	ok	ok				
+dev-s225	dev	ok	ok	ok	ok				
+dev-s226	dev	zero	zero	local	local				
+dev-s227	dev	lex	lex	lex	lex				
+dev-s229	dev	zero	zero	local	local				
+dev-s230	dev	zero	zero	full	full				
+dev-s231	dev	zero	zero	local	local				
+dev-s232	dev	ok	ok	ok	ok				
+dev-s233	dev	zero	zero	full	full				
+dev-s234	dev	ok	ok	ok	ok				
+dev-s235	dev	zero	zero	full	full				
+dev-s236	dev	ok	ok	ok	ok				
+dev-s237	dev	zero	zero	full	full				
+dev-s238	dev	zero	zero	local	local				
+dev-s239	dev	lex	lex	lex	lex				
+dev-s240	dev	zero	zero	local	local				
+dev-s242	dev	ok	ok	ok	ok				
+dev-s243	dev	ok	ok	ok	ok				
+dev-s244	dev	lex	lex	lex	lex				
+dev-s245	dev	zero	zero	local	local				
+dev-s246	dev	ok	ok	ok	ok				
+dev-s247	dev	zero	zero	local	local				
+dev-s250	dev	ok	ok	ok	ok				
+dev-s252	dev	ok	ok	ok	ok				
+dev-s253	dev	zero	zero	local	local				
+dev-s255	dev	ok	ok	ok	ok				
+dev-s256	dev	zero	zero	full	full				
+dev-s257	dev	zero	zero	local	local				
+dev-s258	dev	zero	zero	local	local				
+dev-s259	dev	lex	lex	lex	lex				
+dev-s261	dev	ok	ok	ok	ok				
+dev-s262	dev	ok	ok	ok	ok				
+dev-s263	dev	zero	zero	local	local				
+dev-s264	dev	zero	zero	local	local				
+dev-s265	dev	ok	ok	ok	ok				
+dev-s266	dev	zero	zero	local	local				
+dev-s267	dev	ok	ok	ok	ok				
+dev-s268	dev	lex	lex	lex	lex				
+dev-s269	dev	zero	zero	local	local				
+dev-s270	dev	ok	ok	ok	ok				
+dev-s271	dev	zero	zero	full	full				
+dev-s272	dev	zero	zero	full	full				
+dev-s273	dev	lex	lex	lex	lex				
+dev-s275	dev	zero	zero	full	full				
+dev-s276	dev	zero	zero	full	full				
+dev-s277	dev	ok	ok	ok	ok				
+dev-s278	dev	zero	zero	local	local				
+dev-s279	dev	lex	lex	lex	lex				
+dev-s281	dev	zero	zero	partial	partial				
+dev-s282	dev	ok	ok	ok	ok				
+dev-s283	dev	ok	ok	ok	ok				
+dev-s284	dev	zero	zero	full	full				
+dev-s285	dev	zero	zero	local	local				
+dev-s286	dev	ok	ok	ok	ok				
+dev-s287	dev	zero	zero	local	local				
+dev-s288	dev	ok	ok	ok	ok				
+dev-s289	dev	zero	zero	local	local				
+dev-s291	dev	ok	ok	ok	ok				
+dev-s292	dev	ok	ok	ok	ok				
+dev-s293	dev	ok	ok	ok	ok				
+dev-s294	dev	zero	zero	local	local				
+dev-s295	dev	ok	ok	ok	ok				
+dev-s296	dev	ok	ok	ok	ok				
+dev-s297	dev	ok	ok	ok	ok				
+dev-s298	dev	zero	zero	full	full				
+dev-s299	dev	ok	ok	ok	ok				
+dev-s300	dev	zero	zero	local	local				
+dev-s301	dev	zero	zero	local	local				
+dev-s302	dev	ok	ok	ok	ok				
+dev-s303	dev	zero	zero	local	local				
+dev-s307	dev	zero	zero	local	local				
+dev-s308	dev	zero	zero	local	local				
+dev-s309	dev	zero	zero	local	local				
+dev-s310	dev	ok	ok	ok	ok				
+dev-s311	dev	zero	zero	local	local				
+dev-s312	dev	zero	zero	local	local				
+dev-s313	dev	zero	zero	local	local				
+dev-s315	dev	zero	zero	local	local				
+dev-s316	dev	zero	zero	full	full				
+dev-s317	dev	zero	zero	local	local				
+dev-s318	dev	zero	zero	local	local				
+dev-s319	dev	zero	zero	local	local				
+dev-s320	dev	limit	limit	limit	limit				
+dev-s323	dev	ok	ok	ok	ok				
+dev-s324	dev	ok	ok	ok	ok				
+dev-s325	dev	ok	ok	ok	ok				
+dev-s327	dev	zero	zero	local	local				
+dev-s328	dev	ok	ok	ok	ok				
+dev-s329	dev	ok	ok	ok	ok				
+dev-s330	dev	zero	zero	local	local				
+dev-s331	dev	ok	ok	ok	ok				
+dev-s332	dev	ok	ok	ok	ok				
+dev-s333	dev	ok	ok	ok	ok				
+dev-s334	dev	zero	zero	local	local				
+dev-s335	dev	zero	zero	local	local				
+dev-s336	dev	ok	ok	ok	ok				
+dev-s337	dev	ok	ok	ok	ok				
+dev-s338	dev	ok	ok	ok	ok				
+dev-s339	dev	zero	zero	local	local				
+dev-s340	dev	zero	zero	full	full				
+dev-s341	dev	lex	lex	lex	lex				
+dev-s342	dev	ok	ok	ok	ok				
+dev-s343	dev	ok	ok	ok	ok				
+dev-s344	dev	ok	ok	ok	ok				
+dev-s345	dev	limit	limit	limit	limit				
+dev-s347	dev	ok	ok	ok	ok				
+dev-s348	dev	ok	ok	ok	ok				
+dev-s349	dev	zero	zero	local	local				
+dev-s350	dev	ok	ok	ok	ok				
+dev-s352	dev	ok	ok	ok	ok				
+dev-s353	dev	zero	zero	local	local				
+dev-s354	dev	zero	zero	local	local				
+dev-s355	dev	zero	zero	local	local				
+dev-s357	dev	zero	zero	full	full				
+dev-s358	dev	ok	ok	ok	ok				
+dev-s359	dev	zero	zero	local	local				
+dev-s360	dev	zero	zero	local	local				
+dev-s361	dev	ok	ok	ok	ok				
+dev-s362	dev	ok	ok	ok	ok				
+dev-s363	dev	zero	zero	local	local				
+dev-s364	dev	ok	ok	ok	ok				
+dev-s366	dev	zero	zero	local	local				
+dev-s367	dev	zero	zero	full	full				
+dev-s368	dev	ok	ok	ok	ok				
+dev-s369	dev	zero	zero	local	local				
+dev-s370	dev	zero	zero	full	full				
+dev-s371	dev	zero	zero	local	local				
+dev-s372	dev	zero	zero	local	local				
+dev-s373	dev	ok	ok	ok	ok				
+dev-s374	dev	ok	ok	ok	ok				
+dev-s375	dev	zero	zero	local	local				
+dev-s376	dev	ok	ok	ok	ok				
+dev-s377	dev	ok	ok	ok	ok				
+dev-s378	dev	zero	zero	local	local				
+dev-s379	dev	ok	ok	ok	ok				
+dev-s380	dev	zero	zero	local	local				
+dev-s381	dev	zero	zero	local	local				
+dev-s382	dev	ok	ok	ok	ok				
+dev-s385	dev	zero	zero	local	local				
+dev-s386	dev	ok	ok	ok	ok				
+dev-s387	dev	ok	ok	ok	ok				
+dev-s388	dev	zero	zero	local	local				
+dev-s389	dev	ok	ok	ok	ok				
+dev-s390	dev	zero	zero	local	local				
+dev-s391	dev	zero	zero	local	local				
+dev-s392	dev	ok	ok	ok	ok				
+dev-s393	dev	ok	ok	ok	ok				
+dev-s394	dev	ok	ok	ok	ok				
+dev-s395	dev	ok	ok	ok	ok				
+dev-s396	dev	zero	zero	local	local				
+dev-s397	dev	zero	zero	local	local				
+dev-s398	dev	zero	zero	local	local				
+dev-s400	dev	ok	ok	ok	ok				
+dev-s401	dev	ok	ok	ok	ok				
+dev-s402	dev	ok	ok	ok	ok				
+dev-s403	dev	ok	ok	ok	ok				
+dev-s404	dev	ok	ok	ok	ok				
+dev-s406	dev	zero	zero	local	local				
+dev-s407	dev	zero	zero	local	local				
+dev-s408	dev	ok	ok	ok	ok				
+dev-s409	dev	ok	ok	ok	ok				
+dev-s410	dev	zero	zero	local	local				
+dev-s411	dev	ok	ok	ok	ok				
+dev-s412	dev	zero	zero	local	local				
+dev-s413	dev	zero	zero	local	local				
+dev-s414	dev	zero	zero	full	full				
+dev-s415	dev	ok	ok	ok	ok				
+dev-s416	dev	zero	zero	local	local				
+dev-s417	dev	ok	ok	ok	ok				
+dev-s418	dev	zero	zero	local	local				
+dev-s419	dev	ok	ok	ok	ok				
+dev-s420	dev	ok	ok	ok	ok				
+dev-s421	dev	ok	ok	ok	ok				
+dev-s423	dev	zero	zero	local	local				
+dev-s424	dev	ok	ok	ok	ok				
+dev-s425	dev	zero	zero	partial	partial				
+dev-s426	dev	ok	ok	ok	ok				
+dev-s427	dev	ok	ok	ok	ok				
+dev-s428	dev	zero	zero	local	local				
+dev-s429	dev	ok	ok	ok	ok				
+dev-s430	dev	zero	zero	local	local				
+dev-s431	dev	ok	ok	ok	ok				
+dev-s432	dev	zero	zero	full	full				
+dev-s433	dev	zero	zero	full	full				
+dev-s434	dev	ok	ok	ok	ok				
+dev-s435	dev	zero	zero	full	full				
+dev-s438	dev	zero	zero	full	full				
+dev-s439	dev	zero	zero	local	local				
+dev-s440	dev	ok	ok	ok	ok				
+dev-s441	dev	ok	ok	ok	ok				
+dev-s442	dev	zero	zero	local	local				
+dev-s443	dev	ok	ok	ok	ok				
+dev-s444	dev	lex	lex	lex	lex				
+dev-s445	dev	ok	ok	ok	ok				
+dev-s446	dev	zero	zero	local	local				
+dev-s447	dev	zero	zero	local	local				
+dev-s448	dev	ok	ok	ok	ok				
+dev-s449	dev	ok	ok	ok	ok				
+dev-s450	dev	zero	zero	local	local				
+dev-s451	dev	zero	zero	local	local				
+dev-s452	dev	zero	zero	local	local				
+dev-s453	dev	ok	ok	ok	ok				
+dev-s454	dev	ok	ok	ok	ok				
+dev-s455	dev	ok	ok	ok	ok				
+dev-s456	dev	zero	zero	local	local				
+dev-s457	dev	zero	zero	local	local				
+dev-s458	dev	zero	zero	full	full				
+dev-s459	dev	ok	ok	ok	ok				
+dev-s460	dev	ok	ok	ok	ok				
+dev-s461	dev	lex	lex	lex	lex				
+dev-s462	dev	zero	zero	local	local				
+dev-s463	dev	ok	ok	ok	ok				
+dev-s464	dev	ok	ok	ok	ok				
+dev-s465	dev	ok	ok	ok	ok				
+dev-s466	dev	ok	ok	ok	ok				
+dev-s468	dev	ok	ok	ok	ok				
+dev-s469	dev	ok	ok	ok	ok				
+dev-s471	dev	zero	zero	local	local				
+dev-s472	dev	zero	zero	local	local				
+dev-s473	dev	ok	ok	ok	ok				
+dev-s474	dev	ok	ok	ok	ok				
+dev-s475	dev	zero	zero	local	local				
+dev-s476	dev	zero	zero	full	full				
+dev-s477	dev	ok	ok	ok	ok				
+dev-s478	dev	ok	ok	ok	ok				
+dev-s479	dev	zero	zero	local	local				
+dev-s480	dev	zero	zero	full	full				
+dev-s481	dev	ok	ok	ok	ok				
+dev-s482	dev	limit	limit	limit	limit				
+dev-s483	dev	zero	zero	local	local				
+dev-s484	dev	zero	zero	local	local				
+dev-s485	dev	ok	ok	ok	ok				
+dev-s486	dev	ok	ok	ok	ok				
+dev-s487	dev	ok	ok	ok	ok				
+dev-s488	dev	zero	zero	full	full				
+dev-s489	dev	zero	zero	local	local				
+dev-s490	dev	zero	zero	full	full				
+dev-s491	dev	zero	zero	full	full				
+dev-s492	dev	zero	zero	full	full				
+dev-s494	dev	ok	ok	ok	ok				
+dev-s497	dev	zero	zero	local	local				
+dev-s498	dev	zero	zero	local	local				
+dev-s499	dev	ok	ok	ok	ok				
+dev-s500	dev	zero	zero	partial	partial				
+dev-s501	dev	zero	zero	local	local				
+dev-s503	dev	ok	ok	ok	ok				
+dev-s505	dev	zero	zero	full	full				
+dev-s506	dev	ok	ok	ok	ok				
+dev-s507	dev	zero	zero	local	local				
+dev-s509	dev	ok	ok	ok	ok				
+dev-s510	dev	ok	ok	ok	ok				
+dev-s511	dev	zero	zero	local	local				
+dev-s513	dev	zero	zero	full	full				
+dev-s514	dev	ok	ok	ok	ok				
+dev-s515	dev	ok	ok	ok	ok				
+dev-s516	dev	zero	zero	local	local				
+dev-s517	dev	zero	zero	local	local				
+dev-s518	dev	ok	ok	ok	ok				
+dev-s519	dev	zero	zero	full	full				
+dev-s520	dev	zero	zero	full	full				
+dev-s521	dev	ok	ok	ok	ok				
+dev-s522	dev	zero	zero	local	local				
+dev-s523	dev	zero	zero	partial	partial				
+dev-s524	dev	zero	zero	partial	partial				
+dev-s525	dev	zero	zero	local	local				
+dev-s526	dev	ok	ok	ok	ok				
+dev-s528	dev	ok	ok	ok	ok				
+dev-s529	dev	ok	ok	ok	ok				
+dev-s530	dev	ok	ok	ok	ok				
+dev-s532	dev	ok	ok	ok	ok				
+dev-s533	dev	ok	ok	ok	ok				
+dev-s534	dev	ok	ok	ok	ok				
+dev-s535	dev	ok	ok	ok	ok				
+dev-s536	dev	limit	limit	limit	limit				
+dev-s539	dev	zero	zero	local	local				
+dev-s540	dev	lex	lex	lex	lex				
+dev-s542	dev	zero	zero	local	local				
+dev-s543	dev	ok	ok	ok	ok				
+dev-s545	dev	ok	ok	ok	ok				
+dev-s546	dev	limit	limit	limit	limit				
+dev-s547	dev	ok	ok	ok	ok				
+dev-s548	dev	ok	ok	ok	ok				
+dev-s549	dev	ok	ok	ok	ok				
+dev-s550	dev	ok	ok	ok	ok				
+dev-s551	dev	zero	zero	local	local				
+dev-s553	dev	ok	ok	ok	ok				
+dev-s554	dev	zero	zero	local	local				
+dev-s555	dev	lex	lex	lex	lex				
+dev-s556	dev	zero	zero	full	full				
+dev-s557	dev	ok	ok	ok	ok				
+dev-s558	dev	ok	ok	ok	ok				
+dev-s559	dev	zero	zero	full	full				
+dev-s561	dev	ok	ok	ok	ok				
+dev-s562	dev	zero	zero	local	local				
+dev-s563	dev	ok	ok	ok	ok				
+dev-s564	dev	zero	zero	full	full				
+dev-s565	dev	zero	zero	local	local				
+dev-s566	dev	zero	zero	full	full				
+dev-s567	dev	zero	zero	full	full				
+dev-s568	dev	ok	ok	ok	ok				
+dev-s569	dev	zero	zero	local	local				
+dev-s570	dev	ok	ok	ok	ok				
+dev-s571	dev	ok	ok	ok	ok				
+dev-s572	dev	zero	zero	local	local				
+dev-s573	dev	zero	zero	local	local				
+dev-s574	dev	zero	zero	local	local				
+dev-s575	dev	zero	zero	local	local				
+dev-s576	dev	zero	zero	local	local				
+dev-s579	dev	zero	zero	partial	partial				
+dev-s580	dev	ok	ok	ok	ok				
+dev-s581	dev	zero	zero	local	local				
+dev-s582	dev	zero	zero	local	local				
+dev-s583	dev	zero	zero	local	local				
+dev-s584	dev	ok	ok	ok	ok				
+dev-s585	dev	ok	ok	ok	ok				
+dev-s588	dev	ok	ok	ok	ok				
+dev-s589	dev	ok	ok	ok	ok				
+dev-s590	dev	zero	zero	local	local				
+dev-s591	dev	zero	zero	local	local				
+dev-s592	dev	zero	zero	local	local				
+dev-s593	dev	ok	ok	ok	ok				
+dev-s594	dev	ok	ok	ok	ok				
+dev-s595	dev	zero	zero	full	full				
+dev-s596	dev	zero	zero	partial	partial				
+dev-s597	dev	ok	ok	ok	ok				
+dev-s598	dev	zero	zero	local	local				
+dev-s599	dev	ok	ok	ok	ok				
+dev-s600	dev	ok	ok	ok	ok				
+dev-s601	dev	zero	zero	local	local				
+dev-s602	dev	ok	ok	ok	ok				
+dev-s603	dev	zero	zero	local	local				
+dev-s604	dev	zero	zero	local	local				
+dev-s605	dev	ok	ok	ok	ok				
+dev-s606	dev	zero	zero	local	local				
+dev-s607	dev	ok	ok	ok	ok				
+dev-s609	dev	ok	ok	ok	ok				
+dev-s610	dev	ok	ok	ok	ok				
+dev-s611	dev	zero	zero	local	local				
+dev-s612	dev	zero	zero	local	local				
+dev-s613	dev	ok	ok	ok	ok				
+dev-s614	dev	zero	zero	local	local				
+dev-s615	dev	ok	ok	ok	ok				
+dev-s616	dev	zero	zero	partial	partial				
+dev-s617	dev	zero	zero	local	local				
+dev-s618	dev	zero	zero	local	local				
+dev-s619	dev	ok	ok	ok	ok				
+dev-s620	dev	ok	ok	ok	ok				
+dev-s622	dev	zero	zero	local	local				
+dev-s623	dev	ok	ok	ok	ok				
+dev-s624	dev	ok	ok	ok	ok				
+dev-s625	dev	ok	ok	ok	ok				
+dev-s626	dev	zero	zero	full	full				
+dev-s627	dev	zero	zero	local	local				
+dev-s628	dev	ok	ok	ok	ok				
+dev-s629	dev	zero	zero	local	local				
+dev-s630	dev	ok	ok	ok	ok				
+dev-s631	dev	ok	ok	ok	ok				
+dev-s632	dev	ok	ok	ok	ok				
+dev-s633	dev	zero	zero	full	full				
+dev-s634	dev	zero	zero	local	local				
+dev-s635	dev	zero	zero	local	local				
+dev-s637	dev	zero	zero	local	local				
+dev-s638	dev	ok	ok	ok	ok				
+dev-s639	dev	ok	ok	ok	ok				
+dev-s640	dev	zero	zero	local	local				
+dev-s641	dev	ok	ok	ok	ok				
+dev-s642	dev	zero	zero	local	local				
+dev-s643	dev	zero	zero	full	full				
+dev-s644	dev	zero	zero	local	local				
+dev-s645	dev	ok	ok	ok	ok				
+dev-s646	dev	zero	zero	local	local				
+dev-s647	dev	zero	zero	local	local				
+dev-s648	dev	ok	ok	ok	ok				
+dev-s649	dev	ok	ok	ok	ok				
+dev-s650	dev	zero	zero	local	local				
+dev-s651	dev	zero	zero	local	local				
+dev-s653	dev	ok	ok	ok	ok				
+dev-s655	dev	zero	zero	local	local				
+dev-s656	dev	ok	ok	ok	ok				
+dev-s658	dev	ok	ok	ok	ok				
+dev-s659	dev	zero	zero	local	local				
+dev-s660	dev	zero	zero	partial	partial				
+dev-s661	dev	zero	zero	partial	partial				
+dev-s662	dev	zero	zero	full	full				
+dev-s663	dev	zero	zero	partial	partial				
+dev-s664	dev	zero	zero	local	local				
+dev-s665	dev	zero	zero	local	local				
+dev-s666	dev	ok	ok	ok	ok				
+dev-s667	dev	ok	ok	ok	ok				
+dev-s668	dev	limit	limit	limit	limit				
+dev-s669	dev	limit	limit	limit	limit				
+dev-s670	dev	ok	ok	ok	ok				
+dev-s671	dev	limit	limit	limit	limit				
+dev-s672	dev	ok	ok	ok	ok				
+dev-s674	dev	zero	zero	local	local				
+dev-s675	dev	zero	zero	local	local				
+dev-s676	dev	ok	ok	ok	ok				
+dev-s677	dev	ok	ok	ok	ok				
+dev-s678	dev	zero	zero	local	local				
+dev-s679	dev	ok	ok	ok	ok				
+dev-s680	dev	zero	zero	full	full				
+dev-s681	dev	ok	ok	ok	ok				
+dev-s682	dev	zero	zero	local	local				
+dev-s683	dev	ok	ok	ok	ok				
+dev-s684	dev	zero	zero	local	local				
+dev-s685	dev	zero	zero	local	local				
+dev-s687	dev	lex	lex	lex	lex				
+dev-s688	dev	zero	zero	local	local				
+dev-s689	dev	ok	ok	ok	ok				
+dev-s690	dev	ok	ok	ok	ok				
+dev-s691	dev	zero	zero	full	full				
+dev-s692	dev	zero	zero	partial	partial				
+dev-s693	dev	ok	ok	ok	ok				
+dev-s694	dev	ok	ok	ok	ok				
+dev-s695	dev	zero	zero	local	local				
+dev-s696	dev	zero	zero	local	local				
+dev-s697	dev	ok	ok	ok	ok				
+dev-s698	dev	zero	zero	local	local				
+dev-s699	dev	ok	ok	ok	ok				
+dev-s701	dev	zero	zero	local	local				
+dev-s702	dev	zero	zero	full	full				
+dev-s703	dev	zero	zero	full	full				
+dev-s704	dev	ok	ok	ok	ok				
+dev-s705	dev	zero	zero	local	local				
+dev-s706	dev	ok	ok	ok	ok				
+dev-s707	dev	zero	zero	local	local				
+dev-s708	dev	zero	zero	local	local				
+dev-s709	dev	ok	ok	ok	ok				
+dev-s711	dev	ok	ok	ok	ok				
+dev-s712	dev	zero	zero	local	local				
+dev-s713	dev	zero	zero	local	local				
+dev-s714	dev	ok	ok	ok	ok				
+dev-s715	dev	zero	zero	local	local				
+dev-s717	dev	zero	zero	local	local				
+dev-s718	dev	ok	ok	ok	ok				
+dev-s719	dev	zero	zero	partial	partial				
+dev-s720	dev	ok	ok	ok	ok				
+dev-s721	dev	ok	ok	ok	ok				
+dev-s722	dev	ok	ok	ok	ok				
+dev-s723	dev	ok	ok	ok	ok				
+dev-s724	dev	zero	zero	local	local				
+dev-s725	dev	ok	ok	ok	ok				
+dev-s726	dev	zero	zero	partial	partial				
+dev-s727	dev	ok	ok	ok	ok				
+dev-s728	dev	ok	ok	ok	ok				
+dev-s729	dev	zero	zero	full	full				
+dev-s730	dev	zero	zero	local	local				
+dev-s731	dev	zero	zero	full	full				
+dev-s732	dev	ok	ok	ok	ok				
+dev-s733	dev	ok	ok	ok	ok				
+dev-s734	dev	ok	ok	ok	ok				
+dev-s735	dev	ok	ok	ok	ok				
+dev-s736	dev	ok	ok	ok	ok				
+dev-s737	dev	zero	zero	local	local				
+dev-s738	dev	ok	ok	ok	ok				
+dev-s739	dev	zero	zero	full	full				
+dev-s740	dev	ok	ok	ok	ok				
+dev-s741	dev	lex	lex	lex	lex				
+dev-s742	dev	zero	zero	local	local				
+dev-s743	dev	zero	zero	full	full				
+dev-s744	dev	zero	zero	full	full				
+dev-s745	dev	ok	ok	ok	ok				
+dev-s747	dev	zero	zero	local	local				
+dev-s748	dev	ok	ok	ok	ok				
+dev-s749	dev	ok	ok	ok	ok				
+dev-s750	dev	zero	zero	partial	partial				
+dev-s751	dev	zero	zero	local	local				
+dev-s752	dev	zero	zero	full	full				
+dev-s753	dev	ok	ok	ok	ok				
+dev-s754	dev	ok	ok	ok	ok				
+dev-s755	dev	ok	ok	ok	ok				
+dev-s756	dev	zero	zero	local	local				
+dev-s757	dev	zero	zero	partial	partial				
+dev-s758	dev	zero	zero	local	local				
+dev-s759	dev	zero	zero	local	local				
+dev-s760	dev	ok	ok	ok	ok				
+dev-s761	dev	ok	ok	ok	ok				
+dev-s762	dev	zero	zero	full	full				
+dev-s763	dev	ok	ok	ok	ok				
+dev-s764	dev	zero	zero	local	local				
+dev-s765	dev	zero	zero	local	local				
+dev-s766	dev	zero	zero	local	local				
+dev-s767	dev	ok	ok	ok	ok				
+dev-s768	dev	zero	zero	partial	partial				
+dev-s769	dev	zero	zero	full	full				
+dev-s770	dev	ok	ok	ok	ok				
+dev-s772	dev	zero	zero	local	local				
+dev-s773	dev	zero	zero	local	local				
+dev-s774	dev	zero	zero	local	local				
+dev-s775	dev	ok	ok	ok	ok				
+dev-s776	dev	zero	zero	local	local				
+dev-s777	dev	lex	lex	lex	lex				
+dev-s778	dev	zero	zero	full	full				
+dev-s779	dev	ok	ok	ok	ok				
+dev-s780	dev	zero	zero	local	local				
+dev-s781	dev	zero	zero	local	local				
+dev-s782	dev	zero	zero	local	local				
+dev-s783	dev	zero	zero	local	local				
+dev-s784	dev	ok	ok	ok	ok				
+dev-s785	dev	zero	zero	local	local				
+dev-s786	dev	ok	ok	ok	ok				
+dev-s787	dev	zero	zero	local	local				
+dev-s788	dev	ok	ok	ok	ok				
+dev-s790	dev	ok	ok	ok	ok				
+dev-s791	dev	zero	zero	full	full				
+dev-s792	dev	zero	zero	local	local				
+dev-s793	dev	ok	ok	ok	ok				
+dev-s794	dev	zero	zero	local	local				
+dev-s795	dev	ok	ok	ok	ok				
+dev-s796	dev	zero	zero	local	local				
+dev-s797	dev	ok	ok	ok	ok				
+dev-s798	dev	ok	ok	ok	ok				
+dev-s799	dev	ok	ok	ok	ok				
+hdt-s6	control	zero	zero	partial	partial				
+hdt-s32	dev	ok	ok	ok	ok				
+hdt-s34	control	zero	zero	local	local				
+hdt-s56	dev	ok	ok	ok	ok				
+hdt-s73	blind	ok	ok	ok	ok				
+hdt-s83	dev	ok	ok	ok	ok				
+hdt-s136	dev	zero	zero	full	full				
+hdt-s142	dev	limit	limit	limit	limit				
+hdt-s158	dev	limit	limit	limit	limit				
+hdt-s160	control	zero	zero	local	local				
+hdt-s175	dev	ok	ok	ok	ok				
+hdt-s178	dev	zero	zero	local	local				
+hdt-s205	dev	ok	ok	ok	ok				
+hdt-s215	dev	ok	ok	ok	ok				
+hdt-s229	dev	zero	zero	local	local				
+hdt-s240	blind	zero	zero	local	local				
+hdt-s248	dev	ok	ok	ok	ok				
+hdt-s294	dev	zero	zero	full	full				
+hdt-s387	dev	ok	ok	ok	ok				
+hdt-s393	dev	ok	ok	ok	ok				
+hdt-s395	dev	zero	zero	full	full				
+hdt-s418	blind	ok	ok	ok	ok				
+hdt-s431	dev	zero	zero	local	local				
+hdt-s515	dev	zero	zero	full	full				
+hdt-s536	dev	limit	limit	limit	limit				
+hdt-s597	dev	zero	zero	local	local				
+hdt-s599	control	lex	lex	lex	lex				
+hdt-s603	dev	zero	zero	local	local				
+hdt-s627	blind	zero	zero	local	local				
+hdt-s670	dev	zero	zero	partial	partial				
+hdt-s676	dev	zero	zero	local	local				
+hdt-s692	dev	zero	zero	local	local				
+hdt-s703	control	ok	ok	ok	ok				
+hdt-s736	dev	ok	ok	ok	ok				
+hdt-s751	dev	zero	zero	local	local				
+hdt-s760	dev	ok	ok	ok	ok				
+hdt-s763	dev	ok	ok	ok	ok				
+hdt-s784	dev	ok	ok	ok	ok				
+hdt-s814	dev	ok	ok	ok	ok				
+hdt-s854	dev	ok	ok	ok	ok				
+hdt-s865	dev	ok	ok	ok	ok				
+hdt-s886	dev	zero	zero	full	full				
+hdt-s949	control	zero	zero	partial	partial				
+hdt-s1057	dev	zero	zero	local	local				
+hdt-s1080	dev	ok	ok	ok	ok				
+hdt-s1112	dev	limit	limit	limit	limit				
+hdt-s1117	dev	ok	ok	ok	ok				
+hdt-s1120	blind	zero	zero	local	local				
+hdt-s1123	control	lex	lex	lex	lex				
+hdt-s1129	dev	ok	ok	ok	ok				
+hdt-s1136	dev	zero	zero	local	local				
+hdt-s1139	control	zero	zero	full	full				
+hdt-s1140	dev	zero	zero	full	full				
+hdt-s1179	dev	zero	zero	local	local				
+hdt-s1184	dev	limit	limit	limit	limit				
+hdt-s1242	dev	zero	zero	local	local				
+hdt-s1264	dev	zero	zero	unknown	unknown				
+hdt-s1269	dev	ok	ok	ok	ok				
+hdt-s1291	blind	zero	zero	local	local				
+hdt-s1326	dev	ok	ok	ok	ok				
+hdt-s1377	blind	zero	zero	local	local				
+hdt-s1383	control	ok	ok	ok	ok				
+hdt-s1410	dev	zero	zero	full	full				
+hdt-s1427	dev	ok	ok	ok	ok				
+hdt-s1440	blind	zero	zero	local	local				
+hdt-s1442	control	zero	zero	local	local				
+hdt-s1448	dev	ok	ok	ok	ok				
+hdt-s1478	dev	zero	zero	full	full				
+hdt-s1501	dev	zero	zero	local	local				
+hdt-s1502	dev	zero	zero	local	local				
+hdt-s1515	dev	ok	ok	ok	ok				
+hdt-s1537	dev	zero	zero	local	local				
+hdt-s1540	dev	ok	ok	ok	ok				
+hdt-s1542	dev	zero	zero	local	local				
+hdt-s1558	dev	ok	ok	ok	ok				
+hdt-s1584	control	zero	zero	local	local				
+hdt-s1587	dev	ok	ok	ok	ok				
+hdt-s1588	dev	ok	ok	ok	ok				
+hdt-s1609	control	zero	zero	local	local				
+hdt-s1610	dev	ok	ok	ok	ok				
+hdt-s1625	dev	ok	ok	ok	ok				
+hdt-s1646	dev	ok	ok	ok	ok				
+hdt-s1687	dev	zero	zero	full	full				
+hdt-s1730	control	lex	lex	lex	lex				
+hdt-s1795	dev	zero	zero	local	local				
+hdt-s1805	blind	zero	zero	local	local				
+hdt-s1830	blind	ok	ok	ok	ok				
+hdt-s1850	dev	zero	zero	full	full				
+hdt-s1855	dev	zero	zero	local	local				
+hdt-s1860	dev	ok	ok	ok	ok				
+hdt-s1909	blind	ok	ok	ok	ok				
+hdt-s1954	dev	ok	ok	ok	ok				
+hdt-s1957	blind	zero	zero	partial	partial				
+hdt-s1963	blind	ok	ok	ok	ok				
+hdt-s1977	dev	ok	ok	ok	ok				
+hdt-s1982	dev	ok	ok	ok	ok				
+hdt-s1987	dev	ok	ok	ok	ok				
+hdt-s2002	blind	lex	lex	lex	lex				
+hdt-s2005	dev	ok	ok	ok	ok				
+hdt-s2016	dev	ok	ok	ok	ok				
+hdt-s2034	dev	zero	zero	partial	partial				
+hdt-s2052	dev	ok	ok	ok	ok				
+hdt-s2058	dev	zero	zero	local	local				
+hdt-s2099	control	zero	zero	local	local				
+hdt-s2121	dev	ok	ok	ok	ok				
+hdt-s2143	dev	zero	zero	local	local				
+hdt-s2153	dev	ok	ok	ok	ok				
+hdt-s2159	blind	zero	zero	local	local				
+hdt-s2199	dev	ok	ok	ok	ok				
+hdt-s2231	dev	ok	ok	ok	ok				
+hdt-s2241	control	ok	ok	ok	ok				
+hdt-s2246	dev	zero	zero	local	local				
+hdt-s2260	blind	lex	lex	lex	lex				
+hdt-s2280	blind	ok	ok	ok	ok				
+hdt-s2345	blind	limit	limit	limit	limit				
+hdt-s2360	dev	zero	zero	local	local				
+hdt-s2368	dev	zero	zero	full	full				
+hdt-s2403	dev	ok	ok	ok	ok				
+hdt-s2413	blind	ok	ok	ok	ok				
+hdt-s2438	dev	ok	ok	ok	ok				
+hdt-s2511	dev	lex	lex	lex	lex				
+hdt-s2527	dev	ok	ok	ok	ok				
+hdt-s2551	dev	zero	zero	local	local				
+hdt-s2553	dev	zero	zero	local	local				
+hdt-s2579	dev	zero	zero	local	local				
+hdt-s2594	control	zero	zero	local	local				
+hdt-s2604	dev	zero	zero	local	local				
+hdt-s2618	dev	zero	zero	local	local				
+hdt-s2635	control	zero	zero	full	full				
+hdt-s2640	dev	zero	zero	unknown	unknown				
+hdt-s2655	dev	zero	zero	local	local				
+hdt-s2658	control	zero	zero	local	local				
+hdt-s2665	dev	zero	zero	local	local				
+hdt-s2668	blind	zero	zero	full	full				
+hdt-s2680	dev	ok	ok	ok	ok				
+hdt-s2724	dev	zero	zero	local	local				
+hdt-s2735	dev	ok	ok	ok	ok				
+hdt-s2744	dev	zero	zero	full	full				
+hdt-s2768	dev	zero	zero	local	local				
+hdt-s2775	control	lex	lex	lex	lex				
+hdt-s2789	blind	ok	ok	ok	ok				
+hdt-s2830	control	ok	ok	ok	ok				
+hdt-s2853	dev	ok	ok	ok	ok				
+hdt-s2875	dev	zero	zero	local	local				
+hdt-s2877	dev	zero	zero	full	full				
+hdt-s2887	blind	zero	zero	local	local				
+hdt-s2916	dev	zero	zero	local	local				
+hdt-s2932	blind	zero	zero	local	local				
+hdt-s2939	dev	zero	zero	full	full				
+hdt-s2979	dev	ok	ok	ok	ok				
+hdt-s2985	dev	zero	zero	local	local				
+hdt-s3005	blind	ok	ok	ok	ok				
+hdt-s3007	dev	zero	zero	local	local				
+hdt-s3009	dev	ok	ok	ok	ok				
+hdt-s3021	dev	ok	ok	ok	ok				
+hdt-s3065	control	ok	ok	ok	ok				
+hdt-s3120	dev	ok	ok	ok	ok				
+hdt-s3153	dev	ok	ok	ok	ok				
+hdt-s3155	dev	ok	ok	ok	ok				
+hdt-s3156	dev	ok	ok	ok	ok				
+hdt-s3187	dev	zero	zero	local	local				
+hdt-s3190	dev	zero	zero	local	local				
+hdt-s3202	dev	ok	ok	ok	ok				
+hdt-s3207	dev	zero	zero	local	local				
+hdt-s3214	dev	zero	zero	local	local				
+hdt-s3369	blind	ok	ok	ok	ok				
+hdt-s3413	dev	zero	zero	full	full				
+hdt-s3451	dev	ok	ok	ok	ok				
+hdt-s3457	dev	zero	zero	local	local				
+hdt-s3462	blind	ok	ok	ok	ok				
+hdt-s3578	dev	ok	ok	ok	ok				
+hdt-s3586	dev	zero	zero	local	local				
+hdt-s3593	dev	ok	ok	ok	ok				
+hdt-s3697	dev	zero	zero	local	local				
+hdt-s3728	dev	zero	zero	local	local				
+hdt-s3732	dev	ok	ok	ok	ok				
+hdt-s3750	dev	ok	ok	ok	ok				
+hdt-s3776	dev	ok	ok	ok	ok				
+hdt-s3784	dev	zero	zero	full	full				
+hdt-s3834	dev	ok	ok	ok	ok				
+hdt-s3849	dev	ok	ok	ok	ok				
+hdt-s3879	control	zero	zero	local	local				
+hdt-s3904	dev	zero	zero	full	full				
+hdt-s3905	dev	zero	ok	partial	ok				
+hdt-s3920	control	limit	limit	limit	limit				
+hdt-s3925	control	zero	zero	full	full				
+hdt-s3931	dev	ok	ok	ok	ok				
+hdt-s3935	dev	zero	zero	local	local				
+hdt-s3947	dev	ok	ok	ok	ok				
+hdt-s3991	dev	zero	zero	local	local				
+hdt-s4000	dev	ok	ok	ok	ok				
+hdt-s4011	control	ok	ok	ok	ok				
+hdt-s4014	dev	zero	zero	full	full				
+hdt-s4054	dev	ok	ok	ok	ok				
+hdt-s4055	dev	ok	ok	ok	ok				
+hdt-s4088	dev	zero	zero	local	local				
+hdt-s4102	blind	zero	zero	local	local				
+hdt-s4107	dev	ok	ok	ok	ok				
+hdt-s4131	dev	ok	ok	ok	ok				
+hdt-s4137	dev	ok	ok	ok	ok				
+hdt-s4140	dev	zero	zero	local	local				
+hdt-s4156	dev	ok	ok	ok	ok				
+hdt-s4189	dev	limit	limit	limit	limit				
+hdt-s4200	dev	zero	zero	local	local				
+hdt-s4210	dev	ok	ok	ok	ok				
+hdt-s4258	control	zero	zero	local	local				
+hdt-s4301	dev	zero	zero	full	full				
+hdt-s4310	dev	ok	ok	ok	ok				
+hdt-s4352	dev	ok	ok	ok	ok				
+hdt-s4359	dev	zero	zero	local	local				
+hdt-s4396	dev	zero	zero	local	local				
+hdt-s4402	dev	ok	ok	ok	ok				
+hdt-s4424	dev	ok	ok	ok	ok				
+hdt-s4473	blind	ok	ok	ok	ok				
+hdt-s4534	dev	ok	ok	ok	ok				
+hdt-s4538	control	zero	zero	local	local				
+hdt-s4549	dev	zero	zero	local	local				
+hdt-s4579	dev	ok	ok	ok	ok				
+hdt-s4590	dev	ok	ok	ok	ok				
+hdt-s4607	dev	ok	ok	ok	ok				
+hdt-s4704	dev	zero	zero	local	local				
+hdt-s4713	dev	zero	zero	full	full				
+hdt-s4790	dev	ok	ok	ok	ok				
+hdt-s4799	control	zero	zero	local	local				
+hdt-s4807	dev	zero	zero	local	local				
+hdt-s4873	blind	ok	ok	ok	ok				
+hdt-s5009	dev	zero	zero	local	local				
+hdt-s5029	dev	zero	zero	local	local				
+hdt-s5125	dev	zero	zero	local	local				
+hdt-s5136	control	zero	zero	partial	partial				
+hdt-s5166	control	zero	zero	full	full				
+hdt-s5172	dev	zero	zero	local	local				
+hdt-s5253	dev	ok	ok	ok	ok				
+hdt-s5272	dev	zero	zero	full	full				
+hdt-s5287	dev	limit	limit	limit	limit				
+hdt-s5304	dev	ok	ok	ok	ok				
+hdt-s5438	dev	zero	zero	full	full				
+hdt-s5446	dev	ok	ok	ok	ok				
+hdt-s5487	dev	zero	zero	local	local				
+hdt-s5528	dev	zero	zero	local	local				
+hdt-s5541	dev	zero	zero	local	local				
+hdt-s5542	dev	zero	zero	local	local				
+hdt-s5548	control	zero	zero	local	local				
+hdt-s5593	dev	zero	zero	local	local				
+hdt-s5777	dev	zero	zero	local	local				
+hdt-s5779	dev	ok	ok	ok	ok				
+hdt-s5814	control	zero	zero	local	local				
+hdt-s5841	dev	ok	ok	ok	ok				
+hdt-s5846	dev	ok	ok	ok	ok				
+hdt-s5858	dev	zero	zero	local	local				
+hdt-s5890	control	zero	zero	local	local				
+hdt-s5904	dev	zero	zero	full	full				
+hdt-s5910	dev	ok	ok	ok	ok				
+hdt-s5919	blind	zero	zero	local	local				
+hdt-s5952	blind	zero	zero	full	full				
+hdt-s5990	control	ok	ok	ok	ok				
+hdt-s5994	dev	ok	ok	ok	ok				
+hdt-s5998	dev	zero	zero	local	local				
+hdt-s6009	dev	zero	zero	local	local				
+hdt-s6012	dev	zero	zero	local	local				
+hdt-s6137	dev	ok	ok	ok	ok				
+hdt-s6182	dev	zero	zero	local	local				
+hdt-s6194	dev	ok	ok	ok	ok				
+hdt-s6213	control	ok	ok	ok	ok				
+hdt-s6251	dev	ok	ok	ok	ok				
+hdt-s6282	dev	ok	ok	ok	ok				
+hdt-s6344	dev	ok	ok	ok	ok				
+hdt-s6357	blind	zero	zero	full	full				
+hdt-s6363	dev	zero	zero	full	full				
+hdt-s6375	dev	zero	zero	local	local				
+hdt-s6381	blind	zero	zero	local	local				
+hdt-s6454	dev	zero	zero	local	local				
+hdt-s6462	dev	ok	ok	ok	ok				
+hdt-s6468	dev	ok	ok	ok	ok				
+hdt-s6522	dev	ok	ok	ok	ok				
+hdt-s6544	dev	ok	ok	ok	ok				
+hdt-s6568	dev	zero	zero	local	local				
+hdt-s6633	control	lex	lex	lex	lex				
+hdt-s6671	dev	ok	ok	ok	ok				
+hdt-s6686	control	zero	zero	local	local				
+hdt-s6707	blind	zero	zero	local	local				
+hdt-s6711	blind	zero	zero	full	full				
+hdt-s6712	dev	zero	zero	local	local				
+hdt-s6715	dev	zero	zero	local	local				
+hdt-s6763	control	zero	zero	full	full				
+hdt-s6771	dev	zero	zero	local	local				
+hdt-s6781	dev	zero	zero	local	local				
+hdt-s6837	control	zero	zero	local	local				
+hdt-s6852	control	zero	zero	full	full				
+hdt-s6909	dev	ok	ok	ok	ok				
+hdt-s6921	dev	zero	zero	local	local				
+hdt-s6925	dev	zero	zero	local	local				
+hdt-s6932	dev	zero	zero	full	full				
+hdt-s6954	blind	ok	ok	ok	ok				
+hdt-s6968	dev	ok	ok	ok	ok				
+hdt-s7001	control	zero	zero	partial	partial				
+hdt-s7008	blind-repeat	ok	ok	ok	ok				
+hdt-s7019	dev	ok	ok	ok	ok				
+hdt-s7037	control	ok	ok	ok	ok				
+hdt-s7055	dev	ok	ok	ok	ok				
+hdt-s7064	blind	ok	ok	ok	ok				
+hdt-s7066	dev	zero	zero	local	local				
+hdt-s7082	blind	ok	ok	ok	ok				
+hdt-s7084	blind	ok	ok	ok	ok				
+hdt-s7085	dev	ok	ok	ok	ok				
+hdt-s7093	dev	ok	ok	ok	ok				
+hdt-s7100	dev	zero	zero	full	full				
+hdt-s7111	dev	limit	limit	limit	limit				
+hdt-s7146	dev	zero	zero	local	local				
+hdt-s7196	dev	ok	ok	ok	ok				
+hdt-s7209	dev	ok	ok	ok	ok				
+hdt-s7214	dev	ok	ok	ok	ok				
+hdt-s7241	blind	ok	ok	ok	ok				
+hdt-s7292	dev	zero	zero	local	local				
+hdt-s7327	dev	ok	ok	ok	ok				
+hdt-s7328	dev	ok	ok	ok	ok				
+hdt-s7346	dev	zero	zero	local	local				
+hdt-s7358	blind	lex	lex	lex	lex				
+hdt-s7380	control	zero	zero	local	local				
+hdt-s7382	dev	ok	ok	ok	ok				
+hdt-s7392	dev	ok	ok	ok	ok				
+hdt-s7397	control	lex	lex	lex	lex				
+hdt-s7405	dev	ok	ok	ok	ok				
+hdt-s7413	dev	ok	ok	ok	ok				
+hdt-s7421	dev	zero	zero	full	full				
+hdt-s7430	dev	ok	ok	ok	ok				
+hdt-s7435	dev	ok	ok	ok	ok				
+hdt-s7461	dev	zero	zero	local	local				
+hdt-s7469	dev	ok	ok	ok	ok				
+hdt-s7483	dev	zero	zero	full	full				
+hdt-s7497	dev	ok	ok	ok	ok				
+hdt-s7543	dev	zero	zero	local	local				
+hdt-s7561	blind	ok	ok	ok	ok				
+hdt-s7580	dev	ok	ok	ok	ok				
+hdt-s7607	control	ok	ok	ok	ok				
+hdt-s7615	dev	ok	ok	ok	ok				
+hdt-s7620	dev	zero	zero	full	full				
+hdt-s7631	dev	zero	zero	full	full				
+hdt-s7639	dev	limit	limit	limit	limit				
+hdt-s7649	control	zero	zero	local	local				
+hdt-s7655	dev	ok	ok	ok	ok				
+hdt-s7673	dev	zero	zero	local	local				
+hdt-s7688	dev	ok	ok	ok	ok				
+hdt-s7693	dev	ok	ok	ok	ok				
+hdt-s7709	dev	zero	zero	local	local				
+hdt-s7740	dev	zero	zero	full	full				
+hdt-s7810	dev	zero	zero	local	local				
+hdt-s7833	dev	ok	ok	ok	ok				
+hdt-s7873	dev	ok	ok	ok	ok				
+hdt-s7895	dev	ok	ok	ok	ok				
+hdt-s7896	dev	ok	ok	ok	ok				
+hdt-s7911	dev	ok	ok	ok	ok				
+hdt-s7960	dev	zero	zero	full	full				
+hdt-s7966	dev	lex	lex	lex	lex				
+hdt-s7975	control	limit	limit	limit	limit				
+hdt-s8002	blind	zero	zero	local	local				
+hdt-s8014	dev	ok	ok	ok	ok				
+hdt-s8034	blind	ok	ok	ok	ok				
+hdt-s8036	dev	zero	zero	local	local				
+hdt-s8061	dev	zero	zero	partial	partial				
+hdt-s8072	dev	zero	zero	local	local				
+hdt-s8082	dev	ok	ok	ok	ok				
+hdt-s8093	dev	zero	zero	local	local				
+hdt-s8134	dev	ok	ok	ok	ok				
+hdt-s8140	dev	ok	ok	ok	ok				
+hdt-s8146	dev	zero	zero	local	local				
+hdt-s8212	control	zero	zero	full	full				
+hdt-s8225	dev	ok	ok	ok	ok				
+hdt-s8233	dev	zero	zero	local	local				
+hdt-s8253	blind	ok	ok	ok	ok				
+hdt-s8290	dev	ok	ok	ok	ok				
+hdt-s8305	dev	ok	ok	ok	ok				
+hdt-s8317	dev	zero	zero	full	full				
+hdt-s8355	dev	zero	zero	full	full				
+hdt-s8361	dev	zero	zero	full	full				
+hdt-s8371	blind-repeat	ok	ok	ok	ok				
+hdt-s8427	blind	ok	ok	ok	ok				
+hdt-s8459	blind	ok	ok	ok	ok				
+hdt-s8479	dev	zero	zero	local	local				
+hdt-s8482	control	zero	zero	local	local				
+hdt-s8506	dev	zero	zero	local	local				
+hdt-s8544	dev	ok	ok	ok	ok				
+hdt-s8547	dev	zero	zero	full	full				
+hdt-s8579	blind	zero	zero	local	local				
+hdt-s8583	blind	zero	zero	local	local				
+hdt-s8614	control	limit	limit	limit	limit				
+hdt-s8628	dev	ok	ok	ok	ok				
+hdt-s8677	dev	limit	limit	limit	limit				
+hdt-s8704	dev	zero	zero	local	local				
+hdt-s8709	dev	zero	zero	local	local				
+hdt-s8714	dev	ok	ok	ok	ok				
+hdt-s8727	dev	ok	ok	ok	ok				
+hdt-s8796	dev	zero	zero	local	local				
+hdt-s8828	blind	ok	ok	ok	ok				
+hdt-s8839	dev	ok	ok	ok	ok				
+hdt-s8847	dev	lex	lex	lex	lex				
+hdt-s8849	dev	zero	zero	full	full				
+hdt-s8854	dev	zero	zero	local	local				
+hdt-s8875	dev	ok	ok	ok	ok				
+hdt-s8885	dev	ok	ok	ok	ok				
+hdt-s8897	dev	ok	ok	ok	ok				
+hdt-s8909	dev	ok	ok	ok	ok				
+hdt-s8938	dev	ok	ok	ok	ok				
+hdt-s9029	control	limit	limit	limit	limit				
+hdt-s9070	blind	zero	zero	local	local				
+hdt-s9076	dev	zero	zero	local	local				
+hdt-s9080	blind	ok	ok	ok	ok				
+hdt-s9084	dev	ok	ok	ok	ok				
+hdt-s9113	dev	zero	zero	local	local				
+hdt-s9149	blind	zero	zero	local	local				
+hdt-s9151	dev	ok	ok	ok	ok				
+hdt-s9154	dev	ok	ok	ok	ok				
+hdt-s9156	control	zero	zero	full	full				
+hdt-s9178	dev	zero	zero	full	full				
+hdt-s9203	dev	zero	zero	local	local				
+hdt-s9212	dev	zero	zero	local	local				
+hdt-s9220	control	zero	zero	full	full				
+hdt-s9249	dev	zero	zero	local	local				
+hdt-s9265	blind	ok	ok	ok	ok				
+hdt-s9278	dev	zero	zero	local	local				
+hdt-s9289	dev	ok	ok	ok	ok				
+hdt-s9304	dev	zero	zero	full	full				
+hdt-s9306	dev	zero	zero	full	full				
+hdt-s9317	dev	zero	zero	local	local				
+hdt-s9329	dev	zero	zero	local	local				
+hdt-s9341	dev	zero	zero	full	full				
+hdt-s9353	dev	ok	ok	ok	ok				
+hdt-s9357	dev	zero	zero	local	local				
+hdt-s9386	control	zero	zero	local	local				
+hdt-s9387	dev	ok	ok	ok	ok				
+hdt-s9413	control	ok	ok	ok	ok				
+hdt-s9435	dev	ok	ok	ok	ok				
+hdt-s9453	dev	zero	zero	local	local				
+hdt-s9496	dev	zero	zero	local	local				
+hdt-s9556	control	zero	zero	local	local				
+hdt-s9578	dev	ok	ok	ok	ok				
+hdt-s9588	blind	ok	ok	ok	ok				
+hdt-s9625	dev	zero	zero	local	local				
+hdt-s9633	dev	ok	ok	ok	ok				
+hdt-s9641	control	ok	ok	ok	ok				
+hdt-s9653	dev	zero	zero	local	local				
+hdt-s9669	dev	ok	ok	ok	ok				
+hdt-s9673	blind	zero	zero	local	local				
+hdt-s9744	dev	ok	ok	ok	ok				
+hdt-s9751	dev	ok	ok	ok	ok				
+hdt-s9817	control	ok	ok	ok	ok				
+hdt-s9837	dev	zero	zero	full	full				
+hdt-s9898	control	zero	zero	local	local				
+hdt-s9929	dev	zero	zero	full	full				
+hdt-s9931	dev	zero	zero	local	local				
+hdt-s102054	dev	zero	zero	local	local				
+hdt-s102073	dev	ok	ok	ok	ok				
+hdt-s102080	dev	ok	ok	ok	ok				
+hdt-s102107	dev	limit	limit	limit	limit				
+hdt-s102124	dev	ok	ok	ok	ok				
+hdt-s102177	dev	ok	ok	ok	ok				
+hdt-s102216	dev	zero	zero	partial	partial				
+hdt-s102235	dev	ok	ok	ok	ok				
+hdt-s102244	dev	ok	ok	ok	ok				
+hdt-s102250	control	zero	zero	local	local				
+hdt-s102265	dev	zero	zero	local	local				
+hdt-s102289	dev	zero	zero	local	local				
+hdt-s102322	dev	zero	zero	local	local				
+hdt-s102325	dev	ok	ok	ok	ok				
+hdt-s102353	control	zero	zero	local	local				
+hdt-s102387	dev	zero	zero	local	local				
+hdt-s102418	dev	zero	zero	local	local				
+hdt-s102428	dev	ok	ok	ok	ok				
+hdt-s102496	blind	zero	zero	local	local				
+hdt-s102567	dev	zero	zero	full	full				
+hdt-s102600	dev	ok	ok	ok	ok				
+hdt-s102604	blind	ok	ok	ok	ok				
+hdt-s102611	dev	zero	zero	local	local				
+hdt-s102620	dev	ok	ok	ok	ok				
+hdt-s102624	dev	zero	zero	local	local				
+hdt-s102627	dev	limit	limit	limit	limit				
+hdt-s102635	blind	ok	ok	ok	ok				
+hdt-s102666	dev	zero	zero	local	local				
+hdt-s102684	control	zero	zero	full	full				
+hdt-s102687	dev	limit	limit	limit	limit				
+hdt-s102707	dev	ok	ok	ok	ok				
+hdt-s102713	dev	zero	zero	local	local				
+hdt-s102746	dev	ok	ok	ok	ok				
+hdt-s102766	dev	ok	ok	ok	ok				
+hdt-s102819	blind	zero	zero	full	full				
+hdt-s102831	blind	lex	lex	lex	lex				
+hdt-s102847	dev	zero	zero	local	local				
+hdt-s102906	dev	zero	zero	local	local				
+hdt-s102913	dev	zero	zero	local	local				
+hdt-s102930	dev	limit	limit	limit	limit				
+hdt-s102958	dev	zero	zero	full	full				
+hdt-s102974	dev	ok	ok	ok	ok				
+hdt-s102983	dev	zero	zero	local	gap				
+hdt-s103024	dev	zero	zero	full	full				
+hdt-s103037	dev	ok	ok	ok	ok				
+hdt-s103061	blind	zero	zero	local	local				
+hdt-s103085	blind	zero	zero	local	local				
+hdt-s103116	dev	zero	zero	local	local				
+hdt-s103117	dev	zero	zero	local	local				
+hdt-s103123	dev	zero	zero	local	local				
+hdt-s103126	dev	zero	zero	local	local				
+hdt-s103197	control	lex	lex	lex	lex				
+hdt-s103204	dev	zero	zero	full	full				
+hdt-s103229	dev	zero	zero	local	local				
+hdt-s103232	dev	ok	ok	ok	ok				
+hdt-s103256	blind	zero	zero	local	local				
+hdt-s103290	dev	ok	ok	ok	ok				
+hdt-s103295	dev	ok	ok	ok	ok				
+hdt-s103305	dev	zero	zero	local	local				
+hdt-s103375	dev	limit	limit	limit	limit				
+hdt-s103377	dev	ok	ok	ok	ok				
+hdt-s103384	dev	zero	zero	local	local				
+hdt-s103420	dev	ok	ok	ok	ok				
+hdt-s103431	dev	zero	zero	local	local				
+hdt-s103433	dev	ok	ok	ok	ok				
+hdt-s103445	dev	zero	zero	local	local				
+hdt-s103446	dev	zero	zero	local	local				
+hdt-s103498	blind	ok	ok	ok	ok				
+hdt-s103510	dev	zero	zero	local	local				
+hdt-s103588	control	lex	lex	lex	lex				
+hdt-s103612	dev	zero	zero	local	local				
+hdt-s103637	blind	zero	zero	full	full				
+hdt-s103689	control	ok	ok	ok	ok				
+hdt-s103737	dev	zero	zero	local	local				
+hdt-s103740	dev	zero	zero	local	local				
+hdt-s103770	dev	ok	ok	ok	ok				
+hdt-s103775	dev	ok	ok	ok	ok				
+hdt-s103794	dev	ok	ok	ok	ok				
+hdt-s103817	blind	ok	ok	ok	ok				
+hdt-s103844	dev	ok	ok	ok	ok				
+hdt-s103858	control	zero	zero	local	local				
+hdt-s103869	dev	zero	zero	partial	partial				
+hdt-s103875	dev	ok	ok	ok	ok				
+hdt-s103889	dev	ok	ok	ok	ok				
+hdt-s103916	dev	zero	zero	full	full				
+hdt-s103931	dev	zero	zero	local	local				
+hdt-s103945	blind	ok	ok	ok	ok				
+hdt-s103950	dev	zero	zero	local	local				
+hdt-s103957	dev	zero	zero	local	local				
+hdt-s103962	control	limit	limit	limit	limit				
+hdt-s103985	dev	zero	zero	local	local				
+hdt-s103987	blind	ok	ok	ok	ok				
+hdt-s103999	control	zero	zero	local	local				
+hdt-s104006	control	lex	lex	lex	lex				
+hdt-s104023	dev	zero	zero	local	local				
+hdt-s104024	dev	zero	zero	local	local				
+hdt-s104027	dev	zero	zero	local	local				
+hdt-s104081	control	zero	zero	local	local				
+hdt-s104095	blind	ok	ok	ok	ok				
+hdt-s104110	dev	ok	ok	ok	ok				
+hdt-s104165	dev	zero	zero	full	full				
+hdt-s104176	blind	zero	zero	full	full				
+hdt-s104233	blind	zero	zero	local	local				
+hdt-s104236	dev	ok	ok	ok	ok				
+hdt-s104280	control	lex	lex	lex	lex				
+hdt-s104320	dev	ok	ok	ok	ok				
+hdt-s104334	dev	ok	ok	ok	ok				
+hdt-s104356	dev	zero	zero	local	local				
+hdt-s104365	blind	zero	zero	partial	partial				
+hdt-s104376	dev	ok	ok	ok	ok				
+hdt-s104384	control	ok	ok	ok	ok				
+hdt-s104420	dev	ok	ok	ok	ok				
+hdt-s104435	dev	zero	zero	local	local				
+hdt-s104437	control	zero	zero	local	local				
+hdt-s104438	control	lex	lex	lex	lex				
+hdt-s104460	dev	zero	zero	local	local				
+hdt-s104479	dev	ok	ok	ok	ok				
+hdt-s104540	dev	ok	ok	ok	ok				
+hdt-s104557	control	zero	zero	full	full				
+hdt-s104560	dev	zero	zero	local	local				
+hdt-s104589	blind	ok	ok	ok	ok				
+hdt-s104593	dev	zero	zero	local	local				
+hdt-s104615	dev	ok	ok	ok	ok				
+hdt-s104651	dev	zero	zero	local	local				
+hdt-s104692	dev	zero	zero	local	local				
+hdt-s104702	dev	ok	ok	ok	ok				
+hdt-s104738	blind	ok	ok	ok	ok				
+hdt-s104748	dev	ok	ok	ok	ok				
+hdt-s104756	dev	zero	zero	local	local				
+hdt-s104758	dev	zero	zero	local	local				
+hdt-s104768	dev	zero	zero	local	local				
+hdt-s104808	dev	zero	zero	full	full				
+hdt-s104817	blind	zero	zero	local	local				
+hdt-s104818	dev	ok	ok	ok	ok				
+hdt-s104823	dev	zero	zero	local	local				
+hdt-s104831	dev	limit	limit	limit	limit				
+hdt-s104850	dev	ok	ok	ok	ok				
+hdt-s104866	dev	zero	zero	local	local				
+hdt-s104884	blind	zero	zero	local	local				
+hdt-s104897	dev	ok	ok	ok	ok				
+hdt-s104906	dev	ok	ok	ok	ok				
+hdt-s104915	dev	ok	ok	ok	ok				
+hdt-s104919	dev	ok	ok	ok	ok				
+hdt-s104925	dev	zero	zero	local	local				
+hdt-s104970	control	zero	zero	full	full				
+hdt-s104983	dev	zero	zero	local	local				
+hdt-s104984	dev	zero	zero	local	local				
+hdt-s105035	dev	ok	ok	ok	ok				
+hdt-s105128	dev	ok	ok	ok	ok				
+hdt-s105130	dev	ok	ok	ok	ok				
+hdt-s105138	control	zero	zero	local	local				
+hdt-s105166	blind	lex	lex	lex	lex				
+hdt-s105172	blind	ok	ok	ok	ok				
+hdt-s105186	control	ok	ok	ok	ok				
+hdt-s105256	blind	ok	ok	ok	ok				
+hdt-s105259	dev	ok	ok	ok	ok				
+hdt-s105269	dev	ok	ok	ok	ok				
+hdt-s105277	control	lex	lex	lex	lex				
+hdt-s105388	dev	ok	ok	ok	ok				
+hdt-s105440	dev	zero	zero	full	full				
+hdt-s105453	dev	zero	zero	local	local				
+hdt-s105459	dev	zero	zero	local	local				
+hdt-s105463	blind	ok	ok	ok	ok				
+hdt-s105468	dev	ok	ok	ok	ok				
+hdt-s105481	dev	zero	zero	local	local				
+hdt-s105496	dev	zero	zero	full	full				
+hdt-s105497	dev	ok	ok	ok	ok				
+hdt-s105508	blind	lex	lex	lex	lex				
+hdt-s105538	blind	limit	limit	limit	limit				
+hdt-s105544	dev	ok	ok	ok	ok				
+hdt-s105613	dev	zero	zero	local	local				
+hdt-s105701	dev	zero	zero	local	local				
+hdt-s105724	dev	ok	ok	ok	ok				
+hdt-s105768	dev	limit	limit	limit	limit				
+hdt-s105769	dev	ok	ok	ok	ok				
+hdt-s105776	dev	ok	ok	ok	ok				
+hdt-s105794	dev	ok	ok	ok	ok				
+hdt-s105808	dev	zero	zero	local	local				
+hdt-s105813	dev	zero	zero	local	local				
+hdt-s105839	dev	ok	ok	ok	ok				
+hdt-s105845	dev	zero	zero	local	local				
+hdt-s105913	control	zero	zero	full	full				
+hdt-s105930	dev	ok	ok	ok	ok				
+hdt-s105977	dev	zero	zero	local	local				
+hdt-s105991	dev	ok	ok	ok	ok				
+hdt-s106008	dev	lex	lex	lex	lex				
+hdt-s106009	control	ok	ok	ok	ok				
+hdt-s106019	dev	ok	ok	ok	ok				
+hdt-s106033	dev	ok	ok	ok	ok				
+hdt-s106047	dev	zero	zero	local	local				
+hdt-s106077	dev	zero	zero	local	local				
+hdt-s106111	blind	ok	ok	ok	ok				
+hdt-s106114	blind	zero	zero	local	local				
+hdt-s106134	control	ok	ok	ok	ok				
+hdt-s106140	dev	zero	zero	local	local				
+hdt-s106164	dev	zero	zero	local	local				
+hdt-s106167	dev	zero	zero	local	local				
+hdt-s106169	dev	ok	ok	ok	ok				
+hdt-s106170	dev	zero	zero	local	local				
+hdt-s106172	control	lex	lex	lex	lex				
+hdt-s106197	dev	ok	ok	ok	ok				
+hdt-s106203	dev	zero	zero	full	full				
+hdt-s106258	control	ok	ok	ok	ok				
+hdt-s106274	dev	zero	zero	local	local				
+hdt-s106301	dev	ok	ok	ok	ok				
+hdt-s106303	dev	zero	zero	local	local				
+hdt-s106360	dev	zero	zero	local	local				
+hdt-s106377	dev	zero	zero	local	local				
+hdt-s106400	control	lex	lex	lex	lex				
+hdt-s106403	control	zero	zero	partial	partial				
+hdt-s106435	dev	ok	ok	ok	ok				
+hdt-s106451	control	lex	lex	lex	lex				
+hdt-s106467	dev	zero	zero	local	local				
+hdt-s106475	dev	zero	zero	local	local				
+hdt-s106479	dev	ok	ok	ok	ok				
+hdt-s106480	dev	zero	zero	local	local				
+hdt-s106490	control	ok	ok	ok	ok				
+hdt-s106495	dev	ok	ok	ok	ok				
+hdt-s106532	dev	ok	ok	ok	ok				
+hdt-s106545	dev	zero	zero	local	local				
+hdt-s106584	control	zero	zero	local	local				
+hdt-s106619	dev	zero	zero	local	local				
+hdt-s106629	dev	ok	ok	ok	ok				
+hdt-s106684	control	ok	ok	ok	ok				
+hdt-s106703	dev	zero	zero	local	local				
+hdt-s106732	dev	ok	ok	ok	ok				
+hdt-s106763	dev	zero	zero	local	local				
+hdt-s106774	dev	ok	ok	ok	ok				
+hdt-s106780	dev	zero	zero	local	local				
+hdt-s106793	blind	ok	ok	ok	ok				
+hdt-s106825	dev	zero	ok	full	ok				
+hdt-s106862	dev	zero	zero	local	local				
+hdt-s106879	dev	ok	ok	ok	ok				
+hdt-s106885	dev	zero	zero	local	local				
+hdt-s106897	dev	ok	ok	ok	ok				
+hdt-s106912	dev	zero	zero	local	local				
+hdt-s106929	control	zero	zero	full	full				
+hdt-s106983	blind	zero	zero	local	local				
+hdt-s107016	control	lex	lex	lex	lex				
+hdt-s107020	dev	zero	zero	local	local				
+hdt-s107023	control	zero	zero	full	full				
+hdt-s107034	dev	zero	zero	local	local				
+hdt-s107057	dev	ok	ok	ok	ok				
+hdt-s107083	dev	zero	zero	partial	partial				
+hdt-s107097	blind	zero	zero	partial	partial				
+hdt-s107140	dev	ok	ok	ok	ok				
+hdt-s107154	dev	ok	ok	ok	ok				
+hdt-s107185	dev	ok	ok	ok	ok				
+hdt-s107233	dev	zero	zero	local	local				
+hdt-s107245	dev	zero	zero	local	local				
+hdt-s107248	dev	zero	zero	local	local				
+hdt-s107256	dev	zero	zero	full	full				
+hdt-s107259	dev	ok	ok	ok	ok				
+hdt-s107287	dev	zero	zero	full	full				
+hdt-s107292	dev	lex	lex	lex	lex				
+hdt-s107313	dev	zero	zero	full	full				
+hdt-s107333	dev	zero	zero	local	local				
+hdt-s107346	blind	zero	zero	local	local				
+hdt-s107364	dev	zero	zero	local	local				
+hdt-s107419	dev	zero	zero	local	local				
+hdt-s107422	dev	ok	ok	ok	ok				
+hdt-s107446	control	ok	ok	ok	ok				
+hdt-s107462	dev	ok	ok	ok	ok				
+hdt-s107481	dev	zero	zero	local	local				
+hdt-s107500	dev	lex	lex	lex	lex				
+hdt-s107540	dev	zero	zero	full	full				
+hdt-s107541	blind	ok	ok	ok	ok				
+hdt-s107544	dev	zero	zero	local	local				
+hdt-s107550	dev	ok	ok	ok	ok				
+hdt-s107554	control	ok	ok	ok	ok				
+hdt-s107558	dev	zero	zero	local	local				
+hdt-s107585	control	lex	lex	lex	lex				
+hdt-s107593	dev	zero	zero	local	local				
+hdt-s107646	dev	zero	zero	local	local				
+hdt-s107677	dev	lex	lex	lex	lex				
+hdt-s107724	dev	zero	zero	local	local				
+hdt-s107733	control	lex	lex	lex	lex				
+hdt-s107741	dev	zero	zero	local	local				
+hdt-s107747	control	zero	zero	local	local				
+hdt-s107752	control	ok	ok	ok	ok				
+hdt-s107777	dev	lex	lex	lex	lex				
+hdt-s107819	dev	ok	ok	ok	ok				
+hdt-s107864	blind	ok	ok	ok	ok				
+hdt-s107882	dev	ok	ok	ok	ok				
+hdt-s107885	dev	zero	zero	full	full				
+hdt-s107893	dev	limit	limit	limit	limit				
+hdt-s107900	blind	zero	zero	full	full				
+hdt-s107944	dev	ok	ok	ok	ok				
+hdt-s107948	dev	zero	zero	local	local				
+hdt-s107961	dev	zero	zero	local	local				
+hdt-s107979	control	ok	ok	ok	ok				
+hdt-s107984	dev	ok	ok	ok	ok				
+hdt-s107994	dev	zero	zero	local	local				
+hdt-s108002	dev	zero	zero	local	local				
+hdt-s108012	dev	ok	ok	ok	ok				
+hdt-s108067	dev	zero	zero	local	local				
+hdt-s108068	dev	zero	zero	local	local				
+hdt-s108080	dev	ok	ok	ok	ok				
+hdt-s108091	dev	ok	ok	ok	ok				
+hdt-s108135	dev	zero	zero	local	local				
+hdt-s108152	dev	zero	zero	local	local				
+hdt-s108187	dev	ok	ok	ok	ok				
+hdt-s108210	control	zero	zero	local	local				
+hdt-s108235	dev	zero	zero	local	local				
+hdt-s108258	dev	zero	zero	local	local				
+hdt-s108259	dev	zero	zero	local	local				
+hdt-s108271	dev	ok	ok	ok	ok				
+hdt-s108303	control	lex	lex	lex	lex				
+hdt-s108304	control	ok	ok	ok	ok				
+hdt-s108331	dev	zero	zero	full	full				
+hdt-s108334	control	ok	ok	ok	ok				
+hdt-s108338	dev	limit	limit	limit	limit				
+hdt-s108366	blind	limit	limit	limit	limit				
+hdt-s108405	dev	ok	ok	ok	ok				
+hdt-s108437	blind	ok	ok	ok	ok				
+hdt-s108457	control	zero	zero	local	local				
+hdt-s108464	dev	ok	ok	ok	ok				
+hdt-s108466	blind	ok	ok	ok	ok				
+hdt-s108480	dev	zero	zero	local	local				
+hdt-s108485	dev	ok	ok	ok	ok				
+hdt-s108503	dev	zero	zero	local	local				
+hdt-s108512	blind	ok	ok	ok	ok				
+hdt-s108550	dev	limit	limit	limit	limit				
+hdt-s108553	dev	ok	ok	ok	ok				
+hdt-s108561	blind	zero	zero	full	full				
+hdt-s108572	dev	ok	ok	ok	ok				
+hdt-s108584	control	ok	ok	ok	ok				
+hdt-s108675	dev	zero	zero	local	local				
+hdt-s108691	dev	zero	zero	local	local				
+hdt-s108731	blind	zero	zero	full	full				
+hdt-s108772	blind	ok	ok	ok	ok				
+hdt-s108779	dev	limit	limit	limit	limit				
+hdt-s108835	dev	zero	zero	local	local				
+hdt-s108841	dev	zero	zero	full	full				
+hdt-s108854	blind	ok	ok	ok	ok				
+hdt-s108878	dev	ok	ok	ok	ok				
+hdt-s108895	dev	ok	ok	ok	ok				
+hdt-s108904	control	ok	ok	ok	ok				
+hdt-s108909	blind	zero	zero	local	local				
+hdt-s108939	dev	zero	zero	local	local				
+hdt-s108943	control	limit	limit	limit	limit				
+hdt-s109021	dev	zero	zero	local	local				
+hdt-s109036	dev	ok	ok	ok	ok				
+hdt-s109067	control	ok	ok	ok	ok				
+hdt-s109104	dev	zero	zero	local	local				
+hdt-s109127	blind	lex	lex	lex	lex				
+hdt-s109138	dev	ok	ok	ok	ok				
+hdt-s109139	dev	zero	zero	local	local				
+hdt-s109187	blind	limit	limit	limit	limit				
+hdt-s109203	dev	ok	ok	ok	ok				
+hdt-s109220	dev	zero	zero	local	local				
+hdt-s109248	dev	zero	zero	local	local				
+hdt-s109260	dev	zero	zero	local	local				
+hdt-s109264	blind	ok	ok	ok	ok				
+hdt-s109270	control	lex	lex	lex	lex				
+hdt-s109298	dev	zero	zero	local	local				
+hdt-s109318	dev	ok	ok	ok	ok				
+hdt-s109326	dev	zero	zero	local	local				
+hdt-s109338	dev	ok	ok	ok	ok				
+hdt-s109339	dev	zero	zero	full	full				
+hdt-s109344	control	zero	zero	local	local				
+hdt-s109346	blind	ok	ok	ok	ok				
+hdt-s109353	dev	zero	zero	local	local				
+hdt-s109354	blind	lex	lex	lex	lex				
+hdt-s109372	dev	limit	limit	limit	limit				
+hdt-s109373	dev	ok	ok	ok	ok				
+hdt-s109384	control	ok	ok	ok	ok				
+hdt-s109437	control	limit	limit	limit	limit				
+hdt-s109452	dev	zero	zero	local	local				
+hdt-s109466	dev	ok	ok	ok	ok				
+hdt-s109472	dev	zero	zero	local	local				
+hdt-s109496	dev	zero	zero	local	local				
+hdt-s109547	blind	zero	zero	local	local				
+hdt-s109553	dev	zero	zero	local	local				
+hdt-s109567	dev	ok	ok	ok	ok				
+hdt-s109569	blind	limit	zero	limit	local				
+hdt-s109607	blind	lex	lex	lex	lex				
+hdt-s109612	dev	zero	zero	full	full				
+hdt-s109625	dev	ok	ok	ok	ok				
+hdt-s109682	dev	ok	ok	ok	ok				
+hdt-s109690	dev	zero	zero	local	local				
+hdt-s109737	control	zero	zero	local	local				
+hdt-s109741	control	zero	zero	local	local				
+hdt-s109754	dev	ok	ok	ok	ok				
+hdt-s109773	control	zero	zero	full	full				
+hdt-s109832	blind	lex	lex	lex	lex				
+hdt-s109865	dev	ok	ok	ok	ok				
+hdt-s109937	dev	zero	zero	full	full				
+hdt-s109938	dev	zero	zero	local	local				
+hdt-s109966	control	ok	ok	ok	ok				
+hdt-s110026	dev	zero	zero	local	local				
+hdt-s110070	blind	ok	ok	ok	ok				
+hdt-s110092	dev	ok	ok	ok	ok				
+hdt-s110097	dev	zero	zero	local	local				
+hdt-s110129	dev	zero	zero	local	local				
+hdt-s110158	dev	zero	zero	local	local				
+hdt-s110317	blind	lex	lex	lex	lex				
+hdt-s110393	blind	lex	lex	lex	lex				
+hdt-s110400	dev	ok	ok	ok	ok				
+hdt-s110402	dev	zero	zero	full	full				
+hdt-s110409	control	zero	zero	local	local				
+hdt-s110492	dev	ok	ok	ok	ok				
+hdt-s110505	dev	ok	ok	ok	ok				
+hdt-s110521	dev	zero	zero	local	local				
+hdt-s110529	control	ok	ok	ok	ok				
+hdt-s110531	control	ok	ok	ok	ok				
+hdt-s110533	control	lex	lex	lex	lex				
+hdt-s110553	control	zero	zero	local	local				
+hdt-s110558	blind	zero	zero	local	local				
+hdt-s110592	dev	ok	ok	ok	ok				
+hdt-s110617	dev	ok	ok	ok	ok				
+hdt-s110672	blind	ok	ok	ok	ok				
+hdt-s110694	dev	zero	zero	full	full				
+hdt-s110696	dev	ok	ok	ok	ok				
+hdt-s110702	dev	ok	ok	ok	ok				
+hdt-s110745	blind	lex	lex	lex	lex				
+hdt-s110761	dev	zero	zero	local	local				
+hdt-s110774	dev	ok	ok	ok	ok				
+hdt-s110779	dev	ok	ok	ok	ok				
+hdt-s110782	dev	zero	zero	local	local				
+hdt-s110789	control	ok	ok	ok	ok				
+hdt-s110805	dev	zero	zero	local	local				
+hdt-s110839	dev	ok	ok	ok	ok				
+hdt-s110846	dev	ok	ok	ok	ok				
+hdt-s110902	dev	zero	zero	full	full				
+hdt-s110928	dev	ok	ok	ok	ok				
+hdt-s110951	dev	ok	ok	ok	ok				
+hdt-s110958	dev	ok	ok	ok	ok				
+hdt-s110962	dev	zero	zero	local	local				
+hdt-s111011	dev	zero	zero	local	local				
+hdt-s111014	control	zero	zero	local	local				
+hdt-s111037	dev	zero	zero	local	local				
+hdt-s111043	dev	limit	limit	limit	limit				
+hdt-s111096	blind	lex	lex	lex	lex				
+hdt-s111105	blind	lex	lex	lex	lex				
+hdt-s111113	control	zero	zero	local	local				
+hdt-s111135	dev	ok	ok	ok	ok				
+hdt-s111151	dev	zero	zero	local	local				
+hdt-s111172	dev	zero	zero	local	local				
+hdt-s111173	dev	zero	zero	local	local				
+hdt-s111187	dev	ok	ok	ok	ok				
+hdt-s111191	dev	ok	ok	ok	ok				
+hdt-s111205	dev	ok	ok	ok	ok				
+hdt-s111208	dev	zero	zero	local	local				
+hdt-s111227	dev	ok	ok	ok	ok				
+hdt-s111234	dev	zero	zero	local	local				
+hdt-s111237	blind	lex	lex	lex	lex				
+hdt-s111244	blind	lex	lex	lex	lex				
+hdt-s111246	dev	ok	ok	ok	ok				
+hdt-s111249	dev	ok	ok	ok	ok				
+hdt-s111256	control	lex	lex	lex	lex				
+hdt-s111259	blind	ok	ok	ok	ok				
+hdt-s111264	control	zero	zero	full	full				
+hdt-s111284	blind	zero	zero	full	full				
+hdt-s111304	dev	ok	ok	ok	ok				
+hdt-s111311	dev	ok	ok	ok	ok				
+hdt-s111324	control	zero	zero	full	full				
+hdt-s111355	dev	ok	ok	ok	ok				
+hdt-s111367	dev	zero	zero	full	full				
+hdt-s111383	blind	lex	lex	lex	lex				
+hdt-s111386	dev	ok	ok	ok	ok				
+hdt-s111394	blind	zero	zero	local	local				
+hdt-s111408	dev	ok	ok	ok	ok				
+hdt-s111418	control	zero	zero	local	local				
+hdt-s111423	blind	lex	lex	lex	lex				
+hdt-s111433	dev	zero	zero	local	local				
+hdt-s111434	dev	zero	zero	local	local				
+hdt-s111443	dev	ok	ok	ok	ok				
+hdt-s111476	control	lex	lex	lex	lex				
+hdt-s111478	blind	ok	ok	ok	ok				
+hdt-s111503	dev	ok	ok	ok	ok				
+hdt-s111507	control	zero	zero	full	full				
+hdt-s111553	dev	zero	zero	local	local				
+hdt-s111586	dev	zero	zero	local	local				
+hdt-s111587	blind	zero	zero	local	local				
+hdt-s111597	dev	zero	zero	full	full				
+hdt-s111618	control	zero	zero	local	local				
+hdt-s111625	dev	zero	zero	full	full				
+hdt-s111630	dev	zero	zero	local	local				
+hdt-s111640	control	zero	zero	local	local				
+hdt-s111664	dev	zero	zero	full	full				
+hdt-s111702	control	ok	ok	ok	ok				
+hdt-s111716	dev	zero	zero	local	local				
+hdt-s111721	dev	zero	zero	full	full				
+hdt-s111732	dev	zero	zero	local	local				
+hdt-s111769	dev	zero	zero	local	local				
+hdt-s111771	dev	ok	ok	ok	ok				
+hdt-s111824	dev	zero	zero	local	local				
+hdt-s111836	blind	ok	ok	ok	ok				
+hdt-s111861	dev	zero	zero	local	local				
+hdt-s111907	dev	zero	zero	partial	partial				
+hdt-s111924	dev	ok	ok	ok	ok				
+hdt-s111931	dev	zero	zero	local	local				
+hdt-s111961	dev	ok	ok	ok	ok				
+hdt-s111967	blind	ok	ok	ok	ok				
+hdt-s111970	control	ok	ok	ok	ok				
+hdt-s111989	dev	ok	ok	ok	ok				
+hdt-s111998	control	zero	zero	full	full				

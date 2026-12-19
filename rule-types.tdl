@@ -489,7 +489,10 @@ det-n1-head-rule-type :=
 
 
 
-np-n1-head-rule-type :=
+np-n1-head-rule-type := measure-n1-head-rule-type &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY std_nom_rel ] ].
+
+measure-n1-head-rule-type :=
 		       det-or-np-n1-head-rule-type & 
 		       [synsem.loc.CONT [hook.ltop #uhand],
 			C-CONT [ RELS <! udef_rel &
@@ -512,10 +515,9 @@ np-n1-head-rule-type :=
 								 [mass-unit +,
 								  png 3-n-g
 									    ]],
-						    key    std_nom_rel
+						    key    non_abstr_nom_rel
 							 ]
-							  ],
-				       phrase +
+							  ]
 					   ]
 				      ],
 			      [synsem.loc [ cat [ HEAD.cas #cas,
@@ -642,22 +644,26 @@ empty-det-rule-type :=
 
 
 
-noun-genitive-attachment :=
+noun-genitive-attachment := genitive-nominal-projection &
+ [ C-CONT [ RELS <! poss-rel & [ LBL #hand, ARG0 event,
+                                  ARG1 #possd, ARG2 #possr ] !>,
+            HCONS <! !> ],
+   ARGS < [ SYNSEM.LOC [ CAT.HEAD.--INF-GEN ordinary-nominal-frame, CONT.HOOK [ LTOP #hand, INDEX #possd ] ] ],
+          [ SYNSEM.LOC.CONT.HOOK.INDEX #possr ] > ].
+
+genitive-nominal-projection :=
   self-less-rule-type & inher-anc-binary & head-first-rule &
   head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
   [ SYNSEM noun-synsem &
       [ LOC [ CAT [ SPR #spr, SUBCAT #sc, VCOMP <> ], COORD - ],
         LEX -, PHRASE + ],
-    C-CONT [ RELS <! poss-rel & [ LBL #hand, ARG0 event,
-                                  ARG1 #possd, ARG2 #possr ] !>,
-             HCONS <! !> ],
     ARGS < [ SYNSEM noun-synsem &
               [ LOC [ CAT [ SPR #spr & < synsem >, SUBCAT #sc, VCOMP <> ],
-                      CONT.HOOK [ LTOP #hand, INDEX #possd ] ],
+                      CONT.HOOK hook_min ],
                 PHRASE - ] ],
            [ POSS-AFF +, KEY-ARG +,
              SYNSEM complete-comp-noun-synsem &
-              [ LOC [ CONT.HOOK.INDEX #possr, UNIAGR g-n-g ], LEX - ] ] > ].
+              [ LOC.UNIAGR g-n-g, LEX - ] ] > ].
 
 np-to-det-rule-type :=
 		      unheaded-unary-rule & 

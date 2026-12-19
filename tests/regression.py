@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1335. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1336. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -12,7 +12,9 @@ import pnc
 import abstract_case
 import abstract_nouns
 import nominal_heads
+import localized_gaps
 import infinitives
+import conversion
 import proper_names
 import asking
 import asking_attachment
@@ -142,7 +144,9 @@ def main():
     errors.extend(hoehle.check(parse(args.ace, args.image, hoehle.SENTENCES, trees=True)))
     errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
+    errors.extend(conversion.check(parse(args.ace, args.image, conversion.SENTENCES, trees=True)))
     errors.extend(infinitives.check(parse(args.ace, args.image, infinitives.SENTENCES)))
+    errors.extend(localized_gaps.check(parse(args.ace, args.image, localized_gaps.SENTENCES)))
     errors.extend(nominal_heads.check(parse(args.ace, args.image, nominal_heads.SENTENCES, trees=True)))
     errors.extend(abstract_nouns.check(parse(args.ace, args.image, abstract_nouns.SENTENCES)))
     errors.extend(abstract_nouns.inventory(parse, args.ace, args.image))
@@ -161,7 +165,9 @@ def main():
         raise SystemExit('\n'.join(errors))
     print(f"Passed {len(day_part.SENTENCES)} day part and quantity cases.")
     print(f"Passed {len(stay.SENTENCES)} stay and modifier cases.")
+    print(f"Passed {len(conversion.SENTENCES)} productive conversion cases.")
     print(f"Passed {len(infinitives.SENTENCES)} conversion, abstract and valence cases.")
+    print(f"Passed {len(localized_gaps.SENTENCES)} localized noun and PP cases.")
     print(f"Passed {len(nominal_heads.SENTENCES)} nominal head cases.")
     print(f"Passed {len(abstract_nouns.SENTENCES)} abstract contrasts and "
           f"{len(abstract_nouns.INVENTORY)} quantified noun probes.")

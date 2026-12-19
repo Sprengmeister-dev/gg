@@ -59,3 +59,20 @@ unlicensed-join-lrule := spell-lrule & basic-punct-lrule &
       [ --NN-SITE hook_min, LR #lr, MORPH <! [ HEAD #mh ] !>,
         SYNSEM noun-synsem & [ LOC #loc & [ CONT.KEY reg-nom-rel ],
                               LKEYS #keys & [ MCLASS nclass & [ U #u ] ] ] ] > ].
+
+;;; Negative evidence for generic name filtering. Preserve native alternatives.
+;;; Only the local information of an attested plural stem is shared. The
+;;; diagnostic receives its own SYNSEM and is discarded before syntax.
+mismatched-dative-synsem := noun-synsem.
+mismatched-dative-lrule := spell-lrule & basic-punct-lrule &
+ [ NEEDS-AFFIX +, --NN-SITE closed-join-site,
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS alphabetic ] >,
+   LR [ LR_INFLECTED +, BASIC #basic, U - ],
+   MORPH <! [ HEAD #mh, STEM #st, --STEM #st ] !>,
+   SYNSEM mismatched-dative-synsem & [ LEX-COMPLETE +, LOC #loc, LKEYS #keys ],
+   ARGS < stem-or-lex-sign &
+       [ --NN-SITE hook_min, LR [ LR_INFLECTED -, BASIC #basic, U - ],
+         MORPH <! [ HEAD #mh ] !>,
+         SYNSEM noun-synsem &
+           [ LOC #loc & [ CONT.KEY reg-nom-rel ], LKEYS #keys &
+             [ MCLASS nclass & [ UNIAGR d-p-g ] ] ] ] > ].

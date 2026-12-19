@@ -25,7 +25,10 @@ dass etwa *Druck ausüben* ungrammatisch sei. Die [PP-Konstruktionen](pnc.md)
 bleiben für ihren eigenen Kasus zuständig. So entsteht bei *unter Druck*
 kein zweiter Weg über eine frei determinierte Dativ-NP.
 
-### Infinitivkonversion
+### Infinitivkonversion in GG 1332
+
+Die aktuelle GG verwendet eine [produktive lexikalische Regel](infinitive-conversion.md).
+Der folgende Abschnitt dokumentiert das frühere Verfahren.
 
 Die [IDS-Grammatik zur Infinitivkonversion](https://grammis.ids-mannheim.de/systematische-grammatik/1355)
 motiviert den Kategorienwechsel. Die Implementierung verwendet eine vor der
@@ -44,10 +47,9 @@ Die Relation folgt der GG-Konvention für *Lesen*. Sie enthält keinen
 expliziten Agens. Die Subjektkontrolle eines finiten Verbs wird also
 nicht in jede nominale Verwendung hineingelesen.
 
-Nach Änderungen am Verblexikon erzeugt `python3 scripts/infinitives.py`
-die in `common.tdl` eingebundene Datei. Die Regression prüft Reproduzierbarkeit
-und für jedes der 410 Produkte eine Analyse in *Das … ist gut*.
-Das ist eine syntaktische Probe, kein Nachweis der Gebräuchlichkeit.
+Damals erzeugte ein Skript vor der Kompilation 410 Einträge. Der
+Satzrahmen *Das … ist gut* diente als syntaktische Probe und erlaubt
+keinen Schluss auf die Gebräuchlichkeit der Bildung.
 
 ### Drei Valenzrahmen
 

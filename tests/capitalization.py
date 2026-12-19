@@ -22,7 +22,7 @@ POSITIVE = {
     'Ich gehe nach Hause.': '_gehen_v_',
     'Der alte Mann schläft.': '_alt_a_rel',
     'Der Alte schläft.': '_alt_a_rel',
-    'Das Lesen ist schön.': '_lesen_n_rel',
+    'Das Lesen ist schön.': '_lesen_v_',
     'Er lernt Deutsch.': '_deutsch-n_n_rel',
     'Alte Männer schlafen.': '_schlafen_v_',
     'Er hat Recht.': '_rechthaben_v_',

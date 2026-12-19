@@ -62,7 +62,7 @@ SENTENCES = [*TOPICS, *QUESTIONS, *CONTROLS, STATE, MIXED, *NEGATIVE]
 
 def linked(line, source, role, target):
     # Each predicate used in these role tests occurs only once.
-    args = {name: dict(re.findall(r'(ARG[0-3]): ([a-z]\d+)', rest))
+    args = {name: dict(re.findall(r'(ARG[0-4]): ([a-z]\d+)', rest))
             for name, rest in re.findall(r'\[ "?([^"< ]+)"?<[^>]*> LBL: (.*?)(?=  \[ | > HCONS:)', line)}
     ref = args.get(source, {}).get(role)
     return ref is not None and ref == args.get(target, {}).get('ARG0')

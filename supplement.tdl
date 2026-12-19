@@ -1369,3 +1369,517 @@ unter-eigentumsvorbehalt-pnc := pnc-state-le &
  [ SYNSEM.LKEYS.--COMPKEY "_eigentumsvorbehalt_n_rel" ].
 unter-vorbehalt-pnc := pnc-state-le &
  [ SYNSEM.LKEYS.--COMPKEY "_vorbehalt_n_rel" ].
+
+;;; Lexicalized conversions, independent nominal stems and short forms.
+
+reviewed-lob-nom := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Lob" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_lob_n_rel",
+                   KEYSORT communicat_info_poly, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-einbau-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Einbau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m, KEYREL "_einbau_n_rel",
+                   KEYSORT action_sit, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-mitfahrt-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mitfahrt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_mitfahrt_n_rel",
+                   KEYSORT action_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-nachkomme-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Nachkomme" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_nachkomme_n_rel",
+                   KEYSORT human, MCLASS nclass-6 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-aussehen-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Aussehen" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-n, KEYREL "_aussehen_n_rel",
+                   KEYSORT property, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-können-nom := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Können" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_können_n_rel",
+                   KEYSORT property, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-plus-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Plus" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-n, KEYREL "_plus_n_rel",
+                   KEYSORT abstract, MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-soll-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Soll" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-n, KEYREL "_soll_n_rel",
+                   KEYSORT abstract, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-onliner-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Onliner" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_onliner_n_rel",
+                   KEYSORT human, MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-ta-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "TA" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_ta_n_rel",
+                   KEYSORT human, MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-jdk-nom := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "JDK" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_jdk_n_rel",
+                   KEYSORT instrument, MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-mac-os-name := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Mac", "OS" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT instrument, KEYTAG "Mac OS" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-compuserve-name := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "CompuServe" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "CompuServe" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-erlangen-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Erlangen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Erlangen" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-nasa-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "NASA" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "NASA" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-nsa-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "NSA" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "NSA" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-tu-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "TU" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "TU" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-abc-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "ABC" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "ABC" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-ifpi-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "IFPI" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "IFPI" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-obi-name := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "OBI" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "OBI" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-arm-name := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "ARM" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "ARM" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reviewed-nec-name := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "NEC" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "NEC" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Orthographic alternatives for the locative adverb and the predicative.
+zu-hause-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "zu", "Hause" >,
+   SYNSEM.LKEYS [ KEYREL "_zuhause_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+zu-hause-prd := setting-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "zu", "Hause" >,
+   SYNSEM.LKEYS [ KEYREL "_zuhause_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+zuhause-prd := setting-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "zuhause" >,
+   SYNSEM.LKEYS [ KEYREL "_zuhause_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+in-zukunft-bare-mod := in-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_zukunft_n_rel" ].
+
+zu-beginn-bare-mod := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beginn_n_rel" ].
+
+zu-anfang-bare-mod := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY _anfang_n_rel ].
+
+vor-beginn-bare-mod := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beginn_n_rel" ].
+
+vor-ende-bare-mod := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ende_n_rel" ].
+
+vor-einführung-bare-mod := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einführung_n_rel" ].
+
+vor-schluss-bare-mod := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_schluss_n_rel" ].
+
+seit-beginn-bare-mod := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beginn_n_rel" ].
+
+seit-ende-bare-mod := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ende_n_rel" ].
+
+seit-einführung-bare-mod := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einführung_n_rel" ].
+
+bei-beginn-bare-mod := bei-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beginn_n_rel" ].
+
+vor-publikum-bare-mod := vor-audience-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_publikum_n_rel" ].
+
+auf-knopfdruck-bare-mod := auf-trigger-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_knopfdruck_n_rel" ].
+
+in-umgebung-bare-mod := in-circumstance-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_umgebung_n_rel" ].
+
+in-verfassung-bare-mod := in-circumstance-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verfassung_n_rel" ].
+
+auf-ebene-bare-mod := auf-domain-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ebene_n_rel" ].
+
+auf-seite-bare-mod := auf-domain-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_seite_n_rel" ].
+
+auf-strecke-bare-mod := auf-location-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_strecke_n_rel" ].
+
+in-umfang-bare-mod := in-extent-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_umfang_n_rel" ].
+
+unter-berücksichtigung-bare-mod := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_berücksichtigung_n_rel" ].
+
+;;; Fixed expressions. The complement of the complex preposition
+;;; retains the final preposition's dative government.
+in-erster-linie-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "erster", "Linie" >,
+   SYNSEM.LKEYS [ KEYREL "_in+erster+linie_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+in-hoehe-von-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Höhe", "von" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, KEYREL in-hoehe-von-rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gefaengnis-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Gefängnis" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_gefängnis_n_custody_rel", MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+arrest-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Arrest" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_arrest_n_custody_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+haft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Haft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_haft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+knast-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Knast" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_knast_n_custody_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hausarrest-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Hausarrest" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_hausarrest_n_custody_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+jugendarrest-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Jugendarrest" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_jugendarrest_n_custody_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+stubenarrest-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Stubenarrest" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_stubenarrest_n_custody_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zuchthaus-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Zuchthaus" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_zuchthaus_n_custody_rel", MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+jugendhaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Jugendhaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_jugendhaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+einzelhaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Einzelhaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_einzelhaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+strafhaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Strafhaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_strafhaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+beugehaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Beugehaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_beugehaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ordnungshaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Ordnungshaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_ordnungshaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+auslieferungshaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Auslieferungshaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_auslieferungshaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abschiebehaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Abschiebehaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_abschiebehaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ersatzfreiheitsstrafe-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Ersatzfreiheitsstrafe" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_ersatzfreiheitsstrafe_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+freiheitsstrafe-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Freiheitsstrafe" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_freiheitsstrafe_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+haftstrafe-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Haftstrafe" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_haftstrafe_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+jugendstrafe-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Jugendstrafe" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_jugendstrafe_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gewahrsam-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Gewahrsam" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_gewahrsam_n_custody_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+polizeigewahrsam-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Polizeigewahrsam" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_polizeigewahrsam_n_custody_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+untersuchungshaft-custody-measured := duration-content-le &
+ [ MORPH.LIST.FIRST.STEM < "Untersuchungshaft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_untersuchungshaft_n_custody_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Selected bare PPs. Keep both the nominal predicate and an
+;;; interpretation specific to the governing verb.
+
+billing-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM billing-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_rechnung_n_rel" ] ].
+penalty-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "unter" >,
+   SYNSEM.LKEYS [ KEYFORM penalty-pform, --COMPAGR a-s-g,
+                  KEYREL _unter_p_sel_rel, --COMPKEY "_strafe_n_rel" ] ].
+stellen-support-v := fixed-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "stell" >,
+   SYNSEM [ LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK #result,
+            LKEYS [ --OCOMPFORM stellen-support-pform &
+                      [ --SUPPORT-PRED #pred, --SUPPORT-RESULT #result ],
+                    KEYREL #pred, MCLASS vclass-reg_+g ] ] ].
+
+acceptance-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM acceptance-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_kauf_n_rel" ] ].
+acceptance-support-v := fixed-transitive-support-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --OCOMPFORM acceptance-pform,
+                  KEYREL "_nehmen_v_n-a-acceptance-haben_rel", MCLASS vclass-irr ] ].
+
+overboard-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "über" >,
+   SYNSEM.LKEYS [ KEYFORM overboard-pform, --COMPAGR a-s-g,
+                  KEYREL _ueber_p_sel_rel, --COMPKEY "_bord_n_rel" ] ].
+overboard-support-v := fixed-transitive-support-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "werf" >,
+   SYNSEM.LKEYS [ --OCOMPFORM overboard-pform,
+                  KEYREL "_werfen_v_n-a-overboard-haben_rel", MCLASS vclass-irr ] ].
+
+heel-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "bei" >,
+   SYNSEM.LKEYS [ KEYFORM heel-pform, --COMPAGR d-s-g,
+                  KEYREL _bei_p_sel_rel, --COMPKEY "_fuß_n_rel" ] ].
+heel-support-v := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geh" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM heel-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_gehen_v_n-heel-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+completion-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM.LKEYS [ KEYFORM completion-pform, --COMPAGR d-s-g,
+                  KEYREL _zu_p_sel_rel, --COMPKEY "_ende_n_rel" ] ].
+completion-support-v := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geh" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM completion-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_gehen_v_n-completion-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+conflict-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM conflict-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_konflikt_n_rel" ] ].
+conflict-support-v := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM conflict-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_kommen_v_n-conflict-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+in-treatment-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM [ LOC.CONT.KEY in-state-bare-rel, LKEYS.--COMPKEY "_behandlung_n_rel" ] ].
+zu-ende-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM [ LOC [ CONT.KEY zu-result-bare-rel, CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ],
+            LKEYS.--COMPKEY "_ende_n_rel" ] ].
+
+;;; A change of location, also without a causing agent.
+overboard-go-v := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geh" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM overboard-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_gehen_v_n-overboard-sein_rel",
+                  KEYSORT move_sit, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+memory-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM memory-pform, --COMPAGR d-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_erinnerung_n_rel" ] ].
+memory-support-v := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bleib" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM memory-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_bleiben_v_n-memory-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+evening-support-p := meal-support-le & [ SYNSEM.LKEYS.--COMPKEY "_Abend_n_rel" ].
+midday-support-p := meal-support-le & [ SYNSEM.LKEYS.--COMPKEY "_Mittag_n_rel" ].
+meal-eat-v := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "ess" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM meal-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM haben-auxf, KEYREL "_essen_v_n-meal-haben_rel",
+                  KEYSORT action_sit, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Internal function words belong to the stored title or name.
+
+title-university-of-florida-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "University", "of", "Florida" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "University of Florida" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-massachusetts-institute-of-technology-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Massachusetts", "Institute", "of", "Technology" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Massachusetts Institute of Technology" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-international-federation-of-the-phonographic-industry-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "International", "Federation", "of", "the", "Phonographic", "Industry" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "International Federation of the Phonographic Industry" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-board-of-trade-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Board", "of", "Trade" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Board of Trade" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-world-of-warcraft-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "World", "of", "Warcraft" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT abstract, KEYTAG "World of Warcraft" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-source-of-kaos-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Source", "of", "Kaos" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Source of Kaos" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-child-online-protection-act-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Child", "Online", "Protection", "Act" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYSORT abstract, KEYTAG "Child Online Protection Act" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-heise-online-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Heise", "Online" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Heise Online" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-wallstreet-online-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Wallstreet", "Online" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Wallstreet Online" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-dies-academicus-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dies", "Academicus" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYSORT time, KEYTAG "Dies Academicus" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-master-of-arts-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Master", "of", "Arts" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYSORT abstract, KEYTAG "Master of Arts" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+title-world-wide-web-consortium-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "World", "Wide", "Web", "Consortium" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "World Wide Web Consortium" ],
+   TOKENS.+LIST *native-trait-list* ].
+
+billing-recipient-v := recipient-support-le &
+ [ MORPH.LIST.FIRST.STEM < "stell" >,
+   SYNSEM [ LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK -,
+            LKEYS [ --OCOMPAGR a-n-g, --OCOMPFORM billing-pform,
+                    KEYREL "_stellen_v_n-a-d-billing-haben_rel",
+                    KEYSORT situation, MCLASS vclass-reg_+g ] ] ].
+
+memory-experiencer-v := experiencer-support-le &
+ [ MORPH.LIST.FIRST.STEM < "bleib" >,
+   SYNSEM.LKEYS [ --OCOMPAGR d-n-g, --OCOMPFORM memory-pform,
+                  KEYREL "_bleiben_v_n-d-memory-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ] ].
+
+;;; Lexicalized abstract readings independent of verbal complementation.
+sein-existence-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Sein" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-n, KEYREL "_sein_n_existence_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+vermoegen-ability-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vermögen" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-n, KEYREL "_vermögen_n_ability_rel",
+                  KEYSORT property, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].

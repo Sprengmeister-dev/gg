@@ -56486,7 +56486,8 @@ beruecksichtigen-v13 := trans-nerg-str-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 beruecksichtigung-n3 := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Berücksichtigung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Berücksichtigung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_berücksichtigung_n_rel",
@@ -58810,7 +58811,7 @@ besitzanspruch-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-besitzen-v13 := trans-nerg-str-verb-le &
+besitzen-v13 := possessive-trans-verb-le &
  [ MORPH.LIST.FIRST.STEM < "besitz" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -84530,12 +84531,12 @@ cox-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 cpu-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Cpu" >,
+ [ MORPH.LIST.FIRST.STEM < "CPU" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_cpu_n_rel",
                     KEYSORT instrument,
-                    MCLASS nclass-9 ],
+                    MCLASS nclass-10 ],
    TOKENS.+LIST *native-trait-list* ].
 
 crack-n := count-noun-le &
@@ -102820,7 +102821,8 @@ ebenda-adv := intersect-adv-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ebene-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Ebene" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Ebene" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_ebene_n_rel",
@@ -127512,12 +127514,12 @@ essen-tr-v := actor-transitive-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-essen_cn-n := deverbal-noun-le &
+essen_cn-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Essen" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
-                    ALTKEYREL "_essen_n_rel",
+                    KEYREL "_essen_n_rel",
                     KEYAGR c-n-n,
-                    KEYSORT anything,
+                    KEYSORT food,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -169749,7 +169751,8 @@ gewaesserschutz-n := abstract-common-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 gewahrsam-n := mass-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Gewahrsam" >,
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION time,
+   MORPH.LIST.FIRST.STEM < "Gewahrsam" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYREL "_gewahrsam_n_rel",
                     KEYSORT nongeo_location,
@@ -214662,7 +214665,7 @@ jahr-feier-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-jahr-n := time-count-noun-mass-unit-le &
+jahr-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Jahr" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -220196,7 +220199,7 @@ kalender-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-kalenderjahr-n := time-count-noun-mass-unit-le &
+kalenderjahr-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Kalenderjahr" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -278925,7 +278928,7 @@ mimik-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-min-n := time-count-noun-mass-unit-le &
+min-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Min." >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -279897,7 +279900,7 @@ minuszeichen-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-minute-n := time-count-noun-mass-unit-le &
+minute-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Minute" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -281191,14 +281194,14 @@ mitleidig-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-mitlieferen-i := trans-nerg-str-particle-verb-le &
+mitliefern-i := trans-nerg-str-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "liefer" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     --VCOMPFORM mit-sp-form,
                     --VCOMPKEY "_mit_x_sel_rel",
                     KEYFORM haben-auxf,
-                    KEYREL "_mit+lieferen_v_n-a-haben_rel",
+                    KEYREL "_mit+liefern_v_n-a-haben_rel",
                     KEYSORT action_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
@@ -284273,7 +284276,7 @@ monastisch-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-monat-n := time-count-noun-mass-unit-le &
+monat-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Monat" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -322072,7 +322075,8 @@ polizeigesetze-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 polizeigewahrsam-n := mass-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Polizeigewahrsam" >,
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION time,
+   MORPH.LIST.FIRST.STEM < "Polizeigewahrsam" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYREL "_polizeigewahrsam_n_rel",
                     KEYSORT nongeo_location,
@@ -364663,12 +364667,11 @@ schmults-ne := proper-noun-le &
                     KEYTAG "Schmults" ],
    TOKENS.+LIST *native-trait-list* ].
 
-schmunzeln-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Schmunzeln" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-g,
-                    KEYREL "_schmunzeln_n_rel",
-                    KEYSORT anything ],
+schmunzeln-v := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schmunzel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                    KEYREL "_schmunzeln_v_n-haben_rel",
+                    KEYSORT action_sit, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 schmusekater-n := count-noun-le &
@@ -372756,7 +372759,8 @@ seite-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 seite-nn := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Seite" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Seite" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_seite_n_rel",
@@ -400918,7 +400922,8 @@ streben_nach-tsnlp := np-pp-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 strecke-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Strecke" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Strecke" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_strecke_n_rel",
@@ -403491,7 +403496,7 @@ stumpfecker-ne := proper-noun-name-le &
                     KEYTAG "stumpfecker" ],
    TOKENS.+LIST *native-trait-list* ].
 
-stunde-n := time-count-noun-mass-unit-le &
+stunde-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Stunde" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -407912,7 +407917,7 @@ tafelwasser-n := mass-noun-le &
                     MCLASS nclass-2_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-tag_cn-n := time-count-noun-mass-unit-le &
+tag_cn-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Tag" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -411284,6 +411289,18 @@ teilnahmevoraussetzung-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_Teilnahmevoraussetzung_n_rel",
                     MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Contextually understood event, E-VALBU teilnehmen 1, example 11.
+teilnehmen-i-abs := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                   --VCOMPFORM teil-sp-form,
+                   --VCOMPKEY "_teil_x_sel_rel",
+                   KEYFORM haben-auxf,
+                   KEYREL "_teil+nehmen_v_n-haben_rel",
+                   KEYSORT situation,
+                   MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
 teilnehmen_an-i-var := np-pp-particle-verb-le &
@@ -427600,7 +427617,8 @@ umfallen-i-v1 := intrans-erg-particle-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 umfang-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Umfang" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Umfang" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_umfang_n_rel",
@@ -427796,7 +427814,8 @@ umgeben-f := trans-nerg-str-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 umgebung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Umgebung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Umgebung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_umgebung_n_rel",
@@ -440305,7 +440324,8 @@ untersuchungsgegenstand-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 untersuchungshaft-n := abstract-common-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Untersuchungshaft" >,
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION time,
+   MORPH.LIST.FIRST.STEM < "Untersuchungshaft" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_untersuchungshaft_n_rel",
@@ -448615,7 +448635,8 @@ verfasserin-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verfassung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Verfassung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Verfassung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_verfassung_n_rel",
@@ -485766,7 +485787,7 @@ wobei_dra-pwav := q-pron-adv-sym-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-woche-n := time-count-noun-mass-unit-le &
+woche-n := duration-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Woche" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,

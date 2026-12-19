@@ -31,10 +31,23 @@ v1-paren-twodash := v1-paren-twodash-rule-type &
 ;quote-rule := quote-rule-type.
 ;colon-quote-rule := colon-quote-rule-type.
 
-np-nbar := np-n1-head-rule-type.
+np-nbar := np-n1-head-rule-type &
+ [ ARGS < [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT #unit ],
+          [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION measure-spec-selection &
+              [ --DIMENSION #unit ] ] > ].
+
+;;; Card-modified NPs can still be PHRASE - after empty-det-pl.
+;;; Match the saturated time unit directly and retain its case.
+;;; Only lexical duration senses license this extension of np-nbar.
+duration-nbar := measure-n1-head-rule-type &
+ [ ARGS < [ SYNSEM [ --MEASURE-BOUND +,
+               LOC [ CAT.HEAD.--DURATION-UNIT +,
+                     CONT [ KEY time_rel, HOOK.INDEX.SORT time ] ] ] ],
+          [ SYNSEM duration-content-synsem ] > ].
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION ordinary-spec-selection ] &
  [ SYNSEM.LOC.UNIAGR.CAS.CASE-TYPE ordinary-case-sm ] &
  [ ARGS.REST.FIRST.SYNSEM.--FREE-NAME + ] &
  [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
@@ -160,7 +173,10 @@ bare-wettbewerbsdruck := bare-load-rule &
 bare-nachfragedruck := bare-load-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_nachfragedruck_n_rel" ].
 
+;;; A null plural determiner cannot alone supply a quantity. A numeral
+;;; or other restriction on the unit, or an overt determiner, can.
 empty-det-pl :=
+  [ SYNSEM.--MEASURE-BOUND #bounded, ARGS.FIRST.SYNSEM.--MEASURE-BOUND #bounded ] &
   [ SYNSEM.LOC.--ROLE-PN #pn, ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE.--ROLE-PL #pn ] &
   empty-det-rule-type &
   [c-cont.rels <! [PRED "udef_q_rel"] !>, 
@@ -708,6 +724,16 @@ reorder-2-1 :=
                       args.first.synsem.loc.cat.subcat.list <#1,#2 . #sc> ].
 
 
+;;; With three obligatory complements a single transposition cannot
+;;; put the dative first and the selected PP last in V1/V2 clauses.
+;;; Keep the existing one-step REORDER discipline and all three indices.
+reorder-dat-acc-pp := reorder-lrule &
+ [ SYNSEM.LOC.CAT [ HEAD.--V-INITIAL +, SUBCAT.LIST < #dat, #acc, #pp > ],
+   ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT.LIST
+     < #pp & comp-pp-synsem & [ LOC.CAT.OPT - ],
+       #dat & lex-saturated-ref-comp-noun-synsem & [ LOC [ UNIAGR d-n-g, CAT.OPT - ] ],
+       #acc & saturated-ref-comp-noun-synsem & [ LOC.CAT [ HEAD.CAS struc-acc, OPT - ] ] > ].
+
 reorder-3-1 := 
                    reorder-lrule &
                    [synsem.loc.cat.subcat.list <#3 & [loc.cat.opt -],#2,#1 .#sc> ,
@@ -727,3 +753,13 @@ judge-zu := judge-pre-degree-rule & [ NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_zu
 judge-allzu := judge-pre-degree-rule & [ NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_allzu_a_rel" ].
 judge-genug := judge-post-degree-rule &
  [ NON-HEAD-DTR.SYNSEM.LOC [ CAT.HEAD post-head-ad-adj-head, CONT.KEY.PRED "_genug_a_rel" ] ].
+
+inf-subject-genitive := inf-genitive-projection &
+ [ SYNSEM inf-complete-synsem,
+   HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--INF-GEN inf-subject-frame ].
+inf-object-genitive := inf-genitive-projection &
+ [ SYNSEM inf-object-gen-synsem,
+   HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--INF-GEN inf-object-frame ].
+inf-agent := inf-agent-projection & [ HEAD-DTR.SYNSEM.PHRASE - ].
+inf-genitive-agent := inf-agent-projection &
+ [ HEAD-DTR.SYNSEM inf-object-gen-synsem & [ PHRASE + ] ].

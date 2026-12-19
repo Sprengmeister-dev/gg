@@ -1,0 +1,2200 @@
+id	sample	status	stage	forest	parts	dropped	gaps	candidates	witnesses	target	articles	control
+train-s5	control	zero	local		2	0		11-26-47 conj NOUN → NOUN|0-3-24 cc CCONJ ← NOUN	0	zero		zero
+train-s49	control	zero	local		3	0		0-4-13 nsubj PRON ← VERB|0-8-13 advmod VERB → ADV|33-39-45 det DET ← NOUN	1	zero		zero
+train-s195	control	zero	local		2	0		0-5-60 advmod ADV ← VERB|0-24-60 acl:relcl VERB → VERB	0			
+train-s199	blind	zero	full	ok	1	0		41-47-64 nsubj NOUN ← ADJ	0			
+train-s224	blind	ok	ok		1	0			0			
+train-s357	blind	ok	ok		1	0		9-18-25 conj NOUN → PRON	0			
+train-s363	control	zero	gap		0	0	0-3|48-52		0	zero		zero
+train-s394	control	ok	ok		1	0			0			
+train-s517	control	zero	gap		0	0	0-3|4-10|34-40|44-51		0	zero		
+train-s560	blind	ok	ok		1	0			0			
+train-s564	control	ok	ok		1	0			0			
+train-s574	control	ok	ok		1	0			0			
+train-s888	control	zero	gap		0	0	0-4|5-8		0			
+train-s894	control	ok	ok		1	0			0			
+train-s933	blind	ok	ok		1	0			0			
+train-s1007	control	zero	full	ok	1	0			0			
+train-s1019	blind	zero	full	zero	1	0		4-14-18 nsubj NOUN ← ADJ	0			
+train-s1098	control	zero	local		2	0		4-32-95 conj VERB → VERB	1			
+train-s1106	control	ok	ok		1	0			0			
+train-s1153	control	zero	gap		0	0	0-11		0			
+train-s1179	blind	ok	ok		1	0			0			
+train-s1199	blind	zero	gap		0	0	8-19		0			
+train-s1219	control	ok	ok		1	0			0			
+train-s1279	control	zero	local		3	0		0-26-32 advcl VERB ← VERB|26-54-59 ccomp VERB → NOUN	1			
+train-s1300	control	zero	local		2	0		15-24-60 appos NOUN → ADJ	0	zero		
+train-s1329	blind	zero	local		3	0		27-31-35 case ADP ← NOUN|31-36-44 conj NOUN → NOUN	1	zero	6=zero	zero
+train-s1332	control	ok	ok		1	0			0			
+train-s1333	blind	ok	ok		1	0			0			
+train-s1413	blind	ok	ok		1	0			0			
+train-s1432	control	ok	ok		1	0		8-15-20 advmod ADV ← NOUN	0			
+train-s1469	blind	lex	lex		0	0			0			
+train-s1607	control	limit	limit		0	0			0			
+train-s1680	control	ok	ok		1	0		0-13-30 nsubj PROPN ← VERB|0-21-30 obl:arg VERB → NOUN	1			
+train-s1686	blind	ok	ok		1	0			0			
+train-s1707	blind	zero	local		6	0		55-61-113 nmod DET → NOUN|143-154-158 advmod ADV ← DET|174-180-211 conj VERB → VERB	2	zero		zero
+train-s1733	control	zero	local		3	0		22-26-33 case CCONJ ← PROPN	0			
+train-s1808	blind	ok	ok		1	0		20-80-88 nmod NOUN ← NOUN|111-143-156 obl NOUN ← VERB|111-152-156 obj VERB → PRON|157-163-167 advmod ADV ← ADV	0			
+train-s1898	blind	zero	partial		2	0			0			
+train-s1930	control	lex	lex		0	0			0			
+train-s1972	control	zero	local		5	0		0-98-112 nsubj NOUN ← VERB|0-108-112 advmod VERB → ADV|154-160-169 cc CCONJ ← NOUN|160-171-191 conj NOUN → NOUN	0	zero		zero
+train-s2110	control	zero	local		7	0		57-64-70 cc CCONJ ← NOUN|64-72-89 conj NOUN → NOUN	0	zero		zero
+train-s2122	control	lex	lex		0	0			0			
+train-s2130	blind	zero	full	zero	1	0			0			
+train-s2169	blind	zero	local		3	0		79-85-95 case ADP ← NOUN	0	zero	12=ok	zero
+train-s2173	control	zero	local		7	0		31-48-60 appos NOUN → PROPN	0	zero		zero
+train-s2203	blind	zero	local		3	0		54-60-66 flat PROPN → PROPN	0			
+train-s2313	control	lex	lex		0	0			0			
+train-s2412	blind	ok	ok		1	0			0			
+train-s2428	control	ok	ok		1	0			0			
+train-s2442	control	ok	ok		1	0		0-87-95 obl NOUN ← VERB|0-93-95 nsubj VERB → PRON	0			
+train-s2457	control	zero	gap		0	0	93-97		0			
+train-s2509	blind	zero	gap		0	0	97-99		0			
+train-s2562	blind	lex	lex		0	0			0			
+train-s2738	blind	lex	lex		0	0			0			
+train-s2760	control	zero	partial		3	0			0			
+train-s2795	control	lex	lex		0	0			0			
+train-s2814	blind	limit	limit		0	0			0			
+train-s2823	control	lex	lex		0	0			0			
+train-s2866	control	ok	ok		1	0		63-71-75 amod ADJ ← NOUN	1			
+train-s2887	blind	lex	lex		0	0			0			
+train-s2892	control	zero	local		2	0		4-11-66 obj VERB → DET	0			
+train-s2894	blind	zero	local		4	0		0-5-13 det DET ← PROPN|80-118-143 conj NOUN → NOUN|55-59-84 case ADP ← NOUN	1	zero		zero
+train-s2900	control	zero	local		4	0		82-102-121 obl NOUN ← VERB|122-126-140 cc CCONJ ← VERB|122-133-140 advmod VERB → ADV	1	zero		zero
+train-s2990	control	zero	local		2	0		4-8-81 cop AUX ← NOUN	0	zero		zero
+train-s3057	control	lex	lex		0	0			0			
+train-s3119	blind	ok	ok		1	0		40-52-58 advmod NOUN → ADV	0			
+train-s3125	control	ok	ok		1	0			0			
+train-s3151	control	zero	local		3	0		0-9-20 case ADP ← PROPN	0			
+train-s3239	blind	zero	full	zero	1	0			0			
+train-s3316	control	limit	limit		0	0			0			
+train-s3384	blind	zero	local		5	0		29-57-70 nsubj:pass NOUN ← VERB|72-80-93 advmod ADV ← VERB|72-89-93 expl:pv VERB → PRON|103-144-180 conj NOUN → NOUN	0	zero		zero
+train-s3458	control	ok	ok		1	0			0			
+train-s3507	blind	ok	ok		1	0		0-26-48 nsubj NOUN ← VERB|0-36-48 advmod VERB → ADV	0			
+train-s3613	control	ok	ok		1	0			0			
+train-s3642	control	ok	ok		1	0			0			
+train-s3649	control	lex	lex		0	0			0			
+train-s3700	blind	zero	gap		0	0	45-47|106-108		0			
+train-s3727	blind	zero	local		2	0		76-80-90 case ADP ← NOUN	0	zero		zero
+train-s3741	control	zero	local		5	0		0-11-21 advmod ADJ ← VERB|11-27-85 obl VERB → PROPN|0-19-21 nsubj VERB → PRON|156-161-174 advmod ADV ← NOUN|239-242-247 case ADP ← PROPN	0	zero		zero
+train-s3772	control	ok	ok		1	0			0			
+train-s3861	control	zero	local		5	0		86-94-99 det DET ← NOUN|141-145-156 case ADP ← VERB|184-188-220 case ADP ← NOUN	1	zero		zero
+train-s3867	control	zero	local		7	0		0-14-26 nsubj NOUN ← VERB|0-22-26 advmod VERB → ADV|87-91-99 case ADP ← ADV	0	zero		zero
+train-s3944	control	lex	lex		0	0			0			
+train-s3996	control	zero	local		2	0		0-15-63 nsubj NOUN ← VERB|0-20-63 xcomp VERB → NOUN	0	zero		zero
+train-s4003	blind	ok	ok		1	0			0			
+train-s4156	control	ok	ok		1	0		86-91-168 mark SCONJ ← NOUN	0			
+train-s4235	blind	ok	ok		1	0			0			
+train-s4272	blind	ok	ok		1	0		33-40-76 conj NOUN → NOUN	0			
+train-s4386	control	ok	ok		1	0			0			
+train-s4536	blind	zero	local		4	0		78-90-95 appos NOUN → PROPN|62-73-89 amod ADJ ← NOUN	0	zero		zero
+train-s4537	control	lex	lex		0	0			0			
+train-s4556	control	ok	ok		1	0			0			
+train-s4706	control	zero	gap		0	0	91-95		0			
+train-s4878	control	ok	ok		1	0			0			
+train-s5022	control	ok	ok		1	0		0-3-7 case ADP ← NOUN	0			
+train-s5194	control	ok	ok		1	0			0			
+train-s5354	blind	zero	local		6	0		0-35-44 advcl VERB ← VERB|0-41-44 nsubj VERB → PRON|178-182-198 case ADP ← NOUN	0	zero		zero
+train-s5477	blind	lex	lex		0	0			0			
+train-s5569	control	lex	lex		0	0			0			
+train-s5594	blind	zero	local		2	0		52-58-64 appos NOUN → PROPN	0	zero		zero
+train-s5599	control	lex	lex		0	0			0			
+train-s5707	blind	ok	ok		1	0		32-43-127 parataxis NOUN → VERB|19-28-41 amod ADJ ← NOUN	0			
+train-s5733	blind	lex	lex		0	0			0			
+train-s5740	control	lex	lex		0	0			0			
+train-s5758	blind	ok	ok		1	0			0			
+train-s5774	control	zero	full	zero	1	0		23-28-162 mark SCONJ ← VERB	0			
+train-s5837	control	zero	local		4	0		85-117-124 obl:arg NOUN ← VERB|117-125-130 aux:pass VERB → AUX	0	zero		zero
+train-s5839	blind	zero	local		7	0		85-92-93 appos PROPN → PROPN|116-119-126 nmod ADP → PROPN	0			
+train-s5901	blind	ok	ok		1	0		48-56-60 advmod ADV ← NUM	0			
+train-s5921	blind	lex	lex		0	0			0			
+train-s5963	control	ok	ok		1	0		49-57-70 advmod ADV ← NOUN	0			
+train-s5964	control	zero	local		2	0		0-17-45 obl PROPN ← VERB|0-34-45 obj VERB → NOUN	0	zero		
+train-s5974	blind	ok	ok		1	0			0			
+train-s6000	control	ok	ok		1	0			0			
+train-s6023	control	lex	lex		0	0			0			
+train-s6032	blind	ok	ok		1	0		73-87-130 conj VERB → VERB	0			
+train-s6076	blind	zero	full	zero	1	0		0-17-24 obl PROPN ← VERB|0-22-24 expl VERB → PRON	0			
+train-s6209	blind	zero	local		3	0		32-35-40 case ADP ← NOUN	0	zero	8=ok	zero
+train-s6315	blind	ok	ok		1	0			0			
+train-s6343	control	ok	ok		1	0		35-76-105 conj NOUN → VERB	0			
+train-s6358	control	ok	ok		1	0			0			
+train-s6368	control	zero	local		3	0		28-34-40 det DET ← NOUN|34-41-62 nmod NOUN → NOUN	0	zero		zero
+train-s6405	control	ok	ok		1	0			0			
+train-s6428	control	ok	ok		1	0			0			
+train-s6503	blind	zero	local		2	0		53-63-68 amod PROPN ← PROPN	1			
+train-s6537	blind	ok	ok		1	0			0			
+train-s6580	blind	ok	ok		1	0		124-132-186 conj VERB → VERB	1			
+train-s6603	control	lex	lex		0	0			0			
+train-s6622	control	zero	local		3	0		35-43-48 aux VERB → AUX|54-57-74 case ADP ← NOUN	0	zero		zero
+train-s6678	blind	zero	local		4	0		5-22-89 nsubj:pass NOUN ← VERB	0	zero		zero
+train-s6715	control	zero	local		3	0		49-60-72 amod PROPN ← PROPN|86-95-106 advmod ADV ← NOUN	1	zero		zero
+train-s6724	blind	ok	ok		1	0		123-128-131 fixed ADV → SCONJ	0			
+train-s6851	blind	ok	ok		1	0			0			
+train-s6857	control	lex	lex		0	0			0			
+train-s6888	control	zero	local		4	0		35-39-44 case ADP ← PROPN|123-131-141 flat PROPN → PROPN	1			
+train-s6923	blind	ok	ok		1	0			0			
+train-s6970	blind	lex	lex		0	0			0			
+train-s7013	blind	ok	ok		1	0			0			
+train-s7029	blind	ok	ok		1	0			0			
+train-s7102	blind	lex	lex		0	0			0			
+train-s7132	blind	ok	ok		1	0			0			
+train-s7145	blind	zero	local		3	0		4-10-41 amod ADJ ← NOUN	1	zero		zero
+train-s7153	blind	zero	local		2	0		102-106-111 case ADP ← ADV	0			
+train-s7184	blind	ok	ok		1	0		0-44-51 obl NOUN ← VERB|0-49-51 nsubj VERB → PRON	0			
+train-s7267	blind	limit	limit		0	0			0			
+train-s7314	blind	ok	ok		1	0			0			
+train-s7334	blind	zero	full	zero	1	0		4-22-44 amod NOUN → ADJ	0			
+train-s7447	blind	lex	lex		0	0			0			
+train-s7482	control	lex	lex		0	0			0			
+train-s7539	blind	ok	ok		1	0			0			
+train-s7548	blind	zero	local		4	0		36-40-61 det DET ← NOUN	0	ok		zero
+train-s7554	blind	zero	local		3	0		0-8-23 obl PROPN ← VERB|0-14-23 nsubj VERB → PROPN|70-97-100 nsubj NOUN ← ADP|114-119-130 advmod ADV ← NOUN	0	zero		zero
+train-s7698	blind	ok	ok		1	0			0			
+train-s7715	blind	ok	ok		1	0		0-18-32 obl NOUN ← VERB|0-28-32 obj VERB → PRON|145-160-207 conj NOUN → NOUN	0			
+train-s7816	blind	zero	local		3	0		0-20-33 obl NOUN ← VERB|0-29-33 expl:pv VERB → PRON|34-49-84 conj NOUN → NOUN	0	zero		
+train-s7886	blind	ok	ok		1	0		15-30-35 amod ADJ ← NOUN	0			
+train-s7913	blind	ok	ok		1	0			0			
+train-s7953	control	ok	ok		1	0			0			
+train-s7993	control	ok	ok		1	0			0			
+train-s8045	blind	ok	ok		1	0		0-17-26 nsubj NOUN ← VERB|0-23-26 advmod VERB → ADV	0			
+train-s8072	control	zero	full	zero	1	0		0-3-17 expl PRON ← VERB|0-13-17 advmod VERB → ADV|58-61-83 case ADP ← PROPN|58-70-83 flat PROPN → PROPN	0			
+train-s8094	blind	lex	lex		0	0			0			
+train-s8116	blind	zero	local		8	0		104-110-132 nmod DET → NOUN	1	zero		zero
+train-s8128	control	zero	full	ok	1	0			0			
+train-s8137	blind	lex	lex		0	0			0			
+train-s8211	control	lex	lex		0	0			0			
+train-s8225	blind	zero	gap		0	0	65-71		0			
+train-s8264	control	lex	lex		0	0			0			
+train-s8265	control	lex	lex		0	0			0			
+train-s8286	control	ok	ok		1	0			0			
+train-s8468	control	zero	full	zero	1	0		0-10-119 nmod ADJ → PROPN|201-209-213 obj VERB → PRON	0			
+train-s8497	blind	zero	local		0	0		4-20-24 flat PROPN → PROPN|168-183-220 conj PROPN → PROPN	1			
+train-s8550	control	lex	lex		0	0			0			
+train-s8562	blind	zero	local		2	0		0-14-24 obl NOUN ← VERB|98-102-113 case ADP ← PROPN	0	zero		zero
+train-s8611	blind	lex	lex		0	0			0			
+train-s8635	blind	zero	local		3	0		26-30-37 advmod ADV ← NOUN	0	zero		zero
+train-s8641	control	zero	gap		0	0	53-62		0	ok		zero
+train-s8707	control	zero	local		5	0		13-16-28 case ADP ← NOUN|53-57-65 case ADP ← NOUN|57-66-120 conj NOUN → NOUN	0	zero	11=zero	zero
+train-s8735	control	zero	local		5	0		55-59-63 cop AUX ← NOUN|82-92-159 obl VERB → PROPN	0	zero		zero
+train-s8736	blind	lex	lex		0	0			0			
+train-s8750	blind	ok	ok		1	0		0-13-23 advmod ADJ ← VERB|0-21-23 nsubj VERB → PRON	0			
+train-s8760	blind	lex	lex		0	0			0			
+train-s8779	control	zero	local		3	0		8-17-21 flat PROPN → PROPN	0			
+train-s8781	control	ok	ok		1	0		0-8-16 obl PRON ← VERB|0-14-16 nsubj VERB → PRON	0			
+train-s8945	blind	ok	ok		1	0			0			
+train-s8984	control	zero	local		4	0		58-62-71 case ADP ← PROPN|120-126-159 advmod ADV ← NOUN	0	zero		zero
+train-s9036	blind	lex	lex		0	0			0			
+train-s9052	control	ok	ok		1	0		0-33-48 obl NOUN ← VERB|0-39-48 nsubj VERB → NOUN	0			
+train-s9069	control	ok	ok		1	0		0-8-24 nsubj PROPN ← VERB|0-14-24 advmod VERB → ADJ	1			
+train-s9146	blind	ok	ok		1	0		0-23-33 nsubj NOUN ← VERB|0-29-33 advmod VERB → ADV	0			
+train-s9216	control	zero	local		2	0		0-8-24 advmod ADV ← NOUN	0	zero		zero
+train-s9269	control	ok	ok		1	0		9-18-24 obl NUM ← VERB|9-22-24 expl VERB → PRON	0			
+train-s9317	control	lex	lex		0	0			0			
+train-s9341	control	ok	ok		1	0			0			
+train-s9423	control	zero	local		3	0		157-170-181 amod PROPN ← PROPN|186-195-198 case PROPN → ADP	1			
+train-s9457	control	ok	ok		1	0			0			
+train-s9474	blind	ok	ok		1	0		18-32-48 conj NOUN → NOUN	0			
+train-s9531	blind	lex	lex		0	0			0			
+train-s9582	blind	zero	local		2	0		0-7-108 obl:arg DET ← VERB|0-23-108 nsubj VERB → NOUN	0	zero		zero
+train-s9583	blind	lex	lex		0	0			0			
+train-s9588	control	zero	local		7	0		138-144-150 xcomp VERB ← VERB	1			
+train-s9635	blind	lex	lex		0	0			0			
+train-s9650	blind	limit	limit		0	0			0			
+train-s9657	control	ok	ok		1	0			0			
+train-s9706	blind	zero	local		3	0		10-13-22 case ADP ← PROPN|23-36-54 obj VERB → NOUN	0	zero		
+train-s9752	blind	zero	local		5	0		0-11-29 advmod ADV ← VERB|0-25-29 obj VERB → PRON|56-66-76 amod PROPN ← PROPN|104-107-117 case ADP ← NOUN	1	zero	20=zero	zero
+train-s9755	control	ok	ok		1	0			0			
+train-s9782	control	ok	ok		1	0			0			
+train-s9808	blind	zero	local		8	0		15-25-31 amod PROPN ← PROPN|36-46-52 amod PROPN ← PROPN|60-69-77 amod PROPN ← PROPN|69-78-84 flat PROPN → PROPN|91-95-106 case ADP ← PROPN	2			
+train-s9860	blind	zero	local		2	0		54-100-109 xcomp VERB → VERB	0			
+train-s9914	blind	zero	local		3	0		72-86-97 advmod ADV ← NOUN	0	zero		zero
+train-s9923	blind	zero	local		5	0		71-76-77 nummod NUM ← NOUN|109-114-115 nummod NUM ← NOUN	0	zero		zero
+train-s10013	blind	zero	gap		0	0	88-96		0			
+train-s10071	blind	lex	lex		0	0			0			
+train-s10094	control	lex	lex		0	0			0			
+train-s10164	blind	lex	lex		0	0			0			
+train-s10279	control	zero	local		3	0		75-79-82 reparandum CCONJ ← CCONJ	0			
+train-s10342	control	lex	lex		0	0			0			
+train-s10349	blind	ok	ok		1	0			0			
+train-s10428	control	ok	ok		1	0			0			
+train-s10465	control	zero	local		2	0		0-12-38 dep NOUN ← VERB	0			
+train-s10478	control	lex	lex		0	0			0			
+train-s10498	control	zero	local		2	0		0-14-44 advmod ADJ ← VERB|0-23-44 nsubj VERB → PROPN	0			
+train-s10565	blind	zero	local		9	0		96-106-116 advmod ADV ← NOUN|117-121-132 case ADP ← NOUN|145-148-149 case ADP ← PROPN	0	zero	19=zero	zero
+train-s10666	control	zero	local		4	0		17-21-170 det DET ← NOUN	0	zero		zero
+train-s10690	blind	zero	local		3	0		112-123-134 amod PROPN ← PROPN|135-139-161 case ADP ← NOUN|162-172-200 nmod NOUN → PROPN	1	zero		zero
+train-s10750	control	zero	gap		0	0	28-30|83-88		0			
+train-s10752	blind	ok	ok		1	0			0			
+train-s10857	control	ok	ok		1	0		80-85-99 appos NOUN → PROPN	0			
+train-s10971	blind	zero	local		5	0		0-49-65 dep NOUN ← VERB|0-61-65 advmod VERB → ADV|76-82-103 case ADP ← NOUN|108-114-130 advmod VERB → ADJ	0	zero	12=zero	zero
+train-s11061	control	zero	local		3	0		53-64-66 appos PROPN → PROPN	0			
+train-s11104	blind	lex	lex		0	0			0			
+train-s11201	control	ok	ok		1	0			0			
+train-s11323	control	zero	local		4	0		80-94-100 amod ADJ ← NOUN	1	zero		zero
+train-s11349	blind	ok	ok		1	0		0-17-24 obl PROPN ← VERB|0-22-24 nsubj VERB → PRON	0			
+train-s11376	control	zero	local		2	0		11-16-65 aux:pass AUX ← VERB	0			
+train-s11379	blind	ok	ok		1	0			0			
+train-s11386	control	zero	local		5	0		0-6-19 nsubj DET ← VERB|0-15-19 advmod VERB → ADV|39-50-58 advmod ADV ← VERB|39-56-58 nsubj VERB → PRON|63-72-79 det DET ← NOUN	0	ok		zero
+train-s11486	control	limit	limit		0	0			0			
+train-s11515	blind	limit	limit		0	0			0			
+train-s11527	blind	zero	local		3	0		32-40-45 flat PROPN → PROPN|17-21-39 det DET ← PROPN	0			
+train-s11639	control	zero	local		2	0		92-103-150 nmod NOUN → NOUN	0	zero		zero
+train-s11704	blind	lex	lex		0	0			0			
+train-s11712	blind	ok	ok		1	0			0			
+train-s11783	blind	zero	local		3	0		151-161-179 appos NOUN → PROPN|143-147-160 advmod ADV ← NOUN	0	zero		zero
+train-s11806	control	ok	ok		1	0			0			
+train-s11808	control	lex	lex		0	0			0			
+train-s11835	control	lex	lex		0	0			0			
+train-s11887	control	lex	lex		0	0			0			
+train-s11924	blind	zero	local		4	0		16-34-88 acl PROPN → VERB|153-188-216 nsubj:pass NOUN ← VERB	0	zero		zero
+train-s11973	control	zero	local		3	0		13-21-31 nmod DET → NOUN|32-36-55 case ADP ← NOUN	0	zero		
+train-s11974	control	lex	lex		0	0			0			
+train-s11977	blind	zero	local		8	0		21-24-28 case ADP ← NOUN|36-47-62 amod PROPN ← PROPN|134-141-152 amod PROPN ← PROPN|168-180-191 appos NOUN → NOUN	2	zero	4=zero	zero
+train-s12080	control	ok	ok		1	0		57-61-87 obl ADV → NOUN	0			
+train-s12083	blind	zero	local		3	0		0-12-20 flat PROPN → PROPN	1			
+train-s12139	control	zero	gap		0	0	85-97		0			
+train-s12175	control	ok	ok		1	0			0			
+train-s12298	blind	lex	lex		0	0			0			
+train-s12309	blind	ok	ok		1	0		0-6-19 advmod ADV ← VERB|0-17-19 nsubj VERB → PRON	0			
+train-s12371	blind	ok	ok		1	0		0-38-49 nsubj NOUN ← VERB|0-45-49 advmod VERB → ADV	0			
+train-s12439	control	ok	ok		1	0		59-62-70 case ADP ← PROPN	0			
+train-s12505	blind	lex	lex		0	0			0			
+train-s12551	blind	zero	gap		0	0	118-123		0			
+train-s12559	control	zero	gap		0	0	65-68		0			
+train-s12586	blind	lex	lex		0	0			0			
+train-s12602	control	zero	gap		0	0	98-110		0	zero		zero
+train-s12665	blind	lex	lex		0	0			0			
+train-s12670	blind	ok	ok		1	0			0			
+train-s12694	blind	lex	lex		0	0			0			
+train-s12704	blind	ok	ok		1	0			0			
+train-s12705	blind	zero	local		4	0		10-17-28 det DET ← NOUN	0	zero		zero
+train-s12710	blind	ok	ok		1	0		43-48-62 advmod ADV ← NOUN	0			
+train-s12771	control	zero	local		3	0		62-76-109 xcomp VERB → VERB|0-19-74 obl NOUN ← VERB	1	zero		zero
+train-s12784	blind	zero	local		5	0		30-33-39 case ADP ← NOUN|40-45-60 case ADP ← PROPN	0	zero	7=zero	zero
+train-s12842	blind	ok	ok		1	0		0-3-17 expl PRON ← VERB|0-13-17 advmod VERB → ADV	0			
+train-s12941	control	zero	local		2	0		0-13-24 obl NOUN ← VERB|13-57-81 obl VERB → NOUN|0-22-24 nsubj VERB → PRON	0	zero		
+train-s12946	blind	ok	ok		1	0			0			
+train-s12960	blind	lex	lex		0	0			0			
+train-s12965	control	zero	local		3	0		76-86-95 advmod ADJ ← VERB	0			
+train-s13003	blind	zero	local		7	0		85-95-107 advmod ADV ← NOUN|112-120-127 flat PROPN → PROPN	1	zero		zero
+train-s13013	blind	zero	local		4	0		48-54-74 case ADP ← NOUN	0	zero		zero
+train-s13065	control	lex	lex		0	0			0			
+train-s13231	control	lex	lex		0	0			0			
+train-s13300	control	zero	local		2	0		19-38-69 conj NOUN → NOUN	0	zero		zero
+train-s13457	blind	lex	lex		0	0			0			
+train-s13510	control	zero	local		2	0		62-86-93 nsubj:pass NOUN ← VERB	0	zero		zero
+train-s13515	blind	lex	lex		0	0			0			
+train-s13549	blind	lex	lex		0	0			0			
+train-s13550	control	zero	partial		4	0			0			
+train-s13663	control	ok	ok		1	0		0-7-19 advmod ADV ← VERB|0-17-19 nsubj VERB → PRON	1			
+train-s13698	blind	lex	lex		0	0			0			
+train-s13699	blind	ok	ok		1	0		69-77-81 advmod ADV ← NUM	0			
+train-s13716	control	ok	ok		1	0		0-23-29 obl NOUN ← VERB|0-27-29 nsubj VERB → PRON|61-70-88 advmod ADV ← NOUN	0			
+train-s13804	blind	zero	local		4	0		58-71-73 compound NOUN ← PROPN	0	zero		zero
+train-s13834	control	ok	ok		1	0			0			
+train-s13873	control	zero	local		9	0		106-110-120 det DET ← PROPN	1			
+train-s13940	blind	ok	ok		1	0			0			
+train-s13985	blind	ok	ok		1	0			0			
+train-s14033	blind	lex	lex		0	0			0			
+train-s14071	control	ok	ok		1	0		57-62-118 mark SCONJ ← VERB	0			
+dev-s1	dev	ok	ok		1	0			0			
+dev-s2	dev	zero	local		3	0		10-22-55 xcomp NOUN → VERB	0	zero		zero
+dev-s3	dev	ok	ok		1	0		7-16-29 nmod PRON ← NOUN	0			
+dev-s4	dev	zero	local		4	0		11-19-23 nummod NUM ← NOUN	0	zero		zero
+dev-s5	dev	ok	ok		1	0			0			
+dev-s6	dev	lex	lex		0	0			0			
+dev-s7	dev	zero	local		3	0		92-96-108 case ADP ← NOUN	0	zero		zero
+dev-s8	dev	lex	lex		0	0			0			
+dev-s9	dev	zero	local		4	0		0-3-13 cc CCONJ ← NOUN|3-14-28 conj NOUN → NOUN	0	zero		zero
+dev-s10	dev	ok	ok		1	0			0			
+dev-s11	dev	ok	ok		1	0			0			
+dev-s12	dev	zero	local		2	0		0-7-11 det DET ← NOUN	1	zero		
+dev-s13	dev	ok	ok		1	0			0			
+dev-s14	dev	zero	local		5	0		33-40-43 flat PROPN → PROPN|89-107-117 amod PROPN ← PROPN	1			
+dev-s15	dev	ok	ok		1	0			0			
+dev-s16	dev	zero	local		7	0		37-42-50 conj NOUN → NOUN|77-80-90 case ADP ← NOUN	1	zero	17=zero	zero
+dev-s17	dev	ok	ok		1	0			0			
+dev-s18	dev	zero	partial		2	0			0			
+dev-s19	dev	zero	local		3	0		11-17-29 conj NOUN → NOUN	0	zero		
+dev-s20	dev	ok	ok		1	0			0			
+dev-s21	dev	zero	local		2	0		0-49-94 ccomp VERB ← VERB	1			
+dev-s22	dev	zero	local		4	0		27-32-47 nmod ADJ ← NOUN	0	zero		zero
+dev-s23	dev	zero	local		3	0		0-4-14 nsubj PRON ← VERB|0-11-14 obl:arg VERB → PRON|63-68-79 cc ADV ← VERB|63-76-79 nsubj VERB → PRON	1			
+dev-s24	dev	zero	local		2	0		14-18-38 aux AUX ← VERB	0			
+dev-s25	dev	zero	local		2	0		15-23-26 advmod NOUN → ADV|27-31-46 case CCONJ ← NOUN	0	zero		
+dev-s26	dev	ok	ok		1	0			0			
+dev-s27	dev	zero	local		2	0		13-71-89 nsubj:pass NOUN ← VERB	0	zero		zero
+dev-s28	dev	ok	ok		1	0			0			
+dev-s29	dev	ok	ok		1	0			0			
+dev-s30	dev	ok	ok		1	0			0			
+dev-s31	dev	ok	ok		1	0			0			
+dev-s32	dev	ok	ok		1	0			0			
+dev-s33	dev	zero	local		3	0		37-41-65 case ADP ← NOUN	0	zero		zero
+dev-s34	dev	zero	local		2	0		11-15-73 aux AUX ← VERB	1			
+dev-s35	dev	zero	local		2	0		0-44-77 nsubj NOUN ← ADJ|0-66-77 conj ADJ → ADJ	0	zero		zero
+dev-s36	dev	ok	ok		1	0			0			
+dev-s37	dev	zero	local		2	0		0-21-29 nsubj NOUN ← VERB|21-34-93 xcomp VERB → VERB|0-25-29 advmod VERB → ADV	0	zero		zero
+dev-s38	dev	ok	ok		1	0		31-41-73 advmod ADV ← NOUN	0			
+dev-s39	dev	zero	gap		0	0	39-47		0	zero		zero
+dev-s40	dev	ok	ok		1	0		0-25-34 obl NOUN ← VERB|0-30-34 advmod VERB → ADV	0			
+dev-s41	dev	zero	local		3	0		86-102-122 obl VERB → NOUN	0	zero		zero
+dev-s42	dev	zero	local		9	0		0-6-11 mark ADV ← VERB|27-31-37 case ADP ← NOUN	0	zero	8=zero	zero
+dev-s43	dev	ok	ok		1	0			0			
+dev-s44	dev	zero	full	ok	1	0		0-14-26 obl NOUN ← VERB|0-22-26 obj VERB → PRON|35-40-83 mark SCONJ ← ADJ	0			
+dev-s45	dev	zero	local		3	0		26-42-52 appos NOUN → ADV|0-13-38 nmod NOUN ← NOUN	0	zero		
+dev-s46	dev	zero	local		2	0		0-8-11 cc PROPN → CCONJ|96-104-108 case NOUN → ADP	0	zero		zero
+dev-s47	dev	zero	gap		0	0	0-3|18-24		0			
+dev-s48	dev	lex	lex		0	0			0			
+dev-s49	dev	zero	local		2	0		15-18-34 case ADP ← NOUN	0	zero		zero
+dev-s50	dev	zero	local		4	0		43-49-57 compound NOUN ← NOUN	0	zero		zero
+dev-s51	dev	zero	full	zero	1	0			0			
+dev-s52	dev	ok	ok		1	0		14-24-48 nsubj NOUN ← NOUN	0			
+dev-s53	dev	zero	local		4	0		0-10-18 obl NUM ← VERB|0-14-18 advmod VERB → ADV|33-38-41 fixed ADP → CCONJ|80-86-96 conj PRON → DET	0			
+dev-s54	dev	ok	ok		1	0		50-63-66 cc ADJ → CCONJ	0			
+dev-s55	dev	limit	limit		0	0			0			
+dev-s56	dev	ok	ok		1	0		8-17-110 conj ADJ → VERB	0			
+dev-s57	dev	zero	full	ok	1	0		53-57-83 case ADP ← PROPN|53-75-83 flat PROPN → NOUN	0			
+dev-s58	dev	zero	local		4	0		22-27-32 nmod ADJ ← NOUN	0	zero		zero
+dev-s59	dev	ok	ok		1	0			0			
+dev-s60	dev	ok	ok		1	0		70-74-84 nmod PRON → NOUN	1			
+dev-s61	dev	lex	lex		0	0			0			
+dev-s62	dev	zero	full	ok	1	0		10-18-83 ccomp VERB → VERB	1			
+dev-s63	dev	zero	local		3	0		24-29-47 cc CCONJ ← ADJ	0			
+dev-s64	dev	zero	local		3	0		22-27-38 advmod ADV ← NOUN|53-58-67 mark SCONJ ← ADJ	0	zero		zero
+dev-s65	dev	limit	limit		0	0			0			
+dev-s66	dev	ok	ok		1	0			0			
+dev-s67	dev	lex	lex		0	0			0			
+dev-s68	dev	zero	local		2	0		0-7-11 det DET ← NOUN	1	zero		zero
+dev-s69	dev	zero	gap		0	0	35-39		0			
+dev-s70	dev	ok	ok		1	0			0			
+dev-s71	dev	zero	local		2	0		0-4-19 nsubj PRON ← NOUN|21-26-59 mark SCONJ ← VERB	0	zero		zero
+dev-s72	dev	ok	ok		1	0			0			
+dev-s73	dev	zero	local		2	0		54-59-99 mark SCONJ ← VERB	0			
+dev-s74	dev	zero	local		3	0		0-6-10 compound NOUN ← PROPN	1	zero		zero
+dev-s75	dev	zero	local		3	0		83-99-105 nmod NOUN ← ADJ	0	zero		zero
+dev-s76	dev	zero	local		2	0		8-13-33 advmod ADV ← NOUN	0	zero		
+dev-s77	dev	ok	ok		1	0			0			
+dev-s78	dev	zero	full	ok	1	0			0			
+dev-s79	dev	zero	local		2	0		0-27-36 obj PRON ← VERB|0-33-36 nsubj VERB → PRON|70-77-103 aux AUX ← VERB	1			
+dev-s80	dev	zero	local		3	0		5-12-15 cc ADV → CCONJ	0			
+dev-s81	dev	zero	local		3	0		44-49-68 mark SCONJ ← ADJ	0			
+dev-s82	dev	zero	local		2	0		20-27-55 conj VERB → ADJ	0			
+dev-s83	dev	ok	ok		1	0		36-49-58 advmod NOUN → ADV	0			
+dev-s84	dev	zero	local		2	0		5-28-52 obj NOUN ← VERB|5-36-52 obl VERB → NOUN	0	zero		
+dev-s85	dev	zero	local		6	0		17-21-32 cc ADV ← NOUN|41-46-55 advmod ADV ← NOUN|46-56-74 conj NOUN → NOUN	0	zero		
+dev-s86	dev	ok	ok		1	0			0			
+dev-s87	dev	zero	local		3	0		0-4-12 nsubj PRON ← VERB|0-8-12 advmod VERB → ADV	0			
+dev-s88	dev	zero	local		4	0		33-38-50 mark SCONJ ← ADJ|99-104-125 advmod ADV ← VERB	0			
+dev-s89	dev	zero	local		6	0		9-21-52 obj NOUN ← VERB|61-66-69 fixed ADV → SCONJ	0	zero		zero
+dev-s90	dev	zero	local		2	0		11-88-116 conj ADJ → NOUN	0	zero		zero
+dev-s91	dev	ok	ok		1	0		56-67-90 parataxis VERB → ADJ	0			
+dev-s92	dev	zero	local		6	0		32-43-72 appos NOUN → NOUN	1	zero		zero
+dev-s93	dev	zero	local		2	0		4-15-27 advmod NOUN → ADV	0	zero		zero
+dev-s94	dev	zero	local		4	0		0-4-8 nsubj PRON ← VERB	0			
+dev-s95	dev	limit	limit		0	0			0			
+dev-s96	dev	zero	gap		0	0	61-68		0			
+dev-s97	dev	zero	local		8	0		67-71-88 case ADP ← NOUN|67-84-88 appos NOUN → PROPN|100-107-110 nsubj VERB → PRON	0	zero		zero
+dev-s98	dev	zero	local		2	0		0-3-12 nsubj PRON ← VERB|0-8-12 advmod VERB → ADV	0			
+dev-s99	dev	zero	local		2	0		31-43-54 advmod ADV ← VERB|31-52-54 nsubj VERB → PRON	0			
+dev-s100	dev	ok	ok		1	0			0			
+dev-s101	dev	zero	full	zero	1	0		59-68-114 conj VERB → VERB|0-17-67 obl NOUN ← VERB	1			
+dev-s102	dev	ok	ok		1	0		0-13-20 advmod ADV ← VERB|0-17-20 nsubj VERB → PRON	0			
+dev-s103	dev	zero	local		8	0		14-17-36 case ADP ← NOUN|56-62-69 case ADP ← NOUN|62-70-89 conj NOUN → NOUN	0	zero	11=zero	
+dev-s104	dev	ok	ok		1	0			0			
+dev-s105	dev	ok	ok		1	0			0			
+dev-s106	dev	zero	local		2	0		5-9-18 nsubj PRON ← VERB|5-13-18 advmod VERB → ADV	0			
+dev-s107	dev	zero	local		8	0		40-46-51 flat PROPN → PROPN|53-59-75 advmod ADV ← NOUN	1	zero		zero
+dev-s108	dev	ok	ok		1	0		18-33-37 advmod ADJ ← ADV	0			
+dev-s109	dev	ok	ok		1	0		63-71-95 conj VERB → ADJ	0			
+dev-s110	dev	ok	ok		1	0			0			
+dev-s111	dev	lex	lex		0	0			0			
+dev-s112	dev	ok	ok		1	0			0			
+dev-s113	dev	lex	lex		0	0			0			
+dev-s114	dev	ok	ok		1	0			0			
+dev-s115	dev	zero	full	zero	1	0			0			
+dev-s116	dev	lex	lex		0	0			0			
+dev-s117	dev	zero	local		2	0		63-67-82 nsubj PRON ← VERB	0			
+dev-s118	dev	zero	local		2	0		34-41-96 acl:relcl NOUN → VERB	0	zero		
+dev-s119	dev	ok	ok		1	0		76-89-107 obj NOUN ← VERB|89-108-128 obl VERB → PROPN|76-99-107 advmod VERB → ADV	0			
+dev-s120	dev	zero	full	ok	1	0		46-55-79 conj NOUN → NOUN	0			
+dev-s121	dev	zero	gap		0	0	44-50		0	zero		zero
+dev-s122	dev	zero	full	ok	1	0		60-68-72 cop NOUN → AUX	0			
+dev-s123	dev	ok	ok		1	0			0			
+dev-s124	dev	zero	local		3	0		19-29-39 conj NOUN → NOUN	1	zero		zero
+dev-s125	dev	zero	local		5	0		16-25-66 conj ADJ → VERB|163-167-174 case CCONJ ← ADJ	1			
+dev-s126	dev	zero	local		2	0		68-86-113 acl NOUN → VERB|54-64-84 acl VERB ← NOUN	2	zero		zero
+dev-s127	dev	zero	local		3	0		18-25-36 amod ADJ ← NOUN	1	zero		zero
+dev-s128	dev	ok	ok		1	0			0			
+dev-s129	dev	ok	ok		1	0			0			
+dev-s130	dev	zero	local		3	0		33-37-45 det DET ← NOUN|74-87-99 nsubj PROPN ← VERB|74-93-99 advmod VERB → ADV	1	zero		zero
+dev-s131	dev	ok	ok		1	0			0			
+dev-s132	dev	zero	local		2	0		0-5-36 case ADP ← NOUN	0	zero		zero
+dev-s133	dev	zero	local		3	0		43-46-51 case ADP ← PROPN|64-69-81 advmod ADV ← PROPN	0			
+dev-s134	dev	ok	ok		1	0		18-36-40 conj NOUN → CCONJ	0			
+dev-s135	dev	zero	local		4	0		23-55-83 parataxis VERB ← ADJ	0			
+dev-s136	dev	zero	local		2	0		0-11-15 advmod NOUN → ADV	0	zero		
+dev-s137	dev	ok	ok		1	0			0			
+dev-s138	dev	ok	ok		1	0			0			
+dev-s139	dev	ok	ok		1	0			0			
+dev-s140	dev	ok	ok		1	0		26-48-146 obl NOUN ← VERB|26-60-146 conj VERB → VERB	0			
+dev-s141	dev	ok	ok		1	0			0			
+dev-s142	dev	ok	ok		1	0			0			
+dev-s143	dev	zero	gap		0	0	24-27		0	ok		zero
+dev-s144	dev	zero	full	zero	1	0			0			
+dev-s145	dev	zero	local		2	0		12-22-145 conj NOUN → VERB	0	zero		zero
+dev-s146	dev	zero	full	zero	1	0		4-11-25 aux AUX ← VERB	1			
+dev-s147	dev	zero	local		2	0		0-50-59 advcl VERB ← VERB	0			
+dev-s148	dev	zero	local		4	0		34-40-60 det DET ← NOUN	1	zero		zero
+dev-s149	dev	zero	full	ok	1	0			0			
+dev-s150	dev	lex	lex		0	0			0			
+dev-s151	dev	zero	full	zero	1	0		51-62-77 acl:relcl NOUN → VERB	0			
+dev-s152	dev	zero	local		3	0		84-94-108 compound NOUN ← NOUN	0	zero		limit
+dev-s153	dev	ok	ok		1	0		0-4-15 nsubj PRON ← VERB|0-11-15 obj VERB → PRON	0			
+dev-s154	dev	zero	local		3	0		27-33-49 det DET ← NOUN	0	zero		zero
+dev-s155	dev	ok	ok		1	0		113-127-132 amod ADJ ← NOUN	0			
+dev-s156	dev	lex	lex		0	0			0			
+dev-s157	dev	zero	local		2	0		28-34-75 det DET ← NOUN	1	zero		zero
+dev-s158	dev	ok	ok		1	0		0-3-13 nsubj PRON ← VERB|0-10-13 obl:arg VERB → PRON|14-19-27 advmod ADV ← NOUN	0			
+dev-s159	dev	ok	ok		1	0			0			
+dev-s160	dev	zero	gap		0	0	64-72		0	zero		zero
+dev-s161	dev	zero	gap		0	0	27-29		0	ok		zero
+dev-s162	dev	zero	local		2	0		44-48-75 case ADP ← NOUN	1	zero		zero
+dev-s163	dev	zero	full	zero	1	0			0			
+dev-s164	dev	zero	local		4	0		5-14-24 nmod NOUN → NOUN|25-45-55 obj VERB → NOUN	0	zero		zero
+dev-s165	dev	zero	local		2	0		0-5-55 advmod ADV ← VERB	0			
+dev-s166	dev	ok	ok		1	0			0			
+dev-s167	dev	zero	full	ok	1	0		30-37-57 xcomp NOUN → VERB	0			
+dev-s168	dev	zero	local		3	0		135-148-165 obl VERB → NOUN|179-196-219 advmod ADJ ← VERB	1	zero		zero
+dev-s169	dev	ok	ok		1	0		0-12-32 obl NOUN ← VERB|0-16-32 advmod VERB → ADV	0			
+dev-s170	dev	zero	local		2	0		11-30-56 advmod ADJ ← NOUN	0	zero		zero
+dev-s171	dev	ok	ok		1	0		29-36-49 conj NOUN → NOUN	0			
+dev-s172	dev	ok	ok		1	0			0			
+dev-s173	dev	ok	ok		1	0			0			
+dev-s174	dev	zero	local		3	0		20-43-68 nmod NOUN → NOUN	0	zero		zero
+dev-s175	dev	zero	local		2	0		5-18-21 obl:arg VERB → PRON|50-54-86 case ADP ← NOUN|50-65-86 conj NOUN → NOUN	0	zero		zero
+dev-s176	dev	ok	ok		1	0		12-22-44 advmod ADV ← NOUN	0			
+dev-s177	dev	ok	ok		1	0			0			
+dev-s178	dev	ok	ok		1	0			0			
+dev-s179	dev	ok	ok		1	0			0			
+dev-s180	dev	zero	gap		0	0	14-24		0	ok		zero
+dev-s181	dev	ok	ok		1	0			0			
+dev-s182	dev	ok	ok		1	0			0			
+dev-s183	dev	zero	local		5	0		35-39-47 case ADP ← NOUN|62-88-99 obl NOUN ← VERB|62-96-99 nsubj VERB → PRON	0	zero	8=zero	zero
+dev-s184	dev	ok	ok		1	0			0			
+dev-s185	dev	lex	lex		0	0			0			
+dev-s186	dev	lex	lex		0	0			0			
+dev-s187	dev	zero	local		4	0		4-13-14 nummod NUM ← NUM	0			
+dev-s188	dev	zero	full	zero	1	0			0			
+dev-s189	dev	zero	gap		0	0	55-65		0			
+dev-s190	dev	ok	ok		1	0			0			
+dev-s191	dev	zero	local		3	0		126-133-148 conj NOUN → NOUN	0	zero		zero
+dev-s192	dev	limit	limit		0	0			0			
+dev-s193	dev	ok	ok		1	0		22-27-67 conj ADJ → VERB	0			
+dev-s194	dev	zero	full	ok	1	0		30-39-58 parataxis VERB → VERB	0			
+dev-s195	dev	zero	local		2	0		7-16-43 conj NOUN → VERB	0	zero		zero
+dev-s196	dev	ok	ok		1	0			0			
+dev-s197	dev	zero	full	ok	1	0		0-6-32 aux AUX ← VERB	1			
+dev-s198	dev	limit	limit		0	0			0			
+dev-s199	dev	ok	ok		1	0			0			
+dev-s200	dev	ok	ok		1	0			0			
+dev-s201	dev	ok	ok		1	0			0			
+dev-s202	dev	zero	local		2	0		19-38-58 acl:relcl NOUN → VERB	0	zero		zero
+dev-s203	dev	ok	ok		1	0		30-35-56 conj VERB → VERB	0			
+dev-s204	dev	ok	ok		1	0			0			
+dev-s205	dev	ok	ok		1	0			0			
+dev-s206	dev	ok	ok		1	0			0			
+dev-s207	dev	ok	ok		1	0			0			
+dev-s208	dev	ok	ok		1	0			0			
+dev-s209	dev	ok	ok		1	0		26-40-126 conj VERB → VERB	0			
+dev-s210	dev	zero	local		3	0		0-14-25 nsubj NOUN ← VERB|0-22-25 obl:arg VERB → PRON|51-75-114 advcl VERB ← X|123-127-155 nmod PRON → NOUN	0	zero		zero
+dev-s211	dev	ok	ok		1	0			0			
+dev-s212	dev	zero	local		3	0		4-10-15 advmod ADV ← ADV|57-60-70 case ADP ← NOUN	0	zero	12=zero	zero
+dev-s213	dev	ok	ok		1	0			0			
+dev-s214	dev	lex	lex		0	0			0			
+dev-s215	dev	ok	ok		1	0			0			
+dev-s216	dev	ok	ok		1	0		0-8-15 advmod ADV ← VERB|0-12-15 nsubj VERB → PRON	0			
+dev-s217	dev	zero	gap		0	0	53-55		0			
+dev-s218	dev	zero	local		2	0		72-77-83 compound NOUN ← NOUN	0	zero		zero
+dev-s219	dev	ok	ok		1	0		5-20-39 nmod NOUN ← NOUN	0			
+dev-s220	dev	zero	full	zero	1	0			0			
+dev-s221	dev	zero	local		2	0		21-30-58 nmod NOUN → NOUN	0	zero		
+dev-s222	dev	zero	gap		0	0	14-20		0	zero		zero
+dev-s223	dev	zero	local		2	0		4-9-101 cop AUX ← NOUN|4-46-101 conj NOUN → VERB	0	zero		zero
+dev-s224	dev	ok	ok		1	0			0			
+dev-s225	dev	ok	ok		1	0			0			
+dev-s226	dev	zero	local		2	0		0-9-20 advmod ADV ← VERB|0-17-20 nsubj VERB → PRON	1			
+dev-s227	dev	lex	lex		0	0			0			
+dev-s228	dev	zero	gap		0	0	0-6|7-10|11-23|24-27|28-32		0	zero		
+dev-s229	dev	zero	local		3	0		4-13-21 appos NOUN → PROPN	0	zero		zero
+dev-s230	dev	zero	full	ok	1	0		19-29-79 parataxis VERB → ADJ	1			
+dev-s231	dev	zero	local		4	0		0-14-23 nsubj NOUN ← VERB|0-18-23 advmod VERB → ADV|79-87-91 compound NOUN → NOUN|67-72-86 det DET ← NOUN	0	zero		zero
+dev-s232	dev	ok	ok		1	0		39-47-102 conj VERB → VERB	0			
+dev-s233	dev	zero	full	zero	1	0			0			
+dev-s234	dev	ok	ok		1	0			0			
+dev-s235	dev	zero	full	ok	1	0		39-45-54 det DET ← NOUN|55-62-90 conj VERB → VERB	1			
+dev-s236	dev	ok	ok		1	0		4-13-19 conj NOUN → NOUN	1			
+dev-s237	dev	zero	full	zero	1	0		23-30-68 acl:relcl NOUN → VERB	0			
+dev-s238	dev	zero	local		3	0		0-20-30 nsubj PROPN ← VERB|20-68-71 compound:prt VERB → ADV|0-26-30 obj VERB → PRON	0			
+dev-s239	dev	lex	lex		0	0			0			
+dev-s240	dev	zero	local		7	0		34-38-43 case ADP ← ADV|55-61-66 amod ADJ ← NOUN	0	zero		zero
+dev-s241	dev	zero	gap		0	0	7-15|16-22		0			
+dev-s242	dev	ok	ok		1	0			0			
+dev-s243	dev	ok	ok		1	0			0			
+dev-s244	dev	lex	lex		0	0			0			
+dev-s245	dev	zero	local		2	0		13-47-76 advcl VERB → VERB	0			
+dev-s246	dev	ok	ok		1	0		34-42-46 compound NOUN ← NOUN	0			
+dev-s247	dev	zero	local		2	0		0-8-19 advmod ADJ ← ADJ	0			
+dev-s248	dev	zero	gap		0	0	5-11|12-18		0			
+dev-s249	dev	zero	gap		0	0	6-9		0			
+dev-s250	dev	ok	ok		1	0		4-15-31 conj NOUN → NOUN	0			
+dev-s251	dev	zero	gap		0	0	21-24		0			
+dev-s252	dev	ok	ok		1	0			0			
+dev-s253	dev	zero	local		4	0		168-173-179 mark SCONJ ← NOUN|173-180-183 cop NOUN → AUX	0	zero		zero
+dev-s254	dev	zero	local		3	0		111-114-119 case ADP ← NOUN	0	zero	21=zero	zero
+dev-s255	dev	ok	ok		1	0		56-64-69 advmod ADV ← PART	0			
+dev-s256	dev	zero	full	zero	1	0			0			
+dev-s257	dev	zero	local		7	0		14-23-32 nsubj NOUN ← VERB|34-39-46 advmod ADV ← PROPN	0	zero		
+dev-s258	dev	zero	local		2	0		16-25-75 nmod NOUN → NOUN	0	zero		zero
+dev-s259	dev	lex	lex		0	0			0			
+dev-s260	dev	zero	local		3	0		0-5-12 advmod ADV ← VERB|0-10-12 nsubj VERB → PRON|55-60-74 case ADP ← NOUN	0	zero		zero
+dev-s261	dev	ok	ok		1	0			0			
+dev-s262	dev	ok	ok		1	0		0-14-26 obl PROPN ← VERB|0-23-26 nsubj VERB → PRON	0			
+dev-s263	dev	zero	local		4	0		31-37-43 advmod ADV ← ADJ|37-44-74 conj ADJ → VERB	0			
+dev-s264	dev	zero	local		2	0		0-4-16 nsubj PRON ← VERB|0-12-16 advmod VERB → ADV|58-67-74 advmod ADV ← VERB|58-72-74 nsubj VERB → PRON|98-112-141 conj NOUN → NOUN	0	zero		zero
+dev-s265	dev	ok	ok		1	0		27-38-79 conj ADJ → VERB	0			
+dev-s266	dev	zero	local		2	0		0-9-14 nmod PRON ← DET	0			
+dev-s267	dev	ok	ok		1	0			0			
+dev-s268	dev	lex	lex		0	0			0			
+dev-s269	dev	zero	local		3	0		68-75-129 compound NOUN ← NOUN	0	ok		zero
+dev-s270	dev	ok	ok		1	0			0			
+dev-s271	dev	zero	full	zero	1	0			0			
+dev-s272	dev	zero	full	zero	1	0		8-14-40 acl:relcl NOUN → VERB	0			
+dev-s273	dev	lex	lex		0	0			0			
+dev-s274	dev	zero	gap		0	0	124-127		0			
+dev-s275	dev	zero	full	zero	1	0			0			
+dev-s276	dev	zero	full	zero	1	0		0-5-15 case ADP ← PROPN	0			
+dev-s277	dev	ok	ok		1	0		14-32-37 nmod NOUN ← NOUN	0			
+dev-s278	dev	zero	local		3	0		8-17-32 conj NOUN → NOUN	0	zero		zero
+dev-s279	dev	lex	lex		0	0			0			
+dev-s280	dev	zero	local		4	0		53-56-61 case ADP ← NOUN	0	zero	13=ok	zero
+dev-s281	dev	zero	partial		3	0			0			
+dev-s282	dev	ok	ok		1	0			0			
+dev-s283	dev	ok	ok		1	0			0			
+dev-s284	dev	zero	full	zero	1	0			0			
+dev-s285	dev	zero	local		3	0		28-37-43 nmod NOUN ← NOUN	0	zero		zero
+dev-s286	dev	ok	ok		1	0			0			
+dev-s287	dev	zero	local		2	0		0-7-10 nsubj VERB → PRON	0			
+dev-s288	dev	ok	ok		1	0			0			
+dev-s289	dev	zero	local		3	0		3-9-31 nsubj VERB → NOUN	0	zero		
+dev-s290	dev	zero	local		4	0		18-22-32 case ADP ← NOUN	0	zero	5=zero	zero
+dev-s291	dev	ok	ok		1	0		17-31-69 conj NOUN → VERB	0			
+dev-s292	dev	ok	ok		1	0			0			
+dev-s293	dev	ok	ok		1	0			0			
+dev-s294	dev	zero	local		4	0		17-24-39 conj PROPN → PROPN|73-81-100 nmod NOUN → PRON	0	zero		zero
+dev-s295	dev	ok	ok		1	0			0			
+dev-s296	dev	ok	ok		1	0			0			
+dev-s297	dev	ok	ok		1	0			0			
+dev-s298	dev	zero	full	zero	1	0		21-48-88 obj VERB → NOUN	0			
+dev-s299	dev	ok	ok		1	0			0			
+dev-s300	dev	zero	local		3	0		0-28-51 nsubj NOUN ← VERB|0-37-51 advmod VERB → ADV	0	zero		zero
+dev-s301	dev	zero	local		2	0		0-5-15 advmod ADV ← VERB|0-12-15 nsubj VERB → PRON	1			
+dev-s302	dev	ok	ok		1	0			0			
+dev-s303	dev	zero	local		2	0		0-8-40 advmod ADV ← NOUN	0	zero		zero
+dev-s304	dev	zero	local		5	0		24-28-31 case ADP ← NOUN|48-53-58 compound:prt VERB → ADP	0	zero	7=zero	zero
+dev-s305	dev	zero	local		7	0		0-19-34 advmod ADJ ← VERB|0-24-34 nsubj VERB → NOUN|35-39-47 conj ADP → ADP|54-58-61 case ADP ← NOUN|63-68-77 conj NOUN → NOUN	0	zero	12=zero	zero
+dev-s306	dev	zero	gap		0	0	116-119		0			
+dev-s307	dev	zero	local		5	0		0-16-23 obl NOUN ← VERB|0-21-23 nsubj VERB → PRON	0	zero		zero
+dev-s308	dev	zero	local		3	0		0-18-35 advmod ADJ ← NOUN|71-75-90 advmod ADV ← NOUN	0	zero		zero
+dev-s309	dev	zero	local		2	0		0-4-27 nsubj:outer PRON ← VERB	0			
+dev-s310	dev	ok	ok		1	0		26-34-50 advmod ADV ← NOUN	0			
+dev-s311	dev	zero	local		5	0		0-5-26 advmod ADV ← NOUN|28-40-43 vocative NOUN ← INTJ|45-58-68 vocative NOUN ← VERB	0	zero		
+dev-s312	dev	zero	local		2	0		0-3-8 case ADP ← ADV	0			
+dev-s313	dev	zero	local		2	0		0-35-40 advcl VERB ← VERB	0			
+dev-s314	dev	zero	gap		0	0	44-54		0			
+dev-s315	dev	zero	local		2	0		15-20-37 ccomp VERB → VERB	0			
+dev-s316	dev	zero	full	zero	1	0		0-8-25 advmod ADV ← NOUN	0			
+dev-s317	dev	zero	local		4	0		11-15-28 compound NOUN ← NOUN	0	zero		zero
+dev-s318	dev	zero	local		2	0		0-4-44 nsubj PRON ← VERB|0-24-44 obj VERB → PROPN	0			
+dev-s319	dev	zero	local		2	0		37-67-81 obl NOUN ← VERB	1	zero		zero
+dev-s320	dev	limit	limit		0	0			0			
+dev-s321	dev	zero	gap		0	0	0-4		0			
+dev-s322	dev	zero	gap		0	0	89-95		0	zero		zero
+dev-s323	dev	ok	ok		1	0		26-38-51 advmod ADV ← NOUN	0			
+dev-s324	dev	ok	ok		1	0			0			
+dev-s325	dev	ok	ok		1	0		0-4-16 nsubj PRON ← VERB|0-10-16 advmod VERB → ADV	0			
+dev-s326	dev	zero	local		5	0		52-55-59 case ADP ← NOUN|92-119-127 advmod ADJ ← VERB	1	zero	13=zero	zero
+dev-s327	dev	zero	local		2	0		3-26-93 obj VERB → NOUN	0	zero		zero
+dev-s328	dev	ok	ok		1	0			0			
+dev-s329	dev	ok	ok		1	0			0			
+dev-s330	dev	zero	local		2	0		7-19-22 cc ADJ → CCONJ	0			
+dev-s331	dev	ok	ok		1	0		13-18-45 mark SCONJ ← VERB	0			
+dev-s332	dev	ok	ok		1	0			0			
+dev-s333	dev	ok	ok		1	0			0			
+dev-s334	dev	zero	local		5	0		4-11-49 advmod VERB → ADJ	0			
+dev-s335	dev	zero	local		2	0		9-19-50 obj VERB → NOUN	0	ok		zero
+dev-s336	dev	ok	ok		1	0			0			
+dev-s337	dev	ok	ok		1	0			0			
+dev-s338	dev	ok	ok		1	0			0			
+dev-s339	dev	zero	local		4	0		32-36-48 mark SCONJ ← VERB	1			
+dev-s340	dev	zero	full	ok	1	0			0			
+dev-s341	dev	lex	lex		0	0			0			
+dev-s342	dev	ok	ok		1	0		57-66-106 conj ADJ → ADJ	0			
+dev-s343	dev	ok	ok		1	0			0			
+dev-s344	dev	ok	ok		1	0			0			
+dev-s345	dev	limit	limit		0	0			0			
+dev-s346	dev	zero	gap		0	0	21-28		0			
+dev-s347	dev	ok	ok		1	0		0-23-34 obl NOUN ← VERB|0-31-34 nsubj VERB → PRON	0			
+dev-s348	dev	ok	ok		1	0			0			
+dev-s349	dev	zero	local		2	0		98-106-113 nmod NOUN → NOUN	0	zero		zero
+dev-s350	dev	ok	ok		1	0		27-35-72 conj NOUN → NOUN	0			
+dev-s351	dev	zero	local		4	0		28-31-44 case ADP ← NOUN|49-57-70 conj NOUN → NOUN	0	zero		zero
+dev-s352	dev	ok	ok		1	0		0-10-17 obl PROPN ← VERB|0-15-17 nsubj VERB → PRON|42-46-50 case CCONJ ← NOUN	0			
+dev-s353	dev	zero	local		3	0		0-11-32 nsubj PROPN ← DET|0-20-32 nmod DET → ADJ|39-52-67 advmod ADV ← DET|39-57-67 nmod DET → NOUN	1	zero		
+dev-s354	dev	zero	local		2	0		16-39-66 conj NOUN → PROPN	0	zero		zero
+dev-s355	dev	zero	local		2	0		0-7-24 advmod ADV ← VERB|26-39-43 advmod ADJ ← DET	0			
+dev-s356	dev	zero	gap		0	0	65-72		0	zero		zero
+dev-s357	dev	zero	full	ok	1	0			0			
+dev-s358	dev	ok	ok		1	0			0			
+dev-s359	dev	zero	local		3	0		4-14-44 advmod ADJ ← ADJ|68-72-103 mark SCONJ ← VERB	0			
+dev-s360	dev	zero	local		9	0		86-106-111 cop NOUN → AUX|60-64-92 cc CCONJ ← NOUN	0	zero		zero
+dev-s361	dev	ok	ok		1	0			0			
+dev-s362	dev	ok	ok		1	0		18-27-32 advmod ADV ← NOUN	0			
+dev-s363	dev	zero	local		4	0		47-60-63 cc ADJ → CCONJ	0			
+dev-s364	dev	ok	ok		1	0			0			
+dev-s365	dev	zero	gap		0	0	41-54		0			
+dev-s366	dev	zero	local		3	0		10-14-18 flat PROPN → NOUN|43-53-56 cc ADJ → CCONJ	1	zero		zero
+dev-s367	dev	zero	full	ok	1	0		0-4-12 case ADP ← PROPN	0			
+dev-s368	dev	ok	ok		1	0			0			
+dev-s369	dev	zero	local		2	0		12-17-68 advcl NOUN → VERB	0	zero		zero
+dev-s370	dev	zero	full	ok	1	0		4-9-57 advmod ADV ← VERB|4-28-57 conj VERB → VERB	0			
+dev-s371	dev	zero	local		2	0		32-41-88 conj VERB → VERB	0			
+dev-s372	dev	zero	local		3	0		52-67-74 obl NOUN ← VERB|67-75-93 obj VERB → PRON|52-72-74 nsubj VERB → PRON	0	zero		zero
+dev-s373	dev	ok	ok		1	0			0			
+dev-s374	dev	ok	ok		1	0			0			
+dev-s375	dev	zero	local		2	0		3-8-59 obj VERB → NOUN	0	zero		
+dev-s376	dev	ok	ok		1	0			0			
+dev-s377	dev	ok	ok		1	0			0			
+dev-s378	dev	zero	local		3	0		0-7-11 advmod ADJ ← DET|12-20-59 conj NOUN → VERB	0	zero		zero
+dev-s379	dev	ok	ok		1	0		13-35-79 conj ADJ → VERB	0			
+dev-s380	dev	zero	local		2	0		27-32-50 advmod ADV ← ADJ	1			
+dev-s381	dev	zero	local		2	0		0-22-35 nsubj NOUN ← VERB|0-26-35 advmod VERB → ADV|80-83-96 nsubj PRON ← VERB|80-87-96 advmod VERB → ADV	0	zero		zero
+dev-s382	dev	ok	ok		1	0			0			
+dev-s383	dev	zero	local		2	0		49-63-72 obl NOUN ← VERB|49-69-72 nsubj VERB → PRON|96-99-104 case ADP ← NOUN	0	zero	18=zero	zero
+dev-s384	dev	zero	gap		0	0	16-24		0			
+dev-s385	dev	zero	local		2	0		53-62-70 compound NOUN ← NOUN	0	zero		zero
+dev-s386	dev	ok	ok		1	0			0			
+dev-s387	dev	ok	ok		1	0			0			
+dev-s388	dev	zero	local		2	0		14-19-22 obl:arg VERB → PRON	0			
+dev-s389	dev	ok	ok		1	0			0			
+dev-s390	dev	zero	local		2	0		14-36-91 conj VERB → VERB	1			
+dev-s391	dev	zero	local		2	0		0-4-21 obj PRON ← VERB	0			
+dev-s392	dev	ok	ok		1	0			0			
+dev-s393	dev	ok	ok		1	0			0			
+dev-s394	dev	ok	ok		1	0			0			
+dev-s395	dev	ok	ok		1	0		23-28-77 mark SCONJ ← VERB	0			
+dev-s396	dev	zero	local		4	0		6-10-15 compound NOUN ← NOUN|30-42-136 conj VERB → VERB	0	zero		zero
+dev-s397	dev	zero	local		2	0		0-13-29 nsubj NOUN ← ADJ	0	zero		
+dev-s398	dev	zero	local		8	0		8-12-32 nsubj PRON ← VERB|109-114-125 conj NOUN → NOUN	1	zero		zero
+dev-s399	dev	zero	gap		0	0	161-164		0	zero		zero
+dev-s400	dev	ok	ok		1	0			0			
+dev-s401	dev	ok	ok		1	0			0			
+dev-s402	dev	ok	ok		1	0			0			
+dev-s403	dev	ok	ok		1	0		62-73-92 conj ADJ → VERB	0			
+dev-s404	dev	ok	ok		1	0			0			
+dev-s405	dev	zero	local		7	0		26-29-34 case ADP ← NOUN|53-59-65 advmod ADV ← ADV|66-72-106 nmod DET → NOUN	1	zero	7=zero	
+dev-s406	dev	zero	local		2	0		0-11-17 advmod ADV ← PRON|11-37-116 conj PRON → VERB	0			
+dev-s407	dev	zero	local		2	0		0-4-45 nsubj PRON ← VERB	0			
+dev-s408	dev	ok	ok		1	0			0			
+dev-s409	dev	ok	ok		1	0			0			
+dev-s410	dev	zero	local		2	0		7-12-23 nsubj VERB → NOUN	1	zero		
+dev-s411	dev	ok	ok		1	0			0			
+dev-s412	dev	zero	local		2	0		0-10-37 nsubj NOUN ← ADJ	0	zero		
+dev-s413	dev	zero	local		2	0		3-27-91 obl VERB → NOUN	0	zero		zero
+dev-s414	dev	zero	full	zero	1	0			0			
+dev-s415	dev	ok	ok		1	0			0			
+dev-s416	dev	zero	local		5	0		10-25-40 nmod NOUN → NOUN|46-53-61 compound ADJ ← NOUN	0	zero		zero
+dev-s417	dev	ok	ok		1	0			0			
+dev-s418	dev	zero	local		2	0		18-27-44 obl NOUN ← VERB	0	zero		zero
+dev-s419	dev	ok	ok		1	0			0			
+dev-s420	dev	ok	ok		1	0			0			
+dev-s421	dev	ok	ok		1	0			0			
+dev-s422	dev	zero	local		3	0		19-22-36 case ADP ← NOUN	0	zero		
+dev-s423	dev	zero	local		3	0		64-67-93 case ADP ← DET|64-73-93 nmod DET → NOUN	0	zero		zero
+dev-s424	dev	ok	ok		1	0			0			
+dev-s425	dev	zero	partial		3	0			0			
+dev-s426	dev	ok	ok		1	0			0			
+dev-s427	dev	ok	ok		1	0			0			
+dev-s428	dev	zero	local		2	0		0-57-97 advcl VERB ← VERB	1			
+dev-s429	dev	ok	ok		1	0			0			
+dev-s430	dev	zero	local		2	0		0-4-14 nsubj PRON ← VERB|0-10-14 obj VERB → PRON	0			
+dev-s431	dev	ok	ok		1	0		21-27-57 conj NOUN → NOUN	0			
+dev-s432	dev	zero	full	ok	1	0			0			
+dev-s433	dev	zero	full	ok	1	0		38-43-89 conj ADJ → VERB	1			
+dev-s434	dev	ok	ok		1	0			0			
+dev-s435	dev	zero	full	zero	1	0		0-21-32 obl NOUN ← VERB|0-29-32 nsubj VERB → PRON|54-88-132 conj NOUN → NOUN	0			
+dev-s436	dev	zero	gap		0	0	33-44		0			
+dev-s437	dev	zero	gap		0	0	29-36		0	zero		zero
+dev-s438	dev	zero	full	ok	1	0		24-32-58 conj VERB → VERB	1			
+dev-s439	dev	zero	local		4	0		73-77-83 case CCONJ ← ADJ	0			
+dev-s440	dev	ok	ok		1	0			0			
+dev-s441	dev	ok	ok		1	0			0			
+dev-s442	dev	zero	local		2	0		43-53-57 advmod ADV ← ADV	0			
+dev-s443	dev	ok	ok		1	0			0			
+dev-s444	dev	lex	lex		0	0			0			
+dev-s445	dev	ok	ok		1	0		27-45-78 nsubj NOUN ← VERB|27-68-78 obj VERB → NOUN	0			
+dev-s446	dev	zero	local		2	0		0-8-64 conj NOUN → VERB	1	zero		zero
+dev-s447	dev	zero	local		5	0		6-19-27 nsubj NOUN ← VERB|0-6-22 advmod ADV ← VERB|6-23-27 advmod VERB → ADV|28-35-46 advmod ADV ← NOUN|67-71-97 det DET ← NOUN|67-83-97 conj NOUN → NOUN	1	zero		
+dev-s448	dev	ok	ok		1	0			0			
+dev-s449	dev	ok	ok		1	0			0			
+dev-s450	dev	zero	local		3	0		0-4-9 det DET ← PROPN|25-31-37 advmod NOUN → DET	1	zero		
+dev-s451	dev	zero	local		4	0		0-20-46 nsubj NOUN ← ADJ|48-52-62 nsubj PRON ← VERB|48-58-62 obj VERB → PRON	0	zero		zero
+dev-s452	dev	zero	local		3	0		3-8-64 aux AUX ← VERB	0			
+dev-s453	dev	ok	ok		1	0			0			
+dev-s454	dev	ok	ok		1	0			0			
+dev-s455	dev	ok	ok		1	0			0			
+dev-s456	dev	zero	local		3	0		49-55-65 appos NOUN → PROPN	1	zero		zero
+dev-s457	dev	zero	local		2	0		4-9-17 nsubj NOUN ← ADJ|39-50-53 cc NOUN → CCONJ	0	zero		
+dev-s458	dev	zero	full	zero	1	0		4-10-80 nsubj NOUN ← DET|4-23-80 conj DET → ADJ	0			
+dev-s459	dev	ok	ok		1	0		29-38-42 advmod ADJ ← DET	0			
+dev-s460	dev	ok	ok		1	0			0			
+dev-s461	dev	lex	lex		0	0			0			
+dev-s462	dev	zero	local		4	0		25-37-43 advmod NOUN → ADV|0-10-36 nsubj NOUN ← NOUN	0	zero		zero
+dev-s463	dev	ok	ok		1	0			0			
+dev-s464	dev	ok	ok		1	0			0			
+dev-s465	dev	ok	ok		1	0		42-48-66 conj NOUN → NOUN|71-81-115 conj VERB → VERB	0			
+dev-s466	dev	ok	ok		1	0			0			
+dev-s467	dev	zero	gap		0	0	47-51|52-56		0			
+dev-s468	dev	ok	ok		1	0			0			
+dev-s469	dev	ok	ok		1	0		21-25-82 conj ADJ → VERB	0			
+dev-s470	dev	zero	gap		0	0	20-24|25-28		0			
+dev-s471	dev	zero	local		7	0		18-24-29 advmod ADV ← DET	0			
+dev-s472	dev	zero	local		2	0		0-4-43 nsubj PRON ← VERB|0-38-43 xcomp VERB → VERB	0			
+dev-s473	dev	ok	ok		1	0			0			
+dev-s474	dev	ok	ok		1	0			0			
+dev-s475	dev	zero	local		2	0		0-4-31 nsubj PRON ← VERB	0			
+dev-s476	dev	zero	full	zero	1	0		7-14-26 advmod ADV ← NOUN	0			
+dev-s477	dev	ok	ok		1	0		0-20-29 obl NOUN ← VERB|0-26-29 nsubj VERB → PRON	0			
+dev-s478	dev	ok	ok		1	0			0			
+dev-s479	dev	zero	local		2	0		26-31-47 mark SCONJ ← ADJ	0			
+dev-s480	dev	zero	full	ok	1	0			0			
+dev-s481	dev	ok	ok		1	0		32-43-71 conj ADJ → ADJ	0			
+dev-s482	dev	limit	limit		0	0			0			
+dev-s483	dev	zero	local		2	0		14-22-26 advmod ADV ← ADV|35-40-45 case ADP ← ADV	1			
+dev-s484	dev	zero	local		4	0		0-11-29 advmod ADJ ← VERB|0-18-29 nsubj VERB → NOUN	0	zero		zero
+dev-s485	dev	ok	ok		1	0			0			
+dev-s486	dev	ok	ok		1	0			0			
+dev-s487	dev	ok	ok		1	0			0			
+dev-s488	dev	zero	full	ok	1	0			0			
+dev-s489	dev	zero	local		4	0		0-4-8 det DET ← NOUN|13-36-61 conj ADJ → VERB	0	zero		
+dev-s490	dev	zero	full	zero	1	0		45-56-124 conj VERB → VERB	1			
+dev-s491	dev	zero	full	ok	1	0		51-60-104 conj VERB → VERB	0			
+dev-s492	dev	zero	full	ok	1	0		50-69-142 appos VERB → VERB|0-15-60 advmod ADV ← VERB	0			
+dev-s493	dev	zero	local		3	0		45-51-73 case ADP ← NOUN	0	zero		zero
+dev-s494	dev	ok	ok		1	0			0			
+dev-s495	dev	zero	gap		0	0	3-10		0	zero		
+dev-s496	dev	zero	gap		0	0	11-20		0			
+dev-s497	dev	zero	local		7	0		5-14-30 nmod PRON ← NOUN|71-77-82 flat PROPN → PROPN	1	zero		zero
+dev-s498	dev	zero	local		2	0		0-15-37 nsubj NOUN ← VERB|0-32-37 obl:arg VERB → DET	0	zero		
+dev-s499	dev	ok	ok		1	0		0-3-10 advmod ADV ← VERB|0-8-10 nsubj VERB → PRON	0			
+dev-s500	dev	zero	partial		6	0			0			
+dev-s501	dev	zero	local		8	0		13-22-36 advmod ADV ← NOUN|119-127-130 case NOUN → ADP|131-141-158 conj NOUN → NOUN|167-178-181 case NOUN → ADP|182-190-212 conj NOUN → NOUN	0	zero		zero
+dev-s502	dev	zero	local		8	0		41-49-65 nmod PROPN ← NOUN|180-184-196 case ADP ← NOUN|184-197-211 conj NOUN → NOUN	1	zero	31=zero	zero
+dev-s503	dev	ok	ok		1	0			0			
+dev-s504	dev	zero	local		5	0		63-68-72 case ADP ← NOUN	0	zero	14=zero	zero
+dev-s505	dev	zero	full	ok	1	0		0-12-22 nsubj PROPN ← VERB|0-18-22 advmod VERB → ADV	0			
+dev-s506	dev	ok	ok		1	0		16-27-76 conj ADJ → VERB	0			
+dev-s507	dev	zero	local		5	0		0-34-106 nsubj NOUN ← VERB	0	zero		zero
+dev-s508	dev	zero	gap		0	0	70-75		0			
+dev-s509	dev	ok	ok		1	0			0			
+dev-s510	dev	ok	ok		1	0		2-176-187 ccomp NOUN ← VERB	0			
+dev-s511	dev	zero	local		3	0		65-84-93 nmod NOUN ← ADJ	0	zero		zero
+dev-s512	dev	zero	local		3	0		0-21-34 nsubj NOUN ← VERB|0-28-34 advmod VERB → ADV|46-50-67 case ADP ← NOUN	1	zero	7=zero	zero
+dev-s513	dev	zero	full	ok	1	0			0			
+dev-s514	dev	ok	ok		1	0			0			
+dev-s515	dev	ok	ok		1	0			0			
+dev-s516	dev	zero	local		4	0		72-91-97 amod ADJ ← NOUN	0	zero		zero
+dev-s517	dev	zero	local		3	0		17-24-30 amod PROPN ← PROPN|49-56-134 ccomp VERB → VERB	1			
+dev-s518	dev	ok	ok		1	0		11-22-85 advmod ADJ ← VERB	1			
+dev-s519	dev	zero	full	zero	1	0			0			
+dev-s520	dev	zero	full	ok	1	0			0			
+dev-s521	dev	ok	ok		1	0			0			
+dev-s522	dev	zero	local		4	0		41-51-59 det DET ← NOUN	0	zero		zero
+dev-s523	dev	zero	partial		2	0			0			
+dev-s524	dev	zero	partial		3	0			0			
+dev-s525	dev	zero	local		2	0		37-48-61 compound ADJ ← ADJ	0			
+dev-s526	dev	ok	ok		1	0			0			
+dev-s527	dev	zero	local		5	0		28-32-42 case ADP ← NOUN|151-188-194 amod ADJ ← NOUN|188-196-215 appos NOUN → X	0	zero	6=zero	zero
+dev-s528	dev	ok	ok		1	0		0-44-58 nsubj:pass NOUN ← VERB	0			
+dev-s529	dev	ok	ok		1	0		19-50-86 obl NOUN ← VERB|19-57-86 obj VERB → NOUN	0			
+dev-s530	dev	ok	ok		1	0			0			
+dev-s531	dev	zero	gap		0	0	71-77|82-90		0	zero		zero
+dev-s532	dev	ok	ok		1	0			0			
+dev-s533	dev	ok	ok		1	0			0			
+dev-s534	dev	ok	ok		1	0			0			
+dev-s535	dev	ok	ok		1	0			0			
+dev-s536	dev	limit	limit		0	0			0			
+dev-s537	dev	zero	gap		0	0	136-140		0			
+dev-s538	dev	zero	local		2	0		45-58-78 case ADP ← NOUN	0	zero		zero
+dev-s539	dev	zero	local		3	0		64-79-116 advmod ADJ ← VERB	0			
+dev-s540	dev	lex	lex		0	0			0			
+dev-s541	dev	zero	gap		0	0	34-35		0			
+dev-s542	dev	zero	local		6	0		130-141-165 conj NOUN → NOUN	0	zero		zero
+dev-s543	dev	ok	ok		1	0		50-54-58 case ADP ← PROPN	0			
+dev-s544	dev	zero	local		3	0		65-69-80 case ADP ← NOUN	0	zero		zero
+dev-s545	dev	ok	ok		1	0			0			
+dev-s546	dev	limit	limit		0	0			0			
+dev-s547	dev	ok	ok		1	0		0-11-39 nsubj:pass NOUN ← VERB	0			
+dev-s548	dev	ok	ok		1	0			0			
+dev-s549	dev	ok	ok		1	0			0			
+dev-s550	dev	ok	ok		1	0		0-10-21 obl NUM ← VERB|0-17-21 obj VERB → PRON	0			
+dev-s551	dev	zero	local		7	0		74-77-80 advmod ADV ← ADJ	0			
+dev-s552	dev	zero	gap		0	0	99-105		0	zero		zero
+dev-s553	dev	ok	ok		1	0			0			
+dev-s554	dev	zero	local		3	0		129-136-140 advmod ADJ → ADV	0			
+dev-s555	dev	lex	lex		0	0			0			
+dev-s556	dev	zero	full	ok	1	0			0			
+dev-s557	dev	ok	ok		1	0			0			
+dev-s558	dev	ok	ok		1	0		0-12-28 obl PROPN ← VERB|0-19-28 nsubj VERB → NOUN	0			
+dev-s559	dev	zero	full	ok	1	0		129-143-164 appos NOUN → NOUN	0			
+dev-s560	dev	zero	gap		0	0	41-46		0			
+dev-s561	dev	ok	ok		1	0			0			
+dev-s562	dev	zero	local		5	0		6-56-98 obl VERB → NOUN	0	zero		zero
+dev-s563	dev	ok	ok		1	0		0-9-15 advmod ADV ← VERB|0-13-15 nsubj VERB → PRON	0			
+dev-s564	dev	zero	full	zero	1	0			0			
+dev-s565	dev	zero	local		3	0		24-37-47 advmod ADV ← NOUN	0	zero		zero
+dev-s566	dev	zero	full	zero	1	0		0-22-46 nsubj NOUN ← VERB|0-29-46 obj VERB → NOUN|63-67-90 cc CCONJ ← ADJ	0			
+dev-s567	dev	zero	full	zero	1	0			0			
+dev-s568	dev	ok	ok		1	0			0			
+dev-s569	dev	zero	local		2	0		68-72-110 nsubj PRON ← VERB	0			
+dev-s570	dev	ok	ok		1	0		36-44-46 flat PROPN → PROPN	1			
+dev-s571	dev	ok	ok		1	0			0			
+dev-s572	dev	zero	local		2	0		17-33-142 obl VERB → NOUN	0	zero		zero
+dev-s573	dev	zero	local		5	0		9-17-33 advmod ADV ← NOUN|78-89-96 flat PROPN → PROPN	0	zero		zero
+dev-s574	dev	zero	local		3	0		0-30-36 nsubj NOUN ← VERB|54-68-82 obl:arg VERB → NOUN	0	zero		
+dev-s575	dev	zero	local		2	0		72-85-93 flat PROPN → NOUN	0	zero		zero
+dev-s576	dev	zero	local		4	0		0-16-21 dep NOUN ← PROPN|76-175-221 appos VERB → NOUN	1	zero		zero
+dev-s577	dev	zero	local		3	0		13-17-38 case ADP ← NOUN|82-94-113 advmod ADJ ← NOUN	0	zero	4=zero	zero
+dev-s578	dev	zero	local		4	0		70-74-85 case ADP ← NOUN	0	zero		zero
+dev-s579	dev	zero	partial		9	0			0			
+dev-s580	dev	ok	ok		1	0			0			
+dev-s581	dev	zero	local		3	0		56-59-62 nummod NUM ← NOUN	1			
+dev-s582	dev	zero	local		7	0		137-145-151 advmod NOUN → ADV	0	zero		zero
+dev-s583	dev	zero	local		7	0		53-60-69 det DET ← NOUN	1	ok		zero
+dev-s584	dev	ok	ok		1	0			0			
+dev-s585	dev	ok	ok		1	0			0			
+dev-s586	dev	zero	gap		0	0	60-67		0	zero		zero
+dev-s587	dev	zero	local		4	0		197-201-217 case ADP ← NOUN	0	zero	29=zero	zero
+dev-s588	dev	ok	ok		1	0		15-23-43 obj VERB → NOUN	0			
+dev-s589	dev	ok	ok		1	0			0			
+dev-s590	dev	zero	local		2	0		0-26-31 nsubj PROPN ← VERB	1			
+dev-s591	dev	zero	local		4	0		130-140-161 nsubj VERB → NOUN	0	zero		zero
+dev-s592	dev	zero	local		2	0		42-49-79 nmod NOUN → NOUN	0	zero		zero
+dev-s593	dev	ok	ok		1	0			0			
+dev-s594	dev	ok	ok		1	0		2-52-56 ccomp VERB ← VERB	0			
+dev-s595	dev	zero	full	ok	1	0			0			
+dev-s596	dev	zero	partial		3	0			0			
+dev-s597	dev	ok	ok		1	0			0			
+dev-s598	dev	zero	local		2	0		33-39-121 nmod NOUN → NOUN	0	zero		zero
+dev-s599	dev	ok	ok		1	0			0			
+dev-s600	dev	ok	ok		1	0		70-74-151 mark SCONJ ← VERB	0			
+dev-s601	dev	zero	local		5	0		0-17-30 nsubj NOUN ← VERB|0-21-30 advmod VERB → ADJ|69-77-95 appos PROPN → PROPN	1	zero		zero
+dev-s602	dev	ok	ok		1	0		10-15-27 obl:arg VERB → NOUN	0			
+dev-s603	dev	zero	local		5	0		71-88-102 conj NOUN → NOUN	0	zero		zero
+dev-s604	dev	zero	local		4	0		0-4-25 det DET ← PROPN	0			
+dev-s605	dev	ok	ok		1	0			0			
+dev-s606	dev	zero	local		4	0		0-45-50 nsubj NOUN ← VERB|95-99-107 compound NOUN ← PROPN	0	zero		zero
+dev-s607	dev	ok	ok		1	0			0			
+dev-s608	dev	zero	gap		0	0	66-76		0	zero		zero
+dev-s609	dev	ok	ok		1	0			0			
+dev-s610	dev	ok	ok		1	0			0			
+dev-s611	dev	zero	local		6	0		106-116-119 case NOUN → ADP|120-130-153 conj NOUN → NOUN	0	zero		zero
+dev-s612	dev	zero	local		2	0		46-83-130 xcomp VERB → VERB	1			
+dev-s613	dev	ok	ok		1	0		56-63-79 conj NOUN → NOUN	0			
+dev-s614	dev	zero	local		2	0		11-16-33 advmod ADV ← NOUN	0	zero		zero
+dev-s615	dev	ok	ok		1	0			0			
+dev-s616	dev	zero	partial		5	0			0			
+dev-s617	dev	zero	local		7	0		48-61-75 amod ADJ ← NOUN	0	zero		zero
+dev-s618	dev	zero	local		2	0		4-14-126 parataxis NOUN → VERB	0	zero		zero
+dev-s619	dev	ok	ok		1	0			0			
+dev-s620	dev	ok	ok		1	0			0			
+dev-s621	dev	zero	gap		0	0	3-6		0			
+dev-s622	dev	zero	local		3	0		41-46-55 advmod ADV ← NOUN	0	zero		zero
+dev-s623	dev	ok	ok		1	0		33-48-78 nsubj NOUN ← ADJ|28-33-58 mark SCONJ ← ADJ|33-59-78 conj ADJ → ADJ	0			
+dev-s624	dev	ok	ok		1	0			0			
+dev-s625	dev	ok	ok		1	0		55-61-69 case ADP ← NOUN	0			
+dev-s626	dev	zero	full	ok	1	0			0			
+dev-s627	dev	zero	local		5	0		53-69-76 amod ADJ ← NOUN|134-148-162 conj NOUN → NOUN	1	zero		zero
+dev-s628	dev	ok	ok		1	0			0			
+dev-s629	dev	zero	local		2	0		22-26-41 det DET ← NOUN	1	ok		
+dev-s630	dev	ok	ok		1	0			0			
+dev-s631	dev	ok	ok		1	0		1-5-19 advmod ADV ← VERB|1-16-19 nsubj VERB → PRON	0			
+dev-s632	dev	ok	ok		1	0			0			
+dev-s633	dev	zero	full	ok	1	0		20-28-72 advcl ADJ → VERB	1			
+dev-s634	dev	zero	local		3	0		45-58-64 nmod NOUN ← NOUN	1	zero		zero
+dev-s635	dev	zero	local		2	0		0-5-11 dep PROPN ← PROPN	0			
+dev-s636	dev	zero	gap		0	0	163-169		0			
+dev-s637	dev	zero	local		3	0		49-56-66 advmod ADV ← NOUN	0	zero		zero
+dev-s638	dev	ok	ok		1	0		42-49-87 conj VERB → VERB	1			
+dev-s639	dev	ok	ok		1	0		36-47-50 advmod PART ← PRON	0			
+dev-s640	dev	zero	local		6	0		0-47-66 nsubj NOUN ← NOUN|133-137-163 det DET ← NOUN|133-150-163 conj NOUN → NOUN	1	zero		zero
+dev-s641	dev	ok	ok		1	0			0			
+dev-s642	dev	zero	local		6	0		44-48-52 det DET ← NOUN	0	zero		zero
+dev-s643	dev	zero	full	ok	1	0		131-155-174 obl VERB → NOUN	0			
+dev-s644	dev	zero	local		8	0		0-5-9 dep ADP ← NOUN|45-54-63 compound NOUN ← NOUN|64-68-110 det DET ← NOUN|64-107-110 appos NOUN → PROPN|187-197-211 conj NOUN → NOUN|280-284-285 dep NUM → X	1	zero		zero
+dev-s645	dev	ok	ok		1	0			0			
+dev-s646	dev	zero	local		4	0		76-87-93 cc NOUN → CCONJ|126-134-154 conj NOUN → NOUN	0	zero		zero
+dev-s647	dev	zero	local		2	0		0-11-82 obl NOUN ← VERB	0	zero		zero
+dev-s648	dev	ok	ok		1	0			0			
+dev-s649	dev	ok	ok		1	0		75-87-102 conj VERB → VERB|27-69-86 obj NOUN ← VERB	1			
+dev-s650	dev	zero	local		4	0		15-42-47 case VERB → ADP|63-71-85 conj NOUN → NOUN	0	zero		zero
+dev-s651	dev	zero	local		2	0		14-19-22 cop NOUN → AUX|28-103-143 dep NOUN → CCONJ	0	zero		zero
+dev-s652	dev	zero	local		6	0		41-45-57 case ADP ← NOUN|259-262-270 case ADP ← NOUN	0	zero	45=limit	zero
+dev-s653	dev	ok	ok		1	0			0			
+dev-s654	dev	zero	gap		0	0	29-32		0			
+dev-s655	dev	zero	local		3	0		26-29-32 nummod NUM ← NOUN|79-83-89 advmod NOUN → ADV	1	zero		zero
+dev-s656	dev	ok	ok		1	0			0			
+dev-s657	dev	zero	local		4	0		107-111-125 case ADP ← NOUN	0	zero		zero
+dev-s658	dev	ok	ok		1	0		2-10-15 advmod PRON → PART	0			
+dev-s659	dev	zero	local		2	0		53-57-61 cop AUX ← NOUN	0	zero		zero
+dev-s660	dev	zero	partial		3	0			0			
+dev-s661	dev	zero	partial		2	0			0			
+dev-s662	dev	zero	full	ok	1	0			0			
+dev-s663	dev	zero	partial		2	0			0			
+dev-s664	dev	zero	local		5	0		36-43-80 conj NOUN → VERB|167-172-203 mark SCONJ ← VERB	1	zero		zero
+dev-s665	dev	zero	local		0	0		2-22-31 obl NOUN ← VERB|2-27-31 nsubj VERB → DET	0	zero		zero
+dev-s666	dev	ok	ok		1	0			0			
+dev-s667	dev	ok	ok		1	0		0-12-26 nsubj PROPN ← VERB|0-20-26 advmod VERB → ADV	0			
+dev-s668	dev	limit	limit		0	0			0			
+dev-s669	dev	limit	limit		0	0			0			
+dev-s670	dev	ok	ok		1	0			0			
+dev-s671	dev	limit	limit		0	0			0			
+dev-s672	dev	ok	ok		1	0			0			
+dev-s673	dev	zero	local		7	0		0-19-30 nsubj NOUN ← ADJ|32-37-47 case ADP ← DET|63-68-72 case ADP ← NOUN|68-74-89 conj NOUN → NOUN	0	zero		zero
+dev-s674	dev	zero	local		2	0		2-5-16 nsubj PRON ← VERB|2-9-16 advmod VERB → ADV	0			
+dev-s675	dev	zero	local		2	0		0-19-65 nsubj NOUN ← VERB|0-46-65 obj VERB → NOUN	0	zero		zero
+dev-s676	dev	ok	ok		1	0			0			
+dev-s677	dev	ok	ok		1	0			0			
+dev-s678	dev	zero	local		2	0		20-26-41 aux AUX ← VERB	1			
+dev-s679	dev	ok	ok		1	0		64-69-75 advmod ADV ← NOUN	0			
+dev-s680	dev	zero	full	ok	1	0		2-62-66 ccomp VERB ← VERB	0			
+dev-s681	dev	ok	ok		1	0			0			
+dev-s682	dev	zero	local		2	0		39-49-95 obl VERB → NOUN	0	zero		zero
+dev-s683	dev	ok	ok		1	0			0			
+dev-s684	dev	zero	local		6	0		120-129-146 conj NOUN → NOUN|175-184-254 conj VERB → VERB	1	zero		zero
+dev-s685	dev	zero	local		3	0		98-108-112 amod ADJ ← NOUN	0	zero		zero
+dev-s686	dev	zero	local		3	0		0-48-61 nsubj NOUN ← VERB|0-57-61 obj VERB → PRON|62-66-116 case ADP ← NOUN	0	zero		zero
+dev-s687	dev	lex	lex		0	0			0			
+dev-s688	dev	zero	local		5	0		92-97-125 advmod ADV ← NOUN	0	zero		zero
+dev-s689	dev	ok	ok		1	0		26-36-50 nmod NUM ← NOUN	0			
+dev-s690	dev	ok	ok		1	0		33-77-142 conj NOUN → VERB	0			
+dev-s691	dev	zero	full	zero	1	0		19-23-29 case ADP ← ADV	0			
+dev-s692	dev	zero	partial		2	0			0			
+dev-s693	dev	ok	ok		1	0			0			
+dev-s694	dev	ok	ok		1	0			0			
+dev-s695	dev	zero	local		3	0		4-42-70 nmod NOUN → PROPN|116-124-170 nmod NOUN → NOUN	1	zero		zero
+dev-s696	dev	zero	local		3	0		14-19-31 aux AUX ← VERB|88-99-183 conj VERB → VERB	1			
+dev-s697	dev	ok	ok		1	0		15-20-34 advmod ADV ← NOUN|41-46-49 cop NOUN → AUX	0			
+dev-s698	dev	zero	local		2	0		52-59-74 nmod NOUN → NOUN|89-96-133 nmod NOUN → NOUN	0	zero		zero
+dev-s699	dev	ok	ok		1	0			0			
+dev-s700	dev	zero	gap		0	0	21-32		0			
+dev-s701	dev	zero	local		2	0		0-21-89 nsubj NOUN ← VERB	0	zero		zero
+dev-s702	dev	zero	full	ok	1	0			0			
+dev-s703	dev	zero	full	ok	1	0		2-144-150 ccomp VERB ← VERB	0			
+dev-s704	dev	ok	ok		1	0			0			
+dev-s705	dev	zero	local		2	0		2-50-61 csubj VERB ← VERB|2-57-61 obj VERB → PRON	0			
+dev-s706	dev	ok	ok		1	0		2-56-61 ccomp VERB ← VERB	0			
+dev-s707	dev	zero	local		6	0		0-16-21 dep NOUN ← PROPN	1	zero		zero
+dev-s708	dev	zero	local		2	0		70-80-103 conj NOUN → NOUN	1	zero		zero
+dev-s709	dev	ok	ok		1	0			0			
+dev-s710	dev	zero	local		4	0		18-21-42 case ADP ← NOUN|47-61-163 amod ADJ ← NOUN|47-68-163 parataxis NOUN → VERB	0	zero		zero
+dev-s711	dev	ok	ok		1	0			0			
+dev-s712	dev	zero	local		5	0		26-33-39 flat PROPN → PROPN	1			
+dev-s713	dev	zero	local		4	0		116-120-126 det DET ← NOUN	1	zero		zero
+dev-s714	dev	ok	ok		1	0		154-158-173 cc CCONJ ← VERB|154-165-173 advmod VERB → ADV	1			
+dev-s715	dev	zero	local		5	0		29-34-50 compound NOUN ← NOUN	0	zero		zero
+dev-s716	dev	zero	local		6	0		30-42-51 nmod NOUN ← NOUN|191-194-199 case ADP ← NOUN	1	zero	30=zero	zero
+dev-s717	dev	zero	local		2	0		37-40-49 mark SCONJ ← ADJ	0			
+dev-s718	dev	ok	ok		1	0			0			
+dev-s719	dev	zero	partial		2	0			0			
+dev-s720	dev	ok	ok		1	0		27-32-75 mark SCONJ ← VERB	0			
+dev-s721	dev	ok	ok		1	0			0			
+dev-s722	dev	ok	ok		1	0			0			
+dev-s723	dev	ok	ok		1	0		66-75-89 conj PROPN → PROPN	0			
+dev-s724	dev	zero	local		2	0		2-87-98 appos VERB → PROPN	0			
+dev-s725	dev	ok	ok		1	0			0			
+dev-s726	dev	zero	partial		5	0			0			
+dev-s727	dev	ok	ok		1	0			0			
+dev-s728	dev	ok	ok		1	0			0			
+dev-s729	dev	zero	full	ok	1	0			0			
+dev-s730	dev	zero	local		3	0		48-52-76 det DET ← NOUN|48-67-76 nmod NOUN → NOUN	2	zero		zero
+dev-s731	dev	zero	full	ok	1	0		80-86-121 conj VERB → VERB	1			
+dev-s732	dev	ok	ok		1	0		96-100-114 advmod ADV ← NOUN	0			
+dev-s733	dev	ok	ok		1	0		0-25-37 nsubj NOUN ← VERB|0-32-37 advmod VERB → ADV	0			
+dev-s734	dev	ok	ok		1	0			0			
+dev-s735	dev	ok	ok		1	0			0			
+dev-s736	dev	ok	ok		1	0			0			
+dev-s737	dev	zero	local		2	0		11-29-54 nmod NOUN ← NOUN	0	zero		
+dev-s738	dev	ok	ok		1	0			0			
+dev-s739	dev	zero	full	ok	1	0		2-20-26 obl:arg NOUN ← VERB|2-24-26 nsubj VERB → PRON	0			
+dev-s740	dev	ok	ok		1	0			0			
+dev-s741	dev	lex	lex		0	0			0			
+dev-s742	dev	zero	local		2	0		0-6-16 advmod ADV ← PROPN	0			
+dev-s743	dev	zero	full	ok	1	0			0			
+dev-s744	dev	zero	full	ok	1	0		22-26-47 mark SCONJ ← VERB	0			
+dev-s745	dev	ok	ok		1	0		0-3-14 advmod ADV ← VERB|0-10-14 obl:arg VERB → PRON	0			
+dev-s746	dev	zero	gap		0	0	46-54		0	limit		zero
+dev-s747	dev	zero	local		5	0		12-16-36 advmod ADV ← NOUN	0	zero		zero
+dev-s748	dev	ok	ok		1	0			0			
+dev-s749	dev	ok	ok		1	0			0			
+dev-s750	dev	zero	partial		2	0			0			
+dev-s751	dev	zero	local		4	0		28-32-49 det DET ← NOUN|32-50-61 nmod NOUN → NOUN|65-78-122 conj VERB → VERB	1	zero		zero
+dev-s752	dev	zero	full	zero	1	0		2-19-35 obl NOUN ← VERB	0			
+dev-s753	dev	ok	ok		1	0			0			
+dev-s754	dev	ok	ok		1	0			0			
+dev-s755	dev	ok	ok		1	0			0			
+dev-s756	dev	zero	local		6	0		95-99-139 conj NOUN → NOUN|155-161-166 flat PROPN → PROPN	1	zero		zero
+dev-s757	dev	zero	partial		2	0			0			
+dev-s758	dev	zero	local		2	0		4-11-20 flat PROPN → NOUN	0	zero		zero
+dev-s759	dev	zero	local		4	0		33-40-45 advmod NOUN → ADV|101-107-112 flat PROPN → PROPN	1	zero		zero
+dev-s760	dev	ok	ok		1	0		57-85-93 advmod VERB → ADV	0			
+dev-s761	dev	ok	ok		1	0		2-77-83 ccomp VERB ← VERB	1			
+dev-s762	dev	zero	full	ok	1	0		2-38-43 ccomp VERB ← VERB	0			
+dev-s763	dev	ok	ok		1	0		29-42-55 conj NOUN → NOUN	1			
+dev-s764	dev	zero	local		6	0		55-59-105 det DET ← NOUN|55-79-105 conj NOUN → NOUN|160-163-166 case ADP ← PROPN|190-240-285 obl:arg VERB → NOUN	0	zero		zero
+dev-s765	dev	zero	local		2	0		15-19-29 mark SCONJ ← VERB	0			
+dev-s766	dev	zero	local		5	0		4-7-18 nsubj PRON ← VERB|4-15-18 advmod VERB → ADV|23-28-33 nmod ADJ ← NOUN	0	zero		
+dev-s767	dev	ok	ok		1	0			0			
+dev-s768	dev	zero	partial		2	0			0			
+dev-s769	dev	zero	full	ok	1	0			0			
+dev-s770	dev	ok	ok		1	0		45-58-72 obl NOUN ← VERB|45-68-72 obj VERB → PRON	0			
+dev-s771	dev	zero	local		8	0		4-14-23 obl NOUN → DET|80-86-96 case ADP ← NOUN|86-98-111 conj NOUN → NOUN|189-193-204 case CCONJ ← NOUN|193-205-246 conj NOUN → NOUN	0	zero	15=zero	zero
+dev-s772	dev	zero	local		3	0		71-125-143 amod ADJ ← PROPN	1			
+dev-s773	dev	zero	local		2	0		0-4-8 dep ADP ← PROPN	0			
+dev-s774	dev	zero	local		2	0		28-41-69 conj VERB → AUX	1			
+dev-s775	dev	ok	ok		1	0			0			
+dev-s776	dev	zero	local		3	0		29-40-59 conj NOUN → NOUN	0	zero		zero
+dev-s777	dev	lex	lex		0	0			0			
+dev-s778	dev	zero	full	ok	1	0		2-45-53 ccomp VERB ← VERB	0			
+dev-s779	dev	ok	ok		1	0			0			
+dev-s780	dev	zero	local		3	0		4-8-14 compound ADJ ← ADJ	0			
+dev-s781	dev	zero	local		2	0		2-166-171 ccomp VERB ← VERB	0			
+dev-s782	dev	zero	local		2	0		2-71-75 ccomp ADJ ← VERB	0			
+dev-s783	dev	zero	local		2	0		49-59-62 cop VERB → AUX|14-18-58 mark SCONJ ← VERB	0			
+dev-s784	dev	ok	ok		1	0			0			
+dev-s785	dev	zero	local		2	0		0-26-31 nsubj PROPN ← VERB	0			
+dev-s786	dev	ok	ok		1	0			0			
+dev-s787	dev	zero	local		2	0		0-13-20 advmod ADV ← PROPN	0			
+dev-s788	dev	ok	ok		1	0			0			
+dev-s789	dev	zero	gap		0	0	21-26|74-84		0	zero		zero
+dev-s790	dev	ok	ok		1	0		82-90-95 advmod ADV ← PART	0			
+dev-s791	dev	zero	full	ok	1	0			0			
+dev-s792	dev	zero	local		2	0		13-20-50 nmod NOUN → NOUN	0	zero		
+dev-s793	dev	ok	ok		1	0			0			
+dev-s794	dev	zero	local		2	0		0-23-35 nmod NOUN ← NOUN	0	zero		zero
+dev-s795	dev	ok	ok		1	0			0			
+dev-s796	dev	zero	local		2	0		69-73-106 nsubj VERB → NOUN	1	zero		zero
+dev-s797	dev	ok	ok		1	0			0			
+dev-s798	dev	ok	ok		1	0		36-43-91 aux AUX ← VERB|36-85-91 aux:pass VERB → AUX	1			
+dev-s799	dev	ok	ok		1	0		0-46-79 nsubj NOUN ← VERB	0			
+hdt-s6	control	zero	partial		2	0			0			
+hdt-s32	dev	ok	ok		1	0		19-36-98 conj NOUN → NOUN	0			
+hdt-s34	control	zero	local		2	0		0-30-33 cop NOUN → AUX	0			
+hdt-s56	dev	ok	ok		1	0			0			
+hdt-s73	blind	ok	ok		1	0			0			
+hdt-s83	dev	ok	ok		1	0			0			
+hdt-s86	dev	zero	gap		0	0	90-96		0			
+hdt-s136	dev	zero	full	zero	1	0			0			
+hdt-s142	dev	limit	limit		0	0			0			
+hdt-s158	dev	limit	limit		0	0			0			
+hdt-s160	control	zero	local		2	0		76-81-93 advmod ADV ← NOUN|199-204-231 advmod ADV ← NOUN	0	zero		zero
+hdt-s175	dev	ok	ok		1	0			0			
+hdt-s178	dev	zero	local		2	0		64-69-72 case ADV → CCONJ	0			
+hdt-s205	dev	ok	ok		1	0			0			
+hdt-s215	dev	ok	ok		1	0			0			
+hdt-s229	dev	zero	local		3	0		9-21-31 amod ADJ ← NOUN	1	zero		
+hdt-s240	blind	zero	local		2	0		11-72-92 obl VERB → NOUN	0	zero		zero
+hdt-s248	dev	ok	ok		1	0		19-23-108 mark SCONJ ← ADJ	0			
+hdt-s294	dev	zero	full	ok	1	0			0			
+hdt-s387	dev	ok	ok		1	0			0			
+hdt-s393	dev	ok	ok		1	0		2-6-16 nsubj PRON ← VERB|2-12-16 obj VERB → NOUN|26-31-81 mark SCONJ ← VERB	0			
+hdt-s395	dev	zero	full	ok	1	0		23-33-50 appos NOUN → NOUN	0			
+hdt-s418	blind	ok	ok		1	0			0			
+hdt-s431	dev	zero	local		2	0		14-23-38 obj VERB → NOUN	0	zero		
+hdt-s515	dev	zero	full	zero	1	0			0			
+hdt-s536	dev	limit	limit		0	0			0			
+hdt-s597	dev	zero	local		4	0		0-6-16 advmod ADV ← AUX|0-12-16 advmod AUX → ADV|49-77-139 nsubj NOUN ← VERB	0	zero		zero
+hdt-s599	control	lex	lex		0	0			0			
+hdt-s603	dev	zero	local		6	0		87-99-112 conj NOUN → NOUN	0	zero		zero
+hdt-s627	blind	zero	local		4	0		31-35-43 case CCONJ ← NOUN|35-46-57 conj NOUN → NOUN	0			
+hdt-s645	dev	zero	local		4	0		43-47-54 case ADP ← NOUN	0	ok	8=ok	zero
+hdt-s663	dev	zero	local		3	0		49-59-81 conj NOUN → NOUN|107-111-134 case ADP ← NOUN|107-131-134 flat NOUN → NUM	0	zero		zero
+hdt-s670	dev	zero	partial		2	0			0			
+hdt-s676	dev	zero	local		2	0		0-11-23 advmod ADV ← NOUN	0	zero		zero
+hdt-s692	dev	zero	local		3	0		0-3-16 nsubj PRON ← VERB|0-8-16 advmod VERB → ADV|81-85-89 nsubj PRON ← NOUN|85-115-118 cop NOUN → AUX	1			
+hdt-s703	control	ok	ok		1	0		0-14-27 nsubj NOUN ← VERB|0-23-27 obl:arg VERB → PRON	0			
+hdt-s713	control	zero	local		8	0		0-4-28 det DET ← NOUN|4-31-60 advmod NOUN → ADJ|96-99-112 case ADP ← NOUN	1	zero		zero
+hdt-s736	dev	ok	ok		1	0			0			
+hdt-s741	blind	zero	local		2	0		16-20-39 case ADP ← NOUN	0	zero		
+hdt-s751	dev	zero	local		2	0		0-21-31 nsubj PROPN ← VERB|0-26-31 obj VERB → ADV|39-44-104 mark SCONJ ← VERB	1			
+hdt-s760	dev	ok	ok		1	0		74-88-142 ccomp VERB → VERB	0			
+hdt-s763	dev	ok	ok		1	0			0			
+hdt-s784	dev	ok	ok		1	0			0			
+hdt-s789	dev	zero	gap		0	0	80-88		0			
+hdt-s814	dev	ok	ok		1	0			0			
+hdt-s854	dev	ok	ok		1	0			0			
+hdt-s865	dev	ok	ok		1	0			0			
+hdt-s886	dev	zero	full	zero	1	0			0			
+hdt-s920	dev	zero	local		3	0		160-166-172 case ADP ← NOUN	0	zero	23=ok	zero
+hdt-s949	control	zero	partial		2	0			0			
+hdt-s983	dev	zero	gap		0	0	0-10		0			
+hdt-s996	dev	zero	gap		0	0	130-133		0			
+hdt-s1005	blind	zero	local		4	0		34-48-55 amod ADJ ← NOUN|76-80-97 case ADP ← NOUN	0	zero		zero
+hdt-s1042	blind	zero	local		3	0		17-21-33 case ADP ← NOUN|102-112-121 advmod ADJ ← ADJ	0			
+hdt-s1057	dev	zero	local		5	0		74-85-90 appos NOUN → PROPN|110-116-137 nmod DET → NOUN	0	zero		zero
+hdt-s1080	dev	ok	ok		1	0			0			
+hdt-s1112	dev	limit	limit		0	0			0			
+hdt-s1117	dev	ok	ok		1	0		0-38-84 csubj:pass VERB ← VERB	1			
+hdt-s1120	blind	zero	local		2	0		62-67-71 advmod ADV ← DET	0			
+hdt-s1123	control	lex	lex		0	0			0			
+hdt-s1126	dev	zero	local		4	0		61-64-72 case ADP ← NOUN	0	zero	11=zero	zero
+hdt-s1129	dev	ok	ok		1	0			0			
+hdt-s1136	dev	zero	local		5	0		0-23-44 nsubj NOUN ← ADJ	0	zero		zero
+hdt-s1139	control	zero	full	ok	1	0			0			
+hdt-s1140	dev	zero	full	ok	1	0		44-57-178 parataxis VERB → VERB	0			
+hdt-s1175	dev	zero	local		0	0		0-4-17 case ADP ← NOUN	0			
+hdt-s1179	dev	zero	local		0	0		191-194-196 case ADP ← PROPN	0			
+hdt-s1184	dev	limit	limit		0	0			0			
+hdt-s1242	dev	zero	local		3	0		31-35-70 det DET ← NOUN	1	zero		
+hdt-s1264	dev	zero	unknown		0	0			0			
+hdt-s1269	dev	ok	ok		1	0			0			
+hdt-s1291	blind	zero	local		5	0		21-29-60 nmod NOUN → PROPN|142-170-179 nummod NOUN ← NOUN	0	zero		zero
+hdt-s1326	dev	ok	ok		1	0		55-63-139 advcl ADV → VERB	0			
+hdt-s1348	dev	zero	gap		0	0	147-149		0			
+hdt-s1359	dev	zero	gap		0	0	22-31		0			
+hdt-s1377	blind	zero	local		3	0		45-51-52 advmod ADJ ← NUM	0			
+hdt-s1383	control	ok	ok		1	0			0			
+hdt-s1410	dev	zero	full	ok	1	0			0			
+hdt-s1427	dev	ok	ok		1	0			0			
+hdt-s1440	blind	zero	local		8	0		8-25-65 obl NOUN ← VERB|75-82-89 nsubj VERB → NOUN|103-108-129 advmod ADV ← NOUN	0	zero		zero
+hdt-s1442	control	zero	local		2	0		118-121-124 advmod ADV ← SCONJ	0			
+hdt-s1448	dev	ok	ok		1	0		0-3-10 advmod ADV ← VERB|0-8-10 nsubj VERB → PRON|11-21-34 nmod DET ← NOUN	0			
+hdt-s1468	dev	zero	local		2	0		53-57-75 case ADP ← NOUN	0	zero		zero
+hdt-s1478	dev	zero	full	ok	1	0			0			
+hdt-s1501	dev	zero	local		2	0		2-131-141 parataxis ADJ → NOUN	0			
+hdt-s1502	dev	zero	local		4	0		28-32-35 cc CCONJ ← X|32-36-43 flat X → X	0			
+hdt-s1515	dev	ok	ok		1	0		2-20-40 obl NOUN ← AUX|2-26-40 nsubj AUX → NOUN	0			
+hdt-s1525	dev	zero	local		2	0		0-3-53 case ADP ← NOUN|0-14-53 nmod NOUN → NOUN|66-95-151 parataxis NOUN → VERB	0	zero		zero
+hdt-s1537	dev	zero	local		4	0		46-51-54 case ADV → CCONJ	0			
+hdt-s1540	dev	ok	ok		1	0			0			
+hdt-s1542	dev	zero	local		0	0		4-13-22 flat PROPN → X	1			
+hdt-s1558	dev	ok	ok		1	0			0			
+hdt-s1584	control	zero	local		3	0		22-32-42 obj VERB → NOUN	0	zero		zero
+hdt-s1587	dev	ok	ok		1	0			0			
+hdt-s1588	dev	ok	ok		1	0			0			
+hdt-s1609	control	zero	local		2	0		0-21-92 nsubj PROPN ← VERB	0			
+hdt-s1610	dev	ok	ok		1	0			0			
+hdt-s1625	dev	ok	ok		1	0			0			
+hdt-s1646	dev	ok	ok		1	0			0			
+hdt-s1649	dev	zero	local		5	0		8-14-18 case ADP ← NOUN	0			
+hdt-s1687	dev	zero	full	zero	1	0			0			
+hdt-s1730	control	lex	lex		0	0			0			
+hdt-s1776	blind	zero	gap		0	0	94-100		0			
+hdt-s1795	dev	zero	local		3	0		27-29-36 nummod NUM ← NOUN	1	ok		zero
+hdt-s1805	blind	zero	local		8	0		0-34-95 nsubj NOUN ← VERB|162-177-184 amod ADJ ← NOUN	0	zero		zero
+hdt-s1807	dev	zero	local		5	0		64-70-86 case ADP ← NOUN	0	zero	12=ok	zero
+hdt-s1830	blind	ok	ok		1	0			0			
+hdt-s1850	dev	zero	full	ok	1	0		73-85-89 aux VERB → AUX	0			
+hdt-s1855	dev	zero	local		5	0		15-22-79 nsubj PROPN ← VERB	0			
+hdt-s1860	dev	ok	ok		1	0		0-51-63 nsubj NOUN ← VERB|0-59-63 obj VERB → PRON	0			
+hdt-s1909	blind	ok	ok		1	0			0			
+hdt-s1954	dev	ok	ok		1	0			0			
+hdt-s1957	blind	zero	partial		6	0			0			
+hdt-s1963	blind	ok	ok		1	0		7-62-79 obl:arg VERB → NOUN	0			
+hdt-s1977	dev	ok	ok		1	0		0-26-42 obl NOUN ← VERB|0-37-42 nsubj VERB → DET	0			
+hdt-s1982	dev	ok	ok		1	0			0			
+hdt-s1987	dev	ok	ok		1	0			0			
+hdt-s2002	blind	lex	lex		0	0			0			
+hdt-s2005	dev	ok	ok		1	0		11-23-32 parataxis PROPN ← VERB	0			
+hdt-s2016	dev	ok	ok		1	0		27-31-57 case ADP ← NOUN	0			
+hdt-s2034	dev	zero	partial		6	0			0			
+hdt-s2052	dev	ok	ok		1	0			0			
+hdt-s2058	dev	zero	local		3	0		0-4-13 mark CCONJ ← ADV|89-119-166 xcomp NOUN → VERB	0	zero		zero
+hdt-s2099	control	zero	local		3	0		54-57-64 nummod NUM ← NOUN|57-74-152 conj NOUN → NOUN	1			
+hdt-s2121	dev	ok	ok		1	0			0			
+hdt-s2126	dev	zero	gap		0	0	4-17		0	ok		zero
+hdt-s2143	dev	zero	local		2	0		0-10-29 obl ADJ → NOUN	0	zero		zero
+hdt-s2153	dev	ok	ok		1	0			0			
+hdt-s2159	blind	zero	local		3	0		59-67-74 advmod ADV ← NUM	0			
+hdt-s2199	dev	ok	ok		1	0		99-108-111 cop NOUN → AUX|64-69-107 mark SCONJ ← NOUN	0			
+hdt-s2231	dev	ok	ok		1	0		19-23-44 case ADP ← PROPN|19-40-44 appos PROPN → NOUN	0			
+hdt-s2241	control	ok	ok		1	0			0			
+hdt-s2246	dev	zero	local		2	0		0-6-10 advmod ADV ← ADV	0			
+hdt-s2260	blind	lex	lex		0	0			0			
+hdt-s2280	blind	ok	ok		1	0			0			
+hdt-s2345	blind	limit	limit		0	0			0			
+hdt-s2360	dev	zero	local		5	0		92-102-148 obl NOUN ← VERB	0	zero		zero
+hdt-s2368	dev	zero	full	zero	1	0			0			
+hdt-s2376	control	zero	local		7	0		23-30-31 flat X → X|53-57-71 case ADP ← NOUN	0	zero	13=zero	zero
+hdt-s2403	dev	ok	ok		1	0			0			
+hdt-s2413	blind	ok	ok		1	0			0			
+hdt-s2438	dev	ok	ok		1	0		0-8-19 nsubj PROPN ← VERB|0-14-19 advmod VERB → ADV	1			
+hdt-s2511	dev	lex	lex		0	0			0			
+hdt-s2527	dev	ok	ok		1	0		61-128-172 conj NOUN → NOUN	0			
+hdt-s2551	dev	zero	local		12	0		0-11-21 advmod ADV ← VERB|0-18-21 nsubj VERB → PRON|83-96-101 amod ADJ ← NOUN|104-118-140 nsubj NOUN ← VERB|104-130-140 obl:arg VERB → NOUN|143-151-182 conj VERB → VERB	3	zero		zero
+hdt-s2553	dev	zero	local		4	0		35-45-66 appos PROPN → NOUN	1	zero		
+hdt-s2579	dev	zero	local		2	0		66-75-88 conj VERB → ADV	0			
+hdt-s2594	control	zero	local		4	0		60-94-110 nmod NOUN → NOUN	0	zero		zero
+hdt-s2604	dev	zero	local		6	0		29-38-66 conj NOUN → NOUN	0	zero		zero
+hdt-s2618	dev	zero	local		2	0		65-75-114 conj NOUN → NOUN	1			
+hdt-s2622	dev	zero	gap		0	0	100-109		0			
+hdt-s2635	control	zero	full	ok	1	0			0			
+hdt-s2640	dev	zero	unknown		0	0			0			
+hdt-s2655	dev	zero	local		2	0		0-22-64 nsubj NOUN ← VERB	0	zero		zero
+hdt-s2658	control	zero	local		4	0		96-100-106 det DET ← NOUN|100-108-129 conj NOUN → NOUN	0			
+hdt-s2665	dev	zero	local		2	0		49-114-146 nmod NOUN → NOUN	0	zero		zero
+hdt-s2668	blind	zero	full	zero	1	0			0			
+hdt-s2680	dev	ok	ok		1	0		5-9-50 case ADP ← DET|5-14-50 nmod DET → NOUN	0			
+hdt-s2724	dev	zero	local		3	0		73-85-98 advmod ADJ ← VERB	1			
+hdt-s2735	dev	ok	ok		1	0			0			
+hdt-s2744	dev	zero	full	ok	1	0		84-90-94 cop NOUN → AUX	0			
+hdt-s2746	dev	zero	gap		0	0	103-111		0			
+hdt-s2763	dev	zero	local		3	0		4-7-14 case ADP ← NOUN	0	ok	3=ok	zero
+hdt-s2768	dev	zero	local		4	0		4-15-31 conj NOUN → NOUN|58-82-97 conj NOUN → PROPN|124-128-135 case ADP ← ADV	1	zero		zero
+hdt-s2775	control	lex	lex		0	0			0			
+hdt-s2789	blind	ok	ok		1	0			0			
+hdt-s2813	dev	zero	gap		0	0	96-102		0			
+hdt-s2830	control	ok	ok		1	0			0			
+hdt-s2853	dev	ok	ok		1	0			0			
+hdt-s2875	dev	zero	local		0	0		16-20-31 advmod ADV ← NOUN|73-79-97 advmod PART ← NOUN	0	zero		zero
+hdt-s2877	dev	zero	full	zero	1	0			0			
+hdt-s2887	blind	zero	local		5	0		29-35-39 flat X → X|134-140-149 aux AUX ← VERB	2			
+hdt-s2909	dev	zero	local		3	0		29-34-46 case ADP ← NOUN	0	zero	5=zero	zero
+hdt-s2916	dev	zero	local		3	0		0-5-19 advmod ADV ← NOUN|36-48-59 nsubj X ← ADJ|83-101-115 advmod NOUN → ADV	0	zero		zero
+hdt-s2932	blind	zero	local		2	0		15-25-53 obl VERB → NOUN	0	zero		zero
+hdt-s2939	dev	zero	full	ok	1	0		0-32-58 obl NOUN ← VERB|0-44-58 nsubj VERB → NOUN	0			
+hdt-s2949	dev	zero	local		2	0		64-69-83 advmod ADV ← NOUN|84-88-109 case ADP ← NOUN	0	zero		zero
+hdt-s2979	dev	ok	ok		1	0			0			
+hdt-s2985	dev	zero	local		4	0		40-51-70 advmod ADJ ← NOUN	0	zero		zero
+hdt-s3005	blind	ok	ok		1	0			0			
+hdt-s3007	dev	zero	local		2	0		83-87-105 case CCONJ ← NOUN	0			
+hdt-s3009	dev	ok	ok		1	0		0-12-29 nsubj DET ← VERB|0-23-29 advmod VERB → ADV|32-36-86 mark SCONJ ← VERB	0			
+hdt-s3021	dev	ok	ok		1	0			0			
+hdt-s3065	control	ok	ok		1	0			0			
+hdt-s3120	dev	ok	ok		1	0			0			
+hdt-s3153	dev	ok	ok		1	0			0			
+hdt-s3155	dev	ok	ok		1	0			0			
+hdt-s3156	dev	ok	ok		1	0		56-75-140 conj VERB → VERB	0			
+hdt-s3187	dev	zero	local		5	0		125-129-135 mark CCONJ ← ADV	0			
+hdt-s3190	dev	zero	local		2	0		9-24-43 obj VERB → NOUN	0	zero		
+hdt-s3202	dev	ok	ok		1	0			0			
+hdt-s3207	dev	zero	local		4	0		85-89-101 conj NOUN → NOUN	0			
+hdt-s3214	dev	zero	local		2	0		0-9-13 obl NOUN ← ADV	1			
+hdt-s3326	blind	zero	gap		0	0	83-85		0			
+hdt-s3369	blind	ok	ok		1	0			0			
+hdt-s3413	dev	zero	full	ok	1	0			0			
+hdt-s3451	dev	ok	ok		1	0			0			
+hdt-s3457	dev	zero	local		5	0		0-75-79 nsubj NOUN ← VERB|150-158-229 nsubj DET ← VERB	0	zero		zero
+hdt-s3462	blind	ok	ok		1	0		34-48-88 conj NOUN → NOUN	1			
+hdt-s3578	dev	ok	ok		1	0			0			
+hdt-s3586	dev	zero	local		4	0		0-15-21 nsubj X ← VERB|22-25-31 case ADP ← ADV|55-62-64 appos X → NOUN	0			
+hdt-s3593	dev	ok	ok		1	0			0			
+hdt-s3640	control	zero	gap		0	0	17-30		0	zero		zero
+hdt-s3697	dev	zero	local		2	0		37-43-47 appos PROPN → NOUN	1			
+hdt-s3728	dev	zero	local		3	0		0-6-12 advmod PROPN → ADV|19-32-104 obl NOUN ← VERB	0	zero		zero
+hdt-s3732	dev	ok	ok		1	0		38-44-52 case ADP ← NOUN	0			
+hdt-s3750	dev	ok	ok		1	0		5-19-106 conj NOUN → NOUN	1			
+hdt-s3770	dev	zero	gap		0	0	37-39		0			
+hdt-s3776	dev	ok	ok		1	0			0			
+hdt-s3784	dev	zero	full	zero	1	0		61-65-67 case ADP ← ADP	0			
+hdt-s3834	dev	ok	ok		1	0			0			
+hdt-s3849	dev	ok	ok		1	0			0			
+hdt-s3879	control	zero	local		10	0		0-21-28 obl NOUN ← VERB|0-26-28 nsubj VERB → PRON|64-68-75 case ADP ← X|68-76-83 flat X → X|94-105-113 nsubj NOUN ← VERB|153-159-164 case ADP ← X|159-165-172 flat X → X	0	zero		zero
+hdt-s3904	dev	zero	full	zero	1	0			0			
+hdt-s3905	dev	zero	partial		3	0			0			
+hdt-s3920	control	limit	limit		0	0			0			
+hdt-s3925	control	zero	full	ok	1	0		0-29-40 nsubj NOUN ← VERB|0-36-40 advmod VERB → ADV	0			
+hdt-s3931	dev	ok	ok		1	0			0			
+hdt-s3935	dev	zero	local		3	0		32-35-44 nsubj PRON ← VERB|32-40-44 advmod VERB → ADV|45-54-58 det DET ← ADJ|94-98-113 mark SCONJ ← VERB	0			
+hdt-s3947	dev	ok	ok		1	0			0			
+hdt-s3991	dev	zero	local		4	0		23-31-41 amod ADJ ← NOUN|58-62-64 case ADP ← ADP	0	ok		zero
+hdt-s4000	dev	ok	ok		1	0			0			
+hdt-s4011	control	ok	ok		1	0			0			
+hdt-s4014	dev	zero	full	zero	1	0			0			
+hdt-s4017	dev	zero	gap		0	0	74-76		0			
+hdt-s4037	blind	zero	gap		0	0	23-25		0			
+hdt-s4054	dev	ok	ok		1	0			0			
+hdt-s4055	dev	ok	ok		1	0			0			
+hdt-s4088	dev	zero	local		2	0		0-12-17 nsubj NOUN ← VERB	0	zero		zero
+hdt-s4102	blind	zero	local		3	0		11-18-40 obj NOUN ← VERB	0	zero		zero
+hdt-s4107	dev	ok	ok		1	0			0			
+hdt-s4131	dev	ok	ok		1	0			0			
+hdt-s4137	dev	ok	ok		1	0		14-26-31 nmod NOUN ← NOUN	0			
+hdt-s4140	dev	zero	local		2	0		0-4-74 cc CCONJ ← VERB|0-57-74 nsubj VERB → NOUN	0	zero		zero
+hdt-s4152	blind	zero	gap		0	0	40-42		0			
+hdt-s4156	dev	ok	ok		1	0		27-31-47 case ADP ← NOUN	0			
+hdt-s4189	dev	limit	limit		0	0			0			
+hdt-s4200	dev	zero	local		2	0		0-5-25 advmod ADV ← NOUN|55-70-104 parataxis VERB → VERB	0	zero		zero
+hdt-s4210	dev	ok	ok		1	0		75-80-103 advmod ADV ← NOUN	0			
+hdt-s4250	dev	zero	gap		0	0	121-130|148-161		0	zero		zero
+hdt-s4258	control	zero	local		2	0		0-4-22 nsubj PRON ← VERB|0-13-22 advmod VERB → ADV|56-65-85 appos NOUN → NOUN	1	zero		zero
+hdt-s4301	dev	zero	full	ok	1	0		46-63-86 conj X → NOUN	0			
+hdt-s4310	dev	ok	ok		1	0			0			
+hdt-s4352	dev	ok	ok		1	0			0			
+hdt-s4359	dev	zero	local		2	0		0-9-15 nmod NOUN ← PRON	0	zero		
+hdt-s4396	dev	zero	local		3	0		32-35-39 nummod NUM ← NOUN	1	ok		zero
+hdt-s4400	dev	zero	gap		0	0	190-194		0	zero		zero
+hdt-s4402	dev	ok	ok		1	0			0			
+hdt-s4424	dev	ok	ok		1	0			0			
+hdt-s4473	blind	ok	ok		1	0			0			
+hdt-s4483	dev	zero	local		3	0		59-65-80 case ADP ← NOUN	0	zero	11=ok	
+hdt-s4484	dev	zero	local		4	0		4-9-19 case ADP ← NOUN	0	zero	3=ok	zero
+hdt-s4534	dev	ok	ok		1	0			0			
+hdt-s4538	control	zero	local		5	0		0-7-14 advmod ADV ← VERB|7-15-40 obj VERB → NOUN|0-12-14 nsubj VERB → PRON|41-45-66 advmod ADV ← NOUN|69-74-78 advmod ADV ← SCONJ|114-122-160 advmod ADV ← ADJ	1	zero		zero
+hdt-s4549	dev	zero	local		2	0		12-17-40 aux AUX ← VERB	0			
+hdt-s4579	dev	ok	ok		1	0			0			
+hdt-s4590	dev	ok	ok		1	0		34-52-56 cop NOUN → AUX|22-30-45 aux AUX ← NOUN	0			
+hdt-s4592	dev	zero	gap		0	0	28-30		0			
+hdt-s4607	dev	ok	ok		1	0		0-19-35 nsubj NOUN ← VERB|0-28-35 advmod VERB → ADV	0			
+hdt-s4634	dev	zero	gap		0	0	83-85		0			
+hdt-s4704	dev	zero	local		3	0		0-7-22 advmod ADV ← NOUN|39-49-65 conj NOUN → NOUN	0	zero		zero
+hdt-s4713	dev	zero	full	zero	1	0			0			
+hdt-s4790	dev	ok	ok		1	0		86-90-106 case CCONJ ← NOUN	0			
+hdt-s4799	control	zero	local		4	0		15-21-26 appos X → NOUN	0			
+hdt-s4807	dev	zero	local		4	0		25-31-36 appos X → NOUN	0			
+hdt-s4873	blind	ok	ok		1	0		0-11-33 obl PROPN ← VERB|0-21-33 advmod VERB → ADV|34-39-42 case ADV → CCONJ	0			
+hdt-s4954	dev	zero	gap		0	0	245-247		0			
+hdt-s4989	dev	zero	gap		0	0	52-56		0			
+hdt-s5009	dev	zero	local		2	0		56-61-67 advmod ADV ← ADV	0			
+hdt-s5029	dev	zero	local		3	0		51-55-61 case CCONJ ← PROPN	0			
+hdt-s5068	dev	zero	gap		0	0	20-26		0	zero		zero
+hdt-s5125	dev	zero	local		2	0		108-111-153 mark PART ← VERB|108-119-153 conj VERB → VERB	0			
+hdt-s5134	control	zero	gap		0	0	80-88		0			
+hdt-s5136	control	zero	partial		4	0			0			
+hdt-s5166	control	zero	full	zero	1	0			0			
+hdt-s5172	dev	zero	local		4	0		5-16-28 nsubj VERB → PROPN|75-94-138 obl NOUN ← VERB	0			
+hdt-s5253	dev	ok	ok		1	0			0			
+hdt-s5272	dev	zero	full	zero	1	0			0			
+hdt-s5287	dev	limit	limit		0	0			0			
+hdt-s5304	dev	ok	ok		1	0		62-67-89 advmod ADV ← NOUN	0			
+hdt-s5438	dev	zero	full	ok	1	0			0			
+hdt-s5446	dev	ok	ok		1	0			0			
+hdt-s5486	control	zero	gap		0	0	29-37|133-140		0	zero		zero
+hdt-s5487	dev	zero	local		6	0		72-94-102 obj NOUN ← VERB|94-112-120 advmod VERB → ADJ|141-158-172 amod ADJ ← NOUN	0	zero		zero
+hdt-s5528	dev	zero	local		2	0		0-12-16 advmod NOUN → ADV	0			
+hdt-s5541	dev	zero	local		0	0		41-49-60 cc CCONJ ← VERB|41-56-60 advmod VERB → ADV|78-84-107 conj NOUN → NOUN	1	zero		zero
+hdt-s5542	dev	zero	local		7	0		72-78-83 amod ADJ ← NOUN|154-172-180 obl NOUN ← VERB|172-181-185 aux:pass VERB → AUX	1	zero		zero
+hdt-s5548	control	zero	local		4	0		0-5-27 advmod ADV ← NOUN|45-55-67 nsubj VERB → PROPN|79-109-112 compound:prt VERB → ADP	0	zero		zero
+hdt-s5572	blind	zero	gap		0	0	85-89		0			
+hdt-s5593	dev	zero	local		3	0		16-29-40 appos NOUN → NOUN	0	zero		zero
+hdt-s5661	dev	zero	gap		0	0	97-100|141-147		0			
+hdt-s5758	dev	zero	gap		0	0	241-247		0			
+hdt-s5777	dev	zero	local		5	0		110-121-141 amod ADJ ← NOUN	1	zero		zero
+hdt-s5779	dev	ok	ok		1	0			0			
+hdt-s5782	dev	zero	gap		0	0	23-32|33-37		0			
+hdt-s5805	dev	zero	gap		0	0	59-66		0	ok		zero
+hdt-s5814	control	zero	local		2	0		0-26-61 nsubj NOUN ← VERB|0-33-61 obj VERB → NOUN	0			
+hdt-s5827	dev	zero	gap		0	0	75-78		0			
+hdt-s5841	dev	ok	ok		1	0		24-28-44 case ADP ← NOUN|24-39-44 appos NOUN → NOUN	0			
+hdt-s5846	dev	ok	ok		1	0			0			
+hdt-s5858	dev	zero	local		6	0		111-130-140 obj NOUN ← VERB|157-181-194 ccomp VERB → NOUN	0	zero		zero
+hdt-s5890	control	zero	local		2	0		0-46-60 advmod ADJ ← VERB|0-51-60 nsubj VERB → NOUN|80-89-96 det DET ← NOUN	1	zero		zero
+hdt-s5904	dev	zero	full	zero	1	0			0			
+hdt-s5910	dev	ok	ok		1	0			0			
+hdt-s5919	blind	zero	local		3	0		37-53-99 ccomp ADJ → VERB|24-29-48 advmod ADV ← ADJ	0			
+hdt-s5952	blind	zero	full	ok	1	0		5-63-78 csubj VERB ← ADJ	0			
+hdt-s5990	control	ok	ok		1	0			0			
+hdt-s5994	dev	ok	ok		1	0			0			
+hdt-s5998	dev	zero	local		2	0		0-19-23 nsubj PROPN ← VERB	0			
+hdt-s6009	dev	zero	local		8	0		83-87-111 advmod ADV ← NOUN|143-148-160 advmod ADV ← NOUN|212-225-243 conj NOUN → NOUN	0	zero		zero
+hdt-s6012	dev	zero	local		2	0		55-59-79 advmod ADV ← NOUN|109-113-126 advmod ADV ← NOUN	0	zero		zero
+hdt-s6053	dev	zero	local		4	0		0-5-22 advmod ADV ← NOUN|30-33-46 case ADP ← NOUN	0	zero	7=zero	zero
+hdt-s6096	blind	zero	gap		0	0	178-180		0			
+hdt-s6115	dev	zero	gap		0	0	58-62		0			
+hdt-s6137	dev	ok	ok		1	0			0			
+hdt-s6182	dev	zero	local		4	0		0-5-8 advmod ADV ← DET|9-14-18 case NOUN → ADP|59-63-75 case CCONJ ← NOUN|129-136-140 amod ADJ ← NOUN	1	zero		zero
+hdt-s6194	dev	ok	ok		1	0			0			
+hdt-s6213	control	ok	ok		1	0			0			
+hdt-s6251	dev	ok	ok		1	0			0			
+hdt-s6282	dev	ok	ok		1	0		82-85-89 nummod NUM ← NOUN	1			
+hdt-s6344	dev	ok	ok		1	0			0			
+hdt-s6357	blind	zero	full	ok	1	0		17-23-110 csubj NOUN → VERB	0			
+hdt-s6363	dev	zero	full	zero	1	0			0			
+hdt-s6375	dev	zero	local		2	0		0-16-76 advmod ADV ← AUX|0-63-76 obl:arg AUX → NOUN	0	zero		zero
+hdt-s6381	blind	zero	local		0	0		0-15-37 obj NOUN ← VERB|0-27-37 nsubj VERB → NOUN|90-94-101 cc CCONJ ← PROPN|94-104-108 appos PROPN → PROPN	1	zero		
+hdt-s6454	dev	zero	local		2	0		0-6-22 advmod ADV ← VERB|0-13-22 advmod VERB → ADJ|41-45-96 mark SCONJ ← VERB	0			
+hdt-s6462	dev	ok	ok		1	0			0			
+hdt-s6468	dev	ok	ok		1	0			0			
+hdt-s6522	dev	ok	ok		1	0			0			
+hdt-s6533	dev	zero	local		4	0		6-10-21 case ADP ← NOUN	0	zero	3=zero	zero
+hdt-s6544	dev	ok	ok		1	0			0			
+hdt-s6547	blind	zero	local		4	0		4-30-33 aux NOUN → AUX|63-72-79 case ADP ← NOUN|72-80-172 conj NOUN → NOUN	0	zero	12=zero	zero
+hdt-s6568	dev	zero	local		6	0		27-39-43 amod ADJ ← NOUN|71-78-92 nmod NOUN → NOUN	1	zero		zero
+hdt-s6633	control	lex	lex		0	0			0			
+hdt-s6671	dev	ok	ok		1	0			0			
+hdt-s6686	control	zero	local		2	0		136-140-166 det DET ← NOUN|136-148-166 appos NOUN → NOUN	0	zero		zero
+hdt-s6707	blind	zero	local		2	0		0-6-29 advmod ADV ← VERB|0-17-29 nsubj VERB → NOUN	0	zero		zero
+hdt-s6711	blind	zero	full	zero	1	0		0-5-33 advmod ADV ← NOUN	0			
+hdt-s6712	dev	zero	local		2	0		0-6-25 advmod ADV ← VERB|0-22-25 nsubj VERB → PRON	0			
+hdt-s6715	dev	zero	local		2	0		0-18-29 nmod NOUN → NOUN	0	zero		
+hdt-s6763	control	zero	full	zero	1	0			0			
+hdt-s6771	dev	zero	local		2	0		42-74-186 xcomp VERB → VERB	0			
+hdt-s6781	dev	zero	local		3	0		70-76-93 flat:name PROPN → PROPN|140-146-158 mark CCONJ ← ADJ	1			
+hdt-s6795	dev	zero	local		5	0		38-42-79 det DET ← X|38-70-79 flat X → X|151-154-194 case ADP ← NOUN	1	zero		zero
+hdt-s6837	control	zero	local		8	0		69-77-117 nmod DET → NOUN|146-155-163 advmod ADV ← NOUN|164-170-177 det DET ← X|204-231-266 obl NOUN ← VERB	2	zero		zero
+hdt-s6852	control	zero	full	ok	1	0		124-129-170 mark SCONJ ← VERB	0			
+hdt-s6889	dev	zero	local		3	0		0-6-22 advmod ADV ← VERB|0-15-22 nsubj VERB → PROPN|29-33-48 advmod ADV ← ADJ|64-70-101 case ADP ← NOUN	0	zero		
+hdt-s6909	dev	ok	ok		1	0			0			
+hdt-s6921	dev	zero	local		3	0		42-54-59 amod ADJ ← NOUN	0	zero		zero
+hdt-s6925	dev	zero	local		2	0		5-11-22 advmod ADV ← ADV	0			
+hdt-s6932	dev	zero	full	zero	1	0			0			
+hdt-s6954	blind	ok	ok		1	0			0			
+hdt-s6968	dev	ok	ok		1	0			0			
+hdt-s7001	control	zero	partial		2	0			0			
+hdt-s7008	blind-repeat	ok	ok		1	0			0			
+hdt-s7019	dev	ok	ok		1	0			0			
+hdt-s7037	control	ok	ok		1	0		4-11-45 conj NOUN → NOUN	0			
+hdt-s7051	dev	zero	local		3	0		13-16-37 case ADP ← NOUN	0	zero	4=zero	zero
+hdt-s7055	dev	ok	ok		1	0			0			
+hdt-s7064	blind	ok	ok		1	0		0-8-86 mark SCONJ ← VERB	0			
+hdt-s7066	dev	zero	local		7	0		87-93-126 advmod PART ← NOUN|169-178-192 amod ADJ ← NOUN	1	zero		zero
+hdt-s7082	blind	ok	ok		1	0			0			
+hdt-s7084	blind	ok	ok		1	0			0			
+hdt-s7085	dev	ok	ok		1	0		98-104-108 advmod ADV ← ADV	0			
+hdt-s7093	dev	ok	ok		1	0		123-166-170 advmod NOUN → ADV	0			
+hdt-s7100	dev	zero	full	zero	1	0			0			
+hdt-s7109	dev	zero	local		5	0		4-10-21 advmod ADV ← ADJ|76-79-85 case ADP ← NOUN	0	zero	11=zero	zero
+hdt-s7111	dev	limit	limit		0	0			0			
+hdt-s7146	dev	zero	local		2	0		0-20-53 nsubj:pass NOUN ← VERB	0			
+hdt-s7196	dev	ok	ok		1	0			0			
+hdt-s7209	dev	ok	ok		1	0			0			
+hdt-s7214	dev	ok	ok		1	0		154-168-171 aux VERB → AUX|45-49-167 mark SCONJ ← VERB	0			
+hdt-s7241	blind	ok	ok		1	0			0			
+hdt-s7292	dev	zero	local		3	0		27-40-50 advmod ADV ← NOUN|141-145-157 mark CCONJ ← ADJ	0	zero		zero
+hdt-s7327	dev	ok	ok		1	0			0			
+hdt-s7328	dev	ok	ok		1	0			0			
+hdt-s7346	dev	zero	local		7	0		14-27-31 flat PROPN → X|48-59-104 conj NOUN → VERB	1	zero		zero
+hdt-s7358	blind	lex	lex		0	0			0			
+hdt-s7371	dev	zero	gap		0	0	36-42		0	zero		zero
+hdt-s7380	control	zero	local		2	0		83-124-186 obl NOUN ← VERB|83-135-186 parataxis VERB → NOUN	0	zero		zero
+hdt-s7382	dev	ok	ok		1	0			0			
+hdt-s7392	dev	ok	ok		1	0			0			
+hdt-s7397	control	lex	lex		0	0			0			
+hdt-s7405	dev	ok	ok		1	0			0			
+hdt-s7413	dev	ok	ok		1	0			0			
+hdt-s7421	dev	zero	full	ok	1	0		66-72-109 case CCONJ ← NOUN	0			
+hdt-s7430	dev	ok	ok		1	0			0			
+hdt-s7435	dev	ok	ok		1	0		99-108-167 conj VERB → VERB	1			
+hdt-s7460	dev	zero	local		4	0		17-21-38 case ADP ← NOUN	0			
+hdt-s7461	dev	zero	local		4	0		145-160-178 amod ADJ ← NOUN	0			
+hdt-s7469	dev	ok	ok		1	0		56-63-77 conj X → PROPN	1			
+hdt-s7483	dev	zero	full	ok	1	0			0			
+hdt-s7497	dev	ok	ok		1	0		0-75-97 nsubj NOUN ← VERB|0-91-97 advmod VERB → ADJ	0			
+hdt-s7543	dev	zero	local		2	0		57-74-89 obl:arg NOUN ← VERB|57-87-89 mark VERB → PART|127-135-139 case NOUN → ADP	0	zero		zero
+hdt-s7561	blind	ok	ok		1	0			0			
+hdt-s7580	dev	ok	ok		1	0			0			
+hdt-s7607	control	ok	ok		1	0		66-72-85 nmod NOUN ← NOUN	0			
+hdt-s7615	dev	ok	ok		1	0			0			
+hdt-s7620	dev	zero	full	ok	1	0			0			
+hdt-s7631	dev	zero	full	zero	1	0		74-186-192 aux:pass VERB → AUX	1			
+hdt-s7639	dev	limit	limit		0	0			0			
+hdt-s7649	control	zero	local		4	0		0-76-82 nsubj NOUN ← VERB|117-121-132 det DET ← NOUN	0			
+hdt-s7655	dev	ok	ok		1	0		174-183-189 compound:prt ADP ← VERB	1			
+hdt-s7673	dev	zero	local		7	0		0-19-22 advmod ADJ → ADV|47-51-58 case CCONJ ← PROPN	1			
+hdt-s7688	dev	ok	ok		1	0			0			
+hdt-s7693	dev	ok	ok		1	0			0			
+hdt-s7709	dev	zero	local		2	0		27-41-105 csubj:pass VERB → VERB	0			
+hdt-s7740	dev	zero	full	zero	1	0			0			
+hdt-s7761	control	zero	local		3	0		68-72-91 case ADP ← NOUN	0			
+hdt-s7776	control	zero	gap		0	0	10-12		0			
+hdt-s7785	control	zero	gap		0	0	106-122		0			
+hdt-s7810	dev	zero	local		5	0		0-75-83 nsubj NOUN ← VERB|0-81-83 compound:prt VERB → ADP|100-109-114 advmod ADV ← NUM	0	zero		zero
+hdt-s7833	dev	ok	ok		1	0			0			
+hdt-s7873	dev	ok	ok		1	0			0			
+hdt-s7895	dev	ok	ok		1	0		100-105-124 advmod ADV ← NOUN	0			
+hdt-s7896	dev	ok	ok		1	0			0			
+hdt-s7911	dev	ok	ok		1	0			0			
+hdt-s7957	dev	zero	local		5	0		79-85-101 case ADP ← NOUN	0	zero	12=zero	zero
+hdt-s7960	dev	zero	full	zero	1	0			0			
+hdt-s7966	dev	lex	lex		0	0			0			
+hdt-s7975	control	limit	limit		0	0			0			
+hdt-s8002	blind	zero	local		2	0		0-44-139 nsubj X ← VERB	0			
+hdt-s8014	dev	ok	ok		1	0			0			
+hdt-s8034	blind	ok	ok		1	0		5-27-41 nsubj NOUN ← VERB|5-34-41 advmod VERB → ADV	0			
+hdt-s8036	dev	zero	local		3	0		11-21-39 conj NOUN → NOUN	0			
+hdt-s8061	dev	zero	partial		3	0			0			
+hdt-s8072	dev	zero	local		2	0		18-117-154 parataxis ADJ → VERB|0-12-112 advmod ADV ← ADJ	0			
+hdt-s8082	dev	ok	ok		1	0			0			
+hdt-s8093	dev	zero	local		3	0		28-46-54 appos X → NOUN|28-46-54 appos X → NOUN	0			
+hdt-s8134	dev	ok	ok		1	0			0			
+hdt-s8140	dev	ok	ok		1	0			0			
+hdt-s8146	dev	zero	local		3	0		15-25-123 conj ADJ → VERB|4-9-22 cop AUX ← ADJ	0			
+hdt-s8212	control	zero	full	ok	1	0		94-99-103 cop NOUN → AUX|34-63-98 nmod NOUN ← NOUN	0			
+hdt-s8225	dev	ok	ok		1	0			0			
+hdt-s8233	dev	zero	local		4	0		54-58-88 case CCONJ ← NOUN|93-106-120 amod ADJ ← NOUN	0	zero		zero
+hdt-s8253	blind	ok	ok		1	0			0			
+hdt-s8275	dev	zero	local		3	0		19-23-51 det DET ← NOUN|135-143-154 advmod ADV ← NOUN|174-177-190 case ADP ← NOUN|174-187-190 appos NOUN → NOUN	0	zero		zero
+hdt-s8290	dev	ok	ok		1	0		59-82-121 conj NOUN → VERB	0			
+hdt-s8305	dev	ok	ok		1	0			0			
+hdt-s8317	dev	zero	full	zero	1	0			0			
+hdt-s8333	control	zero	local		7	0		55-59-62 case ADP ← NOUN|83-87-94 conj NOUN → NOUN	1	zero	11=zero	zero
+hdt-s8355	dev	zero	full	ok	1	0		59-63-143 mark SCONJ ← VERB	0			
+hdt-s8361	dev	zero	full	zero	1	0			0			
+hdt-s8371	blind-repeat	ok	ok		1	0			0			
+hdt-s8427	blind	ok	ok		1	0		0-12-55 nsubj PROPN ← VERB|0-37-55 advcl VERB → ADJ	0			
+hdt-s8459	blind	ok	ok		1	0		0-15-20 advmod VERB → ADV	0			
+hdt-s8479	dev	zero	local		7	0		63-86-102 appos NOUN → X	0	zero		zero
+hdt-s8482	control	zero	local		8	0		165-169-179 det DET ← NOUN	0	zero		zero
+hdt-s8506	dev	zero	local		6	0		123-135-140 appos NOUN → NOUN|153-161-179 advmod ADV ← NOUN|190-197-246 conj NOUN → NOUN	0	zero		zero
+hdt-s8544	dev	ok	ok		1	0			0			
+hdt-s8547	dev	zero	full	ok	1	0		35-64-71 appos NOUN → X|87-94-149 xcomp NOUN → VERB|72-80-91 advmod ADV ← NOUN	0			
+hdt-s8554	dev	zero	gap		0	0	8-11		0			
+hdt-s8579	blind	zero	local		3	0		27-32-35 flat X → X	1			
+hdt-s8583	blind	zero	local		5	0		70-75-116 amod ADJ ← NOUN	0	zero		zero
+hdt-s8614	control	limit	limit		0	0			0			
+hdt-s8628	dev	ok	ok		1	0			0			
+hdt-s8677	dev	limit	limit		0	0			0			
+hdt-s8679	dev	zero	gap		0	0	21-24		0			
+hdt-s8704	dev	zero	local		5	0		101-125-135 advmod ADJ ← ADJ	0			
+hdt-s8709	dev	zero	local		2	0		0-5-9 advmod ADV ← SCONJ	0			
+hdt-s8714	dev	ok	ok		1	0			0			
+hdt-s8727	dev	ok	ok		1	0		20-25-83 mark SCONJ ← VERB	0			
+hdt-s8786	dev	zero	local		5	0		62-66-80 advmod ADV ← NOUN|105-110-125 advmod ADV ← NOUN|126-132-155 case ADP ← NOUN	0	zero		zero
+hdt-s8796	dev	zero	local		2	0		42-82-92 obl NOUN ← VERB	0	zero		zero
+hdt-s8828	blind	ok	ok		1	0			0			
+hdt-s8839	dev	ok	ok		1	0			0			
+hdt-s8847	dev	lex	lex		0	0			0			
+hdt-s8849	dev	zero	full	zero	1	0			0			
+hdt-s8854	dev	zero	local		4	0		87-95-232 ccomp NOUN → ADJ	0	zero		zero
+hdt-s8875	dev	ok	ok		1	0		26-31-50 advmod ADV ← NOUN	0			
+hdt-s8885	dev	ok	ok		1	0		0-10-24 nsubj PROPN ← AUX|0-14-24 advmod AUX → ADJ	0			
+hdt-s8897	dev	ok	ok		1	0		0-86-92 advcl VERB ← VERB|0-90-92 nsubj VERB → PRON	0			
+hdt-s8909	dev	ok	ok		1	0			0			
+hdt-s8938	dev	ok	ok		1	0			0			
+hdt-s9029	control	limit	limit		0	0			0			
+hdt-s9070	blind	zero	local		3	0		0-96-102 obl NOUN ← VERB	1	zero		zero
+hdt-s9076	dev	zero	local		3	0		0-5-45 advmod ADV ← NOUN|72-78-97 nmod PRON → NOUN	0	zero		zero
+hdt-s9080	blind	ok	ok		1	0			0			
+hdt-s9084	dev	ok	ok		1	0			0			
+hdt-s9113	dev	zero	local		4	0		90-100-120 amod ADJ ← NOUN	1	zero		zero
+hdt-s9149	blind	zero	local		4	0		39-45-46 advmod ADJ ← NUM	0			
+hdt-s9151	dev	ok	ok		1	0		12-17-21 advmod NUM → ADV|142-148-167 nummod NUM ← NOUN|142-158-167 nmod NOUN → NOUN	1			
+hdt-s9154	dev	ok	ok		1	0		44-48-62 cc CCONJ ← AUX|44-55-62 advmod AUX → ADV	1			
+hdt-s9156	control	zero	full	zero	1	0			0			
+hdt-s9178	dev	zero	full	ok	1	0			0			
+hdt-s9203	dev	zero	local		8	0		18-35-52 appos NOUN → NOUN|88-92-108 det DET ← NOUN|92-109-130 appos NOUN → NOUN|166-173-215 mark SCONJ ← ADJ	0	zero		zero
+hdt-s9212	dev	zero	local		6	0		0-14-24 advmod ADJ → ADV|49-53-62 det DET ← ADJ|67-71-80 det DET ← ADJ	0			
+hdt-s9220	control	zero	full	zero	1	0			0			
+hdt-s9249	dev	zero	local		2	0		0-5-8 case ADV → CCONJ	0			
+hdt-s9265	blind	ok	ok		1	0			0			
+hdt-s9278	dev	zero	local		2	0		0-25-31 nsubj NOUN ← VERB	1	zero		zero
+hdt-s9289	dev	ok	ok		1	0		120-128-132 advmod ADV ← NUM	0			
+hdt-s9304	dev	zero	full	ok	1	0		0-15-24 nsubj NOUN ← VERB|0-21-24 advmod VERB → ADV|30-35-58 mark SCONJ ← VERB|85-88-94 nsubj ADV → DET	0			
+hdt-s9306	dev	zero	full	ok	1	0			0			
+hdt-s9317	dev	zero	local		2	0		42-51-95 conj VERB → VERB	0			
+hdt-s9329	dev	zero	local		2	0		0-8-41 nsubj:pass DET ← VERB	0			
+hdt-s9341	dev	zero	full	ok	1	0			0			
+hdt-s9353	dev	ok	ok		1	0			0			
+hdt-s9357	dev	zero	local		2	0		0-4-9 nsubj NOUN ← VERB	0	zero		zero
+hdt-s9386	control	zero	local		7	0		103-106-114 nsubj PRON ← AUX|103-110-114 advmod AUX → ADV|129-135-145 advmod ADV ← ADJ|171-176-184 advmod ADV ← NOUN	0			
+hdt-s9387	dev	ok	ok		1	0			0			
+hdt-s9413	control	ok	ok		1	0		45-50-74 advmod ADV ← NOUN	0			
+hdt-s9435	dev	ok	ok		1	0		0-31-64 nsubj NOUN ← VERB|0-48-64 advmod VERB → ADJ	0			
+hdt-s9453	dev	zero	local		4	0		50-57-80 advmod ADJ ← NOUN	0	zero		zero
+hdt-s9476	control	zero	local		3	0		37-40-47 case ADP ← NOUN	0	zero	7=ok	zero
+hdt-s9496	dev	zero	local		3	0		17-28-58 advmod ADJ ← NOUN|91-94-100 appos NOUN → NOUN	0	zero		zero
+hdt-s9556	control	zero	local		3	0		8-17-25 nsubj VERB → PROPN	0			
+hdt-s9578	dev	ok	ok		1	0			0			
+hdt-s9588	blind	ok	ok		1	0			0			
+hdt-s9619	dev	zero	gap		0	0	14-17		0			
+hdt-s9625	dev	zero	local		2	0		0-14-87 nsubj NOUN ← VERB|0-28-87 ccomp VERB → VERB	0	zero		zero
+hdt-s9633	dev	ok	ok		1	0		16-21-45 advmod ADV ← NOUN	0			
+hdt-s9641	control	ok	ok		1	0			0			
+hdt-s9653	dev	zero	local		4	0		19-25-80 conj NOUN → NOUN	0			
+hdt-s9669	dev	ok	ok		1	0		0-13-20 obl PROPN ← VERB|0-18-20 nsubj VERB → PRON	0			
+hdt-s9673	blind	zero	local		2	0		0-26-32 obl NOUN ← VERB|37-42-49 advmod ADV ← PROPN	0	zero		zero
+hdt-s9721	dev	zero	local		4	0		0-6-14 advmod ADV ← VERB|0-12-14 nsubj VERB → PRON|54-58-68 case ADP ← NOUN	1	zero	12=zero	zero
+hdt-s9744	dev	ok	ok		1	0			0			
+hdt-s9751	dev	ok	ok		1	0			0			
+hdt-s9817	control	ok	ok		1	0			0			
+hdt-s9837	dev	zero	full	zero	1	0		11-15-43 case CCONJ ← NOUN|52-60-64 advmod ADV ← NUM	0			
+hdt-s9898	control	zero	local		2	0		0-21-46 nsubj NOUN ← VERB|0-38-46 obj VERB → NOUN	0	zero		
+hdt-s9929	dev	zero	full	zero	1	0			0			
+hdt-s9931	dev	zero	local		4	0		9-17-42 acl NOUN → VERB|122-130-143 conj NOUN → NOUN	0	limit		zero
+hdt-s102054	dev	zero	local		5	0		80-95-103 obl NOUN ← ADJ	0	zero		zero
+hdt-s102073	dev	ok	ok		1	0			0			
+hdt-s102080	dev	ok	ok		1	0			0			
+hdt-s102107	dev	limit	limit		0	0			0			
+hdt-s102124	dev	ok	ok		1	0			0			
+hdt-s102177	dev	ok	ok		1	0			0			
+hdt-s102216	dev	zero	partial		2	0			0			
+hdt-s102235	dev	ok	ok		1	0			0			
+hdt-s102244	dev	ok	ok		1	0		59-67-109 conj NOUN → NOUN	0			
+hdt-s102250	control	zero	local		4	0		155-161-193 appos NOUN → NOUN	0	zero		zero
+hdt-s102265	dev	zero	local		5	0		15-25-29 nsubj VERB → PROPN|43-47-55 det DET ← NOUN	0	zero		zero
+hdt-s102289	dev	zero	local		3	0		66-71-128 mark SCONJ ← ADJ|180-185-262 mark SCONJ ← VERB|272-283-296 nsubj VERB → PROPN	1			
+hdt-s102322	dev	zero	local		4	0		16-30-35 nummod NOUN ← NOUN|41-56-65 nummod NOUN ← NOUN	2			
+hdt-s102325	dev	ok	ok		1	0		25-35-57 nmod DET ← NOUN	0			
+hdt-s102326	dev	zero	local		3	0		70-98-114 nsubj NOUN ← AUX|70-105-114 advmod AUX → ADV|124-127-132 case ADP ← NOUN	0	zero	22=zero	zero
+hdt-s102328	dev	zero	local		4	0		29-33-54 case ADP ← NOUN|88-107-116 flat:name NOUN → PROPN	0	zero		zero
+hdt-s102353	control	zero	local		2	0		0-7-31 compound:prt ADP ← VERB|0-12-31 obj VERB → NOUN	0			
+hdt-s102387	dev	zero	local		3	0		18-22-30 det DET ← NOUN	0	ok		zero
+hdt-s102418	dev	zero	local		2	0		0-9-11 advmod ADV ← NUM	0			
+hdt-s102428	dev	ok	ok		1	0			0			
+hdt-s102478	dev	zero	gap		0	0	66-75		0	ok		zero
+hdt-s102496	blind	zero	local		2	0		56-60-62 case ADP ← ADP	0			
+hdt-s102567	dev	zero	full	zero	1	0		0-10-45 advmod ADJ ← VERB|0-18-45 nsubj VERB → PRON	0			
+hdt-s102600	dev	ok	ok		1	0			0			
+hdt-s102604	blind	ok	ok		1	0			0			
+hdt-s102611	dev	zero	local		2	0		10-14-31 case CCONJ ← NOUN|47-51-69 advmod ADV ← NOUN	0	zero		zero
+hdt-s102620	dev	ok	ok		1	0			0			
+hdt-s102624	dev	zero	local		2	0		0-30-81 advcl VERB ← VERB	0			
+hdt-s102627	dev	limit	limit		0	0			0			
+hdt-s102635	blind	ok	ok		1	0			0			
+hdt-s102666	dev	zero	local		3	0		158-162-173 case CCONJ ← NOUN	0	zero		zero
+hdt-s102684	control	zero	full	zero	1	0			0			
+hdt-s102687	dev	limit	limit		0	0			0			
+hdt-s102707	dev	ok	ok		1	0		176-180-185 case ADP ← NOUN	0			
+hdt-s102713	dev	zero	local		0	0		59-64-86 nmod NOUN → NOUN|216-223-253 amod ADJ ← NOUN	0	zero		zero
+hdt-s102746	dev	ok	ok		1	0		0-8-19 nsubj NOUN ← VERB|0-14-19 advmod VERB → ADV|20-25-33 advmod ADV ← PROPN	0			
+hdt-s102766	dev	ok	ok		1	0			0			
+hdt-s102819	blind	zero	full	zero	1	0			0			
+hdt-s102830	dev	zero	gap		0	0	79-81|82-85|110-114		0			
+hdt-s102831	blind	lex	lex		0	0			0			
+hdt-s102847	dev	zero	local		2	0		57-79-133 advcl VERB → VERB	0			
+hdt-s102906	dev	zero	local		8	0		0-10-17 advmod ADJ ← VERB|10-35-47 obj VERB → ADJ|0-15-17 nsubj VERB → PRON|123-131-174 obj NOUN ← VERB|177-182-186 advmod ADV ← SCONJ	0			
+hdt-s102913	dev	zero	local		2	0		0-8-19 advmod ADV ← NOUN	0	zero		zero
+hdt-s102930	dev	limit	limit		0	0			0			
+hdt-s102958	dev	zero	full	zero	1	0			0			
+hdt-s102974	dev	ok	ok		1	0			0			
+hdt-s102983	dev	zero	local		2	0		92-157-166 obl NOUN ← VERB	1	zero		zero
+hdt-s103024	dev	zero	full	zero	1	0		67-75-79 aux VERB → AUX	1			
+hdt-s103037	dev	ok	ok		1	0			0			
+hdt-s103061	blind	zero	local		3	0		68-75-88 advmod ADJ ← ADJ	0			
+hdt-s103085	blind	zero	local		4	0		17-23-36 conj NOUN → NOUN	0			
+hdt-s103116	dev	zero	local		5	0		127-144-159 advmod ADV ← VERB	0			
+hdt-s103117	dev	zero	local		2	0		20-25-48 nsubj VERB → NOUN	0			
+hdt-s103123	dev	zero	local		5	0		0-30-45 nsubj NOUN ← VERB|69-82-87 nummod NOUN ← NOUN|144-155-221 ccomp VERB → VERB	1	zero		zero
+hdt-s103126	dev	zero	local		5	0		38-51-56 nummod NOUN ← NOUN|117-121-125 det DET ← NOUN|121-131-139 appos NOUN → NOUN	2	zero		zero
+hdt-s103197	control	lex	lex		0	0			0			
+hdt-s103204	dev	zero	full	zero	1	0		0-72-82 ccomp VERB ← VERB|0-78-82 obj VERB → PRON	0			
+hdt-s103229	dev	zero	local		3	0		59-63-77 det DET ← PROPN|59-70-77 flat PROPN → X	1			
+hdt-s103232	dev	ok	ok		1	0		0-5-16 nsubj PROPN ← VERB|0-12-16 advmod VERB → ADV	1			
+hdt-s103256	blind	zero	local		9	0		105-108-111 case ADP ← PROPN|256-269-278 amod ADJ ← NOUN|321-328-355 conj VERB → VERB	2	zero		zero
+hdt-s103278	dev	zero	gap		0	0	23-31		0			
+hdt-s103290	dev	ok	ok		1	0			0			
+hdt-s103295	dev	ok	ok		1	0			0			
+hdt-s103297	dev	zero	gap		0	0	263-275		0			
+hdt-s103305	dev	zero	local		4	0		28-61-70 amod ADJ ← NOUN|61-71-102 appos NOUN → NOUN	0	zero		zero
+hdt-s103358	dev	zero	local		0	0		18-22-34 case ADP ← NOUN	0	zero		zero
+hdt-s103375	dev	limit	limit		0	0			0			
+hdt-s103377	dev	ok	ok		1	0			0			
+hdt-s103384	dev	zero	local		2	0		30-41-51 conj NOUN → NOUN|22-26-40 advmod ADV ← NOUN	1	zero		
+hdt-s103420	dev	ok	ok		1	0			0			
+hdt-s103431	dev	zero	local		5	0		0-8-66 mark SCONJ ← VERB|119-126-135 flat PROPN → X	1			
+hdt-s103433	dev	ok	ok		1	0		11-16-37 advmod ADV ← NOUN|85-89-93 case ADP ← NOUN	0			
+hdt-s103445	dev	zero	local		7	0		12-16-21 det DET ← X|16-22-30 flat X → X	0			
+hdt-s103446	dev	zero	local		6	0		106-110-115 det DET ← X|110-116-124 flat X → X	0			
+hdt-s103496	dev	zero	gap		0	0	40-43|44-51|52-58		0			
+hdt-s103498	blind	ok	ok		1	0			0			
+hdt-s103510	dev	zero	local		3	0		4-13-22 amod ADJ ← NOUN	1	zero		zero
+hdt-s103539	blind	zero	gap		0	0	51-53		0			
+hdt-s103588	control	lex	lex		0	0			0			
+hdt-s103612	dev	zero	local		3	0		163-181-190 advmod ADJ ← VERB|181-191-197 aux:pass VERB → AUX	0			
+hdt-s103637	blind	zero	full	zero	1	0			0			
+hdt-s103689	control	ok	ok		1	0		26-35-50 advmod ADJ ← NOUN|92-97-114 advmod ADV ← NOUN	0			
+hdt-s103737	dev	zero	local		2	0		0-14-38 amod ADJ ← NOUN|0-22-38 obl NOUN → PROPN	0			
+hdt-s103740	dev	zero	local		5	0		46-53-61 det DET ← X	1			
+hdt-s103760	dev	zero	local		2	0		105-110-133 case ADP ← NOUN	0	zero		zero
+hdt-s103770	dev	ok	ok		1	0			0			
+hdt-s103772	dev	zero	gap		0	0	148-155		0			
+hdt-s103775	dev	ok	ok		1	0			0			
+hdt-s103794	dev	ok	ok		1	0		115-119-139 advmod ADV ← NOUN	0			
+hdt-s103817	blind	ok	ok		1	0			0			
+hdt-s103844	dev	ok	ok		1	0		0-9-23 advmod ADV ← VERB|0-20-23 nsubj VERB → PRON|66-71-132 mark SCONJ ← VERB|142-147-160 mark SCONJ ← VERB	2			
+hdt-s103858	control	zero	local		2	0		91-97-122 aux AUX ← VERB	1			
+hdt-s103869	dev	zero	partial		2	0			0			
+hdt-s103875	dev	ok	ok		1	0			0			
+hdt-s103889	dev	ok	ok		1	0			0			
+hdt-s103916	dev	zero	full	zero	1	0			0			
+hdt-s103931	dev	zero	local		7	0		8-22-31 amod ADJ ← NOUN|133-142-145 aux:pass VERB → AUX	2	zero		zero
+hdt-s103945	blind	ok	ok		1	0			0			
+hdt-s103950	dev	zero	local		2	0		0-10-17 obl:arg PROPN ← VERB|0-15-17 nsubj VERB → PRON|91-101-142 advmod ADV ← NOUN	0	zero		zero
+hdt-s103957	dev	zero	local		4	0		8-19-39 appos NOUN → NOUN	0	zero		zero
+hdt-s103962	control	limit	limit		0	0			0			
+hdt-s103985	dev	zero	local		9	0		90-109-119 amod ADJ ← NOUN|149-153-161 det DET ← NOUN	1	zero		zero
+hdt-s103987	blind	ok	ok		1	0			0			
+hdt-s103999	control	zero	local		2	0		57-69-73 obl NOUN ← ADV	0			
+hdt-s104004	blind	zero	gap		0	0	57-61		0			
+hdt-s104006	control	lex	lex		0	0			0			
+hdt-s104021	blind	zero	gap		0	0	104-108		0			
+hdt-s104023	dev	zero	local		3	0		4-13-19 amod ADJ ← NOUN	1	zero		zero
+hdt-s104024	dev	zero	local		5	0		69-77-93 flat:name NOUN → PROPN|122-136-158 appos NOUN → NOUN	0	zero		zero
+hdt-s104027	dev	zero	local		4	0		0-60-77 obl NOUN ← VERB|0-73-77 expl:pv VERB → PRON|157-161-166 det DET ← NOUN|161-168-183 conj NOUN → NOUN	0	zero		zero
+hdt-s104081	control	zero	local		2	0		87-116-163 conj NOUN → PROPN	0			
+hdt-s104085	dev	zero	local		3	0		91-95-165 case ADP ← NOUN|91-124-165 conj NOUN → NOUN	1	zero		zero
+hdt-s104095	blind	ok	ok		1	0			0			
+hdt-s104110	dev	ok	ok		1	0			0			
+hdt-s104146	dev	zero	gap		0	0	124-130		0	zero		zero
+hdt-s104165	dev	zero	full	zero	1	0			0			
+hdt-s104176	blind	zero	full	ok	1	0		30-37-44 advmod ADV ← ADV	0			
+hdt-s104216	dev	zero	gap		0	0	0-6		0			
+hdt-s104233	blind	zero	local		3	0		0-4-12 det DET ← X|4-13-20 flat X → X	0			
+hdt-s104236	dev	ok	ok		1	0			0			
+hdt-s104280	control	lex	lex		0	0			0			
+hdt-s104320	dev	ok	ok		1	0			0			
+hdt-s104334	dev	ok	ok		1	0			0			
+hdt-s104356	dev	zero	local		2	0		21-24-51 obj PRON ← VERB	0			
+hdt-s104365	blind	zero	partial		2	0			0			
+hdt-s104376	dev	ok	ok		1	0			0			
+hdt-s104384	control	ok	ok		1	0			0			
+hdt-s104420	dev	ok	ok		1	0		15-22-40 advmod ADJ ← NOUN	0			
+hdt-s104435	dev	zero	local		4	0		0-12-27 obl NOUN ← VERB|12-28-56 obj VERB → NOUN|0-17-27 nsubj VERB → NOUN	0	zero		zero
+hdt-s104437	control	zero	local		4	0		52-67-88 obl NOUN ← VERB|52-84-88 nsubj VERB → DET	0	zero		zero
+hdt-s104438	control	lex	lex		0	0			0			
+hdt-s104460	dev	zero	local		2	0		3-10-80 csubj VERB → VERB	0			
+hdt-s104479	dev	ok	ok		1	0		39-44-57 advmod ADV ← NOUN	0			
+hdt-s104482	dev	zero	local		4	0		33-37-42 case ADP ← NOUN|37-44-67 conj NOUN → PROPN	0			
+hdt-s104499	dev	zero	local		3	0		61-65-91 case ADP ← NOUN	1			
+hdt-s104540	dev	ok	ok		1	0		43-54-66 nsubj NOUN ← AUX|43-58-66 advmod AUX → ADJ	0			
+hdt-s104553	dev	zero	local		4	0		107-112-116 case ADP ← NOUN	0	zero	18=zero	zero
+hdt-s104557	control	zero	full	zero	1	0			0			
+hdt-s104560	dev	zero	local		4	0		34-38-41 det DET ← X|38-42-49 flat X → X	0			
+hdt-s104585	blind	zero	local		5	0		27-31-36 case ADP ← NOUN|37-41-72 case ADP ← X|37-60-72 flat X → X|100-107-135 nmod NOUN → NOUN|140-144-146 case ADP ← ADP	0	zero	6=zero	zero
+hdt-s104588	dev	zero	local		4	0		59-62-66 case ADP ← NOUN|71-85-94 nummod NOUN ← NOUN|150-156-160 advmod NOUN → ADV	1	zero	9=zero	zero
+hdt-s104589	blind	ok	ok		1	0			0			
+hdt-s104593	dev	zero	local		4	0		61-69-80 amod ADJ ← NOUN|69-82-99 conj NOUN → NOUN	0			
+hdt-s104615	dev	ok	ok		1	0			0			
+hdt-s104651	dev	zero	local		4	0		0-21-119 obl NOUN ← VERB|164-178-182 nummod NOUN ← NOUN	1	zero		zero
+hdt-s104692	dev	zero	local		4	0		0-36-64 nsubj DET ← VERB|71-79-84 flat:name PROPN → PROPN	1			
+hdt-s104702	dev	ok	ok		1	0			0			
+hdt-s104738	blind	ok	ok		1	0			0			
+hdt-s104748	dev	ok	ok		1	0			0			
+hdt-s104756	dev	zero	local		5	0		0-33-70 xcomp VERB ← AUX|139-151-155 amod ADJ ← NOUN|156-160-168 det DET ← NOUN	0	zero		zero
+hdt-s104758	dev	zero	local		2	0		74-84-173 conj NOUN → NOUN|55-59-81 case CCONJ ← NOUN	0	zero		zero
+hdt-s104768	dev	zero	local		2	0		43-48-89 mark SCONJ ← ADJ	0			
+hdt-s104808	dev	zero	full	ok	1	0		9-21-27 case NOUN → ADP	0			
+hdt-s104817	blind	zero	local		2	0		19-60-82 conj NOUN → NOUN	1	zero		
+hdt-s104818	dev	ok	ok		1	0			0			
+hdt-s104823	dev	zero	local		2	0		0-28-80 obl NOUN ← VERB	0	zero		zero
+hdt-s104831	dev	limit	limit		0	0			0			
+hdt-s104850	dev	ok	ok		1	0			0			
+hdt-s104866	dev	zero	local		7	0		0-9-11 appos NOUN → NOUN|25-31-41 amod ADJ ← X|31-42-48 appos X → NOUN	2			
+hdt-s104884	blind	zero	local		9	0		26-39-52 nmod PROPN → NOUN	0	zero		zero
+hdt-s104897	dev	ok	ok		1	0			0			
+hdt-s104906	dev	ok	ok		1	0		0-34-64 nsubj NOUN ← VERB	0			
+hdt-s104915	dev	ok	ok		1	0		0-44-53 nsubj NOUN ← VERB|0-48-53 advmod VERB → ADV	0			
+hdt-s104919	dev	ok	ok		1	0			0			
+hdt-s104925	dev	zero	local		2	0		0-19-27 nsubj NOUN ← VERB	0			
+hdt-s104970	control	zero	full	zero	1	0			0			
+hdt-s104983	dev	zero	local		2	0		10-15-30 advmod ADV ← NOUN|52-56-59 case CCONJ ← PROPN|56-69-76 conj PROPN → PROPN	1	zero		zero
+hdt-s104984	dev	zero	local		3	0		21-26-42 advmod ADV ← NOUN|45-48-56 expl PRON ← AUX|45-52-56 advmod AUX → ADV	0	zero		zero
+hdt-s105016	dev	zero	gap		0	0	18-21		0			
+hdt-s105035	dev	ok	ok		1	0			0			
+hdt-s105128	dev	ok	ok		1	0			0			
+hdt-s105130	dev	ok	ok		1	0			0			
+hdt-s105138	control	zero	local		2	0		49-53-93 det DET ← NOUN|49-66-93 appos NOUN → NOUN	0	zero		zero
+hdt-s105163	dev	zero	gap		0	0	81-86		0			
+hdt-s105166	blind	lex	lex		0	0			0			
+hdt-s105172	blind	ok	ok		1	0			0			
+hdt-s105186	control	ok	ok		1	0		60-67-72 appos NOUN → NOUN	0			
+hdt-s105256	blind	ok	ok		1	0		8-108-121 obj VERB → NOUN	0			
+hdt-s105259	dev	ok	ok		1	0			0			
+hdt-s105269	dev	ok	ok		1	0		0-9-19 advmod ADV ← VERB|0-17-19 nsubj VERB → PRON	0			
+hdt-s105277	control	lex	lex		0	0			0			
+hdt-s105330	dev	zero	local		7	0		34-37-41 case ADP ← NOUN|46-60-66 nummod NOUN ← NOUN	1	zero	8=zero	zero
+hdt-s105333	dev	zero	gap		0	0	192-196		0			
+hdt-s105388	dev	ok	ok		1	0		29-32-36 case ADP ← ADV|45-49-71 case CCONJ ← NOUN	0			
+hdt-s105440	dev	zero	full	zero	1	0		36-41-50 advmod ADV ← PROPN	0			
+hdt-s105453	dev	zero	local		5	0		26-33-39 flat PROPN → X|74-85-92 obj AUX → NOUN	0			
+hdt-s105459	dev	zero	local		4	0		106-117-132 nsubj NOUN ← VERB|106-128-132 advmod VERB → ADV|138-145-160 conj NOUN → NOUN	0	zero		zero
+hdt-s105463	blind	ok	ok		1	0			0			
+hdt-s105468	dev	ok	ok		1	0			0			
+hdt-s105481	dev	zero	local		4	0		20-30-35 obl NOUN ← VERB	0			
+hdt-s105496	dev	zero	full	zero	1	0		0-41-50 nsubj NOUN ← VERB|0-46-50 obj VERB → PRON	1			
+hdt-s105497	dev	ok	ok		1	0		0-53-59 xcomp VERB ← VERB|53-60-64 obj VERB → PRON	0			
+hdt-s105508	blind	lex	lex		0	0			0			
+hdt-s105538	blind	limit	limit		0	0			0			
+hdt-s105544	dev	ok	ok		1	0			0			
+hdt-s105613	dev	zero	local		2	0		10-22-39 obj VERB → NOUN	0			
+hdt-s105694	dev	zero	local		3	0		50-53-82 case ADP ← NOUN|40-50-59 nmod DET ← NOUN|50-60-82 appos NOUN → NOUN	0	zero		zero
+hdt-s105701	dev	zero	local		2	0		0-17-47 advmod ADV ← VERB|0-22-47 nsubj VERB → NOUN|48-52-67 advmod ADV ← NOUN	0	zero		
+hdt-s105724	dev	ok	ok		1	0			0			
+hdt-s105752	dev	zero	gap		0	0	107-109		0			
+hdt-s105763	dev	zero	gap		0	0	171-173		0			
+hdt-s105768	dev	limit	limit		0	0			0			
+hdt-s105769	dev	ok	ok		1	0			0			
+hdt-s105776	dev	ok	ok		1	0			0			
+hdt-s105794	dev	ok	ok		1	0			0			
+hdt-s105808	dev	zero	local		3	0		11-17-24 advmod ADV ← NOUN|17-25-29 cop NOUN → AUX	0			
+hdt-s105813	dev	zero	local		6	0		106-110-116 case ADP ← PROPN	0			
+hdt-s105839	dev	ok	ok		1	0			0			
+hdt-s105845	dev	zero	local		5	0		17-21-31 case ADP ← DET|40-51-95 obl NOUN ← VERB	0	zero		zero
+hdt-s105909	control	zero	gap		0	0	106-112		0			
+hdt-s105913	control	zero	full	zero	1	0			0			
+hdt-s105930	dev	ok	ok		1	0			0			
+hdt-s105977	dev	zero	local		4	0		0-67-74 nsubj PROPN ← VERB|83-89-94 flat X → X	1			
+hdt-s105991	dev	ok	ok		1	0			0			
+hdt-s106008	dev	lex	lex		0	0			0			
+hdt-s106009	control	ok	ok		1	0			0			
+hdt-s106019	dev	ok	ok		1	0			0			
+hdt-s106033	dev	ok	ok		1	0			0			
+hdt-s106047	dev	zero	local		0	0		82-86-94 cc CCONJ ← PROPN	0			
+hdt-s106077	dev	zero	local		2	0		0-17-39 obl NOUN ← VERB|0-27-39 advmod VERB → ADV|88-92-97 case CCONJ ← PROPN	0	zero		zero
+hdt-s106088	dev	zero	gap		0	0	99-112		0			
+hdt-s106111	blind	ok	ok		1	0		37-45-83 obj VERB → NOUN|89-114-122 obl NOUN ← VERB|114-123-125 nsubj VERB → PRON	0			
+hdt-s106114	blind	zero	local		2	0		0-21-59 nsubj NOUN ← VERB|0-28-59 obj VERB → NOUN	1	zero		zero
+hdt-s106134	control	ok	ok		1	0			0			
+hdt-s106140	dev	zero	local		2	0		37-73-127 obl NOUN ← VERB	0	zero		zero
+hdt-s106164	dev	zero	local		4	0		123-127-164 det DET ← NOUN|118-123-149 advmod ADV ← NOUN|123-150-164 conj NOUN → NOUN	1	zero		zero
+hdt-s106167	dev	zero	local		5	0		0-12-16 obj NOUN ← VERB|147-154-159 det DET ← NOUN|154-161-189 conj NOUN → NOUN	0			
+hdt-s106169	dev	ok	ok		1	0		3-24-28 advmod ADJ → ADV	0			
+hdt-s106170	dev	zero	local		2	0		35-48-115 nmod NOUN → X	1	zero		zero
+hdt-s106172	control	lex	lex		0	0			0			
+hdt-s106197	dev	ok	ok		1	0			0			
+hdt-s106203	dev	zero	full	ok	1	0			0			
+hdt-s106258	control	ok	ok		1	0			0			
+hdt-s106274	dev	zero	local		2	0		133-137-147 case CCONJ ← NOUN	0	zero		zero
+hdt-s106301	dev	ok	ok		1	0			0			
+hdt-s106303	dev	zero	local		3	0		13-27-35 flat PROPN → X	0			
+hdt-s106360	dev	zero	local		3	0		125-129-145 det DET ← NOUN	0	ok		zero
+hdt-s106377	dev	zero	local		3	0		0-37-60 ccomp ADJ ← VERB|37-66-85 nsubj VERB → NOUN|0-46-60 advmod VERB → ADV	0			
+hdt-s106400	control	lex	lex		0	0			0			
+hdt-s106403	control	zero	partial		5	0			0			
+hdt-s106435	dev	ok	ok		1	0			0			
+hdt-s106451	control	lex	lex		0	0			0			
+hdt-s106467	dev	zero	local		2	0		0-28-36 nsubj NOUN ← VERB	0			
+hdt-s106475	dev	zero	local		2	0		0-41-48 advcl VERB ← VERB	1			
+hdt-s106479	dev	ok	ok		1	0			0			
+hdt-s106480	dev	zero	local		4	0		0-4-27 det DET ← NOUN	1	zero		zero
+hdt-s106490	control	ok	ok		1	0			0			
+hdt-s106495	dev	ok	ok		1	0			0			
+hdt-s106532	dev	ok	ok		1	0			0			
+hdt-s106545	dev	zero	local		3	0		20-29-46 conj ADJ → ADJ	0			
+hdt-s106584	control	zero	local		3	0		0-15-23 nsubj NOUN ← VERB|15-24-40 obj VERB → NOUN	0			
+hdt-s106619	dev	zero	local		3	0		18-43-50 nmod PROPN ← NOUN|112-126-220 conj VERB → VERB	1	zero		zero
+hdt-s106629	dev	ok	ok		1	0		0-13-26 nsubj NOUN ← VERB|0-21-26 advmod VERB → ADV|31-47-64 conj NOUN → NOUN	0			
+hdt-s106684	control	ok	ok		1	0			0			
+hdt-s106692	dev	zero	local		8	0		23-26-38 case ADP ← NOUN|45-64-70 flat X → X|83-89-160 case ADP ← X|83-116-160 appos X → NOUN	0	zero		zero
+hdt-s106703	dev	zero	local		3	0		40-46-73 appos NOUN → PROPN|28-32-43 advmod ADV ← NOUN	0			
+hdt-s106732	dev	ok	ok		1	0			0			
+hdt-s106763	dev	zero	local		2	0		14-30-102 xcomp VERB → VERB	0			
+hdt-s106774	dev	ok	ok		1	0			0			
+hdt-s106780	dev	zero	local		2	0		0-3-16 advmod ADV ← VERB|0-12-16 obj VERB → PRON|121-167-197 appos NOUN → PROPN	0	zero		zero
+hdt-s106793	blind	ok	ok		1	0			0			
+hdt-s106825	dev	zero	full	ok	1	0			0			
+hdt-s106862	dev	zero	local		2	0		32-40-74 advmod ADV ← NOUN|80-89-104 advmod ADV ← NOUN	0	zero		zero
+hdt-s106875	blind	zero	local		0	0		5-11-21 case ADP ← NOUN|22-54-63 obl VERB → DET|108-112-121 case ADP ← NOUN|123-128-140 cc CCONJ ← PROPN	1			
+hdt-s106879	dev	ok	ok		1	0			0			
+hdt-s106885	dev	zero	local		3	0		62-110-127 acl NOUN → VERB	0	zero		zero
+hdt-s106897	dev	ok	ok		1	0			0			
+hdt-s106912	dev	zero	local		2	0		36-44-240 nmod NOUN → NOUN	0	zero		zero
+hdt-s106929	control	zero	full	zero	1	0			0			
+hdt-s106969	dev	zero	local		0	0		4-9-20 case ADP ← PROPN|4-16-20 flat PROPN → X|61-65-75 case ADP ← NOUN|169-173-186 case ADP ← NOUN|187-191-198 case ADP ← NOUN	0	zero	11=zero	zero
+hdt-s106983	blind	zero	local		3	0		25-30-55 obj PROPN ← VERB	0			
+hdt-s107016	control	lex	lex		0	0			0			
+hdt-s107020	dev	zero	local		7	0		29-44-91 obj NOUN ← VERB	0			
+hdt-s107023	control	zero	full	ok	1	0		36-41-65 mark SCONJ ← VERB	0			
+hdt-s107034	dev	zero	local		3	0		23-36-43 amod ADJ ← NOUN	1	zero		zero
+hdt-s107057	dev	ok	ok		1	0			0			
+hdt-s107068	dev	zero	local		5	0		15-17-23 nummod NUM ← NOUN|83-86-94 case ADP ← NOUN	1	zero	18=limit	zero
+hdt-s107083	dev	zero	partial		9	0			0			
+hdt-s107097	blind	zero	partial		7	0			0			
+hdt-s107140	dev	ok	ok		1	0		63-69-91 conj NOUN → NOUN	0			
+hdt-s107154	dev	ok	ok		1	0			0			
+hdt-s107164	dev	zero	local		3	0		0-19-35 obl PROPN ← VERB|0-31-35 obj VERB → PRON|48-52-65 case ADP ← NOUN	0	zero	10=ok	zero
+hdt-s107185	dev	ok	ok		1	0			0			
+hdt-s107233	dev	zero	local		2	0		0-16-107 nsubj NOUN ← VERB|0-89-107 obl VERB → ADJ	0			
+hdt-s107245	dev	zero	local		7	0		10-20-39 nmod DET ← NOUN|94-102-129 mark SCONJ ← VERB	0	zero		zero
+hdt-s107248	dev	zero	local		3	0		14-18-27 det DET ← NOUN	0	zero		
+hdt-s107256	dev	zero	full	zero	1	0			0			
+hdt-s107259	dev	ok	ok		1	0			0			
+hdt-s107287	dev	zero	full	zero	1	0			0			
+hdt-s107292	dev	lex	lex		0	0			0			
+hdt-s107313	dev	zero	full	zero	1	0			0			
+hdt-s107333	dev	zero	local		3	0		0-13-56 nsubj NOUN ← VERB|0-44-56 obj VERB → NOUN|57-61-84 cc CCONJ ← VERB|61-94-169 xcomp VERB → VERB|57-72-84 advmod VERB → ADJ	1			
+hdt-s107346	blind	zero	local		2	0		0-13-20 amod ADJ ← NOUN	0			
+hdt-s107364	dev	zero	local		2	0		24-38-47 amod ADJ ← NOUN	0	zero		zero
+hdt-s107419	dev	zero	local		2	0		0-5-34 advmod ADV ← NOUN	0	zero		zero
+hdt-s107422	dev	ok	ok		1	0			0			
+hdt-s107446	control	ok	ok		1	0			0			
+hdt-s107462	dev	ok	ok		1	0		7-11-21 case CCONJ ← NOUN	0			
+hdt-s107468	dev	zero	gap		0	0	68-73|76-82		0			
+hdt-s107469	control	zero	local		10	0		24-30-52 conj PROPN → NOUN|111-115-117 case ADP ← ADP|130-139-144 case ADP ← NOUN|139-146-170 conj NOUN → NOUN	0	zero		zero
+hdt-s107481	dev	zero	local		2	0		0-84-126 ccomp VERB ← VERB	0			
+hdt-s107500	dev	lex	lex		0	0			0			
+hdt-s107524	dev	zero	local		4	0		35-39-43 case ADP ← NOUN	0	zero	7=limit	zero
+hdt-s107540	dev	zero	full	zero	1	0			0			
+hdt-s107541	blind	ok	ok		1	0		0-113-124 advcl VERB ← VERB|0-120-124 obj VERB → PRON	0			
+hdt-s107544	dev	zero	local		6	0		18-33-49 advmod ADV ← NOUN|52-64-68 flat X → X|71-82-141 conj VERB → VERB	0	zero		zero
+hdt-s107550	dev	ok	ok		1	0		0-73-80 nsubj NOUN ← AUX|0-77-80 advmod AUX → ADV	0			
+hdt-s107554	control	ok	ok		1	0			0			
+hdt-s107558	dev	zero	local		2	0		12-21-34 nsubj VERB → PROPN	0			
+hdt-s107585	control	lex	lex		0	0			0			
+hdt-s107587	dev	zero	gap		0	0	4-7		0	ok		zero
+hdt-s107593	dev	zero	local		2	0		51-55-64 det DET ← PROPN|51-61-64 flat PROPN → NUM|82-86-124 mark CCONJ ← ADJ|82-105-124 obl ADJ → PROPN	2			
+hdt-s107646	dev	zero	local		2	0		0-12-19 flat X → X|24-36-43 advmod ADV ← PROPN|36-48-52 advmod PROPN → ADV|53-57-73 advmod ADV ← NOUN	0	zero		
+hdt-s107677	dev	lex	lex		0	0			0			
+hdt-s107678	dev	zero	gap		0	0	161-164		0			
+hdt-s107679	dev	zero	gap		0	0	143-145		0			
+hdt-s107724	dev	zero	local		3	0		30-34-49 det DET ← PROPN|63-66-73 advmod NOUN → ADV|100-107-128 advmod ADV ← NOUN	0	zero		zero
+hdt-s107733	control	lex	lex		0	0			0			
+hdt-s107741	dev	zero	local		2	0		42-50-109 conj VERB → VERB	0			
+hdt-s107747	control	zero	local		6	0		52-59-65 advmod ADV ← NOUN|82-97-101 obl NOUN ← ADV	0			
+hdt-s107752	control	ok	ok		1	0			0			
+hdt-s107773	dev	zero	gap		0	0	44-47		0	ok		zero
+hdt-s107777	dev	lex	lex		0	0			0			
+hdt-s107787	dev	zero	gap		0	0	126-129		0	zero		zero
+hdt-s107819	dev	ok	ok		1	0			0			
+hdt-s107864	blind	ok	ok		1	0			0			
+hdt-s107882	dev	ok	ok		1	0			0			
+hdt-s107885	dev	zero	full	zero	1	0			0			
+hdt-s107893	dev	limit	limit		0	0			0			
+hdt-s107900	blind	zero	full	zero	1	0		0-13-18 advmod ADV ← VERB	0			
+hdt-s107930	dev	zero	gap		0	0	52-56		0			
+hdt-s107944	dev	ok	ok		1	0			0			
+hdt-s107948	dev	zero	local		4	0		0-3-11 advmod ADV ← VERB|3-12-18 advmod VERB → ADJ|19-26-30 advmod ADJ → ADV|38-46-55 amod NOUN → ADJ	0	zero		
+hdt-s107961	dev	zero	local		4	0		58-72-81 nummod NOUN ← NOUN|109-113-115 case ADP ← ADP	1	zero		zero
+hdt-s107979	control	ok	ok		1	0			0			
+hdt-s107984	dev	ok	ok		1	0			0			
+hdt-s107988	dev	zero	gap		0	0	69-71		0			
+hdt-s107994	dev	zero	local		2	0		12-18-112 aux:pass AUX ← VERB	1			
+hdt-s108002	dev	zero	local		4	0		62-69-73 nummod NUM ← NOUN|95-97-101 nummod NUM ← NOUN	2	zero		zero
+hdt-s108012	dev	ok	ok		1	0			0			
+hdt-s108031	dev	zero	local		0	0		53-65-74 flat X → X|155-158-165 case ADP ← NOUN|174-180-185 amod ADJ ← NOUN	1	zero	25=zero	zero
+hdt-s108067	dev	zero	local		3	0		0-15-23 nsubj PROPN ← VERB|15-29-53 obj VERB → PROPN	0			
+hdt-s108068	dev	zero	local		2	0		30-62-82 nmod NOUN ← NOUN	0	zero		zero
+hdt-s108076	blind	zero	local		7	0		0-8-23 advmod ADV ← NOUN|91-95-100 case ADP ← NOUN|95-101-118 nmod NOUN → PROPN|119-125-148 case ADP ← NOUN	0	zero	14=zero	zero
+hdt-s108080	dev	ok	ok		1	0			0			
+hdt-s108091	dev	ok	ok		1	0			0			
+hdt-s108135	dev	zero	local		5	0		11-16-21 flat X → X	1			
+hdt-s108152	dev	zero	local		2	0		0-12-33 conj NOUN → PROPN	0			
+hdt-s108187	dev	ok	ok		1	0			0			
+hdt-s108210	control	zero	local		2	0		27-71-166 obj VERB → NOUN	0	zero		zero
+hdt-s108235	dev	zero	local		7	0		45-53-61 flat X → X	0			
+hdt-s108258	dev	zero	local		3	0		31-44-53 flat:name NOUN → PROPN|118-143-175 conj NOUN → NOUN	0	zero		zero
+hdt-s108259	dev	zero	local		3	0		0-28-41 nsubj NOUN ← VERB|0-35-41 advmod VERB → ADV|64-68-109 cc CCONJ ← VERB|64-82-109 obj VERB → NOUN	1			
+hdt-s108271	dev	ok	ok		1	0			0			
+hdt-s108295	dev	zero	gap		0	0	5-8		0			
+hdt-s108303	control	lex	lex		0	0			0			
+hdt-s108304	control	ok	ok		1	0		28-33-38 advmod ADV ← NOUN	0			
+hdt-s108331	dev	zero	full	zero	1	0			0			
+hdt-s108334	control	ok	ok		1	0			0			
+hdt-s108338	dev	limit	limit		0	0			0			
+hdt-s108363	dev	zero	local		5	0		0-14-25 nsubj NOUN ← VERB|0-21-25 advmod VERB → ADV|80-88-122 case ADP ← NOUN|80-108-122 conj NOUN → NOUN|191-197-201 advmod ADV ← ADV	0	zero		zero
+hdt-s108366	blind	limit	limit		0	0			0			
+hdt-s108404	dev	zero	gap		0	0	108-111		0			
+hdt-s108405	dev	ok	ok		1	0			0			
+hdt-s108437	blind	ok	ok		1	0			0			
+hdt-s108457	control	zero	local		3	0		0-6-22 advmod ADV ← VERB|0-13-22 nsubj VERB → PROPN|63-68-79 advmod ADV ← VERB	0			
+hdt-s108464	dev	ok	ok		1	0		34-38-67 advmod ADV ← NOUN	0			
+hdt-s108466	blind	ok	ok		1	0			0			
+hdt-s108480	dev	zero	local		5	0		21-24-28 nummod NUM ← NOUN|71-78-82 nummod NUM ← NOUN	2	zero		zero
+hdt-s108485	dev	ok	ok		1	0		39-43-45 case ADP ← ADP	0			
+hdt-s108503	dev	zero	local		2	0		0-22-30 nsubj NOUN ← VERB	0			
+hdt-s108512	blind	ok	ok		1	0		25-30-40 advmod ADV ← ADJ	0			
+hdt-s108550	dev	limit	limit		0	0			0			
+hdt-s108553	dev	ok	ok		1	0			0			
+hdt-s108561	blind	zero	full	ok	1	0			0			
+hdt-s108567	dev	zero	local		0	0		0-5-23 nsubj PROPN ← VERB|0-13-23 advmod VERB → ADV|40-43-53 case ADP ← NOUN	0			
+hdt-s108572	dev	ok	ok		1	0			0			
+hdt-s108584	control	ok	ok		1	0			0			
+hdt-s108593	dev	zero	gap		0	0	43-45		0			
+hdt-s108675	dev	zero	local		6	0		0-43-49 csubj VERB ← VERB|65-75-81 nummod NOUN ← NOUN|90-97-101 amod ADJ ← NOUN|97-102-115 nmod NOUN → NOUN	1	zero		zero
+hdt-s108691	dev	zero	local		0	0		92-99-120 det DET ← NOUN|121-139-200 conj VERB → VERB	1			
+hdt-s108731	blind	zero	full	zero	1	0			0			
+hdt-s108772	blind	ok	ok		1	0		0-30-68 obl NOUN ← VERB|0-37-68 nsubj VERB → NOUN	0			
+hdt-s108779	dev	limit	limit		0	0			0			
+hdt-s108835	dev	zero	local		2	0		36-44-70 nummod NUM ← NOUN|36-52-70 nmod NOUN → NOUN	2			
+hdt-s108841	dev	zero	full	zero	1	0			0			
+hdt-s108854	blind	ok	ok		1	0			0			
+hdt-s108878	dev	ok	ok		1	0		44-49-58 advmod ADV ← NOUN	0			
+hdt-s108895	dev	ok	ok		1	0		58-78-142 parataxis ADJ → VERB	0			
+hdt-s108904	control	ok	ok		1	0			0			
+hdt-s108909	blind	zero	local		6	0		97-113-122 nummod NOUN ← NOUN|212-228-237 nummod NOUN ← NOUN|267-298-305 obj PROPN ← VERB	3	zero		zero
+hdt-s108939	dev	zero	local		2	0		0-7-20 det DET ← NOUN|7-21-33 nmod NOUN → NOUN|0-16-20 nsubj NOUN → DET	1			
+hdt-s108943	control	limit	limit		0	0			0			
+hdt-s108947	dev	zero	local		4	0		17-28-45 advmod PART ← NOUN|50-53-59 case ADP ← NOUN	0	zero	10=zero	zero
+hdt-s109021	dev	zero	local		3	0		115-127-142 amod ADJ ← NOUN|127-144-170 conj NOUN → NOUN	0			
+hdt-s109036	dev	ok	ok		1	0			0			
+hdt-s109058	blind	zero	local		6	0		22-25-32 case ADP ← NOUN|44-48-56 case ADP ← NOUN	0	zero	5=zero	zero
+hdt-s109067	control	ok	ok		1	0			0			
+hdt-s109083	control	zero	gap		0	0	68-72		0			
+hdt-s109104	dev	zero	local		2	0		12-58-104 parataxis VERB → VERB	0			
+hdt-s109127	blind	lex	lex		0	0			0			
+hdt-s109138	dev	ok	ok		1	0			0			
+hdt-s109139	dev	zero	local		4	0		0-11-23 advmod ADV ← VERB|0-20-23 nsubj VERB → PRON	0			
+hdt-s109154	dev	zero	local		6	0		40-44-56 case ADP ← NOUN	0			
+hdt-s109187	blind	limit	limit		0	0			0			
+hdt-s109203	dev	ok	ok		1	0			0			
+hdt-s109220	dev	zero	local		4	0		22-31-40 nsubj VERB → PROPN|53-79-91 nmod NOUN → NOUN	0	zero		zero
+hdt-s109248	dev	zero	local		10	0		20-24-32 det DET ← NOUN|49-53-70 advmod ADV ← NOUN|91-101-115 amod ADJ ← NOUN|167-197-234 conj ADJ → VERB	0	zero		zero
+hdt-s109251	dev	zero	local		7	0		16-20-43 case ADP ← NOUN|16-34-43 conj NOUN → NOUN|52-56-61 det DET ← NOUN|56-63-80 conj NOUN → NOUN	0	zero		zero
+hdt-s109260	dev	zero	local		8	0		12-22-92 xcomp NOUN → VERB|105-108-113 case ADP ← ADV|118-143-149 amod ADJ ← NOUN|152-154-159 nsubj NOUN ← VERB	0	zero		zero
+hdt-s109264	blind	ok	ok		1	0			0			
+hdt-s109270	control	lex	lex		0	0			0			
+hdt-s109298	dev	zero	local		3	0		97-110-138 appos NOUN → NOUN	0			
+hdt-s109306	dev	zero	gap		0	0	49-55		0			
+hdt-s109318	dev	ok	ok		1	0			0			
+hdt-s109326	dev	zero	local		3	0		0-5-9 advmod ADV ← NOUN	0			
+hdt-s109338	dev	ok	ok		1	0			0			
+hdt-s109339	dev	zero	full	ok	1	0		83-88-94 case ADP ← NOUN	0			
+hdt-s109344	control	zero	local		3	0		50-65-74 nummod NOUN ← NOUN	1			
+hdt-s109346	blind	ok	ok		1	0			0			
+hdt-s109353	dev	zero	local		2	0		69-75-92 det DET ← NOUN	1			
+hdt-s109354	blind	lex	lex		0	0			0			
+hdt-s109372	dev	limit	limit		0	0			0			
+hdt-s109373	dev	ok	ok		1	0			0			
+hdt-s109384	control	ok	ok		1	0			0			
+hdt-s109437	control	limit	limit		0	0			0			
+hdt-s109452	dev	zero	local		7	0		29-33-43 det DET ← NOUN|44-47-51 case ADP ← X	0			
+hdt-s109466	dev	ok	ok		1	0			0			
+hdt-s109472	dev	zero	local		5	0		0-11-15 obl PROPN ← VERB|11-16-20 expl:pv VERB → PRON	0			
+hdt-s109496	dev	zero	local		3	0		0-12-23 nummod NOUN ← NOUN	0			
+hdt-s109547	blind	zero	local		2	0		0-4-10 appos PROPN → NOUN	1			
+hdt-s109553	dev	zero	local		2	0		0-9-20 advmod ADV ← VERB|9-61-78 conj VERB → VERB|0-16-20 obj VERB → PRON	2			
+hdt-s109567	dev	ok	ok		1	0			0			
+hdt-s109569	blind	limit	limit		0	0			0			
+hdt-s109607	blind	lex	lex		0	0			0			
+hdt-s109612	dev	zero	full	zero	1	0			0			
+hdt-s109625	dev	ok	ok		1	0			0			
+hdt-s109626	blind	zero	gap		0	0	6-12		0			
+hdt-s109651	dev	zero	local		5	0		5-18-32 case ADP ← NOUN|33-37-54 det DET ← NOUN	0	zero		zero
+hdt-s109654	dev	zero	local		2	0		12-16-34 case ADP ← NOUN	0	zero	3=ok	
+hdt-s109682	dev	ok	ok		1	0			0			
+hdt-s109690	dev	zero	local		2	0		0-5-19 nmod PROPN ← PROPN|0-16-19 flat PROPN → NUM	1			
+hdt-s109737	control	zero	local		0	0		39-43-52 case CCONJ ← NOUN|87-94-112 advmod ADV ← NOUN	0	zero		zero
+hdt-s109741	control	zero	local		2	0		0-27-43 obl NOUN ← VERB|0-34-43 obl VERB → DET	0	zero		
+hdt-s109754	dev	ok	ok		1	0			0			
+hdt-s109773	control	zero	full	zero	1	0		0-12-25 obl:arg VERB → NOUN	0			
+hdt-s109805	dev	zero	gap		0	0	9-14|17-21		0			
+hdt-s109818	dev	zero	local		3	0		0-5-17 case ADP ← NOUN	0	zero		zero
+hdt-s109832	blind	lex	lex		0	0			0			
+hdt-s109834	dev	zero	gap		0	0	21-24|44-47		0			
+hdt-s109865	dev	ok	ok		1	0			0			
+hdt-s109937	dev	zero	full	zero	1	0			0			
+hdt-s109938	dev	zero	local		3	0		4-15-18 flat X → X|77-111-122 obl NOUN ← VERB	1			
+hdt-s109966	control	ok	ok		1	0			0			
+hdt-s110002	dev	zero	gap		0	0	158-162		0			
+hdt-s110026	dev	zero	local		3	0		9-60-71 obj NOUN ← VERB	0			
+hdt-s110070	blind	ok	ok		1	0			0			
+hdt-s110071	control	zero	gap		0	0	74-75		0			
+hdt-s110092	dev	ok	ok		1	0			0			
+hdt-s110097	dev	zero	local		5	0		4-15-18 flat X → X|42-61-153 obl NOUN ← VERB	1			
+hdt-s110110	dev	zero	gap		0	0	0-3		0			
+hdt-s110129	dev	zero	local		2	0		0-40-55 nsubj NOUN ← VERB|0-47-55 advmod VERB → ADV	0			
+hdt-s110149	dev	zero	gap		0	0	19-25		0			
+hdt-s110158	dev	zero	local		4	0		36-47-50 flat X → X|92-96-111 det DET ← X|92-105-111 flat X → X	2			
+hdt-s110317	blind	lex	lex		0	0			0			
+hdt-s110393	blind	lex	lex		0	0			0			
+hdt-s110400	dev	ok	ok		1	0			0			
+hdt-s110402	dev	zero	full	ok	1	0		20-32-51 advmod ADJ ← NOUN|54-57-78 expl PRON ← ADJ	1			
+hdt-s110409	control	zero	local		2	0		90-94-105 cop AUX ← NOUN	0			
+hdt-s110424	dev	zero	local		5	0		67-88-120 advmod NOUN → ADJ|129-133-153 case ADP ← NOUN|129-150-153 flat NOUN → NUM	0			
+hdt-s110492	dev	ok	ok		1	0			0			
+hdt-s110505	dev	ok	ok		1	0			0			
+hdt-s110521	dev	zero	local		4	0		55-59-61 case ADP ← ADP	0			
+hdt-s110529	control	ok	ok		1	0			0			
+hdt-s110531	control	ok	ok		1	0			0			
+hdt-s110533	control	lex	lex		0	0			0			
+hdt-s110553	control	zero	local		4	0		128-150-159 nummod NOUN ← NOUN	1	zero		zero
+hdt-s110558	blind	zero	local		3	0		26-30-51 advmod ADV ← NOUN	0	zero		
+hdt-s110592	dev	ok	ok		1	0		0-14-28 obj NOUN ← VERB|0-21-28 advmod VERB → ADV|127-131-152 case ADP ← NOUN	0			
+hdt-s110617	dev	ok	ok		1	0			0			
+hdt-s110672	blind	ok	ok		1	0			0			
+hdt-s110694	dev	zero	full	zero	1	0		47-120-145 parataxis VERB → NOUN	0			
+hdt-s110696	dev	ok	ok		1	0			0			
+hdt-s110702	dev	ok	ok		1	0			0			
+hdt-s110745	blind	lex	lex		0	0			0			
+hdt-s110761	dev	zero	local		3	0		195-208-217 nummod NOUN ← NOUN	1	zero		zero
+hdt-s110774	dev	ok	ok		1	0			0			
+hdt-s110779	dev	ok	ok		1	0			0			
+hdt-s110782	dev	zero	local		3	0		105-115-128 advmod ADV ← NOUN	0	zero		zero
+hdt-s110789	control	ok	ok		1	0			0			
+hdt-s110805	dev	zero	local		4	0		0-4-39 nsubj:pass PRON ← VERB|47-53-67 advmod ADV ← AUX|47-57-67 advmod AUX → ADV	1			
+hdt-s110806	dev	zero	gap		0	0	54-56		0			
+hdt-s110828	dev	zero	local		2	0		0-3-11 nsubj PRON ← VERB|0-7-11 advmod VERB → ADV|36-41-63 advmod ADV ← NOUN|73-77-103 case ADP ← NOUN	1	zero		
+hdt-s110839	dev	ok	ok		1	0		0-3-14 advmod ADV ← VERB|0-10-14 expl:pv VERB → PRON	0			
+hdt-s110846	dev	ok	ok		1	0			0			
+hdt-s110850	dev	zero	local		6	0		15-18-21 case ADP ← NOUN|18-23-49 conj NOUN → NOUN|91-95-103 det DET ← NOUN	0	zero		zero
+hdt-s110857	dev	zero	gap		0	0	72-78		0	zero		zero
+hdt-s110902	dev	zero	full	zero	1	0			0			
+hdt-s110928	dev	ok	ok		1	0			0			
+hdt-s110951	dev	ok	ok		1	0			0			
+hdt-s110957	blind	zero	gap		0	0	183-186		0			
+hdt-s110958	dev	ok	ok		1	0			0			
+hdt-s110962	dev	zero	local		6	0		23-28-53 appos ADJ → X|123-135-139 amod ADJ ← NOUN|135-141-153 conj NOUN → NOUN	0			
+hdt-s111011	dev	zero	local		2	0		15-19-22 case CCONJ ← PRON	0			
+hdt-s111014	control	zero	local		4	0		26-31-38 nummod NUM ← NOUN|31-39-49 appos NOUN → NOUN	1	zero		zero
+hdt-s111037	dev	zero	local		2	0		0-67-85 csubj VERB ← ADJ	0			
+hdt-s111043	dev	limit	limit		0	0			0			
+hdt-s111078	dev	zero	local		2	0		8-36-40 advmod NOUN → ADV|41-44-48 case ADP ← NOUN	0	zero	7=zero	zero
+hdt-s111096	blind	lex	lex		0	0			0			
+hdt-s111105	blind	lex	lex		0	0			0			
+hdt-s111113	control	zero	local		2	0		0-31-36 nsubj PROPN ← VERB	0			
+hdt-s111135	dev	ok	ok		1	0		0-13-23 obl NOUN ← VERB|0-21-23 nsubj VERB → PRON	0			
+hdt-s111151	dev	zero	local		2	0		18-30-37 flat X → X	1			
+hdt-s111172	dev	zero	local		3	0		47-50-53 nummod NUM ← NOUN	1			
+hdt-s111173	dev	zero	local		4	0		0-4-22 det DET ← NOUN|30-35-131 advmod ADV ← VERB	1	zero		zero
+hdt-s111186	dev	zero	local		5	0		66-74-94 case ADP ← NOUN|139-143-150 nummod NUM ← NOUN	1	zero		zero
+hdt-s111187	dev	ok	ok		1	0		0-34-44 obl NOUN ← VERB|0-40-44 obj VERB → PRON	0			
+hdt-s111191	dev	ok	ok		1	0			0			
+hdt-s111205	dev	ok	ok		1	0			0			
+hdt-s111208	dev	zero	local		3	0		53-57-68 det DET ← NOUN	0	ok		zero
+hdt-s111227	dev	ok	ok		1	0			0			
+hdt-s111234	dev	zero	local		3	0		0-20-27 obl NOUN ← VERB|0-25-27 nsubj VERB → PRON|43-55-70 amod ADJ ← NOUN	0	zero		
+hdt-s111237	blind	lex	lex		0	0			0			
+hdt-s111244	blind	lex	lex		0	0			0			
+hdt-s111246	dev	ok	ok		1	0			0			
+hdt-s111249	dev	ok	ok		1	0			0			
+hdt-s111256	control	lex	lex		0	0			0			
+hdt-s111259	blind	ok	ok		1	0			0			
+hdt-s111264	control	zero	full	ok	1	0		51-68-88 conj NOUN → PROPN	0			
+hdt-s111284	blind	zero	full	ok	1	0			0			
+hdt-s111304	dev	ok	ok		1	0			0			
+hdt-s111311	dev	ok	ok		1	0			0			
+hdt-s111324	control	zero	full	zero	1	0			0			
+hdt-s111355	dev	ok	ok		1	0		25-36-67 nmod ADJ ← NOUN	0			
+hdt-s111367	dev	zero	full	ok	1	0			0			
+hdt-s111383	blind	lex	lex		0	0			0			
+hdt-s111386	dev	ok	ok		1	0		0-16-29 nsubj NOUN ← VERB|0-25-29 advmod VERB → ADV	0			
+hdt-s111394	blind	zero	local		2	0		28-33-37 cop NOUN → AUX|16-21-32 advmod ADV ← NOUN|77-87-140 conj VERB → VERB	1	zero		zero
+hdt-s111408	dev	ok	ok		1	0			0			
+hdt-s111418	control	zero	local		2	0		0-4-38 obj PRON ← VERB|0-19-38 nsubj VERB → NOUN	0	zero		
+hdt-s111423	blind	lex	lex		0	0			0			
+hdt-s111433	dev	zero	local		3	0		93-120-147 amod ADJ ← NOUN	0	ok		zero
+hdt-s111434	dev	zero	local		2	0		22-30-32 advmod ADV ← NUM|128-136-138 advmod ADV ← NUM	0			
+hdt-s111443	dev	ok	ok		1	0		0-19-36 obl NOUN ← VERB|0-32-36 expl:pv VERB → PRON	0			
+hdt-s111450	dev	zero	gap		0	0	16-21		0			
+hdt-s111476	control	lex	lex		0	0			0			
+hdt-s111478	blind	ok	ok		1	0			0			
+hdt-s111503	dev	ok	ok		1	0			0			
+hdt-s111507	control	zero	full	zero	1	0			0			
+hdt-s111553	dev	zero	local		4	0		0-17-24 obj NOUN ← VERB|17-25-28 advmod VERB → ADV	0			
+hdt-s111586	dev	zero	local		8	0		0-3-15 case ADP ← X|0-7-15 flat X → X|16-47-56 advmod VERB → ADJ|92-102-125 advmod ADV ← VERB	0			
+hdt-s111587	blind	zero	local		4	0		0-7-31 advmod ADV ← VERB|44-54-78 advmod ADV ← NOUN|90-96-101 reparandum ADP ← ADP	0	zero		zero
+hdt-s111597	dev	zero	full	ok	1	0			0			
+hdt-s111618	control	zero	local		3	0		83-93-123 parataxis VERB → VERB|25-49-90 nsubj DET ← VERB	0			
+hdt-s111625	dev	zero	full	zero	1	0		112-126-130 aux VERB → AUX	1			
+hdt-s111630	dev	zero	local		2	0		6-10-25 obj VERB → NOUN	0	zero		zero
+hdt-s111640	control	zero	local		2	0		6-40-120 xcomp VERB → VERB	0			
+hdt-s111664	dev	zero	full	ok	1	0			0			
+hdt-s111702	control	ok	ok		1	0			0			
+hdt-s111716	dev	zero	local		3	0		4-18-22 advmod PROPN → ADV|23-77-85 advmod VERB → ADV	0			
+hdt-s111721	dev	zero	full	ok	1	0		0-16-30 nsubj NOUN ← VERB|0-25-30 advmod VERB → ADV	1			
+hdt-s111732	dev	zero	local		3	0		93-97-152 aux AUX ← VERB	1			
+hdt-s111769	dev	zero	local		8	0		4-17-23 nummod NOUN ← NOUN|62-85-98 flat:name NOUN → PROPN	1	zero		
+hdt-s111771	dev	ok	ok		1	0			0			
+hdt-s111814	dev	zero	local		2	0		21-25-38 case ADP ← NOUN|21-33-38 appos NOUN → NOUN	0	zero		zero
+hdt-s111824	dev	zero	local		6	0		0-4-22 nsubj PRON ← VERB|0-12-22 advmod VERB → ADV|102-120-129 obj NOUN ← VERB	0			
+hdt-s111836	blind	ok	ok		1	0		0-31-38 obl PROPN ← VERB|0-36-38 nsubj VERB → PRON|54-66-91 nmod NOUN → NOUN	0			
+hdt-s111861	dev	zero	local		2	0		28-33-40 advmod ADV ← PRON	0			
+hdt-s111907	dev	zero	partial		2	0			0			
+hdt-s111924	dev	ok	ok		1	0			0			
+hdt-s111931	dev	zero	local		5	0		54-60-76 nmod DET → NOUN|77-93-127 advmod ADJ ← VERB	1	zero		zero
+hdt-s111961	dev	ok	ok		1	0			0			
+hdt-s111967	blind	ok	ok		1	0			0			
+hdt-s111970	control	ok	ok		1	0			0			
+hdt-s111989	dev	ok	ok		1	0			0			
+hdt-s111998	control	zero	full	zero	1	0			0			
