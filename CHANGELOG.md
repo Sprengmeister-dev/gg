@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1330 · 2026-12-19
+
+Verify both scope references for [predicative *bleiben*](docs/stay.md#anzeige-im-ace-explorer). The companion ACE Explorer displays the property once. Grammar rules, lexicon and MRS output are unchanged from GG 1329.
+
 ## GG 1329 · 2026-12-19
 
 Independent changes by Nicolai Kilian. Support [initialisms, compound surnames, postnominal name genitives and contextual Roman numerals](docs/proper-names.md). Distinguish [predicative and adjunct uses with bleiben](docs/stay.md). Add grammar and MRS regression tests.

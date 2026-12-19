@@ -36,7 +36,12 @@ def check(rows):
                 eps = {p['name']: p for p in predicates(row)}
                 person = eps.get('_fragen-nach_v_n-haben_rel', {}).get('ARG1', '')
                 adj = eps.get('_dumm_a_rel', {})
+                stay = eps.get('_bleiben_v_sein_rel', {})
+                constraint = f"{stay.get('ARG2')} qeq {adj.get('LBL')}"
+                hcons = row.partition('HCONS:')[2].partition('>')[0]
+                if f' {constraint} ' not in hcons:
+                    errors.append(f'{sentence} Missing scope constraint {constraint}.')
                 if (not person.startswith('x') or person != adj.get('ARG1')
-                        or eps.get('_bleiben_v_sein_rel', {}).get('ARG1') != adj.get('LBL')):
+                        or stay.get('ARG1') != adj.get('LBL')):
                     errors.append(f'{sentence} Wrong holder or scope of dumm.')
     return errors

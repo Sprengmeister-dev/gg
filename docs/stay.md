@@ -11,3 +11,9 @@ Die Hypothese betrifft eine kleine lexikalische Klasse von Adjektiven für intel
 Die Regel für freie adjektivische Prädikation übernimmt die Beschränkung auf den möglichen Bezug über `--SEC-HOST`. Bei einer Gradangabe wie *sehr* bewahrt das externe Argument `XARG` die Anforderung des modifizierten Kopfes. Eine allgemeine Weitergabe von `--SEC-HOST` hätte unter anderem die freie Partizipialkonstruktion in *So gesehen hat er ein Problem* ausgeschlossen. Die Auswahl als Kopulakomplement löst diese Prüfung nicht aus.
 
 Die Klassifikation ist eine lexikalische Annahme. Sie kann in besonderen Kontexten zu eng sein, etwa bei einer absichtlichen Umdeutung einer Eigenschaft als vorübergehendes Verhalten. Der Mechanismus unterscheidet keine pragmatischen Kontexte. Andere Klassen wie *ruhig* und *müde* bleiben offen. Auch bei Modalverben kann ein Adverb das Modalverb selbst modifizieren. Die [Tests](../tests/stay.py) prüfen hier den Erhalt der Kopulalesart.
+
+## Anzeige im ACE Explorer
+
+Bei *Wer nicht fragt, bleibt dumm* verweist ARG1 von *bleiben* direkt auf das Label von *dumm*. ARG2 verweist auf einen Handle, den eine Skopusbedingung mit demselben Label verbindet. In einer Beispielanalyse steht bei ARG1 `h14`, bei ARG2 `h15` und in HCONS `h15 qeq h14`. Die Nummern können sich je nach Analyse ändern.
+
+Seit GG 1330 prüft der Regressionstest beide Verweise. Der zugehörige Explorer zeigt die Eigenschaft einmal unter „Was bleibt bestehen?“ und behält die Skopusbedingung in der Detailansicht bei. Die MRS bleibt unverändert.
