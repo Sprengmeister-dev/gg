@@ -4451,5 +4451,11 @@ singular-determination-rule :=
   [ C-CONT.RELS <! [ PRED "udef_q_rel" ] !>,
     ARGS.FIRST.SYNSEM.LOC [ CONT.KEY non_carg_rel, UNIAGR c-s-g ] ].
 
-bare-abstract-subject-rule := singular-determination-rule &
- [ ARGS.FIRST.SYNSEM.LOC [ UNIAGR n-s-g, CAT.SPR.FIRST.LOC.CAT.DROP-DET - ] ].
+;;; A non-count reading with independent quantification. Case remains
+;;; shared with the projection, including the morphology of its modifiers.
+bare-abstract-rule := singular-determination-rule &
+ [ ARGS.FIRST.SYNSEM.LOC [ CAT.SPR.FIRST.LOC.CAT.DROP-DET -,
+                            ADJUNCTION #mod, UNIAGR.CAS.MORPH-CASE.--GEN-MOD #mod ] ].
+
+bare-load-rule := bare-abstract-rule &
+ [ SYNSEM [ --LOAD-EDGE +, LOC.CONT.HOOK.INDEX.--BARE-LOAD + ] ].

@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1333 · 2026-12-19
+
+Allow [bare load readings in all four cases](docs/abstract-case.md), including fronted objects. Distinguish spatial, scalar and state readings, license genitive *trotz* alongside the dative and distinguish perception from result states. Add 248 regression cases. Independent changes by Nicolai Kilian.
+
 ## GG 1332 · 2026-12-19
 
 Add [infinitive conversion, bare pressure readings and the valence of *veranlassen*](docs/infinitives.md). Include 410 derived nominal entries, selected *zur*, accusative control and regression tests. Independent changes by Nicolai Kilian.

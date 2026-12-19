@@ -1060,6 +1060,7 @@ actor-nonresult-le := cc-actor-le & nonresult-transitive-le.
 
 ;;; The dative is a recipient, distinct from the external participant.
 recipient-dative-verb-le := trans-nerg-lex-verb-le & cc-actor-le &
+  [ SYNSEM.LOC.CONT.KEY.ARG2.--BARE-LOAD - ] &
   [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.--BARE-SG-GENDER neu,
                  CONT.RELS cc-selection & [ --SECOND-THEME.LOC.--BARE-SG-GENDER neu ] ] ].
 
@@ -6277,3 +6278,21 @@ infinitive-event-le := deverbal-noun-le &
  [ SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-n, KEYSORT action_sit,
                    MCLASS nclass-1_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; A burden is neither a tradable item nor a spatial landmark.
+transferable-theme := sign &
+ [ SYNSEM.LOC.CONT.KEY.ARG2.--BARE-LOAD - ].
+spatial-ground := sign &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.--BARE-LOAD - ].
+transferable-theme-actor-transitive-le := transferable-theme & actor-transitive-le.
+transferable-theme-ditrans-nerg-verb-le := transferable-theme & ditrans-nerg-verb-le.
+transferable-theme-trans-nerg-str-verb-le := transferable-theme & trans-nerg-str-verb-le.
+spatial-ground-wechsel-prep-le := spatial-ground & wechsel-prep-le.
+spatial-ground-prd-prep-le := spatial-ground & prd-prep-le.
+
+;;; Generic article-incorporating prepositions compete with free NPs.
+;;; Selected constructions have their own lexical selection.
+direct-pnc-le := mod-indef-prep-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.--DIRECT-PNC + ].
+independent-np-noun-le := count-noun-le &
+ [ SYNSEM.LOC [ ADJUNCTION unmodified, CONT.HOOK.INDEX.--DIRECT-PNC - ] ].

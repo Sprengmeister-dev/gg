@@ -13295,7 +13295,7 @@ als-auch-fin-coord := fin-non_advers-coord-conj-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-als-contr-mod := mod-indef-prep-le &
+als-contr-mod := direct-pnc-le &
  [ MORPH.LIST.FIRST.STEM < "als" >,
    SYNSEM.LKEYS [ --COMPAGR nda-n-g,
                     KEYREL als_rel,
@@ -99540,7 +99540,7 @@ drosselung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-druck-n := count-noun-le &
+druck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Druck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -99549,7 +99549,7 @@ druck-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-druck-print-n := count-noun-le &
+druck-print-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Druck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -164674,6 +164674,7 @@ geraten-in-v-3907 := np-pp-erg-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 geraten-unter-v-3911 := np-pp-erg-verb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG2.--BARE-LOAD - ] &
  [ MORPH.LIST.FIRST.STEM < "gerat" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
                     --COMPFORM unter-pform,
@@ -224232,7 +224233,7 @@ kaufbeuren-ne := proper-noun-le &
                     KEYTAG "Kaufbeuren" ],
    TOKENS.+LIST *native-trait-list* ].
 
-kaufen-ditr := ditrans-nerg-verb-le &
+kaufen-ditr := transferable-theme-ditrans-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "kauf" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --OCOMPAGR d-n-g,
@@ -224252,7 +224253,7 @@ kaufen-v-4594 := intrans-nerg-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-kaufen-var := actor-transitive-le &
+kaufen-var := transferable-theme-actor-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "kauf" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -236387,7 +236388,7 @@ konkurrenz-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-konkurrenzdruck-n := count-noun-le &
+konkurrenzdruck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Konkurrenzdruck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -239930,7 +239931,7 @@ kostendeckung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kostendruck-n := count-noun-le &
+kostendruck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kostendruck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -255952,7 +255953,7 @@ leidenschaftslos-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-leidensdruck-n := count-noun-le &
+leidensdruck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Leidensdruck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -256340,7 +256341,7 @@ leistungsdatum-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-leistungsdruck-n := count-noun-le &
+leistungsdruck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Leistungsdruck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -277376,7 +277377,7 @@ mieteinnahmen-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-mieten-v13 := trans-nerg-str-verb-le &
+mieten-v13 := transferable-theme-trans-nerg-str-verb-le &
  [ MORPH.LIST.FIRST.STEM < "miet" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -280465,7 +280466,7 @@ mit-appr-prd := prd-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-mit-contr-mod := mod-indef-prep-le &
+mit-contr-mod := direct-pnc-le &
  [ MORPH.LIST.FIRST.STEM < "mit" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL mit_rel,
@@ -289220,7 +289221,7 @@ nacamar-ne := proper-noun-le &
                     KEYTAG "Nacamar" ],
    TOKENS.+LIST *native-trait-list* ].
 
-nach-contr-mod := mod-indef-prep-le &
+nach-contr-mod := direct-pnc-le &
  [ MORPH.LIST.FIRST.STEM < "nach" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL nach_rel,
@@ -289833,7 +289834,7 @@ nachfrage-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-nachfragedruck-n := count-noun-le &
+nachfragedruck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Nachfragedruck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -304843,7 +304844,7 @@ ohne-appr-mod := mod-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-ohne-contr-mod := mod-indef-prep-le &
+ohne-contr-mod := direct-pnc-le &
  [ MORPH.LIST.FIRST.STEM < "ohne" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
                     KEYREL ohne_rel,
@@ -375976,6 +375977,7 @@ setzen-auf-vvfin := trans-nerg-str-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 setzen-unter-v-6004 := np-np-acc-pp-verb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG3.--BARE-LOAD - ] &
  [ MORPH.LIST.FIRST.STEM < "setz" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --OCOMPAGR a-n-g,
@@ -390759,7 +390761,7 @@ spuerbar-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-spueren-f := trans-nerg-str-verb-le &
+spueren-f := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "spür" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -395728,6 +395730,7 @@ stehen-sp_-vc := prefix-le &
    TOKENS.+LIST *native-trait-list* ].
 
 stehen-unter-v-6299 := np-pp-verb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG2.--BARE-LOAD - ] &
  [ MORPH.LIST.FIRST.STEM < "steh" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPFORM unter-pform,
@@ -395749,6 +395752,7 @@ stehen-var := intrans-nerg-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 stehen-vor-v-6300 := np-pp-verb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG2.--BARE-LOAD - ] &
  [ MORPH.LIST.FIRST.STEM < "steh" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPFORM vor-pform,
@@ -422093,7 +422097,7 @@ trottoir-n := count-noun-le &
 
 trotz-appr-mod := mod-prep-le &
  [ MORPH.LIST.FIRST.STEM < "trotz" >,
-   SYNSEM.LKEYS [ --COMPAGR d-n-g,
+   SYNSEM.LKEYS [ --COMPAGR gd-n-g,
                     KEYREL trotz_rel,
                     KEYSORT any-adj,
                     MCLASS pclass ],
@@ -438182,21 +438186,21 @@ unter-appr := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-unter-appr-dir-mod := wechsel-prep-le &
+unter-appr-dir-mod := spatial-ground-wechsel-prep-le &
  [ MORPH.LIST.FIRST.STEM < "unter" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
                     KEYREL "_unter_p_dir_rel",
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-unter-appr-loc-mod := wechsel-prep-le &
+unter-appr-loc-mod := spatial-ground-wechsel-prep-le &
  [ MORPH.LIST.FIRST.STEM < "unter" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL "_unter_p_loc_rel",
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-unter-apprart-prd := prd-prep-le &
+unter-apprart-prd := spatial-ground-prd-prep-le &
  [ MORPH.LIST.FIRST.STEM < "unter" >,
    SYNSEM.LKEYS [ --COMPAGR da-n-g,
                     KEYREL unter_rel,
@@ -438205,6 +438209,7 @@ unter-apprart-prd := prd-prep-le &
    TOKENS.+LIST *native-trait-list* ].
 
 unter-scopal := scopal-adv-le &
+ [ SYNSEM.--LOAD-EDGE - ] &
  [ MORPH.LIST.FIRST.STEM < "unter" >,
    SYNSEM.LKEYS [ KEYREL "_unter_a_rel",
                     MCLASS pclass ],
@@ -450998,7 +451003,7 @@ verkauf-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-verkaufen-ditr := ditrans-nerg-verb-le &
+verkaufen-ditr := transferable-theme-ditrans-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "verkauf" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --OCOMPAGR d-n-g,
@@ -451009,7 +451014,7 @@ verkaufen-ditr := ditrans-nerg-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-verkaufen-var := actor-transitive-le &
+verkaufen-var := transferable-theme-actor-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "verkauf" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -453469,7 +453474,7 @@ vermessung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-vermieten-v13 := trans-nerg-str-verb-le &
+vermieten-v13 := transferable-theme-trans-nerg-str-verb-le &
  [ MORPH.LIST.FIRST.STEM < "vermiet" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -457148,7 +457153,7 @@ versprechung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-verspueren-v-7326 := trans-nerg-str-verb-le &
+verspueren-v-7326 := nonresult-transitive-le &
  [ MORPH.LIST.FIRST.STEM < "verspür" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -465199,14 +465204,14 @@ vor-adv := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-vor-adv-dir-mod := wechsel-prep-le &
+vor-adv-dir-mod := spatial-ground-wechsel-prep-le &
  [ MORPH.LIST.FIRST.STEM < "vor" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
                     KEYREL "_vor_p_dir_rel",
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-vor-adv-loc-mod := wechsel-prep-le &
+vor-adv-loc-mod := spatial-ground-wechsel-prep-le &
  [ MORPH.LIST.FIRST.STEM < "vor" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL "_vor_p_loc_rel",
@@ -465225,7 +465230,7 @@ vor-allem_scadv-adv := intersect-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-vor-appr-prd := prd-prep-le &
+vor-appr-prd := spatial-ground-prd-prep-le &
  [ MORPH.LIST.FIRST.STEM < "vor" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --SUBJAGR *top*,
@@ -480376,7 +480381,7 @@ wettbewerbsbeschränkung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-wettbewerbsdruck-n := count-noun-le &
+wettbewerbsdruck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wettbewerbsdruck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -492040,7 +492045,7 @@ zeitdilation-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-zeitdruck-n := count-noun-le &
+zeitdruck-n := independent-np-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zeitdruck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,

@@ -1016,3 +1016,41 @@ veranlassen-inf-v := object-control-inf-str-verb-le &
                   KEYREL "_veranlassen_v_n-a-h-haben_rel",
                   KEYSORT situation, MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; State and change-of-state variants for the other load readings.
+unter-kostendruck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kostendruck_n_pressure_rel" ].
+unter-kostendruck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kostendruck_n_pressure_rel" ].
+unter-kostendruck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kostendruck_n_pressure_rel" ].
+unter-leistungsdruck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_leistungsdruck_n_rel" ].
+unter-leistungsdruck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_leistungsdruck_n_rel" ].
+unter-leistungsdruck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_leistungsdruck_n_rel" ].
+unter-konkurrenzdruck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_konkurrenzdruck_n_rel" ].
+unter-konkurrenzdruck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_konkurrenzdruck_n_rel" ].
+unter-konkurrenzdruck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_konkurrenzdruck_n_rel" ].
+unter-leidensdruck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_leidensdruck_n_pressure_rel" ].
+unter-leidensdruck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_leidensdruck_n_pressure_rel" ].
+unter-leidensdruck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_leidensdruck_n_pressure_rel" ].
+unter-wettbewerbsdruck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wettbewerbsdruck_n_pressure_rel" ].
+unter-wettbewerbsdruck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wettbewerbsdruck_n_pressure_rel" ].
+unter-wettbewerbsdruck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wettbewerbsdruck_n_pressure_rel" ].
+unter-nachfragedruck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_nachfragedruck_n_rel" ].
+unter-nachfragedruck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_nachfragedruck_n_rel" ].
+unter-nachfragedruck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_nachfragedruck_n_rel" ].

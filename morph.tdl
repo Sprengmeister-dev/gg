@@ -994,7 +994,9 @@ neu := mas-neu &
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
 
 
-case-val := *sort*.
+;;; A morphological genitive can demand modification from an articleless
+;;; projection. Only rules sharing this path with ADJUNCTION consult it.
+case-val := *sort* & [ --GEN-MOD adjunction ].
 
 ;                          doc: "value of CASE-feature
 ;				        nom = obl -, gov -
@@ -1035,7 +1037,7 @@ nom-val 		:= nom-acc-val &
                            nom-dat-val &
                            nom-gen-val.
 
-gen-val 		:= gen-dat-val &
+gen-val 		:= [ --GEN-MOD modified ] & gen-dat-val &
                            acc-gen-val &
                            nom-gen-val.
 

@@ -9,6 +9,8 @@ unabhängige Analysen. Keine der Regeln fragt nach dem Beispielsatz.
 
 ### Artikellose Abstrakta
 
+Die folgende Beschreibung betrifft GG 1332. [GG 1333 erweitert die Regel auf alle vier Kasus](abstract-case.md).
+
 Die [Grammatik von LEO](https://dict.leo.org/grammatik/deutsch/Wort/Artikel/Gebrauch/Ohne.xml?lang=de)
 beschreibt den artikellosen Gebrauch von Abstrakta. Eine Lesart als
 Belastung erlaubt *Druck schadet*. Die Zähllesart eines Druckerzeugnisses

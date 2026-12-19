@@ -1,4 +1,6 @@
-# GG 1332 · German Grammar
+# GG 1333 · German Grammar
+
+GG 1333 · [Kasus und artikellose Abstrakta](docs/abstract-case.md)
 
 GG 1332 · [Infinitivkonversion, artikellose Abstrakta und die Valenz von *veranlassen*](docs/infinitives.md)
 
@@ -22,9 +24,9 @@ GG 1329 · [Eigennamen und römische Zahlen](docs/proper-names.md) · [Prädikat
 
 [GG 1323](docs/garten.md) · Lokale Präpositionalgruppen und freie Relativsätze. Für Kurzantworten wie *Die ich meine.* wird die neue ACE-Option `fallback-parsing-roots` benötigt.
 
-**Deutsche HPSG für ACE.** GG 1332 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
+**Deutsche HPSG für ACE.** GG 1333 ist eine unabhängige Weiterentwicklung von GG 1311. Sie erweitert unter anderem die Analyse von Zeichensetzung und Rückfragen und reduziert mehrfache Ableitungen in Verbgruppen. Die strenge Zeichensetzungsprüfung bleibt aktiv.
 
-GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1332 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
+GG is a broad-coverage German grammar in the Head-driven Phrase Structure Grammar (HPSG) framework. It uses typed feature structures and produces Minimal Recursion Semantics (MRS). This independent source release builds on work at DFKI and the University of Bonn. Version 1333 identifies this fork. See the [upstream README](README), [source provenance](NOTICE.md) and [changelog](CHANGELOG.md).
 
 **License** · Original GG copyright DFKI GmbH and respective contributors. GG and the grammar changes here are licensed under the [Lesser General Public License for Linguistic Resources (LGPLLR)](LICENSE), without warranty. Individual authorship notices are preserved in the source files. The [German Wiktionary data](docs/wiktionary.md) in `wiktionary.tdl`, `wiktionary.tab` and `wiktionary-senses.tsv` are separately attributed to German Wiktionary contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
@@ -47,7 +49,7 @@ echo 'Wird der Mann von der Frau mit dem Fernglas gesehen worden sein?' | ace -g
 python3 tests/regression.py build/gg.dat
 ```
 
-On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The GG 1332 tag contains all thirty-three patches and the dictionary data.
+On Apple Silicon the [ACE fork and browser-based Explorer](https://github.com/Sprengmeister-dev/ace/tree/codex/ace-0.9.34-apple-silicon) include a native build script. With that checkout in a sibling folder named `ace`, substitute `../ace/build/ace` for the command `ace` above and pass `--ace ../ace/build/ace` to the test. The GG 1333 tag contains all thirty-four patches and the dictionary data.
 
 ## What changes in a parse?
 

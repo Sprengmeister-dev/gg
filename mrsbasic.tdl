@@ -28,7 +28,7 @@ modal-type := *avm* &
 ;;; ref-ind. Only refl_ind rules out an independent patient here.
 individual :=
 	     handle_or_individual &
-	     [ --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool ] &
+	     [ --BARE-LOAD bool, --DIRECT-PNC bool, --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool ] &
 	     --top-type &
 	     --bnd-type &
 	     sort-type &  [--sind *sort*,
