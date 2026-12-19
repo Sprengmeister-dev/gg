@@ -35,6 +35,7 @@ np-nbar := np-n1-head-rule-type.
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+ [ SYNSEM.LOC.UNIAGR.CAS.CASE-TYPE ordinary-case-sm ] &
  [ ARGS.REST.FIRST.SYNSEM.--FREE-NAME + ] &
  [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
 
@@ -128,7 +129,18 @@ empty-det-proper-noun :=
 
 ;;; Only a singular zero article relays the silent head's gender.
 ;;; Plurals, lexical heads and overt determiners remain independent.
+;;; With a bare material noun, an immediately adjacent viel/wenig
+;;; is the determiner. Keep event quantity with other complements.
+;;; Lexical anchors for collocation-specific accusatives.
+support-wert := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_wert_n_rel" ].
+support-abstand := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_abstand_n_rel" ].
+support-bezug := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bezug_n_rel" ].
+
 empty-det-sg :=
+  [ SYNSEM [ --QUANTITY-EDGE #free, LOC.CONT.HOOK.INDEX.SORT.--FREE-QUANTITY #free ] ] &
   [ SYNSEM.LOC.--ROLE-PN #pn, RESTR-COLL.EMBEDDED-ONLY #only,
     ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE
         [ --ROLE-CASE lex-nom, --ROLE-ONLY #only, --ROLE-SG #pn,
@@ -177,7 +189,8 @@ comparative-standard := comparative-standard-rule-type.
 
 ;;; An NP at the right edge keeps a local PP attachment available.
 ;;; Do not infer locality across a completed embedded clause.
-h-comp := [ SYNSEM [ --DIRECT-CP #v, LOC.CAT.HEAD.--V-INITIAL #v, --PP-SITE #np ],
+h-comp := [ HEAD-DTR.SYNSEM.--QUANTITY-EDGE #q, NON-HEAD-DTR.SYNSEM.--QUANTITY-EDGE #q ] &
+          [ SYNSEM [ --DIRECT-CP #v, LOC.CAT.HEAD.--V-INITIAL #v, --PP-SITE #np ],
             NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--NP-EDGE #np,
             NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & h-comp-rule-type.
 
@@ -205,7 +218,8 @@ coord-comp-nonfin := coord-comp-nonfin-rule-type.
 
 coord-comp-prd := coord-comp-prd-rule-type.
 
-comp-h := [ NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & c-h-rule-type.
+comp-h := [ SYNSEM.--QUANTITY-EDGE #q, NON-HEAD-DTR.SYNSEM.--QUANTITY-EDGE #q ] &
+          [ NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & c-h-rule-type.
 
 ucomp-h := uc-h-rule-type.
 
@@ -273,9 +287,11 @@ vcomp-h-4 := vc-head-rule &
                                                  vcomp <[loc.cat.subcat.list <#1,#2,#3 .#sc>]>]]].
 
 ;;; A following modifier cannot supply a missing possessive affix.
-h-isect := h-isect-rule & [ POSS-AFF #p, HEAD-DTR.POSS-AFF #p ].
+h-isect := h-isect-rule &
+    [ SYNSEM.--QUANTITY-EDGE #q, NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--QUANTITY-ADV #q ] & [ POSS-AFF #p, HEAD-DTR.POSS-AFF #p ].
 
 isect-h := isect-h-rule &
+    [ HEAD-DTR.SYNSEM.--QUANTITY-EDGE #q, NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--QUANTITY-ADV #q ] &
     [ SYNSEM.LOC.--LOW-ADJ #pp,
       NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--PP-ADJ #pp ].
 

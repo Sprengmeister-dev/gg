@@ -4430,3 +4430,11 @@ judge-degree-rule := basic-h-isect-rule-type &
 judge-pre-degree-rule := judge-degree-rule & head-last-rule &
   [ NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD pre-head-ad-adj-head ].
 judge-post-degree-rule := judge-degree-rule & head-first-rule.
+
+;;; Bare support objects must receive their constructional accusative
+;;; from a compatible lexical head. No independent fragment use.
+support-object-rule := empty-det-rule-type &
+ [ RESTR-COLL.EMBEDDED-ONLY +, SYNSEM.LOC [ UNIAGR a-s-g & [ CAS support-acc ],
+     CAT.HEAD.CAS support-acc ],
+   C-CONT.RELS <! [ PRED "udef_q_rel" ] !>,
+   ARGS.FIRST.SYNSEM.LOC [ CAT.SPR.FIRST.LOC.CAT.DROP-DET -, UNIAGR a-s-g ] ].

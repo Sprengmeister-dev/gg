@@ -1,5 +1,7 @@
 # Regression tests
 
+[pnc.py](pnc.py) checks 216 inputs covering selection of bare nominal projections, support verbs, overt determiners, modifier agreement and semantic argument sharing. See the [analysis and corpus audit](../docs/pnc.md).
+
 [proper_names.py](proper_names.py) checks 134 inputs covering contextual Roman numerals, name inflection, agreement, lexical priority, titles, double surnames and MRS arguments. See the [analysis and corpus comparison](../docs/proper-names.md).
 
 [predicate_roles.py](predicate_roles.py) adds 48 cases for bare roles, control, the position of modifiers and the distinction between *geworden* and *worden*.

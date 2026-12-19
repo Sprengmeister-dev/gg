@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
 ;;; 2000-2002 Stefan Müller
@@ -1380,4 +1383,36 @@ mw-complex-underived-3-rule-prep-2-rule :=
          ], [] >
   ].
 
+;;; A relative calendar day restricts the nominal time interval.
+;;; The complex adjunct locates the event within that interval.
+deictic-day-part-rule :=
+ cle-binary-rule-collect-constr-2-liszt &
+ [ SYNSEM complete-mod-adv-synsem &
+   [ --DASS-CUE #cue, QUE <! !>, NONLOC undef-nonlocs,
+     LOC [ --LOCAL-HOST._V1-HD.--ADJ-PRD -,
+           CAT.HEAD.MOD [ --CLUSTER-ADJ -, --DASS-CUE #cue ],
+           CONT [ HOOK [ INDEX #i, XARG #ev, LTOP #h ],
+                  KEY #link, MODCONT [ --SCOPAL -, HOOK [ INDEX #ev, LTOP #h ] ] ] ] ],
+   C-CONT [ RELS <! #link & unspec_mod_rel &
+                       [ PRED "unspec_mod_rel", LBL #h, ARG0 #i & event & [ E no_tam ],
+                         ARG1 #ev, ARG2 #time ],
+                    udef_rel & [ PRED "udef_q_rel", ARG0 #time, RSTR #r ] !>,
+            HCONS <! qeq & [ HARG #r, LARG #l ] !> ],
+   ARGS < [ KEY-ARG +, SYNSEM intersect-adv-synsem &
+            [ LEX +, LOC.CONT.KEY [ ARG1 #time, LBL #l ] ] ],
+          [ SYNSEM count-noun-synsem &
+            [ LEX +, LOC [ UNIAGR.PNG 3-s-g, CAT.HEAD.CAS.MORPH-CASE acc-val,
+                           CONT.KEY day-part-rel & [ ARG0 #time, LBL #l ] ] ] ] > ].
 
+;;; Intensify the amount predication in the determiner, preserving
+;;; the quantifier, its restriction and the selected noun's agreement.
+degree-quantity-det-rule :=
+ cle-binary-rule-collect-2-liszt &
+ [ SYNSEM det-synsem &
+    [ LEX -, NONLOC undef-nonlocs, QUE <! !>,
+      LOC [ CAT #cat, UNIAGR #agr, CONT [ HOOK #hook, KEY #q ] ] ],
+   ARGS < [ SYNSEM intersect-a-adv-v-grad-part-synsem &
+            [ LEX +, LOC.CONT.KEY [ PRED "_sehr_a_rel", ARG1 #degree, LBL #l ] ] ],
+          [ KEY-ARG +, SYNSEM mass-grad-det-synsem &
+            [ LEX +, LOC [ CAT #cat, UNIAGR #agr,
+                           CONT [ HOOK #hook, KEY #q, ALTKEY [ ARG0 #degree, LBL #l ] ] ] ] ] > ].

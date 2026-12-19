@@ -81082,9 +81082,9 @@ wikt-b8496c3a95-dict-singular-noun-le-n-ec59528bff := dict-singular-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_blaukraut-wb8496c3a95_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
-wikt-c881f18c90-dict-singular-noun-le-n-ec59528bff := dict-singular-noun-le &
+wikt-c881f18c90-mass-noun-le-n-ec59528bff := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "blaukraut" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_blaukraut-wc881f18c90_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ KEYAGR c-n-n, KEYREL "_blaukraut-wc881f18c90_n_rel", KEYSORT food, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Blaulicht
@@ -487514,9 +487514,9 @@ wikt-ee819cb340-count-noun-le-m-cdfeba265d := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Rotkraut
-wikt-60f4271965-dict-singular-noun-le-n-56289aa8ab := dict-singular-noun-le &
+wikt-60f4271965-mass-noun-le-n-56289aa8ab := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "rotkraut" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_rotkraut_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ KEYAGR c-n-n, KEYREL "_rotkraut_n_rel", KEYSORT food, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Rotkreuz-Gesellschaft

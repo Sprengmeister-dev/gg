@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -1310,7 +1310,7 @@ comp-prep-synsem-sem :=
 					   PCASE #pcase ] ] ] ].
 
 
-comp-prepd-sem-type := mrs &
+quantified-comp-prep-sem-type := mrs &
 		       [ hook [INDEX #ref,
 			       XARG #ev,
 			       LTOP #l],
@@ -1321,21 +1321,29 @@ comp-prepd-sem-type := mrs &
 				ARG2 #ref ],
 			 RELS <! [] , quant-rel &
                            [ARG0 #ref,
-			    RSTR #h,
-			     PRED "_def_q_rel"
+			    RSTR #h
 				  ] !>,
 			 HCONS <! qeq & [HARG #h] !> ].
 
 
-comp-prepd-synsem-sem  :=
+quantified-comp-prep-synsem-sem :=
 			 synsem &
 			 [ LOC [ CAT [ HEAD.PFORM #pcase,
 				       SUBCAT <! [ LOC.CONT [hook [ INDEX #ind,
 								    LTOP #hand] ] ] !> ],
-				 CONT comp-prepd-sem-type &
+				 CONT quantified-comp-prep-sem-type &
 				     [ hcons <! qeq & [LARG #hand] !> ,
 				       KEY [ ARG2 #ind,
 					     PCASE #pcase] ] ] ].
+
+comp-prepd-sem-type := quantified-comp-prep-sem-type &
+ [ RELS.LIST.REST.FIRST.PRED "_def_q_rel" ].
+
+comp-prepd-synsem-sem := quantified-comp-prep-synsem-sem &
+ [ LOC.CONT comp-prepd-sem-type ].
+
+bare-comp-prep-synsem-sem := quantified-comp-prep-synsem-sem &
+ [ LOC.CONT.RELS.LIST.REST.FIRST.PRED "udef_q_rel" ].
 
 recip-prep-sem-type :=
 		      prep-sem-type &

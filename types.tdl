@@ -2381,7 +2381,8 @@ prd-preposition-synsem :=
 
 full-preposition-or-postposition-synsem :=
   preposition-or-postposition-synsem & [
-  loc.cat.subcat <! saturated-ref-comp-noun-synsem !>
+  loc.cat.subcat <! saturated-ref-comp-noun-synsem &
+    [ LOC.UNIAGR.CAS.CASE-TYPE ordinary-case-sm ] !>
   ].
 
 nbar-preposition-synsem := 

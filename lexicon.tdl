@@ -38268,7 +38268,8 @@ ausschliesslichkeit-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ausschluss-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Ausschluss" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Ausschluss" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_ausschluss_n_rel",
@@ -45597,7 +45598,8 @@ basinger-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 basis-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Basis" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Basis" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-s-f,
                     KEYREL "_basis_n_rel",
@@ -57076,7 +57078,8 @@ berufszweig-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 berufung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Berufung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Berufung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_berufung_n_rel",
@@ -60225,7 +60228,8 @@ beteiligte-n := adj-count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 beteiligung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Beteiligung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Beteiligung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_beteiligung_n_rel",
@@ -68532,7 +68536,8 @@ bodelschwingh-schule-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 boden-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Boden" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Boden" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_boden_n_rel",
@@ -106194,7 +106199,8 @@ einbeziehen-i-var := trans-nerg-str-particle-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 einbeziehung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Einbeziehung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Einbeziehung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_einbeziehung_n_rel",
@@ -106981,7 +106987,7 @@ einfliessen-in-i-v-2464 := np-pp-erg-particle-verb-le &
 
 einfluss-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Einfluss" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_einfluss_n_rel",
                     KEYSORT abstract,
@@ -107745,7 +107751,8 @@ einhalten-i-v13 := trans-nerg-str-particle-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 einhaltung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Einhaltung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Einhaltung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_einhaltung_n_rel",
@@ -120719,7 +120726,7 @@ erfindung-n := count-noun-le &
 
 erfolg-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Erfolg" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_erfolg_n_rel",
                     KEYSORT property,
@@ -127495,6 +127502,7 @@ essen-sp_-vc := prefix-le &
    TOKENS.+LIST *native-trait-list* ].
 
 essen-tr-v := actor-transitive-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--INTENSITY - ] &
  [ MORPH.LIST.FIRST.STEM < "ess" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -150351,6 +150359,7 @@ fressen-itr-v := intrans-nerg-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 fressen-tr-v := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--INTENSITY - ] &
  [ MORPH.LIST.FIRST.STEM < "fress" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -179040,7 +179049,8 @@ grundkurs-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 grundlage-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Grundlage" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Grundlage" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_grundlage_n_rel",
@@ -282600,7 +282610,8 @@ mitwirkende-n := adj-count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 mitwirkung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Mitwirkung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Mitwirkung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_mitwirkung_n_rel",
@@ -329092,7 +329103,7 @@ pronomen-babel := count-noun-le &
 
 propaganda-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Propaganda" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-g,
                     KEYREL "_propaganda_n_rel",
                     KEYSORT info_content,
@@ -372461,6 +372472,7 @@ sehr-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 sehr_sadx-adv := intersect-a-adv-v-grad-part-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.HOOK.INDEX.SORT.--INTENSITY + ] &
  [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ] &
  [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.--COMPARISON *undef* ] &
  [ MORPH.LIST.FIRST.STEM < "sehr" >,
@@ -392192,7 +392204,7 @@ stabilisierungsschritt-n := count-noun-le &
 
 stabilitaet-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stabilität" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_stabilität_n_rel",
                     KEYSORT property,
@@ -398238,7 +398250,8 @@ stihl-ne := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 stil-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Stil" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Stil" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_stil_n_rel",
@@ -421432,6 +421445,7 @@ trinken-itr-var := intrans-nerg-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 trinken-tr-var := actor-transitive-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--INTENSITY - ] &
  [ MORPH.LIST.FIRST.STEM < "trink" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -427828,7 +427842,8 @@ umgehend-isect-att := adj-non-prd-le &
    TOKENS.+LIST *native-trait-list* ].
 
 umgehung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Umgehung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Umgehung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_umgehung_n_rel",
@@ -446094,7 +446109,7 @@ verantwortlichkeit-n := count-noun-le &
 
 verantwortung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verantwortung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_verantwortung_n_rel",
                     KEYSORT situation,
@@ -460164,7 +460179,8 @@ verwenden-zu-v-7434 := np-np-acc-pp-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verwendung-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Verwendung" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Verwendung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_verwendung_n_rel",
@@ -460784,7 +460800,8 @@ verzerrung-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verzicht-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Verzicht" >,
+ [ SYNSEM.LOC.ADJUNCTION unmodified,
+   MORPH.LIST.FIRST.STEM < "Verzicht" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_verzicht_n_rel",
@@ -461816,6 +461833,7 @@ viel_qua-d := mass-grad-det-le &
    TOKENS.+LIST *native-trait-list* ].
 
 viel_sadx-d := intersect-adv-le &
+ [ SYNSEM.LOC.CAT.HEAD.--QUANTITY-ADV + ] &
  [ MORPH.LIST.FIRST.STEM < "viel" >,
    SYNSEM.LKEYS [ KEYREL "_viel_a_rel",
                     MCLASS pclass ],
@@ -470001,7 +470019,7 @@ wachsschicht-n := count-noun-le &
 
 wachstum-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wachstum" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_wachstum_n_rel",
                     KEYSORT situation,
@@ -478394,6 +478412,7 @@ wenge-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 wenig-d := intersect-adv-le &
+ [ SYNSEM.LOC.CAT.HEAD.--QUANTITY-ADV + ] &
  [ MORPH.LIST.FIRST.STEM < "wenig" >,
    SYNSEM.LKEYS [ KEYREL "_wenig_a_rel",
                     MCLASS pclass ],
@@ -478407,7 +478426,10 @@ wenig-d-att := adj-non-prd-le &
                     MCLASS aclass_-u_-c ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; A quantity can be predicated (Das ist wenig) but is not a
+;;; simultaneous condition of the eater or the food.
 wenig-d-prd := adj-prd-le &
+ [ SYNSEM.LOC.CAT.HEAD.--DEPICTIVE - ] &
  [ MORPH.LIST.FIRST.STEM < "wenig" >,
    SYNSEM.LKEYS [ KEYREL "_wenig_a_rel",
                     KEYSORT anything,
@@ -479226,19 +479248,6 @@ wert-isect-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-wert-legen_auf-i-v13 := np-pp-particle-separat-verb-le &
- [ MORPH.LIST.FIRST.STEM < "leg" >,
-   SYNSEM.LKEYS [ --COMPAGR a-n-g,
-                    --COMPFORM auf-pform,
-                    --COMPOPT -,
-                    --SUBJOPT -,
-                    --VCOMPFORM wert-sp-form,
-                    --VCOMPKEY "_wert_x_sel_rel",
-                    KEYFORM haben-auxf,
-                    KEYREL "_wertlegen_v_n-auf-haben_rel",
-                    KEYSORT move_sit,
-                    MCLASS vclass-reg_+g ],
-   TOKENS.+LIST *native-trait-list* ].
 
 wert-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wert" >,
@@ -479249,12 +479258,6 @@ wert-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-wert-sp_-vc := prefix-le &
- [ MORPH.LIST.FIRST.STEM < "wert" >,
-   SYNSEM.LKEYS [ KEYFORM wert-sp-form,
-                    KEYREL "_wert_x_sel_rel",
-                    MCLASS pclass ],
-   TOKENS.+LIST *native-trait-list* ].
 
 wert-vorstand-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wert-", "Vorstand" >,
@@ -479487,7 +479490,7 @@ wertsache-n := count-noun-le &
 
 wertschoepfung-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wertschöpfung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_wertschöpfung_n_rel",
                     KEYSORT action_sit,

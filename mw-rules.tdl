@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
 ;;; 2000-2002 Stefan Müller
@@ -874,3 +877,17 @@ in-ordnung :=
               ] 
           ].
 
+vorgestern-day-part := deictic-day-part-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vorgestern_a_rel" ].
+gestern-day-part := deictic-day-part-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_gestern_a_rel" ].
+heute-day-part := deictic-day-part-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_heute_a_rel" ].
+morgen-day-part := deictic-day-part-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_morgen_a_rel" ].
+übermorgen-day-part := deictic-day-part-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_übermorgen_a_rel" ].
+degree-viel-det := degree-quantity-det-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.ALTKEY.PRED "_viel_a_rel" ].
+degree-wenig-det := degree-quantity-det-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.ALTKEY.PRED "_wenig_a_rel" ].

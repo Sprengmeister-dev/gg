@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -17,7 +17,7 @@ relsort := sem-sort.
 ;;; In the narrowly marked speech frames, people, information and fields
 ;;; default to topics. Other sorts allow a source, path or channel reading.
 ;;; Leave this open on the supertype. The test runs at adjunct attachment.
-ontology := relsort & [ --CONTACT-RESULT bool, --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool, --ASK *top*, --AMOUNT-MOD bool ].
+ontology := relsort & [ --CONTACT-RESULT bool, --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool, --ASK *top*, --AMOUNT-MOD bool, --INTENSITY bool, --FREE-QUANTITY bool ].
 
 ;;; Private restrictions on nominal arguments of fragen. A missing
 ;;; value leaves the interpretation open for lexically underspecified NPs.
@@ -204,7 +204,7 @@ count-thing := thing & count.
 animal_food_poly := object.
 
 
-food_subst_poly := non-agentive-object & mass.
+food_subst_poly := non-agentive-object & mass & [ --FREE-QUANTITY - ].
 
 substance := food_subst_poly & abstr_subst_poly.
 

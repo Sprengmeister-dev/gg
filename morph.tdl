@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -260,8 +260,11 @@ p-s-f+p-p-fn := p-s-f+p-p-g & p-n-fn.
 
 
 case-type-sm := *sort*.
-lex-sm := case-type-sm.
-str-sm := case-type-sm.
+;;; Ordinary NP licensing vs. a collocational accusative. A preposition
+;;; can supply ordinary case but cannot discharge a support-verb licence.
+ordinary-case-sm := case-type-sm.
+lex-sm := ordinary-case-sm.
+str-sm := ordinary-case-sm.
 
 
 case := *avm* &

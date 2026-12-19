@@ -6157,3 +6157,117 @@ dict-singular-noun-le := form-noun-flex & lexical-sign & nocomma-sign &
  [ SYNSEM dict-singular-synsem &
    [ NONLOC undef-nonlocs_min, QUE <! !>, LOC.CONT [ KEY std_nom_rel,
      HOOK.INDEX.MASS-UNIT - ] ] ].
+
+;;; Restricted bare singulars. P discharges the open specifier of N-bar
+;;; through indef-preposition-synsem. Its quantifier binds the noun index.
+;;; --COMPKEY targets the noun sense even underneath attributive modifiers.
+pnc-le := mod-indef-prep-le &
+ [ SYNSEM [ LKEYS [ MCLASS pclass, KEYSORT any-adj ],
+            LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.SPR.FIRST.LOC.CAT.DROP-DET - ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Selected PPs have a dedicated PFORM. A change of dimension does not
+;;; select an ordinary locative, nor can a locative verb inherit this PP.
+scale-an-pform := pform.
+pressure-unter-pform := pform.
+ground-zu-pform := pform.
+support-pnc-synsem := complement-preposition-synsem & indef-preposition-synsem &
+  bare-comp-prep-synsem-sem.
+support-pnc-le := px-p-prfx-form & nocomma-sign & comp-prep-comp-lex &
+ [ VF -, SYNSEM support-pnc-synsem &
+       [ LKEYS [ KEYFORM #form, KEYREL #key, --COMPOPT -, MCLASS pclass ],
+         LOC [ CAT [ HEAD.PFORM #form,
+                     SUBCAT.LIST.FIRST.LOC.CAT.SPR.FIRST.LOC.CAT.DROP-DET - ],
+               CONT [ --KEY #key, KEY #rel, RELS.LIST.FIRST #rel ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+pnc-state-rel := prep-mod-rel & [ PRED "_unter_p_state_rel" ].
+pnc-state-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "unter" >,
+   SYNSEM.LKEYS [ KEYREL pnc-state-rel, --COMPAGR d-s-g ] ].
+
+pnc-means-rel := prep-mod-rel & [ PRED "_unter_p_means_rel" ].
+;;; Relational readings require an expanded nominal projection.
+expanded-pnc-le := pnc-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION modified ].
+pnc-means-le := expanded-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "unter" >,
+   SYNSEM.LKEYS [ KEYREL pnc-means-rel, --COMPAGR d-s-g ] ].
+
+pnc-manner-rel := prep-mod-rel & [ PRED "_in_p_manner_rel" ].
+pnc-manner-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL pnc-manner-rel, --COMPAGR d-s-g ] ].
+
+pnc-request-rel := prep-mod-rel & [ PRED "_auf_p_request_rel" ].
+pnc-request-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "auf" >,
+   SYNSEM.LKEYS [ KEYREL pnc-request-rel, --COMPAGR a-s-g ] ].
+
+pnc-condition-rel := prep-mod-rel & [ PRED "_bei_p_condition_rel" ].
+pnc-condition-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "bei" >,
+   SYNSEM.LKEYS [ KEYREL pnc-condition-rel, --COMPAGR d-s-g ] ].
+
+support-scale-le := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "an" >,
+   SYNSEM.LKEYS [ KEYFORM scale-an-pform, --COMPAGR d-s-g,
+                  KEYREL _an_p_sel_rel ] ].
+
+support-pressure-le := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "unter" >,
+   SYNSEM.LKEYS [ KEYFORM pressure-unter-pform, --COMPAGR a-s-g,
+                  KEYREL _unter_p_sel_rel ] ].
+
+support-ground-le := support-pnc-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ] &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM.LKEYS [ KEYFORM ground-zu-pform, --COMPAGR d-s-g,
+                  KEYREL _zu_p_sel_rel ] ].
+
+;;; Restricted lexical accusative. Morphological agreement is ordinary
+;;; accusative, but the case assignment is licensed by a support frame.
+support-sm := case-type-sm.
+support-acc := case & [ CASE-TYPE support-sm, MORPH-CASE acc-val ].
+
+support-object-synsem := log-subj-nerg-ditrans-verb-synsem &
+  aux-haben-verb-synsem & no-particle-verb-synsem & np-np-acc-pp-verb-synsem-sem &
+  [ LOC [ CAT [ SUBJ < saturated-ref-comp-noun-synsem &
+                        [ LOC.CONT.HOOK.INDEX #actor ] >,
+                SUBCAT <! comp-pp-synsem & [ LOC.CONT.HOOK.INDEX #target ],
+                          saturated-ref-comp-noun-synsem &
+                          [ LOC [ UNIAGR a-s-g & [ CAS support-acc ],
+                                  CAT [ HEAD.CAS support-acc, GF gf-obj ],
+                                  CONT.HOOK.INDEX #x ] ] !> ],
+          CONT.KEY [ ARG1 #actor, ARG2 #x, ARG3 #target ] ] ].
+
+support-object-le := subcat-closed-verb-lex & verb-reg-subj-lex &
+  reg-ocomp-comp-lex &
+  [ SYNSEM support-object-synsem &
+      [ LKEYS [ --OCOMPFORM #form, --OCOMPOPT -, --COMPOPT -, --SUBJOPT - ],
+        LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.PFORM #form ],
+    TOKENS.+LIST *native-trait-list* ].
+
+release-auf-pform := pform.
+
+pnc-basis-rel := prep-mod-rel & [ PRED "_auf_p_basis_rel" ].
+pnc-basis-le := expanded-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "auf" >,
+   SYNSEM.LKEYS [ KEYREL pnc-basis-rel, --COMPAGR d-s-g ] ].
+
+pnc-origin-rel := prep-mod-rel & [ PRED "_aus_p_origin_rel" ].
+
+;;; State readings with the copula use the predicative PP valence.
+state-pnc-synsem := prd-preposition-synsem & indef-preposition-synsem &
+ [ LOC [ CAT.SUBCAT <! [ LOC [ CONT.HOOK.INDEX #x,
+                               CAT.SPR.FIRST.LOC.CAT.DROP-DET - ] ] !>,
+         CONT indef-preposition-sem-type & [ HOOK.LTOP #h,
+                                              KEY [ LBL #h, ARG2 #x ] ] ] ].
+state-pnc-pred-le := px-p-prfx-form & prep-sign & reg-comp-lex &
+ [ MORPH.LIST.FIRST.STEM < "unter" >,
+   SYNSEM state-pnc-synsem &
+    [ LKEYS [ MCLASS pclass, --COMPOPT -, --COMPAGR d-s-g, --SUBJAGR #agr,
+              --SUBJSORT #sort, --COMPSORT #nsort ],
+      LOC.CONT.KEY pnc-state-rel &
+       [ ARG1 [ PNG #agr, SORT #sort ], ARG2.SORT #nsort ] ],
+   TOKENS.+LIST *native-trait-list* ].

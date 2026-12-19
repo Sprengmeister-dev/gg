@@ -198,7 +198,7 @@ def sort_for(text, topics):
         (r"(Person|Mensch|Mann|Frau|jemand|Berufsbezeichnung|Bewohner|Einwohner|Spieler|Mitglied einer Partei)\b", "human"),
         (r"(Tier|Vogel|Fisch|Säugetier|Insekt|Käfer|Hunderasse)\b", "animal"),
         (r"(chemisches Element|chemische Verbindung|Legierung|Gas|Metall)\b", "substance"),
-        (r"(Speise|Lebensmittel|Gebäck|Suppe|Käse|Brot|Obstsorte)\b", "food"),
+        (r"(aus Rotkohl zubereitetes Gemüsegericht|Speise|Lebensmittel|Gebäck|Suppe|Käse|Brot|Obstsorte)\b", "food"),
         (r"(Werkzeug|Gerät|Maschine|Gegenstand|Eingabegerät|Möbelstück|Kleidungsstück)\b", "thing"),
         (r"(Eigenschaft|Beschaffenheit)\b", "property"),
         (r"(Handlung|Vorgang|Tätigkeit|Ereignis)\b", "situation"),

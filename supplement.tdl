@@ -780,3 +780,212 @@ sap-company-ne := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "SAP" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT institution, KEYTAG "SAP" ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; Preposition-selected bare singulars and support predicates.
+unter-druck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_druck_n_pressure_rel" ].
+unter-zeitdruck-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_zeitdruck_n_rel" ].
+unter-denkmalschutz-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_denkmalschutz_n_rel" ].
+unter-aufsicht-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_aufsicht_n_rel" ].
+unter-kontrolle-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kontrolle_n_rel" ].
+unter-beobachtung-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beobachtung_n_rel" ].
+unter-verdacht-pnc := pnc-state-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verdacht_n_rel" ].
+unter-berufung-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_berufung_n_rel" ].
+unter-umgehung-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_umgehung_n_rel" ].
+unter-ausschluss-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ausschluss_n_rel" ].
+unter-beteiligung-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beteiligung_n_rel" ].
+unter-mitwirkung-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_mitwirkung_n_rel" ].
+unter-einbeziehung-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einbeziehung_n_rel" ].
+unter-verwendung-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verwendung_n_rel" ].
+unter-einhaltung-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einhaltung_n_rel" ].
+unter-verzicht-pnc := pnc-means-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verzicht_n_rel" ].
+in-kopie-pnc := pnc-manner-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kopie_n_rel" ].
+in-gesellschaft-pnc := pnc-manner-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_gesellschaft_n_rel" ].
+in-stil-pnc := pnc-manner-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION modified ] &
+ [ SYNSEM.LKEYS.--COMPKEY "_stil_n_rel" ].
+in-einvernehmen-pnc := pnc-manner-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einvernehmen_n_rel" ].
+auf-wunsch-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wunsch_n_rel" ].
+auf-antrag-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_antrag_n_rel" ].
+auf-empfehlung-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_empfehlung_n_rel" ].
+auf-anordnung-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_anordnung_n_rel" ].
+auf-befehl-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_befehl_n_rel" ].
+bei-bedarf-pnc := pnc-condition-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bedarf_n_rel" ].
+an-bedeutung-fvg := support-scale-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bedeutung_n_rel" ].
+an-gewicht-fvg := support-scale-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_gewicht_n_rel" ].
+an-wert-fvg := support-scale-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wert_n_rel" ].
+unter-druck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_druck_n_pressure_rel" ].
+unter-zeitdruck-fvg := support-pressure-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_zeitdruck_n_rel" ].
+zu-boden-fvg := support-ground-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_boden_n_rel" ].
+
+gewinnen-fvg := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gewinn" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
+                    --COMPFORM scale-an-pform,
+                    --COMPOPT -,
+                    --SUBJOPT -,
+                    KEYFORM haben-auxf,
+                    KEYREL "_gewinnen_v_n-scale-an-haben_rel",
+                    KEYSORT situation,
+                    MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verlieren-fvg := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verlier" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
+                    --COMPFORM scale-an-pform,
+                    --COMPOPT -,
+                    --SUBJOPT -,
+                    KEYFORM haben-auxf,
+                    KEYREL "_verlieren_v_n-scale-an-haben_rel",
+                    KEYSORT situation,
+                    MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+geraten-fvg := np-pp-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gerat" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g,
+                    --COMPFORM pressure-unter-pform,
+                    --COMPOPT -,
+                    --SUBJOPT -,
+                    KEYREL "_geraten_v_n-pressure-unter-sein_rel",
+                    KEYSORT move_act_poly,
+                    MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+
+setzen-fvg := np-np-acc-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM.LKEYS [ --COMPOPT -,
+                    --OCOMPAGR a-n-g,
+                    --OCOMPFORM pressure-unter-pform,
+                    --OCOMPOPT -,
+                    --SUBJOPT -,
+                    KEYREL "_setzen_v_n-a-pressure-unter-haben_rel",
+                    KEYSORT ment_act_poly,
+                    MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gehen-fvg := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geh" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
+                    --COMPFORM ground-zu-pform,
+                    --COMPOPT -,
+                    --SUBJOPT -,
+                    KEYFORM sein-auxf,
+                    KEYREL "_gehen_v_n-ground-zu-sein_rel",
+                    KEYSORT move_sit,
+                    MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+fallen-fvg := np-pp-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "fall" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
+                    --COMPFORM ground-zu-pform,
+                    --COMPOPT -,
+                    --SUBJOPT -,
+                    KEYREL "_fallen_v_n-ground-zu-sein_rel",
+                    KEYSORT situation,
+                    MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+legen-wert-fvg := support-object-le &
+ [ MORPH.LIST.FIRST.STEM < "leg" >,
+   SYNSEM.LKEYS [ --COMPKEY "_wert_n_rel", --OCOMPFORM auf-pform,
+                  --OCOMPAGR a-n-g, KEYREL "_legen_v_wert-auf_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ] ].
+
+;;; Fixed adjective in the release idiom. Keep the noun inflected and
+;;; bind it to the verb. No productive article omission for body parts.
+auf-freien-fuss-fvg := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "auf", "freien" >,
+   SYNSEM [ LKEYS [ KEYFORM release-auf-pform, --COMPAGR a-s-m,
+                    KEYREL _auf_p_sel_rel, --COMPKEY "_fuß_n_rel" ],
+            LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ] ].
+
+kommen-fvg := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM release-auf-pform,
+                  --COMPOPT -, --SUBJOPT -, KEYFORM sein-auxf,
+                  KEYREL "_kommen_v_n-auf-freien-fuß-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+setzen-frei-fvg := np-np-acc-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --OCOMPAGR a-n-g, --OCOMPFORM release-auf-pform,
+                  --OCOMPOPT -, --SUBJOPT -,
+                  KEYREL "_setzen_v_n-a-auf-freien-fuß-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Cultivation is an activity. The existing location entry remains countable.
+anbau-cultivation-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anbau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_anbau_n_cultivation_rel", KEYSORT action_sit,
+                  MCLASS nclass-3 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nehmen-abstand-fvg := support-object-le &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --COMPKEY "_abstand_n_rel", --OCOMPFORM von-pform,
+                  --OCOMPAGR d-n-g, KEYREL "_nehmen_v_abstand-von_rel",
+                  KEYSORT situation, MCLASS vclass-irr ] ].
+
+nehmen-bezug-fvg := support-object-le &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --COMPKEY "_bezug_n_rel", --OCOMPFORM auf-pform,
+                  --OCOMPAGR a-n-g, KEYREL "_nehmen_v_bezug-auf_rel",
+                  KEYSORT situation, MCLASS vclass-irr ] ].
+
+aus-anbau-pnc := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "aus" >,
+   SYNSEM.LKEYS [ KEYREL pnc-origin-rel, --COMPAGR d-s-g,
+                  --COMPKEY "_anbau_n_cultivation_rel" ] ].
+auf-basis-pnc := pnc-basis-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_basis_n_rel" ].
+auf-grundlage-pnc := pnc-basis-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_grundlage_n_rel" ].
+
+unter-druck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_druck_n_pressure_rel" ].
+unter-zeitdruck-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_zeitdruck_n_rel" ].
+unter-aufsicht-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_aufsicht_n_rel" ].
+unter-beobachtung-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beobachtung_n_rel" ].
+unter-kontrolle-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kontrolle_n_rel" ].
+unter-verdacht-pnc-pred := state-pnc-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verdacht_n_rel" ].

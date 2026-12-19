@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1331 · 2026-12-19
+
+Combine relative days with parts of the day and attach degree modifiers to quantity determiners. Update the mass readings of *Rotkraut* and *Blaukraut* in the dictionary and importer. Extend bare singular licensing in prepositional and support verb constructions. See [day parts and quantities](docs/day-part.md) and [bare nominal groups](docs/pnc.md).
+
 ## GG 1330 · 2026-12-19
 
 Verify both scope references for [predicative *bleiben*](docs/stay.md#anzeige-im-ace-explorer). The companion ACE Explorer displays the property once. Grammar rules, lexicon and MRS output are unchanged from GG 1329.
