@@ -1,5 +1,7 @@
 # GG 1326 · German Grammar
 
+[Analyse der 182 lexikalischen Abbrüche](docs/lexical-residual.md) · Arbeitsstand nach GG 1326 mit Gegenproben und Kontrollstichprobe.
+
 [Lexikalische Abdeckung und Beurteilerdativ](docs/lexical-coverage.md) · Korpustest und Analyse von „Dem Ingenieur ist nichts zu schwer.“
 
 [Wörterbuchimport](docs/wiktionary.md) · Auswahl, Flexionsklassen, Valenzprüfung und Herkunft der integrierten Lexeme.

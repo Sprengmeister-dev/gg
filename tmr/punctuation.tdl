@@ -1,5 +1,5 @@
 ;;; -*- Mode: tdl; Coding: utf-8; -*-
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -79,6 +79,15 @@ euer_hack_tmr := one_one_tmt &
 ;; rather pick them up as CONTEXT (and later throw out any isolated punctuation
 ;; marks).                                                      (26-sep-08; oe)
 ;;
+;; The emoticon must close the complete input.
+final_emoticon_tmr := token_mapping_rule &
+ [ +INPUT < [ +FORM ^([[:alpha:]]+)$, +FROM #from, +ID [ LIST #a, LAST #b ],
+              +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ],
+            [ +FORM ^([☺😉☹])$, +TO #to, +ID [ LIST #b, LAST #d ] ] >,
+   +OUTPUT < [ +FORM "${I1:+FORM:1}${I2:+FORM:1}", +FROM #from, +TO #to, +ID [ LIST #a, LAST #d ],
+               +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
+   +POSITION "I1<I2<$, O1@I1, O1@I2" ].
+
 ;; The ordinary ellipsis lexeme remains available inside a clause.
 final_ellipsis_tmr := token_mapping_rule &
  [ +INPUT < [ +FORM ^(.+)$, +FROM #from, +ID [ LIST #a, LAST #b ],

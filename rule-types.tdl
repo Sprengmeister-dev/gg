@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -3558,7 +3558,10 @@ super-eps-rule :=
 
 ;; syn_tense covers present+past and the tenseless imperative.
 ;; Keep the separate particle extraction and third-construction rules.
-eps-vc-rule-part :=
+eps-vc-rule-part := basic-eps-vc-rule-part &
+ [ SYNSEM.LOC.CAT [ HEAD.V1.CAT.SUBCAT.LIST #sc, SUBCAT.LIST #sc ] ].
+
+basic-eps-vc-rule-part :=
 		   inher-nonloc &
 		   inher-anc-unary &
 		   super-eps-rule &
@@ -3567,13 +3570,12 @@ eps-vc-rule-part :=
 					      v1  fin-verb-local & 
 						       [ cat [ head [ aux #aux],
 							       subj #subj,
-							       subcat.list #sc,
 							       vcomp  < #vcomp . #mom-vcomp >
 								    ]
 							     ],
 					      _v1-hd  #v1_hd
 						       ],
-				       subcat.list #sc & *coh-2-no-sp-no-rel-synsem-list* ,
+				       subcat.list *coh-2-no-sp-no-rel-synsem-list* ,
 				       subj #subj & *coh-1-no-sp-list*,
 				       ucomps #uc,
 				       --ucomps <#hook>,

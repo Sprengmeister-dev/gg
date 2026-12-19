@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -31,7 +31,7 @@ vx-pres-sg-imp-2-base_suffix_infl_rule :=
 
 
 vx-imp-pl-2_suffix_infl_rule :=  
-%suffix (_ _) (!t !tt) (!v!m !v!mt) (!r!m !r!mt) (!vh!m !vh!mt) (mm mmt) (nn nnt) (!v !vt) (!s !st) (!d !det) (!l!m !l!met) (!ch!m !ch!met)
+%suffix (_ _) (!t !tt) (!v!m !v!mt) (!r!m !r!mt) (!vh!m !vh!mt) (mm mmt) (nn nnt) (design designt) (!v !vt) (!s !st) (!d !det) (!l!m !l!met) (!ch!m !ch!met)
 				 vx_imp_infl_lrule &
 				 [synsem.loc.cont.hook.index [sf comm],
 				  morph <! [head vmorph-head &
@@ -64,7 +64,7 @@ vx-pres-ind-sg-2-3-pl-2_suffix_infl_rule :=
 									  uniagr [png 23-s-g+2-p-g & [_PER.1 <! !>]]]]] !> ].
 
 vx-pres-ind-sg-3-pl-2_suffix_infl_rule :=  
-%suffix (_ _) (!t !tt) (!v!m !v!mt) (!r!m !r!mt) (!vh!m !vh!mt) (mm mmt) (nn nnt) (!v !vt) (!d !det) (!l!m !l!met) (!ch!m !ch!met)
+%suffix (_ _) (!t !tt) (!v!m !v!mt) (!r!m !r!mt) (!vh!m !vh!mt) (mm mmt) (nn nnt) (design designt) (!v !vt) (!d !det) (!l!m !l!met) (!ch!m !ch!met)
 						   vx_pres+past_infl_lrule & 
 						   [morph <! [head vmorph-head &
 								   [mclass vclass-reg,
@@ -100,7 +100,7 @@ vx-pres-sg-2_suffix_infl_rule :=
 							   uniagr c-s-g & [png 2-s-g ]] ]] !> ].
 				
 vx-pres-ind-sg-2_suffix_infl_rule := 
-%suffix (_ _) (!t !tst) (!v!m !v!mst) (!r!m !r!mst) (!vh!m !vh!mst) (mm mmst) (nn nnst) (!v !vst)
+%suffix (_ _) (!t !tst) (!v!m !v!mst) (!r!m !r!mst) (!vh!m !vh!mst) (mm mmst) (nn nnst) (design designst) (!v !vst)
 				     vx_pres+past_infl_lrule & 
 				     [morph <! [head vmorph-head &
 						     [mclass vclass-reg,
@@ -127,7 +127,7 @@ vx-pres-conj-pl-2_suffix_infl_rule :=
 
 
 vx-past-sg-1-3_suffix_infl_rule := 
-%suffix (_ _) (!t !tte) (!r!m !r!mte)  (mm mmte) (nn nnte) (!v !vte) (!s !ste) (!d !dete) (!l!m !l!mete) (!v!m !v!mte) (!vh!m !vh!mte) (!ch!m !ch!mete) 
+%suffix (_ _) (!t !tte) (!r!m !r!mte)  (mm mmte) (nn nnte) (design designte) (!v !vte) (!s !ste) (!d !dete) (!l!m !l!mete) (!v!m !v!mte) (!vh!m !vh!mte) (!ch!m !ch!mete)
 				   vx_pres+past_infl_lrule & 
 				   [morph <! [head vmorph-head &
 						   [mclass vclass-reg,
@@ -137,7 +137,7 @@ vx-past-sg-1-3_suffix_infl_rule :=
 
 			  ; 
 vx-past-sg-2_suffix_infl_rule := 
-%suffix (_ _) (!t !ttest) (!v!m !v!mtest) (!r!m !r!mtest) (mm mmtest) (nn nntest) (!v !vtest) (!s !stest) (!d !detest) (!l!m !l!metest) (!vh!m !vh!mtest) (!ch!m !ch!metest)  
+%suffix (_ _) (!t !ttest) (!v!m !v!mtest) (!r!m !r!mtest) (mm mmtest) (nn nntest) (design designtest) (!v !vtest) (!s !stest) (!d !detest) (!l!m !l!metest) (!vh!m !vh!mtest) (!ch!m !ch!metest)
 				 vx_pres+past_infl_lrule & 
 				 [morph <! [head vmorph-head &
 						 [mclass vclass-reg,
@@ -146,7 +146,7 @@ vx-past-sg-2_suffix_infl_rule :=
 
 
 vx-past-pl-1-3_suffix_infl_rule :=  
-%suffix (_ _) (!t !tten) (!v!m !v!mten) (!r!m !r!mten) (mm mmten) (nn nnten) (!v !vten) (!s !sten) (!d !deten) (!l!m !l!meten) (!vh!m !vh!mten) (!ch!m !ch!meten)
+%suffix (_ _) (!t !tten) (!v!m !v!mten) (!r!m !r!mten) (mm mmten) (nn nnten) (design designten) (!v !vten) (!s !sten) (!d !deten) (!l!m !l!meten) (!vh!m !vh!mten) (!ch!m !ch!meten)
 				    vx_pres+past_infl_lrule & 
 				    [morph <! [head vmorph-head &
 						    [mclass vclass-reg,
@@ -160,7 +160,7 @@ vx-past-pl-1-3_suffix_infl_rule :=
 
 
 vx-past-pl-2_suffix_infl_rule := 
-%suffix (_ _) (!t !ttet) (!v!m !v!mtet) (!r!m !r!mtet) (mm mmtet) (nn nntet) (!v !vtet) (!s !stet)  (!d !detet) (!l!m !l!metet) (!vh!m !vh!mtet) (!ch!m !ch!metet) 
+%suffix (_ _) (!t !ttet) (!v!m !v!mtet) (!r!m !r!mtet) (mm mmtet) (nn nntet) (design designtet) (!v !vtet) (!s !stet)  (!d !detet) (!l!m !l!metet) (!vh!m !vh!mtet) (!ch!m !ch!metet)
 				 vx_pres+past_infl_lrule & 
 				 [morph <! [head vmorph-head &
 						 [mclass vclass-reg,
@@ -184,7 +184,7 @@ vx-ge_prefix_infl_rule :=
 			 
 
 vx-sup-perf_suffix_infl_rule :=
-%suffix (_ _) (!t !tt) (!v!m !v!mt) (!r!m !r!mt) (!vh!m !vh!mt) (mm mmt) (nn nnt) (!v !vt) (!s !st) (!d !det) (!l!m !l!met) (!ch!m !ch!met)
+%suffix (_ _) (!t !tt) (!v!m !v!mt) (!r!m !r!mt) (!vh!m !vh!mt) (mm mmt) (nn nnt) (design designt) (!v !vt) (!s !st) (!d !det) (!l!m !l!met) (!ch!m !ch!met)
 			       vx_nonfin_infl_lrule &
 			       [needs-affix +,
 				lr [p -,
@@ -238,45 +238,46 @@ vx-sup-zu_suffix_infl_rule :=
 
 
 
+;;; The participial stem adds -d to all three infinitival endings.
 participle-bse-rule_infl_rule := 
-%suffix (en end) (ern ernd)		       
+%suffix (en end) (ern ernd) (eln elnd)
 		       participle-bse-rule & 
 		       [needs-affix +,
 			args <[morph <! [head vx-sup-bare] !>]>]. 
 
 
 participle-zu-inf_infl_rule := 
-%suffix (en end)  (ern ernd)		       
+%suffix (en end) (ern ernd) (eln elnd)
 		       participle-zu-inf-lrule-1 & 
 		       [needs-affix +,
 			args <[morph <! [head vx-sup-zu] !>]>]. 
 
 participle-zu-inf-pp1_infl_rule := 
-%suffix (en end)  (ern ernd)		       
+%suffix (en end) (ern ernd) (eln elnd)
 		       participle-zu-inf-lrule-pp-1 & 
 		       [needs-affix +,
 			args <[morph <! [head vx-sup-zu] !>]>]. 
 
 participle-zu-inf-pp2_infl_rule := 
-%suffix (en end) (ern ernd)		       
+%suffix (en end) (ern ernd) (eln elnd)
 		       participle-zu-inf-lrule-pp-2 & 
 		       [needs-affix +,
 			args <[morph <! [head vx-sup-zu] !>]>]. 
 
 participle-zu-inf-sep_infl_rule := 
-%suffix (en end)  (ern ernd)	       
+%suffix (en end) (ern ernd) (eln elnd)
 		       participle-zu-inf-sep-lrule-1 & 
 		       [needs-affix +,
 			args <[morph <! [head vx-sup-bare] !>]>]. 
 
 participle-zu-inf-sep-pp1_infl_rule := 
-%suffix (en end) (ern ernd)	       
+%suffix (en end) (ern ernd) (eln elnd)
 		       participle-zu-inf-sep-lrule-pp-1 & 
 		       [needs-affix +,
 			args <[morph <! [head vx-sup-bare] !>]>]. 
 
 participle-zu-inf-sep-pp2_infl_rule := 
-%suffix (en end) (ern ernd)	       
+%suffix (en end) (ern ernd) (eln elnd)
 		       participle-zu-inf-sep-lrule-pp-2 & 
 		       [needs-affix +,
 			args <[morph <! [head vx-sup-bare] !>]>]. 

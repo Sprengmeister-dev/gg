@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -39,6 +39,11 @@ det-nbar := det-n1-head-rule-type &
 
 empty-noun-modifier-rule :=
   empty-noun-modifier-rule-type &
+  ;;; Ellipsis supplies an abstract nominal predicate (adj-noun-sem-rule).
+  ;;; Check the modifier's selection against it, just as with an overt
+  ;;; head. A modifier restricted to named_rel cannot head this ellipsis.
+  [ SYNSEM.LOC.CONT.KEY.PRED #nom-pred,
+    ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.KEY.PRED #nom-pred ] &
   [
     synsem fak-intr-det-ref-comp-nominal-synsem-syn & [ 
            loc [ cat [ head #head & [
@@ -668,6 +673,16 @@ eps-vcomp-1-nosubj := eps-vc-rule-s0-1+ &
 
 eps-part_-vc := eps-vc-rule-part & [synsem.loc.cat [vcomp <>],
 			   args <[synsem.loc.cat.head._vc sp-form_-]>].
+
+;;; With separated particles complements attach from the right.
+;;; Reverse only two obligatory NP slots. Reentrancy preserves the
+;;; verb's original semantic role assignment and selection.
+eps-part-dat-acc := basic-eps-vc-rule-part &
+ [ SYNSEM.LOC.CAT [ VCOMP < >,
+                    HEAD.V1.CAT.SUBCAT.LIST < #dat, #acc >,
+                    SUBCAT.LIST < #acc & [ LOC.CAT [ HEAD noun-head & [ CAS struc-acc ], OPT - ] ],
+                                  #dat & [ LOC [ UNIAGR d-n-g, CAT [ HEAD noun-head, OPT - ] ] ] > ],
+   ARGS < [ SYNSEM.LOC.CAT.HEAD._VC sp-form_- ] > ].
 
 eps-part_+vc-0 := eps-vc-rule-part & 
 		  [synsem.loc.cat [vcomp <prd-adj-or-non-fin-verb-synsem >

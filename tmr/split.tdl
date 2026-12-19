@@ -1,4 +1,6 @@
 ;;; -*- Mode: tdl; Coding: utf-8; -*-
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 
 ;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
@@ -46,7 +48,7 @@ numeric_hyphen_tmr := one_three_tmt &
 ;;; A digit or technical identifier inside a nominal compound only.
 ;;; Require a capitalized right constituent in the same input token.
 technical_prefix_tmr := one_two_tmt &
-[ +INPUT < [ +FORM ^([0-9]+(?:,[0-9]+)?|[a-zA-Z]+[0-9]+|[A-Za-z0-9]+[&/@][A-Za-z0-9]+|[A-Z][#])\-([A-ZÄÖÜ][[:alnum:]]+)$,
+[ +INPUT < [ +FORM ^((?:[A-ZÄÖÜ][[:alnum:]]+-)?[0-9]+(?:,[0-9]+)?(?:-(?:[A-ZÄÖÜ][[:alnum:]]+|µm|mm|cm|km|kg|bit))*|[a-zA-Z]+[0-9]+|[A-Za-z0-9]+[&/@][A-Za-z0-9]+|[A-Z][#])\-([A-ZÄÖÜ][[:alnum:]]+)$,
              +CLASS non_ne, +TRAIT #t, +CARG #c, +PRED #p, +TNT #tags ] >,
   +OUTPUT < [ +FORM "${I1:+FORM:1}-", +CLASS technical_prefix,
               +TRAIT generic_trait, +PRED "_${I1:+FORM:1}_a_rel",

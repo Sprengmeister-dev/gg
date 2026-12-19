@@ -1,5 +1,5 @@
 ;;; -*- mode: fundamental; coding: utf-8; indent-tabs-mode: t; -*-
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;;
@@ -81,6 +81,21 @@
 ;; Normalize before quote processing separates the clitic.
 !\b([Ss]timmt)’s\b			\1's
 >wiki
+;; Preserve the spelling class of the host before final punctuation.
+!([[:alpha:]])([:;])$			\1 \2
+;; Only free-standing signs at the right edge. No parenthesis repair.
+! (:-?\))\.?$			 ☺
+! (;-?\))\.?$			 😉
+! (:-?\()\.?$			 ☹
+!([[:alpha:]])\.\.\.(?= |$)			\1 …
+!\b([Ff]and|[Gg]ibt|[Hh]at|[Gg]eht|[Ww]ar|[Ii]st|[Kk]ann|[Ss]ieht|[Bb]raucht) ?['’]s\b			\1 es
+!\b([0-9]+) ?(?:g)(?=[ .,;:!?)]|$)			\1 Gramm
+!\b([0-9]+) ?(?:kg)(?=[ .,;:!?)]|$)			\1 Kilogramm
+!\b([0-9]+) ?(?:qm|m²)(?=[ .,;:!?)]|$)			\1 Quadratmeter
+!\b([0-9]+) ?(?:cm)(?=[ .,;:!?)]|$)			\1 Zentimeter
+!\b([0-9]+) ?(?:km)(?=[ .,;:!?)]|$)			\1 Kilometer
+!\b([0-9]+) ?(?:mm)(?=[ .,;:!?)]|$)			\1 Millimeter
+!\b([0-9]+)-bit\b(?!-)			\1-Bit
 
 ;;
 ;; Final ellipses stay distinct from the full stop and from numeric ranges.

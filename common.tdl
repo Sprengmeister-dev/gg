@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -117,6 +117,7 @@
 :begin :instance :status lex-entry.
 ;:include "tiger.tdl".
 :include "lexicon.tdl".
+:include "supplement.tdl".
 :include "wiktionary.tdl".
 :include "quoted-lex.tdl".
 :include "GG.main.new.tdl".

@@ -1,4 +1,4 @@
-"""Measure ACE coverage on German UD dev data, with POS guessing off.
+"""Measure ACE coverage on German UD data, with POS guessing off.
 
 Each gap is the first reported by ACE in a sentence. The JSONL output
 contains sentence IDs instead of redistributing the corpus.
@@ -66,6 +66,28 @@ def measure(args, jobs):
             process.wait()
 
 
+def sample(gsd, hdt, control=False, blind=False):
+    """Keep the HDT portion of the control separate from the development sample."""
+    items = list(corpus(hdt))
+    dev_hdt = random.Random(1311).sample(items, 800)
+    if control or blind:
+        excluded = {key for key, _ in dev_hdt}
+        rest = [(key, text) for key, text in items if key not in excluded]
+        rng = random.Random(191226)
+        jobs = rng.sample(list(corpus(gsd)), 150) + rng.sample(rest, 150)
+        if blind:
+            # Draw only after development and the first control review.
+            seen = {key for key, _ in jobs}
+            rng = random.Random(191227)
+            jobs = rng.sample([r for r in corpus(gsd) if r[0] not in seen], 150)
+            jobs += rng.sample([r for r in rest if r[0] not in seen], 150)
+        rng.shuffle(jobs)
+        return jobs
+    jobs = list(corpus(gsd)) + dev_hdt
+    random.Random(42).shuffle(jobs)
+    return jobs
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("image",type=Path)
@@ -76,15 +98,19 @@ def main():
     p.add_argument("--memory",type=int,default=900)
     p.add_argument("--workers",type=int,default=4)
     p.add_argument("--only",nargs="+")
+    group = p.add_mutually_exclusive_group()
+    group.add_argument("--control", action="store_true",
+                       help="Use GSD train and HDT dev for the separate 300-item control sample")
+    group.add_argument("--blind", action="store_true",
+                       help="Use GSD train and HDT dev for the final disjoint 300-item sample")
     args = p.parse_args()
-    jobs = list(corpus(args.gsd))+random.Random(1311).sample(list(corpus(args.hdt)),800)
+    jobs = sample(args.gsd, args.hdt, args.control, args.blind)
     if len(dict(jobs)) != len(jobs):
         p.error("Duplicate sentence ID")
     if args.only:
         jobs = [(k,t) for k,t in jobs if k in args.only]
         if len(jobs)!=len(set(args.only)):
             p.error("ID outside evaluation sample")
-    random.Random(42).shuffle(jobs)
     for row in measure(args,jobs):
         print(json.dumps(row,ensure_ascii=False),flush=True)
 

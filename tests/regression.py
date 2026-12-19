@@ -16,6 +16,7 @@ import capitalization
 import comparatives
 import degree_judge
 import lexical_expansion
+import lexical_residual
 import compounds
 import coord_ellipsis
 import coord_series
@@ -130,6 +131,7 @@ def main():
     errors.extend(hoehle.check(parse(args.ace, args.image, hoehle.SENTENCES, trees=True)))
     errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
+    errors.extend(lexical_residual.check(parse(args.ace, args.image, lexical_residual.SENTENCES, trees=True)))
     errors.extend(lexical_expansion.check(parse(args.ace, args.image, lexical_expansion.SENTENCES, trees=True)))
     errors.extend(degree_judge.check(parse(args.ace, args.image, degree_judge.SENTENCES, trees=True)))
     errors.extend(comparatives.check(parse(args.ace, args.image, comparatives.SENTENCES, trees=True)))
@@ -138,6 +140,7 @@ def main():
     errors.extend(compounds.productivity(parse, args.ace, args.image))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f'Passed {len(lexical_residual.SENTENCES)} lexical, agreement and particle order cases.')
     print(f'Passed {len(asking_attachment.SENTENCES)} PP attachment and passive cases.')
     print(f'Passed {len(attachment_roots.SENTENCES)} PP attachment and relative clause cases.')
     print(f'Passed {len(secondary.SENTENCES)} secondary predicate cases.')

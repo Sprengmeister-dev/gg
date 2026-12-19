@@ -6,6 +6,7 @@ from pathlib import Path
 import sys
 
 from regression import parse
+from questions import linked
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts import wiktionary as lex
@@ -41,7 +42,7 @@ POSITIVE = {
 NEGATIVE = [
     "Er wirft die Flinte ins korn.", "Er beißt ins gras.", "Er hat schwein.",
     "Er schläft auf anhieb.", "Die abendwanderung beginnt.", "Er sieht das mauspad.",
-    "Er warf ins Gras.", "Er biss die Flinte ins Korn.",
+    "Er warf ins Gras.", "Er biss der Flinte ins Korn.", "Er biss dem Mann.",
     "Der Abendwanderung beginnt.", "Die Abendwanderung beginnen.",
     "Er paniert dem Fleisch.", "Er hat das Fleisch gepaniert.",
     "Der actionreicheste Film beginnt.", "Der abenteuerlustigeste Mann schläft.",
@@ -100,6 +101,19 @@ def check_idioms(ace,image):
     print(f"Passed {len(samples)} verbal idioms.")
 
 
+def check_literal_bite(ace, image):
+    # A transitive bite licenses a literal patient. An implausible
+    # patient is not evidence for either fixed expression.
+    inputs = ["Er biss den Mann.", "Er biss den Mann ins Bein.",
+              "Er biss die Flinte ins Korn.", "Er biss die Flinte ins Gras."]
+    for sentence, rows in zip(inputs, parse(ace, image, inputs)):
+        patient = "_mann_n_rel" if "den Mann" in sentence else "_flinte_n_rel"
+        verb = "_beißen_v_n-a-haben_rel"
+        assert any(linked(row, verb, "ARG2", patient) for row in rows), sentence
+        assert all(verb in row and "_ins+gras+" not in row and "_die+flinte+" not in row
+                   for row in rows), sentence
+
+
 def check_senses(ace,image):
     samples = ["Der Marienkäfer schläft.", "Er sieht den Hochstapler.",
                "Die Hubs sind neu.", "Die Hübe sind neu.", "Er biss ins Gras.",
@@ -125,6 +139,7 @@ if __name__ == "__main__":
     check_generator()
     check_senses(args.ace,args.image)
     check_idioms(args.ace,args.image)
+    check_literal_bite(args.ace, args.image)
     sentences = list(POSITIVE) + NEGATIVE + CONTROLS + ["Die Abendwanderungs beginnen."]
     for sentence, rows in zip(sentences, parse(args.ace, args.image, sentences, trees=True)):
         if sentence in POSITIVE:

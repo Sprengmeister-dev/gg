@@ -1,11 +1,15 @@
 ;;; -*- Coding: utf-8 -*-
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors:
 ;;; 2007 Nicolai Kilian
 
 ;;; Copyright: DFKI GmbH
+
+punct_emoticon_orule :=
+%suffix (!. !.☺) (!. !.😉) (!. !.☹)
+punctuation_period_rule.
 
 punct_ellipsis_orule :=
 %suffix (!. !.…)

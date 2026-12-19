@@ -1,4 +1,4 @@
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 Collage-Station-ne := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "College-", "Station"  >,
@@ -175435,13 +175435,13 @@ gralsburg-ne := proper-noun-le &
                     KEYTAG "Gralsburg" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gramm-n := count-noun-le &
+gramm-n := count-noun-mass-unit-le &
  [ MORPH.LIST.FIRST.STEM < "Gramm" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
                     KEYREL "_gramm_n_rel",
                     KEYSORT abstract,
-                    MCLASS nclass-1_-u ],
+                    MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
 grammatik-n := count-noun-le &
@@ -226349,7 +226349,7 @@ kilogramm-tsnlp := count-noun-mass-unit-le &
                     KEYAGR c-n-n,
                     KEYREL "_kilogramm_n_rel",
                     KEYSORT space_time,
-                    MCLASS nclass-1_-u ],
+                    MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
 kilometer-n := count-noun-mass-unit-le &
