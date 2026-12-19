@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -3049,7 +3049,14 @@ count-noun-le :=
 ;;; Determiners and structural cases do not activate this link.
 role-noun-le := count-noun-le &
  [ SYNSEM.LOC.CAT.HEAD [ CAS #case,
-     --ROLE [ --ROLE-CASE #case, --ROLE-ONLY +, --ROLE-SG sg, --ROLE-PL pl ] ] ].
+     --ROLE [ --ROLE-CASE #case, --ROLE-ONLY +, --ROLE-SG sg, --ROLE-PL pl,
+              --ROLE-MOD #bare, --ROLE-BARE #bare ] ] ].
+
+;;; Evaluative modification patterns with class predication (Geist 2019).
+;;; The two ports are shared only by roles. A determiner and bare plurals
+;;; never require --ROLE-BARE +, and ordinary zero singulars stay independent.
+evaluative-att-le := adj-non-prd-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD.--ROLE.--ROLE-MOD - ].
 
 generic-count-noun-le := 
 		 std-count-noun-lex &

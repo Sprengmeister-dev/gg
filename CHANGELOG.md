@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1328 · 2026-12-19
+
+Independent changes by Nicolai Kilian. License selected bare singular nouns, constrain evaluative modification of role predicates and distinguish the weak masculine forms of *Kunde*. Add *vor Gericht* and *über Funk*, register the irregular comparative *besser* and include 88 regression cases. See the [analysis and corpus results](docs/bare-singular.md).
+
 ## GG 1327 · 2026-12-19
 
 Independent changes by Nicolai Kilian. Extend the lexicon, inflection, numeric compounds and title handling. Preserve argument roles across both object orders with separated verb particles. Add 94 regression cases and a [corpus study with held-out data](docs/lexical-residual.md).

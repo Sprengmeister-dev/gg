@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -624,7 +624,8 @@ noun-or-prd-adj-head := head.
 ;;; Empty determiners inspect these ports. Only a role lexeme
 ;;; connects them to grammatical case and predicate number.
 role-selection := *avm* &
- [ --ROLE-CASE case, --ROLE-ONLY bool, --ROLE-SG pn, --ROLE-PL pn ].
+ [ --ROLE-CASE case, --ROLE-ONLY bool,
+   --ROLE-MOD bool, --ROLE-BARE bool, --ROLE-SG pn, --ROLE-PL pn ].
 noun-head := [ --NP-EDGE +, --ROLE *top* ] &
   noun-or-prep-head &
   cas-type          &

@@ -120,3 +120,8 @@ agreement on digit compounds, name vs. numeral readings, terminal punctuation
 and rejection of malformed forms. Run the separate dictionary test with
 `python3 tests/wiktionary.py --forms --ace /path/to/ace /path/to/gg.dat`.
 See [the study](../docs/lexical-residual.md) for the second corpus sample.
+
+## GG 1328 · Artikelloser Singular
+
+[Minimalpaare und MRS-Prüfungen](bare_singular.py) sind in die Hauptsuite
+eingebunden. [Analyse, Quellen und Grenzen](../docs/bare-singular.md).

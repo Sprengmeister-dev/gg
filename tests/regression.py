@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1327. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1328. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -7,6 +7,7 @@ import re
 import subprocess
 
 import ambiguity
+import bare_singular
 import asking
 import asking_attachment
 import attachment_roots
@@ -131,6 +132,7 @@ def main():
     errors.extend(hoehle.check(parse(args.ace, args.image, hoehle.SENTENCES, trees=True)))
     errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
+    errors.extend(bare_singular.check(parse(args.ace, args.image, bare_singular.SENTENCES)))
     errors.extend(lexical_residual.check(parse(args.ace, args.image, lexical_residual.SENTENCES, trees=True)))
     errors.extend(lexical_expansion.check(parse(args.ace, args.image, lexical_expansion.SENTENCES, trees=True)))
     errors.extend(degree_judge.check(parse(args.ace, args.image, degree_judge.SENTENCES, trees=True)))
@@ -140,6 +142,7 @@ def main():
     errors.extend(compounds.productivity(parse, args.ace, args.image))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f"Passed {len(bare_singular.SENTENCES)} bare singular cases.")
     print(f'Passed {len(lexical_residual.SENTENCES)} lexical, agreement and particle order cases.')
     print(f'Passed {len(asking_attachment.SENTENCES)} PP attachment and passive cases.')
     print(f'Passed {len(attachment_roots.SENTENCES)} PP attachment and relative clause cases.')

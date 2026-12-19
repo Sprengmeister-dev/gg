@@ -130,7 +130,8 @@ empty-det-proper-noun :=
 empty-det-sg :=
   [ SYNSEM.LOC.--ROLE-PN #pn, RESTR-COLL.EMBEDDED-ONLY #only,
     ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE
-        [ --ROLE-CASE lex-nom, --ROLE-ONLY #only, --ROLE-SG #pn ] ] &
+        [ --ROLE-CASE lex-nom, --ROLE-ONLY #only, --ROLE-SG #pn,
+          --ROLE-BARE + ] ] &
   [ SYNSEM.LOC.--BARE-SG-GENDER #gender,
     ARGS.FIRST.SYNSEM.LOC.--ADJ-N-GENDER #gender ] &
 	       empty-det-rule-type &
