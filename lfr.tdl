@@ -1,5 +1,5 @@
 ;;; -*- Mode: tdl; Coding: utf-8; indent-tabs-mode: nil; -*-
-;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+;;; Modified by Nicolai Kilian 2026-12-19 (LGPLLR).
 ;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
@@ -189,6 +189,8 @@ lowercase-native-name_lfr := lexical_filtering_rule &
 ;; blocking for acronyms like |EDS|, given the native name |Ed|.
 ;;
 
+;;; ACE @ expresses containment. Require mutual coverage here and
+;;; below so that one known part cannot suppress an entire surname.
 proper_ne+name_lfr := lexical_filtering_rule &
 [ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT native_trait  ]>,
                SYNSEM [ LOC [ CAT.HEAD ref-noun-head,
@@ -197,7 +199,7 @@ proper_ne+name_lfr := lexical_filtering_rule &
   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait  ]>,
              SYNSEM [ LOC.CONT.KEY.PRED named_rel ] ] >,
   +OUTPUT  < >,
-  +POSITION "I1@C1" ].
+  +POSITION "I1@C1, C1@I1" ].
 
 ;;
 ;; mass nouns (both native and generic) also suppress generic names, even 
@@ -212,7 +214,7 @@ mass_noun+name_lfr := lexical_filtering_rule &
   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait  ]>,
              SYNSEM [ LOC.CONT.KEY.PRED named_rel ] ] >,
   +OUTPUT  < >,
-  +POSITION "I1@C1" ].
+  +POSITION "I1@C1, C1@I1" ].
 
 
 ;; 
@@ -229,7 +231,7 @@ currency+name_lfr := lexical_filtering_rule &
   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait  ]>,
              SYNSEM [ LOC.CONT.KEY.PRED named_rel ] ] >,
   +OUTPUT  < >,
-  +POSITION "I1@C1" ].
+  +POSITION "I1@C1, C1@I1" ].
 
 ;; 
 ;; discard generic names (even NE ones) for |I|, a pronoun that is standardly
@@ -346,8 +348,10 @@ nlic_particle_verb_lfr :=
 ;;
 
 
+;;; In a character class ?-_ is a range containing A-Z. The hyphen
+;;; belongs to the left constituent of a compound, not to this filter.
 generic_right_punct_lfr := lexical_filtering_rule &
-                           [ +INPUT < [ ORTH.FORM ^.+[])}”",;!?-_]$,
+                           [ +INPUT < [ ORTH.FORM ^.+[])}”",;!?_]$,
                                         TOKENS.+LIST < [ +TRAIT generic_trait  ]>,
                                         SIGNPUNCT.RPUNCT no_punct  ] >,
                              +OUTPUT < > ].
@@ -553,3 +557,23 @@ strict_case_allcaps_lfr := case_filter &
 strict_case_hyphen_noun_lfr := lower_case_filter &
 [ +INPUT < [ SYNSEM common-noun-synsem-sem &
     [ LKEYS.MCLASS nclass-hyphen, LOC.CAT.HEAD noun-head ] ] > ].
+
+;;; Prefer a lexically attested form of address in front of a personal
+;;; name. Retain the homonymous family name in other positions.
+address_before_name_lfr := lexical_filtering_rule &
+ [ +CONTEXT < title-noun-lex-sign &
+               [ SYNSEM [ LKEYS.KEYREL ^_[[:alpha:]]+_n_rel$,
+                          LOC.CONT.KEY anrede_form_rel ] ],
+              [ SYNSEM.LOC.CONT.KEY named_ep & [ ARG0.SORT human, CARG ^[[:upper:]].*$ ] ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY named_ep & [ CARG ^[[:upper:]][[:lower:]]+$ ],
+               TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1, I1<C2" ].
+
+address_before_title_lfr := lexical_filtering_rule &
+ [ +CONTEXT < title-noun-lex-sign &
+               [ SYNSEM [ LKEYS.KEYREL ^_[[:alpha:]]+_n_rel$,
+                          LOC.CONT.KEY anrede_form_rel ] ],
+              [ SYNSEM.LKEYS.KEYREL ^_doktor_a_rel$ ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY named_ep & [ CARG ^[[:upper:]][[:lower:]]+$ ],
+               TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1, I1<C2" ].

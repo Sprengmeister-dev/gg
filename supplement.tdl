@@ -407,6 +407,12 @@ supp-e-v-count-noun-form := count-noun-form-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; The uninflected honorific group can modify a personal name.
+supp-herr-dr := adj-non-prd-unflex-le &
+ [ MORPH.LIST.FIRST.STEM < "Herr", "Dr." >,
+   SYNSEM [ LOC.CAT.HEAD.MOD.LOC [ CONT.KEY.PRED named_rel, UNIAGR c-s-m ],
+            LKEYS [ KEYREL "_doktor_a_rel", KEYSORT human ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
 supp-frau-dr := adj-non-prd-unflex-le &
  [ MORPH.LIST.FIRST.STEM < "Frau", "Dr." >,
    SYNSEM [ LOC.CAT.HEAD.MOD.LOC [ CONT.KEY.PRED named_rel, UNIAGR c-s-f ],
@@ -756,4 +762,21 @@ supp-wieder-kehren := intrans-erg-particle-verb-le &
    SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM wieder-sp-form,
                    --VCOMPKEY "_wieder_x_sel_rel", KEYREL "_wieder+kehren_v_n-sein_rel",
                    KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A lexical organization is distinct from a common word or preposition
+;;; with the same letters. Preserve the contrast even at sentence onset.
+bund-organization-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "BUND" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYSORT institution, KEYTAG "BUND" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+upper ] > ].
+
+via-company-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "VIA" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT institution, KEYTAG "VIA" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+upper ] > ].
+
+sap-company-ne := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "SAP" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT institution, KEYTAG "SAP" ],
    TOKENS.+LIST *native-trait-list* ].

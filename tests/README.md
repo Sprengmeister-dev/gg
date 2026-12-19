@@ -1,5 +1,7 @@
 # Regression tests
 
+[proper_names.py](proper_names.py) checks 134 inputs covering contextual Roman numerals, name inflection, agreement, lexical priority, titles, double surnames and MRS arguments. See the [analysis and corpus comparison](../docs/proper-names.md).
+
 [predicate_roles.py](predicate_roles.py) adds 48 cases for bare roles, control, the position of modifiers and the distinction between *geworden* and *worden*.
 
 [secondary.py](secondary.py) checks 175 inputs, including participant links, true depictives, predicative settings and lexical *haben*. See [the analysis](../docs/secondary.md).

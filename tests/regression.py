@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1328. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1329. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -8,10 +8,12 @@ import subprocess
 
 import ambiguity
 import bare_singular
+import proper_names
 import asking
 import asking_attachment
 import attachment_roots
 import secondary
+import stay
 import predicate_roles
 import capitalization
 import comparatives
@@ -123,6 +125,7 @@ def main():
     errors.extend(questions.check(parse(args.ace, args.image, questions.SENTENCES, trees=True)))
     errors.extend(asking_attachment.check(parse(args.ace, args.image, asking_attachment.SENTENCES, trees=True)))
     errors.extend(attachment_roots.check(parse(args.ace, args.image, attachment_roots.SENTENCES, trees=True)))
+    errors.extend(stay.check(parse(args.ace, args.image, stay.SENTENCES, trees=True)))
     errors.extend(secondary.check(parse(args.ace, args.image, secondary.SENTENCES, trees=True)))
     errors.extend(predicate_roles.check(parse(args.ace, args.image, predicate_roles.SENTENCES, trees=True)))
     errors.extend(wh_coordination.check(parse(args.ace, args.image, wh_coordination.SENTENCES, trees=True)))
@@ -132,6 +135,7 @@ def main():
     errors.extend(hoehle.check(parse(args.ace, args.image, hoehle.SENTENCES, trees=True)))
     errors.extend(coord_ellipsis.check(parse(args.ace, args.image, coord_ellipsis.SENTENCES, trees=True)))
     errors.extend(nominal_support.check(parse(args.ace, args.image, nominal_support.SENTENCES, trees=True)))
+    errors.extend(proper_names.check(parse(args.ace, args.image, proper_names.SENTENCES, trees=True)))
     errors.extend(bare_singular.check(parse(args.ace, args.image, bare_singular.SENTENCES)))
     errors.extend(lexical_residual.check(parse(args.ace, args.image, lexical_residual.SENTENCES, trees=True)))
     errors.extend(lexical_expansion.check(parse(args.ace, args.image, lexical_expansion.SENTENCES, trees=True)))
@@ -142,6 +146,8 @@ def main():
     errors.extend(compounds.productivity(parse, args.ace, args.image))
     if errors:
         raise SystemExit('\n'.join(errors))
+    print(f"Passed {len(stay.SENTENCES)} stay and modifier cases.")
+    print(f"Passed {len(proper_names.SENTENCES)} proper name cases.")
     print(f"Passed {len(bare_singular.SENTENCES)} bare singular cases.")
     print(f'Passed {len(lexical_residual.SENTENCES)} lexical, agreement and particle order cases.')
     print(f'Passed {len(asking_attachment.SENTENCES)} PP attachment and passive cases.')

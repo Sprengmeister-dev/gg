@@ -46,6 +46,18 @@ version_or_year_range_tmr := ne_tmt &
 [ +INPUT < [ +FORM ^(?:(?:19|20)[0-9]{2}/(?:19|20)[0-9]{2}|[0-9]+\.[xX])$ ] >,
   +OUTPUT < [ +CLASS proper_ne ] > ].
 
+;;; Before ordinary compound splitting, add a parallel double surname
+;;; only in the context of a potential personal name or title. The
+;;; lexical daughter cannot license an independent bare NP.
+double_surname_tmr := token_mapping_rule &
+[ +CONTEXT < [ +FORM ^[[:upper:]][[:lower:]]+\.?$ ],
+             [ +FORM ^([[:upper:]][[:lower:]]+-[[:upper:]][[:lower:]]+)$,
+               +CLASS non_ne, +ID #id, +FROM #f, +TO #t, +PRED #p ] >,
+  +OUTPUT < [ +FORM "${C2:+FORM:1}", +TRAIT generic_trait, +CLASS surname_ne,
+              +ID #id, +FROM #f, +TO #t, +PRED #p,
+              +CARG "${C2:+FORM:1}", +TNT null_tnt, +STAG null_tnt ] >,
+  +POSITION "C1<C2, O1@C2" ].
+
 ;;; Domains and e-mail addresses.
 domain_ne_tmr := ne_tmt &
 [ +INPUT < [ +FORM ^[[:alnum:]]([[:alnum:]-]*[[:alnum:]])?(\.[[:alnum:]]([[:alnum:]-]*[[:alnum:]])?)*\.(de|ch|at|com|org|net|edu|info|eu)$ ] >,

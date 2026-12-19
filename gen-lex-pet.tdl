@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+;;; Modified by Nicolai Kilian 2026-12-19 (LGPLLR).
 
 ;;; Authors: 
 ;;; 2002-2009 Berthold Crysmann
@@ -264,6 +264,16 @@ generic_scomp_part_izu_verb := np-scomp-nerg-particle-verb-le &
 
 
 ;;; Generics filtered by NE class
+
+generic_initialism := unmarked-name-form-le &
+ [ MORPH.LIST.FIRST.STEM < "_generic_initialism_" >,
+   SYNSEM.LKEYS [ KEYTAG #name, KEYAGR c-s-g ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS initialism_ne ] > ].
+
+generic_surname := unmarked-name-form-le &
+ [ MORPH.LIST.FIRST.STEM < "_generic_surname_" >,
+   SYNSEM [ --FREE-NAME -, LKEYS [ KEYTAG #name, KEYAGR c-s-g, KEYSORT human ] ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS surname_ne ] > ].
 
 generic_name := proper-noun-form-le &
  [ MORPH.LIST.FIRST.STEM < "_generic_proper_ne_" >,

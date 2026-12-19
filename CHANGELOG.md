@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1329 · 2026-12-19
+
+Independent changes by Nicolai Kilian. Support [initialisms, compound surnames, postnominal name genitives and contextual Roman numerals](docs/proper-names.md). Distinguish [predicative and adjunct uses with bleiben](docs/stay.md). Add grammar and MRS regression tests.
+
 ## GG 1328 · 2026-12-19
 
 Independent changes by Nicolai Kilian. License selected bare singular nouns, constrain evaluative modification of role predicates and distinguish the weak masculine forms of *Kunde*. Add *vor Gericht* and *über Funk*, register the irregular comparative *besser* and include 88 regression cases. See the [analysis and corpus results](docs/bare-singular.md).

@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -133,6 +133,10 @@ unpers-passiv-lrule :=
 
 
 prd-secondary-predication-lrule :=
+    ;;; Transfer the adjective's host selection only on the free reading.
+    ;;; XARG survives degree modification. Keep frame participles independent.
+    [ SYNSEM.LOC [ CAT.--SEC-HOST #host, CONT.HOOK.XARG #host ],
+      ARGS.FIRST.SYNSEM.LOC.CAT.--SEC-HOST #host ] &
     ;;; A depictive needs a referential controller, unlike impersonal es.
     [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD
         [ --DEPICTIVE +, SUBJ < ref-noun-synsem > ] ] &

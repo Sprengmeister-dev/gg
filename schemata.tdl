@@ -35,6 +35,7 @@ np-nbar := np-n1-head-rule-type.
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+ [ ARGS.REST.FIRST.SYNSEM.--FREE-NAME + ] &
  [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
 
 empty-noun-modifier-rule :=
@@ -110,7 +111,7 @@ rel-clause-proj :=
 
 
 empty-det-proper-noun :=
-  [ SYNSEM.--NAME-MOD #p, ARGS.FIRST.SYNSEM.PHRASE #p ] &
+  [ SYNSEM.--NAME-MOD #p, ARGS.FIRST.SYNSEM [ PHRASE #p, --FREE-NAME + ] ] &
 			empty-det-rule-type &
 			[poss-aff #poss-aff, 
 			 c-cont.rels <! [PRED "udef_q_rel"] !>, 
@@ -153,51 +154,12 @@ empty-det-pl :=
 
 
 
-n-mod-gen-np :=
-  n-mod-gen-np-rule-type &
+n-mod-gen-np := noun-genitive-attachment &
+ [ NON-HEAD-DTR.SYNSEM.LPER + ].
 
-  [
-    synsem noun-synsem & [ 
-             loc [ cat [ spr    #spr,
-                         subcat #sc,
-                         vcomp  <>
-                       ],
-                   coord -
-                 ],
-             lex -,
-             phrase +
-           ],
-    C-CONT [ RELS <! poss-rel &
-		   [ LBL #hand,
-			ARG0 event,
-                        ARG1 #possd,
-                        ARG2 #possr ] !>,
-             HCONS <! !> ],
-  ARGS <
-         [
-           synsem noun-synsem & [ 
-                    loc [ cat [ spr    #spr & < synsem >,
-                                subcat #sc,
-                                vcomp  <>
-                              ],
-                          CONT [ hook [ltop #hand,
-				       INDEX #possd] ]
-                        ],
-                    phrase -
-                   ]
-         ],
-         [ poss-aff +,
-           synsem complete-comp-noun-synsem & 
-                  [ loc [ 
-                          CONT [ hook [INDEX #possr] ],
-                          uniagr g-n-g
-                        ],
-                    lex    -
-                  ],
-           key-arg +
-         ]
-       >
-  ].
+n-mod-gen-name := noun-genitive-attachment &
+ [ NON-HEAD-DTR.SYNSEM [ LPER -, PHRASE -,
+     LOC [ UNIAGR g-s-g, CONT.KEY named_ep & [ --NAME-SOURCE native_trait ] ] ] ].
 
 ;; Irans Außenminister
 np-to-det := np-to-det-rule-type.
@@ -732,7 +694,7 @@ v1-fin-lrule-no-rb := v1-fin-lrule-no-rb & [ SYNSEM.--DASS-CUE - ].
 v1-fin-lrule-rb := v1-fin-lrule-rb.
 
 
-;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+;;; Modified by Nicolai Kilian 2026-12-19 (LGPLLR).
 judge-zu := judge-pre-degree-rule & [ NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_zu_a_rel" ].
 judge-allzu := judge-pre-degree-rule & [ NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_allzu_a_rel" ].
 judge-genug := judge-post-degree-rule &

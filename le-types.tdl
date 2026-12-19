@@ -232,6 +232,14 @@ local-intersect-adv-le := basic-intersect-adv-le &
 intersect-adv-le := local-intersect-adv-le &
    [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ].
 
+;;; Intellectual ability as a trait or as an evaluation of conduct.
+;;; A mere state of staying supplies neither an independent activity
+;;; to evaluate nor a stage for a free ability predicate.
+cognitive-adv-le := intersect-adv-le &
+  [ SYNSEM.LOC [ CAT.--SEC-HOST #host,
+                 CONT.HOOK.XARG #host & [ --STATE.--COGNITIVE-ADJ + ] ] ].
+cognitive-prd-le := adj-prd-le & [ SYNSEM.LOC.CAT.--SEC-HOST.--STATE.--COGNITIVE-ADJ + ].
+
 intersect-adv-abbrev-le := basic-intersect-adv-le &
 			   dotted_sign.
 
@@ -586,7 +594,13 @@ basic-proper-noun-le := proper-noun-lex &
 proper-noun-le := basic-proper-noun-le &
 		  [ poss-aff - ].
  
+;;; A surface guess carries no evidence for a possessive suffix.
+unmarked-name-form-le := basic-proper-noun-le & dotted_sign &
+ [ POSS-AFF -, SYNSEM.LOC.CONT.KEY.--NAME-SOURCE generic_trait ].
+
 proper-noun-form-le := basic-proper-noun-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE #source,
+   TOKENS.+LIST.FIRST.+TRAIT #source ] &
 		       dotted_sign &
 		       [poss-aff + ].		     
 			
@@ -903,6 +917,9 @@ intrans-nerg-particle-separat-verb-le :=
 					 loc [cat [auxf #form,
 						   subj <[loc.cont.hook.index #ref]>],
 					      cont.key.arg1 #ref]]].
+
+stative-stay-le := intrans-erg-verb-le &
+  [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--COGNITIVE-ADJ - ].
 
 intrans-erg-verb-le :=
 		      intrans-erg-verb-lex &

@@ -642,16 +642,22 @@ empty-det-rule-type :=
 
 
 
-n-mod-gen-np-rule-type :=
-			 self-less-rule-type &
-			 inher-anc-binary &
-			 head-first-rule      &
-			 head-mrs-constr-binary-rule    &
-			 inher-nonloc2 & 
-			 no-commapair-binary-rule-type &
-			 [non-head-dtr [key-arg +,
-					synsem.lper +]].
-
+noun-genitive-attachment :=
+  self-less-rule-type & inher-anc-binary & head-first-rule &
+  head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
+  [ SYNSEM noun-synsem &
+      [ LOC [ CAT [ SPR #spr, SUBCAT #sc, VCOMP <> ], COORD - ],
+        LEX -, PHRASE + ],
+    C-CONT [ RELS <! poss-rel & [ LBL #hand, ARG0 event,
+                                  ARG1 #possd, ARG2 #possr ] !>,
+             HCONS <! !> ],
+    ARGS < [ SYNSEM noun-synsem &
+              [ LOC [ CAT [ SPR #spr & < synsem >, SUBCAT #sc, VCOMP <> ],
+                      CONT.HOOK [ LTOP #hand, INDEX #possd ] ],
+                PHRASE - ] ],
+           [ POSS-AFF +, KEY-ARG +,
+             SYNSEM complete-comp-noun-synsem &
+              [ LOC [ CONT.HOOK.INDEX #possr, UNIAGR g-n-g ], LEX - ] ] > ].
 
 np-to-det-rule-type :=
 		      unheaded-unary-rule & 

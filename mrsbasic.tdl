@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -58,7 +58,7 @@ secondary-state := *avm* &
     [ --STATE-HOLDER individual,
       --STATE-REQ bool,
       --STATE-OK bool,
-      --COP-REQ bool, --COP-OK bool ].
+      --COP-REQ bool, --COP-OK bool, --COGNITIVE-ADJ bool ].
 
 ;;; Manner of motion alone supplies no state for a copular host.
 motion-activity-state := secondary-state & [ --COP-OK - ].
@@ -454,8 +454,8 @@ carg-type := *carg-type* & [CARG *top*].
 
 carg-rel := carg-type & non_abstr_nom_rel.
 
-named_ep := carg-rel & 
-	     [PRED named_rel].
+named_ep := carg-rel &
+             [ PRED named_rel, --NAME-SOURCE token_trait ].
 
 
 

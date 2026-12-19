@@ -94,10 +94,12 @@ non_string := string.
 token_class := *sort*.
 no_class := token_class.
 named_entity := token_class.
-;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+;;; Modified by Nicolai Kilian 2026-12-19 (LGPLLR).
 technical_prefix := named_entity.
 clock_reading := named_entity.
 proper_ne := named_entity.
+initialism_ne := named_entity.
+surname_ne := named_entity.
 file_ne := proper_ne.
 url_ne := proper_ne.
 email_ne := proper_ne.
@@ -353,7 +355,7 @@ known_word_filter := lexical_filtering_rule &
 [ +CONTEXT < [ LR.LR_INFLECTED +, ORTH.CLASS alphabetic,
                TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait ] > ] >,
-  +OUTPUT < >, +POSITION "I1@C1" ].
+  +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
 
 ;; Swiss lookup alternatives retain their surface token properties.
 ;; Only direct dictionary lookup may feed the legacy old spelling rules.
@@ -368,3 +370,14 @@ swiss_variant_tmt := token_mapping_rule &
               +ID #id, +FROM #from, +TO #to, +CARG #carg,
               +PRED #p, +TNT #tnt, +STAG #stag, +MAL #mal ] >,
   +POSITION "O1@C1" ].
+
+context-card-tmt := token_mapping_rule & mal_mapping_rule &
+[ +INPUT < [ +FORM #form, +CLASS non_ne, +PRED #pred, +CARG #carg,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +FORM #form, +TRAIT generic_trait, +CLASS card_ne,
+              +PRED #pred, +CARG #carg, +TNT null_tnt, +STAG null_tnt,
+              +ID #id, +FROM #from, +TO #to ] > ].
+
+;;; Canonical, nonempty Roman numerals 1..3999, including subtractive forms.
+roman-card-tmt := context-card-tmt &
+ [ +INPUT < [ +FORM ^(?=[MDCLXVI])M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$ ] > ].

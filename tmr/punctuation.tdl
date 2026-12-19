@@ -214,8 +214,15 @@ suffix_markup_tmr := two_one_initial_form_tmt &
 ;; even though that means knowledge about the ERG lexicon is applied at token
 ;; mapping already.                                            (23-jan-09; oe)
 ;;
+;;; Uninflected initialisms default to singular. Keep ordinary native
+;;; lookup alongside them for lexical priority in the chart filters.
+initialism_name_tmr := add_ne_tmt &
+[ +CONTEXT < [ +FORM ^[[:upper:]][[:upper:]]+[[:punct:]]*$,
+               +CLASS alphabetic & [ +CASE capitalized+upper ] ] >,
+  +OUTPUT < [ +CLASS initialism_ne ] > ].
+
 capitalized_name_tmr := add_ne_tmt &
-[ +CONTEXT < [ +CLASS alphanumeric & [ +INITIAL -, +CASE capitalized ] ] >,
+[ +CONTEXT < [ +FORM ^(?![[:upper:]][[:upper:]]+[[:punct:]]*\z).+$, +CLASS alphanumeric & [ +INITIAL -, +CASE capitalized ] ] >,
   +OUTPUT < [ +CLASS proper_ne ] > ].   
 
 mixed_name_tmr := add_ne_tmt &
@@ -223,7 +230,7 @@ mixed_name_tmr := add_ne_tmt &
   +OUTPUT < [ +CLASS proper_ne ] > ].   
 
 upper_name_tmr := add_ne_tmt &
-[ +CONTEXT < [ +FORM ^..+$,
+[ +CONTEXT < [ +FORM ^(?![[:upper:]][[:upper:]]+[[:punct:]]*\z)..+$,
 	       +CLASS alphanumeric & [ +INITIAL +, 
                                        +CASE capitalized+upper ] ] >,
   +OUTPUT < [ +CLASS proper_ne ] > ].   
