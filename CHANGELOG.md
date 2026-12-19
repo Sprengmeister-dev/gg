@@ -1,5 +1,9 @@
 # Changelog
 
+## GG 1327 · 2026-12-19
+
+Independent changes by Nicolai Kilian. Extend the lexicon, inflection, numeric compounds and title handling. Preserve argument roles across both object orders with separated verb particles. Add 94 regression cases and a [corpus study with held-out data](docs/lexical-residual.md).
+
 ## GG 1326 · 2026-12-15
 
 Independent changes by Nicolai Kilian. Extend the dictionary import to inflected hyphenated nouns, more predicate frames and adjective uses. Support technical identifiers, clock readings and additional inflection patterns. License an overt dative judge on predicative degree phrases and link the judge to the degree in MRS. See the [study, limitations and regression tests](docs/lexical-coverage.md). Dictionary derivatives remain under CC BY-SA 4.0.

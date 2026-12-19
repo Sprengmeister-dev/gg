@@ -1,4 +1,4 @@
-# Fehleranalyse der 182 lexikalischen Abbrüche nach GG 1326
+# GG 1327 · Analyse der 182 lexikalischen Abbrüche aus GG 1326
 
 ## Ergebnis
 

@@ -112,6 +112,8 @@ Run `python3 tests/wiktionary.py --forms --ace PATH_TO_ACE IMAGE` from the gramm
 
 The main regression command also checks degree–judge links, clock readings, lexical identities, irregular forms and negative controls. The [coverage study](../docs/lexical-coverage.md) explains the separate UD benchmark.
 
+## GG 1327
+
 [Coverage follow-up](lexical_residual.py) adds 94 checks to the main suite.
 These test MRS roles across particle-verb orders, ordinary adjective
 agreement on digit compounds, name vs. numeral readings, terminal punctuation
