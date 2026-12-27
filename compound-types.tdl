@@ -7,18 +7,20 @@ compound-noun-synsem := nominal-classifier-synsem &
 ;;; A unary lexical construction with one listed combining form.
 ;;; The right stem supplies CAT, inflection and referential HOOK.
 ;;; --NN-SITE starts at that hook and moves left for the next step.
-;;; Matching U against MCLASS.U orders compounding before umlaut.
+;;; Match U for ordinary stems. For isolated dictionary tables the
+;;; inner edge must carry the attested inflection of the right head.
+;;; Punctuation always follows the complete word, including in that path.
 compound-stem-lrule := nominal-join-lrule &
   [ TOKENS.+LIST < [ +CLASS alphabetic ] > ].
 
 hyphen-join-lrule := nominal-join-lrule &
   [ TOKENS.+LIST < [ +CLASS alphanumeric ] > ].
 
-nominal-join-lrule := spell-lrule & basic-punct-lrule & constr-type &
-  [ NEEDS-AFFIX +,
+nominal-join-lrule := lexical-sign & spell-lrule & basic-punct-lrule & constr-type &
+  [ NEEDS-AFFIX +, SIGNPUNCT no_sign_punct,
     --NN-SITE hook_min & [ LTOP #left, INDEX #y ],
     TOKENS.+LIST < [ +TRAIT native_trait ] >,
-    LR #lr & [ LR_INFLECTED -, U #umlaut ],
+    LR #lr & [ LR_INFLECTED #checked, U #umlaut ],
     MORPH <! [ HEAD #mh, STEM #st, --STEM #st ] !>,
     SYNSEM compound-noun-synsem &
       [ LKEYS #keys, LEX #lex, LEX-COMPLETE #complete, NONLOC #nl, QUE #que,
@@ -37,7 +39,7 @@ nominal-join-lrule := spell-lrule & basic-punct-lrule & constr-type &
       [ --NN-SITE hook_min & [ LTOP #lbl, INDEX #x ],
         LR #lr, MORPH <! [ HEAD #mh ] !>,
         SYNSEM noun-synsem &
-         [ LKEYS #keys & [ MCLASS nclass & [ U #umlaut ] ], LEX #lex, LEX-COMPLETE #complete, NONLOC #nl, QUE #que,
+         [ LKEYS #keys & [ MCLASS nclass & [ U #umlaut, --JOIN-AFTER #checked ] ], LEX #lex, LEX-COMPLETE #complete, NONLOC #nl, QUE #que,
            LOC [ CAT #cat, UNIAGR #agr, ANC #anc, ADJUNCTION #adj,
                  CONT [ MODCONT #mc, KEY #key & reg-nom-rel,
                         HOOK #hook,
@@ -76,3 +78,56 @@ mismatched-dative-lrule := spell-lrule & basic-punct-lrule &
          SYNSEM noun-synsem &
            [ LOC #loc & [ CONT.KEY reg-nom-rel ], LKEYS #keys &
              [ MCLASS nclass & [ UNIAGR d-p-g ] ] ] ] > ].
+
+;;; The adjective-free conjunct selects a nominal classifier. License
+;;; both ordinary nouns and compounds, whose RELS contains more than
+;;; the head relation. Neither cross-classification changes a stem.
+pair-simple-member := bare-pair-member & non-mass-unit-count-noun-synsem.
+pair-compound-member := bare-pair-member & compound-noun-synsem.
+pair-alternating-member := bare-pair-member & quantity-alternating-synsem.
+
+; Pass the attachment site through the lookup of the right head.
+dict-final-noun-rule := nx_final_infl_lrule &
+ [ --NN-SITE #site, ARGS.FIRST.--NN-SITE #site ].
+
+;;; Bound forms have no reference or free-standing nominal projection.
+bound-part-head := dummy-head.
+bound-part-le := punct-dummy &
+ [ SYNSEM [ LOC.CAT.HEAD bound-part-head, LKEYS.MCLASS pclass ],
+   TOKENS.+LIST < [ +CLASS bound_modifier, +TRAIT bound_part_trait ] > ].
+
+;;; Coordination of two combining forms under a single inflected
+;;; nominal head. The coordinator provides group and quantifier.
+shared-compound-rule := grammar-rule &
+ [ LR lr-syntax_min & [ LR_INFLECTED + ], SIGNPUNCT #p,
+   SYNSEM compound-noun-synsem &
+    [ LEX +, PHRASE -, LEX-COMPLETE +, NONLOC undef-nonlocs, QUE <! !>,
+      LKEYS #keys,
+      LOC [ CAT #cat, UNIAGR #agr, ANC #anc, ADJUNCTION #adj, COORD -,
+            CONT [ MODCONT #mc, KEY #key, HOOK #hook,
+                   RELS [ LIST #rels, LAST #rend ], HCONS [ LIST #hcs, LAST #hend ] ] ] ],
+   C-CONT [ RELS [ LIST #in & < [ PRED "compound_rel", LBL #lbl,
+                                    ARG0 event & [ E no_tam ], ARG1 #head, ARG2 #group ],
+                                  #coord, #q,
+                                  reg-nom-rel & [ PRED #left, LBL #lh, ARG0 #x ],
+                                  [ PRED "udef_q_rel", ARG0 #x, RSTR #lr ],
+                                  reg-nom-rel & [ PRED #right, LBL #rh, ARG0 #y ],
+                                  [ PRED "udef_q_rel", ARG0 #y, RSTR #rr ] . #rend >,
+                    LAST #rend ],
+            HCONS [ LIST #hin & < #qc, qeq & [ HARG #lr, LARG #lh ],
+                                  qeq & [ HARG #rr, LARG #rh ] . #hend >, LAST #hend ] ],
+   ARGS < bound-part-le & [ SYNSEM.LKEYS.KEYREL #left,
+                            TOKENS.+LIST.FIRST.+CLASS suspended_modifier ],
+          nom-non_advers-coord-conj-le &
+            [ TOKENS.+LIST < [ +CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+              SYNSEM.LOC.CONT [ RELS <! #coord & [ ARG0 #group, L-INDEX #x, R-INDEX #y ], #q !>,
+                                HCONS <! #qc !> ] ],
+          bound-part-le & [ SYNSEM.LKEYS.KEYREL #right,
+                            TOKENS.+LIST.FIRST.+CLASS attached_modifier ],
+          [ KEY-ARG +, SIGNPUNCT #p,
+            SYNSEM inflected-noun-synsem &
+             [ LEX +, PHRASE -, LEX-COMPLETE +, LKEYS #keys,
+               LOC [ CAT #cat, UNIAGR #agr, ANC #anc, ADJUNCTION #adj,
+                     CONT [ MODCONT #mc, KEY #key & reg-nom-rel & [ LBL #lbl ],
+                            HOOK #hook & [ INDEX #head ],
+                            RELS [ LIST #rels, LAST #in ], HCONS [ LIST #hcs, LAST #hin ] ] ] ] ] > ].

@@ -18,13 +18,29 @@ nn-alters_infl_rule :=
 %prefix (* alters)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_alter_n_rel" ].
 
+nn-amateur_infl_rule :=
+%prefix (* amateur)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_amateur_n_rel" ].
+
 nn-angebots_infl_rule :=
 %prefix (* angebots)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_angebot_n_rel" ].
 
+nn-angriffs_infl_rule :=
+%prefix (* angriffs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_angriff_n_rel" ].
+
+nn-anwendungs_infl_rule :=
+%prefix (* anwendungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anwendung_n_rel" ].
+
 nn-apfel_infl_rule :=
 %prefix (* apfel)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_apfel_n_rel" ].
+
+nn-arbeiter_infl_rule :=
+%prefix (* arbeiter)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_arbeiter_n_rel" ].
 
 nn-arbeitgeber_infl_rule :=
 %prefix (* arbeitgeber)
@@ -162,6 +178,10 @@ nn-betriebs_infl_rule :=
 %prefix (* betriebs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_betrieb_n_rel" ].
 
+nn-bezirks_infl_rule :=
+%prefix (* bezirks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bezirk_n_rel" ].
+
 nn-bibliotheks_infl_rule :=
 %prefix (* bibliotheks)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bibliothek_n_rel" ].
@@ -189,6 +209,10 @@ nn-bildungs_infl_rule :=
 nn-blatt_infl_rule :=
 %prefix (* blatt)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_blatt_n_rel" ].
+
+nn-blech_infl_rule :=
+%prefix (* blech)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_blech_n_rel" ].
 
 nn-blitz_infl_rule :=
 %prefix (* blitz)
@@ -270,6 +294,10 @@ nn-dach_infl_rule :=
 %prefix (* dach)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dach_n_rel" ].
 
+nn-dampf_infl_rule :=
+%prefix (* dampf)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dampf_n_rel" ].
+
 nn-daten_infl_rule :=
 %prefix (* daten)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_datum_n_rel" ].
@@ -277,6 +305,10 @@ nn-daten_infl_rule :=
 nn-datenbank_infl_rule :=
 %prefix (* datenbank)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_datenbank_n_rel" ].
+
+nn-demokratie_infl_rule :=
+%prefix (* demokratie)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_demokratie_n_rel" ].
 
 nn-devisen_infl_rule :=
 %prefix (* devisen)
@@ -354,6 +386,10 @@ nn-erkennungs_infl_rule :=
 %prefix (* erkennungs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erkennung_n_rel" ].
 
+nn-ernährungs_infl_rule :=
+%prefix (* ernährungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ernährung_n_rel" ].
+
 nn-ersatz_infl_rule :=
 %prefix (* ersatz)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ersatz_n_rel" ].
@@ -361,6 +397,10 @@ nn-ersatz_infl_rule :=
 nn-erziehungs_infl_rule :=
 %prefix (* erziehungs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erziehung_n_rel" ].
+
+nn-eröffnungs_infl_rule :=
+%prefix (* eröffnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_eröffnung_n_rel" ].
 
 nn-export_infl_rule :=
 %prefix (* export)
@@ -394,6 +434,10 @@ nn-familien_infl_rule :=
 %prefix (* familien)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_familie_n_rel" ].
 
+nn-feld_infl_rule :=
+%prefix (* feld)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_feld_n_rel" ].
+
 nn-fenster_infl_rule :=
 %prefix (* fenster)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fenster_n_rel" ].
@@ -402,9 +446,17 @@ nn-ferien_infl_rule :=
 %prefix (* ferien)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ferien_n_rel" ].
 
+nn-fertigungs_infl_rule :=
+%prefix (* fertigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fertigung_n_rel" ].
+
 nn-fest_infl_rule :=
 %prefix (* fest)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fest-n_n_rel" ].
+
+nn-festungs_infl_rule :=
+%prefix (* festungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_festung_n_rel" ].
 
 nn-feuer_infl_rule :=
 %prefix (* feuer)
@@ -514,6 +566,10 @@ nn-gebäude_infl_rule :=
 %prefix (* gebäude)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gebäude_n_rel" ].
 
+nn-geheimdienst_infl_rule :=
+%prefix (* geheimdienst)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geheimdienst_n_rel" ].
+
 nn-geld_infl_rule :=
 %prefix (* geld)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geld_n_rel" ].
@@ -606,6 +662,14 @@ nn-gruppen_infl_rule :=
 %prefix (* gruppen)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gruppe_n_rel" ].
 
+nn-gummi_infl_rule :=
+%prefix (* gummi)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gummi_n_rel" ].
+
+nn-haar_infl_rule :=
+%prefix (* haar)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_haar_n_rel" ].
+
 nn-hand_infl_rule :=
 %prefix (* hand)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hand_n_rel" ].
@@ -649,6 +713,10 @@ nn-haushalts_infl_rule :=
 nn-haustür_infl_rule :=
 %prefix (* haustür)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_haustür_n_rel" ].
+
+nn-haut_infl_rule :=
+%prefix (* haut)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_haut_n_rel" ].
 
 nn-heimat_infl_rule :=
 %prefix (* heimat)
@@ -734,6 +802,10 @@ nn-justiz_infl_rule :=
 %prefix (* justiz)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_justiz_n_rel" ].
 
+nn-kabel_infl_rule :=
+%prefix (* kabel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kabel_n_rel" ].
+
 nn-kaffee_infl_rule :=
 %prefix (* kaffee)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kaffee_n_rel" ].
@@ -790,6 +862,14 @@ nn-kirchen_infl_rule :=
 %prefix (* kirchen)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kirche_n_rel" ].
 
+nn-klage_infl_rule :=
+%prefix (* klage)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klage_n_rel" ].
+
+nn-klima_infl_rule :=
+%prefix (* klima)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klima_n_rel" ].
+
 nn-koalitions_infl_rule :=
 %prefix (* koalitions)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_koalition_n_rel" ].
@@ -802,13 +882,25 @@ nn-kommunikations_infl_rule :=
 %prefix (* kommunikations)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kommunikation_n_rel" ].
 
+nn-konferenz_infl_rule :=
+%prefix (* konferenz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konferenz_n_rel" ].
+
 nn-konflikt_infl_rule :=
 %prefix (* konflikt)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konflikt_n_rel" ].
 
+nn-konkurrenz_infl_rule :=
+%prefix (* konkurrenz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konkurrenz_n_rel" ].
+
 nn-konto_infl_rule :=
 %prefix (* konto)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konto_n_rel" ].
+
+nn-kontroll_infl_rule :=
+%prefix (* kontroll)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kontrolle_n_rel" ].
 
 nn-konzern_infl_rule :=
 %prefix (* konzern)
@@ -870,9 +962,17 @@ nn-küchen_infl_rule :=
 %prefix (* küchen)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_küche_n_rel" ].
 
+nn-künstler_infl_rule :=
+%prefix (* künstler)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_künstler_n_rel" ].
+
 nn-laden_infl_rule :=
 %prefix (* laden)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_laden-n_n_rel" ].
+
+nn-lager_infl_rule :=
+%prefix (* lager)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lager_n_rel" ].
 
 nn-land_infl_rule :=
 %prefix (* land)
@@ -934,6 +1034,10 @@ nn-management_infl_rule :=
 %prefix (* management)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_management_n_rel" ].
 
+nn-marken_infl_rule :=
+%prefix (* marken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_marke_n_rel" ].
+
 nn-markt_infl_rule :=
 %prefix (* markt)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_markt_n_rel" ].
@@ -973,6 +1077,10 @@ nn-menschen_infl_rule :=
 nn-menschenrechts_infl_rule :=
 %prefix (* menschenrechts)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_menschenrecht_n_rel" ].
+
+nn-messe_infl_rule :=
+%prefix (* messe)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_messe_n_rel" ].
 
 nn-metall_infl_rule :=
 %prefix (* metall)
@@ -1014,6 +1122,10 @@ nn-musik_infl_rule :=
 %prefix (* musik)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_musik_n_rel" ].
 
+nn-muster_infl_rule :=
+%prefix (* muster)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_muster_n_rel" ].
+
 nn-mutter_infl_rule :=
 %prefix (* mutter)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mutter_n_rel" ].
@@ -1054,6 +1166,14 @@ nn-neujahrs_infl_rule :=
 %prefix (* neujahrs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_neujahr_n_rel" ].
 
+nn-nutzungs_infl_rule :=
+%prefix (* nutzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nutzung_n_rel" ].
+
+nn-oberflächen_infl_rule :=
+%prefix (* oberflächen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_oberfläche_n_rel" ].
+
 nn-obst_infl_rule :=
 %prefix (* obst)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_obst_n_rel" ].
@@ -1062,9 +1182,17 @@ nn-oppositions_infl_rule :=
 %prefix (* oppositions)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_opposition_n_rel" ].
 
+nn-orgel_infl_rule :=
+%prefix (* orgel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_orgel_n_rel" ].
+
 nn-paket_infl_rule :=
 %prefix (* paket)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_paket_n_rel" ].
+
+nn-panzer_infl_rule :=
+%prefix (* panzer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_panzer_n_rel" ].
 
 nn-papier_infl_rule :=
 %prefix (* papier)
@@ -1082,6 +1210,10 @@ nn-partei_infl_rule :=
 %prefix (* partei)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_partei_n_rel" ].
 
+nn-patent_infl_rule :=
+%prefix (* patent)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_patent_n_rel" ].
+
 nn-personal_infl_rule :=
 %prefix (* personal)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_personal_n_rel" ].
@@ -1098,9 +1230,17 @@ nn-pflege_infl_rule :=
 %prefix (* pflege)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pflege_n_rel" ].
 
+nn-pionier_infl_rule :=
+%prefix (* pionier)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Pionier_n_rel" ].
+
 nn-planungs_infl_rule :=
 %prefix (* planungs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_planung_n_rel" ].
+
+nn-platten_infl_rule :=
+%prefix (* platten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_platte_n_rel" ].
 
 nn-platz_infl_rule :=
 %prefix (* platz)
@@ -1166,6 +1306,10 @@ nn-qualitäts_infl_rule :=
 %prefix (* qualitäts)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_qualität_n_rel" ].
 
+nn-rad_infl_rule :=
+%prefix (* rad)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rad_n_rel" ].
+
 nn-radio_infl_rule :=
 %prefix (* radio)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_radio_n_rel" ].
@@ -1198,6 +1342,10 @@ nn-regierungs_infl_rule :=
 %prefix (* regierungs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_regierung_n_rel" ].
 
+nn-reichs_infl_rule :=
+%prefix (* reichs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reich_n_rel" ].
+
 nn-reise_infl_rule :=
 %prefix (* reise)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reise_n_rel" ].
@@ -1222,6 +1370,10 @@ nn-rüstungs_infl_rule :=
 %prefix (* rüstungs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rüstung_n_rel" ].
 
+nn-salz_infl_rule :=
+%prefix (* salz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_salz_n_rel" ].
+
 nn-sand_infl_rule :=
 %prefix (* sand)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sand_n_rel" ].
@@ -1229,6 +1381,10 @@ nn-sand_infl_rule :=
 nn-sanierungs_infl_rule :=
 %prefix (* sanierungs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sanierung_n_rel" ].
+
+nn-satelliten_infl_rule :=
+%prefix (* satelliten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_satellit_n_rel" ].
 
 nn-satz_infl_rule :=
 %prefix (* satz)
@@ -1281,6 +1437,10 @@ nn-schreibtisch_infl_rule :=
 nn-schrift_infl_rule :=
 %prefix (* schrift)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schrift_n_rel" ].
+
+nn-schuh_infl_rule :=
+%prefix (* schuh)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schuh_n_rel" ].
 
 nn-schul_infl_rule :=
 %prefix (* schul)
@@ -1366,6 +1526,10 @@ nn-spielzeug_infl_rule :=
 %prefix (* spielzeug)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spielzeug_n_rel" ].
 
+nn-spionage_infl_rule :=
+%prefix (* spionage)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spionage_n_rel" ].
+
 nn-spitzen_infl_rule :=
 %prefix (* spitzen)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spitze-n_n_rel" ].
@@ -1376,6 +1540,10 @@ nn-sport_infl_rule :=
 
 nn-sprach_infl_rule :=
 %prefix (* sprach)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sprache_n_rel" ].
+
+nn-sprachen_infl_rule :=
+%prefix (* sprachen)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sprache_n_rel" ].
 
 nn-sprachverarbeitungs_infl_rule :=
@@ -1449,6 +1617,10 @@ nn-tages_infl_rule :=
 nn-tarif_infl_rule :=
 %prefix (* tarif)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tarif_n_rel" ].
+
+nn-technologie_infl_rule :=
+%prefix (* technologie)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_technologie_n_rel" ].
 
 nn-tee_infl_rule :=
 %prefix (* tee)
@@ -1806,6 +1978,10 @@ nn-zug_infl_rule :=
 %prefix (* zug)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zug_n_rel" ].
 
+nn-zugangs_infl_rule :=
+%prefix (* zugangs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zugang_n_rel" ].
+
 nn-zukunfts_infl_rule :=
 %prefix (* zukunfts)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zukunft_n_rel" ].
@@ -1825,6 +2001,10 @@ nn-ärzte_infl_rule :=
 nn-mail_infl_rule :=
 %prefix (* mail)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mail_n_rel" ].
+
+nn-überwachungs_infl_rule :=
+%prefix (* überwachungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_überwachung_n_rel" ].
 
 ;;; Hyphenated combining forms. Each multiword modifier denotes one concept.
 

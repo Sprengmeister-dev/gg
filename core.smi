@@ -14562,7 +14562,7 @@ predicates:
   "_dankbarkeit_n_rel" : ARG0 x { GEND f }.
   "_danken-fuer_v_n-d-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_danken-fuer_v_n-h-d-haben_rel" : ARG0 e, ARG1 p, ARG2 i, ARG3 h.
-  "_danken-fuer_v_n-haben_rel" : ARG0 e, ARG1 p.
+  "_danken_v_n-haben_rel" : ARG0 e, ARG1 p.
   "_danken_v_n-a-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_danken_v_n-d-für-haben_rel" : ARG0 e, ARG1 p, ARG2 i, ARG3 i.
   "_dankeschön_n_rel" : ARG0 x.
@@ -24147,8 +24147,8 @@ predicates:
   "_kommen_n_rel" : ARG0 e.
   "_kommen_v_n-auf-sein_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_kommen_v_n-aus-sein_rel" : ARG0 e, ARG1 p, ARG2 i.
-  "_kommen_v_n-d-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
-  "_kommen_v_n-hinter-haben_rel" : ARG0 e, ARG1 p, ARG2 i.
+  "_kommen_v_n-d-sein_rel" : ARG0 e, ARG1 p, ARG2 i.
+  "_kommen_v_n-hinter-sein_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_kommen_v_n-sein_rel" : ARG0 e, ARG1 p.
   "_kommen_v_n-um-sein_rel" : ARG0 e, ARG1 p, ARG2 i.
   "_kommen_v_n-von-sein_rel" : ARG0 e, ARG1 p, ARG2 i.

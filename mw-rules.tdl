@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -189,7 +189,15 @@ von-bis :=
 
 
 
+;;; An invariable measure already has a whole-NP reading of mehr/weniger
+;;; als. Do not also build the bound inside that measure.
 cardinal-noun :=
+  [ ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--UNIT-COUNT + ] &
+  [ SYNSEM.--SCALE-START #start, ARGS.FIRST.SYNSEM.--SCALE-START #start ] &
+  [ SYNSEM.LOC.CAT.HEAD.--BARE-SCALE #scale,
+    ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.--BARE-SCALE #scale ] &
+  [ ARGS.FIRST.SYNSEM.--MEASURE-BOUND + ] &
+  [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.--UNIT-FORM + ] &
   contiguous-mw-rule &
 		cle-binary-rule-collect-constr-2-liszt &
 		[synsem complete-ref-comp-noun-synsem &
@@ -599,47 +607,17 @@ time-region-year-rule-1 :=
 
 ;;; Herr Mueller
 
-titel-name-rule :=
-  mw-complex-2-rule-collect-constr-2-liszt &
-  [ synsem saturated-ref-comp-noun-synsem &
-           [ LOC [ cat.head.cas.morph-case #cas,
-                   CONT [ hook [ltop #uhand,
-				INDEX #ind],
-                          KEY #key
-			      ],
-                   UNIAGR #uniagr
-                 ],
-             nonloc undef-nonlocs,
-             que    <! !> 
-           ],
-    C-CONT [ RELS <! udef_rel &
-                    [ PRED "udef_q_rel",
-		      ARG0 #ind,
-                      LBL #uhand,
-                      RSTR #hand ] !>,
-             HCONS <!  !> ],
-    ARGS < title-noun-lex-sign &
-           [ SYNSEM.LOC [ cat.head.cas.morph-case #cas,
-                          CONT [ hook [ltop #hand,
-				       INDEX  #ind]
-				     ],
-                          UNIAGR #uniagr
-                        ],
-             key-arg +],
-           [ SYNSEM proper-noun-synsem & 
-		    [ LOC [ cat.head.cas.morph-case #cas,
-			    CONT [ hook [INDEX #ind &
-					       [ SORT human ],
-					 ltop #hand],
-				   KEY #key & named_ep],
-			    uniagr #uniagr
-                        ]
-                    ]
-           ] > ].
+titel-name-rule := title-name-construction &
+  [ ARGS.FIRST title-noun-lex-sign ].
+
+compound-title-name-rule := title-name-construction &
+  [ ARGS.FIRST complex-nn-rule-type & [ HEAD-DTR title-noun-lex-sign ] ].
 
 ;;; Herr/Frau Doktor Mueller
 
 anrede-titel-name-rule :=
+  [ SYNSEM.LOC.UNIAGR.CAS.MORPH-CASE #case,
+    ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--TITLE-CASE #case ] &
   mw-complex-3-rule-collect-constr-3-liszt &
   [ synsem saturated-ref-comp-noun-synsem &
            [ LOC [ cat.head.cas.morph-case #cas,
@@ -743,7 +721,12 @@ raum-location-rule :=
 
 
 
+;;; Labels like Kapitel zwei require the citation form of the number.
 numbered-noun-rule-1 :=
+   ;;; A serial identifier supplies no month for a calendar apposition.
+   ;;; Year modifiers instead preserve the month's own range.
+   [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--MOD-CUE.--CALENDAR-DAY dom-invalid ] &
+   [ ARGS.REST.FIRST.SYNSEM.LOC.UNIAGR nda-n-g ] &
    mw-complex-2-rule-collect-constr-2-liszt &
    [  synsem ref-comp-noun-synsem &
              [ loc [ cat [ head #dhead &
@@ -835,13 +818,19 @@ month-n-mod :=
 	     month-n-mod-rule.
 
 day-v-mod :=
+ [ SYNSEM.LOC.--MOD-CUE.--CALENDAR-START #bare,
+   ARGS.FIRST.SYNSEM.LOC.--NOM-CUE [ --BARE-DAY #bare, --DAY-NUM sg ] ] &
 	      day-v-mod-rule.
 
 
 day-n-mod :=
+ [ SYNSEM.LOC.--MOD-CUE.--CALENDAR-START #bare,
+   ARGS.FIRST.SYNSEM.LOC.--NOM-CUE [ --BARE-DAY #bare, --DAY-NUM sg ] ] &
 	     day-n-mod-rule.
 
 time-v-mod :=
+ [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #start,
+   ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DURATION-START #start ] &
 	     time-v-mod-rule.
 
 
@@ -892,3 +881,99 @@ degree-viel-det := degree-quantity-det-rule &
  [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.ALTKEY.PRED "_viel_a_rel" ].
 degree-wenig-det := degree-quantity-det-rule &
  [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.ALTKEY.PRED "_wenig_a_rel" ].
+
+million-currency := scale-currency-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_million_n_rel" ].
+milliard-currency := scale-currency-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_milliarde_n_rel" ].
+billion-currency := scale-currency-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_Billion_n_rel" ].
+
+;;; German inflects ein with the unit. Keep the unit's own case and gender.
+one-currency := tight-pair-rule &
+ [ SYNSEM complete-ref-comp-noun-synsem &
+    [ LOC [ UNIAGR #agr, CONT [ HOOK [ INDEX #index, LTOP #q ], KEY #unit ] ] ],
+   ARGS < [ SYNSEM det-synsem &
+            [ LOC [ UNIAGR #agr & c-s-g,
+                    CAT.HEAD.SPEC.LOC [ UNIAGR #agr, CONT.HOOK #hook ],
+                    CONT [ KEY.PRED "_ein_q_rel", HOOK.LTOP #q ] ] ] ],
+          lexical-sign & [ KEY-ARG +, SYNSEM currency-noun-synsem &
+             [ LOC [ UNIAGR #agr, CONT [ HOOK #hook & [ INDEX #index ], KEY #unit ] ] ] ] > ].
+
+dash-before-coordinator := dash-coordinator-construction.
+
+shared-compound := shared-compound-rule.
+
+temperature-degree := temperature-degree-rule.
+extent-degree := extent-degree-rule &
+ [ ARGS.FIRST.SYNSEM [ --MEASURE-BOUND +,
+     LOC.CONT [ KEY threshold-nom-rel, HOOK.INDEX.MASS-UNIT + ] ] ].
+path-distance := measured-path-rule &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.HOOK.INDEX.--STATE.--TRAVERSED + ] &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_weit_a_rel" ].
+path-height := measured-path-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_hoch_a_rel" ].
+path-depth := measured-path-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_tief_a_rel" ].
+weight-degree := extent-degree-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY weight-unit-rel ].
+
+million-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_million_n_rel" ].
+milliard-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_milliarde_n_rel" ].
+billion-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_Billion_n_rel" ].
+pair-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.--MEASURE-BOUND + ] &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_paar_n_rel" ].
+
+weight-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY weight-unit-rel ].
+weight-substance := substance-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY weight-unit-rel ].
+glass-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_glas-thing_n_rel" ].
+bottle-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_flasche_n_rel" ].
+cup-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_tasse_n_rel" ].
+liter-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_liter_n_rel" ].
+pair-subject := singular-measure-subject-rule &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_paar_n_rel" ] ].
+million-subject := singular-measure-subject-rule &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_million_n_rel" ] ].
+milliard-subject := singular-measure-subject-rule &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_milliarde_n_rel" ] ].
+billion-subject := singular-measure-subject-rule &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_Billion_n_rel" ] ].
+kilo-subject := singular-measure-subject-rule &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_kilo_n_rel" ] ].
+kilogram-subject := singular-measure-subject-rule &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_kilogramm_n_rel" ] ].
+glass-subject := container-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_glas-thing_n_rel" ].
+bottle-subject := container-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_flasche_n_rel" ].
+cup-subject := container-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_tasse_n_rel" ].
+liter-subject := container-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_liter_n_rel" ].
+ton-subject := container-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_tonne_n_rel" ].
+kilogram-subject-plural := container-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_kilogramm_n_rel" ].
+ton-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_tonne_n_rel" ].
+kilogram-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_kilogramm_n_rel" ].
+kilo-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY std_nom_rel & [ PRED "_kilo_n_rel" ] ].
+kilogram-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY std_nom_rel & [ PRED "_kilogramm_n_rel" ] ].
+ton-count := counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY std_nom_rel & [ PRED "_tonne_n_rel" ] ].
+
+piece-content := substance-content-rule &
+ [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_stück_n_rel" ] ].

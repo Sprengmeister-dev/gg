@@ -133,6 +133,8 @@ unpers-passiv-lrule :=
 
 
 prd-secondary-predication-lrule :=
+    [ SYNSEM.LOC.CAT.HEAD.--AFTER-LENGTH #after,
+      ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--AFTER-LENGTH #after ] &
     ;;; Transfer the adjective's host selection only on the free reading.
     ;;; XARG survives degree modification. Keep frame participles independent.
     [ SYNSEM.LOC [ CAT.--SEC-HOST #host, CONT.HOOK.XARG #host ],
@@ -237,6 +239,7 @@ prep-noun-to-noun-mod-lrule :=
 full-postp-noun-to-verb-mod-lrule :=
    clex-lrule & [
    synsem full-adj-or-verb-mod-postposition-synsem & [
+          loc.cat.head.--pp-extra -,
           loc [ cat [head.mod.loc.cat.head prd-adj-or-participle-or-verb-head,
 		     subcat #sc],
                 cont #cont
@@ -318,6 +321,10 @@ indef-prep-noun-to-verb-mod-lrule :=
    ].
 
 full-prep-noun-to-verb-mod-lrule :=
+   [ SYNSEM.LOC.--MOD-CUE.--GROUND-COMP #end,
+     ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--GROUND-COMP #end ] &
+   [ SYNSEM.LOC.CAT.HEAD.--COMPARE-LEFT #allow,
+     ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--COMPARE-LEFT #allow ] &
    clex-lrule & [
    synsem full-adj-or-verb-mod-preposition-synsem & [
           loc [ cat [head.mod.loc.cat.head adj-or-participle-or-verb-head,

@@ -220,6 +220,7 @@ wiktionary	Assimilationsfähigkeit	_assimilationsfähigkeit_n_rel	disposition
 wiktionary	Assyriologie	_assyriologie_n_rel	field-sg
 wiktionary	Astrobiologie	_astrobiologie_n_rel	field-sg
 wiktionary	Astrogeologie	_astrogeologie_n_rel	field-sg
+lexicon	Asyl	_asyl_n_rel	review
 lexicon	Atem	_atem_n_rel	native-sg
 lexicon	Atemnot	_atemnot-n_n_rel	review
 wiktionary	Atemschutz	_atemschutz_n_rel	state-sg
@@ -281,6 +282,7 @@ wiktionary	Bandenkriminalität	_bandenkriminalität_n_rel	quality-sg
 lexicon	Bange	_bange_n_rel	native-sg
 wiktionary	Bangigkeit	_bangigkeit_n_rel	quality-def
 wiktionary	Baptismus	_baptismus_n_rel	state-sg
+lexicon	Bargeld	_bargeld_n_rel	review
 lexicon	Barmherzigkeit	_barmherzigkeit_n_rel	quality-sg
 lexicon	Barrierefreiheit	_barrierefreiheit_n_rel	quality-sg
 wiktionary	Bauchwassersucht	_bauchwassersucht_n_rel	state-sg
@@ -318,12 +320,14 @@ wiktionary	Behändigkeit	_behändigkeit_n_rel	quality-def
 lexicon	Beifall	_beifall_n_rel	native-sg
 wiktionary	Beinfreiheit	_beinfreiheit_n_rel	quality-sg
 lexicon	Bekanntheit	_bekanntheit_n_rel	quality-gg
+lexicon	Bekleidung	_bekleidung_n_rel	review
 wiktionary	Beklommenheit	_beklommenheit_n_rel	quality-sg
 wiktionary	Belagerungsmentalität	_belagerungsmentalität_n_rel	quality-sg
 wiktionary	Belanglosigkeit	_belanglosigkeit_n_rel	disposition
 lexicon	Belastbarkeit	_belastbarkeit_n_rel	quality-def
 wiktionary	Beleibtheit	_beleibtheit_n_rel	quality-sg
 wiktionary	Belesenheit	_belesenheit_n_rel	quality-def
+lexicon	Beleuchtung	_beleuchtung_n_rel	review
 lexicon	Beliebigkeit	_beliebigkeit_n_rel	quality-gg
 wiktionary	Bellizismus	_bellizismus_n_rel	state-sg
 wiktionary	Benommenheit	_benommenheit_n_rel	quality-sg
@@ -616,6 +620,7 @@ wiktionary	Eigensprachlichkeit	_eigensprachlichkeit_n_rel	quality-sg
 lexicon	Eigenständigkeit	_eigenständigkeit_n_rel	quality-def
 wiktionary	Eigensucht	_eigensucht_n_rel	state-sg
 lexicon	Eigentlichkeit	_eigentlichkeit_n_rel	quality-sg
+lexicon	Eigentum	_eigentum_n_rel	review
 lexicon	Eigentümlichkeit	_eigentümlichkeit_n_rel	quality-def
 lexicon	Eile	_eile_n_rel	state-def
 lexicon	Einbildungskraft	_einbildungskraft_n_rel	state-sg
@@ -933,6 +938,7 @@ wiktionary	Gendermedizin	_gendermedizin_n_rel	field-sg
 lexicon	Generationengerechtigkeit	_generationengerechtigkeit_n_rel	quality-gg
 lexicon	Genetik	_genetik_n_rel	field-sg
 lexicon	Genialität	_genialität_n_rel	quality-gg
+lexicon	Genuss	_genuss_n_rel	review
 wiktionary	Genusssucht	_genusssucht_n_rel	state-sg
 wiktionary	Geoanthropologie	_geoanthropologie_n_rel	field-sg
 wiktionary	Geoinformatik	_geoinformatik_n_rel	field-sg
@@ -1002,6 +1008,7 @@ wiktionary	Gleichmäßigkeit	_gleichmäßigkeit_n_rel	quality-def
 wiktionary	Gleichmütigkeit	_gleichmütigkeit_n_rel	quality-sg
 wiktionary	Gleitfähigkeit	_gleitfähigkeit_n_rel	disposition
 wiktionary	Gliederschmerz	_gliederschmerz_n_rel	disposition
+lexicon	Globalisierung	_globalisierung_n_rel	review
 wiktionary	Glottochronologie	_glottochronologie_n_rel	field-sg
 wiktionary	Glücklichkeit	_glücklichkeit_n_rel	quality-def
 lexicon	Glückseligkeit	_glückseligkeit_n_rel	quality-def
@@ -1058,6 +1065,7 @@ wiktionary	Halbschlaf	_halbschlaf_n_rel	state-def
 wiktionary	Halsschmerz	_halsschmerz_n_rel	disposition
 wiktionary	Halsstarrigkeit	_halsstarrigkeit_n_rel	quality-sg
 lexicon	Haltbarkeit	_haltbarkeit_n_rel	quality-gg
+lexicon	Handel	_handel_n_rel	review
 wiktionary	Handhabbarkeit	_handhabbarkeit_n_rel	quality-sg
 lexicon	Handlungsfreiheit	_handlungsfreiheit_n_rel	quality-def
 wiktionary	Handlungsutilitarismus	_handlungsutilitarismus_n_rel	state-sg
@@ -1104,6 +1112,7 @@ lexicon	Heterogenität	_heterogenität_n_rel	quality-sg
 wiktionary	Heteronormativität	_heteronormativität_n_rel	quality-sg
 wiktionary	Hexakosioihexekontahexaphobie	_hexakosioihexekontahexaphobie_n_rel	state-sg
 wiktionary	Hexavalenz	_hexavalenz_n_rel	state-def
+lexicon	Hilfestellung	_hilfestellung_n_rel	review
 lexicon	Hilflosigkeit	_hilflosigkeit_n_rel	quality-gg
 lexicon	Hilfsbereitschaft	_hilfsbereitschaft_n_rel	review
 wiktionary	Himmelsqualität	_himmelsqualität_n_rel	quality-sg
@@ -1133,6 +1142,7 @@ wiktionary	Homoikonizität	_homoikonizität_n_rel	quality-sg
 wiktionary	Homonymität	_homonymität_n_rel	quality-def
 wiktionary	Homophobie	_homophobie_n_rel	state-sg
 wiktionary	Homorganität	_homorganität_n_rel	quality-sg
+lexicon	Homosexualität	_homosexualität_n_rel	review
 lexicon	Homöopathie	_homöopathie_n_rel	field-sg
 wiktionary	Honorigkeit	_honorigkeit_n_rel	quality-sg
 wiktionary	Horribilität	_horribilität_n_rel	quality-def
@@ -1476,6 +1486,7 @@ lexicon	Kundenzufriedenheit	_kundenzufriedenheit_n_rel	quality-gg
 wiktionary	Kupidität	_kupidität_n_rel	quality-sg
 wiktionary	Kurdologie	_kurdologie_n_rel	field-sg
 wiktionary	Kurtourismus	_kurtourismus_n_rel	state-sg
+lexicon	Kurzarbeit	_kurzarbeit_n_rel	review
 lexicon	Kurzsichtigkeit	_kurzsichtigkeit_n_rel	quality-gg
 wiktionary	Kurzzeitarbeitslosigkeit	_kurzzeitarbeitslosigkeit_n_rel	quality-sg
 lexicon	Kybernetik	_kybernetik_n_rel	native-sg
@@ -1511,6 +1522,7 @@ wiktionary	Laszivität	_laszivität_n_rel	quality-sg
 wiktionary	Lateralität	_lateralität_n_rel	quality-sg
 wiktionary	Latinistik	_latinistik_n_rel	field-sg
 wiktionary	Lauffieber	_lauffieber_n_rel	state-sg
+lexicon	Laune	_laune_n_rel	review
 wiktionary	Launenhaftigkeit	_launenhaftigkeit_n_rel	quality-def
 wiktionary	Lautheit	_lautheit_n_rel	quality-sg
 wiktionary	Lautlosigkeit	_lautlosigkeit_n_rel	quality-sg
@@ -1660,6 +1672,7 @@ wiktionary	Mieselsucht	_mieselsucht_n_rel	state-sg
 wiktionary	Miesepetrigkeit	_miesepetrigkeit_n_rel	quality-sg
 wiktionary	Mietenwahnsinn	_mietenwahnsinn_n_rel	state-sg
 wiktionary	Mietwahnsinn	_mietwahnsinn_n_rel	state-sg
+lexicon	Migration	_migration_n_rel	review
 wiktionary	Mikrolinguistik	_mikrolinguistik_n_rel	field-sg
 wiktionary	Millenarismus	_millenarismus_n_rel	state-sg
 lexicon	Mimik	_mimik_n_rel	native-sg
@@ -1757,6 +1770,7 @@ wiktionary	Nachsichtigkeit	_nachsichtigkeit_n_rel	quality-def
 wiktionary	Nachsichtslosigkeit	_nachsichtslosigkeit_n_rel	quality-sg
 wiktionary	Nackenschmerz	_nackenschmerz_n_rel	disposition
 wiktionary	Nagualismus	_nagualismus_n_rel	state-sg
+lexicon	Nahrung	_nahrung_n_rel	review
 wiktionary	Nahrungsknappheit	_nahrungsknappheit_n_rel	quality-def
 wiktionary	Nahrungsmittelknappheit	_nahrungsmittelknappheit_n_rel	quality-def
 wiktionary	Namenforschung	_namenforschung_n_rel	field-sg
@@ -1770,6 +1784,7 @@ wiktionary	Nationalbewusstsein	_nationalbewusstsein_n_rel	state-sg
 lexicon	Nationalsozialismus	_nationalsozialismus_n_rel	state-sg
 wiktionary	Nationalstolz	_nationalstolz_n_rel	state-sg
 wiktionary	Nativismus	_nativismus_n_rel	state-sg
+lexicon	Natur	_natur_n_rel	review
 lexicon	Naturalismus	_naturalismus_n_rel	review
 lexicon	Naturfreundlichkeit	_naturfreundlichkeit_n_rel	quality-gg
 lexicon	Naturhaftigkeit	_naturhaftigkeit_n_rel	quality-gg
@@ -2221,6 +2236,7 @@ wiktionary	Sauftourismus	_sauftourismus_n_rel	state-sg
 wiktionary	Saugfähigkeit	_saugfähigkeit_n_rel	disposition
 wiktionary	Scaphismus	_scaphismus_n_rel	state-sg
 lexicon	Schaden	_schaden_n_rel	review
+lexicon	Schadenersatz	_schadenersatz_n_rel	review
 lexicon	Schadenfreude	_schadenfreude_n_rel	state-sg
 wiktionary	Schaffensfreude	_schaffensfreude_n_rel	state-sg
 wiktionary	Schalkhaftigkeit	_schalkhaftigkeit_n_rel	quality-sg
@@ -2379,6 +2395,7 @@ lexicon	Solidarität	_solidarität_n_rel	review
 wiktionary	Solipsismus	_solipsismus_n_rel	state-sg
 wiktionary	Somnambulismus	_somnambulismus_n_rel	state-sg
 wiktionary	Somnolenz	_somnolenz_n_rel	state-def
+lexicon	Sonnenlicht	_sonnenlicht_n_rel	review
 wiktionary	Sonorität	_sonorität_n_rel	quality-sg
 wiktionary	Sorabistik	_sorabistik_n_rel	field-sg
 lexicon	Sorge	_sorge_n_rel	review
@@ -2446,6 +2463,7 @@ wiktionary	Stiersucht	_stiersucht_n_rel	state-sg
 wiktionary	Stilistik	_stilistik_n_rel	field-sg
 wiktionary	Stilkunde	_stilkunde_n_rel	field-sg
 wiktionary	Stillsein	_stillsein_n_rel	state-def
+lexicon	Stillstand	_stillstand_n_rel	review
 wiktionary	Stimmhaftigkeit	_stimmhaftigkeit_n_rel	quality-sg
 lexicon	Stinkwut	_stinkwut_n_rel	state-sg
 supplement	Stolz	_stolz_n_rel	review
@@ -2475,6 +2493,7 @@ wiktionary	Suggestivität	_suggestivität_n_rel	quality-sg
 wiktionary	Suizidalität	_suizidalität_n_rel	quality-sg
 wiktionary	Sumerologie	_sumerologie_n_rel	field-sg
 wiktionary	Superiorität	_superiorität_n_rel	quality-def
+lexicon	Support	_support_n_rel	review
 wiktionary	Suprafluidität	_suprafluidität_n_rel	quality-sg
 wiktionary	Supraflüssigkeit	_supraflüssigkeit_n_rel	quality-def
 wiktionary	Suprematismus	_suprematismus_n_rel	state-sg
@@ -2495,6 +2514,7 @@ wiktionary	Tablettensucht	_tablettensucht_n_rel	state-sg
 wiktionary	Tafelfreude	_tafelfreude_n_rel	disposition
 wiktionary	Tagtäglichkeit	_tagtäglichkeit_n_rel	quality-def
 wiktionary	Taktgefühl	_taktgefühl_n_rel	state-def
+lexicon	Taktik	_taktik_n_rel	review
 lexicon	Talent	_talent_n_rel	review
 wiktionary	Tamilistik	_tamilistik_n_rel	field-sg
 wiktionary	Tanktourismus	_tanktourismus_n_rel	state-sg
@@ -2713,6 +2733,7 @@ wiktionary	Unstabilität	_unstabilität_n_rel	quality-def
 lexicon	Unsterblichkeit	_unsterblichkeit_n_rel	quality-gg
 wiktionary	Unteraktivität	_unteraktivität_n_rel	quality-def
 wiktionary	Unterbewusstsein	_unterbewusstsein_n_rel	state-sg
+lexicon	Unterkunft	_unterkunft_n_rel	review
 wiktionary	Unterlegenheit	_unterlegenheit_n_rel	quality-def
 wiktionary	Unternehmungslust	_unternehmungslust_n_rel	state-sg
 wiktionary	Unterrichtskunde	_unterrichtskunde_n_rel	field-sg
@@ -2726,6 +2747,7 @@ wiktionary	Unverbesserbarkeit	_unverbesserbarkeit_n_rel	quality-sg
 wiktionary	Unvermeidbarkeit	_unvermeidbarkeit_n_rel	quality-sg
 wiktionary	Unvermeidlichkeit	_unvermeidlichkeit_n_rel	quality-sg
 wiktionary	Unverständlichkeit	_unverständlichkeit_n_rel	quality-def
+lexicon	Unverständnis	_unverständnis_n_rel	review
 lexicon	Unversöhnlichkeit	_unversöhnlichkeit_n_rel	quality-gg
 wiktionary	Unverwechselbarkeit	_unverwechselbarkeit_n_rel	quality-sg
 wiktionary	Unverwundbarkeit	_unverwundbarkeit_n_rel	quality-sg
@@ -2910,6 +2932,7 @@ wiktionary	Wankelmut	_wankelmut_n_rel	state-sg
 wiktionary	Wankelmütigkeit	_wankelmütigkeit_n_rel	quality-sg
 lexicon	Wasserkraft	_wasserkraft_n_rel	state-sg
 lexicon	Wassermangel	_wassermangel_n_rel	state-sg
+lexicon	Wasserstoff	_wasserstoff_n_rel	review
 lexicon	Wasserversorgung	_wasserversorgung_n_rel	native-sg
 wiktionary	Wechselseitigkeit	_wechselseitigkeit_n_rel	quality-def
 wiktionary	Wedismus	_wedismus_n_rel	state-sg
@@ -2926,6 +2949,7 @@ wiktionary	Weitläufigkeit	_weitläufigkeit_n_rel	quality-sg
 wiktionary	Weiträumigkeit	_weiträumigkeit_n_rel	quality-sg
 lexicon	Weitsicht	_weitsicht_n_rel	review
 lexicon	Weitsichtigkeit	_weitsichtigkeit_n_rel	quality-gg
+lexicon	Wellness	_wellness_n_rel	review
 lexicon	Weltfrieden	_weltfrieden_n_rel	native-sg
 wiktionary	Weltläufigkeit	_weltläufigkeit_n_rel	quality-def
 lexicon	Weltoffenheit	_weltoffenheit_n_rel	quality-sg
@@ -3014,7 +3038,10 @@ wiktionary	Zuchtlosigkeit	_zuchtlosigkeit_n_rel	quality-def
 wiktionary	Zuckerknappheit	_zuckerknappheit_n_rel	quality-def
 wiktionary	Zudringlichkeit	_zudringlichkeit_n_rel	quality-def
 lexicon	Zufriedenheit	_zufriedenheit_n_rel	quality-gg
+lexicon	Zugang	_zugang_n_rel	review
 lexicon	Zugehörigkeit	_zugehörigkeit_n_rel	quality-def
+lexicon	Zugriff	_zugriff_n_rel	review
+lexicon	Zulauf	_zulauf_n_rel	review
 lexicon	Zulässigkeit	_zulässigkeit_n_rel	quality-gg
 lexicon	Zumutbarkeit	_zumutbarkeit_n_rel	quality-gg
 lexicon	Zuneigung	_zuneigung_n_rel	review
@@ -3029,6 +3056,7 @@ lexicon	Zuverlässigkeit	_zuverlässigkeit_n_rel	review
 lexicon	Zuversicht	_zuversicht_n_rel	review
 wiktionary	Zuversichtlichkeit	_zuversichtlichkeit_n_rel	quality-sg
 wiktionary	Zuvorkommenheit	_zuvorkommenheit_n_rel	quality-sg
+lexicon	Zuwachs	_zuwachs_n_rel	review
 lexicon	Zuwendung	_zuwendung_n_rel	review
 wiktionary	Zweckdienlichkeit	_zweckdienlichkeit_n_rel	quality-def
 lexicon	Zweckmäßigkeit	_zweckmäßigkeit_n_rel	quality-def

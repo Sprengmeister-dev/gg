@@ -1,6 +1,9 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Authors: 
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
+;;; Authors:
 ;;; 2005-2006 Berthold Crysmann
 
 ;;; Copyright: DFKI GmbH
@@ -38,6 +41,13 @@ participle-nerg-lrule-pp-2 :=
 
 participle-erg-rule := 
 		       participle-erg-rule & 
+		       [needs-affix -,
+			morph <! [stem #st] !>,
+			args <[morph <! [head vx-sup-perf,
+					 stem #st] !>]>].
+
+participle-result-path-rule :=
+		       participle-result-path-rule &
 		       [needs-affix -,
 			morph <! [stem #st] !>,
 			args <[morph <! [head vx-sup-perf,

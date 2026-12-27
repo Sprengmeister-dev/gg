@@ -141,9 +141,17 @@ opt_combine_card_ne_tmr :=
 ;;
 
 ord_or_dom_ne_tmr := ne_tmt &
-[ +INPUT < [ +FORM ^(?:[1-9]|[12][0-9]|3[01])\.$ ] >,
-  +OUTPUT < [ +CLASS ord_or_dom_ne ] >].
+[ +INPUT < [ +FORM ^(?:[1-9]|[12][0-9])\.$ ] >,
+  +OUTPUT < [ +CLASS ord_or_dom_ne & [ --DAY-SET dom-le29 ] ] >].
+
+ord_30_ne_tmr := ne_tmt &
+[ +INPUT < [ +FORM ^30\.$ ] >,
+  +OUTPUT < [ +CLASS ord_or_dom_ne & [ --DAY-SET dom-30 ] ] >].
+
+ord_31_ne_tmr := ne_tmt &
+[ +INPUT < [ +FORM ^31\.$ ] >,
+  +OUTPUT < [ +CLASS ord_or_dom_ne & [ --DAY-SET dom-31 ] ] >].
 
 ord_ne_tmr := ne_tmt &
 [ +INPUT < [ +FORM ^(?:3[2-9]|[4-9][0-9]|[1-9][0-9]{2,})\.$ ] >,
-  +OUTPUT < [ +CLASS ord_ne ] >].
+  +OUTPUT < [ +CLASS ord_ne & [ --DAY-SET dom-invalid ] ] >].

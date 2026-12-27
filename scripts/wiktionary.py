@@ -373,7 +373,128 @@ def abstract_nouns():
                 if row["source"] == "wiktionary"}
 
 
+def name_class(text, gender):
+    if re.search(r"\b(?:Vorname|Familienname|Nachname)\b", text):
+        return "proper-noun-le", "human"
+    if len(gender) == 1 and gender[0] in "mf" and re.search(
+            r"\b(?:[A-Za-zäöüßÄÖÜ]*[Ff]luss|Bach|Gewässer|Kanton|Berg|Gebirgszug|See|Insel)\b", text):
+        return "proper-noun-det-le", "geo_location"
+    if gender == ["n"] and re.search(
+            r"\b(?:[A-Za-zäöüßÄÖÜ]*[Ss]tadt|Dorf|Gemeinde|Land|Ort|Ortsteil|Ortschaft|Staat|Bundesland|Kanton|Insel)\b", text):
+        return "proper-noun-le", "geo_location"
+    return None
+
+
+def name_paradigms(source):
+    """Keep selection, ontology and agreement independent of input order."""
+    classes = collections.defaultdict(lambda: collections.defaultdict(set))
+    for word, pos, tags, _, senses, _ in source:
+        if pos != "name" or not word[0].isupper() or set(tags) & BLOCKED:
+            continue
+        gender = [GENDERS[t] for t in tags if t in GENDERS]
+        for glosses, usage, _, _ in senses:
+            if not glosses or set(usage) & BLOCKED:
+                continue
+            key = name_class(" / ".join(glosses), gender)
+            if key:
+                classes[word][key].update(gender or "mfn")
+    return classes
+
+
+def name_signs(word, classes, selection=None):
+    # A family name also used as a given name needs just one human EP.
+    # Keep the identifier of a non-homonymous entry. A place name
+    # shares the spelling, but its selectional sort is different.
+    code = hashlib.sha256((word+"name").encode()).hexdigest()[:10]
+    literal = '", "'.join(word.split())
+    for (typ, sort), genders in sorted(classes.items()):
+        if selection and (typ, sort) != selection:
+            continue
+        agr = "".join(g for g in "mfn" if g in genders)
+        if agr == "mfn":
+            agr = "g"
+        ident = f"wikt-{code}-{typ}"
+        if sort == "human" and (typ, "geo_location") in classes:
+            ident += "-human"
+        yield ident, (f'{ident} := {typ} &\n [ MORPH.LIST.FIRST.STEM < "{literal}" >,\n'
+                      f'   SYNSEM.LKEYS [ KEYAGR c-s-{agr}, KEYSORT {sort}, KEYTAG "{word}" ],\n'
+                      '   TOKENS.+LIST *native-trait-list* ].\n')
+
+
+# Count nouns reviewed against the source paradigms. Lower-case stems here
+# belong to verbs. A stem match alone does not supply a nominal paradigm.
+VERB_HOMOGRAPHS = {
+    word: gender for gender, words in {
+        "f": """Pacht Drossel Heirat Murmel Gestalt Mauser Kür Klammer Fackel
+                Geißel Rast Schaufel Kapsel Fessel Kredenz Hechel Staffel
+                Kelter Klapper Kurbel Order Buddel""",
+        "m": """Lümmel Widerruf Tropf Schrei Raub Kreisel Grill Puschen Beutel
+                Stoß Sporn Greif Tadel Tausch Scheffel Konter Streich Stopp Stör
+                Schreck Schnorchel Verfall Schweif Steiger Belang Schmöker Polier
+                Stapel Schwank Schuft Bügel Überschlag Finanzier Köder Übertrag
+                Wickel Steig Kassier Verschlag Check Entscheid Unterlauf Befall
+                Bewerb Wink Durchlauf Kick Auslass Verleih Verputz""",
+        "n": """Fass Maul Versteck Grab Pendel Quartier Wehr Snowboard Verdeck""",
+    }.items() for word in words.split()
+}
+
+
+# Stems with independent non-verbal entries. The source categories are
+# part of the review, so a new native use triggers reconsideration.
+PREDICATIVE = {"adj-non-prd-le", "adj-prd-le"}
+PREDICATIVE_ADV = PREDICATIVE | {"intersect-adv-le"}
+WEATHER_ADJ = {"gradable-att-le", "gradable-prd-le", "intersect-adv-le"}
+OTHER_HOMOGRAPHS = {
+    "Käse": ("m", {"interjection-le"}, "mass"),
+    "Rum": ("m", {"intersect-adv-le", "prefix-le"}, "mass"),
+    "Fett": ("n", PREDICATIVE_ADV, "mass"),
+    "Kanu": ("n", {"prefix-le"}, "count"),
+    "Hoch": ("n", WEATHER_ADJ | {"prefix-le"}, "count"),
+    "Tief": ("n", WEATHER_ADJ, "count"),
+    "Los": ("n", {"adj-prd-le", "prefix-le"}, "count"),
+    "Präsent": ("n", PREDICATIVE_ADV, "count"),
+    "Rüde": ("m", PREDICATIVE, "count"),
+    "Reaktionär": ("m", PREDICATIVE_ADV, "count"),
+    "Transparent": ("n", PREDICATIVE, "count"),
+}
+
+
+def homograph_sources():
+    """Limit the exception to unambiguously non-nominal native entries."""
+    types = collections.defaultdict(set)
+    nouns = set()
+    for name in ("lexicon", "quoted-lex", "GG.main.new", "GG.main.skip", "supplement", "tiger-nouns"):
+        text = (ROOT / (name + ".tdl")).read_text()
+        nouns.update(w.casefold() for w in re.findall(r'"_([^_"]+)_n_', text))
+        for block in text.split("\n\n"):
+            stem = re.search(r'(?i)\bSTEM\s*<\s*"([^"]+)"\s*>', block)
+            if stem:
+                typ = re.search(r':=\s*([\w-]+)', block)
+                types[stem[1]].add(typ[1] if typ else "")
+    return {w: ts for w, ts in types.items() if w.casefold() not in nouns}
+
+
+def homograph_class(w, labels, forms, sources):
+    if not w.istitle() or not SINGLE.fullmatch(w):
+        return None
+    genders = [GENDERS[t] for t in labels if t in GENDERS]
+    if len(genders) != 1:
+        return None
+    if w in OTHER_HOMOGRAPHS and w not in sources:
+        gender, types, kind = OTHER_HOMOGRAPHS[w]
+        if genders[0] == gender and sources.get(w.lower()) == types:
+            return kind if noun_forms(w, forms)[0] == "both" else None
+    if w in VERB_HOMOGRAPHS and genders[0] == VERB_HOMOGRAPHS[w]:
+        types = sources.get(w.lower())
+        if w not in sources and types and all("verb-" in t for t in types):
+            return "verb" if noun_forms(w, forms)[0] == "both" else None
+    if w.endswith("er") and genders == ["m"] and sources.get(w) == {"place-er-le"}:
+        return "resident" if noun_forms(w, forms)[0] == "both" else None
+    return None
+
+
 def generate(ace, image, covered=None):
+    sources = homograph_sources()
     abstracts = abstract_nouns()
     known = existing()
     # A name, an adverb or a clausal predicate is not evidence for an
@@ -397,7 +518,12 @@ def generate(ace, image, covered=None):
     predicates = set(re.findall(r'KEYREL "([^"]+)"',(ROOT/"lexicon.tdl").read_text()))
     particles = set(re.findall(r"^([a-zäöüß]+)-sp-form := sp-form_", (ROOT/"sp-types.tdl").read_text(),re.M))
     particles = {a for a in particles if "_"+a+"_x_sel_rel" in predicates}
-    freq = collections.Counter((w,pos) for w,pos,*_ in entries())
+    freq = collections.Counter()
+    def indexed():
+        for row in entries():
+            freq[row[0], row[1]] += 1
+            yield row
+    names = name_paradigms(indexed())
     for w,pos,labels,forms,senses,_ in entries():
         def record(reason):
             decisions.append((w,pos,reason))
@@ -412,12 +538,13 @@ def generate(ace, image, covered=None):
         missing_attr = (pos == "adj" and w.islower() and w.casefold() in known
                         and w not in attributives and len(w) >= 4)
         reviewed_verb = pos=="verb" and any(w in group for group in REVIEWED.values())
-        if not (missing_attr or reviewed_verb) and (w.casefold() in known or w.casefold() in old_multi
+        homograph = homograph_class(w, labels, forms, sources) if pos == "noun" else None
+        if not (missing_attr or reviewed_verb or homograph) and (w.casefold() in known or w.casefold() in old_multi
                 or w.replace("-", "- ").casefold() in old_multi or (
                 pos == "verb" and w.endswith("en") and w[:-2].casefold() in known)):
             record("GG")
             continue
-        if w in covered and pos != "verb":
+        if w in covered and pos != "verb" and not homograph:
             record("ACE-covered")
             continue
         before = len(signs)
@@ -449,15 +576,31 @@ def generate(ace, image, covered=None):
                 key = (typ,stem,cls,frame,sort,extra)
                 records.setdefault(key,{})[text] = topics
             if is_noun:
+                if homograph and tags & {"no-plural", "no-singular", "uncountable", "dialectal", "dated", "historical"}:
+                    reason = "restricted-homograph"
+                    continue
+                if homograph == "mass" and tags & {"regional", "colloquial"}:
+                    reason = "restricted-homograph"
+                    continue
+                if homograph == "resident" and not re.search(
+                        r"\b(?:Einwohner|Bewohner|Bürger|Person, die (?:in|aus))\b", text):
+                    reason = "other-homograph"
+                    continue
                 undetermined = False
-                sort = sort_for(text,topics)
+                sort = "human" if homograph == "resident" else sort_for(text,topics)
                 restricted = {row for row in rows if
                               not ("no-plural" in tags and row[1].endswith("-p")) and
                               not ("no-singular" in tags and row[1].endswith("-s"))}
                 if not restricted:
                     reason = "number-conflict"
                     continue
-                if number == "sg" or "no-plural" in tags:
+                if homograph == "mass":
+                    mass = True
+                    if w in {"Käse", "Rum"}:
+                        sort = "food"
+                    elif w == "Fett":
+                        sort = "substance"
+                elif number == "sg" or "no-plural" in tags:
                     # Bare singulars require independent evidence for mass usage.
                     mass = ("uncountable" in tags or sort in ("substance","food") or
                             re.search(r"\b(?:etwas|viel|wenig|genug|ohne) "+w+r"\b",sample))
@@ -491,13 +634,11 @@ def generate(ace, image, covered=None):
                     ("" if mass else "--SUBJOPT -, ")+"KEYAGR c-n-"+gender[0])
             elif pos == "name" and w[0].isupper():
                 reason = "name-selection"
-                if re.search(r"\b(?:Vorname|Familienname|Nachname)\b",text):
-                    add("proper-noun-le",w,"","", "human","KEYAGR c-s-"+(gender[0] if len(gender)==1 else "g"))
-                elif len(gender)==1 and gender[0] in "mf" and re.search(
-                        r"\b(?:[A-Za-zäöüßÄÖÜ]*[Ff]luss|Bach|Gewässer|Kanton|Berg|Gebirgszug|See|Insel)\b",text):
-                    add("proper-noun-det-le",w,"","","geo_location","KEYAGR c-s-"+gender[0])
-                elif gender == ["n"] and re.search(r"\b(?:[A-Za-zäöüßÄÖÜ]*[Ss]tadt|Dorf|Gemeinde|Land|Ort|Ortsteil|Ortschaft|Staat|Bundesland|Kanton|Insel)\b",text):
-                    add("proper-noun-le",w,"","","geo_location","KEYAGR c-s-n")
+                selection = name_class(text, gender)
+                if selection:
+                    for ident, block in name_signs(w, names[w], selection):
+                        signs[ident] = (w, block)
+                    reason = "duplicate"
             elif (pos=="adj" and "indeclinable" in tags and w.istitle() and w.endswith("er")
                   and re.search(r"\b(?:betreffend|gehörend|stammend|gelegen|kommend)\b",text)):
                 add("adj-non-prd-unflex-le",w,"pclass","a","anything")
@@ -530,7 +671,16 @@ def generate(ace, image, covered=None):
                         typ = typ.replace("-verb-le","-particle-verb-le")
                         key = particle_keys.get(particle,particle)
                         extra += f', --VCOMPFORM {key}-sp-form, --VCOMPKEY "_{key}_x_sel_rel"'
-                    add(typ,stem,cls,frame,"action_sit" if w in ACCUSATIVE else "situation",extra)
+                    sort = "action_sit" if w in ACCUSATIVE else "situation"
+                    if reviewed == "ad" and particle:
+                        # With a particle, optional first SUBCAT slots block
+                        # DAT before ACC in V2. Preserve the implicit recipient
+                        # through the same alternation as vor+legen.
+                        extra = extra.replace("--OCOMPOPT +", "--OCOMPOPT -")
+                        reduced = extra.replace("--OCOMPAGR d-n-g, --OCOMPOPT -, ", "")
+                        add("trans-nerg-str-particle-verb-le", stem, cls,
+                            "v_n-a-haben", sort, reduced)
+                    add(typ,stem,cls,frame,sort,extra)
             elif pos == "phrase" and w in FIXED:
                 stem,aux = FIXED[w]
                 comp = w.rsplit(" ",1)[0]
@@ -571,7 +721,7 @@ def generate(ace, image, covered=None):
                     meanings[pred] = [w,text]
                 keys = [k for k in (extra, f'KEYREL "{pred}"' if pred else "",
                         "KEYSORT "+sort if sort else "", "MCLASS "+cls if cls else "",
-                        f'KEYTAG "{w}"' if typ in ("proper-noun-le","interjection-le") else "") if k]
+                        f'KEYTAG "{w}"' if typ == "interjection-le" else "") if k]
                 tokens = "*native-trait-list*"
                 if typ=="adj-non-prd-unflex-le" and w.istitle():
                     tokens = "< [ +TRAIT native_trait, +CLASS.+CASE capitalized ] >"
@@ -587,6 +737,12 @@ def generate(ace, image, covered=None):
                     ident += "-"+cls.split()[-2]
                 # Retain entry IDs and the original inflection table.
                 entry_type = typ
+                if typ == "count-noun-le" and re.fullmatch(
+                        r"(?:Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonntag|Sonnabend)"
+                        r"(?:morgen|vormittag|mittag|nachmittag|abend|nacht)", w):
+                    entry_type = "weekday-part-noun-le"
+                    keys = [key.replace("--SUBJOPT -", "--SUBJOPT +").replace(
+                        "KEYSORT anything", "KEYSORT time") for key in keys]
                 if (w, pred) in abstracts and typ in ("count-noun-le", "dict-singular-noun-le"):
                     entry_type = "abstract-common-noun-le"
                     keys = [key.replace("--SUBJOPT -", "--SUBJOPT +") for key in keys]

@@ -12,7 +12,8 @@ EDGE = {
     ]
 }
 PRONOUN_EDGE = next(s for s in EDGE if 'und sie glaubt, dass er' in s and 'Lösung' in s)
-EDGE[PRONOUN_EDGE.replace(' und ', ' oder ')] = 13
+DISJUNCTIVE_EDGE = PRONOUN_EDGE.replace(' und ', ' oder ')
+EDGE[DISJUNCTIVE_EDGE] = 13
 EDGE[PRONOUN_EDGE.replace('große', 'grosse')] = 13
 
 # If the object is human, its role in the proposition must be recovered.
@@ -107,6 +108,24 @@ NEGATIVE = [
 SENTENCES = [*EDGE, *RAISING, *LOCAL, *POSITIVE, *SOURCE, *RESULT, *NEGATIVE]
 
 
+def subject_alternative(row):
+    """Only [Karl für die große] oder [sie] can license a new singular subject."""
+    eps = list(predicates(row))
+    def referent(name, token):
+        start = DISJUNCTIVE_EDGE.index(token)
+        # ACE may include the closing comma in the token's span.
+        return next((e for e in eps if e['name'] == name and e['span'].startswith(f'{start}:')), {})
+    karl = referent('named_rel', 'Karl')
+    she = referent('_pron_n_ppro_rel', 'sie')
+    group = referent('_oder_coord_rel', 'oder')
+    belief = referent('_glauben_v_n-h-haben_rel', 'glaubt')
+    pp = referent('_für_p_rel', 'für')
+    if (karl and she and group and belief and pp
+            and pp.get('ARG1') == group.get('L-INDEX') == karl['ARG0']
+            and group.get('R-INDEX') == she['ARG0'] and group['ARG0'] == belief.get('ARG1')):
+        return next((e['name'] for e in eps if e['name'].startswith('_ein+treten')), None)
+
+
 def check(rows):
     for s, rs in zip(SENTENCES, rows):
         if s in NEGATIVE:
@@ -118,7 +137,18 @@ def check(rows):
             continue
         if s in EDGE:
             hits = [r for r in rs if ' coord-verbal-edge ' in r]
-            if len(hits) != 1 or len(rs) > EDGE[s]:
+            # Preserve the old budget for all earlier structures. The
+            # newly licensed nominal subject admits each embedded lexical
+            # reading at most once. A bare adjective cannot replace Karl.
+            extra = []
+            if s == DISJUNCTIVE_EDGE:
+                extra = [sense for r in rs if (sense := subject_alternative(r))]
+                if ('_ein+treten_v_n-für-sein_rel' not in extra or len(extra) != len(set(extra))
+                        or not set(extra) <= {'_ein+treten_v_n-für-sein_rel',
+                                             '_ein+treten-join_v_n-sein_rel',
+                                             '_ein+treten-occur_v_n-sein_rel'}):
+                    yield f'{s} Unexpected subject alternatives: {extra}'
+            if len(hits) != 1 or len(rs) - len(extra) > EDGE[s]:
                 yield f'{s} {len(hits)} shared edges among {len(rs)} readings'
             for r in hits:
                 for error in validate(s, 'coord-verbal-edge', 2, r):

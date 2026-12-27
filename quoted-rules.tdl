@@ -1,4 +1,4 @@
-;;; Added by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 quoted-constituent := gg-basic-quote.
 quoted-before-punct := gg-plain-quote &
@@ -65,3 +65,68 @@ colon-statement := gg-colon-complement &
    SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
 colon-question := gg-colon-complement &
  [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ] ].
+
+dash-afterthought := gg-afterthought-mod &
+ [ SYNSEM complete-verb-mod-pp-synsem & [ PHRASE +, LEX - ] ].
+dash-interposed-adjunct := gg-interposed-adjunct-mod &
+ [ SYNSEM complete-verb-mod-pp-synsem & [ PHRASE +, LEX - ] ].
+
+dash-clause-afterthought := gg-afterthought-cp & [ SYNSEM.LOC.CAT.HEAD.EXTRA + ].
+dash-interposed-clause := gg-interposed-adjunct-cp & [ SYNSEM.LOC.CAT.HEAD.EXTRA - ].
+
+dash-adverb-afterthought := gg-afterthought-mod &
+ [ SYNSEM intersect-adv-synsem & [ LEX +, PHRASE -, LOC.CAT.SUBCAT <! !> ],
+   ARGS.REST.FIRST.VF + ].
+dash-interposed-adverb := gg-interposed-adjunct-mod &
+ [ SYNSEM intersect-adv-synsem & [ LEX +, PHRASE -, LOC.CAT.SUBCAT <! !> ],
+   ARGS.REST.FIRST.VF + ].
+
+;;; A parenthesized value supplements a personal NP. It is neither
+;;; a second NP nor always an age. Sports statistics use the same form.
+person-number-supplement := head-first-rule & head-constr-2-rule &
+ inher-left-sister-pnctpr-binary-rule-type &
+ [ RESTR-COLL.--PERSON-NUMBER +,
+   SYNSEM [ LOC [ CAT #cat, UNIAGR #agr, ANC #anc, CONT.HOOK #hook ],
+            NONLOC #nl, LEX -, PHRASE +, LEX-COMPLETE +, QUE #que ],
+   SIGNPUNCT [ LPUNCT #left, RPUNCT #right, PAIRED #pd, PUNCTPAIR #pp, PAREN #par ],
+   C-CONT [ RELS <! adj-carg-rel & [ PRED "parenthetic_number_rel", CARG #value, LBL #lbl,
+                                     CFROM #start, CTO #end,
+                                     ARG0 event, ARG1 #ref ] !>, HCONS <! !> ],
+   ARGS < [ RESTR-COLL.--PERSON-NUMBER -, SYNSEM saturated-ref-noun-synsem &
+                  [ LOC [ CAT #cat, UNIAGR #agr & c-s-g, ANC #anc,
+                          CONT [ HOOK #hook & [ INDEX #ref & [ SORT human ] ], KEY.LBL #lbl ] ],
+                    NONLOC #nl, LEX-COMPLETE +, QUE #que ],
+            SIGNPUNCT [ LPUNCT #left, RPUNCT no_punct_min, PAREN #par ] ],
+          [ SYNSEM.LOC [ CAT.HEAD gg-person-number-head & [ --NUMBER-STRING #value ],
+                         CONT.KEY [ CFROM #start, CTO #end ] ],
+            SIGNPUNCT [ RPUNCT #right, PAIRED #pd, PUNCTPAIR #pp ], KEY-ARG + ] > ].
+
+;;; The report and its source are separate punctuation domains.
+;;; Share the accuracy value without equating their sentence forces.
+;;; Claim and question reports both carry internal force. Only the
+;;; quote introduced by the speech colon licenses a bare speaker.
+speaker-before-quote := gg-source-first &
+ [ SYNSEM.LOC.CONT [ HOOK [ LTOP #top, INDEX #ev ], KEY #rel ],
+   SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT clause_punct & [ PUNCTACCURACY #acc ], PUNCTPAIR #pp, PAIRED #pd ],
+   C-CONT [ RELS <! #rel & [ PRED "udef_communicat_rel", ARG0 #ev,
+                              LBL #top, ARG1 #speaker, ARG2 #message ] !>, HCONS <! !> ],
+   ARGS < [ SYNSEM gg-speaker-synsem & [ LOC.CONT.HOOK.INDEX #speaker ],
+            SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT no_punct_min ] ],
+          gg-report-complement & [ KEY-ARG +, SYNSEM.LOC.CONT.HOOK.LTOP #message,
+              SIGNPUNCT [ RPUNCT period_punct_min & [ PUNCTACCURACY #acc ], PUNCTPAIR #pp, PAIRED #pd ] ] > ].
+
+;;; A postposed source uses the established nominal "so" attribution.
+;;; The separating comma is outside the matching closing quote.
+speaker-after-quote := gg-source-last &
+ [ SYNSEM.LOC.CONT.HOOK #report,
+   SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT clause_punct & [ PUNCTACCURACY #acc ],
+               PUNCTPAIR #pp, PAIRED #pd ],
+   ARGS < gg-plain-quote & [ SYNSEM complete-comp-fin-verb-synsem &
+                     [ V2 v2, LOC.CONT.HOOK [ LTOP #message, INDEX.SF prop ] ],
+                     SIGNPUNCT.RPUNCT comma_punct_min & [ --OVERT-COMMA + ],
+                     ARGS < [], head-filler-rule-type, [ SIGNPUNCT.RPUNCT comma_punct_min ] > ],
+          gg-nominal-attribution & [ KEY-ARG +, SIGNPUNCT [ LPUNCT #lp, PAREN #par, PUNCTPAIR #pp,
+                      PAIRED #pd, RPUNCT period_punct_min & [ PUNCTACCURACY #acc ] ],
+                  SYNSEM.LOC.CONT.HOOK #report,
+                  C-CONT.RELS.LIST.FIRST.ARG2 #message,
+                  ARGS < [], [ SYNSEM gg-speaker-synsem ] > ] > ].

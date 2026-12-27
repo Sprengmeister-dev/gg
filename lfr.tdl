@@ -1,5 +1,5 @@
 ;;; -*- Mode: tdl; Coding: utf-8; indent-tabs-mode: nil; -*-
-;;; Modified by Nicolai Kilian 2026-12-19 (LGPLLR).
+;;; Modified by Nicolai Kilian 2026-12-20 (LGPLLR).
 ;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
@@ -112,7 +112,7 @@ preserve_stored_hyphen_head_lfr := lexical_filtering_rule &
                SYNSEM compound-noun-synsem &
                  [ LOC [ UNIAGR #agr,
                          CONT.RELS.LIST < [ ], [ ], [ PRED #left ], [ ] > ] ] ] >,
-  +INPUT < [ ORTH.FIRST ^.*-.*$,
+  +INPUT < [ ORTH.FIRST ^.+-[[:alpha:][:digit:]].*$,
              SYNSEM compound-noun-synsem &
                [ LOC [ UNIAGR #agr,
                        CONT.RELS.LIST < [ ], [ ], [ ], [ ], [ ], [ PRED #left ], [ ] > ] ] ] >,
@@ -132,6 +132,27 @@ stored_name_before_compound_lfr := lexical_filtering_rule &
                SYNSEM.LOC.CONT.KEY.PRED named_rel ] >,
   +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
              SYNSEM compound-noun-synsem ] >,
+  +OUTPUT < >, +POSITION "I1@C1" ].
+
+;;; An inflected dictionary head is internally lower-case. Its
+;;; compound relation provides the evidence instead of an internal
+;;; capital letter. Preserve lexical priority (Banken vs. Bank+En).
+stored_noun_before_dict_compound_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +,
+               TOKENS.+LIST < [ +TRAIT native_trait ] >,
+               SYNSEM common-noun-synsem-sem ] >,
+  +INPUT < [ SYNSEM compound-noun-synsem &
+            [ LKEYS.MCLASS nclass-dict,
+              LOC.CONT.RELS.LIST.REST.FIRST.PRED "compound_rel" ] ] >,
+  +OUTPUT < >, +POSITION "I1@C1" ].
+
+stored_name_before_dict_compound_lfr := lexical_filtering_rule &
+[ +CONTEXT < [ LR.LR_INFLECTED +,
+               TOKENS.+LIST < [ +TRAIT native_trait ] >,
+               SYNSEM.LOC.CONT.KEY.PRED named_rel ] >,
+  +INPUT < [ SYNSEM compound-noun-synsem &
+            [ LKEYS.MCLASS nclass-dict,
+              LOC.CONT.RELS.LIST.REST.FIRST.PRED "compound_rel" ] ] >,
   +OUTPUT < >, +POSITION "I1@C1" ].
 
 noun_generic_non_ne+native_lfr := lexical_filtering_rule &
@@ -279,6 +300,27 @@ currency+name_lfr := lexical_filtering_rule &
 
 ;;; Initial caps are not a good indicator of proper nouns in  German
 ;;; Better trust POS-activated NEs
+
+;;; A stored two-component name outranks reconstruction from
+;;; independent dictionary entries. Keep the surname reading if the
+;;; double name is not independently available in the lexicon.
+stored_before_double_name_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait ] >,
+                SYNSEM.LOC.CONT.KEY named_ep & [ CARG ^[[:alpha:]]+-[[:alpha:]]+$ ] ] >,
+   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS paired_given_ne ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
+
+;;; The bound surname guess and the attested pair have the same
+;;; CARG and human index. Avoid a second, less specific derivation.
+paired_before_surname_guess_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS paired_given_ne ] > ] >,
+   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS surname_ne ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
+
+known_before_initial_given_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS bound_given_ne ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
 
 native-noun+ne_name_lfr := lexical_filtering_rule &
                            [ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT native_trait  ]>, 
@@ -477,8 +519,17 @@ strict_case_upper_initial_component_lfr := lower_case_filter &
 strict_case_prd-adj_lfr := upper_case_filter &
 [ +INPUT < [ SYNSEM.LOC.CAT.HEAD prd-adj-head ] > ].
 
+;;; Nominal prepositions retain a capitalized stem, as in Richtung.
 strict_case_prep_lfr := upper_case_filter &
-[ +INPUT < [ SYNSEM.LOC.CAT.HEAD prep-head ] > ].
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD prep-head, ORTH.FIRST ^[[:lower:]].*$ ] > ].
+
+strict_case_nominal_prep_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD prep-head, ORTH.FIRST ^[[:upper:]].*$ ] > ].
+
+strict_case_prep_second_lfr := lexical_filtering_rule &
+[ +INPUT < [ SYNSEM.LOC.CAT.HEAD prep-head, ORTH.REST.FIRST ^[[:upper:]].*$,
+              TOKENS.+LIST.REST.FIRST.+CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+  +OUTPUT < >, +POSITION "" ].
 
 strict_case_complementizer_lfr := upper_case_filter &
 [ +INPUT < [ SYNSEM.LOC.CAT.HEAD complementizer-head ] > ].
@@ -607,6 +658,40 @@ strict_case_compound_upper_lfr := case_filter &
 [ +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
              SYNSEM compound-noun-synsem, ORTH.CLASS.+CASE capitalized+upper ] > ].
 
+;;; Reject wrong case after the nominal lattice has supplied the
+;;; evidence against treating an arbitrary CamelCase spelling as a name.
+strict_case_dict_compound_lower_lfr := lower_case_filter &
+[ +INPUT < [ SYNSEM.LKEYS.MCLASS nclass-dict,
+             SYNSEM.LOC.CONT.RELS.LIST.REST.FIRST.PRED "compound_rel",
+             SYNSEM compound-noun-synsem ] > ].
+
+;;; Uninflected dictionary heads homographic with a complete nominal
+;;; ending need an overt boundary. Otherwise analyses like Lehrer+En
+;;; and Holz+Ern can defeat agreement and obligatory umlaut.
+dict_suffix_collision_lfr := lexical_filtering_rule &
+ [ +INPUT < [ ORTH.FIRST ^[[:alpha:]]+[[:punct:]]*$,
+              SYNSEM compound-noun-synsem &
+               [ LKEYS.MCLASS nclass-dict,
+                 LOC.CONT [ KEY.PRED ^_(e|en|er|ern|es|s|n|ns)_n_rel$,
+                            RELS.LIST.REST.FIRST.PRED "compound_rel" ] ] ] >,
+   +OUTPUT < > ].
+
+;;; Hyphenated nouns have a capital at the right boundary (DVD-Audio).
+strict_case_dict_compound_mixed_lfr := case_filter &
+[ +INPUT < [ SYNSEM.LKEYS.MCLASS nclass-dict,
+             SYNSEM.LOC.CONT.RELS.LIST.REST.FIRST.PRED "compound_rel",
+             SYNSEM compound-noun-synsem, ORTH.CLASS.+CASE capitalized+irregular ] > ].
+
+strict_case_dict_compound_noncap_mixed_lfr := case_filter &
+[ +INPUT < [ SYNSEM.LKEYS.MCLASS nclass-dict,
+             SYNSEM.LOC.CONT.RELS.LIST.REST.FIRST.PRED "compound_rel",
+             SYNSEM compound-noun-synsem, ORTH.CLASS.+CASE non_capitalized+mixed ] > ].
+
+strict_case_dict_compound_upper_lfr := case_filter &
+[ +INPUT < [ SYNSEM.LKEYS.MCLASS nclass-dict,
+             SYNSEM.LOC.CONT.RELS.LIST.REST.FIRST.PRED "compound_rel",
+             SYNSEM compound-noun-synsem, ORTH.CLASS.+CASE capitalized+upper ] > ].
+
 strict_case_mixed_lfr := case_filter &
 [ +INPUT < [ ORTH [ CLASS.+CASE mixed, FIRST ^[[:alpha:]][[:lower:]]+[[:punct:]]*$ ] ] > ].
 
@@ -641,3 +726,107 @@ address_before_title_lfr := lexical_filtering_rule &
 ordinary_case_acronym_lfr := case_filter &
  [ +INPUT < [ ORTH.CLASS.+CASE capitalized+lower,
               SYNSEM common-noun-synsem-sem & [ LKEYS.KEYREL ^_(pc|cpu|jdk|ta)_n_rel$ ] ] > ].
+
+;;; Adjacent repetitions do not create a second identical PP focus.
+;;; Match the lexical predicate, regardless of initial capitalization.
+repeated_pp_focus_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM pp-focus-synsem & [ LKEYS.KEYREL #rel ] ] >,
+   +INPUT < [ SYNSEM pp-focus-synsem & [ LKEYS.KEYREL #rel ] ] >,
+   +OUTPUT < >, +POSITION "I1<C1" ].
+
+;;; Within the complex preposition the first token is not a free
+;;; predicative adjective. Keep independent and coordinated uses of in.
+heading_adjective_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM.LOC.CONT.KEY direction-mod-rel,
+                TOKENS.+LIST < [ ], [ ] > ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY.PRED "_in_a_rel",
+              TOKENS.+LIST < [ ] > ] >,
+   +OUTPUT < >, +POSITION "C1@I1" ].
+
+;;; Do not silently discard either bracket on a generic token.
+;;; Keep the path with overt opening punctuation for longer asides.
+generic_opening_lfr := lexical_filtering_rule &
+ [ +INPUT < [ TOKENS.+LIST < [ +FORM ^[(].+$, +CLASS named_entity ] >,
+              SIGNPUNCT.LPUNCT advers_comma_punct_min ] >,
+   +OUTPUT < > ].
+
+generic_closing_lfr := lexical_filtering_rule &
+ [ +INPUT < [ TOKENS.+LIST < [ +FORM ^.+[)][.,!?]?$, +CLASS named_entity ] >,
+              SIGNPUNCT.PAREN advers_comma_punct_min ] >,
+   +OUTPUT < > ].
+
+;;; A scale name is part of the compound unit, not another recipient.
+temperature_scale_name_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM.LOC.CONT.KEY temperature-unit-rel,
+                TOKENS.+LIST < [ ], [ ] > ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY named_ep, TOKENS.+LIST < [ ] > ] >,
+   +OUTPUT < >, +POSITION "C1@I1" ].
+
+temperature_scale_noun_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM.LOC.CONT.KEY temperature-unit-rel, TOKENS.+LIST < [ ], [ ] > ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY.PRED "_celsius_n_rel", TOKENS.+LIST < [ ] > ] >,
+   +OUTPUT < >, +POSITION "C1@I1" ].
+
+;;; When the cardinal modifies a plural after a verb, the bare
+;;; numeral is not an additional time adjunct. Leave explicit times
+;;; and the temporal preposition contexts (um drei, von drei bis vier).
+cardinal_before_plural_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM.LOC.CAT.HEAD verb-head ],
+              [ SYNSEM cardinal-number-synsem ],
+              [ SYNSEM common-noun-synsem-sem & [ LOC.UNIAGR c-p-g ] ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY.PRED "clock_time_rel",
+              TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+   +OUTPUT < >, +POSITION "C1<C2, C2<C3, I1@C2" ].
+
+cardinal_interval_left_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM.LOC.CAT.HEAD verb-head ],
+              [ SYNSEM cardinal-number-synsem ],
+              [ TOKENS.+LIST < [ +FORM "bis" ] > ],
+              [ SYNSEM cardinal-number-synsem ],
+              [ SYNSEM common-noun-synsem-sem & [ LOC.UNIAGR c-p-g ] ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY.PRED "clock_time_rel",
+              TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+   +OUTPUT < >, +POSITION "C1<C2, C2<C3, C3<C4, C4<C5, I1@C2" ].
+
+cardinal_interval_right_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM.LOC.CAT.HEAD verb-head ],
+              [ SYNSEM cardinal-number-synsem ],
+              [ TOKENS.+LIST < [ +FORM "bis" ] > ],
+              [ SYNSEM cardinal-number-synsem ],
+              [ SYNSEM common-noun-synsem-sem & [ LOC.UNIAGR c-p-g ] ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY.PRED "clock_time_rel",
+              TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
+   +OUTPUT < >, +POSITION "C1<C2, C2<C3, C3<C4, C4<C5, I1@C4" ].
+
+;;; Two digits immediately before a plural duration and an adjective
+;;; in the copular field give a quantity, not an independent calendar
+;;; year. Retain the year reading with overt dating or a longer year.
+short_year_before_measure_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM.LOC.CAT.HEAD verb-head ],
+              [ SYNSEM cardinal-number-synsem ],
+              [ SYNSEM.LOC [ CONT.KEY time_rel & [ --UNIT-DIM extent-time ], UNIAGR c-p-g ] ],
+              [ SYNSEM adj-prd-synsem ] >,
+   +INPUT < [ SYNSEM.LOC.CONT.KEY.PRED "yofc_rel",
+              TOKENS.+LIST < [ +TRAIT generic_trait, +FORM ^[0-9][0-9]$ ] > ] >,
+   +OUTPUT < >, +POSITION "C1<C2, C2<C3, C3<C4, I1@C2" ].
+
+;;; A cardinal + accusative time unit + uninflected lang has a
+;;; duration reading. Preserve lexical APs (der Film ist zwei Stunden
+;;; lang), comparative länger and units bearing an overt comma.
+measured_duration_lang_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM cardinal-number-synsem ],
+              [ SYNSEM.LOC [ CONT.KEY time_rel & [ --UNIT-DIM extent-time ], UNIAGR a-n-g ],
+                SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
+              [ SYNSEM.LOC.CONT.KEY duration-postposition-rel ] >,
+   +INPUT < [ SYNSEM [ LOC [ CAT.HEAD.PRD -, CONT.KEY.PRED "_lang_a_rel" ] ],
+              TOKENS.+LIST < [ +FORM ^lang[.!?]?$ ] > ] >,
+   +OUTPUT < >, +POSITION "C1<C2, C2<C3, I1@C3" ].
+
+singular_duration_lang_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM det-lex-synsem & [ LOC.CONT.KEY.PRED "_ein_q_rel" ] ],
+              [ SYNSEM.LOC [ CONT.KEY time_rel & [ --UNIT-DIM extent-time ], UNIAGR a-n-g ],
+                SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
+              [ SYNSEM.LOC.CONT.KEY duration-postposition-rel ] >,
+   +INPUT < [ SYNSEM [ LOC [ CAT.HEAD.PRD -, CONT.KEY.PRED "_lang_a_rel" ] ],
+              TOKENS.+LIST < [ +FORM ^lang[.!?]?$ ] > ] >,
+   +OUTPUT < >, +POSITION "C1<C2, C2<C3, I1@C3" ].

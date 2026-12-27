@@ -10,6 +10,22 @@ nn-check-abfahrtss_infl_rule :=
 %prefix (* abfahrtss)
  unlicensed-join-lrule.
 
+nn-check-angriff_infl_rule :=
+%prefix (* angriff)
+ unlicensed-join-lrule.
+
+nn-check-angriffss_infl_rule :=
+%prefix (* angriffss)
+ unlicensed-join-lrule.
+
+nn-check-anwendung_infl_rule :=
+%prefix (* anwendung)
+ unlicensed-join-lrule.
+
+nn-check-anwendungss_infl_rule :=
+%prefix (* anwendungss)
+ unlicensed-join-lrule.
+
 nn-check-arbeit_infl_rule :=
 %prefix (* arbeit)
  unlicensed-join-lrule.
@@ -40,6 +56,14 @@ nn-check-beschäftigung_infl_rule :=
 
 nn-check-beschäftigungss_infl_rule :=
 %prefix (* beschäftigungss)
+ unlicensed-join-lrule.
+
+nn-check-bezirk_infl_rule :=
+%prefix (* bezirk)
+ unlicensed-join-lrule.
+
+nn-check-bezirkss_infl_rule :=
+%prefix (* bezirkss)
  unlicensed-join-lrule.
 
 nn-check-bildung_infl_rule :=
@@ -82,12 +106,44 @@ nn-check-erkennungss_infl_rule :=
 %prefix (* erkennungss)
  unlicensed-join-lrule.
 
+nn-check-ernährung_infl_rule :=
+%prefix (* ernährung)
+ unlicensed-join-lrule.
+
+nn-check-ernährungss_infl_rule :=
+%prefix (* ernährungss)
+ unlicensed-join-lrule.
+
 nn-check-erziehung_infl_rule :=
 %prefix (* erziehung)
  unlicensed-join-lrule.
 
 nn-check-erziehungss_infl_rule :=
 %prefix (* erziehungss)
+ unlicensed-join-lrule.
+
+nn-check-eröffnung_infl_rule :=
+%prefix (* eröffnung)
+ unlicensed-join-lrule.
+
+nn-check-eröffnungss_infl_rule :=
+%prefix (* eröffnungss)
+ unlicensed-join-lrule.
+
+nn-check-fertigung_infl_rule :=
+%prefix (* fertigung)
+ unlicensed-join-lrule.
+
+nn-check-fertigungss_infl_rule :=
+%prefix (* fertigungss)
+ unlicensed-join-lrule.
+
+nn-check-festung_infl_rule :=
+%prefix (* festung)
+ unlicensed-join-lrule.
+
+nn-check-festungss_infl_rule :=
+%prefix (* festungss)
  unlicensed-join-lrule.
 
 nn-check-finanzierung_infl_rule :=
@@ -304,6 +360,14 @@ nn-check-möglichkeit_infl_rule :=
 
 nn-check-möglichkeitss_infl_rule :=
 %prefix (* möglichkeitss)
+ unlicensed-join-lrule.
+
+nn-check-nutzung_infl_rule :=
+%prefix (* nutzung)
+ unlicensed-join-lrule.
+
+nn-check-nutzungss_infl_rule :=
+%prefix (* nutzungss)
  unlicensed-join-lrule.
 
 nn-check-opposition_infl_rule :=
@@ -618,6 +682,22 @@ nn-check-zeitungss_infl_rule :=
 %prefix (* zeitungss)
  unlicensed-join-lrule.
 
+nn-check-zugang_infl_rule :=
+%prefix (* zugang)
+ unlicensed-join-lrule.
+
+nn-check-zugangss_infl_rule :=
+%prefix (* zugangss)
+ unlicensed-join-lrule.
+
+nn-check-überwachung_infl_rule :=
+%prefix (* überwachung)
+ unlicensed-join-lrule.
+
+nn-check-überwachungss_infl_rule :=
+%prefix (* überwachungss)
+ unlicensed-join-lrule.
+
 nn-check-akkus_infl_rule :=
 %prefix (* akkus)
  unlicensed-join-lrule.
@@ -628,6 +708,10 @@ nn-check-autos_infl_rule :=
 
 nn-check-bahns_infl_rule :=
 %prefix (* bahns)
+ unlicensed-join-lrule.
+
+nn-check-blechs_infl_rule :=
+%prefix (* blechs)
  unlicensed-join-lrule.
 
 nn-check-buchs_infl_rule :=
@@ -646,6 +730,10 @@ nn-check-datens_infl_rule :=
 %prefix (* datens)
  unlicensed-join-lrule.
 
+nn-check-felds_infl_rule :=
+%prefix (* felds)
+ unlicensed-join-lrule.
+
 nn-check-fensters_infl_rule :=
 %prefix (* fensters)
  unlicensed-join-lrule.
@@ -662,12 +750,48 @@ nn-check-glass_infl_rule :=
 %prefix (* glass)
  unlicensed-join-lrule.
 
+nn-check-gummis_infl_rule :=
+%prefix (* gummis)
+ unlicensed-join-lrule.
+
+nn-check-haars_infl_rule :=
+%prefix (* haars)
+ unlicensed-join-lrule.
+
 nn-check-hauss_infl_rule :=
 %prefix (* hauss)
  unlicensed-join-lrule.
 
+nn-check-hauts_infl_rule :=
+%prefix (* hauts)
+ unlicensed-join-lrule.
+
+nn-check-kabels_infl_rule :=
+%prefix (* kabels)
+ unlicensed-join-lrule.
+
 nn-check-kaffees_infl_rule :=
 %prefix (* kaffees)
+ unlicensed-join-lrule.
+
+nn-check-klimas_infl_rule :=
+%prefix (* klimas)
+ unlicensed-join-lrule.
+
+nn-check-orgels_infl_rule :=
+%prefix (* orgels)
+ unlicensed-join-lrule.
+
+nn-check-rads_infl_rule :=
+%prefix (* rads)
+ unlicensed-join-lrule.
+
+nn-check-salzs_infl_rule :=
+%prefix (* salzs)
+ unlicensed-join-lrule.
+
+nn-check-schuhs_infl_rule :=
+%prefix (* schuhs)
  unlicensed-join-lrule.
 
 nn-check-schuls_infl_rule :=

@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -540,7 +540,11 @@ measure-n1-head-rule-type :=
 ;; relays it to the bare NP, leaving overtly determined ellipses free.
 ;;; Only the silent nominal head exports the adjective's gender.
 empty-noun-modifier-rule-type :=
-  [ SYNSEM.LOC [ UNIAGR.PNG.GEND #gender, --ADJ-N-GENDER #gender ] ] &
+  [ SYNSEM.LOC.CAT.HEAD.--BARE-SCALE #scale,
+    ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD.--BARE-SCALE #scale ] &
+  [ SYNSEM.LOC.--NOM-CUE.--ADJ-BARE-SG #bare,
+    ARGS.FIRST.SYNSEM [ --OVERT-COUNT -, LOC.--NOM-CUE.--ADJ-BARE-SG #bare ] ] &
+  [ SYNSEM.LOC [ UNIAGR.PNG [ GEND #gender, --ELLIPSIS-REF #ref ], --NOM-CUE [ --ADJ-N-GENDER #gender, --ADJ-REF #ref ] ] ] &
                                 [ SYNSEM.LOC.ADJ-ORTH #orth,
                                   ARGS.FIRST.SYNSEM.LOC.ADJ-ORTH #orth ] &
 				inher-anc-unary &
@@ -644,14 +648,48 @@ empty-det-rule-type :=
 
 
 
-noun-genitive-attachment := genitive-nominal-projection &
+;;; Einer dieser Männer / einem der Kinder. The inflected pronoun
+;;; contributes a quantifier and an abstract nominal. Restrict that
+;;; nominal to members of an independently quantified plural set.
+;;; Only gender is shared. Case and number belong to each NP separately.
+partitive-pronoun :=
+  self-less-rule-type & inher-anc-binary & head-first-rule &
+  head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
+  [ SYNSEM complete-ref-comp-noun-synsem &
+      [ LOC [ UNIAGR #agr, COORD - ], LEX -, PHRASE + ],
+    C-CONT [ RELS <! member-of-rel & [ LBL #label, ARG1 #one, ARG2 #set ] !>,
+             HCONS <! !> ],
+    ARGS < [ SYNSEM quantifier-np-synsem & [ --PARTITIVE + ] &
+              [ PHRASE -, LOC [ UNIAGR #agr & c-s-g,
+                                CONT [ KEY [ PRED "abstr_nom_rel", LBL #label ],
+                                       HOOK.INDEX #one ] ] ] ],
+           [ KEY-ARG +, SYNSEM.LOC.CONT.HOOK.INDEX #set ] > ].
+
+partitive-pronoun-genitive := partitive-pronoun &
+ [ HEAD-DTR.SYNSEM.LOC.UNIAGR.PNG.GEND #gender,
+   NON-HEAD-DTR [ POSS-AFF +, SYNSEM complete-comp-noun-synsem &
+                    [ LPER +, LEX -, LOC.UNIAGR g-p-g & [ PNG.GEND #gender ] ] ] ].
+
+;;; The preposition selects the dative. The set is the PP's nominal
+;;; index. Keep both the overt selected preposition and membership.
+partitive-pronoun-von := partitive-pronoun &
+ [ HEAD-DTR.SYNSEM.LOC [ UNIAGR.PNG.GEND #gender, CONT.HOOK.INDEX #one ],
+   NON-HEAD-DTR.SYNSEM complete-comp-pp-synsem &
+      [ LEX -, PHRASE +,
+        LOC [ CAT.HEAD comp-prep-head & [ PFORM von-pform ],
+              CONT [ HOOK [ INDEX.PNG p-p-g & [ GEND #gender ], XARG #one ],
+                     KEY prep_comp_rel & [ PRED _von_p_sel_rel ] ] ] ] ].
+
+noun-genitive-attachment := number-boundary-rule & genitive-nominal-projection &
  [ C-CONT [ RELS <! poss-rel & [ LBL #hand, ARG0 event,
                                   ARG1 #possd, ARG2 #possr ] !>,
             HCONS <! !> ],
    ARGS < [ SYNSEM.LOC [ CAT.HEAD.--INF-GEN ordinary-nominal-frame, CONT.HOOK [ LTOP #hand, INDEX #possd ] ] ],
           [ SYNSEM.LOC.CONT.HOOK.INDEX #possr ] > ].
 
+;;; A bound name component cannot itself host a possessive NP.
 genitive-nominal-projection :=
+  [ ARGS.FIRST.SYNSEM.--FREE-NAME + ] &
   self-less-rule-type & inher-anc-binary & head-first-rule &
   head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
   [ SYNSEM noun-synsem &
@@ -1514,14 +1552,14 @@ basic-h-a-rule-type :=
 ;; linked through SLASH has a MOD target but no local sister here.
 general-h-isect-rule-type := basic-h-isect-rule-type & general-h-a-rule-type.
 basic-h-isect-rule-type :=
-    [ SYNSEM.--CLUSTER-ADJ #a, HEAD-DTR.SYNSEM.--CLUSTER-ADJ #a ] &
+    [ SYNSEM [ --CLUSTER-ADJ #a, --RAISED-AP #p0 ], HEAD-DTR.SYNSEM [ --CLUSTER-ADJ #a, --RAISED-AP #p0 ] ] &
     ;;; The modifier sees the head through MOD. Neutral classes pass
     ;;; its existing value, other modifiers may license a result.
     [ SYNSEM.--DASS-CUE #cue, NON-HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--FRAME-OK #frame,
       HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--TOPIC-FRAME #frame ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.--LOCAL-HOST #local,
-      HEAD-DTR.SYNSEM.LOC.CAT.HEAD #local ] &
+      HEAD-DTR.SYNSEM.--RAISED-AP #local ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #ev,
       HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX #ev ] &
 			    head-mod-liszt-2-rule &
@@ -1538,7 +1576,7 @@ basic-h-isect-rule-type :=
 ;;; Scope preserves the controller. An intersective modifier can
 ;;; instead form a frame adjunct, as in "so gesehen".
 general-h-scop-rule-type :=
-    [ SYNSEM.--CLUSTER-ADJ #a, HEAD-DTR.SYNSEM.--CLUSTER-ADJ #a ] &
+    [ SYNSEM [ --CLUSTER-ADJ #a, --RAISED-AP #p0 ], HEAD-DTR.SYNSEM [ --CLUSTER-ADJ #a, --RAISED-AP #p0 ] ] &
     [ SYNSEM.--DASS-CUE #cue, HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
     [ SYNSEM.LOC.CAT.--SEC-HOST #host,
       HEAD-DTR.SYNSEM.LOC.CAT.--SEC-HOST #host ] &
@@ -2048,6 +2086,9 @@ extraction-rel-clause-rule-type :=
 
 
 
+;;; The initial wh phrase contributes the single interrogative index.
+;;; The clause binds it locally, preserving interrogative force on the
+;;; embedded clause but leaving no wh feature for the matrix left edge.
 int-clause-rule-type :=
   rel-or-interrogative-clause-rule-type &
   [ SYNSEM int-clause-synsem & [ 
@@ -2061,12 +2102,12 @@ int-clause-rule-type :=
 		     inert <! !>
 			  ]
 		     ],
-           que #que 
+           que <! !>
            ],
     C-CONT [ RELS <! [pred focus_d_rel] !>,
              HCONS <!  !> ],
     ARGS < [ SYNSEM complete-synsem & [ 
-		    que #que & singleton-diff-list &
+		    que singleton-diff-list &
 		               [ LIST.FIRST individual,
 				 LAST *null*
 					    
@@ -2428,20 +2469,22 @@ headed-constr-unary-rule-type :=
   headed-unary-rule &
   head-constr-unary-sem-princ.
 
-basic-coordination-rule-type :=
+basic-coordination-rule-type := coordination-base &
+ [ SYNSEM.LEX #lex, ARGS.FIRST.SYNSEM.LEX #lex ].
+
+coordination-base :=
 			       unheaded-binary-rule &
 			       coord-mrs-binary-rule &
 			       got-no-rpunct-msgpred-rule-type &
 			       inher-punctpair-binary-rule-type &
-			       [ SYNSEM [LEX #lex,
-					 LOC.CONT.HOOK._LTOPS <! !>],
-				 ARGS < [ SYNSEM [LEX #lex,
-						  LOC.CONT.HOOK._LTOPS <! !>],
+			       [ SYNSEM.LOC.CONT.HOOK._LTOPS <! !>,
+                                 ARGS < [ SYNSEM.LOC.CONT.HOOK._LTOPS <! !>,
 					  RESTR-COLL.ASYND_COORD -], 
 					[SYNSEM.LOC.CONT.HOOK._LTOPS <! !>] > ] .
 
-coordination-rule-type :=
-                         basic-coordination-rule-type &
+coordination-rule-type := basic-coordination-rule-type & coordination-punctuation.
+
+coordination-punctuation := coordination-base &
 			 apply-left-sister-rpunct+paired-rule-type &
 			 [synsem [loc.anc anc-inher & [self <! !>,
 					     active <! !>,
@@ -2628,7 +2671,12 @@ recursive-nom-coord-rule-type :=
         >
   ].
 
-recursive-nom-coord-punct-rule-type := recursive-nom-coord-rule-type &
+;;; An elided cardinal and its unquantified scale cannot be two
+;;; comma-separated NPs. Allow independently quantified alternatives.
+number-boundary-rule := binary-rule &
+ [ ARGS < [ SYNSEM.--COUNT-END #edge ], [ SYNSEM.--SCALE-START #edge ] > ].
+
+recursive-nom-coord-punct-rule-type := number-boundary-rule & recursive-nom-coord-rule-type &
 				       attach-left-comma-or-semicol-rule-type.
 
 basic-adj-topic-drop-rule :=
@@ -3148,6 +3196,7 @@ super-adj-slash-intro-rule :=
 
 
 adj-slash-intro-rule-final :=
+ [ SYNSEM.--RAISED-AP #ap0, ARGS.FIRST.SYNSEM.--RAISED-AP #ap0 ] &
                              super-adj-slash-intro-rule &
 			     [synsem [loc [cat.head final-verb-head,
 					   adjunction modified],
@@ -3189,7 +3238,7 @@ basic-apposition-rule-type := self-less-rule-type &
 					  ].
 
 appos-nodash-mrs-rule-type := basic-apposition-rule-type &
-			      [ C-CONT [RELS <! [PRED "appos_rel ",
+			      [ C-CONT [RELS <! [PRED "appos_rel",
 						 LBL #l,
 					   ARG0 event & [e no_tam,
 							 --psv psv-],
@@ -3270,7 +3319,7 @@ lockere-apposition-rule-type1 := cas-agree-apposition-rule-type &
 basic-lockere-nondash-noun-apposition-rule-type := basic-lockere-noun-apposition-rule-type &
 						   [ ARGS < [], [ RESTR-COLL.REL-CLAUSE-PROJ - ] > ].
 
-lockere-apposition-rule-type1-nodash := lockere-apposition-rule-type1 &
+lockere-apposition-rule-type1-nodash := number-boundary-rule & lockere-apposition-rule-type1 &
 					appos-nodash-rule-type &
 					basic-lockere-nondash-noun-apposition-rule-type.
 
@@ -3312,7 +3361,10 @@ lockere-apposition-nominat-rule-type2-1-dash := basic-lockere-apposition-rule-ty
 						nominative-apposition-rule-type &
 						appos-dash-rule-type.
 
+;;; Free names already have a complete NP path with udef_q_rel.
+;;; Retain the bare path for titles and obligatorily determined names.
 lockere-apposition-rule-type2-2-nodash := basic-lockere-apposition-rule-type2 &
+   [ ARGS < [ ], [ SYNSEM.--APPOS-NE - ] > ] &
 					  appos-nodash-rule-type &
 					  basic-lockere-nondash-noun-apposition-rule-type &
 					  [ ARGS < [ ], [ SYNSEM.LPER - ] > ].
@@ -3406,7 +3458,11 @@ appos-dash-rule-type2 := paren-onedash-punct-rule-type &
 
 
 
+;;; A hyphen cannot turn a bound title into a freestanding noun.
+;;; US-Präsident has a common noun reading and a title reading which
+;;; still needs a name, just as Präsident does.
 complex-nn-rule-type := self-less-rule-type &
+   [ SYNSEM.LEX-COMPLETE #ready, HEAD-DTR.SYNSEM.LEX-COMPLETE #ready ] &
 			inher-nonloc2 &
 			no-commapair-binary-rule-type &
 			head-constr-2-rule &
@@ -3573,7 +3629,8 @@ super-eps-rule :=
 ;; syn_tense covers present+past and the tenseless imperative.
 ;; Keep the separate particle extraction and third-construction rules.
 eps-vc-rule-part := basic-eps-vc-rule-part &
- [ SYNSEM.LOC.CAT [ HEAD.V1.CAT.SUBCAT.LIST #sc, SUBCAT.LIST #sc ] ].
+ [ SYNSEM.LOC.CAT [ HEAD.V1.CAT.SUBCAT.LIST #sc,
+                    SUBCAT.LIST #sc & *coh-2-no-sp-no-rel-synsem-list* ] ].
 
 basic-eps-vc-rule-part :=
 		   inher-nonloc &
@@ -3589,7 +3646,7 @@ basic-eps-vc-rule-part :=
 							     ],
 					      _v1-hd  #v1_hd
 						       ],
-				       subcat.list *coh-2-no-sp-no-rel-synsem-list* ,
+				       subcat.list *coh-3-no-sp-no-rel-synsem-list* ,
 				       subj #subj & *coh-1-no-sp-list*,
 				       ucomps #uc,
 				       --ucomps <#hook>,
@@ -4009,6 +4066,7 @@ inher-anc-pvp-rule :=
 
 ;; Expletive es cannot fill an imperative prefield.
 pos-es :=
+         [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--PRESENTED-VALUE - ] &
          [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ] &
 	 mw-complex-rule &
 	 collect-constr-2-liszt &
@@ -4448,13 +4506,15 @@ support-object-rule := empty-det-rule-type &
    ARGS.FIRST.SYNSEM.LOC [ CAT.SPR.FIRST.LOC.CAT.DROP-DET -, UNIAGR a-s-g ] ].
 
 singular-determination-rule :=
+  [ SYNSEM.LOC.--NOM-CUE.--UNCOUNTED #uncounted,
+    ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--UNCOUNTED #uncounted ] &
   [ SYNSEM [ --QUANTITY-EDGE #free, LOC.CONT.HOOK.INDEX.SORT.--FREE-QUANTITY #free ] ] &
   [ SYNSEM.LOC.--ROLE-PN #pn, RESTR-COLL.EMBEDDED-ONLY #only,
     ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ROLE
         [ --ROLE-CASE lex-nom, --ROLE-ONLY #only, --ROLE-SG #pn,
           --ROLE-BARE + ] ] &
-  [ SYNSEM.LOC.--BARE-SG-GENDER #gender,
-    ARGS.FIRST.SYNSEM.LOC.--ADJ-N-GENDER #gender ] &
+  [ SYNSEM.LOC.--NOM-CUE [ --INDEPENDENT #ref, --BARE-SG-GENDER #gender ],
+    ARGS.FIRST.SYNSEM.LOC.--NOM-CUE [ --ADJ-N-GENDER #gender, --ADJ-REF #ref, --ADJ-BARE-SG + ] ] &
   empty-det-rule-type &
   [ C-CONT.RELS <! [ PRED "udef_q_rel" ] !>,
     ARGS.FIRST.SYNSEM.LOC [ CONT.KEY non_carg_rel, UNIAGR c-s-g ] ].
@@ -4467,3 +4527,50 @@ bare-abstract-rule := singular-determination-rule &
 
 bare-load-rule := bare-abstract-rule &
  [ SYNSEM [ --LOAD-EDGE +, LOC.CONT.HOOK.INDEX.--BARE-LOAD + ] ].
+
+;;; Only the complete pair discharges both article requirements.
+;;; As with regular coordination, the conjunction quantifies the group.
+bare-pair-rule := coordination-punctuation &
+ [ SYNSEM saturated-ref-comp-noun-synsem &
+     [ LEX -, PHRASE +, --CASE-CUE -, NONLOC #nl, QUE <! !>, V2 #v,
+       LOC [ COORD +, --ROLE-PN #pn, SGF [ LOR <> ], CAT [ HEAD #head, INFLECTED + ],
+             UNIAGR c-n-g & [ PNG.PN #pn, _CAS < #left-agr . #rest > ],
+             CONT [ KEY #key, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ],
+   ARGS < [ SYNSEM #left & [ NONLOC #nl, V2 #v,
+             LOC [ CAT [ HEAD #head, SPR < [ LOC.CONT.KEY #lq ] > ],
+                   CONT.HOOK [ INDEX #li, LTOP #lt, XARG #x ], UNIAGR #left-agr ] ],
+            SIGNPUNCT.RPUNCT.--OVERT-COMMA - ],
+          [ KEY-ARG +, VF -, SYNSEM saturated-synsem &
+             [ LOC [ CAT.HEAD coord-head &
+                      [ SPEC #left, COORDFORM bare-pair-form &
+                         [ --RIGHT-N.LOC [ CAT.SPR < [ LOC.CONT.KEY #rq ] >,
+                                           CONT.HOOK [ INDEX #ri, LTOP #rt ] ] ] ],
+                     UNIAGR._CAS #rest,
+                     CONT [ KEY #key, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ] ] >,
+   C-CONT [ RELS <! #lq & udef_rel & [ PRED "udef_q_rel", ARG0 #li, RSTR #lh ],
+                    #rq & udef_rel & [ PRED "udef_q_rel", ARG0 #ri, RSTR #rh ] !>,
+            HCONS <! qeq & [ HARG #lh, LARG #lt ], qeq & [ HARG #rh, LARG #rt ] !> ] ].
+
+bare-pair-right-rule := bare-pair-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM.--RIGHT-N.LOC
+       [ UNIAGR c-s-g, CAT.SPR.FIRST.LOC.CAT.--BARE-ARG - ] ].
+
+;;; A contracted article saturates the head of the apposition from
+;;; outside it (am Mittwoch (28. Juni)). No free second weekday NP.
+weekday-date-rule := appos-nodash-punct-rule-type &
+ [ SYNSEM ref-comp-noun-synsem & [ --FREE-NAME -, LOC.UNIAGR #agr ],
+   SIGNPUNCT [ RPUNCT #right, PAIRED #paired, --COORDPAIRED #paired ],
+   ARGS < [ SYNSEM ref-comp-noun-synsem &
+            [ --FREE-NAME +, LOC [ UNIAGR #agr & d-s-m, CONT [ KEY day_rel, HOOK [ INDEX #day, LTOP #l ] ],
+                    CAT.SPR < det-synsem & [ LOC.CAT.HEAD [ DEF +, INFL.NP-DECL weak ] ] > ] ] ],
+          [ SYNSEM ref-comp-noun-synsem &
+            [ LPER +, LOC [ --MOD-CUE [ --ATTR-PRED ord_rel, --CALENDAR-DAY #days,
+                                      --DATE-TAIL "unspec_temp_rel" ],
+                            UNIAGR c-s-m, CAT [ SPR < [ LOC [ CONT.KEY #q, --MOD-CUE.--CALENDAR-DAY #days & dom-valid ] ] >, SUBCAT <! !> ],
+                            CONT [ KEY mofy_rel, HOOK [ INDEX #date, LTOP #dl ] ] ] ],
+            RESTR-COLL.REL-CLAUSE-PROJ -,
+            SIGNPUNCT [ RPUNCT #right, PUNCTPAIR #paired ] ] >,
+   C-CONT [ RELS <! [ PRED "appos_rel", LBL #l, ARG0 event & [ E no_tam, --PSV psv- ],
+                       ARG1 #day, ARG2 #date ],
+                    #q & udef_rel & [ PRED "udef_q_rel", ARG0 #date, RSTR #h ] !>,
+            HCONS <! qeq & [ HARG #h, LARG #dl ] !> ] ].

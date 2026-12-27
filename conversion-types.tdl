@@ -20,7 +20,7 @@ inf-conversion-lrule := spell-lrule & basic-punct-lrule &
    SYNSEM inf-event-synsem &
     [ LKEYS [ --SUBJOPT +, KEYAGR c-s-n, KEYSORT action_sit,
               ALTKEYREL #pred, MCLASS nclass-1_-u_-e ],
-      LOC [ CAT.HEAD [ MASS-NOUN -, --INF-GEN inf-gen-frame ], CONT [ HOOK #hook, KEY [ CFROM #from, CTO #to ],
+      LOC [ CAT.HEAD.--INF-GEN inf-gen-frame, CONT.HOOK.INDEX.MASS-NOUN -, CONT [ HOOK #hook, KEY [ CFROM #from, CTO #to ],
                     ALTKEY [ PRED #pred, ARG1 #actor, CFROM #from, CTO #to ] ] ] ],
    ARGS < stem-or-lex-sign &
     [ MORPH <! [ HEAD vx-sup-bare ] !>,

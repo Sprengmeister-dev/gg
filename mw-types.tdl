@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -152,6 +152,32 @@ comp-am-adv-lex :=
 
 
 
+
+;;; A professional title does not saturate or inflect the following
+;;; name. Its nominal predicate shares the name's index and restrictor.
+;;; A compound name may have several EPs. Only the name supplies the
+;;; right-edge possessive marking, as in Professor Müllers Buch.
+title-name-construction :=
+   [ SYNSEM.LOC.UNIAGR.CAS.MORPH-CASE #case,
+     ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--TITLE-CASE #case ] &
+   mw-complex-rule & binary-grammar-or-mw-rule & collect-2-liszt &
+   no-commapair-binary-rule-type &
+   [ POSS-AFF #poss,
+     SYNSEM noun-synsem &
+       [ --FREE-NAME +, LEX -, PHRASE +, LEX-COMPLETE +,
+         LOC [ CAT #cat & [ SPR.FIRST.--TITLE-ONLY + ],
+               UNIAGR #agr, ADJUNCTION modified, COORD -,
+               CONT [ KEY #key, HOOK #hook ] ] ],
+     ARGS < [ KEY-ARG +, SYNSEM noun-synsem &
+                    [ LEX-COMPLETE -, LOC.CONT [ KEY anrede_title_rel,
+                                                 HOOK [ LTOP #h, INDEX #i ] ] ] ],
+            [ POSS-AFF #poss,
+              SYNSEM noun-synsem &
+               [ LEX-COMPLETE +, NONLOC contains-no-slash,
+                 LOC [ CAT #cat & [ SUBCAT <! !>, SPR < [ LOC.CAT.DROP-DET + ] > ],
+                       UNIAGR #agr & c-s-g,
+                       CONT [ RELS.LIST.FIRST named_ep, KEY #key & named_ep,
+                              HOOK #hook & [ LTOP #h, INDEX #i & [ SORT human ] ] ] ] ] ] > ].
 
 mw-complex-2-rule-collect-constr-2-liszt :=
   mw-complex-2-rule & 
@@ -368,7 +394,7 @@ minute-hour-rule :=
 		    [args <[signpunct [lpunct #lpunct ,
 				       rpunct no_punct,
 				       punctpair no_ppair],
-			    synsem cardinal-number-synsem & 
+			    synsem cardinal-number-synsem & [ LOC.UNIAGR nda-n-g ] &
 				  [loc.cont.modcont [hook [ltop #mlbl,
 							   index #marg0]]]
 				  ],
@@ -421,7 +447,7 @@ hour-minute-rule :=
 				      [loc [cont [hook [ltop #ltop,
 							index #ind],
 						  key #key & [pred "clock_time_rel"]]]]],
-			   [synsem cardinal-number-synsem & 
+			   [synsem cardinal-number-synsem & [ LOC.UNIAGR nda-n-g ] &
 				   [loc.cont.modcont [hook [ltop #mlbl,
 							    index #marg0]]]
 				   ]
@@ -700,6 +726,7 @@ time-v-mod-rule :=
 
 
 time-n-mod-rule :=
+                       [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--TIME-COUNT sg ] &
 		       self-less-rule-type &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
@@ -1397,7 +1424,7 @@ deictic-day-part-rule :=
  cle-binary-rule-collect-constr-2-liszt &
  [ SYNSEM complete-mod-adv-synsem &
    [ --DASS-CUE #cue, QUE <! !>, NONLOC undef-nonlocs,
-     LOC [ --LOCAL-HOST._V1-HD.--ADJ-PRD -,
+     LOC [ --LOCAL-HOST -,
            CAT.HEAD.MOD [ --CLUSTER-ADJ -, --DASS-CUE #cue ],
            CONT [ HOOK [ INDEX #i, XARG #ev, LTOP #h ],
                   KEY #link, MODCONT [ --SCOPAL -, HOOK [ INDEX #ev, LTOP #h ] ] ] ] ],
@@ -1414,9 +1441,9 @@ deictic-day-part-rule :=
 
 ;;; Intensify the amount predication in the determiner, preserving
 ;;; the quantifier, its restriction and the selected noun's agreement.
-degree-quantity-det-rule :=
-  contiguous-mw-rule &
- cle-binary-rule-collect-2-liszt &
+tight-pair-rule := contiguous-mw-rule & cle-binary-rule-collect-2-liszt.
+
+degree-quantity-det-rule := tight-pair-rule &
  ; The determiner also needs its noun immediately after the quantity.
  [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ],
    SYNSEM det-synsem &
@@ -1427,3 +1454,160 @@ degree-quantity-det-rule :=
           [ KEY-ARG +, SYNSEM mass-grad-det-synsem &
             [ LEX +, LOC [ CAT #cat, UNIAGR #agr,
                            CONT [ HOOK #hook, KEY #q, ALTKEY [ ARG0 #degree, LBL #l ] ] ] ] ] > ].
+
+;;; The inflected nominal scale bears external case and number. Link
+;;; its referent to the currency via the GG measure relation. Currency
+;;; words are invariant here and never introduce a second determiner.
+scale-currency-rule := det-or-np-n1-head-rule-type &
+ [ SYNSEM [ --MEASURE-GEN #left, --SCALE-START #onset ],
+   ARGS.FIRST.SYNSEM [ LPER #left, --SCALE-START #onset ] ] &
+ [ ARGS.FIRST [ KEY-ARG +, SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ] ] &
+ [ SYNSEM complete-ref-comp-noun-synsem &
+     [ LOC [ CAT.HEAD.CAS #case,
+             CONT [ HOOK [ INDEX #amount, LTOP #q ], KEY #unit ] ] ],
+   C-CONT [ RELS <! udef_rel & [ PRED "udef_q_rel", LBL #q, ARG0 #amount, RSTR #h ],
+                    unspec_mod_rel & [ PRED "unspec_mod_rel", LBL #label,
+                                       ARG1 #amount, ARG2 #scale ] !>,
+            HCONS <! qeq & [ HARG #h, LARG #label ] !> ],
+   ARGS < [ SYNSEM complete-ref-comp-noun-synsem &
+            [ --MEASURE-BOUND +, LOC [ CAT.HEAD.CAS #case, UNIAGR.PNG.PN #number,
+                   CONT [ KEY std_nom_rel, HOOK.INDEX #scale ] ] ] ],
+          lexical-sign & [ SYNSEM currency-noun-synsem & [ LOC.CAT.HEAD.--UNIT-FORM + ] &
+            [ LOC [ UNIAGR.PNG.PN #number, CONT [ HOOK [ INDEX #amount, LTOP #label ], KEY #unit ] ] ] ] > ].
+
+;;; An interrupting dash and an overt coordinator mark a single
+;;; juncture. Preserve both conjuncts, SGF licensing and the relation
+;;; of the overt conjunction. Only the external boundary is different.
+dash-coordinator-construction := binary-rule & sign &
+ [ SYNSEM [ LOC #loc, LKEYS #keys, LEX +, PHRASE -, LEX-COMPLETE +,
+            PUNCT.--LEFT_SISTER_RPUNCT non_advers-punct ],
+   SIGNPUNCT #punct, LR lr-syntax_min & [ LR_INFLECTED + ],
+   MORPH <! #dash, #word !>,
+   ARGS < dash-le & [ MORPH <! #dash !>,
+                       TOKENS.+LIST < [ +CLASS.+INITIAL - ] > ],
+          lexical-sign & [ KEY-ARG +, MORPH <! #word !>, SIGNPUNCT #punct,
+                           TOKENS.+LIST < [ +CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
+                           SYNSEM [ LOC #loc & [ CAT [ HEAD coord-head & [ COORDFORM normal-coord ],
+                                                        SUBCAT <! [ ] !> ] ],
+                                    LKEYS #keys, LEX +, PHRASE -, LEX-COMPLETE + ] ] > ].
+
+;;; The unit measures the degree of a lexical temperature adjective.
+;;; Its referent is ARG2, the adjectival eventuality supplies ARG1.
+temperature-degree-rule := measured-adjective-rule &
+ [ ARGS < [ SYNSEM.LOC.CONT.KEY temperature-unit-rel ],
+          [ SYNSEM adj-prd-synsem & [ LOC [ CAT.HEAD prd-adj-head & [ SUBJ < noun-synsem > ],
+                                            CONT.KEY.--TEMPERATURE + ] ] ] > ].
+
+;;; A quantified NP realizes an absolute measure. Its accusative is
+;;; local to the AP. The adjective keeps its nominal concord or its
+;;; predicative subject, independently of the measure's agreement.
+extent-degree-rule := measured-adjective-rule &
+ [ ARGS < [ SYNSEM.LOC.CONT.KEY.--UNIT-DIM #dim & extent-dimension ],
+          [ SYNSEM adj-synsem & [ LOC.CONT.KEY [ --EXTENT-DIM #dim, --TEMPERATURE - ] ] ] > ].
+
+measured-adjective-rule := measured-property-rule &
+ [ ARGS.REST.FIRST.SYNSEM adj-synsem ].
+
+;;; A distance AP used adverbially takes a spatial event as its
+;;; external argument. The lexical event licenses an explicit path.
+;;; The mother inherits the modifier target. Its quantifier contributes
+;;; HCONS, so it cannot carry the lexical adverb's empty HCONS list.
+measured-path-rule := measured-property-rule &
+ [ SYNSEM mod-adv-synsem &
+    [ LOC.CONT.MODCONT #mc, --DASS-CUE #cue ],
+   ARGS < [ SYNSEM [ --MEASURE-BOUND +,
+                LOC.CONT [ KEY threshold-nom-rel & [ --UNIT-DIM extent-length ],
+                           HOOK.INDEX.MASS-UNIT + ] ] ],
+          [ SYNSEM intersect-adv-synsem &
+            [ LOC [ CAT.HEAD.MOD [ --CLUSTER-ADJ -,
+                             LOC [ CAT.HEAD verb-head,
+                                   CONT.HOOK.INDEX.--STATE [ --PATH-OK +, --PATH-THEME [ SORT entity, --SCALAR-THEME - ] ] ] ],
+                    CONT.MODCONT #mc ], --DASS-CUE #cue ] ] > ].
+
+measured-property-rule := head-last-rule & head-constr-2-rule &
+  inher-left-sister-pnctpr-binary-rule-type &
+  [ SYNSEM [ LOC [ CAT #cat, CONT.HOOK #hook, ANC #anc, UNIAGR #agr ],
+             NONLOC #nl, QUE #que, PHRASE -, LEX -, LEX-COMPLETE + ],
+    SIGNPUNCT [ LPUNCT #left, RPUNCT #right, PAIRED #pd, PUNCTPAIR #pp, PAREN #par ],
+    C-CONT [ RELS <! temperature-degree-rel &
+                  [ ARG0 event & [ E no_tam, --PSV psv- ], ARG1 #adj, ARG2 #measure, LBL #lbl ] !>,
+             HCONS <! !> ],
+    ARGS < [ SYNSEM complete-ref-comp-noun-synsem &
+              [ LOC [ CONT [ HOOK.INDEX #measure ], UNIAGR a-n-g ] ],
+             SIGNPUNCT [ LPUNCT #left, RPUNCT no_punct_min & [ --OVERT-COMMA - ], PAREN #par ] ],
+           [ SYNSEM synsem &
+              [ LOC [ CAT #cat & [ SUBCAT.LIST <> ],
+                      CONT [ HOOK #hook & [ INDEX #adj, LTOP #lbl ],
+                             KEY [ ARG0 #adj ] ], ANC #anc, UNIAGR #agr ],
+                NONLOC #nl, QUE #que, LEX + ],
+             SIGNPUNCT [ LPUNCT no_punct_min, RPUNCT #right,
+                         PAIRED #pd, PUNCTPAIR #pp, PAREN #par ] ] > ].
+
+;;; The measure is already quantified. Its content is a bare nominal
+;;; sharing case, but not number or gender. The second referent, which
+;;; supplies the argument of the verb, receives a separate quantifier.
+measured-content-rule := det-or-np-n1-head-rule-type &
+ [ SYNSEM [ --MEASURE-GEN #left, --SCALE-START #onset ],
+   ARGS.FIRST.SYNSEM [ LPER #left, --SCALE-START #onset ] ] &
+ [ SYNSEM complete-ref-comp-noun-synsem &
+     [ LOC [ CAT.HEAD.CAS #case,
+             CONT [ HOOK [ INDEX #amount, LTOP #q ], KEY #unit ] ] ],
+   C-CONT [ RELS <! udef_rel & [ PRED "udef_q_rel", LBL #q, ARG0 #amount, RSTR #h ],
+                    unspec_mod_rel & [ PRED "unspec_mod_rel", LBL #label,
+                                       ARG1 #amount, ARG2 #scale ] !>,
+            HCONS <! qeq & [ HARG #h, LARG #label ] !> ],
+   ARGS < [ KEY-ARG +, SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ],
+            SYNSEM complete-ref-comp-noun-synsem &
+            [ LOC [ CAT.HEAD.CAS #case,
+                   CONT.HOOK.INDEX #scale ] ] ],
+          [ SYNSEM [ LOC [ CAT [ HEAD [ CAS #case, --SPEC-SELECTION measure-spec-selection ],
+                                SPR < det-synsem & [ LOC.CAT.HEAD.INFL
+                                 [ UNIAGR #agr, NODEF-AGR #agr, NP-DECL strong ] ] > ],
+                           CONT [ HOOK [ INDEX #amount & [ MASS-UNIT - ], LTOP #label ],
+                                  KEY #unit & std_nom_rel ] ] ] ] > ].
+
+counted-content-rule := measured-content-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC [ UNIAGR c-p-g, CONT.HOOK.INDEX.MASS-NOUN - ] ].
+
+substance-content-rule := measured-content-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC [ UNIAGR c-s-g,
+        CONT.HOOK.INDEX.MASS-NOUN +, CAT.HEAD [ --SPEC-SELECTION.--DIMENSION #dimension ], CONT.HOOK.INDEX.SORT food_subst_poly ],
+   ARGS.FIRST.SYNSEM.LOC.CONT.HOOK.INDEX.SORT #dimension ].
+
+container-content-rule := substance-content-rule &
+ [ ARGS.FIRST.SYNSEM.--MEASURE-BOUND + ] &
+ [ ARGS.FIRST.SYNSEM [ PHRASE -, LOC [ UNIAGR c-p-g,
+            CONT.HOOK.INDEX.MASS-UNIT + ] ] ].
+
+;;; Agreement with the measure can differ from agreement with the
+;;; content. Introduce that choice only in the nominative when the
+;;; numbers actually differ. A bare content noun takes strong adjectives.
+measure-subject-rule :=
+  self-less-rule-type & inher-anc-binary & head-first-rule &
+  head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
+  [ SYNSEM complete-ref-comp-noun-synsem &
+      [ LOC [ UNIAGR #agr, COORD - ], LEX -, PHRASE + ],
+    C-CONT [ RELS <! udef_rel & [ PRED "udef_q_rel", ARG0 #items, RSTR #h ],
+                  unspec_mod_rel & [ PRED "unspec_mod_rel", LBL #label,
+                                      ARG1 #items, ARG2 #measure ] !>,
+             HCONS <! qeq & [ HARG #h, LARG #label ] !> ],
+    ARGS < [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ],
+             SYNSEM complete-ref-comp-noun-synsem &
+             [ --MEASURE-BOUND +, LOC [ UNIAGR #agr, CONT.HOOK.INDEX #measure ] ] ],
+           [ KEY-ARG +, SYNSEM noun-synsem &
+             [ LOC [ CAT [ HEAD.--SPEC-SELECTION measure-spec-selection,
+                           SPR < det-synsem & [ LOC.CAT.HEAD.INFL
+                                [ UNIAGR #infl, NODEF-AGR #infl, NP-DECL strong ] ] >,
+                           SUBCAT <! !> ],
+                    CONT [ HOOK [ INDEX #items & [ MASS-UNIT - ], LTOP #label ],
+                           KEY std_nom_rel ] ] ] ] > ].
+
+singular-measure-subject-rule := measure-subject-rule &
+ [ ARGS < [ SYNSEM.LOC.UNIAGR n-s-g ],
+          [ SYNSEM.LOC [ UNIAGR n-p-g, CONT.HOOK.INDEX.MASS-NOUN - ] ] > ].
+
+container-subject-rule := measure-subject-rule &
+ [ ARGS < [ SYNSEM [ PHRASE -, LOC [ UNIAGR n-p-g,
+             CONT.HOOK.INDEX [ MASS-UNIT +, SORT #dimension ] ] ] ],
+          [ SYNSEM.LOC [ UNIAGR n-s-g, CONT.HOOK.INDEX.MASS-NOUN +, CAT.HEAD [
+               --SPEC-SELECTION.--DIMENSION #dimension ], CONT.HOOK.INDEX.SORT food_subst_poly ] ] > ].

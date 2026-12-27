@@ -29,8 +29,8 @@ Umklassifizierung blockierte dort die Selektion des Nomens.
 
 ## Lexikon und Reproduktion
 
-Das [Inventar](../scripts/abstracts.tsv) enthält 3.083 zusätzliche Paare aus
-Lemma und Prädikat. 773 stammen aus dem GG-Hauptlexikon, drei aus dem
+Das [Inventar](../scripts/abstracts.tsv) enthielt bei Einführung 3.083 zusätzliche Paare aus
+Lemma und Prädikat. 773 stammten aus dem GG-Hauptlexikon, drei aus dem
 Supplement und 2.307 aus dem [Wiktionary-Bestand](wiktionary.md)
 (deutsches Wiktionary über Kaikki). Für die übernommenen Wiktionary-Daten
 im Inventar gelten dieselbe [Zuschreibung](wiktionary.md) und
@@ -58,6 +58,11 @@ ist das Inventar maßgeblich. Der [Generator](../scripts/wiktionary.py)
 prüft Lemma, Prädikat und Ausgangstyp. Kein Suffix schaltet im Parser die
 Artikellosigkeit frei. Neue Einträge im Hauptlexikon oder Supplement sind
 zusätzlich direkt in der jeweiligen TDL-Datei zu typisieren.
+
+Der [Nachrichtenausbau](news-coverage.md#flexion-von-herz-und-freie-singularlesarten)
+erweitert das Inventar auf 3.113 Paare, davon 803 im Hauptlexikon.
+Vier zusätzliche Nomen mit freier und zugleich konstruktionsgebundener
+Lesart werden separat als `pnc-alternating-noun-le` geprüft.
 
 ## HPSG-Analyse
 

@@ -1,5 +1,9 @@
 """Check licensed signs, not just homonyms or a possible name analysis."""
 POSITIVE = {
+    '17.45 Uhr hatte ich bestellt.': ('clock-reading-lex','CARG: "17.45"'),
+    'Um 17.45 Uhr schläft er.': ('clock-reading-lex','CARG: "17.45"'),
+    'Er kommt um 09.05 Uhr.': ('clock-reading-lex','CARG: "09.05"'),
+    'Er kommt um 23.59 Uhr.': ('clock-reading-lex','CARG: "23.59"'),
     'Das E-Auto ist neu.': ('nx-hyphen_infl_rule','_e-auto_n_rel'),
     'Die USB-Sticks sind neu.': ('nx-hyphen_infl_rule','_usb-stick_n_rel'),
     'Die höhere Mauer ist neu.': ('_hoch_a_rel','comp_rel'),
@@ -25,7 +29,8 @@ POSITIVE = {
 }
 UNIQUE = ['Der Mann saß im Garten.', 'Der Mann sass im Garten.',
           'Er besaß das Haus.', 'Er besass das Haus.']
-NEGATIVE = ['Er kommt um 29:75 Uhr.', 'Er kommt um Hans Uhr.',
+NEGATIVE = ['Er kommt um 24.05 Uhr.', 'Er kommt um 9.60 Uhr.',
+            'Er kommt um 29:75 Uhr.', 'Er kommt um Hans Uhr.',
             'Er kommt um 19:78 Uhr.', 'Er schläft verständicherweise.']
 SENTENCES = [*POSITIVE,*UNIQUE,*NEGATIVE]
 

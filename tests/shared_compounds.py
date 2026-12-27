@@ -1,0 +1,89 @@
+"""Verify coordination below a single inflected head including referents."""
+from pathlib import Path
+import re
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from scripts import combining_forms
+
+POSITIVE = {
+    'Das Finanz- und Wirtschaftsministerium arbeitet.': ('finanzen', 'wirtschaft', 'ministerium'),
+    'Die Finanz- und Wirtschaftsminister kommen.': ('finanzen', 'wirtschaft', 'minister'),
+    'Der Finanz- und Wirtschaftsminister kommt.': ('finanzen', 'wirtschaft', 'minister'),
+    'Der Bevölkerungs- und Katastrophenschutz ist wichtig.': ('bevölkerung', 'katastrophe', 'schutz'),
+    'Die Banken- und Finanzkrise beginnt.': ('bank_finance', 'finanzen', 'krise'),
+    'Die Wirtschafts- und Finanzkrise beginnt.': ('wirtschaft', 'finanzen', 'krise'),
+    'Die Finanz- und Wirtschaftskrise beginnt.': ('finanzen', 'wirtschaft', 'krise'),
+    'Die Banken- und Finanzkrise ist vorbei.': ('bank_finance', 'finanzen', 'krise'),
+    'Der Kohle- und Gasverbrauch steigt.': ('kohle', 'gas', 'verbrauch'),
+    'Der Öl- und Kohleverbrauch steigt.': ('öl', 'kohle', 'verbrauch'),
+    'Das Kohle- und Gaskraftwerk ist groß.': ('kohle', 'gas', 'kraftwerk'),
+    'Die Kohle- und Gaskraftwerke sind groß.': ('kohle', 'gas', 'kraftwerk'),
+    'Die Benzin- und Dieselpreise steigen.': ('benzin', 'Diesel', 'preis'),
+    'Die Gas- und Benzinpreise steigen.': ('gas', 'benzin', 'preis'),
+    'Die Städte- und Gemeindetage beginnen.': ('stadt', 'gemeinde', 'tag'),
+    'Die Masken- und Testpflicht endet.': ('maske', 'test', 'pflicht'),
+    'Die Test- und Maskenpflicht endet.': ('test', 'maske', 'pflicht'),
+    'Der Geruchs- und Geschmacksverlust ist groß.': ('geruch', 'geschmack', 'verlust'),
+    'Der Arten- und Naturschutz ist wichtig.': ('art', 'natur', 'schutz'),
+    'Der Natur- und Landschaftsschutz ist wichtig.': ('natur', 'landschaft', 'schutz'),
+    'Die Pflanzen- und Tierarten sind selten.': ('pflanze', 'tier', 'art'),
+    'Die Fleisch- und Gemüsepreise steigen.': ('fleisch', 'gemuese', 'preis'),
+    'Das Bau- und Umweltamt arbeitet.': ('bau', 'umwelt', 'amt'),
+    'Das Umwelt- und Bauamt arbeitet.': ('umwelt', 'bau', 'amt'),
+    'Er kennt die Benzin- und Dieselpreise.': ('benzin', 'Diesel', 'preis'),
+    'Der Schul- oder Kindergartentag beginnt.': ('schule', 'kindergarten', 'tag'),
+    'Der Bus- und Straßenbahnbahnhof ist groß.': ('bus', 'straßenbahn', 'bahnhof'),
+    'Das Energie- und Klimaschutzministerium arbeitet.': ('energie', 'klimaschutz', 'ministerium'),
+    'Der Strom- und Wasserverbrauch ist hoch.': ('strom', 'wasser', 'verbrauch'),
+    'Der Strom- oder Wasserverbrauch ist hoch.': ('strom', 'wasser', 'verbrauch'),
+    'Der Öl- und Gasverbrauch steigt.': ('öl', 'gas', 'verbrauch'),
+    'Der Apfel- oder Kirschkuchen schmeckt gut.': ('apfel', 'kirsche', 'kuchen'),
+    'Der Erdbeer- und Kirschkuchen ist gut.': ('erdbeere', 'kirsche', 'kuchen'),
+    'Das Kinder- und Jugendzimmer ist groß.': ('kind', 'jugend', 'zimmer'),
+    'Er liest die Forschungs- und Schulbücher.': ('forschung', 'schule', 'buch'),
+    'Ich helfe den Forschungs- und Schulgruppen.': ('forschung', 'schule', 'gruppe'),
+    'Er isst den Apfel- und Kirschkuchen.': ('apfel', 'kirsche', 'kuchen'),
+}
+INVALID = [
+    'Er kennt die Maske- und Testpflicht.', 'Die Masken- und testpflicht endet.',
+    'Das Kohle- und Gasverbrauch ist hoch.', 'Der Geruch- und Geschmacksverlust ist groß.',
+    'Das Strom- und Wasserverbrauch steigt.', 'Der Strom- oder Wasserverbrauch steigen.',
+    'Der strom- und Wasserverbrauch steigt.', 'Der Strom- und wasserverbrauch steigt.',
+    'Der Strom- und Wassertropfxx steigt.', 'Der Forschung- und Wasserverbrauch steigt.',
+    'Der Strom- und Forschungbericht erscheint.', 'Der Strom- und Verbrauch steigt.',
+    'Er sieht den Strom-.', 'Er liest die Forschung- und Schulbücher.',
+    'Der Strom- und und Wasserverbrauch steigt.', 'Er liest die Forschungs- und schulbücher.',
+    'Der Strom- und Wasserverbrauch ist hoch', 'Ich helfe den Forschungs- und Schulbücher.',
+]
+CONTROL = ['Der Stromverbrauch ist hoch.', 'Der Kuchen schmeckt gut.', 'Er liest die Bücher.']
+SENTENCES = [*POSITIVE, *INVALID, *CONTROL]
+
+
+def linked(row, text):
+    left, right, head = POSITIVE[text]
+    conj = 'oder' if ' oder ' in text else 'und'
+    indexes = dict(re.findall(r'"_([^" ]+)_n_rel"<[^>]*> LBL: h\d+ ARG0: (x\d+)', row))
+    if not {left, right, head} <= indexes.keys():
+        return False
+    coord = re.search(fr'"_{conj}_coord_rel"<[^>]*> LBL: h\d+ ARG0: (x\d+) '
+                      fr'L-INDEX: {indexes[left]} .*?r-index: {indexes[right]} ', row, re.I)
+    return (coord and row.count('shared-compound ') == 1
+            and row.count('"compound_rel"') == 1
+            and re.search(fr'"compound_rel"<[^>]*> LBL: h\d+ ARG1: {indexes[head]} '
+                          fr'[^>]*?ARG2: {coord[1]} ', row))
+
+
+def check(rows):
+    for name, expected in combining_forms.files():
+        if (combining_forms.ROOT / name).read_text() != expected:
+            yield f'Stale combining form table {name}'
+    for text, readings in zip(SENTENCES, rows):
+        if text in INVALID:
+            if readings:
+                yield f'{text} Unexpected suspended compound.'
+        elif text in CONTROL:
+            if not readings or any('shared-compound ' in row for row in readings):
+                yield f'{text} Invalid ordinary noun analysis.'
+        elif not readings or not all(linked(row, text) for row in readings):
+            yield f'{text} Expected two coordinated modifiers linked to the shared head.'

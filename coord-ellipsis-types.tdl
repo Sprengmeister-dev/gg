@@ -154,7 +154,10 @@ cc-right-edge := cc-extend-right & cc-participle-step &
 cc-left-edge := cc-extend-left & cc-participle-step &
  [ NON-HEAD-DTR #part, ARGS < #part, [ SYNSEM.LOC.CAT.HEAD cc-bare-pair ] > ].
 
+;;; In asyndetic gapping a bare scale at the left edge of the remnant
+;;; cannot be separated by a comma from an elliptical cardinal object.
 cc-first-object := cc-extend-left &
+ [ ARGS < [ SYNSEM.--COUNT-END #edge ], [ SYNSEM.--SCALE-START #edge ] > ] &
  [ SYNSEM.LOC.CAT.HEAD cc-with-objects & [ --PARALLEL.--OBJ-L #o ],
    ARGS < [ SYNSEM #o ], [] > ].
 
@@ -530,6 +533,7 @@ cc-delimited := cc-boundary & inher-punctpair-binary-rule-type &
    ARGS < [], [ KEY-ARG + ] > ].
 
 cc-comma-row := cc-delimited &
+ [ SYNSEM.--SCALE-START #scale, ARGS.FIRST.SYNSEM.--SCALE-START #scale ] &
  [ SYNSEM.LOC.CAT.HEAD.--PARALLEL [ --SUBJ-R #s, --OBJ-R #o ],
    ARGS < [ SYNSEM #s ], [ SYNSEM #o ] > ].
 
@@ -552,7 +556,7 @@ cc-series-link := cc-series-common &
  [ SYNSEM.LOC.CAT.HEAD.--PARALLEL cc-same-verb &
          [ --OBJ-R.LOC.CONT.HOOK.INDEX [ SORT [ --COURSE #course, --CLAIM #claim ], --FREE-OBJECT #free ] ],
    ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.--PARALLEL cc-same-verb &
-       [ --SUBJ-R.LOC.--BARE-SG-GENDER neu,
+       [ --SUBJ-R.LOC.--NOM-CUE.--BARE-SG-GENDER neu,
          --OBJ-R.LOC.CONT.HOOK.INDEX [ SORT [ --COURSE #course, --CLAIM #claim ], --FREE-OBJECT #free ],
          --VERB-R #v ],
    C-CONT.RELS.LIST < #v . *list* > ].
@@ -647,8 +651,8 @@ cc-surface-subject := coordination-rule-type &
                                  CONT.HOOK #first, ADJUNCTION #adj ], QUE #q, V2 #v2 ] ],
                     CONT [ KEY #key, HOOK #hook ], UNIAGR._CAS #rest ] ] ] >,
    --NOM-L [ --GF-CONTRAST +, CAT [ HEAD #n ], UNIAGR #a & n-n-g & [ CAS struc-nom ],
-                  CONT #cont, ANC #anc, --BARE-SG-GENDER #b ],
-   --NOM-R [ --GF-CONTRAST +, CAT [ HEAD #n ], UNIAGR #a, CONT #cont, ANC #anc, --BARE-SG-GENDER #b ] ].
+                  CONT #cont, ANC #anc, --NOM-CUE.--BARE-SG-GENDER #b ],
+   --NOM-R [ --GF-CONTRAST +, CAT [ HEAD #n ], UNIAGR #a, CONT #cont, ANC #anc, --NOM-CUE.--BARE-SG-GENDER #b ] ].
 
 cc-nom-atb := cc-surface-subject &
  [ --NOM-L #l, --NOM-R #r,

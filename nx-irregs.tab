@@ -1,4 +1,16 @@
 "
+; Modified by Nicolai Kilian 2026-12-20 (LGPLLR).
+; Case-preserving forward realization of stem-initial umlaut.
+; Parsing recognizes the lower-case pattern in the productive rule.
+Äcker nx-umlaut Acker
+Ämt nx-umlaut Amt
+Ängst nx-umlaut Angst
+Äpfel nx-umlaut Apfel
+Ärsch nx-umlaut Arsch
+Ärzt nx-umlaut Arzt
+Äst nx-umlaut Ast
+Äxt nx-umlaut Axt
+Öfen nx-umlaut Ofen
 Ostern nx-inv Ostern
 Pfingsten nx-inv Pfingsten
 Himmelfahrt nx-inv Himmelfahrt
@@ -193,4 +205,14 @@ Risikos nx-g-s-irr Risiko
 Risiken nx-c-p-irr Risiko
 Silvester nx-nda-s-irr Silvester
 Silvester nx-c-p-irr Silvester
+; Das Herz, dem Herzen. Retain the strong medical variants.
+herz nx-dict-nda-s herz
+herzen nx-dict-d-s herz
+herzen nx-dict-c-p herz
+herze nx-dict-nga-p herz
+herzens nx-dict-g-s herz
+herzes nx-dict-g-s herz
 "
+herr nx-dict-n-s herr
+herrn nx-dict-gda-s herr
+herren nx-dict-c-p herr

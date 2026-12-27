@@ -17,7 +17,7 @@ relsort := sem-sort.
 ;;; In the narrowly marked speech frames, people, information and fields
 ;;; default to topics. Other sorts allow a source, path or channel reading.
 ;;; Leave this open on the supertype. The test runs at adjunct attachment.
-ontology := relsort & [ --CONTACT-RESULT bool, --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool, --ASK *top*, --AMOUNT-MOD bool, --INTENSITY bool, --FREE-QUANTITY bool ].
+ontology := relsort & [ --INGESTER bool, --DIRECTION-GROUND bool, --CONTACT-RESULT bool, --FRAME-GROUND bool, --COURSE bool, --CLAIM bool, --OCCURRENCE bool, --ASK *top*, --AMOUNT-MOD bool, --INTENSITY bool, --FREE-QUANTITY bool ].
 
 ;;; Private restrictions on nominal arguments of fragen. A missing
 ;;; value leaves the interpretation open for lexically underspecified NPs.
@@ -72,7 +72,7 @@ human_info_poly := anything.
 ilcp_object_poly := anything.
 ilcp_human_poly  := ilcp_object_poly.
 ilcp_instr_poly := ilcp_object_poly.
-inst_loc_coll_poly := ilcp_human_poly & ilcp_instr_poly.
+inst_loc_coll_poly := [ --DIRECTION-GROUND + ] & ilcp_human_poly & ilcp_instr_poly.
 inst_gloc_poly := non-mass.
 sit_food_poly := non-agentive-space_time.
 communicat_result_poly := anything.
@@ -160,7 +160,7 @@ mass-time := mass & time.
 count-time := count & time.
 
 object := abstr_object_poly & inst_object_poly & ilcp_object_poly & ngloc_object_poly.
-location := [ --ASK.--ASK-CONTENT - ] & entity & time_location_poly.
+location := [ --DIRECTION-GROUND +, --ASK.--ASK-CONTENT - ] & entity & time_location_poly.
 
 
 mass-location := mass & location.
@@ -180,7 +180,10 @@ non-mass-food_meet_poly := non-mass & food_meet_poly.
 vehicle_ngloc_poly := non-agentive-entity.
 ngloc_instr_poly := non-agentive-entity.
 
-geo_location    := location & inst_gloc_poly & time_gloc_poly.
+;;; A transfer can address a person, organization, animal or a
+;;; municipality construed as the administration of a geographical area.
+transfer-recipient := anything.
+geo_location    := transfer-recipient & location & inst_gloc_poly & time_gloc_poly.
 nongeo_location := location & inst_loc_coll_poly & meet_ngloc_poly & 
                    ngloc_thing_poly & amp_ngloc_poly & 
                    human_ngloc_poly & sit_ngloc_poly & abstr_ngloc_poly &
@@ -192,7 +195,7 @@ mass-nongeo_location := mass-location & nongeo_location.
 non-mass-nongeo_location := non-mass-location & nongeo_location.
 
 
-agentive := [ --ASK.--ASK-CONTENT - ] & object & abstr_agentive_poly.
+agentive := transfer-recipient & [ --ASK.--ASK-CONTENT - ] & object & abstr_agentive_poly.
 
 non-agentive-object := object & non-agentive-entity.
 thing := [ --ASK.--ASK-CONTENT - ] & non-agentive-object & abstr_thing_poly & act_thing_poly & ngloc_thing_poly & thing_time_poly & info_thing_poly.
@@ -204,7 +207,7 @@ count-thing := thing & count.
 animal_food_poly := object.
 
 
-food_subst_poly := non-agentive-object & mass & [ --FREE-QUANTITY - ].
+food_subst_poly := non-agentive-object & mass & [ --INGESTER -, --FREE-QUANTITY - ].
 
 substance := food_subst_poly & abstr_subst_poly.
 

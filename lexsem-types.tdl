@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -812,7 +812,9 @@ gen_verb_sem_type := mrs &
 		     [ hook [INDEX #ind],
 		       KEY  [ ARG0 #ind ] ].
 
+;;; V1 preserves the lexical event even where KEY is underspecified.
 verbal-sem-type := *verbal-sem-type* &
+                 [ KEY [ PRED #pred, ARG0.--RESULT-PRED #pred ] ] &
 		   [HOOK [--OIND #oind,
 			  LTOP #t],
 		   KEY event-rel &[--OIND #oind,

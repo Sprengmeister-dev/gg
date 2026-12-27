@@ -12,6 +12,27 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts import wiktionary as lex
 
 POSITIVE = {
+    "Er isst Käse.": "_käse-w62eb652a5e_n_rel",
+    "Er isst den Käse.": "_käse-w62eb652a5e_n_rel",
+    "Er isst Brot und Käse.": "_käse-w62eb652a5e_n_rel",
+    "Er trinkt Rum.": "_rum_n_rel",
+    "Er hat ein Kanu.": "_kanu_n_rel",
+    "Er hat zwei Kanus.": "_kanu_n_rel",
+    "Er kauft ein Präsent.": "_präsent_n_rel",
+    "Er sieht ein Transparent.": "_transparent_n_rel",
+    "Der Rüde schläft.": "_rüde_n_rel",
+    "Das Hoch kommt.": "_hoch-wcda24d5388_n_rel",
+    "Ein Tief kommt.": "_tief-wc5234d0051_n_rel",
+    "Er braucht eine Schaufel.": "_schaufel-w03322ba572_n_rel",
+    "Er braucht zwei Schaufeln.": "_schaufel-w03322ba572_n_rel",
+    "Er arbeitet mit den Schaufeln.": "_schaufel-w03322ba572_n_rel",
+    "Er braucht Wasser und Schaufeln.": "_schaufel-w03322ba572_n_rel",
+    "Die Heirat ist wichtig.": "_heirat_n_rel",
+    "Er sieht zwei Gräber.": "_grab-w",
+    "Er sieht eine Klammer.": "_klammer-w",
+    "Der Kölner schläft.": "_kölner_n_rel",
+    "Die Kölner schlafen.": "_kölner_n_rel",
+    "Er hilft den Kölnern.": "_kölner_n_rel",
     "Er biss ins Gras.": "_ins+gras+beißen_v_n-haben_rel",
     "Er hat ins Gras gebissen.": "_ins+gras+beißen_v_n-haben_rel",
     "Er hat Schwein.": "_schwein+haben_v_n-haben_rel",
@@ -40,6 +61,11 @@ POSITIVE = {
     "Der actionreichste Film beginnt.": "_actionreich_a_rel",
 }
 NEGATIVE = [
+    "Er isst käse.", "Er kauft ein kanu.", "Er kauft eine Kanu.",
+    "Er sieht zwei Kanu.", "Er kauft einen Transparent.",
+    "Er braucht eine schaufel.", "Er sieht eine Grab.", "Er sieht zwei Grab.",
+    "Er kauft einen Schaufel.", "Er braucht eine Schaufeln.",
+    "Er arbeitet mit die Schaufel.", "Er kauft Schaufel.",
     "Er wirft die Flinte ins korn.", "Er beißt ins gras.", "Er hat schwein.",
     "Er schläft auf anhieb.", "Die abendwanderung beginnt.", "Er sieht das mauspad.",
     "Er warf ins Gras.", "Er biss der Flinte ins Korn.", "Er biss dem Mann.",
@@ -47,16 +73,36 @@ NEGATIVE = [
     "Er paniert dem Fleisch.", "Er hat das Fleisch gepaniert.",
     "Der actionreicheste Film beginnt.", "Der abenteuerlustigeste Mann schläft.",
 ]
-CONTROLS = ["Aber es kommt eine neue Dimension hinzu.","Die Straße ist am schönsten.", "Der freundlichste Mann schläft.",
+CONTROLS = ["Er ist transparent.", "Er ist hoch.", "Er ist tief.", "Er ist präsent.","Aber es kommt eine neue Dimension hinzu.","Die Straße ist am schönsten.", "Der freundlichste Mann schläft.",
             "Der beste Mann schläft."]
 
 
 def check_generator():
+    # A town, a river and a family name may share a spelling. Do not
+    # count two genders of the family name as separate lexical senses.
+    records = [
+        ("Probe", "name", [gender], [], [([meaning], [], [], [])], [])
+        for gender, meaning in (("masculine", "Vorname"), ("feminine", "Nachname"),
+                                ("neuter", "Stadt"), ("feminine", "Fluss"))]
+    names = lex.name_paradigms(records)["Probe"]
+    assert names == lex.name_paradigms(reversed(records))["Probe"]
+    entries = dict(lex.name_signs("Probe", names))
+    assert len(entries) == len(names) == 3
+    assert any('KEYAGR c-s-mf, KEYSORT human' in t for t in entries.values())
+    assert all('KEYTAG "Probe"' in t for t in entries.values())
+    assert {k: v for key in names for k, v in lex.name_signs("Probe", names, key)} == entries
     forms = [[word, [case, number], []] for case in lex.CASES
              for word, number in [("Probe", "singular"), ("Proben", "plural")]]
     assert lex.noun_forms("Probe", forms) == ("both", {
         ("probe","nx-dict-c-s","probe"), ("proben","nx-dict-c-p","probe")})
     assert lex.noun_forms("Probe", forms[:-1])[0] is None
+    slots = [[w.replace("Probe", "Schaufel"), t, ps] for w,t,ps in forms]
+    sources = {"schaufel": {"trans-nerg-str-verb-le"}}
+    assert lex.homograph_class("Schaufel", ["feminine"], slots, sources) == "verb"
+    assert not lex.homograph_class("Schaufel", ["masculine"], slots, sources)
+    assert not lex.homograph_class("Schaufel", ["feminine"], slots[:-1], sources)
+    assert not lex.homograph_class("Schaufel", ["feminine"], slots, {**sources, "Schaufel": {"count-noun-le"}})
+    assert not lex.homograph_class("Probe", ["feminine"], forms, {"probe": {"trans-nerg-str-verb-le"}})
     assert not lex.verb("panieren", {"reflexive","transitive"}, [], "x", "")
     assert not lex.verb("panieren", {"transitive"}, [], "x", "")
 
@@ -114,6 +160,21 @@ def check_literal_bite(ace, image):
                    for row in rows), sentence
 
 
+def check_homographs(ace, image):
+    # The uninflected adjective can have a contextually supplied head.
+    # Do not let that alternate route conceal a bad plural dative.
+    cases = [
+        ("Er hilft den Kölner.", "_kölner_a_rel", "_kölner_n_rel"),
+        ("Er sieht den Kölner Dom.", "_kölner_a_rel", "_kölner_n_rel"),
+        ("Er schaufelt Schnee.", "_schaufeln_v_n-a-haben_rel", "_schaufel-w"),
+        ("Das Schaufeln ist schwer.", "nominalization_rel", "_schaufel-w"),
+        ("Wasser oder Schaufeln fehlt.", "nominalization_rel", "_schaufel-w"),
+    ]
+    for (sentence, required, blocked), rows in zip(cases, parse(ace, image, [c[0] for c in cases])):
+        assert any(required in r for r in rows), sentence
+        assert all(blocked not in r for r in rows), sentence
+
+
 def check_senses(ace,image):
     samples = ["Der Marienkäfer schläft.", "Er sieht den Hochstapler.",
                "Die Hubs sind neu.", "Die Hübe sind neu.", "Er biss ins Gras.",
@@ -137,6 +198,7 @@ if __name__ == "__main__":
     if args.forms:
         check_forms(args.ace, args.image)
     check_generator()
+    check_homographs(args.ace, args.image)
     check_senses(args.ace,args.image)
     check_idioms(args.ace,args.image)
     check_literal_bite(args.ace, args.image)

@@ -1,12 +1,30 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 2006 Berthold Crysmann
 
 ;;; Copyright: DFKI GmbH
 
+;;; Million and Milliarde are nouns in isolation. Preserve the stems
+;;; for complex number morphology, but not as standalone cardinals.
 card_infl_rule :=
-		 card-infl-lrule.
+                 [ SYNSEM.LOC.CAT.HEAD.--CARD-GEN #gen, ARGS.FIRST.MORPH.LIST.FIRST.HEAD.--ZERO-GEN #gen ] &
+                 [ SYNSEM [ --MEASURE-BOUND +, --COUNT-END -,
+                            LOC.CAT.HEAD.MOD.LOC.CAT.HEAD.--BARE-SCALE + ] ] & card-infl-lrule.
+
+;;; Genitive plural without a preceding determiner. The adjective
+;;; after zweier/dreier has strong agreement with the genitive noun.
+card_gen_infl_rule :=
+%suffix (zwei zweier) (drei dreier)
+  basic-card-inflection &
+  [ NEEDS-AFFIX +,
+    ARGS.FIRST.MORPH.LIST.FIRST.HEAD.--ZERO-GEN unmodified,
+    SYNSEM [ --MEASURE-BOUND +, --COUNT-END -,
+             LOC [ UNIAGR g-p-g,
+                   CAT.HEAD.MOD.LOC.CAT [ HEAD.--BARE-SCALE +,
+                      SPR.FIRST.LOC.CAT.HEAD.INFL.NP-DECL strong ] ] ] ].
 
 ord_infl_rule :=
 %suffix (!a !at) (ein erst) (drei dritt) (acht acht) (hundert hundertst) (tausend tausendst)(ig igst) (_generic_ord_ _generic_ord_)

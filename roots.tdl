@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -76,11 +76,15 @@ utterance-turn-seq :=
 
 
 
+
+;;; SPEC and the right conjunct share their CAT in the conjunction.
+;;; Require a finite matrix head in sentence mode. This includes V1
+;;; questions and imperatives. The ordinary root still allows fragments.
 utterance-coord :=
  sign & [
  synsem complete-synsem & [
-        loc [ cat.head coord-head & [ 
-                       spec complete-synsem,
+        loc [ cat.head coord-head & [ --FREE-COORD +,
+                       spec complete-synsem & [ LOC.CAT.HEAD initial_+_fin-verb-head ],
                        coordform normal-coord
                        ]
             ]
@@ -91,7 +95,20 @@ utterance-coord :=
 	     PAREN advers_comma_punct_min ]
  ].
 
-
+utterance-any-coord :=
+ sign & [
+ synsem complete-synsem & [
+        loc [ cat.head coord-head & [ --FREE-COORD +,
+                       spec complete-synsem,
+                       coordform normal-coord
+                       ]
+            ]
+       ],
+ RESTR-COLL.got-rpunct-msgpred +,
+ SIGNPUNCT [ LPUNCT advers_comma_punct_min,
+	     RPUNCT clause_punct_min & [ PUNCTACCURACY considerpunct ],
+	     PAREN advers_comma_punct_min ]
+ ].
 
 utterance-v-scnd-ignp :=
 		   sign & 

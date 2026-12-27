@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -109,35 +109,35 @@ dx-ein-en_infl_rule :=
   ].
 
 dx-def-es_infl_rule :=
-%suffix (dies dieses) (einig einiges) (etlich etliches) (jed jedes) (jeglich jegliches) (jen jenes) (letzt letztes) (manch manches) (nächst nächstes) (uebernächst uebernächstes) (viel vieles) (welch welches) (wieviel wievieles) 
+%suffix (dies dieses) (einig einiges) (etlich etliches) (jed jedes) (jeglich jegliches) (jen jenes) (letzt letztes) (vorig voriges) (manch manches) (nächst nächstes) (uebernächst uebernächstes) (viel vieles) (welch welches) (wieviel wievieles)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-es ] !>
          ] > 
   ].
 
 dx-def-er_infl_rule :=
-%suffix (all aller) (d-det der) (dies dieser) (einig einiger) (etlich etlicher) (irgendwelch irgendwelcher) (jed jeder) (jeglich jeglicher) (jen jener) (letzt letzter) (manch mancher) (mehrer mehrerer) (nächst nächster) (uebernächst uebernächster) (viel vieler) (welch welcher) (wieviel wievieler) 
+%suffix (all aller) (d-det der) (dies dieser) (einig einiger) (etlich etlicher) (irgendwelch irgendwelcher) (jed jeder) (jeglich jeglicher) (jen jener) (letzt letzter) (vorig voriger) (manch mancher) (mehrer mehrerer) (hundert hunderter) (tausend tausender) (nächst nächster) (uebernächst uebernächster) (viel vieler) (welch welcher) (wieviel wievieler)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-er ] !>
          ] > 
   ].
 
 DX-DEF-EM_infl_rule :=
-%suffix (all allem) (d-det dem) (d-jenig demjenigen) (d-selb demselben) (dies diesem) (einig einigem) (etlich etlichem) (jed jedem) (jeglich jeglichem) (jen jenem) (letzt letztem) (manch manchem) (nächst nächstem) (uebernächst uebernächstem) (viel vielem) (welch welchem) (wieviel wievielem) 
+%suffix (all allem) (d-det dem) (d-jenig demjenigen) (d-selb demselben) (dies diesem) (einig einigem) (etlich etlichem) (jed jedem) (jeglich jeglichem) (jen jenem) (letzt letztem) (vorig vorigem) (manch manchem) (nächst nächstem) (uebernächst uebernächstem) (viel vielem) (welch welchem) (wieviel wievielem)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head DX-DEF-EM ] !>
          ] > 
   ].
 
 dx-def-e_infl_rule :=
-%suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (manch manche) (mehrer mehrere) (nächst nächste) (uebernächst uebernächste) (viel viele) (welch welche) (wieviel wieviele) 
+%suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (vorig vorige) (manch manche) (mehrer mehrere) (hundert hunderte) (tausend tausende) (nächst nächste) (uebernächst uebernächste) (viel viele) (welch welche) (wieviel wieviele)
   dx_infl_lrule & [SYNSEM.--CASE-CUE -, needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-e ] !>
          ] > 
   ].
 
 dx-def-en_infl_rule :=
-%suffix (all allen) (d-det den) (d-jenig denjenigen) (d-selb denselben) (dies diesen) (einig einigen) (etlich etlichen) (irgendwelch irgendwelchen) (jed jeden) (jeglich jeglichen) (jen jenen) (letzt letzten) (manch manchen) (mehrer mehreren) (nächst nächsten) (uebernächst uebernächsten) (viel vielen) (welch welchen) (wieviel wievielen) 
+%suffix (all allen) (d-det den) (d-jenig denjenigen) (d-selb denselben) (dies diesen) (einig einigen) (etlich etlichen) (irgendwelch irgendwelchen) (jed jeden) (jeglich jeglichen) (jen jenen) (letzt letzten) (vorig vorigen) (manch manchen) (mehrer mehreren) (hundert hunderten) (tausend tausenden) (nächst nächsten) (uebernächst uebernächsten) (viel vielen) (welch welchen) (wieviel wievielen)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-en ] !>
          ] > 

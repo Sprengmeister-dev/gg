@@ -57,8 +57,8 @@ COUNTS = {
     'Der Mann ist hässlich.': 1,
     'Der Mann ist häßlich.': 1,
     'Der Mann ist bewusstlos.': 1,
-    'Er kommt aus Russland.': 3,
-    'Er kommt aus Rußland.': 3,
+    'Er kommt aus Russland.': 2,
+    'Er kommt aus Rußland.': 2,
     'Der Abschlussbericht ist lang.': 1,
     'Das ist ein bisschen viel.': 2,
 }
@@ -73,6 +73,10 @@ def meanings(rows):
 
 def check(rows):
     results = dict(zip(SENTENCES, rows))
+    for text in ('Er kommt aus Russland.', 'Er kommt aus Rußland.'):
+        for reading in ('kommen-aus-v-4675 ', 'kommen-var '):
+            if not any(reading in row and 'aus-prd ' not in row for row in results[text]):
+                yield f'{text} Missing selected or modifying PP.'
     for text, count in PAIRS.items():
         alt = text.replace('ß', 'ss')
         if len(results[text]) != count or meanings(results[text]) != meanings(results[alt]):

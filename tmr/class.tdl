@@ -1,5 +1,5 @@
 ;;; -*- Mode: tdl; Coding: utf-8; -*-
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -116,6 +116,11 @@ strict_case_address_tmr := one_one_token_case_tmt &
              +CLASS [ +INITIAL - ], +CARG non_string ] >,
   +OUTPUT < [ +CLASS.+CASE capitalized+address, +CARG anti_string ] > ].
 
+;;; Approximate quantities permit both spellings (Amtliches Regelwerk §58).
+strict_case_quantity_tmr := one_one_token_case_tmt &
+[ +INPUT < [ +FORM ^(Hundert|Tausend|Zehntausend|Hunderttausend)e[nr]?$, +CLASS.+INITIAL -, +CARG non_string ] >,
+  +OUTPUT < [ +CLASS.+CASE capitalized+quantity, +CARG anti_string ] > ].
+
 strict_case_medial_tmr := one_one_token_case_tmt &
 [ +INPUT < [ +FORM ^[[:upper:]][[:lower:]]+$,
              +CLASS [ +INITIAL - ], +CARG non_string ] >,
@@ -133,10 +138,16 @@ capitalized+upper_tmr := one_one_token_case_tmt &
   +OUTPUT < [ +CLASS [ +CASE capitalized+upper ], 
               +CARG anti_string ] > ].
 
+;;; A capital after the last hyphen marks the nominal head.
+strict_case_nominal_hyphen_tmr := one_one_token_case_tmt &
+[ +INPUT < [ +FORM ^[[:upper:]][[:alnum:]._-]*-[[:upper:]][[:lower:]]+$,
+             +CARG non_string ] >,
+  +OUTPUT < [ +CLASS.+CASE capitalized+hyphen, +CARG anti_string ] > ].
+
 capitalized+mixed_tmr := one_one_token_case_tmt &
 [ +INPUT < [ +FORM ^[[:upper:]][[:alnum:]._-]+$, 
              +CARG non_string ] >,
-  +OUTPUT < [ +CLASS [ +CASE capitalized+mixed ], 
+  +OUTPUT < [ +CLASS [ +CASE capitalized+irregular ],
               +CARG anti_string ] > ].
 
 capitalized+non_mixed_tmr := one_one_token_case_tmt &

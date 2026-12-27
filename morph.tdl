@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -37,18 +37,20 @@ _per := _per_min & [1 *diff-list*,
 		    2 *diff-list*,
 		    1+2 *diff-list*].
 
-p-n-g := gend-type & [_PER _per_min,
+;;; A plural member forces a plural resolution for a disjunction.
+;;; Keep both constraints on PNG, leaving PN atomic for VPM transfer.
+p-n-g := gend-type & [--ELLIPSIS-REF bool, --PAIR-PL bool, --ALT-MEMBER bool, --ALT-RESULT bool, _PER _per_min,
 		      PN pn,
 		      GEND gend].
 
 p-s-mf+p-p-g := p-n-g.
 p-s-f+p-p-g := p-s-mf+p-p-g.
 
-p-s-g := p-n-g & [PN sg].
-p-p-g := p-s-f+p-p-g & [PN pl].
+p-s-g := p-n-g & [PN sg, --ALT-RESULT -].
+p-p-g := p-s-f+p-p-g & [PN pl, --PAIR-PL +, --ALT-MEMBER +].
 
 p-n-mn := p-n-g & [GEND mas-neu].
-p-n-mf := p-s-mf+p-p-g & [GEND mas-fem].
+p-n-mf := p-s-mf+p-p-g & [GEND mas-fem, --ELLIPSIS-REF -].
 p-n-fn := p-n-g & [GEND fem-neu].
 p-n-m := p-n-mn & p-n-mf .
 p-n-f := p-s-f+p-p-mf & p-s-f+p-p-fn.
@@ -1652,7 +1654,7 @@ no_morph := morph_min.
 
 morph := morph_min & *diff-list*. 
 
-cardinal := numeral-value-type &
+cardinal := numeral-value-type & [ --ZERO-GEN adjunction ] &
 	    uniagr-type &
 	    morph-head-type & 
             region-type & 
@@ -1872,7 +1874,7 @@ mclass-type := *avm* & [mclass mclass].
  
 mclass := lr-infl-type & [ --POST-CLASS bool ].
 
-n-or-a-class := mclass & umlaut-type & uniagr-type.
+n-or-a-class := mclass & [ --PAIR-NOUN bool ] & umlaut-type & uniagr-type.
 
 card-class := mclass.
 
@@ -1898,7 +1900,7 @@ vclass-irr-no-ge := vclass-irr & [ p - ].
 
 ;; Restrict adjective-derived manner readings. Temporal particles such
 ;; as "schon" or "wieder" still combine with a fronted time predicate.
-aclass := n-or-a-class & [lr_inflected -, --POST-CLASS -].
+aclass := n-or-a-class & [lr_inflected -, --POST-CLASS -, --PAIR-NOUN -].
 
 aclass_+u := aclass & [u +].
 
@@ -1948,11 +1950,14 @@ dclass-ord := aclass.
 
 ; Noun classes (see DUDEN)
 
-nclass := n-or-a-class & [lr_inflected -] .
+nclass := n-or-a-class & [lr_inflected -, --JOIN-AFTER bool].
+;;; Ordinary endings distribute over a stem compound. An isolated
+;;; dictionary surface form has already been checked against its table.
+productive-nclass := nclass & [ --JOIN-AFTER - ].
 
 n-form-class := n-or-a-class & [lr_inflected +] .
 
-nclass-generic := nclass & [U -].
+nclass-generic := productive-nclass & [U -].
 
 nclass-sg-1 := nclass-m_n & [UNIAGR c-n-mn].
 
@@ -1960,24 +1965,24 @@ nclass-sg-2 := nclass-m_n & [UNIAGR c-n-m].
 
 nclass-sg-3 := nclass-f & [UNIAGR c-n-f].
 
-nclass-pl-1 := nclass.
+nclass-pl-1 := productive-nclass.
 
-nclass-pl-2 := nclass.
+nclass-pl-2 := productive-nclass.
 
 nclass-pl-3 := nclass_-u.
 
-nclass-pl-4 := nclass & [UNIAGR c-n-mn].
+nclass-pl-4 := productive-nclass & [UNIAGR c-n-mn].
 
 nclass-pl-5 := nclass_-u & [U -].
 
 
-nclass-m_n := nclass. 
-nclass-f := nclass. 
+nclass-m_n := productive-nclass.
+nclass-f := productive-nclass.
 
 
 ; Umlaut 
-nclass_+u := nclass & [U +].
-nclass_-u := nclass & [U -].
+nclass_+u := productive-nclass & [U +].
+nclass_-u := productive-nclass & [U -].
 
 
 
@@ -2011,7 +2016,7 @@ nclass-4 :=
 	    nclass-1+3+4+5 & 
 	    nclass-1+2+3+4.
 
-nclass-gen-pl-s := nclass-pl-5.
+nclass-gen-pl-s := nclass-pl-5 & [ --S-UNIT bool ].
 nclass-5 :=
             nclass-gen-pl-s &
 	    nclass-1+3+4+5.
@@ -2043,12 +2048,12 @@ nclass-7+9+10 := nclass-sg-3.
 
 nclass-1+2+3+4 := nclass-sg-1.  
 
-nclass-1+2+7+8 :=nclass.
+nclass-1+2+7+8 := productive-nclass.
 
 nclass-1+7+8 :=nclass-1+2+7+8.
 
 
-nclass-3+9 := nclass.
+nclass-3+9 := productive-nclass.
 
 nclass_+e := nclass-1+2+3+4.
 nclass_-e := nclass-1+2+3+4.
@@ -2285,10 +2290,10 @@ vx-sup-zu		:= vmorph-inf-head &
 
 
 ; Only the dictionary tables license these forms, including identity pairs.
-nclass-dict := nclass & [u -].
+nclass-dict := nclass & [u -, --JOIN-AFTER +].
 
 ;;; Explicit surface paradigm for multi-token nouns (Nicolai Kilian, LGPLLR).
-nclass-full-form := nclass & [ U -, --BASE-AGR *top* ].
+nclass-full-form := productive-nclass & [ U -, --BASE-AGR *top* ].
 nclass-hyphen := nclass-full-form.
 
 ;;; Invariant singular paradigms, e.g. des Absolutismus.
@@ -2302,3 +2307,19 @@ nclass-labor := nclass-e-plural & nclass_-u & nclass_-e.
 
 ;;; Service and its masculine compounds allow both genitive realizations.
 nclass-service := nclass-full-form & nclass-gen-pl-s & [ --BASE-AGR c-s-m ].
+
+;;; Unmarked plural after a measure numeral, regular -s genitive
+;;; and the existing marked -s plural remain available.
+nclass-money := nclass-full-form & nclass-gen-pl-s & [ --BASE-AGR nda-n-m, --S-UNIT - ].
+
+;;; Nominal paradigms with a shared singular and distinct plural options.
+nclass-only-s := nclass-5.
+nclass-strong-sg := nclass-1+3+4+5 & nclass_-u & nclass_-e.
+nclass-prinzip := nclass-1_-u_-e.
+nclass-korpus := nclass-full-form & [ --BASE-AGR c-s-n ].
+
+;;; Feminine singularia tantum have one invariant singular and no
+;;; plural exponent. Exclude the independent umlaut and zero-plural
+;;; paths even when the phonological shape would permit them.
+nclass-invariant-f-sg := nclass-7+9+10 & nclass_-u &
+ [ UNIAGR c-s-f, U - ].

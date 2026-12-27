@@ -162,7 +162,7 @@ assert len(SENTENCES) == len(set(SENTENCES))
 def quantified(mrs, noun):
     # Check the noun index and the qeq to its own label, including in
     # sentences with other quantifiers or multiple bare singulars.
-    nominal = re.search(re.escape(noun) + r'"?<[^>]*> LBL: (h\d+) ARG0: (x\d+)\b', mrs)
+    nominal = re.search(re.escape(noun) + r'"?<[^>]*> LBL: (h\d+) (?:CARG: "[^"]*" )?ARG0: (x\d+)\b', mrs)
     if not nominal:
         return False
     label, index = nominal.groups()

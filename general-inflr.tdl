@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -45,37 +45,41 @@
 ; Consonants w/o t,d,m,n
 %(letter-set  (!e bcfghjklpqrsvwxzß)) 
 
+;;; Include accented endings of foreign names in punctuation classes.
+;;; The inflectional vowel and consonant inventories stay unchanged.
 ; w/o .,!?;:
-%(letter-set (!. abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]+\)"'“”»«＂))
+%(letter-set (!. abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789_]+\)"'“”»«＂))
 
 ; w/o .,!?;:)
-%(letter-set (!b abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]+"'“”»«＂))
+%(letter-set (!b abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789_]+"'“”»«＂))
 
 ; w/o ,!?;:
-%(letter-set (!, abcdefghijklmnopqrstuvwxyzßäöüéà0123456789._–]+"'“”»«＂))
+%(letter-set (!, abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789._–]+"'“”»«＂))
 
 ;Alphanum 
-%(letter-set (!a abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_+))
+%(letter-set (!a abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789_+))
 
 ;-)
 %(letter-set (!g \)-–))
 
 ; Alphanum + . + '")]
-%(letter-set (!o abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_]\)"'.“”»«＂))
+%(letter-set (!o abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789_]\)"'.“”»«＂))
 
 ; Alphanum + .,!? + '")]
-%(letter-set (!p abcdefghijklmnopqrstuvwxyzßäöüéà0123456789,.?!]\)+"'))
+%(letter-set (!p abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789,.?!]\)+"'))
 
 ; Alphanum + .,!? + ] 
-%(letter-set (!q abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_,.?!]+))
+%(letter-set (!q abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789_,.?!]+))
 
-%(letter-set (!f abcdefghijklmnopqrstuvwxyzßäöüé0123456789"'\())
+; The placeholder stems of generic lexical items begin with an
+; underscore. A bracket on such a token still needs an overt rule.
+%(letter-set (!f abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789_"'\())
 
 ; !? 
 %(letter-set (!x ?!))
 
 ; Alphanum + ["'#=
-%(letter-set (!j abcdefghijklmnopqrstuvwxyzßäöüéà0123456789_["'#=+))
+%(letter-set (!j abcdefghijklmnopqrstuvwxyzßäöüéàáâãåæçèêëíìîïñóòôõøœúùûýÿćčłńřśšşžğı0123456789_["'#=+))
 
 %(letter-set  (!d dt)) 
 

@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -21,7 +21,7 @@ nf-pp-aux := nf-pp & nf-aux & [ --OVERT-FORM fin-sm ].
 head := 
 	--zu-type &
 	[--NONSGF-TPC *top*,
-	 --QUANTITY-ADV bool, --TIME-PRED bool, --DEPICTIVE bool,
+	 --CARD-GEN adjunction, --LENGTH-UNIT bool, --AFTER-LENGTH bool, --CARDINAL bool, --ATTR-ELL bool, --COMPARE-LEFT bool, --QUANTITY-ADV bool, --BARE-SCALE bool, --TIME-PRED bool, --DEPICTIVE bool,
 	 --TIME-FRONT bool,
 	 --V-INITIAL bool,
 	 --PP-EXTRA bool,
@@ -29,7 +29,7 @@ head :=
 	 --POST-TIME bool,
 	 --ADJ-PRD *top*,
 	 --VERBAL-PRD *top*,
-	 --PP-ADJ *top*,
+	 --PP-ADJ *top*, --STATE-ADJ bool,
 	 _V1-HD *top*,
 	 mod     *top*,
 	 v1      *top*,
@@ -72,19 +72,30 @@ cat :=
 	  [expl *diff-list* & [list 0-1-list],
 	   refl *diff-list* & [list 0-1-list]].
 
+;;; Allocate these cues only for the attributive and degree constructions.
+modifier-cue := *avm* &
+ [ --PLACE-EXTENT bool, --CALENDAR-START bool, --CALENDAR-DAY dom-range, --DATE-TAIL *top*, --NUMBER-END bool, --DURATION-START bool, --ELL-END bool, --GROUND-COMP bool, --GROUND-END bool, --BARE-CARD-GEN adjunction, --UNIT-COUNT bool, --COMPARE-EDGE bool, --ATTR-PRED *top*, --ATTR-LEXICAL bool, --AMOUNT-EDGE bool ].
+
+;;; Only nominal constructions need gender and modification evidence
+;;; for a potential null determiner.
+;;; Free bare states and topics can be arguments. They are not
+;;; ordinary spatial grounds in the alternating P constructions.
+nominal-cue := *avm* &
+ [ --TITLE-CASE *top*, --BARE-DAY bool, --DAY-NUM pn, --TIME-COUNT pn, --QUANT-TIME pn, --BARE-ELL bool, --ABSTRACT-START bool, --STATE-IN bool, --DANGER-IN bool, --TOPIC-OVER bool ] &
+ [ --UNCOUNTED bool, --ADJ-BARE-SG bool, --ADJ-REF bool, --ADJ-N-GENDER *top*, --ABSTRACT-MOD adjunction, --INDEPENDENT bool, --BARE-SG-GENDER *top* ].
+
 local-type := *avm*.
 
 local_min := 
 	     local-type & 
 	     [--GF-CONTRAST bool,
-              --LOCAL-HOST *top*,
+              --LOCAL-HOST bool,
 	      --COMPARISON *top*,
 	      --SUBJECT-ONLY bool,
-              --BINDER-PNG *top*,
+              --BINDER-PNG *top*, --OTHER-PNG *top*,
 	      --LOW-ADJ *top*,
 	      ADJ-ORTH token_case,
-              --ADJ-N-GENDER *top*,
-              --ABSTRACT-MOD adjunction, --BARE-SG-GENDER *top*, --ROLE-PN *top*,
+              --MOD-CUE *top*, --NOM-CUE *top*, --ROLE-PN *top*,
 	      cat cat_min,
 	      cont *avm*].
 
@@ -209,7 +220,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
-          [ --LOAD-EDGE bool, --MEASURE-BOUND bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
+          [ --LENGTH-EDGE bool, --LOAD-EDGE bool, --MEASURE-BOUND bool, --MEASURE-GEN bool, --COUNT-END bool, --SCALE-START bool, --OVERT-COUNT bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --RAISED-AP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,
@@ -286,7 +297,7 @@ stem-or-sign :=
 		[root -,
 		 poss-aff bool].
 
-restr-coll_min := *avm* & [ EMBEDDED-ONLY bool ].
+restr-coll_min := *avm* & [ --PERSON-NUMBER bool, EMBEDDED-ONLY bool, --DASH-ASIDE bool ].
 
 restr-coll_min1 := restr-coll_min &
 		   [ got-rpunct-msgpred bool ].

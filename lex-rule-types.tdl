@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -647,7 +647,6 @@ super-pers-passiv-lrule :=
 				  [loc [ cat [ head   passive-verb-head & 
 						      [subj    < saturated-ref-comp-noun-synsem & 
 								 [loc [ cat.head [ cas       struc-nom,
-										   mass-noun #erg-mass-noun,
 										   prd       #erg-prd
 											     ],
 									cont #erg-cont & [hook.index #i],
@@ -693,8 +692,7 @@ super-pers-passiv-lrule :=
 								     vcomp  #vcomp,
 								     ucomps #uc], 
 							       erg     < saturated-ref-comp-noun-synsem & 
-									 [loc [ cat [ head [ mass-noun #erg-mass-noun,
-											     prd       #erg-prd
+									 [loc [ cat [ head [ prd       #erg-prd
 												       ]
 											   ],
 										   cont #erg-cont
@@ -881,7 +879,6 @@ super-pers-dat-passive-lrule :=
 				       [loc [cat [ head   passive-verb-head & 
 							  [subj    < saturated-ref-comp-noun-synsem & 
 								     [loc [ cat.head [ cas       struc-nom,
-										       mass-noun #dat-mass-noun,
 										       prd       #dat-prd
 												 ],
 									    cont #dat-cont & [hook.index #i],
@@ -928,7 +925,6 @@ super-pers-dat-passive-lrule :=
 							  ucomps #uc, 
 							  subcat.list < saturated-ref-comp-noun-synsem & 
 									[loc [ cat [ head [ cas lex-dat,
-											    mass-noun #dat-mass-noun,
 											  prd       #dat-prd
 												]
 											  ],
@@ -1092,15 +1088,15 @@ participle-nerg-lrule-pp-2 :=
 			     erg-subtract-lrule-pp-2.
 
 
-participle-erg-rule :=
-		      participle-lrule & 
-		      [C-CONT [RELS <! !>, 
+participle-subject-result-rule :=
+		      participle-lrule &
+		      [C-CONT [RELS <! !>,
 			       HCONS <! !>],
 		       synsem [ loc [ cat [ head [subj < #erg >],
 					    subcat #adj-subcat
 						  ],
-				      CONT 
-					  [ hook [LTOP #l, 
+				      CONT
+					  [ hook [LTOP #l,
 						  XARG #ind,
 						  INDEX [--psv psv-,
 							 E  [perfective +]]]
@@ -1108,16 +1104,13 @@ participle-erg-rule :=
 					  ],
 				nonloc #nl
 				    ],
-		       ARGS < [synsem verb-synsem & 
+		       ARGS < [synsem verb-synsem &
 				      [loc [ cat [ head adjective-infl-verb-head &
 							[vform ppp-sm],
-						   subj   < #erg >,
+						   subj   < #erg & [ LOC.CONT.HOOK.INDEX #ind ] >,
 						   subcat #adj-subcat,
 						   vcomp  <>
 							  ],
-					     erg    < #erg & synsem &
-						      [ LOC.CONT.hook [ INDEX #ind ] ] 
-						      >, 
 					     cont.hook.ltop #l
 						 ],
 				       nonloc #nl & undef-nonlocs
@@ -1126,6 +1119,17 @@ participle-erg-rule :=
 				      ]
 			      >
 			      ].
+
+participle-erg-rule := participle-subject-result-rule &
+ [ ARGS < [ SYNSEM.LOC [ CAT.SUBJ #s, ERG #s ] ] > ].
+
+;;; Change of location with an agentive subject. Unlike a passive
+;;; participle, this preserves the subject and introduces no parg.
+participle-result-path-rule := participle-subject-result-rule &
+ [ ARGS < [ SYNSEM intrans-nerg-verb-synsem &
+             [ LOC [ CAT.AUXF sein-auxf, ERG < >,
+                     CONT.HOOK.INDEX.--STATE [ --PATH-OK +, --TRAVERSED +,
+                                                --RESULT-PATH +, --STATE-OK -, --COP-OK - ] ] ] ] > ].
 
 
 ;; der auszubildende Lehrling 
@@ -1663,20 +1667,20 @@ constr-lrule :=
 	       clex-lrule-type & 
 	       *constr-lrule*.
 
-card-infl-lrule := 
+card-infl-lrule := basic-card-inflection &
+ [ NEEDS-AFFIX -, MORPH.LIST.FIRST.STEM #st, ARGS.FIRST.MORPH.LIST.FIRST.STEM #st ].
+
+basic-card-inflection :=
 		   spell-lrule & 
 		   lexical-sign &
 		   lexical-nonloc-default &
 		   basic-punct-lrule &
-		   [needs-affix -,
-		    lr  [lr_inflected +],
+		   [lr  [lr_inflected +],
 		    synsem #ss & [loc.cont.key [pred card_rel]],
-		    morph <! [stem #st,
-			      head #h] !>,
+		    morph <! [head #h] !>,
 		    args < stem &
 			   [synsem #ss & [loc.uniagr #agr],
-			    morph <! [stem #st,
-				      head #h & 
+			    morph <! [head #h &
 					   cardinal & 
 					   [uniagr #agr]]!>]>].
 
@@ -1910,7 +1914,7 @@ adj-pos-flex-lrule :=
 
 adj-comp-lrule :=
 		 adj-lrule &
-                 [ SYNSEM.LOC.--COMPARISON #comparison ] &
+                 [ SYNSEM.LOC [ --COMPARISON #comparison, --MOD-CUE.--COMPARE-EDGE + ] ] &
 		 [synsem.loc.cont [key #key,
 				   hook [index #ev,
 					 ltop #t,
@@ -2018,7 +2022,7 @@ norm-adj-non-prd-lrule-comp :=
 ;; Inflection alone supplies no list separator. Punctuation suffixes
 ;; introduce a new right boundary. Leave final force underspecified.
 adj-inflr :=
-            [ SIGNPUNCT.RPUNCT.--COORD-SEP - ] &
+            [ SIGNPUNCT.RPUNCT no_punct_min & [ --COORD-SEP -, --OVERT-COMMA - ] ] &
 	    spell-lrule &
 	    basic-punct-lrule &
 	    lexical-sign &
@@ -2225,7 +2229,6 @@ pers-passiv-pp-lrule :=
 			       [loc [ cat [ head   passive-verb-head & 
 						   [subj < saturated-ref-comp-noun-synsem & 
 							   [loc [ cat.head [ cas       struc-nom,
-									     mass-noun #erg-mass-noun,
 									     prd       #erg-prd
 										       ],
 								  cont #erg-cont,
@@ -2269,8 +2272,7 @@ pers-passiv-pp-lrule :=
 						   vcomp  #vcomp & *vc-sp-eps-list*
 							  ],
 					     erg    < saturated-ref-comp-noun-synsem & 
-						      [loc [ cat [ head [ mass-noun #erg-mass-noun,
-									  prd       #erg-prd
+						      [loc [ cat [ head [ prd       #erg-prd
 										    ]
 									],
 							     cont #erg-cont

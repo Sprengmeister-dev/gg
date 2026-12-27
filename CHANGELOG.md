@@ -1,5 +1,15 @@
 # Changelog
 
+## GG 1337 · 2026-12-27
+
+Extend lexical coverage, verb frames, nominal and prepositional phrases,
+coordination, measures and calendar expressions. Add regression cases,
+lexical diagnostics and [news corpus measurements](docs/news-coverage.md).
+The reported measurements cover development snapshots. The final source
+revision has not undergone a full regression run or held-out evaluation.
+See [source notices](NOTICE.md) for the additional lexical resources.
+Independent changes by Nicolai Kilian.
+
 ## GG 1336 · 2026-12-19
 
 Derive [nominalized infinitives](docs/infinitive-conversion.md) from verbal

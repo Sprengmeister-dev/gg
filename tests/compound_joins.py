@@ -7,8 +7,11 @@ ROOT = Path(__file__).resolve().parents[1]
 TARGET = ROOT / 'compound-check-inflr.tdl'
 # These endings describe the selected families, not arbitrary input strings.
 SUFFIXES = ('ungs', 'heits', 'keits', 'schafts', 'itäts', 'ions')
-WITH_S = set('arbeit geburt geburtstag frühling verkehr abfahrt hochzeit liebe wissen leben'.split())
-WITHOUT_S = set('akku auto bahn buch büro computer daten fenster film foto glas haus kaffee schul software sprach stadt tür wasser zeit'.split())
+WITH_S = set('arbeit geburt geburtstag frühling verkehr abfahrt hochzeit liebe wissen leben '
+             'angriff bezirk zugang'.split())
+WITHOUT_S = set('akku auto bahn buch büro computer daten fenster film foto glas haus kaffee '
+                'schul software sprach stadt tür wasser zeit rad schuh kabel klima '
+                'gummi blech orgel salz feld haut haar'.split())
 
 
 def families():

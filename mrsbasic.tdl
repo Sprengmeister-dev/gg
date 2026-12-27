@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -28,7 +28,7 @@ modal-type := *avm* &
 ;;; ref-ind. Only refl_ind rules out an independent patient here.
 individual :=
 	     handle_or_individual &
-	     [ --BARE-LOAD bool, --DIRECT-PNC bool, --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool ] &
+	     [ --SPATIAL-GOAL bool, --SCALAR-THEME bool, --PHYSICAL-VALUE bool, --BARE-LOAD bool, --DIRECT-PNC bool, --TEMPORAL-POINT bool, --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool ] &
 	     --top-type &
 	     --bnd-type &
 	     sort-type &  [--sind *sort*,
@@ -55,10 +55,14 @@ anti:= mrs-thing.
 ;;; Private agreement for secondary predicates. Instantiate the record only
 ;;; on events that need it, leaving ordinary events underspecified.
 secondary-state := *avm* &
-    [ --STATE-HOLDER individual,
+    [ --PATH-OK bool, --TRAVERSED bool, --RESULT-PATH bool, --PATH-THEME *top*, --PRESENTED-VALUE bool, --STATE-HOLDER individual,
       --STATE-REQ bool,
       --STATE-OK bool,
       --COP-REQ bool, --COP-OK bool, --COGNITIVE-ADJ bool ].
+
+;;; A sport result identifies one state of the event. Only score
+;;; modifiers record the source of this state.
+score-annotation := secondary-state & [ --RESULT-ORIGIN string ].
 
 ;;; Manner of motion alone supplies no state for a copular host.
 motion-activity-state := secondary-state & [ --COP-OK - ].
@@ -71,7 +75,7 @@ free-dass-host := *avm* &
 event := 
 	 ref-ind-or-event & 
 	 e-type &
-	 [SF iforce, --STATE *top*, --DASS-HOST *top* ].
+	 [SF iforce, --STATE *top*, --DASS-HOST *top*, --RESULT-PRED *top* ].
 
 
 
@@ -153,7 +157,10 @@ pred-relation :=
 no_rel := mod-relation.
 
 ;; mass-unit is + if the noun can be used together with mass nouns "eine Stunde Zeit" "einen Liter Milch"
+;;; The measure and the measured reference are independent. In
+;;; coordination the head category is shared, but the indices are not.
 mass-unit-type := *avm* & [
+  mass-noun bool,
   mass-unit bool
   ].
 
@@ -310,14 +317,24 @@ reg-nom-rel := nom-rel.
 
 appos_rel := non_abstr_nom_rel_or_appos_rel.
 
-non_abstr_nom_rel := reg-nom-rel & 
+extent-class := *avm*.
+no-extent := extent-class.
+extent-dimension := extent-class.
+extent-span := extent-dimension.
+extent-time := extent-span.
+extent-length := extent-span.
+extent-weight := extent-dimension.
+
+non_abstr_nom_rel := reg-nom-rel &
+                     [ --UNIT-DIM extent-class, --CONTENT-MEASURE bool ] &
 		     non_abstr_nom_rel_or_adj_rel & 
 		     non_abstr_nom_rel_or_appos_rel.
 
 non_abstr_nom_rel_or_appos_rel := pred-type.
 
+threshold-nom-rel := non_abstr_nom_rel.
 pred-reg-nom-rel :=
-  non_abstr_nom_rel.
+  threshold-nom-rel.
 
 ;; eineinhalb Tage ungefähr
 pred-reg-nom-dim-rel :=
@@ -400,7 +417,7 @@ non_day_rel := temp_rel.
 
 *time_rel* := temp_rel.
 
-time_rel := *time_rel* &
+time_rel := threshold-nom-rel & *time_rel* &
 	    non_carg_rel.
 
 generic_time_rel := time_rel &
@@ -455,7 +472,7 @@ carg-type := *carg-type* & [CARG *top*].
 carg-rel := carg-type & non_abstr_nom_rel.
 
 named_ep := carg-rel &
-             [ PRED named_rel, --NAME-SOURCE token_trait ].
+             [ PRED named_rel, --NAME-SOURCE token_trait, --LEFT-NAME *top* ].
 
 
 
@@ -475,7 +492,14 @@ title_carg_rel := title_rel & carg-type.
 
 unk_rel := named_ep.
 
-currency_rel := non_abstr_nom_rel.
+measurable-unit-rel := non_abstr_nom_rel.
+currency_rel := measurable-unit-rel.
+physical-unit-rel := measurable-unit-rel & non_carg_rel &
+   [ ARG0.--PHYSICAL-VALUE + ].
+weight-unit-rel := physical-unit-rel & [ --UNIT-DIM extent-weight ].
+temperature-unit-rel := physical-unit-rel.
+temperature-degree-rel := gradual_rel & arg-2-rel &
+    [ PRED "measure_degree_rel", ARG2 ref-ind ].
 
 unk_currency_rel := currency_rel & carg-rel.
 
@@ -489,7 +513,7 @@ non_abstr_nom_rel_or_adj_rel := pred-type.
 ;;; A potential result is a property of a particular predicate.
 ;;; Coordinated adjectives share HEAD but keep distinct relations.
 adj-rel :=
-           [ --MOTION-RESULT bool ] &
+           [ --TEMPERATURE bool, --MOTION-RESULT bool, --EXTENT-DIM extent-class ] &
 	   arg-1-rel &
 	   dim_rel &
 	   non_abstr_nom_rel_or_adj_rel &
@@ -596,6 +620,10 @@ cop-id-rel := pred-relation &
 	       ARG1 ref-ind,
 	       ARG2 ref-ind ].
 
+
+member-of-rel := pred-relation & relational-adj-psort-type &
+    event-rel & arg-2-rel &
+    [ ARG0 [ E no_tam ], PRED "member_of_rel", ARG1 ref-ind, ARG2 ref-ind ].
 
 poss-rel := pred-relation &
 	    relational-adj-psort-type &
@@ -816,3 +844,4 @@ _als_p_sel_rel:= prep-sel-rel.
 
 ;;; Degree with an explicit judge (Nicolai Kilian, 2026-12-15, LGPLLR).
 judge-gradual-rel := gradual_rel & arg-2-rel & [ ARG2 ref-ind ].
+pair-unit-rel := measurable-unit-rel & non_carg_rel & [ ARG0.--PHYSICAL-VALUE + ].

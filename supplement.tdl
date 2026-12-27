@@ -1,4 +1,5 @@
 ;;; Additional reviewed German lexical signs. Nicolai Kilian, 2026-12-19.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 ;;; The class selects the argument structure. Particles are selected
 ;;; independently of position and inflection, including in the zu form.
@@ -1520,7 +1521,7 @@ vor-beginn-bare-mod := vor-time-bare-le &
  [ SYNSEM.LKEYS.--COMPKEY "_beginn_n_rel" ].
 
 vor-ende-bare-mod := vor-time-bare-le &
- [ SYNSEM.LKEYS.--COMPKEY "_ende_n_rel" ].
+ [ SYNSEM.LKEYS.--COMPKEY _ende_n_rel ].
 
 vor-einführung-bare-mod := vor-time-bare-le &
  [ SYNSEM.LKEYS.--COMPKEY "_einführung_n_rel" ].
@@ -1532,7 +1533,7 @@ seit-beginn-bare-mod := seit-time-bare-le &
  [ SYNSEM.LKEYS.--COMPKEY "_beginn_n_rel" ].
 
 seit-ende-bare-mod := seit-time-bare-le &
- [ SYNSEM.LKEYS.--COMPKEY "_ende_n_rel" ].
+ [ SYNSEM.LKEYS.--COMPKEY _ende_n_rel ].
 
 seit-einführung-bare-mod := seit-time-bare-le &
  [ SYNSEM.LKEYS.--COMPKEY "_einführung_n_rel" ].
@@ -1742,7 +1743,7 @@ heel-support-v := np-pp-verb-le &
 completion-support-p := fixed-support-le &
  [ MORPH.LIST.FIRST.STEM < "zu" >,
    SYNSEM.LKEYS [ KEYFORM completion-pform, --COMPAGR d-s-g,
-                  KEYREL _zu_p_sel_rel, --COMPKEY "_ende_n_rel" ] ].
+                  KEYREL _zu_p_sel_rel, --COMPKEY _ende_n_rel ] ].
 completion-support-v := np-pp-verb-le &
  [ MORPH.LIST.FIRST.STEM < "geh" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM completion-pform, --COMPOPT -, --SUBJOPT -,
@@ -1767,7 +1768,7 @@ in-treatment-pred := bare-state-pred-le &
 zu-ende-pred := bare-state-pred-le &
  [ MORPH.LIST.FIRST.STEM < "zu" >,
    SYNSEM [ LOC [ CONT.KEY zu-result-bare-rel, CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ],
-            LKEYS.--COMPKEY "_ende_n_rel" ] ].
+            LKEYS.--COMPKEY _ende_n_rel ] ].
 
 ;;; A change of location, also without a causing agent.
 overboard-go-v := np-pp-verb-le &
@@ -1882,4 +1883,3799 @@ vermoegen-ability-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vermögen" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-n, KEYREL "_vermögen_n_ability_rel",
                   KEYSORT property, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Parallel to letzt-pdat and nächst-pdat, restricted to singular time nouns.
+vorig-pdat := strong-det-next-le &
+ [ MORPH.LIST.FIRST.STEM < "vorig" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-g, KEYFORM +, KEYREL "_vorig_q_rel",
+                  MCLASS dclass-closed ],
+   TOKENS.+LIST *native-trait-list* ].
+
+process-durch-erhöhung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_erhöhung_n_rel" ].
+process-durch-entwicklung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_entwicklung_n_rel" ].
+process-durch-einführung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einführung_n_rel" ].
+process-durch-einsatz := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einsatz_n_rel" ].
+process-durch-aenderung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_aenderung_n_rel" ].
+process-durch-senkung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_senkung_n_rel" ].
+process-durch-prüfung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_prüfung_n_rel" ].
+process-durch-anwendung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_anwendung_n_rel" ].
+process-durch-sicherung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_sicherung_n_rel" ].
+process-durch-schaffung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_schaffung_n_rel" ].
+process-durch-verringerung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verringerung_n_rel" ].
+process-durch-ausbau := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ausbau_n_rel" ].
+process-durch-abbau := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_abbau_n_rel" ].
+process-durch-anpassung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_anpassung_n_rel" ].
+process-durch-steigerung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_steigerung_n_rel" ].
+process-durch-verbesserung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verbesserung_n_rel" ].
+process-durch-abschaffung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_abschaffung_n_rel" ].
+process-durch-reduzierung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_reduzierung_n_rel" ].
+process-durch-behandlung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_behandlung_n_rel" ].
+process-durch-erweiterung := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_erweiterung_n_rel" ].
+process-durch-aufbau := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_aufbau_n_rel" ].
+process-durch-installation := process-durch-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_installation_n_rel" ].
+operating-bei-motor := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_motor_n_rel" ].
+operating-bei-maschine := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_maschine_n_rel" ].
+operating-bei-generator := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_generator_n_rel" ].
+operating-bei-heizung := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_heizung_n_rel" ].
+operating-bei-fernseher := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_fernseher_n_rel" ].
+operating-bei-radio := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_radio_n_rel" ].
+operating-bei-kamera := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kamera_n_rel" ].
+operating-bei-computer := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_computer_n_rel" ].
+operating-bei-klimaanlage := operating-bei-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_klimaanlage_n_rel" ].
+broken-wegen-motor := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_motor_n_rel" ].
+broken-wegen-maschine := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_maschine_n_rel" ].
+broken-wegen-generator := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_generator_n_rel" ].
+broken-wegen-batterie := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_batterie_n_rel" ].
+broken-wegen-heizung := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_heizung_n_rel" ].
+broken-wegen-fernseher := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_fernseher_n_rel" ].
+broken-wegen-radio := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_radio_n_rel" ].
+broken-wegen-mikrofon := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_mikrofon_n_rel" ].
+broken-wegen-kamera := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kamera_n_rel" ].
+broken-wegen-computer := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_computer_n_rel" ].
+broken-wegen-bildschirm := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bildschirm_n_rel" ].
+broken-wegen-getriebe := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_getriebe_n_rel" ].
+broken-wegen-klimaanlage := broken-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_klimaanlage_n_rel" ].
+faulty-wegen-motor := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_motor_n_rel" ].
+faulty-wegen-maschine := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_maschine_n_rel" ].
+faulty-wegen-generator := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_generator_n_rel" ].
+faulty-wegen-batterie := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_batterie_n_rel" ].
+faulty-wegen-heizung := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_heizung_n_rel" ].
+faulty-wegen-fernseher := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_fernseher_n_rel" ].
+faulty-wegen-radio := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_radio_n_rel" ].
+faulty-wegen-mikrofon := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_mikrofon_n_rel" ].
+faulty-wegen-kamera := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kamera_n_rel" ].
+faulty-wegen-computer := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_computer_n_rel" ].
+faulty-wegen-bildschirm := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bildschirm_n_rel" ].
+faulty-wegen-getriebe := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_getriebe_n_rel" ].
+faulty-wegen-klimaanlage := faulty-wegen-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_klimaanlage_n_rel" ].
+
+;;; A comparison with a monetary threshold scopes over the amount NP.
+;;; It cannot modify arbitrary degrees, events, or unquantified nominals.
+more-than-amount := amount-bound-le &
+ [ MORPH.LIST.FIRST.STEM < "mehr", "als" >,
+   SYNSEM.LKEYS [ KEYREL "_mehr+als_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+less-than-amount := amount-bound-le &
+ [ MORPH.LIST.FIRST.STEM < "weniger", "als" >,
+   SYNSEM.LKEYS [ KEYREL "_weniger+als_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Reviewed transitive frames and alternations. Every particle selects a
+;;; VCOMP and is interpreted with its base, including in verb-final order.
+verwalten-a-frame := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "verwalt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verwalten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+goutieren-a-frame := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "goutier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_goutieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+emulieren-a-frame := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "emulier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_emulieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+betiteln-a-frame := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "betitel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_betiteln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unterteilen-a-frame := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "unterteil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_unterteilen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bündeln-a-frame := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bündel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_bündeln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+sichten-a-frame := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sicht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_sichten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unterschlagen-a-frame := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "unterschlag" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_unterschlagen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abbilden-a-frame := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bild" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+bilden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abwehren-a-frame := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wehr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+wehren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abkühlen-a-frame := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kühl" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+kühlen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abstreiten-a-frame := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "streit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+streiten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorspiegeln-ad-frame := ditrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "spiegel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -, --VCOMPFORM vor-sp-form, --VCOMPKEY "_vor_x_sel_rel",
+                  KEYREL "_vor+spiegeln_v_n-a-d-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+abkühlen-s-frame := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kühl" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel",
+                  KEYREL "_ab+kühlen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ausrücken-s-frame := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rück" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                  KEYREL "_aus+rücken_v_n-sein_rel",
+                  KEYSORT move_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ticken-i-frame := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "tick" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_ticken_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+galoppieren-i-frame := path-intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "galoppier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM sein-auxf,
+                  KEYREL "_galoppieren_v_n-sein_rel",
+                  KEYSORT move_sit, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+mitunter-adverb := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "mitunter" >,
+   SYNSEM.LKEYS [ KEYREL "_mitunter_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+eigens-adverb := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "eigens" >,
+   SYNSEM.LKEYS [ KEYREL "_eigens_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+durchwegs-adverb := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "durchwegs" >,
+   SYNSEM.LKEYS [ KEYREL "_durchwegs_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorspiegeln-a-frame := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "spiegel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM vor-sp-form,
+                  --VCOMPKEY "_vor_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_vor+spiegeln_v_n-a-haben_rel",
+                  KEYSORT communicat_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+score-mit-gewinnen := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_gewinnen_v_n-haben_rel" ].
+score-mit-verlieren := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verlieren_v_n-haben_rel" ].
+score-mit-spielen := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_spielen_v_n-haben_rel" ].
+score-mit-siegen := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_siegen_v_n-haben_rel" ].
+score-mit-enden := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_enden_v_n-haben_rel" ].
+score-mit-gewinnen-n-a-lex := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_gewinnen_v_n-a-haben_rel" ].
+score-mit-verlieren-n-a-lex := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verlieren_v_n-a-haben_rel" ].
+score-mit-spielen-n-gegen-lex := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_spielen_v_n-gegen-haben_rel" ].
+score-mit-verlieren-n-gegen-lex := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verlieren_v_n-gegen-haben_rel" ].
+score-mit-siegen-n-gegen-lex := score-mit-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_siegen_v_n-gegen-haben_rel" ].
+
+stehen-score := score-state-le &
+ [ MORPH.LIST.FIRST.STEM < "steh" >,
+   SYNSEM.LKEYS [ KEYREL "_stehen_v_score_rel", KEYSORT situation,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+oder-bare-pair := bare-alternative-le &
+ [ MORPH.LIST.FIRST.STEM < "oder" >,
+   SYNSEM.LKEYS [ KEYREL "_oder_coord_rel", KEYSORT anything, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+und-bare-pair := bare-pair-le &
+ [ MORPH.LIST.FIRST.STEM < "und" >,
+   SYNSEM.LKEYS [ KEYREL "_und_coord_rel", KEYSORT anything, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The neuter item reading contrasts with masculine Teil 'portion'.
+;;; A lexicalized hairpiece has its own predicate and fixed gender.
+teil-piece-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Teil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_teil_n_piece_rel",
+                  KEYSORT thing, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+haarteil-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Haarteil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_haarteil_n_rel",
+                  KEYSORT thing, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Reviewed indeclinable place modifiers. See docs/news-coverage.md.
+place-alfelder := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Alfelder" >, SYNSEM.LKEYS.KEYREL "_alfelder_a_rel" ].
+place-allensbacher := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Allensbacher" >, SYNSEM.LKEYS.KEYREL "_allensbacher_a_rel" ].
+place-bamberger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Bamberger" >, SYNSEM.LKEYS.KEYREL "_bamberger_a_rel" ].
+place-basler := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Basler" >, SYNSEM.LKEYS.KEYREL "_basler_a_rel" ].
+place-bautzener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Bautzener" >, SYNSEM.LKEYS.KEYREL "_bautzener_a_rel" ].
+place-bayreuther := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Bayreuther" >, SYNSEM.LKEYS.KEYREL "_bayreuther_a_rel" ].
+place-bochumer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Bochumer" >, SYNSEM.LKEYS.KEYREL "_bochumer_a_rel" ].
+place-bostoner := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Bostoner" >, SYNSEM.LKEYS.KEYREL "_bostoner_a_rel" ].
+place-bottroper := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Bottroper" >, SYNSEM.LKEYS.KEYREL "_bottroper_a_rel" ].
+place-brokdorfer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Brokdorfer" >, SYNSEM.LKEYS.KEYREL "_brokdorfer_a_rel" ].
+place-burgdorfer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Burgdorfer" >, SYNSEM.LKEYS.KEYREL "_burgdorfer_a_rel" ].
+place-buxtehuder := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Buxtehuder" >, SYNSEM.LKEYS.KEYREL "_buxtehuder_a_rel" ].
+place-boeblinger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Böblinger" >, SYNSEM.LKEYS.KEYREL "_böblinger_a_rel" ].
+place-buedelsdorfer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Büdelsdorfer" >, SYNSEM.LKEYS.KEYREL "_büdelsdorfer_a_rel" ].
+place-chemnitzer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Chemnitzer" >, SYNSEM.LKEYS.KEYREL "_chemnitzer_a_rel" ].
+place-clevelander := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Clevelander" >, SYNSEM.LKEYS.KEYREL "_clevelander_a_rel" ].
+place-coburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Coburger" >, SYNSEM.LKEYS.KEYREL "_coburger_a_rel" ].
+place-darmstaedter := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Darmstädter" >, SYNSEM.LKEYS.KEYREL "_darmstädter_a_rel" ].
+place-deidesheimer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Deidesheimer" >, SYNSEM.LKEYS.KEYREL "_deidesheimer_a_rel" ].
+place-dorstener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Dorstener" >, SYNSEM.LKEYS.KEYREL "_dorstener_a_rel" ].
+place-dresdener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Dresdener" >, SYNSEM.LKEYS.KEYREL "_dresdener_a_rel" ].
+place-dresdner := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Dresdner" >, SYNSEM.LKEYS.KEYREL "_dresdner_a_rel" ].
+place-dubliner := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Dubliner" >, SYNSEM.LKEYS.KEYREL "_dubliner_a_rel" ].
+place-duisburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Duisburger" >, SYNSEM.LKEYS.KEYREL "_duisburger_a_rel" ].
+place-durlacher := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Durlacher" >, SYNSEM.LKEYS.KEYREL "_durlacher_a_rel" ].
+place-eschborner := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Eschborner" >, SYNSEM.LKEYS.KEYREL "_eschborner_a_rel" ].
+place-filderstaedter := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Filderstädter" >, SYNSEM.LKEYS.KEYREL "_filderstädter_a_rel" ].
+place-freiberger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Freiberger" >, SYNSEM.LKEYS.KEYREL "_freiberger_a_rel" ].
+place-freiburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Freiburger" >, SYNSEM.LKEYS.KEYREL "_freiburger_a_rel" ].
+place-friedrichshafener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Friedrichshafener" >, SYNSEM.LKEYS.KEYREL "_friedrichshafener_a_rel" ].
+place-fuldaer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Fuldaer" >, SYNSEM.LKEYS.KEYREL "_fuldaer_a_rel" ].
+place-germersheimer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Germersheimer" >, SYNSEM.LKEYS.KEYREL "_germersheimer_a_rel" ].
+place-grasbrunner := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Grasbrunner" >, SYNSEM.LKEYS.KEYREL "_grasbrunner_a_rel" ].
+place-gummersbacher := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Gummersbacher" >, SYNSEM.LKEYS.KEYREL "_gummersbacher_a_rel" ].
+place-hanauer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Hanauer" >, SYNSEM.LKEYS.KEYREL "_hanauer_a_rel" ].
+place-heidenheimer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Heidenheimer" >, SYNSEM.LKEYS.KEYREL "_heidenheimer_a_rel" ].
+place-helmstedter := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Helmstedter" >, SYNSEM.LKEYS.KEYREL "_helmstedter_a_rel" ].
+place-hildesheimer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Hildesheimer" >, SYNSEM.LKEYS.KEYREL "_hildesheimer_a_rel" ].
+place-hornberger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Hornberger" >, SYNSEM.LKEYS.KEYREL "_hornberger_a_rel" ].
+place-ibbenbuerener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Ibbenbürener" >, SYNSEM.LKEYS.KEYREL "_ibbenbürener_a_rel" ].
+place-ilmenauer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Ilmenauer" >, SYNSEM.LKEYS.KEYREL "_ilmenauer_a_rel" ].
+place-jenaer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Jenaer" >, SYNSEM.LKEYS.KEYREL "_jenaer_a_rel" ].
+place-johannesburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Johannesburger" >, SYNSEM.LKEYS.KEYREL "_johannesburger_a_rel" ].
+place-juelicher := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Jülicher" >, SYNSEM.LKEYS.KEYREL "_jülicher_a_rel" ].
+place-kasseler := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Kasseler" >, SYNSEM.LKEYS.KEYREL "_kasseler_a_rel" ].
+place-krefelder := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Krefelder" >, SYNSEM.LKEYS.KEYREL "_krefelder_a_rel" ].
+place-landauer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Landauer" >, SYNSEM.LKEYS.KEYREL "_landauer_a_rel" ].
+place-leipziger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Leipziger" >, SYNSEM.LKEYS.KEYREL "_leipziger_a_rel" ].
+place-leverkusener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Leverkusener" >, SYNSEM.LKEYS.KEYREL "_leverkusener_a_rel" ].
+place-lilienthaler := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Lilienthaler" >, SYNSEM.LKEYS.KEYREL "_lilienthaler_a_rel" ].
+place-limburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Limburger" >, SYNSEM.LKEYS.KEYREL "_limburger_a_rel" ].
+place-lindauer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Lindauer" >, SYNSEM.LKEYS.KEYREL "_lindauer_a_rel" ].
+place-linzer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Linzer" >, SYNSEM.LKEYS.KEYREL "_linzer_a_rel" ].
+place-ludwigsburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Ludwigsburger" >, SYNSEM.LKEYS.KEYREL "_ludwigsburger_a_rel" ].
+place-luganer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Luganer" >, SYNSEM.LKEYS.KEYREL "_luganer_a_rel" ].
+place-luxemburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Luxemburger" >, SYNSEM.LKEYS.KEYREL "_luxemburger_a_rel" ].
+place-luebecker := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Lübecker" >, SYNSEM.LKEYS.KEYREL "_lübecker_a_rel" ].
+place-madrider := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Madrider" >, SYNSEM.LKEYS.KEYREL "_madrider_a_rel" ].
+place-mainzer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Mainzer" >, SYNSEM.LKEYS.KEYREL "_mainzer_a_rel" ].
+place-marburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Marburger" >, SYNSEM.LKEYS.KEYREL "_marburger_a_rel" ].
+place-marler := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Marler" >, SYNSEM.LKEYS.KEYREL "_marler_a_rel" ].
+place-memminger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Memminger" >, SYNSEM.LKEYS.KEYREL "_memminger_a_rel" ].
+place-moenchengladbacher := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Mönchengladbacher" >, SYNSEM.LKEYS.KEYREL "_mönchengladbacher_a_rel" ].
+place-muenchener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Münchener" >, SYNSEM.LKEYS.KEYREL "_münchener_a_rel" ].
+place-neckarsulmer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Neckarsulmer" >, SYNSEM.LKEYS.KEYREL "_neckarsulmer_a_rel" ].
+place-neusser := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Neusser" >, SYNSEM.LKEYS.KEYREL "_neusser_a_rel" ].
+place-oberpfaelzer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Oberpfälzer" >, SYNSEM.LKEYS.KEYREL "_oberpfälzer_a_rel" ].
+place-oldenburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Oldenburger" >, SYNSEM.LKEYS.KEYREL "_oldenburger_a_rel" ].
+place-oranienburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Oranienburger" >, SYNSEM.LKEYS.KEYREL "_oranienburger_a_rel" ].
+place-pariser := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Pariser" >, SYNSEM.LKEYS.KEYREL "_pariser_a_rel" ].
+place-pekinger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Pekinger" >, SYNSEM.LKEYS.KEYREL "_pekinger_a_rel" ].
+place-petersburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Petersburger" >, SYNSEM.LKEYS.KEYREL "_petersburger_a_rel" ].
+place-prenzlauer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Prenzlauer" >, SYNSEM.LKEYS.KEYREL "_prenzlauer_a_rel" ].
+place-ratinger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Ratinger" >, SYNSEM.LKEYS.KEYREL "_ratinger_a_rel" ].
+place-ravensburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Ravensburger" >, SYNSEM.LKEYS.KEYREL "_ravensburger_a_rel" ].
+place-redmonder := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Redmonder" >, SYNSEM.LKEYS.KEYREL "_redmonder_a_rel" ].
+place-reinacher := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Reinacher" >, SYNSEM.LKEYS.KEYREL "_reinacher_a_rel" ].
+place-richmonder := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Richmonder" >, SYNSEM.LKEYS.KEYREL "_richmonder_a_rel" ].
+place-rostocker := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Rostocker" >, SYNSEM.LKEYS.KEYREL "_rostocker_a_rel" ].
+place-salzburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Salzburger" >, SYNSEM.LKEYS.KEYREL "_salzburger_a_rel" ].
+place-schanghaier := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Schanghaier" >, SYNSEM.LKEYS.KEYREL "_schanghaier_a_rel" ].
+place-schwandorfer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Schwandorfer" >, SYNSEM.LKEYS.KEYREL "_schwandorfer_a_rel" ].
+place-schweinfurter := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Schweinfurter" >, SYNSEM.LKEYS.KEYREL "_schweinfurter_a_rel" ].
+place-schweriner := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Schweriner" >, SYNSEM.LKEYS.KEYREL "_schweriner_a_rel" ].
+place-seouler := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Seouler" >, SYNSEM.LKEYS.KEYREL "_seouler_a_rel" ].
+place-shanghaier := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Shanghaier" >, SYNSEM.LKEYS.KEYREL "_shanghaier_a_rel" ].
+place-siegener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Siegener" >, SYNSEM.LKEYS.KEYREL "_siegener_a_rel" ].
+place-sinsheimer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Sinsheimer" >, SYNSEM.LKEYS.KEYREL "_sinsheimer_a_rel" ].
+place-starnberger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Starnberger" >, SYNSEM.LKEYS.KEYREL "_starnberger_a_rel" ].
+place-suhler := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Suhler" >, SYNSEM.LKEYS.KEYREL "_suhler_a_rel" ].
+place-teheraner := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Teheraner" >, SYNSEM.LKEYS.KEYREL "_teheraner_a_rel" ].
+place-teltower := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Teltower" >, SYNSEM.LKEYS.KEYREL "_teltower_a_rel" ].
+place-unterschleissheimer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Unterschleißheimer" >, SYNSEM.LKEYS.KEYREL "_unterschleißheimer_a_rel" ].
+place-walldorfer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Walldorfer" >, SYNSEM.LKEYS.KEYREL "_walldorfer_a_rel" ].
+place-walliser := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Walliser" >, SYNSEM.LKEYS.KEYREL "_walliser_a_rel" ].
+place-wetzlarer := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Wetzlarer" >, SYNSEM.LKEYS.KEYREL "_wetzlarer_a_rel" ].
+place-wittener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Wittener" >, SYNSEM.LKEYS.KEYREL "_wittener_a_rel" ].
+place-wolfener := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Wolfener" >, SYNSEM.LKEYS.KEYREL "_wolfener_a_rel" ].
+place-wunsiedler := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Wunsiedler" >, SYNSEM.LKEYS.KEYREL "_wunsiedler_a_rel" ].
+place-wuerzburger := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Würzburger" >, SYNSEM.LKEYS.KEYREL "_würzburger_a_rel" ].
+
+;;; Place attribute, resident, and food are distinct lexical signs.
+hamburger-person-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hamburger" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_hamburger_n_person_rel",
+                  KEYSORT human, MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hamburger-food-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hamburger" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_hamburger_n_food_rel",
+                  KEYSORT food, MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hamburger-food-s-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hamburger" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-p-g, KEYREL "_hamburger_n_food_rel",
+                  KEYSORT food, MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Comparative stems use the same lemmata as positive attributives.
+unter-isect := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unter" >,
+   SYNSEM.LKEYS [ KEYREL "_unter_a_rel",
+                    KEYSORT anything,
+                    MCLASS aclass_-u_-c ],
+   TOKENS.+LIST *native-trait-list* ].
+
+scharf_sadx-adjd-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "scharf" >,
+   SYNSEM.LKEYS [ KEYREL "_scharf_a_rel",
+                    KEYSORT anything,
+                    MCLASS aclass_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+arg_sadx-adjd := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "arg" >,
+   SYNSEM.LKEYS [ KEYREL "_arg_a_rel",
+                    MCLASS aclass_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+grob_sadx-adjd := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "grob" >,
+   SYNSEM.LKEYS [ KEYREL "_grob_a_rel",
+                    MCLASS aclass_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+scharf_sadx-adjd := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "scharf" >,
+   SYNSEM.LKEYS [ KEYREL "_scharf_a_rel",
+                    MCLASS aclass_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A singular quantifier selects a mass-compatible nominal projection.
+all-singular-d := det-le & [ SYNSEM.LOC.CAT.--BARE-ARG + ] &
+ [ MORPH.LIST.FIRST.STEM < "all" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g,
+                    KEYFORM *top*,
+                    KEYREL "_all_q_rel",
+                    KEYSORT anything,
+                    MCLASS dclass-closed ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hundert-piat := weak-det-le &
+ [ MORPH.LIST.FIRST.STEM < "hundert" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g,
+                    KEYFORM +,
+                    KEYREL "_hunderte_q_rel",
+                    MCLASS dclass-closed ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hunderte-pl := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "hundert" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-p-n, KEYREL "_hunderte_n_rel",
+                    KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zehntausend-piat := weak-det-le &
+ [ MORPH.LIST.FIRST.STEM < "zehntausend" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g,
+                    KEYFORM +,
+                    KEYREL "_zehntausende_q_rel",
+                    MCLASS dclass-closed ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zehntausende-pl := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "zehntausend" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-p-n, KEYREL "_zehntausende_n_rel",
+                    KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hunderttausend-piat := weak-det-le &
+ [ MORPH.LIST.FIRST.STEM < "hunderttausend" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g,
+                    KEYFORM +,
+                    KEYREL "_hunderttausende_q_rel",
+                    MCLASS dclass-closed ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hunderttausende-pl := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "hunderttausend" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-p-n, KEYREL "_hunderttausende_n_rel",
+                    KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+tausend-piat := weak-det-le &
+ [ MORPH.LIST.FIRST.STEM < "tausend" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g,
+                    KEYFORM +,
+                    KEYREL "_tausende_q_rel",
+                    MCLASS dclass-closed ],
+   TOKENS.+LIST *native-trait-list* ].
+
+tausende-pl := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "tausend" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-p-n, KEYREL "_tausende_n_rel",
+                    KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+oberhalb-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "oberhalb" >,
+   SYNSEM.LKEYS [ --COMPAGR g-n-g,
+                    KEYREL oberhalb_rel,
+                    KEYSORT any-adj,
+                    MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unterhalb-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "unterhalb" >,
+   SYNSEM.LKEYS [ --COMPAGR g-n-g,
+                    KEYREL unterhalb_rel,
+                    KEYSORT any-adj,
+                    MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aufseiten-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "aufseiten" >,
+   SYNSEM.LKEYS [ --COMPAGR g-n-g,
+                    KEYREL aufseiten_rel,
+                    KEYSORT any-adj,
+                    MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vonseiten-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "vonseiten" >,
+   SYNSEM.LKEYS [ --COMPAGR g-n-g,
+                    KEYREL vonseiten_rel,
+                    KEYSORT any-adj,
+                    MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Additional verb senses. The notation of separated predicates is
+;;; retained in both clause orders. Optional objects belong only to
+;;; the indicated senses. See the minimal pairs in tests/news_verbs.py.
+
+news-an-spannen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "spann" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+spannen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-ordnen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "ordn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+ordnen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-orten-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "ort" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_orten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-um-stellen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stell" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM um-sp-form, --VCOMPKEY "_um_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_um+stellen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-schocken-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schock" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schocken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ab-schwächen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schwäch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+schwächen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-aus-rollen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "roll" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+rollen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-bauen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+bauen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-nach-holen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "hol" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM nach-sp-form, --VCOMPKEY "_nach_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nach+holen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-aus-rauben-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "raub" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+rauben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-heilen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "heil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_heilen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-fest-kleben-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kleb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM fest-sp-form, --VCOMPKEY "_fest_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_fest+kleben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zurück-kaufen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kauf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zurueck-sp-form, --VCOMPKEY "_zurueck_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zurück+kaufen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-wieder-wählen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wähl" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM wieder-sp-form, --VCOMPKEY "_wieder_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_wieder+wählen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-fachen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "fach" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+fachen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-aus-leben-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "leb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+leben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ein-bürgern-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bürger" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+bürgern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ein-schulen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schul" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+schulen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-mit-führen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "führ" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM mit-sp-form, --VCOMPKEY "_mit_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_mit+führen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-foulen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "foul" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_foulen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-fluten-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "flut" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_fluten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-queren-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "quer" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_queren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-erahnen-a := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "erahn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_erahnen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-überrollen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "überroll" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_überrollen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-transferieren-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "transferier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_transferieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-verbilligen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verbillig" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verbilligen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-synchronisieren-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "synchronisier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_synchronisieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zerkratzen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "zerkratz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_zerkratzen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-umringen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "umring" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_umringen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-verpatzen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verpatz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verpatzen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-annektieren-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "annektier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_annektieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-posten-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "post" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_posten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-posten-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "post" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_posten_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-twittern-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "twitter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_twittern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-twittern-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "twitter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_twittern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-streamen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stream" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_streamen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-streamen-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stream" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_streamen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-nach-legen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "leg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM nach-sp-form, --VCOMPKEY "_nach_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nach+legen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-nach-legen-i := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "leg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM nach-sp-form, --VCOMPKEY "_nach_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nach+legen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-wüten-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wüt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_wüten_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-gegen-steuern-i := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "steuer" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM gegen-sp-form, --VCOMPKEY "_gegen_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_gegen+steuern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-schwächeln-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schwächel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schwächeln_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-scherzen-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "scherz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_scherzen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-glitzern-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "glitzer" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_glitzern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-auf-atmen-i := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "atm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+atmen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-mit-reden-i := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "red" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM mit-sp-form, --VCOMPKEY "_mit_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_mit+reden_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-witzeln-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "witzel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_witzeln_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-grätschen-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "grätsch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_grätschen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-pausieren-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "pausier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_pausieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-posieren-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "posier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_posieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-debütieren-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "debütier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_debütieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-koalieren-i := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "koalier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_koalieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ab-rutschen-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rutsch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel",
+                  KEYREL "_ab+rutschen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-stranden-s := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "strand" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_stranden_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-aus-rasten-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rast" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                  KEYREL "_aus+rasten_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ab-rücken-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rück" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel",
+                  KEYREL "_ab+rücken_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-erblühen-s := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "erblüh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_erblühen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-entgleisen-s := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "entgleis" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_entgleisen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-schulden-ad := ditrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schuld" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT +, KEYFORM haben-auxf,
+                  KEYREL "_schulden_v_n-a-d-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zu-fügen-ad := ditrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "füg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -, --VCOMPFORM zu-sp-form, --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+fügen_v_n-a-d-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zu-fügen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "füg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zu-sp-form, --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+fügen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-vertrauen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "vertrau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+vertrauen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zu-sprechen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sprech" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zu-sp-form, --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+sprechen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-vertrauen-ad := ditrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "vertrau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+vertrauen_v_n-a-d-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zu-sprechen-ad := ditrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sprech" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -, --VCOMPFORM zu-sp-form, --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+sprechen_v_n-a-d-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-bei-treten-ds := trans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "tret" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --COMPAGR d-n-g, --VCOMPFORM bei-sp-form, --VCOMPKEY "_bei_x_sel_rel", KEYFORM sein-auxf,
+                  KEYREL "_bei+treten_v_n-d-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-gedulden-r := intrans-refl-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geduld" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPAGR a-n-g,
+                  KEYREL "_gedulden_v_n-refl-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-verneigen-r := intrans-refl-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verneig" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPAGR a-n-g,
+                  KEYREL "_verneigen_v_n-refl-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-jähren-r := intrans-refl-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "jähr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPAGR a-n-g,
+                  KEYREL "_jähren_v_n-refl-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ein-pendeln-r := intrans-refl-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "pendel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPAGR a-n-g, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel",
+                  KEYREL "_ein+pendeln_v_n-refl-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-auf-greifen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "greif" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+greifen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-denken-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "denk" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+denken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-um-fahren-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "fahr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM um-sp-form, --VCOMPKEY "_um_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_um+fahren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-treiben-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "treib" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+treiben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zurück-lassen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lass" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zurueck-sp-form, --VCOMPKEY "_zurueck_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zurück+lassen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-an-schreien-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schrei" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+schreien_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ab-wenden-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wend" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+wenden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-aus-stoßen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stoß" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+stoßen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-unterlassen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "unterlass" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_unterlassen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-überfallen-a := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "überfall" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_überfallen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-umfahren-a := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "umfahr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_umfahren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-auf-fahren-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "fahr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+fahren_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-zusammen-stoßen-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stoß" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM zusammen-sp-form, --VCOMPKEY "_zusammen_x_sel_rel",
+                  KEYREL "_zusammen+stoßen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-weiter-laufen-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lauf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM weiter-sp-form, --VCOMPKEY "_weiter_x_sel_rel",
+                  KEYREL "_weiter+laufen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-ein-schreiten-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schreit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel",
+                  KEYREL "_ein+schreiten_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-voran-kommen-s := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM voran-sp-form, --VCOMPKEY "_voran_x_sel_rel",
+                  KEYREL "_voran+kommen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-mit-helfen-i := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "helf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM mit-sp-form, --VCOMPKEY "_mit_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_mit+helfen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Material readings are singular. Where a count reading has its own
+;;; sort, gender or inflection, it remains independently selectable.
+
+material-beton-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Beton" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_beton-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-wolle-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wolle" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_wolle-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-samt-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Samt" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_samt-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-pappe-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Pappe" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_pappe-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-ton-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ton" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_ton-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-keramik-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Keramik" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_keramik-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-bronze-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bronze" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_bronze-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-stein-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Stein" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_stein-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-graphit-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Graphit" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_graphit-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-kork-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kork" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_kork-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-granulat-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Granulat" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_granulat-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-stahlbeton-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Stahlbeton" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_stahlbeton-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-schaumstoff-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schaumstoff" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_schaumstoff-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-pappmaché-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Pappmaché" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_pappmaché-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-kautschuk-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kautschuk" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_kautschuk-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+material-cellulose-n := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Cellulose" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_cellulose-substance_n_rel",
+                  KEYSORT substance, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-heraus-ziehen-a := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "zieh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM heraus-sp-form, --VCOMPKEY "_heraus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_heraus+ziehen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Proper names and nominal senses independent of an imperative stem.
+;;; Twitter and Stream must retain the original upper-case token.
+news-twitter-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Twitter" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Twitter" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+news-stream-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Stream" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_stream_n_rel",
+                  KEYSORT information_poly, MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+news-nord-stream-name := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Nord", "Stream" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYTAG "Nord Stream" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ],
+                  [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+more-than-cardinal := cardinal-bound-le &
+ [ SYNSEM.LOC.--MOD-CUE.--UNIT-COUNT - ] &
+ [ MORPH.LIST.FIRST.STEM < "mehr", "als" >,
+   SYNSEM.LKEYS [ KEYREL "_mehr+als_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+less-than-cardinal := cardinal-bound-le &
+ [ SYNSEM.LOC.--MOD-CUE.--UNIT-COUNT - ] &
+ [ MORPH.LIST.FIRST.STEM < "weniger", "als" >,
+   SYNSEM.LKEYS [ KEYREL "_weniger+als_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The uninflected comparative of wenig can itself denote a
+;;; quantity or quantify a mass term or count plural.
+less-count-det := strong-unflex-det-le &
+ [ SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CONT.KEY non_abstr_nom_rel ] &
+ [ MORPH.LIST.FIRST.STEM < "weniger" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g, KEYFORM -, KEYREL "_weniger_q_qua_rel",
+                  KEYSORT anything, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+less-mass-det := strong-mass-grad-det-le &
+ [ SYNSEM.LOC.CAT.HEAD.SPEC.LOC [ CONT.HOOK.INDEX.MASS-NOUN +, CONT.KEY non_abstr_nom_rel ] ] &
+ [ MORPH.LIST.FIRST.STEM < "weniger" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYFORM -, ALTKEYREL "_weniger_a_rel",
+                  KEYSORT mass, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+less-event := intersect-adv-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD verb-head ] &
+ [ SYNSEM.LOC.CAT.HEAD.--QUANTITY-ADV +,
+   MORPH.LIST.FIRST.STEM < "weniger" >,
+   SYNSEM.LKEYS [ KEYREL "_weniger_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+less-degree := intersect-a-adv-v-grad-part-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD [ LOC [ CAT.HEAD adj-head, --COMPARISON *undef* ] ],
+   MORPH.LIST.FIRST.STEM < "weniger" >,
+   SYNSEM.LKEYS [ KEYREL "_weniger_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+more-than-one := one-bound-le &
+ [ MORPH.LIST.FIRST.STEM < "mehr", "als" >,
+   SYNSEM.LKEYS [ KEYREL "_mehr+als_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+less-than-one := one-bound-le &
+ [ MORPH.LIST.FIRST.STEM < "weniger", "als" >,
+   SYNSEM.LKEYS [ KEYREL "_weniger+als_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+more-mass-det := strong-unflex-det-le &
+ [ SYNSEM.LOC.CAT.HEAD.SPEC.LOC [ CONT.HOOK.INDEX.MASS-NOUN +, CONT.KEY non_abstr_nom_rel ],
+   MORPH.LIST.FIRST.STEM < "mehr" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYFORM -, KEYREL "_mehr_q_qua_rel",
+                  KEYSORT mass, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+less-quantity-object := part-mass-np-le &
+ [ SYNSEM.LOC [ UNIAGR na-s-g, CAT.HEAD.--BARE-SCALE + ],
+   MORPH.LIST.FIRST.STEM < "weniger" >,
+   SYNSEM.LKEYS [ KEYREL "_weniger_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+in-direction-gen := genitive-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Richtung" > ].
+in-direction-name := named-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Richtung" > ].
+in-direction-label := label-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Richtung" > ].
+direction-name := named-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "Richtung" > ].
+direction-label := label-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "Richtung" > ].
+
+;;; Institutions, reports, speech acts, statistics and binding texts.
+laut-source-polizei := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_polizei_n_rel" ].
+laut-source-staatsanwaltschaft := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_staatsanwaltschaft_n_rel" ].
+laut-source-regierung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_regierung_n_rel" ].
+laut-source-ministerium := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ministerium_n_rel" ].
+laut-source-feuerwehr := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_feuerwehr_n_rel" ].
+laut-source-behörde := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_behörde_n_rel" ].
+laut-source-presse := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_presse_n_rel" ].
+laut-source-zeitung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_zeitung_n_rel" ].
+laut-source-mitteilung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_mitteilung_n_rel" ].
+laut-source-aussage := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_aussage_n_rel" ].
+laut-source-auskunft := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_auskunft_n_rel" ].
+laut-source-angabe := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_angabe_n_rel" ].
+laut-source-information := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_information_n_rel" ].
+laut-source-meldung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_meldung_n_rel" ].
+laut-source-bericht := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bericht_n_rel" ].
+laut-source-gutachten := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_gutachten_n_rel" ].
+laut-source-anklage := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_anklage_n_rel" ].
+laut-source-urteil := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_urteil_n_rel" ].
+laut-source-studie := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_studie_n_rel" ].
+laut-source-statistik := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_statistik_n_rel" ].
+laut-source-analyse := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_analyse_n_rel" ].
+laut-source-recherche := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_recherche_n_rel" ].
+laut-source-umfrage := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_umfrage_n_rel" ].
+laut-source-erhebung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_erhebung_n_rel" ].
+laut-source-prognose := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_prognose_n_rel" ].
+laut-source-schätzung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_schätzung_n_rel" ].
+laut-source-gesetz := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_gesetz_n_rel" ].
+laut-source-vertrag := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vertrag_n_rel" ].
+laut-source-satzung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_satzung_n_rel" ].
+laut-source-verordnung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verordnung_n_rel" ].
+laut-source-beschluss := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beschluss_n_rel" ].
+laut-source-vereinbarung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vereinbarung_n_rel" ].
+laut-source-vorschrift := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vorschrift_n_rel" ].
+laut-source-verfassung := report-source-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verfassung_n_rel" ].
+
+;;; The question can be given explicitly as the content of Frage.
+frage-interrogative-n := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Frage" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-f, KEYREL "_frage_n_rel",
+                  KEYSORT communicat_result_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+pruefen-interrogative := np-int-clause-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "prüf" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYREL "_prüfen_v_n-h-haben_rel",
+                  KEYSORT ment_act_poly, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ueberpruefen-interrogative := np-int-clause-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "überprüf" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYREL "_überprüfen_v_n-h-haben_rel",
+                  KEYSORT ment_act_poly, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unklar-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "unklar" >,
+   SYNSEM.LKEYS [ KEYREL "_unklar_a_rel", MCLASS aclass_-u ] ].
+
+klar-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "klar" >,
+   SYNSEM.LKEYS [ KEYREL "_klar_a_rel", MCLASS aclass_-u ] ].
+
+fraglich-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "fraglich" >,
+   SYNSEM.LKEYS [ KEYREL "_fraglich_a_rel", MCLASS aclass_-u ] ].
+
+offen-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "offen" >,
+   SYNSEM.LKEYS [ KEYREL "_offen_a_rel", MCLASS aclass_-u_-s ] ].
+
+egal-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "egal" >,
+   SYNSEM.LKEYS [ KEYREL "_egal_a_rel", MCLASS aclass_-u ] ].
+
+bekannt-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "bekannt" >,
+   SYNSEM.LKEYS [ KEYREL "_bekannt_a_rel", MCLASS aclass_-u ] ].
+
+wichtig-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "wichtig" >,
+   SYNSEM.LKEYS [ KEYREL "_wichtig_a_rel", MCLASS aclass_-u ] ].
+
+gleichgültig-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "gleichgültig" >,
+   SYNSEM.LKEYS [ KEYREL "_gleichgültig_a_rel", MCLASS aclass_-u ] ].
+
+ungewiss-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "ungewiss" >,
+   SYNSEM.LKEYS [ KEYREL "_ungewiss_a_rel", MCLASS aclass_-u ] ].
+
+entscheidend-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "entscheidend" >,
+   SYNSEM.LKEYS [ KEYREL "_entscheidend_a_rel", MCLASS aclass_-u ] ].
+
+strittig-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "strittig" >,
+   SYNSEM.LKEYS [ KEYREL "_strittig_a_rel", MCLASS aclass_-u ] ].
+
+umstritten-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "umstritten" >,
+   SYNSEM.LKEYS [ KEYREL "_umstritten_a_rel", MCLASS aclass_-u ] ].
+
+bleiben-raising-question := question-raising-le &
+ [ MORPH.LIST.FIRST.STEM < "bleib" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM sein-auxf, KEYREL "_bleiben_v_sein_rel",
+                  MCLASS vclass-irr ] ].
+
+scheinen-raising-question := question-raising-le &
+ [ MORPH.LIST.FIRST.STEM < "schein" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_scheinen_v_h-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ] ].
+
+erscheinen-raising-question := question-raising-le &
+ [ MORPH.LIST.FIRST.STEM < "erschein" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM sein-auxf, KEYREL "_erscheinen_v_h-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ] ].
+
+feststellen-interrogative := np-int-clause-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stell" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, --VCOMPFORM fest-sp-form,
+                  --VCOMPKEY "_fest_x_sel_rel", KEYREL "_fest+stellen_v_n-h-haben_rel",
+                  KEYSORT ment_act_poly, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zweifelhaft-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "zweifelhaft" >,
+   SYNSEM.LKEYS [ KEYREL "_zweifelhaft_a_rel", MCLASS aclass_-u ] ].
+
+absehbar-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "absehbar" >,
+   SYNSEM.LKEYS [ KEYREL "_absehbar_a_rel", MCLASS aclass_-u ] ].
+
+unerheblich-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "unerheblich" >,
+   SYNSEM.LKEYS [ KEYREL "_unerheblich_a_rel", MCLASS aclass_-u ] ].
+
+ungeklärt-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "ungeklärt" >,
+   SYNSEM.LKEYS [ KEYREL "_ungeklärt_a_rel", MCLASS aclass_-u ] ].
+
+unbekannt-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "unbekannt" >,
+   SYNSEM.LKEYS [ KEYREL "_unbekannt_a_rel", MCLASS aclass_-u ] ].
+
+unsicher-question-subject := question-subject-adj-le &
+ [ MORPH.LIST.FIRST.STEM < "unsicher" >,
+   SYNSEM.LKEYS [ KEYREL "_unsicher_a_rel", MCLASS aclass_-u ] ].
+
+untersuchen-interrogative := np-int-clause-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "untersuch" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYREL "_untersuchen_v_n-h-haben_rel",
+                  KEYSORT mental_sit, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+klaeren-interrogative := np-int-clause-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "klär" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYREL "_klären_v_n-h-haben_rel",
+                  KEYSORT ment_communicat_poly, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+testen-interrogative := np-int-clause-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "test" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYREL "_testen_v_n-h-haben_rel",
+                  KEYSORT action_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The amount can be the object itself, parallel to weniger.
+more-quantity-object := part-mass-np-le &
+ [ SYNSEM.LOC [ UNIAGR na-s-g, CAT.HEAD.--BARE-SCALE + ],
+   MORPH.LIST.FIRST.STEM < "mehr" >,
+   SYNSEM.LKEYS [ KEYREL "_mehr_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Invariable plural quantifier with strong adjective agreement.
+ein-paar-quantifier := strong-unflex-det-le &
+ [ SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CONT.KEY non_abstr_nom_rel,
+   MORPH.LIST.FIRST.STEM < "ein", "paar" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g, KEYFORM -, KEYREL "_ein-paar_q_rel",
+                  KEYSORT anything, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+grad-unit := unit-noun-le &
+ [ SYNSEM.LOC [ CONT.KEY temperature-unit-rel, CAT.HEAD.--BARE-SCALE + ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Grad" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-m, KEYREL "_grad_n_rel",
+                  KEYSORT abstract, MCLASS nclass-full-form ],
+   TOKENS.+LIST *native-trait-list* ].
+
+grad-celsius-unit := unit-noun-le &
+ [ SYNSEM.LOC [ CONT.KEY temperature-unit-rel, CAT.HEAD.--BARE-SCALE + ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Grad", "Celsius" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-m, KEYREL "_grad+celsius_n_rel",
+                  KEYSORT abstract, MCLASS nclass-full-form ],
+   TOKENS.+LIST *native-trait-list* ].
+
+grad-fahrenheit-unit := unit-noun-le &
+ [ SYNSEM.LOC [ CONT.KEY temperature-unit-rel, CAT.HEAD.--BARE-SCALE + ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Grad", "Fahrenheit" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-m, KEYREL "_grad+fahrenheit_n_rel",
+                  KEYSORT abstract, MCLASS nclass-full-form ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kilo-unit := unit-noun-le &
+ [ SYNSEM.LOC [ CONT.KEY weight-unit-rel, CAT.HEAD.--BARE-SCALE + ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Kilo" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-n, KEYREL "_kilo_n_rel",
+                  KEYSORT abstract, MCLASS nclass-full-form ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gramm-unit := unit-noun-le &
+ [ SYNSEM.LOC [ CONT.KEY weight-unit-rel, CAT.HEAD.--BARE-SCALE + ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Gramm" >,
+   SYNSEM.LKEYS [ KEYAGR c-n-n, KEYREL "_gramm_n_rel",
+                  KEYSORT abstract, MCLASS nclass-full-form ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Invariable unit after a numeral beside the regular count noun Paare.
+pair-unit := unit-noun-le &
+ [ SYNSEM.LOC [ CONT.KEY pair-unit-rel, CAT.HEAD.--BARE-SCALE + ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Paar" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-n, KEYREL "_paar_n_rel",
+                  KEYSORT abstract, MCLASS nclass-full-form ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Requests and temporal limits. Retain the nominal EP in each PP.
+auf-nachfrage-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_nachfrage_n_rel" ].
+auf-initiative-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_initiative_n_rel",
+   SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION modified ].
+auf-dauer-pnc := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "auf" >,
+   SYNSEM.LKEYS [ KEYREL permanent-rel, --COMPAGR a-s-g, --COMPKEY "_dauer_n_rel" ] ].
+gegen-mittag-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Mittag_n_rel" ].
+bis-mittag-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Mittag_n_rel" ].
+gegen-mitternacht-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_mitternacht_n_rel" ].
+bis-mitternacht-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_mitternacht_n_rel" ].
+gegen-jahresende-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresende_n_rel" ].
+bis-jahresende-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresende_n_rel" ].
+bis-wochenende-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenende_n_rel" ].
+in-betrieb-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM [ LOC.CONT.KEY in-state-bare-rel, LKEYS.--COMPKEY "_betrieb_n_rel" ] ].
+außer-betrieb-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "außer" >,
+   SYNSEM [ LOC.CONT.KEY out-of-state-rel, LKEYS.--COMPKEY "_betrieb_n_rel" ] ].
+in-gefahr-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM [ LOC.CONT.KEY in-state-bare-rel, LKEYS.--COMPKEY "_gefahr_n_rel" ] ].
+in-not-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM [ LOC.CONT.KEY in-state-bare-rel, LKEYS.--COMPKEY "_not-n_n_rel" ] ].
+activation-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM activation-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_betrieb_n_rel" ] ].
+deactivation-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "außer" >,
+   SYNSEM.LKEYS [ KEYFORM deactivation-pform, --COMPAGR d-s-g,
+                  KEYREL _ausser_p_sel_rel, --COMPKEY "_betrieb_n_rel" ] ].
+danger-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM danger-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_gefahr_n_rel" ] ].
+distress-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM danger-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_not-n_n_rel" ] ].
+speech-zu-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM.LKEYS [ KEYFORM speech-zu-pform, --COMPAGR d-s-g,
+                  KEYREL _zu_p_sel_rel, --COMPKEY "_wort_n_rel" ] ].
+nehmen-activation-support := fixed-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --OCOMPFORM activation-pform, --OCOMPAGR a-n-g,
+                  KEYREL "_nehmen_v_n-a-activation-haben_rel", MCLASS vclass-irr ] ].
+nehmen-deactivation-support := selected-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --OCOMPFORM deactivation-pform, --OCOMPAGR d-n-g,
+                  KEYREL "_nehmen_v_n-a-deactivation-haben_rel", MCLASS vclass-irr ] ].
+setzen-deactivation-support := selected-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM.LKEYS [ --OCOMPFORM deactivation-pform, --OCOMPAGR d-n-g,
+                  KEYREL "_setzen_v_n-a-deactivation-haben_rel", MCLASS vclass-reg_+g ] ].
+bringen-danger-support := fixed-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "bring" >,
+   SYNSEM.LKEYS [ --OCOMPFORM danger-pform, --OCOMPAGR a-n-g,
+                  KEYREL "_bringen_v_n-a-danger-haben_rel", MCLASS vclass-irr ] ].
+gehen-activation-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geh" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM activation-pform,
+      --COMPOPT -, --SUBJOPT -, KEYFORM sein-auxf, KEYSORT move_sit,
+      KEYREL "_gehen_v_n-activation-sein_rel", MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+geraten-danger-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gerat" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM danger-pform,
+      --COMPOPT -, --SUBJOPT -, KEYFORM sein-auxf, KEYSORT move_sit,
+      KEYREL "_geraten_v_n-danger-sein_rel", MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+kommen-speech-zu-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM speech-zu-pform,
+      --COMPOPT -, --SUBJOPT -, KEYFORM sein-auxf, KEYSORT move_sit,
+      KEYREL "_kommen_v_n-speech-zu-sein_rel", MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+melden-speech-support := refl-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "meld" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM speech-zu-pform,
+                  --COMPOPT -, --SUBJOPT -,
+                  KEYREL "_melden_v_n-speech-zu-refl-haben_rel",
+                  KEYSORT communicat_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A temporal boundary, including the time of expiration.
+vor-ablauf-bare-mod := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ablauf_n_rel" ].
+bis-ablauf-bare-mod := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "bis" >,
+   SYNSEM.LKEYS [ KEYREL until-time-rel, --COMPAGR a-s-g, --COMPKEY "_ablauf_n_rel" ] ].
+bis-morgen-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Morgen_n_rel" ].
+bis-abend-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Abend_n_rel" ].
+bis-jahresanfang-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresanfang_n_rel" ].
+bis-jahresbeginn-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresbeginn_n_rel" ].
+bis-monatsanfang-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsanfang_n_rel" ].
+bis-monatsende-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsende_n_rel" ].
+bis-wochenanfang-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenanfang_n_rel" ].
+bis-wochenbeginn-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenbeginn_n_rel" ].
+gegen-morgen-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Morgen_n_rel" ].
+gegen-abend-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Abend_n_rel" ].
+gegen-jahresanfang-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresanfang_n_rel" ].
+gegen-jahresbeginn-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresbeginn_n_rel" ].
+gegen-monatsanfang-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsanfang_n_rel" ].
+gegen-monatsende-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsende_n_rel" ].
+gegen-wochenanfang-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenanfang_n_rel" ].
+gegen-wochenbeginn-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenbeginn_n_rel" ].
+
+;;; Discharge a singular N-bar only in the selected lexical domain.
+auf-boden-ground-pnc := auf-ground-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_boden_n_rel" ].
+auf-bühne-ground-pnc := auf-ground-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bühne_n_rel" ].
+auf-niveau-level-pnc := auf-level-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_niveau_n_rel" ].
+auf-weg-n-means-pnc := auf-means-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_weg-n_n_rel" ].
+auf-weise-manner-pnc := auf-manner-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_weise_n_rel" ].
+auf-sicht-horizon-pnc := auf-horizon-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_sicht_n_rel" ].
+aus-sicht-perspective-pnc := aus-perspective-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_sicht_n_rel" ].
+aus-perspektive-perspective-pnc := aus-perspective-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_perspektive_n_rel" ].
+aus-blickwinkel-perspective-pnc := aus-perspective-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_blickwinkel_n_rel" ].
+aus-ursache-cause-pnc := aus-cause-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ursache_n_rel" ].
+aus-grund-cause-pnc := aus-cause-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_grund_n_rel" ].
+aus-anlass-cause-pnc := aus-cause-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_anlass_n_rel" ].
+aus-protest-motive-pnc := aus-motive-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_protest_n_rel" ].
+von-boden-origin-pnc := von-origin-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_boden_n_rel" ].
+von-seite-origin-pnc := von-origin-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_seite_n_rel" ].
+von-hand-manual-pnc := von-manual-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_hand_n_rel" ].
+an-stelle-rank-pnc := an-rank-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_stelle_n_rel" ].
+in-hinsicht-respect-pnc := in-respect-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_hinsicht_n_rel" ].
+in-sache-respect-pnc := in-respect-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_sache_n_rel" ].
+in-instanz-respect-pnc := in-respect-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_instanz_n_rel" ].
+in-zustand-condition-pnc := in-condition-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_zustand_n_rel" ].
+in-stimmung-condition-pnc := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL in-condition-pnc-rel, --COMPAGR d-s-g, --COMPKEY "_stimmung_n_rel" ] ].
+in-maß-degree-pnc := in-degree-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_maß_n_rel" ].
+in-weise-way-pnc := in-way-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_weise_n_rel" ].
+in-form-way-pnc := in-way-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_form_n_rel" ].
+in-eigenregie-execution-pnc := in-execution-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_eigenregie_n_rel" ].
+in-kürze-duration-pnc := in-duration-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kürze_n_rel" ].
+in-wildbahn-habitat-pnc := in-habitat-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wildbahn_n_rel" ].
+auf-fuß-liberty-pnc := auf-liberty-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_fuß_n_rel" ].
+in-unterzahl-team-pnc := in-team-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_unterzahl_n_rel" ].
+in-überzahl-team-pnc := in-team-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_überzahl_n_rel" ].
+an-bord-aboard-pnc := an-aboard-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bord_n_rel" ].
+an-bord-location-pnc := an-location-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bord_n_rel" ].
+bei-bewusstsein-awareness-pnc := bei-awareness-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bewusstsein_n_rel" ].
+von-bedeutung-evaluation-pnc := von-evaluation-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_bedeutung_n_rel" ].
+von-vorteil-evaluation-pnc := von-evaluation-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vorteil_n_rel" ].
+von-nachteil-evaluation-pnc := von-evaluation-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_nachteil_n_rel" ].
+von-wert-evaluation-pnc := von-evaluation-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wert_n_rel" ].
+von-gewicht-evaluation-pnc := von-evaluation-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_gewicht_n_rel" ].
+in-rente-status-pnc := in-status-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_rente_n_rel" ].
+in-sicht-status-pnc := in-status-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_sicht_n_rel" ].
+in-unterzahl-status-pnc := in-status-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_unterzahl_n_rel" ].
+in-überzahl-status-pnc := in-status-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_überzahl_n_rel" ].
+auf-vorschlag-pnc := pnc-request-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vorschlag_n_rel" ].
+
+;;; A proposal can occur without a sentential complement.
+vorschlag-nominal := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vorschlag" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYSORT communicat_sit,
+                  KEYREL "_vorschlag_n_rel", MCLASS nclass-1_+u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zugzwang-n := process-base-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zugzwang" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m, KEYSORT abstract,
+                  KEYREL "_zugzwang_n_rel", MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+auf-freiem-fuss-pred := auf-liberty-pred-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_fuß_n_rel" ].
+in-zugzwang-state := in-status-pnc-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_zugzwang_n_rel" ].
+unter-beweis-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "unter" >,
+   SYNSEM.LKEYS [ KEYFORM evidence-pform, --COMPAGR a-s-g,
+                  KEYREL _unter_p_sel_rel, --COMPKEY "_beweis_n_rel" ] ].
+wegen-mord-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_mord_n_rel" ].
+wegen-diebstahl-cause := offence-cause-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ] &
+ [ SYNSEM.LKEYS.--COMPKEY "_diebstahl_n_rel" ].
+wegen-betrug-cause := offence-cause-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ] &
+ [ SYNSEM.LKEYS.--COMPKEY "_betrug_n_rel" ].
+;;; Expanded genitives already have an independent NP here.
+wegen-missbrauch-cause := offence-cause-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ] &
+ [ SYNSEM.LKEYS.--COMPKEY "_missbrauch_n_rel" ].
+wegen-verstoß-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verstoß_n_rel" ].
+wegen-körperverletzung-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_körperverletzung_n_rel" ].
+wegen-tötung-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_tötung_n_rel" ].
+wegen-freiheitsberaubung-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_freiheitsberaubung_n_rel" ].
+wegen-verleumdung-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verleumdung_n_rel" ].
+wegen-beleidigung-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_beleidigung_n_rel" ].
+wegen-korruption-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_korruption_n_rel" ].
+wegen-nötigung-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_nötigung_n_rel" ].
+wegen-steuerhinterziehung-cause := offence-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_steuerhinterziehung_n_rel" ].
+in-rente-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM retirement-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_rente_n_rel" ] ].
+gehen-retirement-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geh" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM retirement-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_gehen_v_n-retirement-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+treten-retirement-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "tret" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM retirement-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_treten_v_n-retirement-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+in-gang-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM motion-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_gang_n_rel" ] ].
+in-fahrt-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM motion-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_fahrt_n_rel" ] ].
+kommen-motion-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM motion-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_kommen_v_n-motion-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+setzen-motion-support := fixed-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM.LKEYS [ --OCOMPFORM motion-pform, MCLASS vclass-reg_+g,
+                  KEYREL "_setzen_v_n-a-motion-haben_rel" ] ].
+bringen-motion-support := fixed-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "bring" >,
+   SYNSEM.LKEYS [ --OCOMPFORM motion-pform, MCLASS vclass-irr,
+                  KEYREL "_bringen_v_n-a-motion-haben_rel" ] ].
+in-zugzwang-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM constraint-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_zugzwang_n_rel" ] ].
+geraten-constraint-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gerat" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM constraint-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_geraten_v_n-constraint-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+kommen-constraint-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM constraint-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_kommen_v_n-constraint-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+bringen-constraint-support := fixed-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "bring" >,
+   SYNSEM.LKEYS [ --OCOMPFORM constraint-pform, MCLASS vclass-irr,
+                  KEYREL "_bringen_v_n-a-constraint-haben_rel" ] ].
+in-angriff-support-p := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM undertake-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_angriff_n_rel" ] ].
+nehmen-undertake-support := fixed-transitive-support-le &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --OCOMPFORM undertake-pform, MCLASS vclass-irr,
+                  KEYREL "_nehmen_v_n-a-undertake-haben_rel" ] ].
+in-verbindung-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM relational-pform, --COMPAGR d-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_verbindung_n_rel" ] ].
+in-zusammenhang-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM relational-pform, --COMPAGR d-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_zusammenhang_n_rel" ] ].
+in-widerspruch-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM relational-pform, --COMPAGR d-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_widerspruch_n_rel" ] ].
+in-einklang-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM relational-pform, --COMPAGR d-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_einklang_n_rel" ] ].
+stehen-relational-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "steh" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM relational-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM haben-auxf, KEYREL "_stehen_v_n-relational-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+in-kombination-mit-complex := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Kombination", "mit" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, KEYREL combination-with-rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+in-abstimmung-mit-complex := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Abstimmung", "mit" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, KEYREL consultation-with-rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+in-verbindung-mit-complex := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Verbindung", "mit" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, KEYREL combination-with-rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+association-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM contact-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_verbindung_n_rel" ] ].
+association-support-v := fixed-transitive-support-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "bring" >,
+   SYNSEM.LKEYS [ --OCOMPFORM association-pform, MCLASS vclass-irr,
+                  KEYREL "_bringen_v_n-a-association-haben_rel" ] ].
+contact-reflexive-support-v := refl-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM contact-pform,
+                  --COMPOPT -, --SUBJOPT -,
+                  KEYREL "_setzen_v_n-contact-refl-haben_rel",
+                  KEYSORT communicat_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+contact-transitive-support-v := free-object-support-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM [ LKEYS [ --OCOMPFORM contact-pform, MCLASS vclass-reg_+g,
+                    KEYREL "_setzen_v_n-a-contact-haben_rel" ] ] ].
+association-context-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM context-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_zusammenhang_n_rel" ] ].
+
+;;; Reviewed additional verb paradigms, see tests/news_verbs.tsv.
+
+frame-ab-drucken := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "druck" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+drucken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ab-zählen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "zähl" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+zählen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-behalten := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "behalt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+behalten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-pfeifen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "pfeif" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+pfeifen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-werben := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "werb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+werben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-werfen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "werf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+werfen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-muntern := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "munter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+muntern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-wecken := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "weck" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+wecken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-aus-loben := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lob" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+loben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-aus-tarieren := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "tarier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+tarieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-beerben := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "beerb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_beerben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-bemitleiden := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "bemitleid" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_bemitleiden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-beschallen := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "beschall" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_beschallen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-durch-rütteln := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rüttel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM durch-sp-form, --VCOMPKEY "_durch_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_durch+rütteln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ehelichen := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "ehelich" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_ehelichen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-kesseln := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kessel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+kesseln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-entmachten := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "entmacht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_entmachten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-entsperren := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "entsperr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_entsperren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-erschnüffeln := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "erschnüffel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_erschnüffeln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-erzürnen := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "erzürn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_erzürnen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-fern-steuern := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "steuer" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM fern-sp-form, --VCOMPKEY "_fern_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_fern+steuern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-fest-binden := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bind" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM fest-sp-form, --VCOMPKEY "_fest_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_fest+binden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-heraus-bringen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bring" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM heraus-sp-form, --VCOMPKEY "_heraus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_heraus+bringen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hinein-geben := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM hinein-sp-form, --VCOMPKEY "_hinein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_hinein+geben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hinzu-bekommen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bekomm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM hinzu-sp-form, --VCOMPKEY "_hinzu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_hinzu+bekommen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hissen := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "hiss" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_hissen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hofieren := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "hofier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_hofieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hosten := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "host" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_hosten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-knebeln := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "knebel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_knebeln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-los-treten := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "tret" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM los-sp-form, --VCOMPKEY "_los_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_los+treten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-nach-lesen := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "les" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM nach-sp-form, --VCOMPKEY "_nach_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nach+lesen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-nach-messen := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "mess" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM nach-sp-form, --VCOMPKEY "_nach_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nach+messen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-nach-verfolgen := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "verfolg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM nach-sp-form, --VCOMPKEY "_nach_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nach+verfolgen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-schultern := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "schulter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schultern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-um-deuten := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "deut" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM um-sp-form, --VCOMPKEY "_um_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_um+deuten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-um-verteilen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verteil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM um-sp-form, --VCOMPKEY "_um_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_um+verteilen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-um-werfen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "werf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM um-sp-form, --VCOMPKEY "_um_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_um+werfen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-unterfordern := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "unterforder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_unterfordern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verbüßen := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "verbüß" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verbüßen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verkabeln := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verkabel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verkabeln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verprellen := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verprell" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verprellen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verschmerzen := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "verschmerz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verschmerzen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verstören := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verstör" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verstören_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weg-denken := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "denk" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM weg-sp-form, --VCOMPKEY "_weg_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_weg+denken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weg-räumen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "räum" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM weg-sp-form, --VCOMPKEY "_weg_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_weg+räumen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weg-stecken := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "steck" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM weg-sp-form, --VCOMPKEY "_weg_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_weg+stecken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weg-tragen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "trag" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM weg-sp-form, --VCOMPKEY "_weg_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_weg+tragen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weiter-verbreiten := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verbreit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM weiter-sp-form, --VCOMPKEY "_weiter_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_weiter+verbreiten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zu-kaufen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kauf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zu-sp-form, --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+kaufen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zurück-drängen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "dräng" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zurueck-sp-form, --VCOMPKEY "_zurueck_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zurück+drängen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zurück-fordern := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "forder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zurueck-sp-form, --VCOMPKEY "_zurueck_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zurück+fordern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zusammen-zählen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "zähl" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zusammen-sp-form, --VCOMPKEY "_zusammen_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zusammen+zählen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ab-federn := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "feder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+federn_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ab-schöpfen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schöpf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ab+schöpfen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-blicken := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "blick" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+blicken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-feinden := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "feind" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+feinden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-kaufen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kauf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+kaufen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-leiten := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "leit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+leiten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-schalten := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schalt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_an+schalten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-frischen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "frisch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+frischen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-heizen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "heiz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+heizen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-hetzen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "hetz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+hetzen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-wühlen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wühl" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auf+wühlen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-aus-bessern := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "besser" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+bessern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-aus-kosten := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "kost" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_aus+kosten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auseinander-halten := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "halt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM auseinander-sp-form, --VCOMPKEY "_auseinander_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_auseinander+halten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-beatmen := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "beatm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_beatmen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-beglückwünschen := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "beglückwünsch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_beglückwünschen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-bekochen := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "bekoch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_bekochen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-belüften := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "belüft" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_belüften_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-dar-legen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "leg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM dar-sp-form, --VCOMPKEY "_dar_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_dar+legen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-durch-kämmen := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "kämm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM durch-sp-form, --VCOMPKEY "_durch_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_durch+kämmen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-durchleben := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "durchleb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_durchleben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-durchqueren := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "durchquer" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_durchqueren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-duzen := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "duz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_duzen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-egalisieren := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "egalisier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_egalisieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-bestellen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bestell" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+bestellen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-pflanzen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "pflanz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+pflanzen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-sammeln := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sammel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+sammeln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-treiben := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "treib" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+treiben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-üben := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "üb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+üben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-entriegeln := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "entriegel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_entriegeln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-entthronen := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "entthron" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_entthronen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ergaunern := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "ergauner" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_ergaunern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-foltern := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "folter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_foltern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-heraus-reißen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "reiß" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM heraus-sp-form, --VCOMPKEY "_heraus_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_heraus+reißen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hoch-laden := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lad" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM hoch-sp-form, --VCOMPKEY "_hoch_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_hoch+laden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-interviewen := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "interview" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_interviewen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-lancieren := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lancier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_lancieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-launchen := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "launch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_launchen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-mit-finanzieren := trans-nerg-str-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "finanzier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM mit-sp-form, --VCOMPKEY "_mit_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_mit+finanzieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-nieder-reißen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "reiß" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM nieder-sp-form, --VCOMPKEY "_nieder_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nieder+reißen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-nieder-schießen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schieß" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM nieder-sp-form, --VCOMPKEY "_nieder_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_nieder+schießen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-quantifizieren := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "quantifizier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_quantifizieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-reanimieren := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "reanimier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_reanimieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-sabotieren := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sabotier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_sabotieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-skandieren := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "skandier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_skandieren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-sponsern := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "sponser" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_sponsern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-umkreisen := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "umkreis" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_umkreisen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-umrunden := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "umrund" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_umrunden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-unterwandern := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "unterwander" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_unterwandern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verkosten := activity-object-le &
+ [ MORPH.LIST.FIRST.STEM < "verkost" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verkosten_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verschleudern := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verschleuder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verschleudern_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-wahren := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "wahr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_wahren_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-wieder-beleben := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "beleb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM wieder-sp-form, --VCOMPKEY "_wieder_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_wieder+beleben_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-wieder-verwenden := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verwend" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM wieder-sp-form, --VCOMPKEY "_wieder_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_wieder+verwenden_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zu-decken := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "deck" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zu-sp-form, --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+decken_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zu-drehen := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "dreh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --VCOMPFORM zu-sp-form, --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+drehen_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-überflügeln := nonresult-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "überflügel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_überflügeln_v_n-a-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ab-driften := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "drift" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel",
+                  KEYREL "_ab+driften_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-an-ecken := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "eck" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel",
+                  KEYREL "_an+ecken_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ankern := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "anker" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_ankern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-bleiben := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bleib" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+bleiben_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-blitzen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "blitz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+blitzen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-flammen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "flamm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+flammen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-schäumen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schäum" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+schäumen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-aus-rutschen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rutsch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                  KEYREL "_aus+rutschen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-aus-ufern := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "ufer" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                  KEYREL "_aus+ufern_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-darben := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "darb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_darben_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-durch-atmen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "atm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM durch-sp-form, --VCOMPKEY "_durch_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_durch+atmen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-willigen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "willig" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ein+willigen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-erblinden := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "erblind" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_erblinden_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-grübeln := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "grübel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_grübeln_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-heim-kehren := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kehr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM heim-sp-form, --VCOMPKEY "_heim_x_sel_rel", KEYFORM sein-auxf,
+                  KEYREL "_heim+kehren_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hin-hören := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "hör" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM hin-sp-form, --VCOMPKEY "_hin_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_hin+hören_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-keimen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "keim" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_keimen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-klirren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "klirr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_klirren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-putschen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "putsch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_putschen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-reüssieren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "reüssier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_reüssieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-röhren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "röhr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_röhren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-schlemmen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schlemm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schlemmen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-schummeln := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schummel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schummeln_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-schwadronieren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schwadronier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schwadronieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-sinnieren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sinnier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_sinnieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-spuken := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "spuk" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_spuken_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-stänkern := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stänker" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_stänkern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-turnen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "turn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_turnen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verfaulen := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verfaul" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_verfaulen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-versanden := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "versand" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_versanden_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-vertrocknen := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "vertrockn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_vertrocknen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verwahrlosen := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verwahrlos" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_verwahrlosen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-vor-sorgen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sorg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM vor-sp-form, --VCOMPKEY "_vor_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_vor+sorgen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weg-schauen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM weg-sp-form, --VCOMPKEY "_weg_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_weg+schauen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weiter-kämpfen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kämpf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM weiter-sp-form, --VCOMPKEY "_weiter_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_weiter+kämpfen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zurück-laufen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lauf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM zurueck-sp-form, --VCOMPKEY "_zurueck_x_sel_rel", KEYFORM sein-auxf,
+                  KEYREL "_zurück+laufen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zusammen-bleiben := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bleib" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM zusammen-sp-form, --VCOMPKEY "_zusammen_x_sel_rel",
+                  KEYREL "_zusammen+bleiben_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ab-prallen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "prall" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel",
+                  KEYREL "_ab+prallen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ab-sinken := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sink" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ab-sp-form, --VCOMPKEY "_ab_x_sel_rel",
+                  KEYREL "_ab+sinken_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-auf-blühen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "blüh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+blühen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-blubbern := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "blubber" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_blubbern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-brillieren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "brillier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_brillieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-nicken := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "nick" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel",
+                  KEYREL "_ein+nicken_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-ein-rasten := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rast" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel",
+                  KEYREL "_ein+rasten_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-feixen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "feix" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_feixen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-flirten := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "flirt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_flirten_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-flitzen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "flitz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM sein-auxf,
+                  KEYREL "_flitzen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-fort-schreiten := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schreit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM fort-sp-form, --VCOMPKEY "_fort_x_sel_rel",
+                  KEYREL "_fort+schreiten_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-gestikulieren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gestikulier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_gestikulieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-herum-fliegen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "flieg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM herum-sp-form, --VCOMPKEY "_herum_x_sel_rel",
+                  KEYREL "_herum+fliegen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-hin-sehen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "seh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM hin-sp-form, --VCOMPKEY "_hin_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_hin+sehen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-implodieren := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "implodier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_implodieren_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-jobben := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "jobb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_jobben_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-kentern := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kenter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_kentern_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-knistern := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "knister" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_knistern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-kollabieren := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kollabier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_kollabieren_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-kreischen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kreisch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_kreischen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-lodern := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "loder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_lodern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-lärmen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lärm" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_lärmen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-mit-diskutieren := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "diskutier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM mit-sp-form, --VCOMPKEY "_mit_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_mit+diskutieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-mit-singen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sing" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM mit-sp-form, --VCOMPKEY "_mit_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_mit+singen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-pennen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "penn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_pennen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-philosophieren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "philosophier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_philosophieren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-poltern := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "polter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_poltern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-rasseln := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rassel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_rasseln_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-rattern := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "ratter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_rattern_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-schluchzen := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schluchz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schluchzen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-schnurren := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schnurr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_schnurren_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-sprinten := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sprint" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM sein-auxf,
+                  KEYREL "_sprinten_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-trödeln := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "trödel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_trödeln_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-um-denken := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "denk" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM um-sp-form, --VCOMPKEY "_um_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_um+denken_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-um-kippen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kipp" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM um-sp-form, --VCOMPKEY "_um_x_sel_rel",
+                  KEYREL "_um+kippen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-verdunsten := intrans-erg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verdunst" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_verdunsten_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-vor-rücken := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rück" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM vor-sp-form, --VCOMPKEY "_vor_x_sel_rel", KEYFORM sein-auxf,
+                  KEYREL "_vor+rücken_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-wanken := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wank" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_wanken_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weg-rennen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "renn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM weg-sp-form, --VCOMPKEY "_weg_x_sel_rel", KEYFORM sein-auxf,
+                  KEYREL "_weg+rennen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weiter-fahren := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "fahr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM weiter-sp-form, --VCOMPKEY "_weiter_x_sel_rel", KEYFORM sein-auxf,
+                  KEYREL "_weiter+fahren_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-weiter-ziehen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "zieh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM weiter-sp-form, --VCOMPKEY "_weiter_x_sel_rel", KEYFORM sein-auxf,
+                  KEYREL "_weiter+ziehen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zurück-liegen := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lieg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM zurueck-sp-form, --VCOMPKEY "_zurueck_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zurück+liegen_v_n-haben_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zusammen-rücken := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "rück" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM zusammen-sp-form, --VCOMPKEY "_zusammen_x_sel_rel",
+                  KEYREL "_zusammen+rücken_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+frame-zusammen-wachsen := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wachs" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM zusammen-sp-form, --VCOMPKEY "_zusammen_x_sel_rel",
+                  KEYREL "_zusammen+wachsen_v_n-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wie-standard-n := wie-nominal-le &
+ [ MORPH.LIST.FIRST.STEM < "wie" > ].
+wie-standard-v := wie-event-le &
+ [ MORPH.LIST.FIRST.STEM < "wie" > ].
+
+;;; Clausal stimuli, realized either in the prefield or extraposed.
+interessieren-stimulus := clausal-stimulus-plain-le &
+ [ MORPH.LIST.FIRST.STEM < "interessier" >,
+   SYNSEM [ LOC.CONT.KEY.ARG2.SORT agentive,
+            LKEYS [ --SUBJFORM dass-ob-cf, --SUBJOPT -, --COMPOPT -,
+                    KEYFORM haben-auxf, KEYREL "_interessieren_v_h-a-haben_rel",
+                    KEYSORT mental_sit, MCLASS vclass-reg_-g ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aussagen-evidence := clausal-stimulus-particle-le &
+ [ MORPH.LIST.FIRST.STEM < "sag" >,
+   SYNSEM [ LOC.CONT.KEY.ARG2.SORT info_content,
+            LKEYS [ --SUBJFORM dass-ob-cf, --SUBJOPT -, --COMPOPT -,
+                    --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                    KEYFORM haben-auxf, KEYREL "_aus+sagen_v_h-a-haben_rel",
+                    KEYSORT communicat_sit, MCLASS vclass-reg_+g ] ],
+   TOKENS.+LIST *native-trait-list* ].
+darueber-topic-correlate := topic-correlate-le &
+ [ MORPH.LIST.FIRST.STEM < "darüber" > ].
+aussagen-topic-np := topic-content-particle-le &
+ [ MORPH.LIST.FIRST.STEM < "sag" >,
+   SYNSEM [ LOC [ CAT.SUBJ < saturated-ref-comp-noun-synsem & [ LOC.CONT.HOOK.INDEX #x ] >,
+                  CONT.KEY.ARG1 #x ],
+            LKEYS [ --SUBJOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                    KEYFORM haben-auxf, KEYREL "_aus+sagen_v_n-a-topic-h-haben_rel",
+                    KEYSORT communicat_sit, MCLASS vclass-reg_+g ] ],
+   TOKENS.+LIST *native-trait-list* ].
+aussagen-topic-cp := topic-content-particle-le &
+ [ MORPH.LIST.FIRST.STEM < "sag" >,
+   SYNSEM [ LOC [ CAT.SUBJ < content-clause-synsem & [ LOC [ CAT.HEAD.CFORM dass-ob-cf, CONT.HOOK [ LTOP #h, INDEX.E.TENSE finite ] ] ] >,
+                  CONT.KEY.ARG1 #h ],
+            LKEYS [ --SUBJOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                    KEYFORM haben-auxf, KEYREL "_aus+sagen_v_h-a-topic-h-haben_rel",
+                    KEYSORT communicat_sit, MCLASS vclass-reg_+g ] ],
+   TOKENS.+LIST *native-trait-list* ].
+aussagen-testimony := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sag" >,
+   SYNSEM [ LOC.CONT.KEY.ARG1.SORT agentive,
+            LKEYS [ --SUBJOPT -, --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                    KEYFORM haben-auxf, KEYREL "_aus+sagen_v_n-haben_rel",
+                    KEYSORT communicat_sit, MCLASS vclass-reg_+g ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A threshold modifies a lexical cardinal, leaving ordinary PP
+;;; government independent of the number's position inside its NP.
+above-cardinal := cardinal-bound-le &
+ [ MORPH.LIST.FIRST.STEM < "über" >,
+   SYNSEM.LKEYS [ KEYREL "_über_a_bound_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+up-to-cardinal := cardinal-bound-le &
+ [ MORPH.LIST.FIRST.STEM < "bis", "zu" >,
+   SYNSEM.LKEYS [ KEYREL "_bis+zu_a_bound_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+duration-lang := mod-postp-le &
+ [ MORPH.LIST.FIRST.STEM < "lang" >,
+   SYNSEM [ LOC.CAT.SUBCAT.LIST.FIRST.LOC [ CAT.HEAD.--DURATION-UNIT +,
+                                             CONT.KEY time_rel & [ --UNIT-DIM extent-time ] ],
+            LKEYS [ --COMPAGR a-n-g, KEYREL duration-postposition-rel,
+                    KEYSORT any-adj, MCLASS pclass ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; State, circumstance and transition. Ordinary NPs with an overt
+;;; article remain available to the regular preposition.
+in-lebensgefahr-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM [ LOC.CONT.KEY in-state-bare-rel, LKEYS.--COMPKEY "_lebensgefahr_n_rel" ] ].
+in-stimmung-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM [ LOC.CONT.KEY in-state-bare-rel, LKEYS.--COMPKEY "_stimmung_n_rel" ] ].
+außer-gefahr-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "außer" >,
+   SYNSEM [ LOC.CONT.KEY out-of-state-rel, LKEYS.--COMPKEY "_gefahr_n_rel" ] ].
+in-gefahr-circumstance := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL in-condition-pnc-rel, --COMPAGR d-s-g, --COMPKEY "_gefahr_n_rel" ] ].
+in-not-circumstance := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL in-condition-pnc-rel, --COMPAGR d-s-g, --COMPKEY "_not-n_n_rel" ] ].
+in-lebensgefahr-circumstance := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYREL in-condition-pnc-rel, --COMPAGR d-s-g, --COMPKEY "_lebensgefahr_n_rel" ] ].
+life-danger-support-p := support-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM danger-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_lebensgefahr_n_rel" ] ].
+
+;;; Time boundaries as landmarks. The articleless use is local to P.
+seit-jahresanfang-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresanfang_n_rel" ].
+seit-jahresbeginn-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresbeginn_n_rel" ].
+seit-jahresende-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresende_n_rel" ].
+seit-jahreswechsel-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahreswechsel_n_rel" ].
+seit-wochenanfang-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenanfang_n_rel" ].
+seit-wochenbeginn-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenbeginn_n_rel" ].
+seit-monatsanfang-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsanfang_n_rel" ].
+seit-monatsende-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsende_n_rel" ].
+seit-saisonbeginn-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonbeginn_n_rel" ].
+seit-saisonende-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonende_n_rel" ].
+seit-spielbeginn-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_spielbeginn_n_rel" ].
+seit-kriegsbeginn-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsbeginn_n_rel" ].
+seit-kriegsende-pnc := seit-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsende_n_rel" ].
+zu-jahresanfang-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresanfang_n_rel" ].
+zu-jahresbeginn-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresbeginn_n_rel" ].
+zu-jahresende-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresende_n_rel" ].
+zu-wochenanfang-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenanfang_n_rel" ].
+zu-wochenbeginn-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wochenbeginn_n_rel" ].
+zu-monatsanfang-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsanfang_n_rel" ].
+zu-monatsende-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_monatsende_n_rel" ].
+zu-saisonbeginn-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonbeginn_n_rel" ].
+zu-saisonende-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonende_n_rel" ].
+zu-spielbeginn-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_spielbeginn_n_rel" ].
+zu-kriegsbeginn-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsbeginn_n_rel" ].
+zu-kriegsende-pnc := zu-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsende_n_rel" ].
+vor-jahresbeginn-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresbeginn_n_rel" ].
+vor-jahresende-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahresende_n_rel" ].
+vor-jahreswechsel-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahreswechsel_n_rel" ].
+vor-saisonbeginn-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonbeginn_n_rel" ].
+vor-saisonende-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonende_n_rel" ].
+vor-spielbeginn-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_spielbeginn_n_rel" ].
+vor-kriegsbeginn-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsbeginn_n_rel" ].
+vor-kriegsende-pnc := vor-time-bare-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsende_n_rel" ].
+bis-saisonbeginn-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonbeginn_n_rel" ].
+bis-saisonende-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonende_n_rel" ].
+bis-spielbeginn-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_spielbeginn_n_rel" ].
+bis-kriegsbeginn-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsbeginn_n_rel" ].
+bis-kriegsende-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsende_n_rel" ].
+gegen-saisonende-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_saisonende_n_rel" ].
+gegen-kriegsende-pnc := around-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsende_n_rel" ].
+bis-jahreswechsel-pnc := until-time-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_jahreswechsel_n_rel" ].
+
+;;; Route labels and transverse points of reference.
+in-travel-direction-gen := genitive-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Fahrtrichtung" >,
+   TOKENS.+LIST.REST.FIRST.+CLASS.+CASE capitalized ].
+in-travel-direction-name := named-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Fahrtrichtung" >,
+   TOKENS.+LIST.REST.FIRST.+CLASS.+CASE capitalized ].
+in-travel-direction-label := label-heading-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Fahrtrichtung" >,
+   TOKENS.+LIST.REST.FIRST.+CLASS.+CASE capitalized ].
+auf-hoehe-gen := abreast-genitive-le.
+auf-hoehe-name := abreast-name-le.
+auf-hoehe-von := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "auf", "Höhe", "von" >,
+   SYNSEM [ LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.SORT location,
+     LKEYS [ --COMPAGR d-n-g, KEYREL abreast-rel, KEYSORT any-adj, MCLASS pclass ] ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                  [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+;;; Spatial and circumstantial PNCs. Land is syncretic for the two
+;;; spatial cases. One unmarked modifier covers both in the idiom.
+an-land-location := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "an" >,
+   SYNSEM [ LOC [ CONT.KEY ashore-rel, CAT.SUBCAT.LIST.FIRST.LOC.ADJUNCTION unmodified ],
+            LKEYS.--COMPKEY "_land_n_rel" ] ].
+an-land-modifier := fixed-modifier-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "an" >,
+   SYNSEM.LKEYS [ KEYREL ashore-rel, --COMPAGR da-s-g, --COMPKEY "_land_n_rel" ] ].
+von-bord-modifier := fixed-modifier-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "von" >,
+   SYNSEM.LKEYS [ KEYREL offboard-rel, --COMPAGR d-s-g, --COMPKEY "_bord_n_rel" ] ].
+ausser-kontrolle-pred := bare-state-pred-le &
+ [ MORPH.LIST.FIRST.STEM < "außer" >,
+   SYNSEM [ LOC.CONT.KEY out-of-state-rel, LKEYS.--COMPKEY "_kontrolle_n_rel" ] ].
+
+;;; Selection is a dependency of the support verb and its PP.
+ausser-kontrolle-selected := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "außer" >,
+   SYNSEM.LKEYS [ KEYFORM loss-control-pform, --COMPAGR d-s-g,
+                  KEYREL _ausser_p_sel_rel, --COMPKEY "_kontrolle_n_rel" ] ].
+geraten-loss-control := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gerat" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM loss-control-pform, --COMPOPT -, --SUBJOPT -,
+                  KEYFORM sein-auxf, KEYREL "_geraten_v_n-loss-control-sein_rel",
+                  KEYSORT situation, MCLASS vclass-irr-no-ge ],
+   TOKENS.+LIST *native-trait-list* ].
+in-szene-selected := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ KEYFORM scene-pform, --COMPAGR a-s-g,
+                  KEYREL _in_p_sel_rel, --COMPKEY "_szene_n_rel" ] ].
+setzen-scene := free-object-support-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM.LKEYS [ --OCOMPFORM scene-pform, MCLASS vclass-reg_+g,
+                  KEYREL "_setzen_v_n-a-scene-haben_rel" ] ].
+setzen-scene-refl := refl-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM scene-pform, --COMPOPT -, --SUBJOPT -,
+                  --OCOMPAGR a-n-g, KEYREL "_setzen_v_n-scene-refl-haben_rel",
+                  KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+zu-fall-selected := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM.LKEYS [ KEYFORM fall-result-pform, --COMPAGR d-s-g,
+                  KEYREL _zu_p_sel_rel, --COMPKEY "_fall_n_rel" ] ].
+bringen-fall-result := selected-transitive-support-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "bring" >,
+   SYNSEM.LKEYS [ --OCOMPFORM fall-result-pform, --OCOMPAGR d-n-g, MCLASS vclass-irr,
+                  KEYREL "_bringen_v_n-a-fall-haben_rel" ] ].
+zu-protokoll-selected := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "zu" >,
+   SYNSEM.LKEYS [ KEYFORM record-pform, --COMPAGR d-s-g,
+                  KEYREL _zu_p_sel_rel, --COMPKEY "_protokoll_n_rel" ] ].
+geben-record-np := selected-transitive-support-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "geb" >,
+   SYNSEM.LKEYS [ --OCOMPFORM record-pform, --OCOMPAGR d-n-g, MCLASS vclass-irr,
+                  KEYREL "_geben_v_n-a-record-haben_rel" ] ].
+geben-record-clause := np-pp-scomp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geb" >,
+   SYNSEM.LKEYS [ --COMPFORM record-pform, --COMPAGR d-n-g, --OCOMPFORM dass-cf,
+                  --SUBJOPT -, --COMPOPT -, --OCOMPOPT -, MCLASS vclass-irr,
+                  KEYREL "_geben_v_n-record-s-haben_rel", KEYSORT mental_sit ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The two orthographies share one selected form and one predicate.
+ausfindig-sp := prefix-le &
+ [ MORPH.LIST.FIRST.STEM < "ausfindig" >,
+   SYNSEM.LKEYS [ KEYFORM ausfindig-sp-form, KEYREL "_ausfindig_x_sel_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+infrage-sp := prefix-le &
+ [ MORPH.LIST.FIRST.STEM < "infrage" >,
+   SYNSEM.LKEYS [ KEYFORM infrage-sp-form, KEYREL "_infrage_x_sel_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+in-frage-sp := prefix-le &
+ [ MORPH.LIST.FIRST.STEM < "in", "Frage" >,
+   SYNSEM.LKEYS [ KEYFORM infrage-sp-form, KEYREL "_infrage_x_sel_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+ausfindig-machen := separate-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "mach" >,
+   SYNSEM.LKEYS [ --VCOMPFORM ausfindig-sp-form, --VCOMPKEY "_ausfindig_x_sel_rel",
+      KEYREL "_ausfindig+machen_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ] ].
+infrage-stellen := separate-transitive-le &
+ [ MORPH.LIST.FIRST.STEM < "stell" >,
+   SYNSEM.LKEYS [ --VCOMPFORM infrage-sp-form, --VCOMPKEY "_infrage_x_sel_rel",
+      KEYREL "_infrage+stellen_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ] ].
+infrage-kommen := intrans-nerg-particle-separat-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
+   SYNSEM.LKEYS [ --VCOMPFORM infrage-sp-form, --VCOMPKEY "_infrage_x_sel_rel",
+      --SUBJOPT -, KEYFORM sein-auxf, KEYREL "_infrage+kommen_v_n-sein_rel",
+      KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+infrage-stehen := intrans-nerg-particle-separat-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "steh" >,
+   SYNSEM.LKEYS [ --VCOMPFORM infrage-sp-form, --VCOMPKEY "_infrage_x_sel_rel",
+      --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_infrage+stehen_v_n-haben_rel",
+      KEYSORT situation, MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].

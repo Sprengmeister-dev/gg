@@ -1,5 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 2005-2006 Berthold Crysmann
@@ -126,6 +127,7 @@ nx-g-es_infl_rule :=
 nx-g-s+c-p_infl_rule :=
 %suffix (* s) (e es) (!s !ses) 
 		   nx_final_infl_lrule &
+                   [ SYNSEM.LOC.CAT.HEAD.--UNIT-FORM #s, ARGS.FIRST.MORPH.LIST.FIRST.HEAD.MCLASS.--S-UNIT #s ] &
 		   [needs-affix +,
 		    args <[morph <! [head nxmorph-head & 
 					  [mclass nclass-gen-pl-s &
@@ -207,7 +209,7 @@ nx-g-s_ns_infl_rule :=
 
 
 nx-umlaut_infl_rule := 
-%suffix (u ü) (u!c ü!c) (uch üch) (uchs üchs) (ucht ücht) (uchter üchter) (uck ück) (uden üden) (uder üder) (udt üdt) (ufen üfen) (uft üft) (ugel ügel) (ugen ügen) (uhl ühl) (uhn ühn) (uld üld) (ulf ülf) (ull üll) (ult ült) (ulz ülz) (umm ümm) (ummer ümmer) (umpf ümpf) (umt ümt) (und ünd) (unft ünft) (ung üng) (ungel üngel) (unk ünk) (unn ünn) (unsch ünsch) (unst ünst) (untel üntel) (unz ünz) (upf üpf) (upfel üpfel) (upst üpst) (urb ürb) (urcht ürcht) (urf ürf) (urkt ürkt) (urt ürt) (urm ürm) (ursch ürsch) (urten ürten) (urzt ürzt) (uss üss) (uß üß) (ust üst) (usten üsten) (uter üter) (utt ütt) (utter ütter) (utz ütz) (a ä) (a!c ä!c) (ach äch) (achs ächs) (acht ächt) (achter ächter) (ack äck) (aden äden) (ader äder) (adt ädt) (afen äfen) (aft äft) (agel ägel) (agen ägen) (ahl ähl) (ahn ähn) (ald äld) (alf älf) (all äll) (alt ält) (alz älz) (amm ämm) (ammer ämmer) (ampf ämpf) (amt ämt) (and änd) (anft änft) (ang äng) (angst ängst) (angel ängel) (ank änk) (ann änn) (ansch änsch) (anst änst) (antel äntel) (anz änz) (apf äpf) (apfel äpfel) (apst äpst) (arb ärb) (archt ärcht) (arf ärf) (arkt ärkt) (art ärt) (arm ärm) (arsch ärsch) (arten ärten) (arzt ärzt) (ass äss) (aß äß) (ast äst) (asten ästen) (ater äter) (att ätt) (atter ätter) (atz ätz) (o ö) (o!c ö!c) (och öch) (ochs öchs) (ocht öcht) (ochter öchter) (ock öck) (oden öden) (oder öder) (odt ödt) (ofen öfen) (oft öft) (ogel ögel) (ogen ögen) (ohl öhl) (ohn öhn) (old öld) (olf ölf) (oll öll) (olt ölt) (olz ölz) (omm ömm) (ommer ömmer) (ompf ömpf) (omt ömt) (ond önd) (onft önft) (ong öng) (ongel öngel) (onk önk) (onn önn) (onsch önsch) (onst önst) (ontel öntel) (onz önz) (opf öpf) (opfel öpfel) (opst öpst) (orb örb) (orcht örcht) (orf örf) (orkt örkt) (ort ört) (orm örm) (orsch örsch) (orten örten) (orzt örzt) (oss öss) (oß öß) (ost öst) (osten östen) (oter öter) (ott ött) (otter ötter) (otz ötz) (au äu) (au!c äu!c) (auch äuch) (aupt äupt) (ausch äusch) (aust äust)
+%suffix (u ü) (u!c ü!c) (uch üch) (uchs üchs) (ucht ücht) (uchter üchter) (uck ück) (uden üden) (uder üder) (udt üdt) (ufen üfen) (uft üft) (ugel ügel) (ugen ügen) (uhl ühl) (uhn ühn) (uld üld) (ulf ülf) (ull üll) (ult ült) (ulz ülz) (umm ümm) (ummer ümmer) (umpf ümpf) (umt ümt) (und ünd) (unft ünft) (ung üng) (ungel üngel) (unk ünk) (unn ünn) (unsch ünsch) (unst ünst) (untel üntel) (unz ünz) (upf üpf) (upfel üpfel) (upst üpst) (urb ürb) (urcht ürcht) (urf ürf) (urkt ürkt) (urt ürt) (urm ürm) (ursch ürsch) (urten ürten) (urzt ürzt) (uss üss) (uß üß) (ust üst) (usten üsten) (uter üter) (utt ütt) (utter ütter) (utz ütz) (a ä) (a!c ä!c) (ach äch) (achs ächs) (acht ächt) (achter ächter) (ack äck) (aden äden) (ader äder) (adt ädt) (afen äfen) (aft äft) (agel ägel) (agen ägen) (ahl ähl) (ahn ähn) (ald äld) (alf älf) (all äll) (alt ält) (alz älz) (amm ämm) (ammer ämmer) (ampf ämpf) (amt ämt) (and änd) (anft änft) (ang äng) (angst ängst) (angel ängel) (ank änk) (ann änn) (ansch änsch) (anst änst) (antel äntel) (anz änz) (apf äpf) (apfel äpfel) (acker äcker) (axt äxt) (apst äpst) (arb ärb) (archt ärcht) (arf ärf) (arkt ärkt) (art ärt) (arm ärm) (arsch ärsch) (arten ärten) (arzt ärzt) (ass äss) (aß äß) (ast äst) (asten ästen) (ater äter) (att ätt) (atter ätter) (atz ätz) (o ö) (o!c ö!c) (och öch) (ochs öchs) (ocht öcht) (ochter öchter) (ock öck) (oden öden) (oder öder) (odt ödt) (ofen öfen) (oft öft) (ogel ögel) (ogen ögen) (ohl öhl) (ohn öhn) (old öld) (olf ölf) (oll öll) (olt ölt) (olz ölz) (omm ömm) (ommer ömmer) (ompf ömpf) (omt ömt) (ond önd) (onft önft) (ong öng) (ongel öngel) (onk önk) (onn önn) (onsch önsch) (onst önst) (ontel öntel) (onz önz) (opf öpf) (opfel öpfel) (opst öpst) (orb örb) (orcht örcht) (orf örf) (orkt örkt) (ort ört) (orm örm) (orsch örsch) (orten örten) (orzt örzt) (oss öss) (oß öß) (ost öst) (osten östen) (oter öter) (ott ött) (otter ötter) (otz ötz) (au äu) (au!c äu!c) (auch äuch) (aupt äupt) (ausch äusch) (aust äust)
 		       pre_infl_lrule & 
 		       [needs-affix +,
 			lr [lr_inflected -,
@@ -346,112 +348,112 @@ nx-generic_infl_rule :=
 
 nx-dict-c-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR c-s-g ] ] ] !> ] > ].
 
 nx-dict-nda-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR nda-s-g ] ] ] !> ] > ].
 
 nx-dict-n-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR n-s-g ] ] ] !> ] > ].
 
 nx-dict-g-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR g-s-g ] ] ] !> ] > ].
 
 nx-dict-d-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR d-s-g ] ] ] !> ] > ].
 
 nx-dict-a-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR a-s-g ] ] ] !> ] > ].
 
 nx-dict-gda-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR gda-s-g ] ] ] !> ] > ].
 
 nx-dict-na-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR na-s-g ] ] ] !> ] > ].
 
 nx-dict-gd-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR gd-s-g ] ] ] !> ] > ].
 
 nx-dict-da-s_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR da-s-g ] ] ] !> ] > ].
 
 nx-dict-c-p_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR c-p-g ] ] ] !> ] > ].
 
 nx-dict-nga-p_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR nga-p-g ] ] ] !> ] > ].
 
 nx-dict-d-p_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR d-p-g ] ] ] !> ] > ].
 
 nx-dict-n-p_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR n-p-g ] ] ] !> ] > ].
 
 nx-dict-g-p_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR g-p-g ] ] ] !> ] > ].
 
 nx-dict-a-p_infl_rule :=
 %suffix (___do_not_apply_this_rule___ ___do_not_apply_this_rule___)
- nx_final_infl_lrule &
+ dict-final-noun-rule &
  [ NEEDS-AFFIX +,
    ARGS < [ MORPH <! [ HEAD nxmorph-head &
       [ MCLASS nclass-dict & [ UNIAGR a-p-g ] ] ] !> ] > ].
@@ -486,3 +488,22 @@ nx-short-dative_infl_rule :=
 %suffix (er ern) (el eln) (!r !renen)
     mismatched-dative-lrule &
     [ ARGS < [ SYNSEM.LKEYS.MCLASS nclass-pl-1 ] > ].
+
+nx-prinzip-ien_infl_rule :=
+%suffix (zip zipien)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+          [ MCLASS nclass-prinzip & [ UNIAGR c-p-n ] ] ] !> ] > ].
+
+nx-korpus-ora_infl_rule :=
+%suffix (pus pora)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+          [ MCLASS nclass-korpus & [ UNIAGR c-p-n ] ] ] !> ] > ].
+
+;;; Evidence for the same determiner + impossible suffix filter.
+;;; Limit this to stems with an exclusively s-marked plural.
+nx-unlicensed-e_infl_rule :=
+%suffix (* e)
+ mismatched-dative-lrule &
+ [ ARGS < [ SYNSEM.LKEYS.MCLASS nclass-only-s ] > ].

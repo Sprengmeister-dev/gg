@@ -21,12 +21,14 @@ def corpus(path):
         yield metadata["sent_id"], metadata["text"]
 
 
-def measure(args, jobs, observe=None, *, forest=False):
+def measure(args, jobs, observe=None, *, forest=False, roots=None):
     worker = local()
     processes = []
     command = [args.ace, "-g", args.image, "-n", "1", "-R", "--timeout", str(args.timeout),
                "--max-chart-megabytes", str(args.memory), "--max-unpack-megabytes", str(args.memory)]
 
+    if roots:
+        command.extend(['-r', ' '.join(roots)])
     if forest:
         command.append('-O')
 

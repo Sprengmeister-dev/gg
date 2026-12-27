@@ -15,7 +15,9 @@ ATTACHMENT_COUNTS = {
     'Gestern hat Peter im Garten geschlafen.': 2,
     'Die Tür wird von Peter mit dem Schlüssel geöffnet worden sein.': 4,
     'Der Brief ist von der Frau von Berlin nach Hamburg geschickt worden.': 33,
-    'Die Frau hat das Haus in Berlin gekauft.': 20,
+    # The locative NP is no longer a dative next to the adjective 'in'.
+    'Peter hat in Berlin gewohnt.': 1,
+    'Die Frau hat das Haus in Berlin gekauft.': 16,
 }
 
 LONG = ('Der Mann, der gestern mit seiner Frau in die Stadt gefahren ist, hat mir erzählt, '

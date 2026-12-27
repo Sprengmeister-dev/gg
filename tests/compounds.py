@@ -7,6 +7,17 @@ Sprachsteuerung Werbeeinblendung Gesichtserkennung Akkuladung Datenübertragung
 Suchfunktion Bilderkennung Klimaanlage""".split()
 # Predicates in order from the whole-word head to the leftmost modifier.
 CHAINS = {
+    'Der Radkranz fehlt.': ('kranz', 'rad'),
+    'Die Radkränze fehlen.': ('kranz', 'rad'),
+    'Er repariert den Radkranz.': ('kranz', 'rad'),
+    'Die Schuhreparatur ist teuer.': ('reparatur', 'schuh'),
+    'Die Anwendungsarchitektur ist gut.': ('architektur', 'anwendung'),
+    'Die Satellitentechnik ist teuer.': ('technik', 'satellit'),
+    'Die Angriffsmethode ist bekannt.': ('methode', 'angriff'),
+    'Die Angriffssoftware ist teuer.': ('software', 'angriff'),
+    'Er kennt den Fertigungstermin.': ('termin', 'fertigung'),
+    'Das Überwachungsgerät ist kaputt.': ('gerät', 'überwachung'),
+    'Die Oberflächentechnik ist teuer.': ('technik', 'oberfläche'),
     'Heute kauft die Firma Sprachbücher.': ('buch', 'sprache'),
     'Die Spracherkennung funktioniert.': ('erkennung', 'sprache'),
     'Spracherkennung funktioniert.': ('erkennung', 'sprache'),
@@ -32,6 +43,8 @@ CHAINS = {
     'Das Straßenprojekt ist teuer.': ('projekt', 'straße'),
 }
 STORED = {
+    'Der Radsport ist teuer.': '_radsport_n_rel',
+    'Die Zugangsdaten fehlen.': '_zugangsdatum_n_rel',
     'Die Sprachwissenschaft funktioniert.': '_sprachwissenschaft_n_rel',
     'Die Sprachsteuerung funktioniert.': '_sprachsteuerung_n_rel',
     'Die Datenbank funktioniert.': '_datenbank_n_rel',
@@ -40,6 +53,10 @@ STORED = {
     'Der Laden Kirchenallee ist teuer.': 'CARG: "Kirchenallee"',
 }
 BAD = {
+    'Der Radskranz fehlt.', 'Die Radkranz fehlt.', 'Das Radkranz fehlt.',
+    'Er bezahlt den Schuhreparatur.', 'Die Anwendungarchitektur ist gut.',
+    'Die Anwendungssarchitektur ist gut.', 'Die Angriffmethode ist bekannt.',
+    'Das Überwachunggerät ist kaputt.', 'Der Fertigungtermin ist bekannt.',
     'Die Arbeitstelle ist gut.', 'Die Arbeitssstelle ist gut.',
     'Die Arbeitstunde ist teuer.', 'Der Haussschutz ist gut.',
     'Das Bildungprojekt ist teuer.', 'Das Zahlungssergebnis ist gut.',

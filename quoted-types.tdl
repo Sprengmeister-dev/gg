@@ -1,4 +1,4 @@
-;;; Added by Nicolai Kilian on 2026-12-13 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 ;;; Balanced quotation, independent of the valence of the quoted constituent.
 gg-quote-head := dummy-head & [ QPAIR string ].
@@ -146,3 +146,74 @@ gg-nominal-attribution := binary-sign & collect-constr-1b-liszt &
           [ SYNSEM saturated-ref-noun-synsem &
             [ LOC [ CAT.HEAD.CAS struc-nom & [ MORPH-CASE nom-val ], CONT.HOOK.INDEX #source ] ],
             SIGNPUNCT #p ] > ].
+
+;;; A dash can delimit a complete adjunct. Valence and the modifier's
+;;; semantic argument remain available to the ordinary attachment rules.
+gg-dash-delimiter := grammar-rule &
+ [ LR lr-syntax_min, VF -,
+   RESTR-COLL [ --DASH-ASIDE +, GOT-RPUNCT-MSGPRED -, SPANNING-ONLY - ],
+   ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD dash-head,
+            TOKENS.+LIST < [ +CLASS.+INITIAL - ] > ],
+          [ SYNSEM synsem &
+             [ NONLOC contains-no-slash,
+               LOC.CAT.HEAD.MOD fin-verb-synsem ],
+            RESTR-COLL.--DASH-ASIDE -,
+            SIGNPUNCT [ LPUNCT advers_comma_punct_min, PAREN advers_comma_punct_min ] ], ... > ].
+
+gg-dash-adjunct := gg-dash-delimiter &
+ [ SYNSEM #syn, ARGS.REST.FIRST.SYNSEM #syn ].
+
+;;; The overt dash discharges the ordinary left punctuation
+;;; requirement of a subordinate adjunct. Its local selection,
+;;; content and nonlocal dependencies are unchanged.
+gg-dash-cp := gg-dash-delimiter &
+ [ SYNSEM complete-synsem & [ LOC #loc, NONLOC #nl, QUE #que, V2 #v,
+             PHRASE +, LEX -, LEX-COMPLETE +, LKEYS #keys,
+             PUNCT.--LEFT_SISTER_RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
+   ARGS.REST.FIRST.SYNSEM complete-synsem &
+           [ LOC #loc & [ CAT.HEAD mod-complementizer-head & [ --FREE-SUBORD + ] ],
+             NONLOC #nl, QUE #que, V2 #v, PHRASE +, LEX -, LKEYS #keys ] ].
+
+gg-afterthought := gg-dash-delimiter &
+ [ SIGNPUNCT #p, ARGS < sign, sign &
+          [ SIGNPUNCT #p & [ RPUNCT clause_punct_min & [ PUNCTACCURACY considerpunct ] ] ] > ].
+
+gg-interposed-adjunct := gg-dash-delimiter & ternary-sign &
+ [ SIGNPUNCT no_sign_punct,
+   ARGS < [ ], [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
+          [ SYNSEM.LOC.CAT.HEAD dash-head, SIGNPUNCT.RPUNCT dash_punct_min ] > ].
+
+gg-afterthought-mod := gg-afterthought & gg-dash-adjunct.
+
+gg-afterthought-cp := gg-afterthought & gg-dash-cp.
+
+gg-interposed-adjunct-mod := gg-interposed-adjunct & gg-dash-adjunct.
+
+gg-interposed-adjunct-cp := gg-interposed-adjunct & gg-dash-cp.
+
+gg-person-number-head := dummy-head & possib-sent-final-head & [ --NUMBER-STRING string ].
+gg-person-number-le := dummy-form &
+ [ SYNSEM [ LKEYS.MCLASS pclass, LOC [ CAT.HEAD gg-person-number-head & [ --NUMBER-STRING #n ],
+                          CONT [ RELS <! !>, HCONS <! !> ] ] ],
+   LR.LR_INFLECTED +,
+   MORPH.LIST.FIRST [ HEAD.MCLASS pclass, STEM < "_parenthetic_integer_" > ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS parenthetic_integer_ne, +CARG #n ] > ].
+
+;;; An attributed turn has an implicit reporting event. It does not
+;;; supply a missing V2 verb inside the quote. Keep it root-only.
+gg-attributed-turn := grammar-rule & get-rpunct-msgpred-rule-type &
+ [ LR lr-syntax_min, ARGS < sign & [ RESTR-COLL.SPANNING-ONLY -, SIGNPUNCT.PAREN advers_comma_punct_min ],
+                            sign & [ RESTR-COLL.SPANNING-ONLY - ] >,
+   SYNSEM complete-synsem &
+     [ LOC [ CAT.HEAD turn-seq-head, COORD -,
+             CONT.HOOK.INDEX event & [ SF prop ] ],
+       LEX -, PHRASE + ],
+   RESTR-COLL [ SPANNING-ONLY +, EMBEDDED-ONLY - ] ].
+
+gg-speaker-synsem := saturated-ref-noun-synsem &
+ [ LOC [ CAT.HEAD.CAS struc-nom & [ MORPH-CASE nom-val ],
+         CONT.HOOK.INDEX.SORT inst_human_poly ],
+   NONLOC contains-no-slash ].
+
+gg-source-first := gg-attributed-turn & collect-constr-2-liszt.
+gg-source-last := gg-attributed-turn & collect-2-liszt.

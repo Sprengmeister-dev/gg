@@ -1,4 +1,4 @@
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 maxent-model              := "../tgrp.g.mem".
 generation-fixup-rules  :=  ../generation.mtr .
@@ -6,7 +6,8 @@ generation-fixup-rules  :=  ../generation.mtr .
 
 mrs-deleted-roles := 
      CFROM CTO VTYPE ORD DAY TITLE MONTH DIM NAMED VREF VALUE PSORT PCASE YEAR  
-   --MOTION-RESULT --NAME-SOURCE
+   --MOTION-RESULT --TEMPERATURE --NAME-SOURCE
+   --EXTENT-DIM --UNIT-DIM --CONTENT-MEASURE
 ;; starting here, mrs deleted roles left over from old ACE config file
   WLINK PARAMS.
 

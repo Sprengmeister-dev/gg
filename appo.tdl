@@ -1,5 +1,8 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
+
 ;;; Authors: 
 ;;; 1997-2000 Walter Kasper & Stefan Müller
 ;;; 2000-2002 Stefan Müller
@@ -32,7 +35,25 @@ appos-twodash := appos-dash-rule-type1.
 
 appos-onedash := appos-dash-rule-type2.
 
-complex-ne := complex-ne-rule-type.
+;;; Two guesses cannot confirm each other. A first component without
+;;; lexical backing needs a known personal name on the right.
+complex-ne := complex-ne-rule-type &
+ [ ARGS < [ SYNSEM.LOC.CONT.KEY [ --NAME-SOURCE attested_name_trait,
+                                  ARG0.SORT #left ] ],
+          [ SYNSEM.LOC.CONT.KEY.--LEFT-NAME #left ] > ].
+
+;;; An acronym may combine with a lexical place name as in RB Leipzig.
+;;; Two unattested capitalized tokens still do not form a name.
+initialism-place-name := complex-ne-rule-type &
+ [ ARGS < [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE generic_trait,
+            TOKENS.+LIST < [ +CLASS initialism_ne ] > ],
+          [ SYNSEM.LOC.CONT.KEY [ --NAME-SOURCE native_trait,
+                                  ARG0.SORT geo_location ] ] > ].
+
+personal-name-after-guess := complex-ne-rule-type &
+ [ ARGS < [ SYNSEM [ LOC.CONT.KEY [ --NAME-SOURCE generic_trait, ARG0.SORT human ] ],
+            TOKENS.+LIST < [ +CLASS personal_candidate_ne ] > ],
+          [ SYNSEM.LOC.CONT.KEY [ --NAME-SOURCE native_trait, ARG0.SORT human ] ] > ].
 
 
 
@@ -46,3 +67,17 @@ lockere-apposition-casagr-rule2-2-nodash := lockere-apposition-cas-agree-rule-ty
 |#
 
 
+
+;;; For two unknown strings only independent first-name evidence
+;;; licenses a bare, human name pair. The surname has its own arc.
+registered-first-name := complex-ne-rule-type &
+ [ ARGS < [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE registered_given_trait,
+            TOKENS.+LIST < [ +CLASS registered_given_ne ] > ],
+          [ SYNSEM.LOC.CONT.KEY [ --NAME-SOURCE generic_trait, ARG0.SORT human ],
+            TOKENS.+LIST < [ +CLASS proper_ne ] > ] > ].
+
+weekday-date := weekday-date-rule &
+ [ ARGS.REST.FIRST.SIGNPUNCT [ LPUNCT paren_punct_min, PAREN paren_punct_min ] ].
+
+weekday-date-comma := weekday-date-rule &
+ [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--OVERT-COMMA + ].

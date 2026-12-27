@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -57,6 +57,9 @@
 :begin :instance :status token-mapping-rule.
 :include "tmr/ptb".
 :include "tmr/spelling".
+:include "tmr/given-names".
+:include "tmr/registered-names".
+:include "tmr/us-given-names".
 :include "tmr/ne1".
 :include "tmr/split".
 :include "tmr/ne2".
@@ -66,6 +69,7 @@
 :include "tmr/stag".
 :include "tmr/pos".
 :include "tmr/case".
+:include "tmr/shared-compound".
 :end :instance.
 
 :begin :instance :status lexical-filtering-rule.
@@ -120,6 +124,14 @@
 ;:include "tiger.tdl".
 :include "lexicon.tdl".
 :include "supplement.tdl".
+:include "place-adjectives.tdl".
+:include "property-adjectives.tdl".
+:include "institution-names.tdl".
+:include "family-names.tdl".
+:include "multiword-places.tdl".
+:include "occupation-titles.tdl".
+:include "focus-particles.tdl".
+:include "compound-parts.tdl".
 :include "wiktionary.tdl".
 :include "quoted-lex.tdl".
 :include "GG.main.new.tdl".

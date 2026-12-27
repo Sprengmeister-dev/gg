@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-15 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -330,3 +330,11 @@ von_bis_rel := two-prep-mod-rel & [pred "_von-bis_p_rel"].
 ;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
 nebst_rel := prep-mod-rel & [ PRED "_nebst_p_rel" ].
 inmitten_rel := prep-mod-rel & [ PRED "_inmitten_p_rel" ].
+
+oberhalb_rel := prep-mod-rel & [ PRED "_oberhalb_p_rel" ].
+
+unterhalb_rel := prep-mod-rel & [ PRED "_unterhalb_p_rel" ].
+
+aufseiten_rel := prep-mod-rel & [ PRED "_aufseiten_p_rel" ].
+
+vonseiten_rel := prep-mod-rel & [ PRED "_vonseiten_p_rel" ].

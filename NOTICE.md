@@ -11,3 +11,36 @@ The source of tag `gg-1311` is the [DELPH-IN SVN archive at r28904](http://svn.d
 The import covers the grammar sources. It omits the generated PET images and TAGS index, the separate data, tsdb and www directories, and the optional deWaC.blm and mrs.blm language models. Those items are outside the ACE parsing build tested here. Neither the ACE executable nor a compiled ACE image is distributed here.
 
 The grammar rules, lexicon and tests contain German text. Retain the original file encodings and line endings when creating a checkout.
+
+## Additional lexical resources
+
+The grammar uses several data sources with their own attribution and reuse terms.
+Retain the source notices and per-lemma links in the generated files.
+
+* [German Wiktionary contributors](https://de.wiktionary.org/) and
+  [English Wiktionary contributors](https://en.wiktionary.org/), via
+  [Kaikki and Wiktextract](https://kaikki.org/dictionary/German/).
+  Adaptations of these data in the [German inventory](docs/wiktionary.md),
+  [abstract noun selection](docs/abstract-nouns.md),
+  [adjective inventory](scripts/property_adjectives.tsv) and
+  [generated adjective entries](property-adjectives.tdl) are under
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+* [GeoNames](https://www.geonames.org/) supplies geographical names for
+  [derived adjective forms](place-adjectives.tdl) and
+  [multiword geographical names](multiword-places.tdl), selected from
+  [cities500](https://download.geonames.org/export/dump/cities500.zip),
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+* [Berlin Open Data, Landesamt für Bürger- und Ordnungsangelegenheiten](https://github.com/berlin/haeufige-vornamen-berlin/tree/34ce79c5eccb7bc1f24087a7a3edb1a100bf39e4),
+  [CC BY 3.0 DE](https://creativecommons.org/licenses/by/3.0/de/).
+  Counts from 2012–2023 were aggregated and filtered for the
+  [bound given-name construction](tmr/registered-names.tdl).
+* [US Social Security Administration](https://www.ssa.gov/oact/babynames/limits.html).
+  The [supplementary given names](tmr/us-given-names.tdl) use aggregates
+  from 1900–2020, with the data snapshot and transformation recorded in
+  [the generator](scripts/international_names.py).
+* [Wikidata family names](https://names.toolforge.org/) via Sascha Brawer's
+  [Wikidata Names](https://github.com/brawer/wikidata-names), CC0 for the
+  data. [Selection](scripts/news_family_names.py) used the given-name
+  resources above and the [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/)
+  German News 2022 sample for supporting occurrences. No news text
+  is included. See [measurement notes](docs/news-coverage.md).

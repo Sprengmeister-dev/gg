@@ -164,6 +164,20 @@ prefix_punctuation_tmr := two_one_final_form_tmt &
 ;; in principle, the single closing quote should be in the suffix class too,
 ;; but we need to address the token-level ambiguity first.      (13-nov-08; oe)
 ;;
+;;; Modified by Nicolai Kilian on 2026-12-20 (LGPLLR).
+;;; The surname arc parallels a native hyphen split. Attach the mark
+;;; to that arc without consuming it on the other path. The ordinary
+;;; suffix rule below still needs it on the final native component.
+surname_suffix_tmr := token_mapping_rule &
+[ +INPUT < [ +FORM ^([[:upper:]][[:lower:]]+-[[:upper:]][[:lower:]]+)$,
+             +CLASS surname_ne, +TRAIT #trait, +PRED #p, +CARG #arg,
+             +TNT #tags, +STAG #stag, +FROM #a, +ID [ LIST #i, LAST #j ] ] >,
+  +CONTEXT < [ +FORM ^([])}",:;.!?]+)$, +ID [ LIST #j, LAST #k ], +TO #b ] >,
+  +OUTPUT < [ +FORM "${I1:+FORM:1}${C1:+FORM:1}", +CLASS surname_ne,
+              +TRAIT #trait, +PRED #p, +CARG #arg, +TNT #tags, +STAG #stag,
+              +FROM #a, +TO #b, +ID [ LIST #i, LAST #k ] ] >,
+  +POSITION "I1<C1, O1@I1, O1@C1" ].
+
 suffix_punctuation_tmr := two_one_initial_form_tmt &
 [ +INPUT < [ +FORM ^(.+)$ ],
            [ +FORM ^([])}",:;.!?]+)$ ] >,
@@ -217,12 +231,12 @@ suffix_markup_tmr := two_one_initial_form_tmt &
 ;;; Uninflected initialisms default to singular. Keep ordinary native
 ;;; lookup alongside them for lexical priority in the chart filters.
 initialism_name_tmr := add_ne_tmt &
-[ +CONTEXT < [ +FORM ^[[:upper:]][[:upper:]]+[[:punct:]]*$,
+[ +CONTEXT < [ +FORM ^[(]?[[:upper:]][[:upper:]]+[[:punct:]]*$,
                +CLASS alphabetic & [ +CASE capitalized+upper ] ] >,
   +OUTPUT < [ +CLASS initialism_ne ] > ].
 
 capitalized_name_tmr := add_ne_tmt &
-[ +CONTEXT < [ +FORM ^(?![[:upper:]][[:upper:]]+[[:punct:]]*\z).+$, +CLASS alphanumeric & [ +INITIAL -, +CASE capitalized ] ] >,
+[ +CONTEXT < [ +FORM ^(?![(]?[[:upper:]][[:upper:]]+[[:punct:]]*\z).+$, +CLASS alphanumeric & [ +INITIAL -, +CASE capitalized ] ] >,
   +OUTPUT < [ +CLASS proper_ne ] > ].   
 
 mixed_name_tmr := add_ne_tmt &
@@ -230,7 +244,7 @@ mixed_name_tmr := add_ne_tmt &
   +OUTPUT < [ +CLASS proper_ne ] > ].   
 
 upper_name_tmr := add_ne_tmt &
-[ +CONTEXT < [ +FORM ^(?![[:upper:]][[:upper:]]+[[:punct:]]*\z)..+$,
+[ +CONTEXT < [ +FORM ^(?![(]?[[:upper:]][[:upper:]]+[[:punct:]]*\z)..+$,
 	       +CLASS alphanumeric & [ +INITIAL +, 
                                        +CASE capitalized+upper ] ] >,
   +OUTPUT < [ +CLASS proper_ne ] > ].   
@@ -331,3 +345,10 @@ slash_hack_tmr := token_mapping_rule &
 		  [ +INPUT < [ +FORM ^[/]$] >,
 		    +OUTPUT < >,
 		    +POSITION "I1<$"].
+
+parenthetic_integer_tmr := one_one_tmt &
+ [ +INPUT < [ +FORM ^[(](0|[1-9][0-9]{0,2})[)]([.,!?]?)$,
+              +CLASS named_entity, +TRAIT generic_trait, +CARG #v,
+              +PRED #p, +TNT #t, +STAG #s ] >,
+   +OUTPUT < [ +FORM "${I1:+FORM:1}${I1:+FORM:2}", +CLASS parenthetic_integer_ne,
+               +TRAIT generic_trait, +CARG #v, +PRED #p, +TNT #t, +STAG #s ] > ].

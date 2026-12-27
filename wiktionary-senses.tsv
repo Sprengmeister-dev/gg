@@ -16,6 +16,7 @@ _a-saite_n_rel	A-Saite	Saite, die auf den Ton A oder a gestimmt ist
 _a-säule_n_rel	A-Säule	von der Fahrzeugfront aus gesehen, das erste stützende Element für das Dach
 _a-ware_n_rel	A-Ware	Ware von bester Qualität
 _aa-lava_n_rel	Aa-Lava	sehr zähflüssige und langsam fließende Lava, die arm an Quarz ist
+_aachener_n_rel	Aachener	ein Bewohner, Einwohner der deutschen Stadt Aachen
 _aachenerin_n_rel	Aachenerin	eine in Aachen geborene oder dort auf Dauer lebende weibliche Person
 _aad_n_rel	Aad	die Elster, der Elstervogel
 _aak_n_rel	Aak	flaches Frachtschiff, das im Gebiet des Niederrheins eingesetzt wird
@@ -5086,7 +5087,9 @@ _an+kreuzeln_v_n-a-haben_rel	ankreuzeln	markieren, indem man etwas mit einem Kre
 _an+kriegen-wbd3dc91de5_v_n-a-haben_rel	ankriegen	(ein Gerät, eine Maschine) starten, zum Laufen bringen, einschalten können, (ein Feuer) zum Brennen bringen
 _an+labern_v_n-a-haben_rel	anlabern	jemanden ansprechen, wobei die betroffene Person dies als lästig empfindet
 _an+lasten-w4994bb1c5f_v_n-a-d-haben_rel	anlasten	jemandem etwas vorwerfen, zur Last legen
+_an+lasten-w4994bb1c5f_v_n-a-haben_rel	anlasten	jemandem etwas vorwerfen, zur Last legen
 _an+lasten-w7550c42a2b_v_n-a-d-haben_rel	anlasten	jemandem etwas aufbürden
+_an+lasten-w7550c42a2b_v_n-a-haben_rel	anlasten	jemandem etwas aufbürden
 _an+leiern_v_n-a-haben_rel	anleiern	etwas ankurbeln, in Gang setzen, in die Wege leiten
 _an+leuchten_v_n-a-haben_rel	anleuchten	eine Lichtquelle auf etwas richten
 _an+lächeln_v_n-a-haben_rel	anlächeln	jemanden ansehen und dabei lächeln
@@ -8512,6 +8515,7 @@ _augmentation-w9265284660_n_rel	Augmentation	die Wiederaufnahme eines Themas in 
 _augmentation-w9a0a10e0ff_n_rel	Augmentation	die Vergrößerung von Notenwerten oder Intervallen
 _augmentativ_n_rel	Augmentativ	durch ein Präfix oder ein Suffix gekennzeichnete Vergrößerungsform (Ableitung) eines Substantivs; Gegensatz zum Diminutiv
 _augmentativum_n_rel	Augmentativum	durch ein Präfix oder ein Suffix gekennzeichnete Vergrößerungsform (Ableitung) eines Substantivs; Gegensatz zum Diminutiv
+_augsburger-w4947b0011e_n_rel	Augsburger	Einwohner der Stadt Augsburg
 _augsburgerin_n_rel	Augsburgerin	in Augsburg geborene oder dort auf Dauer lebende weibliche Person
 _auguration_n_rel	Auguration	Deutung des Willens der Götter durch die Auguren, Weissagung
 _augustabend_n_rel	Augustabend	Abend im August
@@ -8906,6 +8910,7 @@ _auslagerung-w77d47aff8d_n_rel	Auslagerung	Übertragung von Fertigungs- oder Ver
 _auslagerung-w93abcd87c2_n_rel	Auslagerung	Verbringen an einen anderen Ort
 _auslandaufenthalt_n_rel	Auslandaufenthalt	Aufenthalt im Ausland
 _auslandsguthaben_n_rel	Auslandsguthaben	Guthaben im Ausland
+_auslass_n_rel	Auslass	Möglichkeit, z. B. Öffnung, durch die etwas entweichen, austreten kann
 _auslassungspunkt-wa5668388a6_n_rel	Auslassungspunkt	einer der drei Punkte, die für Elemente einer vorher definierten Folge stehen, welche diese Reihe fortsetzen
 _auslassungspunkt-wb93d3a5b56_n_rel	Auslassungspunkt	einer der drei aufeinanderfolgenden Punkte in einem Text, mit welchen die Auslassung eines Teils der ursprünglichen Aussage angezeigt wird
 _auslassungszeichen_n_rel	Auslassungszeichen	Kennzeichnung fehlender Wortteile
@@ -11562,6 +11567,8 @@ _beerentragend_a_rel	beerentragend	dazu veranlagt, Beeren als Früchte hervorzub
 _beerliwein_n_rel	Beerliwein	ein Spätburgunderrotwein aus der Bündener Herrschaft, einer bedeutenden Weinbauregion in Graubünden in der Schweiz, der direkt von der Hefe abgefüllt wird und deshalb wegen seines hohen Gehaltes an natürlicher Kohlensäure besonders spritzig ist
 _beerpong_n_rel	Beerpong	Spiel, bei dem die Spieler versuchen, mit einem Tischtennisball in die gegnerischen, mit Bier gefüllten Becher zu treffen, die der Gegner dann austrinken muss
 _beethovenhaus_n_rel	Beethovenhaus	Museum in und um die Person des Komponisten Ludwig van Beethoven ^(→ WP)
+_befall-w14e7d3d330_n_rel	Befall	das Auftreten von biologisch aktiven Organismen an Orten, an denen sie unerwünscht sind oder Schaden verursachen
+_befall-we562baa704_n_rel	Befall	das Eindringen von Schadsoftware in Computersysteme
 _befallen-w42068d7539_a_rel	befallen	von etwas betroffen
 _befehligen_v_n-a-haben_rel	befehligen	das Sagen (den Befehl, die Befehlsgewalt) über eine Gruppe von Menschen haben
 _befehlsautomatie_n_rel	Befehlsautomatie	Symptom, bei dem die betroffene Person automatenhaft von außen gegebene Anweisungen befolgt, selbst wenn dies nicht ihren Absichten entspricht oder ihnen zuwiderläuft
@@ -12093,6 +12100,11 @@ _belagerungspost_n_rel	Belagerungspost	Versorgung militärisch abgeschnittener G
 _belagerungsturm_n_rel	Belagerungsturm	hohes (bewegliches) Gebäude (mehrstöckiger Turm), das einem besonderen Zweck dient, der Belagerung
 _belagerungszustand_n_rel	Belagerungszustand	Ausnahmesituation, vor allem in Kriegssituationen, wobei die Möglichkeiten und Rechte der Betroffenen eingeschränkt sind und die Obrigkeit/das Militär zusätzliche Rechte hat
 _belami_n_rel	Belami	Liebling der Frauen
+_belang-w780ca72a17_n_rel	Belang	Bedeutung, Wichtigkeit / nichts oder niemand von Bedeutung oder Wichtigkeit
+_belang-wd9ad88c649_n_rel	Belang	Bedeutung, Wichtigkeit / von keiner Bedeutung oder Wichtigkeit für etwas oder jemanden (sein)
+_belang-we4b41b2b58_n_rel	Belang	Bedeutung, Wichtigkeit
+_belang-we6d45bb5a6_n_rel	Belang	Bedeutung, Wichtigkeit / etwas oder jemand von Bedeutung oder Wichtigkeit
+_belang-wfeaa38de2a_n_rel	Belang	Bedeutung, Wichtigkeit / von Bedeutung oder Wichtigkeit für etwas oder jemanden (sein)
 _belanglosigkeit_n_rel	Belanglosigkeit	ohne Bedeutung für eine bestimmte Sache
 _belangsendung_n_rel	Belangsendung	Werbeeinschaltung von Parteien und Interessensvertretungen im öffentlich-rechtlichen Rundfunk- und Fernsehprogramm
 _belangvoll_a_rel	belangvoll	Belange, Folgen habend, von Belang(en) seiend, wichtig, bedeutend, eine Entscheidung beeinflussend
@@ -13166,6 +13178,9 @@ _beutegierig_a_rel	beutegierig	von einen maßlosen Verlangen nach Beute erfüllt
 _beutegreifer_n_rel	Beutegreifer	Tier, das sich von erlegten Tieren ernährt
 _beutegut_n_rel	Beutegut	Gesamtheit der Dinge, die erbeutet wurden
 _beutehungrig_a_rel	beutehungrig	hungrig auf Beute, darauf aus, Beute zu erlangen
+_beutel-w32a00711b9_n_rel	Beutel	Geldbeutel
+_beutel-wd32080af57_n_rel	Beutel	Hautfalte
+_beutel-we28a9c2611_n_rel	Beutel	elastischer Behälter, in den man etwas hineinpacken kann
 _beutelartig_a_rel	beutelartig	einem Beutel ähnelnd, an einen Beutel erinnernd
 _beutelbuch_n_rel	Beutelbuch	Buch mit einem verlängerten Einband, den man verschnüren kann, so dass das Buch geschützt ist und leicht mitgenommen werden kann
 _beutelbär-w365c0ade58_n_rel	Beutelbär	andere Bezeichnung für den Koala (und seine ausgestorbenen Verwandten, Familie Phascolarctidae)
@@ -13259,6 +13274,7 @@ _beweiserheblich_a_rel	beweiserheblich	für ein Verfahren rechtlich relevant, we
 _beweiserhebung_n_rel	Beweiserhebung	Verfahren zur Gewinnung von Beweismitteln
 _beweiskette_n_rel	Beweiskette	Kette/Reihe von Beweisen, miteinander zusammenhängende Beweise
 _beweiskraft_n_rel	Beweiskraft	Eignung, ein guter und überzeugender Beweis zu sein
+_bewerb_n_rel	Bewerb	sportlicher Wettbewerb
 _bewerberstadt_n_rel	Bewerberstadt	Stadt, die sich um die Austragung einer Veranstaltung (zum Beispiel eines Sportereignisses) bewirbt
 _bewerbungs-gespräch_n_rel	Bewerbungs-Gespräch	Gespräch eines potentiellen Bewerbers mit einem Arbeitgeber um einen Arbeits- oder (Schüler-)Praktikumsplatz
 _bewerbungsanschreiben_n_rel	Bewerbungsanschreiben	kurze, schriftliche Formulierung eines Begehrens oder einer Bewerbung in Briefform
@@ -13514,6 +13530,7 @@ _biegsam_a_rel	biegsam	leicht zu biegen, elastisch; von Personen: beweglich, gel
 _biegung-w9740c78ec5_n_rel	Biegung	die Richtungsänderung einer Straße, eine Kurve
 _biegung-wb981e698ce_n_rel	Biegung	deutscher Terminus für Flexion
 _biegungsfestigkeit_n_rel	Biegungsfestigkeit	Widerstandsfähigkeit eines Körpers gegen Durchbiegung
+_bielefelder_n_rel	Bielefelder	Bewohner von Bielefeld, jemand, der aus Bielefeld stammt
 _bielefelderin_n_rel	Bielefelderin	in Bielefeld geborene oder dort auf Dauer lebende weibliche Person
 _bien_n_rel	Bien	Gesamtheit des Bienenvolkes
 _bienchen-w6f4f7e3f2d_n_rel	Bienchen	kleine Biene
@@ -16835,6 +16852,7 @@ _budapester-w34ffcab490_n_rel	Budapester	Bewohner der ungarischen Hauptstadt Bud
 _budapester_a_rel	Budapester	zu Budapest, sich auf diesen Ort beziehend, in der Art und Weise dieses Ortes, aus Budapest kommend, stammend, Budapest betreffend
 _budapesterin_n_rel	Budapesterin	Bewohnerin der ungarischen Hauptstadt Budapest
 _budd-chiari-syndrom_n_rel	Budd-Chiari-Syndrom	eine seltene Lebererkrankung bei der es zu einem Verschluss der Lebervenen kommt
+_buddel_n_rel	Buddel	Flasche
 _buddelkasten_n_rel	Buddelkasten	Kasten mit Sand zum Spielen für Kinder
 _buddelschiff_n_rel	Buddelschiff	Modell eines Schiffs, welches sich im Innern einer (meist aus Weißglas bestehenden) Glasflasche befindet
 _buddenbrook-syndrom_n_rel	Buddenbrook-Syndrom	sehr seltene, aber umso mehr gefürchtete Fehldiagnose in der Zahnmedizin, bei der durch das Feststellen eines zahnmedizinischen Korrelats bei Zahnschmerzen (einem erkrankten Zahn) die Primärursache der Zahnschmerzen unentdeckt bleibt, nämlich eine koronare Herzerkrankung, was lebensbedrohlich sein kann
@@ -17554,6 +17572,14 @@ _büffelrobe_n_rel	Büffelrobe	aus Büffelfell bestehendes mantelähnliches Klei
 _büffelstall_n_rel	Büffelstall	Stall, in dem Büffel untergebracht werden
 _büffet-w6775ed0bc2_n_rel	Büffet	Möbelstück zur Aufbewahrung von Geschirr und Anrichten von Speisen
 _büffet-wf1654573b8_n_rel	Büffet	festliche Tafel mit verschiedenen Speisen zur Selbstbedienung
+_bügel-w0a2048bbdb_n_rel	Bügel	der gebogene Rahmen einer Säge, Bügelsäge, in den man das Sägeblatt einspannt
+_bügel-w0dcc4bf5f9_n_rel	Bügel	Schutzvorrichtung am Abzug eines Gewehrs
+_bügel-w1ec7140d6f_n_rel	Bügel	gebogenes Metallteil, an dem der Verschluss einer Handtasche angebracht ist
+_bügel-w3c12f74b55_n_rel	Bügel	eines der zwei Seitenteile einer Brille, die diese auf den Ohren hält
+_bügel-w8080b748f1_n_rel	Bügel	Steigbügel, Stütze für den Fuß des Reiters
+_bügel-w93499cef84_n_rel	Bügel	Stromabnehmer bei elektrisch betriebenen Fahrzeugen, zum Beispiel bei der Straßenbahn
+_bügel-w95dd29ad46_n_rel	Bügel	ein Teil eines Büstenhalters, der die Körbchen in Form hält
+_bügel-we1c5585412_n_rel	Bügel	Kleiderbügel, ein leicht gebogener Träger mit Haken in der Mitte, auf den man Kleidung hängt
 _bügelbrett_n_rel	Bügelbrett	mit einem gepolsterten Stoffüberzug versehenes Brett, das als Unterlage zum Bügeln von Wäsche und Kleidung dient; das Brett ist in der Regel auf einem höhenverstellbaren und zusammenklappbaren Gestell befestigt
 _bügelecht_a_rel	bügelecht	so beschaffen, dass sie gebügelt werden dürfen (und dabei keinen Schaden nehmen)
 _bügelfalte_n_rel	Bügelfalte	senkrecht eingearbeiteter, länglicher Knick in der Mitte eines Hosenbeins
@@ -18207,6 +18233,9 @@ _check-out-w7647dd4af9_n_rel	Check-out	Prüfung technischer Geräte bei der Hers
 _check-out-wae77eab550_n_rel	Check-out	„Beendigung eines Satzes beim Dartspiel“
 _check-out-wecaf0d8c7e_n_rel	Check-out	Zahlungsvorgang im elektronischen Handel
 _check-out-wf76dc06f1c_n_rel	Check-out	formelle Abmeldung des Reisenden nach einem Hotelaufenthalt, Flug oder Ähnlichem; das Auschecken
+_check-w4add3c4ca3_n_rel	Check	Rammen eines anderen Spielers, für gewöhnlich mit der Schulter
+_check-w7326a3a8f7_n_rel	Check	Zahlungsanweisung an ein Geldinstitut, einen bestimmten Geldbetrag an einen Dritten zu senden
+_check-wf746e40926_n_rel	Check	Überprüfung, Kontrolle
 _checker-w065855b638_n_rel	Checker	Person, die ein technisches Gerät prüft
 _checker-w7251d33d85_n_rel	Checker	Person, die etwas überprüft, versteht oder schafft (umgangssprachlich: „checkt“)
 _cheddar_n_rel	Cheddar	aus Großbritannien stammender Kuhmilchkäse
@@ -19521,6 +19550,7 @@ _daltonid_n_rel	Daltonid	stöchiometrische Verbindung in der Chemie, wie z. B. N
 _damast_n_rel	Damast	feines Gewebe, meist aus Seide, das einfarbig und mit einem glänzenden Muster bestickt ist
 _damasttischdecke_n_rel	Damasttischdecke	Tischdecke aus Damast
 _damastvorhang_n_rel	Damastvorhang	Stoffbahnen aus Damast zum Abdecken von Öffnungen in einem Innenraum oder zum Abteilen von Raumbereichen
+_damaszener_n_rel	Damaszener	Einwohner der syrischen Hauptstadt Damaskus
 _damaszenerin_n_rel	Damaszenerin	Einwohnerin der syrischen Hauptstadt Damaskus
 _damaszenerrose_n_rel	Damaszenerrose	aus Kleinasien stammende Zuchtform der Rose
 _damaszenisch_a_rel	damaszenisch	Damaskus und/oder dessen Einwohner betreffend, aus Damaskus und/oder von dessen Einwohnern stammend
@@ -19897,6 +19927,7 @@ _davidsturm_n_rel	Davidsturm	Festung in der Altstadt Jerusalems
 _davispokalmannschaft_n_rel	Davispokalmannschaft	Mannschaft von Tennisspielern, die beim Daviscup mitspielt
 _davit_n_rel	Davit	drehbarer, schwenkbarer Schiffskran
 _davon+kommen_v_n-sein_rel	davonkommen	aus einer bedrohlichen, prekären oder sonst unangenehmen Situation mit wenig Schaden herauskommen oder ohne Schaden zu erleiden
+_davoser_n_rel	Davoser	Person, die aus Davos kommt, die in Davos lebt
 _davysch_a_rel	davysch	den kornischen Chemiker Humphry Davy (1778–1829) betreffend, auf ihn bezogen
 _dax-aktie_n_rel	DAX-Aktie	Aktie eines Unternehmens, das in den DAX aufgenommen wurde
 _dax-konzern_n_rel	DAX-Konzern	sogenannter Konzern, der im Deutschen Aktienindex gelistet ist
@@ -22857,6 +22888,12 @@ _drosera-w2885ca1a91_n_rel	Drosera	tyrische Quellnymphe (Najade) in der griechis
 _drosera-w92d613d53a_n_rel	Drosera	fleischfressende Pflanze; wissenschaftlicher Name des Sonnentaus
 _drosometer_n_rel	Drosometer	Messgerät zur Bestimmung der Niederschlagsmenge an Tau
 _drosophila_n_rel	Drosophila	eine Gattung der Taufliegen
+_drossel-w474163499e_n_rel	Drossel	eine Vorrichtung zur Regulierung der Durchflussmenge
+_drossel-w56c587ec16_n_rel	Drossel	ein passives, induktives elektrisches Bauteil zur Energiespeicherung oder Störungsdämpfung
+_drossel-wd97c193e06_n_rel	Drossel	die Familie Turdidae
+_drossel-wddb62eb9b3_n_rel	Drossel	Luftröhre, Kehle des Wildes
+_drossel-wde4689e3dc_n_rel	Drossel	die Singdrossel, die zur Gattung der Echten Drosseln gehört
+_drossel-we3a89d20ad_n_rel	Drossel	eine Gattung insektenfressender Singvogel, deutlich größer als ein Spatz
 _drosselklappe_n_rel	Drosselklappe	bewegliche Vorrichtung in einer Rohrleitung, die eine Verengung des Rohrquerschnitts ermöglicht
 _drosselrohrsänger_n_rel	Drosselrohrsänger	Vertreter einer bestimmten Vogelart
 _drosselvene_n_rel	Drosselvene	Vene, bei der der Blutfluss gedrosselt werden kann
@@ -23317,6 +23354,13 @@ _durchlass-w1126097b3e_n_rel	Durchlass	Stelle, an der etwas durch ein Hindernis 
 _durchlass-w232bfbd0dc_n_rel	Durchlass	Möglichkeit an einer bestimmten Stelle etwas zu passieren, zu durchdringen
 _durchlaucht_n_rel	Durchlaucht	Anrede für Angehörige des höheren Adels ab dem Rang eines Fürsten
 _durchlauchtig_a_rel	durchlauchtig	edle, vornehme Haltung/Gesinnung habend/aufzeichnend oder von hohem Stand (Herzog/Erzherzog/Großherzog) seiend/stammend
+_durchlauf-w2d6e18a3a0_n_rel	Durchlauf	Stelle, an der etwas durchlaufen kann
+_durchlauf-w42c9052c0d_n_rel	Durchlauf	Zyklus eines zyklischen Prozesses
+_durchlauf-w44475f052e_n_rel	Durchlauf	einzelne Durchführung eines Ablaufs
+_durchlauf-w5b79889127_n_rel	Durchlauf	eine Durchlaufprobe
+_durchlauf-w8ade78d66f_n_rel	Durchlauf	Durchgang eines Objektes vor einem anderen
+_durchlauf-wae07b0569e_n_rel	Durchlauf	Materialfluss der Arbeitsgegenstände vom Eintritt bis zum Verlassen eines Betriebes
+_durchlauf-wd94f176066_n_rel	Durchlauf	Ablaufen eines Programms von Anfang bis Ende
 _durchlauferhitzer_n_rel	Durchlauferhitzer	Gerät, das durchfließendes Wasser erwärmt
 _durchlaufprobe_n_rel	Durchlaufprobe	eine Probe, bei der das gesamte Stück in seiner Reihenfolge, allerdings noch mit Unterbrechungen und ohne finale Kostümierung, geprobt wird
 _durchlässig-w76c2523bb7_a_rel	durchlässig	undicht, so beschaffen, dass Materie eine begrenzende Wand durchdringen kann
@@ -26539,6 +26583,8 @@ _entsatz-wa69b3dcc14_n_rel	Entsatz	Truppen, die für den Entsatz [1] bestimmt si
 _entsatz-we3ab016d63_n_rel	Entsatz	Militär:
 _entsatzheer_n_rel	Entsatzheer	Heer, das eine eingeschlossene Truppe befreien soll
 _entsatzversuch_n_rel	Entsatzversuch	Versuch, eingeschlossene Truppen zu befreien
+_entscheid-wef96038637_n_rel	Entscheid	Entscheidung
+_entscheid-wfed9496577_n_rel	Entscheid	offizieller Beschluss, offizielles Urteil
 _entscheider_n_rel	Entscheider	(männliche^☆) Person, die aufgrund ihrer beruflichen oder gesellschaftlichen Stellung besonders wichtige Entscheidungen zu treffen hat
 _entscheiderin_n_rel	Entscheiderin	weibliche Person, die aufgrund ihrer beruflichen oder gesellschaftlichen Stellung besonders wichtige Entscheidungen zu treffen hat
 _entscheidungsbefugnis_n_rel	Entscheidungsbefugnis	Berechtigung, etwas verbindlich festzulegen
@@ -27809,6 +27855,7 @@ _essecke_n_rel	Essecke	Teil eines Raums, der für die Einnahme der Mahlzeiten be
 _essenausgabe-w1d32561a24_n_rel	Essenausgabe	Stelle, an der Speisen verteilt werden
 _essenausgabe-w774ed17283_n_rel	Essenausgabe	Verteilung von Speisen
 _essenbestellung_n_rel	Essenbestellung	Bestellung/Anforderung von Essen
+_essener-wf33bce909a_n_rel	Essener	Bewohner von Essen; jemand, der aus Essen stammt
 _essenerin-wba5efdb17d_n_rel	Essenerin	weibliche, wenn es denn solche gab, Angehörige einer jüdischen Gruppierung aus dem 2. und 1. Jahrhundert vor Christus, welche die baldige Ankunft des Messias erwartet
 _essenerin-wd01cfc760e_n_rel	Essenerin	in Essen geborene oder dort auf Dauer lebende weibliche Person
 _essenfassen_n_rel	Essenfassen	Aufnahme von Nahrungsmitteln
@@ -28716,6 +28763,11 @@ _fachunkundig_a_rel	fachunkundig	Fachkenntnis entbehrend
 _fachärztlich_a_rel	fachärztlich	von einem Facharzt gegeben, einen Arzt, der eine mehrjährige Weiterbildung absolviert und mit einer Facharztprüfung erfolgreich abgeschlossen hat
 _fachübergreifend_a_rel	fachübergreifend	ein einzelnes Fach in den Sachanforderungen überfordernd, die Thematik daher in den Verbund mit anderen Fächern stellend
 _facilitymanagement_n_rel	Facilitymanagement	Gebäudeverwaltung, Liegenschaftsverwaltung
+_fackel-w4d62f51876_n_rel	Fackel	Sinnbild für etwas Leuchtendes, für Erleuchtung, für ein richtungsweisendes Leuchtfeuer oder dergleichen
+_fackel-w674a9a0196_n_rel	Fackel	zumeist mit geeigneten brennbaren Stoffen (vor allem Teerprodukte, Harz, Wachs) am oberen Ende beschichteter, tragbarer, stabähnlicher (hölzerner) Gegenstand, dessen Flamme hell leuchtet
+_fackel-w86e75c2750_n_rel	Fackel	Sinnbild für etwas Zerstörendes, Zerstörerisches
+_fackel-w9d89d38cbc_n_rel	Fackel	Anlage in einer Raffinerie, mit der überschüssige Gase durch Verbrennung beseitigt werden und somit nicht in die Luft gelangen
+_fackel-wb4f16e0a80_n_rel	Fackel	Gebiet auf der Oberfläche der Sonne mit erhöhter Helligkeit und Temperatur (etwa 7000 °C) sowie von schwankender Ausdehnung, das typischerweise in der Nachbarschaft von Sonnenflecken und besonders am Sonnenrand sichtbar ist
 _fackelbeleuchtet_a_rel	fackelbeleuchtet	von Fackeln beleuchtet
 _fackelfeuer_n_rel	Fackelfeuer	auf einer Fackel brennendes Feuer
 _fackellauf-w90760444d6_n_rel	Fackellauf	in der griechischen Antike nächtlicher Wettlauf mit Fackeln
@@ -29307,6 +29359,7 @@ _faserig_a_rel	faserig	in der Art und Weise einer Faser, aus Fasern bestehend
 _faserpflanze_n_rel	Faserpflanze	Pflanze, die Fasern liefert
 _faserproduktion_n_rel	Faserproduktion	Produktion von Fasern
 _fashionvictim_n_rel	Fashionvictim	stets nach der aktuellen Mode gekleidete Person
+_fass_n_rel	Fass	ein Behälter aus Holz, Metall, Plastik zur Aufbewahrung und zum Transport von flüssigen Gütern, Schüttgütern und Ähnlichem
 _fassadenfarbe_n_rel	Fassadenfarbe	Farbe, die eine Fassade hat
 _fassadenkletterer_n_rel	Fassadenkletterer	Person, die aus beruflichen, sportlichen oder verbrecherischen Gründen die Außenwand eines Gebäude erklimmt
 _fassadenkletterin_n_rel	Fassadenkletterin	weibliche Person, die aus beruflichen, sportlichen oder verbrecherischen Gründen die Außenwand eines Gebäude erklimmt
@@ -30185,6 +30238,10 @@ _fertilität_n_rel	Fertilität	Fähigkeit zur Fortpflanzung
 _fes-w71f16f3f20_n_rel	Fes	Ton mit 330 Hz und alle Töne im Oktavabstand dazu, um einen Halbton vermindertes C
 _fes-wcd59bae99b_n_rel	Fes	orientalische Kopfbedeckung
 _feschak_n_rel	Feschak	gut aussehender und/oder gut gekleideter Mann
+_fessel-w6f338a5e86_n_rel	Fessel	Teil zwischen Huf und Wade bei Bein von Huftieren
+_fessel-w762e8bf80c_n_rel	Fessel	Knöchelbereich des menschlichen Beins, v.a. bei Frauen
+_fessel-w857dda611c_n_rel	Fessel	meist bandförmiges Mittel zum Verschnüren und Festbinden von Personen
+_fessel-wf8488d54d5_n_rel	Fessel	etwas, das die Freiheit oder Bewegungsfreiheit einschränkt
 _fesselballon_n_rel	Fesselballon	mit dem Erdboden durch ein Drahtseil verbundener Ballon, der zu wissenschaftlichen oder militärischen Erkundungen genutzt wird
 _fesselnd_a_rel	fesselnd	die Aufmerksamkeit bindend
 _fesselspiel_n_rel	Fesselspiel	Sammelbezeichnung für Sexualpraktiken, welche die Einschränkung der Bewegungsfreiheit durch Seile, Handschellen oder Knebel beinhalten
@@ -30268,6 +30325,10 @@ _fetischistin-wb16e38b72f_n_rel	Fetischistin	weibliche Person, die viel Zeit und
 _fetischpriester_n_rel	Fetischpriester	religiöse/spirituelle Figur (Priester), der als Vermittler zwischen den Geistern und den Lebenden dient, indem er unter anderem die Verehrung von Fetischen leitet und Rituale durchführt
 _fetotomie_n_rel	Fetotomie	das Zerteilen eines Fetus, um ihn durch den Geburtskanal zu bekommen
 _fetozid_n_rel	Fetozid	Tötung eines menschlichen Fötus, das heißt eines ungeborenen Kindes ab der 11. Schwangerschaftswoche, insbesondere bei Behinderung (Fetopathie) oder Mehrlingsschwangerschaft
+_fett-w11c8d4d232_n_rel	Fett	ein zäher Schmierstoff
+_fett-w18b28ed027_n_rel	Fett	einer der Grundnährstoffe höherer Lebewesen
+_fett-w5cfa2f7381_n_rel	Fett	Lebensmittel, Nahrungsmittel, eine Zutat zu gekochten, gebratenen oder gebackenen Speisen
+_fett-wf53a38ff11_n_rel	Fett	Gruppe organischer chemischer Stoffe, Tri-Ester des dreifachen Alkohols Glycerin (Propan-1,2,3-triol) und verschiedener, überwiegend geradzahliger und unverzweigter aliphatischer Monocarbonsäuren (Fettsäuren)
 _fettabbau_n_rel	Fettabbau	hydrolytische Spaltung von Fetten in Glycerin und Fettsäuren, bei der Lipasen als Katalysatoren wirken
 _fettabsaugung_n_rel	Fettabsaugung	Absaugen von überflüssigem Fettgewebe
 _fettabscheider_n_rel	Fettabscheider	technische Vorrichtung oder Kammersystem, zum Abschöpfen von Fettbestandteilen aus Abwässern
@@ -30702,6 +30763,7 @@ _finanzexpertin_n_rel	Finanzexpertin	weibliche Person, die sich im Finanzwesen s
 _finanzfaktor_n_rel	Finanzfaktor	etwas, das Einfluss auf die Finanzen von jemandem hat
 _finanzgenie_n_rel	Finanzgenie	Person, die über ungewöhnlich große Fähigkeiten im Umgang mit Finanzen verfügt
 _finanzhauptstadt_n_rel	Finanzhauptstadt	Stadt, die eine führende Rolle im Finanzsektor spielt
+_finanzier_n_rel	Finanzier	jemand, der mit seinem Vermögen Projekte anderer finanziert
 _finanzimperium_n_rel	Finanzimperium	Gesamtheit von Unternehmen, Immobilien und Ähnlichem aus dem Finanzsektor, die sich im Besitz einer Person oder Institution befinden
 _finanzinvestor_n_rel	Finanzinvestor	Person oder Gesellschaft, die Geld in Unternehmen investiert oder diese aufkauft, um Gewinne einzufahren
 _finanzinvestorin_n_rel	Finanzinvestorin	weibliche Person oder Gesellschaft, die Geld in Unternehmen investiert oder diese aufkauft, um Gewinne einzufahren
@@ -35502,6 +35564,9 @@ _geißblattgewächs-w2e0fd63ae4_n_rel	Geißblattgewächs	Familie der Ordnung Kar
 _geißblattgewächs-w4090a34bb9_n_rel	Geißblattgewächs	Kraut oder Holzpflanze
 _geißbock_n_rel	Geißbock	männliche Ziege/Geiß
 _geißbrasse_n_rel	Geißbrasse	hochrückig, gräulicher Fisch, der in kleinen Gruppen in küstennahen Felsriffen oder in Seegraswiesen lebt
+_geißel-w5d14257589_n_rel	Geißel	Peitsche, Stab mit Riemen oder Schnüren zur Züchtigung
+_geißel-w9870519fab_n_rel	Geißel	etwas, das die Lebensgrundlage erheblich beeinträchtigt
+_geißel-w9e9a0f4186_n_rel	Geißel	fadenförmige Fortbewegungshilfen von Kleinstlebewesen
 _geißelskorpion_n_rel	Geißelskorpion	eine Schwanzgeißel tragendes Spinnentier
 _geißenmilch_n_rel	Geißenmilch	Milch von der Geiß
 _geißlerröhre_n_rel	Geißlerröhre	Gasentladungsröhre, bestehend aus Anode und Kathode, die in einem mit Gas gefüllten Glaszylinder eingeschmolzen sind, wo durch anlegen von Hochspannung farbige Spektrallinien entstehen
@@ -35901,6 +35966,7 @@ _genevienne_n_rel	Genevienne	weiblicher Vorname
 _genexperiment_n_rel	Genexperiment	Experiment unter Einsatz von Gentechnik, die Veränderung von Erbgut beinhaltendes Experiment
 _genexpression_n_rel	Genexpression	Bildung von Molekülen/Proteinen anhand der Informationen, die in einem Gen festgelegt sind
 _genezareth_n_rel	Genezareth	See Genezareth; im Norden Israels befindlicher, tiefstgelegener Süßwassersee der Erde
+_genfer_n_rel	Genfer	Bewohner von Genf, jemand, der aus Genf stammt
 _genferin_n_rel	Genferin	in Genf geborene oder dort auf Dauer lebende weibliche Person
 _genfähre_n_rel	Genfähre	Transportvehikel (ein verändertes, zwar infektiöses Virus, das aber keine eigenen Krankheitsgene mehr besitzt), das ausgewählte DNA/RNA in eine Körperzelle des Empfängers einschleust
 _genickbruch_n_rel	Genickbruch	Knochenfraktur des Genicks
@@ -36794,6 +36860,11 @@ _gespött-w5b9bbefc74_n_rel	Gespött	Gegenstand des Hohnes oder Spottes
 _gespött-w82fb6044a6_n_rel	Gespött	lächerlich machender, wiederholter Hohn oder Spott
 _gessopainting_n_rel	Gessopainting	bestimmte, von englischen Malern im 19. Jahrhundert aufgenommene Maltechnik, die eine Verbindung aus Flachrelief und Malerei ist
 _gest_n_rel	Gest	eine mit Hefepilzen durchsetzte Substanz, die verwendet wird als ein Gärprozess einleitendes Mittel bei der Herstellung bestimmter (alkoholischer) Getränke und als dem Teig beigegebener Stoff, der das Aufgehen/Treiben von Teig für bestimmte Backwaren bewirkt
+_gestalt-w0936751a3c_n_rel	Gestalt	äußerliche Beschaffenheit, der Habitus, die Figur eines Menschen
+_gestalt-w591e78865a_n_rel	Gestalt	herausragende Persönlichkeit, dichterische oder filmische Figur, Fantasiegeschöpf, verwandeltes Lebewesen
+_gestalt-w6013a27695_n_rel	Gestalt	fragwürdiges Individuum, eigenartiger Mensch
+_gestalt-w794e84a287_n_rel	Gestalt	eine unbekannte, nicht oder nur der Form, dem Umriss nach, schemenhaft zu erkennende Person
+_gestalt-we577b25a68_n_rel	Gestalt	die äußere Form, der Umriss, das Schema
 _gestaltlos_a_rel	gestaltlos	keine Gestalt besitzend, ohne Gestalt
 _gestaltpsychologie_n_rel	Gestaltpsychologie	Richtung innerhalb der Psychologie, die die menschliche Wahrnehmung als Fähigkeit beschreibt, Strukturen und Ordnungsprinzipien in Sinneseindrücken auszumachen
 _gestaltungskunst_n_rel	Gestaltungskunst	Kunst des Gestaltens; Fähigkeit (Kunst), etwas auf kreative, künstlerische oder ästhetische Weise zu schaffen, zu formen oder auszudrücken
@@ -37212,6 +37283,7 @@ _giersch_n_rel	Giersch	Aegopodium podagraria, krautige Pflanze aus der Familie d
 _gierschlund_n_rel	Gierschlund	unersättlicher Esser oder Trinker, gierige Person
 _gießbach-w997fb76cd3_n_rel	Gießbach	Folge von in mehreren Zeilen übereinanderstehenden Wortabständen
 _gießbach-wad2562a329_n_rel	Gießbach	kleines (zeitweise) stark wasserführendes Flussbett
+_gießener_n_rel	Gießener	Person, die in Gießen lebt oder dort geboren ist
 _gießenerin_n_rel	Gießenerin	weibliche Person, die in Gießen lebt oder dort geboren ist
 _gießer_n_rel	Gießer	Person, die beruflich etwas mithilfe von Gussformen herstellt
 _gießerei_n_rel	Gießerei	eine (Teil-)Fabrik, in der Rohlinge aus zuvor geschmolzenen Materialien (Metall, Glas) für die Fertigung produziert werden
@@ -38252,6 +38324,8 @@ _gps-gerät_n_rel	GPS-Gerät	Gerät zur Standortbestimmung per GPS
 _gps-koordinate_n_rel	GPS-Koordinate	per GPS bestimmte Koordinate
 _gps-signal_n_rel	GPS-Signal	Signal, das eine Ortung per GPS ermöglicht
 _graaf-follikel_n_rel	Graaf-Follikel	im Eierstock befindlicher Follikel im fortgeschrittenen Reifestadium
+_grab-wc3e246f9d7_n_rel	Grab	Bestattungsort; letzte Ruhestätte; Stelle, an der ein oder mehrere Verstorbene beigesetzt wurden
+_grab-wf26de7915e_n_rel	Grab	Ort oder Zeitpunkt, an dem etwas endet
 _grabanlage-w3098bd581b_n_rel	Grabanlage	Herstellung/Gestaltung eines Grabes
 _grabanlage-wbea82aad14_n_rel	Grabanlage	Ort/Stelle mit einem Grab
 _grabbau_n_rel	Grabbau	architektonisch gestaltetes Grabmal
@@ -38708,6 +38782,8 @@ _gregorianisch-w31cb583bde_a_rel	gregorianisch	auf den Kalender bezogen, der unt
 _gregorianisch-we9ae4c265d_a_rel	gregorianisch	auf die kirchlichen Gesänge bezogen, die nach Papst Gregor dem Großen benannt wurden
 _gregoriuswasser_n_rel	Gregoriuswasser	Weihwasser, das für Segnungen mit Asche, Salz und Wein vermischt wurde und in erster Linie bei der Kirchweihe verwendet wird
 _gregorsmesse_n_rel	Gregorsmesse	Darstellung im Spätmittelalter, auf der Christus dem Papst Gregor I. am Altar erscheint
+_greif-w094b810156_n_rel	Greif	Fabelwesen, verwandt dem Drachen, jedoch meist mit Adlerkopf und -flügeln sowie Löwenkörper
+_greif-we4a6d7df4b_n_rel	Greif	kurz für Greifvogel
 _greifautomat_n_rel	Greifautomat	Kombination aus Spielautomat und Verkaufsautomat, welcher zumeist Spielzeuge oder Plüschtiere enthält
 _greifvogel-wabdea93ef5_n_rel	Greifvogel	Ordnung der Klasse Vögel
 _greifvogel-wdd21fec4fd_n_rel	Greifvogel	adlerartiges Fabelwesen
@@ -38896,6 +38972,10 @@ _grifffest-w63a54cbb76_a_rel	grifffest	mit einem festen Griff ausgestattet
 _grifflos_a_rel	grifflos	ohne Griff, keinen Griff habend
 _griffon_n_rel	Griffon	kräftiger Vorstehhund mit rauem bis struppigem Fell, der als Jagd- oder Schutzhund gehalten wird
 _griffregister_n_rel	Griffregister	Seitenmarkierungen an Büchern zum leichteren Auffinden einzelner Kapitel
+_grill-w089fc77938_n_rel	Grill	verzierter Schmuck, der über den Zähnen als eine Art Spange getragen wird
+_grill-w13c94b82a9_n_rel	Grill	mit Holzkohle, Gas oder elektrisch betriebenes Gerät, das zum Garen von Fleisch, Wurst, Fisch, Grillkäse und Gemüse auf einem Rost verwendet wird
+_grill-wb4fb7e1079_n_rel	Grill	Gitter vor dem Kühler eines Kraftfahrzeuges
+_grill-wc3d23e495d_n_rel	Grill	zum Gerät Grill gehörender Rost
 _grillade-w8ad87f0602_n_rel	Grillade	Stück Fleisch oder Fisch, das auf einem Grill geröstet wurde
 _grillade-wcb7516b49b_n_rel	Grillade	Grillparty
 _grillanzünder_n_rel	Grillanzünder	Werkzeug oder Flüssigkeit, mit dessen Hilfe das Feuer in einem Grill entfacht wird
@@ -39964,6 +40044,7 @@ _götterwelt_n_rel	Götterwelt	Gesamtheit der Götter einer Religion
 _götterwesen_n_rel	Götterwesen	göttliches Wesen
 _götti_n_rel	Götti	Inhaber eines Ehrenamts zur Unterstützung der Eltern bei der (religiösen) Erziehung und Taufzeuge (Pate)
 _göttibatzen_n_rel	Göttibatzen	Geldgeschenk eines Paten (Göttis)
+_göttinger_n_rel	Göttinger	Einwohner von Göttingen (männlich oder unbestimmten Geschlechts)
 _göttingerin_n_rel	Göttingerin	Einwohnerin von Göttingen
 _götzenanbeter_n_rel	Götzenanbeter	Person, die Götzen anbetet
 _götzenanbetung_n_rel	Götzenanbetung	Anbetung/Verehrung von Götzen
@@ -41524,6 +41605,7 @@ _hebräischsprachig-w6d4b2c5486_a_rel	hebräischsprachig	in hebräischer Sprache
 _hebräischsprachig-wca5e42f35a_a_rel	hebräischsprachig	Hebräisch als Muttersprache sprechend
 _hebräischunterricht_n_rel	Hebräischunterricht	Unterweisung mit dem Ziel, dass jemand die hebräische Sprache erlernt
 _hebräisierung_n_rel	Hebräisierung	Angleichung von Wörtern an das Hebräische
+_hechel_n_rel	Hechel	Vorrichtung, durch die man Flachs zieht, um die Fasern vom Werg zu trennen
 _hechtkraut-w744ceaf62b_n_rel	Hechtkraut	Vertreter der Gattung Pontederia aus der Familie der Wasserhyazinthen
 _hechtkraut-wcb1d07e437_n_rel	Hechtkraut	Trivialname der Krebsschere
 _hechtsprung_n_rel	Hechtsprung	ein Sprung mit gestreckten Armen und dem Kopf voraus in ein Schwimmbad oder ein anderes Gewässer
@@ -41817,6 +41899,7 @@ _heinze-w11c4768365_n_rel	Heinze	Gerät, das den Absatz eines Stiefels festhält
 _heinze-w8a09d45d58_n_rel	Heinze	Holzgerüst zum Trocknen des Heus
 _heinzelmännchen_n_rel	Heinzelmännchen	liebevoller Zwerg oder Hausgeist, der heimlich die Arbeit von Menschen verrichtet
 _heiopei_n_rel	Heiopei	aufschneiderische, wenig intelligente Person
+_heirat_n_rel	Heirat	festliches Ereignis, bei dem zwei Menschen den Bund der Ehe schließen oder sich verpartnern
 _heiratsabsicht_n_rel	Heiratsabsicht	Plan/Wille, zu heiraten
 _heiratsallianz_n_rel	Heiratsallianz	durch Arrangement von Hochzeiten geformte Allianz
 _heiratsanzeige-wb9a6a19ded_n_rel	Heiratsanzeige	Gesuch in einer Zeitung nach einem geeigneten Ehepartner
@@ -43438,6 +43521,9 @@ _hoch+stufen_v_n-a-haben_rel	hochstufen	einer höherwertigen (zum Beispiel besse
 _hoch+treiben-w59ee6029de_v_n-a-haben_rel	hochtreiben	etwas so beeinflussen, dass es ansteigt (vor allem bei Kosten/Preisen)
 _hoch+treiben-w5dd0f265da_v_n-a-haben_rel	hochtreiben	jemanden oder etwas dazu bringen, einen Anstieg hinaufzugehen
 _hoch+ziehen-w1adc5d937d_v_n-a-haben_rel	hochziehen	etwas (auch mittels einer Vorrichtung, eines Seils) nach oben in die Höhe bewegen
+_hoch-w9981d14d39_n_rel	Hoch	Höhepunkt einer Entwicklung
+_hoch-wcda24d5388_n_rel	Hoch	kurz für Hochdruckgebiet
+_hoch-wf2386a6db7_n_rel	Hoch	Kurzform von Lebehoch
 _hochachtbar_a_rel	hochachtbar	so, dass es hochgeachtet werden kann
 _hochachtungsvoll-w2b97d7f0b3_a_rel	hochachtungsvoll	höfliche, sehr förmliche Schlussfloskel, vor allem in amtlichen Schreiben
 _hochachtungsvoll-wa5509da260_a_rel	hochachtungsvoll	voller Bewunderung, voller Hochachtung
@@ -49521,6 +49607,7 @@ _kantonsspital_n_rel	Kantonsspital	von einem Kanton getragene Einrichtung, in de
 _kantonsärztin_n_rel	Kantonsärztin	bei einem Kanton angestellte Ärztin, welche für die öffentliche Gesundheitspflege zuständig ist
 _kantorin_n_rel	Kantorin	weibliche Person, die im Gottesdienst die Orgel spielt und/oder den Chor leitet
 _kantstein_n_rel	Kantstein	befestigte Reihe von Steinen, welche den Bürgersteig von der Straße abtrennt
+_kanu_n_rel	Kanu	Sportboot, das mit Paddeln bewegt wird
 _kanuausflug_n_rel	Kanuausflug	Ausflug, der mit einem Kanu unternommen wird
 _kanufahrer_n_rel	Kanufahrer	jemand, der Kanu fährt; der das Kanufahren betreibt
 _kanufahrerin_n_rel	Kanufahrerin	weibliche Person, die Kanu fährt
@@ -49691,6 +49778,13 @@ _kapriole-wd5af5d30e0_n_rel	Kapriole	lustiger Sprung oder artistische Vorführun
 _kaprize_n_rel	Kaprize	eigensinniger Einfall
 _kapriziös_a_rel	kapriziös	auf attraktive Weise launisch, unberechenbar
 _kapronsäure_n_rel	Kapronsäure	farblose, ölige, säuerlich-schweißartig riechende, organische Säure
+_kapsel-w0002ef49e7_n_rel	Kapsel	Schutzhülle um Pflanzensamen
+_kapsel-w59b9552b6a_n_rel	Kapsel	Verschlussart einer Flasche
+_kapsel-w5fb7382f75_n_rel	Kapsel	Schleimschicht bei Bakterien
+_kapsel-w88c8e7abab_n_rel	Kapsel	Raumflugkörper zur Personen- und Frachtbeförderung
+_kapsel-w99cfc445db_n_rel	Kapsel	bindegewebige Hülle um ein Gelenk
+_kapsel-waf814bd3a0_n_rel	Kapsel	Darreichungsform für Medikamente
+_kapsel-wbf26baa298_n_rel	Kapsel	kleines, meist rundes oder ovales Behältnis
 _kapselfrucht_n_rel	Kapselfrucht	meist trockene Frucht, die sich aus einer Blüte mit einem Fruchtknoten aus mehreren verwachsenen Fruchtblättern entwickelt hat und sich selbst öffnet
 _kapselförmig_a_rel	kapselförmig	die Form einer Kapsel habend, wie eine Kapsel geformt
 _kapseln_v_n-a-haben_rel	kapseln	in eine Kapsel legen; zu einer Einheit zusammenfassen
@@ -49876,6 +49970,7 @@ _karlistenkrieg_n_rel	Karlistenkrieg	einer der drei spanischen Bürgerkriege des
 _karlistisch_a_rel	karlistisch	den Karlismus betreffend
 _karlsbrücke_n_rel	Karlsbrücke	Brücke in Prag
 _karlskapelle_n_rel	Karlskapelle	Kapelle, die Karl I., Kaiser von Österreich - König Karl IV. von Ungarn oder "Karl dem Großen" geweiht wurde
+_karlsruher_n_rel	Karlsruher	Bewohner von Karlsruhe, jemand, der aus Karlsruhe stammt
 _karlsruherin_n_rel	Karlsruherin	in Karlsruhe geborene oder dort auf Dauer lebende weibliche Person
 _karma-kagyü-linie_n_rel	Karma-Kagyü-Linie	Übertragungslinie/Überlieferungstradition des tibetischen Buddhismus, die mit Düsum Khyenpa, dem ersten Karmapa, begann
 _karmeliterinnenkloster_n_rel	Karmeliterinnenkloster	Kloster, in dem Nonnen vom Orden der Karmeliterinnen zusammenleben
@@ -50229,6 +50324,7 @@ _kassia_n_rel	Kassia	zu den Hülsenfrüchtlern gehörige strauchartige Heil- und
 _kassiber_n_rel	Kassiber	unerlaubte, heimlich (oft in verschlüsselter Form) geschriebene Mitteilung eines Gefangenen, die einem anderen oder Außenstehenden übermittelt wurde
 _kassibern_v_n-a-haben_rel	kassibern	einen Kassiber verfassen (und/oder übermitteln)
 _kassie_n_rel	Kassie	zu den Leguminosen (Hülsenfrüchtler) gehörige strauchartige Heil- und Gewürzpflanzen
+_kassier_n_rel	Kassier	die Kasse Führender
 _kassierer-w61d79c0270_n_rel	Kassierer	Verwalter der Kasse
 _kassierer-wea3b98e1ff_n_rel	Kassierer	die Kasse Führender
 _kassierin_n_rel	Kassierin	die Kasse Führende
@@ -50799,6 +50895,8 @@ _keltenstamm_n_rel	Keltenstamm	Gruppe an Menschen, die den Kelten zugeordnet wir
 _keltentum_n_rel	Keltentum	Gesamtheit aus Kultur, Geschichte, Religion und Tradition der Kelten
 _keltenvolk_n_rel	Keltenvolk	Volk der Kelten
 _keltenzeit_n_rel	Keltenzeit	Zeitraum, in dem die Kelten in einer Region dominierten
+_kelter-w32343ab0b2_n_rel	Kelter	(historisches) Kelterhaus, Gebäude, in dem die Kelter (siehe [1]) steht
+_kelter-w7274b3a269_n_rel	Kelter	(historische) Apparatur, die dem Auspressen der Trauben dient
 _kelteranlage_n_rel	Kelteranlage	Anlage zum Keltern
 _kelterei_n_rel	Kelterei	Einrichtung oder Betrieb, worin Früchte durch Auspressen verarbeitet werden
 _keltiberer_n_rel	Keltiberer	Angehöriger eines antiken Stammes, der im Nordwesten der Iberischen Halbinsel siedelte und der sowohl keltische als auch iberische Kulturelemente aufwies
@@ -51096,6 +51194,9 @@ _kick-off-meeting_n_rel	Kick-off-Meeting	Auftaktveranstaltung für ein größere
 _kick-off-wbfe7ecfffd_n_rel	Kick-off	Auftaktveranstaltung eines neuen Projektes oder eines neuen großen geschäftlichen Vorhabens
 _kick-off-wc25ee69402_n_rel	Kick-off	Anstoß beim American Football und beim Rugby
 _kick-off-wd8e4b97376_n_rel	Kick-off	Anstoß beim Fußball
+_kick-wb10c6bbd88_n_rel	Kick	körperliche Attacke durch Treten oder Stoßen
+_kick-wbb9892b28c_n_rel	Kick	eine kurzzeitige nervliche und emotionale Erregung
+_kick-wdb41078343_n_rel	Kick	plötzliches Eintreten der Drogenwirkung
 _kickball_n_rel	Kickball	Baseball ähnelnde Ballsportart, bei der man anstelle von Pitchen und Schlagen den Ball rollt und mit dem Fuß kickt
 _kickboxen_n_rel	Kickboxen	eine Kampfsportart, die mit den Fäusten und den Füßen betrieben wird
 _kickboxerin_n_rel	Kickboxerin	weibliche Person, die die Sportart Kickboxen ausübt
@@ -51170,6 +51271,7 @@ _kieferorthopädin_n_rel	Kieferorthopädin	Fachärztin für Kieferorthopädie
 _kieferpartie_n_rel	Kieferpartie	Teil des Gesichts um den Kiefer herum
 _kiekser_n_rel	Kiekser	hoher Ton, wenn die Stimme sich überschlägt oder in die Kopfstimme umschlägt und der oft versucht wird zu unterdrücken
 _kielboot_n_rel	Kielboot	Segelfahrzeug, das an seiner Rumpfunterseite einen schweren Ballastkiel in Form einer Flosse trägt
+_kieler_n_rel	Kieler	Bewohner von Kiel, jemand, der aus Kiel stammt
 _kielerin_n_rel	Kielerin	Frau, die in Kiel wohnt oder dort geboren wurde
 _kielflügel_n_rel	Kielflügel	ein Tasteninstrument in Form eines Flügels mit Zupfmechanik
 _kielholen-w7202df72a4_v_n-a-haben_rel	kielholen	ein Schiff kippen/umlegen, so dass man am Unterboden (und Kiel) arbeiten kann
@@ -51606,6 +51708,14 @@ _klamm-w142d35c6da_a_rel	klamm	feucht, oft in Verbindung mit dem Empfinden von K
 _klamm-w9a066a01f6_a_rel	klamm	kein oder nur wenig Geld besitzend
 _klamm-wee2c87b370_a_rel	klamm	kühl oder kalt
 _klamm_n_rel	Klamm	tiefe, enge Schlucht, durch die ein Gebirgsbach, Wildbach fließt
+_klammer-w2e87131263_n_rel	Klammer	Vorrichtung zur kieferorthopädischen Korrektur von Zähnen
+_klammer-w5919fc935d_n_rel	Klammer	kleines Gerät aus Metall, Holz oder Kunststoff zum vorübergehenden Zusammenhalten oder Befestigen von Gegenständen
+_klammer-w65016c2f52_n_rel	Klammer	Griff, um jemanden festzuhalten
+_klammer-w9cc70f4068_n_rel	Klammer	paarweise verwendete runde, eckige oder geschweifte Schriftzeichen zur Zusammenfassung von Berechnungselementen
+_klammer-wb46ba212e8_n_rel	Klammer	U-förmiger Metalldraht zum Verschließen von Wundrändern
+_klammer-we22a8371e7_n_rel	Klammer	Wortgruppe im Satz, die eine andere Wortgruppe umschließt
+_klammer-we7a45d5fbf_n_rel	Klammer	paarweise verwendete runde, eckige, geschweifte oder spitze Schriftzeichen zur Kennzeichnung von Einschüben oder als einzelne Schriftzeichen hinter aufzählenden Buchstaben, Beispiel: a)
+_klammer-wf792116c5e_n_rel	Klammer	kleines zangenartiges Gerät zum Festklemmen oder Verbinden von zwei oder mehreren Gegenständen
 _klammeraffe-w713895b4e7_n_rel	Klammeraffe	Heftgerät, Tacker zum Zusammenheften von losen Papierblättern mit Klammern
 _klammeraffe-w77721045af_n_rel	Klammeraffe	südamerikanischer Affe mit Klammerschwanz der Gattung Ateles
 _klammeraffe-w83a32ed66b_n_rel	Klammeraffe	Person, die sich an jemandem oder etwas festhält
@@ -51642,6 +51752,7 @@ _klappbar_a_rel	klappbar	so beschaffen, dass es auseinandergeklappt werden kann
 _klappbrücke_n_rel	Klappbrücke	Brücke, deren Bestandteile an einem Ende nach oben bewegt werden können, damit Fahrzeuge wie Schiffe einen Weg passieren können
 _klappcouch_n_rel	Klappcouch	Couch, die man nach Bedarf hoch- oder herunterklappen kann
 _klappenförmig_a_rel	klappenförmig	die Form einer Klappe habend, wie eine Klappe geformt seiend
+_klapper_n_rel	Klapper	Gerät, das bei entsprechender Bewegung Schlaggeräusche erzeugt, indem ein beweglicher Teil auf einen anderen schlägt
 _klapperatismus_n_rel	Klapperatismus	Gerät mit Mängeln
 _klapperdürr_a_rel	klapperdürr	extrem abgemagert, sehr dürr
 _klappergestell_n_rel	Klappergestell	extrem dürrer Mensch
@@ -53976,6 +54087,8 @@ _kontemplation-wf8658f02d5_n_rel	Kontemplation	Versenkung in Gott und seine Werk
 _kontemplativ_a_rel	kontemplativ	besinnlich, beschaulich, Kontemplation betreibend, untätig
 _kontemporär_a_rel	kontemporär	zur selben Zeit mit etwas anderem ablaufend; „zeitgenössisch“
 _kontenance_n_rel	Kontenance	Fassung, Selbstbeherrschung in einer schwierigen Situation
+_konter-w946be5655e_n_rel	Konter	schnell ausgeführter Gegenangriff der in die Defensive geratenen Mannschaft
+_konter-w9f3d07da47_n_rel	Konter	rasche entgegnende Antwort in einer Diskussion
 _konterbande-w2e27f3ddcf_n_rel	Konterbande	Gesamtheit der Gegenstände, die für die Kriegsführung wichtig sind und verbotenerweise per Schiff eingeführt werden
 _konterbande-w8beda17db3_n_rel	Konterbande	Gegenstand, der geschmuggelt wird/wurde
 _konterchance_n_rel	Konterchance	Möglichkeit zum schnellen Gegenangriff
@@ -54920,6 +55033,7 @@ _krebstod_n_rel	Krebstod	Tod, der durch die Krankheit Krebs verursacht wird
 _krebsvorsorge_n_rel	Krebsvorsorge	Vorsorge mittels regelmäßiger Untersuchungen zur Früherkennung von Krebs
 _krebsvorstufe_n_rel	Krebsvorstufe	zur krebsigen Entartung neigende Erkrankung
 _krebszerfressen_a_rel	krebszerfressen	von einer Krebserkrankung zerfressen
+_kredenz_n_rel	Kredenz	Möbelstück mit Ablagefläche und Kästchen
 _kredenztisch_n_rel	Kredenztisch	Tisch zum Anrichten
 _kredibel_a_rel	kredibel	glaubhaft, glaubwürdig
 _kredibilität_n_rel	Kredibilität	Glaubwürdigkeit
@@ -54958,6 +55072,10 @@ _kreidezähne_n_rel	Kreidezähne	bei Kindern und Jugendlichen Störung der Bildu
 _kreischen-w01fa9195b8_n_rel	Kreischen	kleine absolut runde Form
 _kreischen-waeb7620bb5_n_rel	Kreischen	lautes hohes (durchdringendes) Geräusch
 _kreisdurchmesser_n_rel	Kreisdurchmesser	die längstmögliche Sehne eines Kreises; der Durchmesser eines Kreises
+_kreisel-w6c8ea0e684_n_rel	Kreisel	andere Bezeichnung für Kreisverkehr
+_kreisel-w960d5bb11d_n_rel	Kreisel	ein in Bezug auf seine Achse allseits symmetrischer und mit ihr drehbarer Körper
+_kreisel-wca5e306882_n_rel	Kreisel	eine genau zentrierte, mit hoher Drehzahl laufende Schwungmasse
+_kreisel-wfbbd0c0ec7_n_rel	Kreisel	ein kleines Kinderspielzeug, das sich auf einer Spitze im Kreis dreht, wenn man es mit dem entsprechenden Schwung versieht
 _kreiselspiel_n_rel	Kreiselspiel	Treiben eines Tanzknopfs, der sich auf seiner Spitze im Kreise dreht
 _kreisfußballverband_n_rel	Kreisfußballverband	Vereinigung von Fußballspielern/Fußballvereinen auf Kreisebene
 _kreisförmig_a_rel	kreisförmig	in der Form eines Kreises
@@ -56097,6 +56215,7 @@ _kuratorin-w6e41d1aae2_n_rel	Kuratorin	Treuhänderin
 _kuratorin-w79ce7af582_n_rel	Kuratorin	die Verantwortung über eine Sammlung, eine Ausstellung oder ein Projekt tragende weibliche Person
 _kuratorin-wf78cab2264_n_rel	Kuratorin	Aufsichtsbeamtin im Bildungswesen (vor allem an Universitäten) oder die Verwalterin einer Stiftung
 _kuratoriumsmitglied_n_rel	Kuratoriumsmitglied	Mitglied eines Kuratoriums
+_kurbel_n_rel	Kurbel	einarmiger Hebel zum kreisenden Bewirken einer Drehung
 _kurbeltisch_n_rel	Kurbeltisch	ein Tisch, dessen Plattenhöhe durch Kurbeln verändert werden kann
 _kurbelwalke_n_rel	Kurbelwalke	mit einer Handkurbel betriebene Walke
 _kurbelwelle_n_rel	Kurbelwelle	Welle, die die Bewegung der Kolben in Drehbewegung wandelt
@@ -56417,12 +56536,14 @@ _käppi-w87a1986917_n_rel	Käppi	zylinderförmige Uniformmütze mit Schirm
 _käppi-wed9edfa155_n_rel	Käppi	Baseballmütze oder andere kleine Kappe
 _käpplein_n_rel	Käpplein	kleine Kappe
 _kärntisch_a_rel	kärntisch	Kärnten oder die Kärntner betreffend, aus Kärnten stammend
+_kärntner_n_rel	Kärntner	Bewohner von Kärnten, jemand, der aus Kärnten stammt
 _kärntnerin_n_rel	Kärntnerin	Einwohnerin von Kärnten
 _kärntnerisch_a_rel	kärntnerisch	Kärnten oder die Kärntner betreffend, aus Kärnten stammend
 _kärntnisch_a_rel	kärntnisch	Kärnten oder die Kärntner betreffend; aus Kärnten oder von den Kärntnern stammend, zu ihnen gehörend
 _kärrner-w008981d42b_n_rel	Kärrner	Person, die Schwerarbeit leistet
 _kärrner-w4872e3ab45_n_rel	Kärrner	Person, die mit Hilfe eines Fahrzeugs Transportdienste leistet
 _käscher_n_rel	Käscher	bestielter, auf einen Kunststoff- oder Metallbügel aufgezogener Netzsack, der als Landungshilfe für den an der Angel befindlichen Fische dient
+_käse-w62eb652a5e_n_rel	Käse	ein festes Milchprodukt
 _käseartig_a_rel	käseartig	an Käse erinnernd, wie Käse
 _käseblatt_n_rel	Käseblatt	unbedeutende Zeitung mit kleiner Auflage und vermutlich geringer Qualität
 _käsebrot_n_rel	Käsebrot	Brotscheibe, die mit Käse belegt ist
@@ -56491,10 +56612,13 @@ _köcher-wb4d9db36b1_n_rel	Köcher	Aufbewahrungs- und Schutztasche für Kameraob
 _köcher-we1e4e53b12_n_rel	Köcher	ein gerichteter Graph
 _köcherfliege-w43b6ae7763_n_rel	Köcherfliege	ein Vertreter der Ordnung der Fluginsekten mit vier behaarten Flügeln
 _köcherfliege-w4780408745_n_rel	Köcherfliege	mottenähnliche Ordnung der Fluginsekten mit vier behaarten Flügeln
+_köder-w1b2ec7439e_n_rel	Köder	Objekt, welches Tiere dazu bringt, sich ihm anzunähern und/oder es zu fressen
+_köder-wf113a1fea1_n_rel	Köder	Sache, welche dazu dient, eine Partei zu etwas zu verleiten, was der anderen Partei einen Vorteil bringt
 _köderfisch_n_rel	Köderfisch	kleiner Fisch, der beim Angeln/Fischen als Köder dient und größere Fische anlocken soll
 _köfferchen_n_rel	Köfferchen	kleiner Koffer
 _köhlerei-w63fe6defd3_n_rel	Köhlerei	Herstellung von Holzkohle
 _köhlerei-wa1ee9d6f50_n_rel	Köhlerei	Ort, an dem Holzkohle hergestellt wird
+_kölner_n_rel	Kölner	ein Einwohner, Bewohner der Stadt Köln, eine in Köln geborene Person
 _kölnerin_n_rel	Kölnerin	eine Einwohnerin, Bewohnerin der Stadt Köln
 _kölnischwasser_n_rel	Kölnischwasser	ein ursprünglich nur in Köln hergestelltes Duftwasser, das ätherische Öle aus Zitrone und Bergamotte enthält
 _kölsch-wa40f29e70a_a_rel	kölsch	aus Köln stammend, mit Köln verbunden
@@ -56710,6 +56834,10 @@ _künstlerwerkstatt_n_rel	Künstlerwerkstatt	Ort (Gebäude oder Raum), an dem ei
 _künstlerwitz_n_rel	Künstlerwitz	Witz um Künstler als Protagonisten
 _künstlichkeit_n_rel	Künstlichkeit	die Qualität des Künstlichen
 _küpenfarbstoff_n_rel	Küpenfarbstoff	wasserunlöslicher, licht- und waschechter Farbstoff, mit dem Gewebe gefärbt werden
+_kür-w009c96e0e9_n_rel	Kür	Wahl
+_kür-w14d887e4e5_n_rel	Kür	Entscheidung einer Jury über einen ausgelobten Preis oder Titel
+_kür-wbfc74c4802_n_rel	Kür	über das ohnehin Erwartete hinausgehende Leistung
+_kür-wcc74176a44_n_rel	Kür	von einem Prüfling selbst ausgewählte Nummern, wo er sich besonders sicher fühlt und daher brillieren kann
 _kürass_n_rel	Kürass	ursprünglich lederner, später metallener Brustpanzer (mit Übergangsformen), der vom 15. bis zum 19. Jahrhundert gebräuchlich war
 _kürassier-w39970b2b2e_n_rel	Kürassier	im 15. bis 19. Jahrhundert ein Soldat der schweren Reiterei der einen Kürass (Brustpanzer) trägt; neben den Lanzierern die älteste Gattung der frühneuzeitlichen Kavallerie
 _kürassier-w786adededa_n_rel	Kürassier	österreichischer Jagdpanzer
@@ -59669,6 +59797,7 @@ _lira-w13ff27955b_n_rel	Lira	Streichinstrument mit vielen Saiten (das weder Fide
 _lira-w2bc566f700_n_rel	Lira	Geige (in Form einer Birne) mit nur einer Saite
 _lira-wc36031dc59_n_rel	Lira	Zupfinstrument (in Form eines Schildkrötenpanzers) mit (anfänglich und meist) drei Saiten
 _lispeln_n_rel	Lispeln	fehlerhaftes Sprechen durch Platzierung der Zunge an den Schneidezähnen
+_lissabonner_n_rel	Lissabonner	Einwohner von Lissabon, in Lissabon geborene Person
 _listenartig_a_rel	listenartig	einer Liste ähnelnd, an eine Liste erinnernd
 _listenförmig_a_rel	listenförmig	in Form einer Liste, als Liste aufgebaut
 _listenkandidat_n_rel	Listenkandidat	Person, die über eine Wahlliste gewählt werden kann
@@ -59966,6 +60095,7 @@ _lolli-test_n_rel	Lolli-Test	Gruppentest (für Kinder) zum Nachweis des Coronavi
 _lolli_n_rel	Lolli	Bonbon am Stiel
 _lombardisch_a_rel	lombardisch	zur Lombardei gehörend; zu den Lombarden gehörend, sie betreffend
 _lombardkredit_n_rel	Lombardkredit	Kredit für den der Gläubiger als Kreditsicherheit die Verpfändung von Wertpapieren, Bankguthaben oder beweglichen Sachen erhält
+_londoner_n_rel	Londoner	ein Einwohner, Bewohner der Stadt London, eine in London geborene Person
 _londonerin_n_rel	Londonerin	eine Einwohnerin, Bewohnerin der Stadt London, eine in London geborene Person
 _long-covid-symptom_n_rel	Long-COVID-Symptom	Anzeichen für Nachwirkungen/Langzeitfolgen von Covid-19; Weiterbestehen von Krankheitssymptomen
 _long-covid-syndrom_n_rel	Long-Covid-Syndrom	Nachwirkungen/Langzeitfolgen von Covid-19; Weiterbestehen von Krankheitssymptomen
@@ -60026,6 +60156,10 @@ _los+kaufen-w03b83ae629_v_n-a-haben_rel	loskaufen	jemanden (aus Gefangenschaft, 
 _los+ketten_v_n-a-haben_rel	losketten	jemanden oder etwas von einer Kette lösen
 _los+lösen-wef8b82a3ce_v_n-a-haben_rel	loslösen	etwas von etwas anderem (ab-)trennen, lösen
 _los+schrauben_v_n-a-haben_rel	losschrauben	(durch Drehen einer oder mehrerer Schrauben) einen Gegenstand von etwas lösen
+_los-w28f3612a1b_n_rel	Los	etwas, mit dem man eine zufällige Entscheidung trifft
+_los-w3730df19d9_n_rel	Los	Schicksal, unbeeinflussbares Geschick
+_los-w8726906054_n_rel	Los	zufällig gezogener Zettel im Glücksspiel
+_los-wf33a94391d_n_rel	Los	Abschnitt in einem größeren Bauvorhaben
 _losbude_n_rel	Losbude	Stand, an dem Lose für ein Glücksspiel verkauft werden
 _lose-wfecf57c1cc_a_rel	lose	nicht mehr ganz fest
 _loseblattsammlung-w401120223f_n_rel	Loseblattsammlung	unsortierter Stapel von Papieren
@@ -60848,6 +60982,12 @@ _lügnerin-w7b56b0728a_n_rel	Lügnerin	eine, die lügt
 _lügnerin-we0c60e117c_n_rel	Lügnerin	eine, die häufig lügt oder zur Lüge neigt
 _lügnerisch-w0c20c05da3_a_rel	lügnerisch	eine Lüge enthaltend, unwahr
 _lügnerisch-wbca91d1b0d_a_rel	lügnerisch	den Hang zu lügen besitzend
+_lümmel-w181ce6964a_n_rel	Lümmel	Verbindung zwischen Baum und Mast, häufig mittels eines Zapfens und einer Aufhängung; Lümmelbeschlag
+_lümmel-w43b515a049_n_rel	Lümmel	für [1] bis [3]: nur für männliche Personen
+_lümmel-w66dca7dbf3_n_rel	Lümmel	Junge oder Mann mit schlechten, groben Manieren, unangebrachtem, negativ auffälligem Benehmen
+_lümmel-wc688fa1d3c_n_rel	Lümmel	Bauer, Bauernjunge; großer, kräftiger, oft ungebildeter, unhöflicher Mann vom Lande
+_lümmel-wd5a5de9e82_n_rel	Lümmel	Penis
+_lümmel-wea1b21f9a0_n_rel	Lümmel	Schlingel
 _lümmeltüte_n_rel	Lümmeltüte	Verhütungsmittel und Krankheitsschutz aus Latex, das der Mann vor dem Geschlechtsverkehr über den Penis rollt
 _lünerseewerk_n_rel	Lünerseewerk	Pumpspeicherkraftwerk im Montafon in Vorarlberg
 _lünette-w1dd92c18bf_n_rel	Lünette	Kragen zur Fixierung des Kopfes an der Guillotine
@@ -62629,6 +62769,8 @@ _mauke-w0752e877cd_n_rel	Mauke	bakterielle Hautentzündung in der Fesselbeugen v
 _mauke-w07cb3b4367_n_rel	Mauke	Lust, Laune
 _mauke-w19f2f22ca3_n_rel	Mauke	tumorartige Krankheit, die an Weinreben auftritt
 _mauke-we4428ff191_n_rel	Mauke	Stoffwechselerkrankung, bei der es durch hohe Harnsäurekonzentrationen im Blut zur Ablagerung von Harnsäurekristallen in Gelenken und anderen Geweben kommt; Gicht
+_maul-w6553a407ef_n_rel	Maul	menschlicher Mund
+_maul-wb934b224dc_n_rel	Maul	Körperöffnung bei Tieren, durch die Nahrung aufgenommen wird
 _maulaffe-w607f28b6e1_n_rel	Maulaffe	mit offenem Mund gaffender Mensch
 _maulaffe-w75234c9eee_n_rel	Maulaffe	tönerner, kopfförmiger Halter für Kienspäne, in dessen offenes Maul man den Kienspan steckt
 _maulbeerbaum_n_rel	Maulbeerbaum	als Baum oder Strauch wachsende, sommergrüne Kulturpflanze (Morus) mit Kätzchen, Maulbeeren als Früchte und herzförmigen Blättern, die der Seidenraupe als Nahrung dienen
@@ -62697,6 +62839,7 @@ _mauscheln_n_rel	Mauscheln	ein Karten- und Glücksspiel für 3 bis 6 Personen
 _mausefalle_n_rel	Mausefalle	Gerät, um Mäuse zu fangen
 _mauseloch_n_rel	Mauseloch	erzeugte Öffnung zum Bau einer Maus
 _mauser-gewehr_n_rel	Mauser-Gewehr	von der Firma Mauser ^(→ WP) hergestelltes Gewehr
+_mauser_n_rel	Mauser	das Wechseln des Gefieders beziehungsweise der Federn bei Vögeln
 _mausetot_a_rel	mausetot	wirklich, völlig tot
 _mausgrau_a_rel	mausgrau	grau wie eine Maus
 _mausmatte_n_rel	Mausmatte	Unterlage der Computermaus
@@ -66013,6 +66156,7 @@ _murks-w734df026b7_n_rel	Murks	Fluchwort für störende Dinge und Sachverhalte, 
 _murks-w86757f80f4_n_rel	Murks	das Ergebnis solcher Arbeit
 _murkser_n_rel	Murkser	jemand, dessen Arbeit fehlerhaft oder unordentlich ist; Person, die Murks abliefert
 _murkserin_n_rel	Murkserin	weibliche Person, deren Arbeit fehlerhaft oder unordentlich ist; die Murks abliefert
+_murmel-w4ad2479b1b_n_rel	Murmel	kleine Kugel zum Spielen
 _murmelbahn_n_rel	Murmelbahn	Bahn, auf der eine Murmel eine bestimmte Strecke herunterrollt
 _murmelfell_n_rel	Murmelfell	(abgezogenes) Fell eines Murmeltiers
 _murmelgroß_a_rel	murmelgroß	die Größe einer Murmel habend, so groß wie eine Murmel
@@ -66751,6 +66895,7 @@ _mündungsdelta_n_rel	Mündungsdelta	natürliche Auffächerung einer Flussmündu
 _mündungsfeuer_n_rel	Mündungsfeuer	Flamme, die sich beim Abfeuern einer Feuerwaffe an der Mündung des Laufes bildet
 _mündungsgebiet_n_rel	Mündungsgebiet	Gebiet der Mündung eines Gewässers
 _mündungsgeschwindigkeit_n_rel	Mündungsgeschwindigkeit	Geschwindigkeit, mit der ein Geschoss den Lauf einer Waffe verlässt
+_münsteraner_n_rel	Münsteraner	(männlicher^☆) Bewohner von Münster, jemand, der aus Münster stammt
 _münsteranerin_n_rel	Münsteranerin	in Münster geborene oder dort auf Dauer lebende weibliche Person
 _münsterisch_a_rel	münsterisch	zu Münster gehörend, auf Münster bezogen; in Münster selbst seltener als münstersch, eher häufig als Bezeichnung von Überregionalem wie Druckerzeugnissen oder Veranstaltungen
 _münstersch_a_rel	münstersch	zu Münster gehörend, auf Münster bezogen; in Münster üblich, viel häufiger als münsterisch
@@ -71235,6 +71380,8 @@ _ordensstern-w43a6d94813_n_rel	Ordensstern	sternförmiger Orden
 _ordensstern-wfa7f95c882_n_rel	Ordensstern	Pflanze aus der Gattung der Stapelien
 _ordenstracht_n_rel	Ordenstracht	einheitliche Kleidung (Tracht) eines Ordens
 _ordenswürdig_a_rel	ordenswürdig	in bestimmter Hinsicht für die Auszeichnung mit einem Orden geeignet
+_order-w4430c42019_n_rel	Order	Auftrag, etwas Bestimmtes zu kaufen
+_order-w67be0ed375_n_rel	Order	Anordnung/Befehl, was zu tun oder zu unterlassen ist
 _ordinal_a_rel	ordinal	einzelne Elemente einer bestimmten Reihenfolge zuordnend, einen bestimmten Platz in einer Reihe zuweisend
 _ordinalskala_n_rel	Ordinalskala	Skala, die Merkmalsausprägungen darstellt, welche zwar geordnet werden können, deren Abstände aber nicht interpretierbar sind
 _ordinalzahl_n_rel	Ordinalzahl	Zahl, die den Platz, den Stellenwert eines Elements in einer Reihenfolge anzeigt (z. B. erste, zweite …)
@@ -72067,6 +72214,7 @@ _pacemaker-wb81bffe5bf_n_rel	Pacemaker	Läufer, der für andere die Geschwindigk
 _pachinko-salon_n_rel	Pachinko-Salon	Einrichtung, in der Pachinko gespielt werden kann
 _pachinko-spielhalle_n_rel	Pachinko-Spielhalle	Spielhalle, in der Pachinko gespielt werden kann
 _pachinko_n_rel	Pachinko	Mischung aus Geldspielautomat und senkrechtem Arcade-Spiel, das in Japan sehr populär ist
+_pacht_n_rel	Pacht	das vertraglich vereinbarte Überlassen einer Sache zur Nutzung und zum Gebrauch gegen Geld
 _pachtbetrieb_n_rel	Pachtbetrieb	Produktionsstätte, die kurzfristig (gegen Entgelt) übernommen wurde
 _pachtgeld_n_rel	Pachtgeld	Geldbetrag, der regelmäßig für eine Pacht bezahlt wird
 _pachtgut_n_rel	Pachtgut	Gut, das ge-/verpachtet wurde
@@ -73100,6 +73248,7 @@ _passah-we2acac26df_n_rel	Passah	alljährlich am Abend des 14. Nisan beginnendes
 _passangelegenheit_n_rel	Passangelegenheit	administrative Aufgabe oder Verantwortlichkeit im Passwesen; eine mit Passdokumenten (Reisepässen) zusammenhängende (behördliche) Tätigkeit oder Kompetenz
 _passantin_n_rel	Passantin	Fußgängerin; weibliche Person, die (zufällig) vorbeigeht
 _passantrag_n_rel	Passantrag	Antrag auf Erstellung eines Passes, Reisepasses, Personalausweises, Spielerpasses oder Ähnlichem
+_passauer_n_rel	Passauer	Einwohner der Stadt Passau
 _passauerin_n_rel	Passauerin	Einwohnerin der Stadt Passau
 _passbehörde_n_rel	Passbehörde	Behörde, bei der man einen Pass beantragen kann
 _passempfänger-wa60ce318d9_n_rel	Passempfänger	Person, die einen (Berechtigungs-)Ausweis bekommt
@@ -73562,6 +73711,8 @@ _penalty-w1e9036bd91_n_rel	Penalty	Strafe bei einem Regelverstoß
 _penalty-w4ee576ef7c_n_rel	Penalty	Strafe bei bestimmten Regelverstößen, bei grober Unsportlichkeit im Elfmeterraum
 _penalty-we89428253c_n_rel	Penalty	Bestrafung nach einem Regelverstoß
 _penchant_n_rel	Penchant	Neigung zu etwas
+_pendel-w04ae2723fd_n_rel	Pendel	mit einer elastischen Feder gekoppelte Masse, die zu Linear- oder Drehbewegungen fähig ist
+_pendel-wda36b66ff9_n_rel	Pendel	an einer Stange (manchmal auch Schnur oder Seil) herabhängende Masse, die hin- und herschwingt
 _pendeldiplomatie_n_rel	Pendeldiplomatie	Verständigung zwischen konträren Standpunkten oder unterschiedlichen Standorten
 _pendelei_n_rel	Pendelei	wiederholte Fortbewegung in beiden Richtungen zwischen zwei Orten
 _pendeltür_n_rel	Pendeltür	Tür, die aus der Normalstellung nach vorne und hinten geöffnet werden und sich mehrmals hin und her bewegen kann
@@ -75929,6 +76080,8 @@ _polente_n_rel	Polente	Polizei
 _poleposition-wdfaff5a2a1_n_rel	Poleposition	die vorderste Startposition bei einem Autorennen
 _poleposition-wfb0ff58ea3_n_rel	Poleposition	Führung in Bezug auf Marktanteile
 _policieren_v_n-a-haben_rel	policieren	ausstellen eines Versicherungsscheines
+_polier-w03fe798152_n_rel	Polier	der für die Ausführung eines Bauwerkes verantwortliche und weisungsberechtigte Mitarbeiter am Bau
+_polier-w61754de662_n_rel	Polier	Stellvertreter des Hüttenleiters und der Sprecher der Bauleute an mittelalterlichen Bauhütten
 _polierin_n_rel	Polierin	für die Ausführung eines Bauwerkes verantwortliche und weisungsberechtigte Mitarbeiterin am Bau
 _poliermaschine_n_rel	Poliermaschine	Maschine zum Polieren
 _poliermittel_n_rel	Poliermittel	Werkstoff, zum Polieren einer Oberfläche
@@ -76573,6 +76726,7 @@ _potlatsch-w96666232db_n_rel	Potlatsch	Fest indianischen Ursprunges
 _potpourri-w176e3085d8_n_rel	Potpourri	Ansammlung vielfältiger Elemente, kunterbunte Mischung
 _potpourri-wd4a40dd7c9_n_rel	Potpourri	Musikstück, das aus einzelnen, bekannten kleinen Melodien zusammengestellt ist
 _potschamber_n_rel	Potschamber	Nachttopf
+_potsdamer_n_rel	Potsdamer	Bewohner von Potsdam, jemand, der aus Potsdam stammt
 _potsdamerin_n_rel	Potsdamerin	in Potsdam geborene oder dort auf Dauer lebende weibliche Person
 _pottasche_n_rel	Pottasche	Kaliumsalz der Kohlensäure, das unter anderem als Treibmittel zum Backen, als Säureregulator, als Grundstoff für Seifen und als Bestandteil von Glas Verwendung findet
 _potthässlich_a_rel	potthässlich	außerordentlich hässlich
@@ -77741,6 +77895,7 @@ _präsenspartizip_n_rel	Präsenspartizip	Partizip des Präsens
 _präsensperfekt-w5cc9c601c3_n_rel	Präsensperfekt	Tempusform, die ausdrückt, dass das Geschehen vom Standpunkt des Sprechers aus zwar vergangen ist, sich aber doch auf seinen Standpunkt bezieht
 _präsensperfekt-w82d63fcd38_n_rel	Präsensperfekt	Verb, das ausdrückt, dass das Geschehen vom Standpunkt des Sprechers aus zwar vergangen ist, sich aber doch auf seinen Standpunkt bezieht
 _präsensstamm_n_rel	Präsensstamm	Stamm eines Präsens
+_präsent_n_rel	Präsent	Gegenstand, den man jemandem als Geschenk übergibt
 _präsentierteller-w3643a1f644_n_rel	Präsentierteller	Tablett auf dem Visitenkarten oder Dokumente überreicht werden
 _präsentierteller-wb5a8e83c11_n_rel	Präsentierteller	Teller oder Platte, auf der Speisen appetitlich angerichtet und dargeboten werden
 _präsentisch_a_rel	präsentisch	die Zeitform Präsens betreffend, unter Verwendung des Präsens
@@ -78272,6 +78427,7 @@ _purzel-w7d5d59abf1_n_rel	Purzel	kleiner Kerl; kleines, niedliches Kind
 _purzel-we1067bc1bc_n_rel	Purzel	Oberseite der Schwanzwurzel oder hintere Rückenpartie eines Vogels
 _purzelbaum_n_rel	Purzelbaum	eine Rolle vorwärts
 _pus_n_rel	Pus	viskoses, gelbliches Exsudat von Wirbeltieren zumeist bei Entzündungen
+_puschen_n_rel	Puschen	(hinten geschlossener) Hausschuh
 _pushback-w20126f6921_n_rel	Pushback	Zurücksetzen eines Flugzeuges, das mit der Flugzeugnase an einem Flugplatzgebäude (Flugsteig) steht
 _pushback-w9f32a5aea6_n_rel	Pushback	Zurückdrängen von Migranten von den Grenzen ihres Ziel- oder Transitlandes
 _pushen-w1f7079e496_v_n-a-haben_rel	pushen	jemanden oder etwas in eine (unverdient) hohe Position bringen
@@ -78654,6 +78810,8 @@ _quarte-w4bb809c74c_n_rel	Quarte	vierte Stufe einer diatonischen Tonfolge
 _quarterback_n_rel	Quarterback	Offensivspieler beim American Football und Canadian Football, der die Angriffe plant und gestaltet
 _quarterdeck_n_rel	Quarterdeck	erhöhtes Deck/Schiffsdeck im hinteren Teil eines Schiffes
 _quartidi_n_rel	Quartidi	vierter Tag der Dekade des französischen Revolutionskalenders
+_quartier-w73ea7be36e_n_rel	Quartier	Örtlichkeit, an der jemand unterkommt
+_quartier-w76d0e6072f_n_rel	Quartier	Teil einer Stadt
 _quartierschein_n_rel	Quartierschein	Bescheinigung, die zum Bezug einer Unterkunft berechtigt
 _quartär-w0f1e02a17f_a_rel	quartär	zum Quartär gehörend
 _quartär-w2ed89a3b94_a_rel	quartär	in einer Reihe an vierter Stelle befindlich
@@ -79512,6 +79670,7 @@ _rassistengruppe_n_rel	Rassistengruppe	rassistische Gruppierung, Zusammenschluss
 _rassistenpack_n_rel	Rassistenpack	Gruppe von rassistischen Menschen
 _rassistenschwein_n_rel	Rassistenschwein	Schimpfwort für einen Rassisten
 _rassistin_n_rel	Rassistin	weibliche Person, die die eigene Volksgruppe für überlegen und/oder Angehörige anderer Völker für minderwertig hält
+_rast_n_rel	Rast	Unterbrechung einer Reise oder Wanderung zur Erholung
 _rastafari-w2a3b010361_n_rel	Rastafari	Eine zu Beginn des 20. Jahrhunderts in Jamaika entstandene religiöse Bewegung, die Haile Selassie als Gott verehrt.
 _rastafari-w8c3eb17bd6_n_rel	Rastafari	Anhänger der religiösen Bewegung, die Haile Selassie als Gott verehrt
 _rastafarianismus_n_rel	Rastafarianismus	zu Beginn des 20. Jahrhunderts in Jamaika entstandene religiöse Bewegung, die Haile Selassie als Gott verehrt
@@ -79629,6 +79788,9 @@ _ratz-wd2405f7380_n_rel	Ratz	Iltis
 _ratze-w084b57562f_n_rel	Ratze	Ratte
 _ratze-w932f937daf_n_rel	Ratze	Ratzefummel (Schülersprache für Radiergummi)
 _ratzefummel_n_rel	Ratzefummel	Radiergummi
+_raub-w14a840b4c1_n_rel	Raub	die Wegnahme einer fremden beweglichen Sache durch Gewalt gegen eine Person oder unter Androhung einer gegenwärtigen Gefahr für Leib und Leben mit der Absicht, die Sache sich oder einem Dritten rechtswidrig zuzueignen (§ 249 StGB in Deutschland)
+_raub-w1ecfe8ad23_n_rel	Raub	das gewaltsame Wegnehmen; das Rauben
+_raub-w9daa4cd92c_n_rel	Raub	das geraubte Gut, die Beute
 _raubank_n_rel	Raubank	Handhobel mit einer Mindestlänge von 40 bis 45 cm
 _raubauzig_a_rel	raubauzig	einem Raubauz entsprechend/gemäß sich verhaltend
 _raubbeutler_n_rel	Raubbeutler	Familie innerhalb der Beuteltiere, deren Angehörige hauptsächlich Fleisch fressen
@@ -79912,6 +80074,7 @@ _reaktionsstrecke-w3d3797c632_n_rel	Reaktionsstrecke	Stück Weg, auf dem etwas p
 _reaktionstest_n_rel	Reaktionstest	Überprüfung der Zeit, innerhalb derer eine Verhaltensänderung durch einen Reiz erfolgt
 _reaktionsvermögen_n_rel	Reaktionsvermögen	Fähigkeit, schnell zu reagieren, nötige Handlungen durchzuführen
 _reaktionswärme_n_rel	Reaktionswärme	Wärme, die bei einer chemischen Reaktion entsteht oder für diese gebraucht wird
+_reaktionär_n_rel	Reaktionär	(männliche^☆) Person, die fortschrittsfeindliche Ziele verfolgt
 _reaktionärin_n_rel	Reaktionärin	weibliche Person, die fortschrittsfeindliche Ziele verfolgt
 _reaktiv-w6cd2f05366_a_rel	reaktiv	auf Reize reagierend
 _reaktiv-w80461028cc_a_rel	reaktiv	leicht mit anderen Stoffen reagierend
@@ -83192,6 +83355,7 @@ _rum+ballern_v_n-a-haben_rel	rumballern	in der Gegend herumschießen
 _rum+erzählen_v_n-a-haben_rel	rumerzählen	etwas einer Vielzahl von Personen (mündlich) mitteilen
 _rum+schicken_v_n-a-haben_rel	rumschicken	etwas oder jemanden von einem Ort zum nächsten oder von einer Person zur nächsten senden
 _rum-verschnitt_n_rel	Rum-Verschnitt	Mischung aus hochprozentigem Rum und zusätzlichen Zutaten, meistens Wasser und geschmacksneutralem Agraralkohol
+_rum_n_rel	Rum	aus Zuckerrohr, Melasse oder Saft durch Vergärung und Destillation gewonnener hochprozentiger Branntwein, der teilweise mit Karamellzucker gefärbt wird
 _rumba-w96e2dd928d_n_rel	Rumba	Sammelbezeichnung für eine Vielzahl historischer und gegenwärtiger Lied- und Tanzformen auf Kuba
 _rumba-wf272a9d8f4_n_rel	Rumba	Lateinamerikanischer Gesellschafts- und Turnier-Tanz
 _rumbakugel_n_rel	Rumbakugel	in der lateinamerikanischen Musik paarweise verwendete Rassel
@@ -83752,6 +83916,7 @@ _rückzugsweg_n_rel	Rückzugsweg	Weg, der für einen Rückzug genutzt werden kan
 _rücküberweisung-w107475d9be_n_rel	Rücküberweisung	„Übersendung eines Patienten zu seinem bisherigen Arzt“
 _rücküberweisung-w509e2fad15_n_rel	Rücküberweisung	Umkehrung einer getätigten Überweisung
 _rücküberweisung-w8747a3a044_n_rel	Rücküberweisung	Transfer von Geld in das Heimatland von Migranten
+_rüde_n_rel	Rüde	Tier männlichen Geschlechts (von Hunden, Wölfen, Füchsen, Dachsen, Mardern)
 _rüffel_n_rel	Rüffel	oft deftige, aber ansonsten folgenlose Äußerung des Missfallens über das Tun eines (scheinbar) Niedrigergestellten
 _rüffeln_v_n-a-haben_rel	rüffeln	mit einer kritischen Äußerung deutlich zurechtweisen
 _rügener_a_rel	Rügener	von der Insel Rügen stammend, die Insel Rügen betreffend
@@ -83836,6 +84001,7 @@ _saaltochter_n_rel	Saaltochter	Kellnerin, Serviererin, weibliche Servierkraft in
 _saaltür_n_rel	Saaltür	eine Tür zum, aus oder in einem Saal
 _saalwand_n_rel	Saalwand	seitliche Begrenzung eines großen Raumes
 _saanenkäse_n_rel	Saanenkäse	Käse nach einem Rezept aus dem schweizerischen Ort Saanen
+_saarbrücker_n_rel	Saarbrücker	Einwohner der Stadt Saarbrücken
 _saarbrückerin_n_rel	Saarbrückerin	Einwohnerin der Stadt Saarbrücken
 _saarlouiser_n_rel	Saarlouiser	Einwohner von Saarlouis
 _saarländer_a_rel	Saarländer	aus dem Saarland stammend, diesem zuzurechnen, in der Art und Weise des Saarlandes
@@ -85333,6 +85499,8 @@ _schauern-w1bf744ae90_v_n-a-haben_rel	schauern	aus einem starken Gefühl wie Ang
 _schauerrisiko_n_rel	Schauerrisiko	eingeschätzte Wahrscheinlichkeit, dass es regnen wird
 _schauerroman_n_rel	Schauerroman	ein Roman, der durch die Schilderung gruseliger, phantastischer, geisterhafter Begebenheiten menschliche Gefühle bewegen und steigern möchte
 _schauerromantik_n_rel	Schauerromantik	Strömung der Romantik, bei der Schauriges (Gespensterhaftes, Groteskes, Phantastisches, …) thematisiert wird
+_schaufel-w03322ba572_n_rel	Schaufel	Handwerkzeug mit einem flachen, gebogenen Blatt und einem Stiel, um Erde, Kies, Sand, oder Material ähnlicher Konsistenz aufnehmen zu können
+_schaufel-w637904aa3a_n_rel	Schaufel	Dinge, die der Form nach an [1] erinnern (zum Beispiel ein Elchgeweih oder technische Teile)
 _schaufelartig_a_rel	schaufelartig	einer Schaufel ähnelnd, wie eine Schaufel aussehend
 _schaufelförmig_a_rel	schaufelförmig	in der Form eines Schaufelblatts
 _schaufelgeräusch_n_rel	Schaufelgeräusch	Geräusch, das durch Schaufelarbeiten entsteht
@@ -85395,6 +85563,8 @@ _scheel-w2f054138d9_a_rel	scheel	schief, schiefblickend
 _scheelse_n_rel	Scheelse	die Schalen von Kartoffeln oder von Obst
 _scheelsucht_n_rel	Scheelsucht	Neid, Missgunst
 _scheelsüchtig_a_rel	scheelsüchtig	missgünstig, neidisch
+_scheffel-wa62eb6beb4_n_rel	Scheffel	altes, deutsches Hohlmaß für schüttbare, feste Körper (zum Beispiel Getreide), das je nach Gegend 0,2 bis 2,2 hl entsprach
+_scheffel-wfb015d0766_n_rel	Scheffel	Gegenstand, um schüttbare, feste Körper zu messen
 _scheffelweise_a_rel	scheffelweise	in großen Mengen
 _scheibchenförmig_a_rel	scheibchenförmig	in der Form einer kleinen Scheibe
 _scheibchenweise-w0a2d8c8954_a_rel	scheibchenweise	in dünnen Scheiben
@@ -87094,6 +87264,8 @@ _schmähvideo_n_rel	Schmähvideo	bewusst verhöhnendes, verletzendes und/oder ve
 _schmähwort-w22243d57cd_n_rel	Schmähwort	Wort, mit dem die angesprochene Sache oder Person auf verletzende Weise verächtlich gemacht wird
 _schmähwort-wd250d3ebee_n_rel	Schmähwort	Ausspruch verletzenden Inhalts
 _schmälzen-wc2a8ed765a_v_n-haben_rel	schmälzen	mit Schmalz zubereiten
+_schmöker-wb0aaaf17eb_n_rel	Schmöker	jemand, der gewohnheitsmäßig raucht
+_schmöker-wd3fb3c6a45_n_rel	Schmöker	dickes, weniger anspruchsvolles, kurzweiliges Buch – zumeist belletristischen Inhalts
 _schmökerin_n_rel	Schmökerin	weibliche Person, die gewohnheitsmäßig raucht
 _schnabelförmig_a_rel	schnabelförmig	in Form eines Schnabels
 _schnabeligel_n_rel	Schnabeligel	eierlegendes Säugetier aus der Familie der Ursäuger
@@ -87362,6 +87534,7 @@ _schnodderig_a_rel	schnodderig	für provozierend, großsprecherisch, unverschäm
 _schnodderigkeit_n_rel	Schnodderigkeit	Eigenschaft einer Äußerung, die andern gegenüber abweisend/ruppig ist
 _schnoddrig_a_rel	schnoddrig	provozierend, großsprecherisch, unverschämt
 _schnoddrigkeit_n_rel	Schnoddrigkeit	Eigenschaft einer Äußerung, die andern gegenüber abweisend/ruppig ist
+_schnorchel_n_rel	Schnorchel	technische Vorrichtung, oft rohrförmig, die es Personen oder Fahrzeugen erlaubt, sich unter der Wasseroberfläche zu bewegen und dennoch Luft zum Atmen aufzunehmen beziehungsweise für den Motor anzusaugen
 _schnorcheln_v_n-haben_rel	schnorcheln	mit einem Schnorchel tauchen
 _schnorchler_n_rel	Schnorchler	Person, die sich ohne Mitnahme von Sauerstoff durch ständige Verbindung mit der Atmosphäre unter Wasser bewegt
 _schnorchlerin_n_rel	Schnorchlerin	weibliche Person, die sich ohne Mitnahme von Sauerstoff durch ständige Verbindung mit der Atmosphäre unter Wasser bewegt
@@ -87671,6 +87844,7 @@ _schraubverschluss_n_rel	Schraubverschluss	Verschlussmechanismus mit einem Gewin
 _schraubzwinge_n_rel	Schraubzwinge	Werkzeug mit einer festen und einer beweglichen Backe zum Fixieren mehrerer Objekte aneinander
 _schrebergärtner_n_rel	Schrebergärtner	Person, die einen Schrebergarten gepachtet hat oder selbst besitzt
 _schrebergärtnerin_n_rel	Schrebergärtnerin	weibliche Person, die einen Schrebergarten gepachtet hat oder selbst besitzt
+_schreck_n_rel	Schreck	heftige Emotion, die durch die Wahrnehmung von etwas Unerwartetem oder Bedrohlichem ausgelöst wird
 _schreckenerregend_a_rel	schreckenerregend	Entsetzen auslösend
 _schreckensbericht_n_rel	Schreckensbericht	Information/Nachricht über furchtbare Geschehnisse
 _schreckensbild_n_rel	Schreckensbild	Anblick/Bild/Vorstellung, der/das/die Erschrecken auslöst
@@ -87709,6 +87883,8 @@ _schredder-w40001f48fd_n_rel	Schredder	Computerprogramm für das unwiederbringli
 _schredder-wc9f91b65e8_n_rel	Schredder	mechanisches Gerät zum Zerkleinern von unterschiedlichsten Materialien
 _schreddern_n_rel	Schreddern	Vorgang des Zerkleinerns
 _schreddern_v_n-a-haben_rel	schreddern	etwas (beispielsweise Papier, Pflanzenteile) mit Hilfe einer Maschine (einem Schredder oder Häcksler) in kleine Stücke zerhacken, zerschneiden oder quetschen
+_schrei-w1da47c15f8_n_rel	Schrei	Verlangen nach etwas oder jemandem
+_schrei-w3169e3c92d_n_rel	Schrei	ein plötzlich ausgestoßener, lauter Ruf als Reaktion auf äußere oder innere Reize
 _schreibaby_n_rel	Schreibaby	Säugling, der übermäßig häufig schreit
 _schreibblock_n_rel	Schreibblock	ein Block mit Papierblättern, der zum Aufschreiben von Notizen dient
 _schreibblockade_n_rel	Schreibblockade	Unfähigkeit, aufgrund von psychischen Problemen, fehlender Inspiration und Ähnlichem, Texte zu verfassen
@@ -87938,6 +88114,7 @@ _schubumkehr_n_rel	Schubumkehr	Verfahren zum Abbremsen beziehungsweise Stoppen e
 _schubverband_n_rel	Schubverband	Verband aus Schiffen, bei denen das motorisierte Schiff (Schubschiff) einen oder mehrere nicht motorisierte Lastkähne (Leichter) vor sich herschiebt
 _schubverlust_n_rel	Schubverlust	Vortrieb, der sich schlagartig stark abschwächt
 _schubweise_a_rel	schubweise	in Schüben auftretend
+_schuft_n_rel	Schuft	gemeiner, niederträchtiger Mensch
 _schufterei-w0147b7d535_n_rel	Schufterei	anstrengendes Arbeiten
 _schufterei-w795ce35ee3_n_rel	Schufterei	gemeine Handlung
 _schuftig_a_rel	schuftig	in Gesinnung und Handlungen niederträchtig
@@ -88281,6 +88458,8 @@ _schwangerschaftstest_n_rel	Schwangerschaftstest	Test zum Überprüfen, ob eine 
 _schwangerschaftsurlaub_n_rel	Schwangerschaftsurlaub	Freistellung von der Arbeit anlässlich einer Schwangerschaft
 _schwangerschaftsverlauf_n_rel	Schwangerschaftsverlauf	Verlauf einer Schwangerschaft
 _schwangerschaftsübelkeit_n_rel	Schwangerschaftsübelkeit	Übelkeit, die oft in der Schwangerschaft vorkommt
+_schwank-w117b897725_n_rel	Schwank	meist witzige kurze Erzählung über eher triviales Thema (oft über einen Streich)
+_schwank-w36045e9932_n_rel	Schwank	meist witziges Theaterstück über eher triviales Thema
 _schwank-wa70b0cb1ed_a_rel	schwank	biegsam, schwankend
 _schwankartig_a_rel	schwankartig	in der Art eines Schwanks, Merkmale eines Schwanks aufweisend
 _schwankbuch_n_rel	Schwankbuch	Buch, das eine Sammlung von Schwänken enthält
@@ -88475,6 +88654,9 @@ _schwefelsäure_n_rel	Schwefelsäure	saure Verbindung aus Schwefel, Sauerstoff u
 _schwefelsäureester_n_rel	Schwefelsäureester	Ester der Schwefelsäure
 _schwefelverbindung_n_rel	Schwefelverbindung	Verbindung mit Schwefel
 _schwefelwasserstoff_n_rel	Schwefelwasserstoff	farbloses, nach faulen Eiern riechendes, stark giftiges Gas
+_schweif-w1db968d6fc_n_rel	Schweif	etwas Längliches und Bogenförmiges, das wie [1] aussieht
+_schweif-w48b1f630d4_n_rel	Schweif	Schwanz mit langen, schwingenden Haaren
+_schweif-wf720e45f58_n_rel	Schweif	dicht behaarter Fellschwanz in der Pelzbranche
 _schweifstern_n_rel	Schweifstern	kleiner Himmelskörper, der sich auf einer stark elliptischen Bahn um die Sonne bewegt und zumindest in den sonnennahen Teilen seiner Bahn eine durch Ausgasen erzeugte Koma aufweist
 _schweigefuchs_n_rel	Schweigefuchs	Handhaltung, bei der sich Daumen, Ring- und Mittelfinger berühren und Zeige- sowie kleiner Finger gestreckt sind und das als Signal im Unterricht eingesetzt wird, um Ruhe zu schaffen
 _schweigegeld_n_rel	Schweigegeld	Gelder oder Geldsumme, die einem gezahlt wird, damit man eine bestimmte Information verschweigt; Bestechungsgeld
@@ -91667,6 +91849,7 @@ _snooker-wb6c86cc41e_n_rel	Snooker	eine Spielsituation beim Snookerspiel, bei de
 _snookerspieler_n_rel	Snookerspieler	jemand, der professionell Snooker spielt
 _snookertisch_n_rel	Snookertisch	Tisch, auf dem Snooker gespielt wird
 _snookerweltmeisterschaft_n_rel	Snookerweltmeisterschaft	Weltmeisterschaft in der Sportart Snooker
+_snowboard_n_rel	Snowboard	Wintersportgerät, das aus einem einzelnen breiten Brett besteht, einem Ski ähnelt und zum Gleiten auf Schnee dient
 _snowboarder_n_rel	Snowboarder	(männliche) Person, die mit einem Snowboard auf Schnee gleitet; Person, die snowboardet
 _snowboarderin_n_rel	Snowboarderin	weibliche Person, die mit einem Snowboard auf Schnee gleitet; die snowboardet
 _snowboardfahrer_n_rel	Snowboardfahrer	Person, die mit einem Snowboard auf Schnee gleitet/die Snowboard fährt
@@ -93082,6 +93265,9 @@ _spontankauf_n_rel	Spontankauf	der ungeplante Erwerb von etwas gegen Bezahlung; 
 _spontansprache_n_rel	Spontansprache	gesprochene Sprache, wie sie im Alltag verwendet wird
 _spontansprachlich_a_rel	spontansprachlich	auf die gesprochene Sprache, wie sie im Alltag verwendet wird, bezogen
 _sporapfel_n_rel	Sporapfel	die Frucht des Speierlings oder Sperberbaums
+_sporn-w6889c4e791_n_rel	Sporn	Stachel am Reitstiefel zum Antreiben des Reittiers
+_sporn-w8b7c93cada_n_rel	Sporn	Gebilde aus Horn bei Vögeln, das bei Kämpfen eingesetzt wird (fachsprachlich nur Plural 2, umgangssprachlich auch Plural 1)
+_sporn-wd47f7cb086_n_rel	Sporn	hornförmige Ausstülpung bei manchen Blütenblättern
 _spornradflugzeug_n_rel	Spornradflugzeug	Flugzeug mit einem Spornradfahrwerk
 _sporophyt_n_rel	Sporophyt	asexuelle, Sporen-bildende, diploide Phase bei diplohaplontischen Pflanzen
 _sport-bh_n_rel	Sport-BH	ein für Sportzwecke optimierter Büstenhalter
@@ -93696,6 +93882,12 @@ _staffage-w7d879ad2aa_n_rel	Staffage	Menschen oder Tiere als nebensächliche, be
 _staffage-w894d98bea7_n_rel	Staffage	Beiwerk oder Nebensächliches
 _staffage-wab2b32f057_n_rel	Staffage	als Blickfang malerisch in die Landschaft gesetztes kleines Bauwerk
 _staffage-wf44a491d23_n_rel	Staffage	Elemente, die neben der reinen Darstellung des Architekturkörpers hinzugesetzt werden, um beispielsweise als Vergleichsmaßstab zu dienen oder die Szene zu beleben
+_staffel-w02d3a667c2_n_rel	Staffel	Stufe, Schwelle
+_staffel-w1f4d47cf25_n_rel	Staffel	Treppe, Treppenstufe
+_staffel-w91a30fc8c6_n_rel	Staffel	eine Anzahl von Episoden einer Serie, die zusammen herausgegeben werden
+_staffel-w9b844d4a35_n_rel	Staffel	eine Gruppe von Sportlern, welche gemeinsam an einem Staffelrennen teilnehmen
+_staffel-w9d32ee22d7_n_rel	Staffel	eine Einheit
+_staffel-wc4a4d04022_n_rel	Staffel	Formation bei einem Fahrverband
 _staffelei_n_rel	Staffelei	in Höhe und Neigung verstellbares Gestell, das ein Künstler beim Anfertigen eines Bildes zum Fixieren des Rahmens nutzt
 _staffelgebet_n_rel	Staffelgebet	das Gebet an den Altarstufen zu Beginn der Messfeier, das vom Priester und den Messdienern leise gesprochen wurde
 _staffelgiebel_n_rel	Staffelgiebel	ein an den Kanten staffel- oder treppenartig geformter Giebel
@@ -93924,6 +94116,8 @@ _stanzen-wde1cabe61d_v_n-a-haben_rel	stanzen	eine Form durch Pressen, Stoßen, S
 _stanzier_n_rel	Stanzier	Besitzer einer Stanz
 _stanzloch_n_rel	Stanzloch	gestanztes Loch, durch Stanzen geschaffene Öffnung
 _stanzmaschine_n_rel	Stanzmaschine	Werkzeugmaschine zum Stanzen
+_stapel-w297b940a12_n_rel	Stapel	etwas, das entsteht, wenn man gleichartige Dinge ordentlich aufeinanderlegt
+_stapel-wb9a44ce4d8_n_rel	Stapel	Kellerspeicher
 _stapelbar_a_rel	stapelbar	eine Beschaffenheit aufweisend, die ein Aufeinanderstapeln ermöglicht
 _stapellauf_n_rel	Stapellauf	Zu-Wasser-Lassen eines fertiggestellten Schiffes
 _stapelplatz_n_rel	Stapelplatz	Platz, an dem Waren aufgestapelt werden
@@ -94197,6 +94391,7 @@ _steiermärkisch_a_rel	steiermärkisch	die Steiermark betreffend, aus der Steier
 _steifbeinig_a_rel	steifbeinig	mit steifen Beinen
 _steifheit_n_rel	Steifheit	Eigenschaft, körperlich oder psychisch steif zu sein
 _steifigkeit_n_rel	Steifigkeit	Widerstand gegen elastische Verformung
+_steig_n_rel	Steig	einfacher Weg in einem steilen Gelände
 _steigaal_n_rel	Steigaal	junger Flussaal, der die Flüsse aufwärts wandert
 _steigbügel-w29fb7991f4_n_rel	Steigbügel	eines der Gehörknöchelchen
 _steigbügel-w9a8cc8647a_n_rel	Steigbügel	seitlich am Sattel befestigte metallene Fußstütze für den Reiter
@@ -94205,6 +94400,9 @@ _steigeisen-w024d600750_n_rel	Steigeisen	mit Spitzen oder Haken versehene Eisent
 _steigeisen-w342fee5c2f_n_rel	Steigeisen	mit Spitzen oder Haken versehene Eisenteile, die unter die Schuhe geschnallt werden / zum Durchqueren von steilen, eisigen oder verschneiten Hängen
 _steigeisen-wa033388588_n_rel	Steigeisen	mit Spitzen oder Haken versehene Eisenteile, die unter die Schuhe geschnallt werden / zum Erklettern von Bäumen oder Masten
 _steigeisen-we8701dfafa_n_rel	Steigeisen	an Mauern, Schornsteinen oder Schiffswänden direkt befestigte Sprossen zum Hinaufsteigen und Hinabsteigen
+_steiger-w54fa753d54_n_rel	Steiger	Anlegebrücke
+_steiger-w8db64848ac_n_rel	Steiger	eine Aufsichtsperson im Bergbau
+_steiger-wfb314183da_n_rel	Steiger	Bergsteiger
 _steigerbar-wa0e54838f7_a_rel	steigerbar	fähig, gesteigert zu werden
 _steigerbar-wc14e63e79d_a_rel	steigerbar	fähig, gesteigert zu werden; so dass man einen Komparativ und Superlativ bilden kann
 _steigerer_n_rel	Steigerer	jemand, der bei einer Versteigerung mitbietet
@@ -95054,6 +95252,11 @@ _stopfer-w877abc3e4b_n_rel	Stopfer	mit Garn/Wolle geflickte Stelle in der Kleidu
 _stopfer-we69a4064c0_n_rel	Stopfer	Stöpsel/Korken als Verschluss einer Flasche
 _stopfgarn_n_rel	Stopfgarn	Garn zum Stopfen
 _stopfpilz_n_rel	Stopfpilz	pilzförmiger Gegenstand, über den man die schadhafte Stelle einer Textilie ziehen kann, um sie zu stopfen
+_stopp-w61731ece94_n_rel	Stopp	Verschlusslaut
+_stopp-w856d4b306c_n_rel	Stopp	Anhalten von Fahrzeugen, um darin mitgenommen zu werden oder für Kontrollen
+_stopp-w8cebe16862_n_rel	Stopp	Haltestelle
+_stopp-w904e4ecece_n_rel	Stopp	Stoppball (kurz hinter das Netz geschlagener Ball)
+_stopp-wb599548d18_n_rel	Stopp	Pause, Unterbrechung (während einer Fahrt)
 _stoppball_n_rel	Stoppball	kurz hinter das Netz geschlagener Ball
 _stoppel-w5d40d7d4c3_n_rel	Stoppel	nachwachsendes, kurzes ( Bart-) Haar oder Rest nach der Rasur
 _stoppel-wb8ed73c660_n_rel	Stoppel	kurzer Rest des Getreidehalmes nach der Ernte
@@ -95105,6 +95308,14 @@ _stotterig_a_rel	stotterig	nicht fließend, mit Stottern behaftet
 _stotterin_n_rel	Stotterin	stotternde Frau oder stotterndes Mädchen
 _stottern-w7e14bde5dd_v_n-a-haben_rel	stottern	etwas zögerlich, von Pausen unterbrochen, stockend sagen
 _stottrig_a_rel	stottrig	nicht fließend, mit Stottern behaftet
+_stoß-w12ff6832c5_n_rel	Stoß	Kontra (bairisch)
+_stoß-w4358f2a656_n_rel	Stoß	ruckartige Bewegung, mit der ein Gegenstand einen anderen Gegenstand trifft
+_stoß-w4bf3a8cfdb_n_rel	Stoß	senkrecht oder auch schräg stehende Wand
+_stoß-w84b763b807_n_rel	Stoß	Stelle, an der Bauteile mit ihren Endflächen aufeinander treffen
+_stoß-w9322a201a2_n_rel	Stoß	Menge von Gegenständen, die in einem Stapel aufeinander gesetzt wurde
+_stoß-wb4adf93674_n_rel	Stoß	der Schwanz des Federwildes
+_stoß-wf88f270669_n_rel	Stoß	der abgenähte Rand des Rocksaumes
+_stoß-wfc1092186d_n_rel	Stoß	Aufeinandertreffen zweier Körper mit Übertragung von Impuls oder kinetischer Energie zwischen ihnen
 _stoßartig_a_rel	stoßartig	stark in kurzer Zeit (geändert)
 _stoßauto_n_rel	Stoßauto	auf Jahrmärkten, Volksfesten oder in Vergnügungsparks anzutreffendes, elektrisch angetriebenes, autoähnliches, kleines zweisitziges, lenkbares Fahrzeug mit breitem, wulstartigem Gummirand (zum Schutz vor Zusammenstößen), das in einem Fahrgeschäft auf einer begrenzten Fahrfläche gesteuert wird
 _stoßbesen_n_rel	Stoßbesen	Besen der Schornsteinfeger zum Kehren von Kaminen, der aus einem Griff und einer oder mehreren Scheiben sternförmig angeordneter Borsten besteht
@@ -95344,6 +95555,8 @@ _streckverb_n_rel	Streckverb	sprachliche Einheit, die aus einer Verbindung eines
 _streetart_n_rel	Streetart	Kunst im öffentlichen Raum, welche mit diesem interagiert
 _streetfishing_n_rel	Streetfishing	das Angeln innerhalb einer Großstadt
 _streetfood_n_rel	Streetfood	Speise, die man beim Gehen auf der Straße verzehren kann
+_streich-w1e43068f16_n_rel	Streich	das Hereinlegen einer Person zum Zwecke der Belustigung
+_streich-w4a5931e1f9_n_rel	Streich	Schlag, Treffer
 _streichbar_a_rel	streichbar	so beschaffen, dass es sich verstreichen lässt
 _streichelzoo_n_rel	Streichelzoo	Zoo/Bereich eines Zoos, in dem Tiere gehalten werden, die sich anfassen lassen
 _streicherin_n_rel	Streicherin	weibliche Person, die ein Streichinstrument spielt
@@ -95902,6 +96115,7 @@ _stutenfohlen_n_rel	Stutenfohlen	weibliches Fohlen
 _stutenherde_n_rel	Stutenherde	Herde von Stuten, aus weiblichen Pferden bestehende Herde
 _stutenkerl_n_rel	Stutenkerl	Gebäck in der stilisierten Form eines Mannes
 _stutenmilch_n_rel	Stutenmilch	Milch von einer Stute
+_stuttgarter_n_rel	Stuttgarter	ein Einwohner, Bewohner der Stadt Stuttgart, eine in Stuttgart geborene Person
 _stuttgarterin_n_rel	Stuttgarterin	in Stuttgart geborene oder dort auf Dauer lebende weibliche Person
 _stutzer-w01a8497a1c_n_rel	Stutzer	zweireihiger, bis zu den Knien reichender Herrenmantel
 _stutzer-w26548c8005_n_rel	Stutzer	übertrieben modisch gekleideter, eitler Mann
@@ -95976,6 +96190,7 @@ _stöffsche-wfa8fab1249_n_rel	Stöffsche	Wein
 _stöpsel-w55a2a86f95_n_rel	Stöpsel	kleiner Junge, kleines Mädchen
 _stöpsel-wdbca6c270e_n_rel	Stöpsel	ein Verschluss für kleinere Öffnungen in Rohren, Flaschenhälsen
 _stöpseln-w6d0009f6e0_v_n-a-haben_rel	stöpseln	einen Stecker eines Kabels in eine passende Buchse stecken, manuell Telefonverbindungen herstellen
+_stör_n_rel	Stör	ein Knochenfisch mit der Gattungsbezeichnung Acipenser, Lieferant von Kaviar (Rogen)
 _störanfällig_a_rel	störanfällig	anfällig für negative Einflüsse/unerwünschte Beeinträchtigungen/Fehlfunktionen
 _störchin_n_rel	Störchin	weiblicher Storch
 _störenfried_n_rel	Störenfried	Person, die mit ihren Handlungen etwas/jemanden stört
@@ -97097,6 +97312,7 @@ _südsudanesin_n_rel	Südsudanesin	Staatsbürgerin des Südsudan
 _südsudanesisch_a_rel	südsudanesisch	den Südsudan betreffend, aus dem Südsudan kommend
 _südteil_n_rel	Südteil	der südlich von der gedachten Mitte gelegene Teil eines geografisch oder astronomisch definierten Raumes oder einer so definierten Fläche
 _südtexaner_n_rel	Südtexaner	Person aus Südtexas
+_südtiroler_n_rel	Südtiroler	Bewohner von Südtirol, jemand, der aus Südtirol stammt
 _südtirolerin_n_rel	Südtirolerin	Bewohnerin von Südtirol, weibliche Person, die aus Südtirol stammt
 _südtor_n_rel	Südtor	südlich gelegenes Tor
 _südturm_n_rel	Südturm	südlich gelegener Turm
@@ -97356,6 +97572,7 @@ _tackle-w534afe6191_n_rel	Tackle	Handlung, bei der ein Spieler durch den Einsatz
 _tackling_n_rel	Tackling	das Abnehmen eines Spielgeräts vom Gegner durch Körpereinsatz (beispielsweise durch eine Grätsche)
 _taco-salat_n_rel	Taco-Salat	Gericht aus der Tex-Mex-Küche, das aus einem in einer Tortilla servierten Salat besteht
 _tacostand_n_rel	Tacostand	Verkaufsstand für Tacos
+_tadel_n_rel	Tadel	Erziehungsmaßnahme mit verhaltenskorrigierender Funktion
 _tadelnswürdig_a_rel	tadelnswürdig	zum Tadel Anlass gebend; Tadel herausfordernd
 _tadelsantrag_n_rel	Tadelsantrag	Antrag auf parlamentarische Abstimmung, um einzelne Minister oder die Regierung zu tadeln
 _tadelsüchtig_a_rel	tadelsüchtig	jemand, der ständig und übertrieben nach Fehlern sucht und andere kritisiert
@@ -98044,6 +98261,7 @@ _taunass_a_rel	taunass	von Tau durchnässt, durch Tau nass geworden
 _tauon_n_rel	Tauon	das schwerste Lepton (Elementarteilchen)
 _taupe_n_rel	Taupe	eine graue, dunkle Farbe mit einem Rotschimmer
 _tausalz_n_rel	Tausalz	Salz, das als Streumittel bei der Glatteisbekämpfung verwendet wird
+_tausch_n_rel	Tausch	die Handlung beziehungsweise das Ereignis, etwas zu geben und dafür etwas zu erhalten
 _tauschbetrag_n_rel	Tauschbetrag	diejenige Summe Geld, die man wechseln (tauschen) möchte
 _tauschgegenstand_n_rel	Tauschgegenstand	etwas, das gegen etwas Anderes getauscht wird/werden soll
 _tauschgerechtigkeit_n_rel	Tauschgerechtigkeit	diejenige Gerechtigkeit, die das richtige Verhalten der Einzelnen oder einzelnen Gruppen untereinander regelt
@@ -99088,6 +99306,8 @@ _ticker-w7c13c7baa0_n_rel	Ticker	Ein Ausgabemedium auf grafischen Oberflächen f
 _tide_n_rel	Tide	regelmäßig wechselndes Steigen und Fallen (Flut und Ebbe) der Weltmeere
 _tidegebiet_n_rel	Tidegebiet	Gebiet, das von der Tide betroffen ist
 _tidenhub_n_rel	Tidenhub	Unterschied zwischen Hoch- und Niedrigwasser bei den Gezeiten
+_tief-w175611716b_n_rel	Tief	Zeitspanne mit sehr niedrigem oder negativem Wirtschaftswachstum
+_tief-wc5234d0051_n_rel	Tief	kurz für Tiefdruckgebiet
 _tiefbahnhof_n_rel	Tiefbahnhof	Bahnhof, der sich in einem unterirdischen Bahntunnel befindet
 _tiefbau-w947d2db41a_n_rel	Tiefbau	Teilbereich des Bauwesens, der sich mit Bauwerken befasst, die zu ebener Erde und unterhalb der Geländelinie liegen (also überwiegend Bauwerke des Erd-, Verkehrs- und Wasserbaus sowie Gründungen und Versorgungsnetze. Als Teil der Verkehrsinfrastruktur werden ausnahmsweise auch Hochbauten wie Brücken hierzu gezählt.)
 _tiefbau-waff9625452_n_rel	Tiefbau	Bergwerk oder Stelle des Abbaus unterhalb der Erdoberfläche (im Gegensatz zu Tagebauten)
@@ -100461,6 +100681,7 @@ _transmissionswärmeverlust_n_rel	Transmissionswärmeverlust	der Verlust/Gewinn 
 _transmutieren_v_n-a-haben_rel	transmutieren	etwas verwandeln/umwandeln in eine neue Gestalt
 _transnistrier_n_rel	Transnistrier	Person, die in Transnistrien lebt oder dort geboren wurde
 _transnistrisch_a_rel	transnistrisch	zu Transnistrien gehörend, aus Transnistrien stammend
+_transparent_n_rel	Transparent	breites Band aus Stoff oder Papier, auf dem eine Botschaft oder Forderung steht, das bei Demonstrationen oder anderen Massenveranstaltungen benutzt wird, um Aufmerksamkeit zu erreichen
 _transparentpapier_n_rel	Transparentpapier	ein durchscheinendes Papier, das vorwiegend für technische Zeichnungen verwendet wird, um anschließend per Lichtpausverfahren davon maßstabsgetreue Kopien zu erstellen
 _transperson_n_rel	Transperson	Person, welche die Zuordnung zu einem Geschlecht ablehnt, oder deren äußere Geschlechtsmerkmale nicht eindeutig mit den im Geburtenregister Eingetragenen übereinstimmen
 _transphob_a_rel	transphob	Angst (eine Phobie) vor Transsexualität ausdrückend; eine Aversion gegen das Thema Transsexualität habend; ein Konzept von Transsexualität oder zugehörige Personen ablehnend
@@ -101241,6 +101462,9 @@ _tropenärztin_n_rel	Tropenärztin	Ärztin, die sich auf Tropenkrankheiten spezi
 _tropenökologe_n_rel	Tropenökologe	Wissenschaftler, der sich auf dem Gebiet der Tropenökologie betätigt
 _tropenökologie_n_rel	Tropenökologie	Disziplin, die sich mit tropischen Organismen und deren Beziehung zueinander befasst
 _tropenökologisch_a_rel	tropenökologisch	die Tropenökologie betreffend
+_tropf-w2ebc1abf1e_n_rel	Tropf	einfältiger, geistig „minderbemittelter“ Mensch
+_tropf-w50d98af14b_n_rel	Tropf	Vorrichtung für eine medizinische Infusion
+_tropf-w750b89f1f5_n_rel	Tropf	armer oder bedauernswerter Mensch
 _tropfenabscheider_n_rel	Tropfenabscheider	Vorrichtung zum Abscheiden von feinst verteilten, schwebenden flüssigen Stoffen aus Luft, Gasen oder Dämpfen
 _tropfendurchmesser_n_rel	Tropfendurchmesser	Länge der Diagonale durch den Mittelpunkt (Durchmesser) eines Tropfens, welche die Größe dessen beschreibt
 _tropfenfolter_n_rel	Tropfenfolter	angebliche Foltermethode, bei der Tropfen einer Flüssigkeit über längere Zeit auf den Kopf des Opfers ausgesetzt werden
@@ -101707,6 +101931,7 @@ _turbopropmotor_n_rel	Turbopropmotor	Motor eines Turbopropflugzeugs
 _turgor-w2029f31c39_n_rel	Turgor	der Druck des Zellsaftes gegen die Zellwand
 _turgor-w7d03b79ec1_n_rel	Turgor	der natürliche, straffe Zustand der Gewebe des lebenden Körpers, der durch durch den Wassergehalt der Zellen bedingt ist
 _turibulum_n_rel	Turibulum	das schwenkbare Rauchfass zur Verbrennung des Weihrauchs in der Liturgie der katholischen Kirche
+_turiner_n_rel	Turiner	Person, die in Turin lebt oder von dort geboren ist
 _turinerin_n_rel	Turinerin	weibliche Person, die in Turin lebt oder dort geboren ist
 _turingmaschine_n_rel	Turingmaschine	Rechnermodell der Theoretischen Informatik
 _turingmächtig_a_rel	turingmächtig	in der Lage, alle mit Turingmaschinen beschreibbaren (Turing-berechenbaren) Funktionen auszudrücken
@@ -102004,6 +102229,7 @@ _tötungstechnik_n_rel	Tötungstechnik	Technik/Methode, jemanden umzubringen
 _tötungsverbrechen_n_rel	Tötungsverbrechen	ein Verbrechen, bei dem mindestens ein Mensch getötet wird
 _tötungsversuch_n_rel	Tötungsversuch	Versuch einer Tötung
 _tübbing_n_rel	Tübbing	Bauteil der Innenschale eines Tunnels
+_tübinger_n_rel	Tübinger	Einwohner der Stadt Tübingen
 _tübingerin_n_rel	Tübingerin	Einwohnerin der Stadt Tübingen
 _tüchelchen_n_rel	Tüchelchen	kleines Tuch
 _tüchtigkeit_n_rel	Tüchtigkeit	Eigenschaft, tüchtig zu sein
@@ -103610,6 +103836,7 @@ _unterlass_n_rel	Unterlass	Pause, in der das, was vor sich geht, nicht weiter ge
 _unterlassungshandlung_n_rel	Unterlassungshandlung	rechtlicher Handlungstyp, bei dem eine bestimmte Handlung unterlassen werden soll oder muss (und nicht eine bestimmte Handlung begangen werden soll oder muss)
 _unterlassungsklage-wba4546c6a5_n_rel	Unterlassungsklage	Unterform der Leistungsklage, mit der der Kläger einen Anspruch auf Unterlassung eines ihn in seinen Rechten verletzenden Verhaltens oder auf Beseitigung einer seine Rechte verletzenden Störung geltend macht
 _unterlassungsklage-wbbec94a998_n_rel	Unterlassungsklage	Unterform der allgemeinen Leistungsklage, mit der der Kläger die Unterlassung oder den Abbruch einer ihn belastenden hoheitlichen Handlung begehrt (siehe etwa § 43 II VwGO, § 40 I Var. 3 FGO, § 54 V SGG)
+_unterlauf_n_rel	Unterlauf	letzter Teil des Flusslaufs bis zur Mündung
 _unterlaufen-w0ff88266f7_a_rel	unterlaufen	mit Blut gefüllt, das bläulich durchscheint
 _unterlaufen-wdda5ce5b54_a_rel	unterlaufen	aus Unachtsamkeit geschehen
 _unterlegen-wd0861ce06f_v_n-a-haben_rel	unterlegen	etwas durch etwas ergänzen
@@ -104389,6 +104616,7 @@ _utopismus-w7d5aa8fbe5_n_rel	Utopismus	Sache, Ereignis oder Zustand ohne Abbild 
 _utopist_n_rel	Utopist	Person, die sich mit (oft unrealistisch erscheinenden) sozialen oder gesellschaftlichen Idealvorstellungen befasst und diesen nachgeht
 _utopistin_n_rel	Utopistin	weibliche Person, die sich mit (oft unrealistisch erscheinenden) sozialen oder gesellschaftlichen Idealvorstellungen befasst und diesen nachgeht
 _utral_a_rel	utral	dem nicht-neutralen, aus dem Zusammenfall von Femininum und Maskulinum entstandenen grammatischen Geschlecht „Utrum“ angehörend beziehungsweise sich darauf beziehend (namentlich im Schwedischen oder Dänischen)
+_utrechter_n_rel	Utrechter	Einwohner von Utrecht, in Utrecht geborene Person
 _utrum_n_rel	Utrum	nicht-neutrales, aus dem Zusammenfall von Femininum und Maskulinum entstandenes grammatisches Geschlecht (namentlich im Schwedischen oder Dänischen)
 _uttapam_n_rel	Uttapam	aus der südindischen Küche stammender Linsenpfannkuchen
 _uv-index_n_rel	UV-Index	international normiertes Maß für die sonnenbrandwirksame solare Bestrahlungsstärke (Ultraviolettstrahlung)
@@ -104956,6 +105184,10 @@ _verdauungsschnaps_n_rel	Verdauungsschnaps	Schnaps, der nach einem Essen zur Ver
 _verdauungsspaziergang_n_rel	Verdauungsspaziergang	Spaziergang nach einer Mahlzeit zur Anregung der Verdauung
 _verdauungsstörung_n_rel	Verdauungsstörung	Beschwerden bei der Verwertung der Nahrung im Körper
 _verdauungstrakt_n_rel	Verdauungstrakt	das Organsystem zur Aufnahme, der Verdauung und der Ausscheidung der Nahrung
+_verdeck-w3bfc39b19f_n_rel	Verdeck	bewegliches Dach eines Wagens (zum Beispiel Auto oder Kutsche)
+_verdeck-w3d834cb177_n_rel	Verdeck	Deck eines Schiffes (aus horizontal liegenden Plankenbedeckungen)
+_verdeck-w660ba19d76_n_rel	Verdeck	Belagerungsmaschine, die aus einem beweglichen Dach auf Stützen besteht
+_verdeck-w7e1fe4fc8e_n_rel	Verdeck	schirmendes Dach, mit dem Pflanzen vor Witterungseinflüssen geschützt werden
 _verdeckung-w015bf7bf9e_n_rel	Verdeckung	Gegenstand, der etwas anderes überlagert, so dass der andere Gegenstand nicht mehr sichtbar/direkt erreichbar ist
 _verdeckung-w77c4596006_n_rel	Verdeckung	Handlung, die verhindert, dass etwas (noch) in Erscheinung tritt; besonders kurz für: Verdeckung einer Straftat
 _verdeckung-wae3763e4fe_n_rel	Verdeckung	Teilweise optische Überlagerung eines Objektes durch ein anderes in anderer Entfernung, dient dem Einschätzen von relativer Entfernung und Größe
@@ -105049,6 +105281,11 @@ _vererbbarkeit_n_rel	Vererbbarkeit	Eigenschaft, vererbbar zu sein
 _verfahrensdauer_n_rel	Verfahrensdauer	Zeitraum, den eine Rechtshandlung oder ein Gerichtsprozess in Anspruch nimmt
 _verfahrensfrage_n_rel	Verfahrensfrage	Klärungsbedarf (Frage), die sich nicht auf den Inhalt einer Auseinandersetzung/Behandlung bezieht, sondern auf die Art und Weise, wie die anliegende Bearbeitung durchgeführt werden soll
 _verfahrensrechtlich_a_rel	verfahrensrechtlich	das Verfahrensrecht betreffend
+_verfall-w02f1d9a60e_n_rel	Verfall	Verlust von körperlicher, geistiger oder seelischer Kraft (eines Menschen)
+_verfall-w06c34007b1_n_rel	Verfall	Einzug von Vermögenswerten als Folge einer strafbaren Handlung
+_verfall-w0c04d59ebe_n_rel	Verfall	Verlust von Einfluss und Geltung (von Staaten, politischen Systemen, Kultur, Sitten)
+_verfall-wd2474d71bb_n_rel	Verfall	allmähliche Zerstörung von Gebäuden oder Gegenständen (aufgrund des Alters, mangelnder Pflege, …)
+_verfall-wf8af27f80b_n_rel	Verfall	Wertminderung oder Verlust des Wertes einer Sache (zum Beispiel Währung, Gutschein, Patent, Preise, …)
 _verfalldatum-w558bdee661_n_rel	Verfalldatum	Zeitpunkt, ab dem ein Lebensmittel, Arzneimittel oder Ähnliches nicht mehr verwendet werden soll
 _verfalldatum-w6d464a56a8_n_rel	Verfalldatum	Zeitpunkt, an dem etwas verfällt, an dem die Gültigkeits-, Lagerungs- oder Verwendungsfrist von etwas abläuft
 _verfalldatum-wbd43e20f03_n_rel	Verfalldatum	Fälligkeitstermin eines Wechsels, Optionsscheins oder Ähnlichem
@@ -105375,6 +105612,8 @@ _verlautern_v_n-a-haben_rel	verlautern	eine Geräuschquelle lauter machen
 _verlegenheitskandidat_n_rel	Verlegenheitskandidat	jemand, der nur deswegen für etwas zur Auswahl steht, da niemand sonst dafür gefunden wurde
 _verlegenheitskandidatin_n_rel	Verlegenheitskandidatin	weibliche Person, die nur deswegen für etwas zur Auswahl steht, da niemand sonst dafür gefunden wurde
 _verlegenheitslösung_n_rel	Verlegenheitslösung	aus einer Unsicherheit/Verlegenheit heraus gefasste, nicht als endgültig aufgefasste Maßnahme
+_verleih-w29bb64483e_n_rel	Verleih	Handlung, etwas zu verleihen
+_verleih-wf064fd51d4_n_rel	Verleih	Unternehmen, das gegen Bezahlung etwas für eine bestimmte Zeit verleiht
 _verleiher_n_rel	Verleiher	Person, die jemandem gegen Gebühr oder Pfand zeitweise eine bestimmte Sache überlässt
 _verleiherin_n_rel	Verleiherin	weibliche Person, die jemandem gegen Gebühr oder Pfand zeitweise eine bestimmte Sache überlässt
 _verleihfirma_n_rel	Verleihfirma	Unternehmen, das gegen Bezahlung etwas für eine bestimmte Zeit verleiht
@@ -105561,6 +105800,7 @@ _verplätten_v_n-a-haben_rel	verplätten	jemanden schlagen, jemandem Schläge ve
 _verpressen-w5ad186eec4_v_n-a-haben_rel	verpressen	eine stabile Verbindung mit Hilfe von hohem Druck zwischen Materialien/Werkstücken herstellen
 _verpressen-w8eb3092a1d_v_n-a-haben_rel	verpressen	einen Stoff (beispielsweise ein Gas oder eine Flüssigkeit) mit Hilfe von Druck unter die Erdoberfläche bringen
 _verpreußung_n_rel	Verpreußung	Einfluss Preußens auf das Deutsche Kaiserreich beziehungsweise Deutsche Reich
+_verputz_n_rel	Verputz	äußerer Belag (Putz) über Decke oder Mauerwerk
 _verputzer_n_rel	Verputzer	jemand, der berufsmäßig Wände mit einem Anstrich versieht
 _verputzrest_n_rel	Verputzrest	Rest von Verputz
 _verqualmt_a_rel	verqualmt	so, dass sich viel Rauch in einem Raum befindet
@@ -105673,6 +105913,7 @@ _verschiffen-wb1189eb429_v_n-a-haben_rel	verschiffen	mit einem Wasserfahrzeug/Sc
 _verschiffer_n_rel	Verschiffer	jemand, der etwas verschifft (mit einem Schiff transportieren lässt)
 _verschimmelt_a_rel	verschimmelt	von Schimmelpilzen befallen
 _verschissen_a_rel	verschissen	Kraftausdruck, drückt negative Emotionen des Sprechers aus
+_verschlag_n_rel	Verschlag	kleiner, abgetrennter Raum
 _verschlagen-w20049a6b7a_a_rel	verschlagen	auf geschickte und verdeckte Art und Weise eigennützig
 _verschlagen-w48b342b5b5_a_rel	verschlagen	geringfügig angewärmt, bei Wasser zum Beispiel weniger als handwarm, sogar weniger als lauwarm
 _verschlagenheit_n_rel	Verschlagenheit	hinterhältiges Verhalten
@@ -105823,6 +106064,7 @@ _verstandeskraft_n_rel	Verstandeskraft	Fähigkeit, verstandesgemäß zu agieren
 _verstandesmensch_n_rel	Verstandesmensch	ein Mensch, der sich sehr stark (und fast ausschließlich) durch seinen Verstand leiten lässt
 _verstandeswelt_n_rel	Verstandeswelt	Gesamtheit der vom Verstand geprägten/kontrollierten Gedanken
 _verstauchung_n_rel	Verstauchung	stumpfe Verletzung eines Körperteils (Hand, Fuß etc.) durch eine ungünstige Belastung oder Bewegung
+_versteck_n_rel	Versteck	Ort, Stelle, wo man sich oder etwas vor anderen verbergen kann
 _versteher_n_rel	Versteher	Person, die jemanden oder etwas versteht; jemand, der sich verständnisvoll und/oder aufgeschlossen einem anderen gegenüber zeigt
 _versteifung-w06cac877ca_n_rel	Versteifung	der Vorgang des Versteifens
 _versteifung-wb71ba73b25_n_rel	Versteifung	hilfreiches Etwas, das dazu dient, etwas zu versteifen
@@ -107620,6 +107862,7 @@ _vöner_n_rel	Vöner	fleischloser Döner
 _w-boson_n_rel	W-Boson	Boson, das die schwache Wechselwirkung zwischen Quarks vermittelt
 _w-frage_n_rel	W-Frage	Ergänzungsfrage. Der Ausdruck bezieht sich darauf, dass Fragen dieser Art mit Fragewörtern eingeleitet werden, deren erster Buchstabe ein ‚w’ ist: „wer“, „welcher“, „warum“, „wieso“ usw. (= W-Wörter).
 _w-wort_n_rel	W-Wort	Bezeichnung für Frageadverbien und -pronomen, die mit dem Buchstaben (Laut [v]) beginnen.
+_waadtländer_n_rel	Waadtländer	Einwohner des Schweizer Kantons Waadt/Waadtland
 _waadtländerin_n_rel	Waadtländerin	Einwohnerin des Schweizer Kantons Waadt/Waadtland
 _waadtländisch_a_rel	waadtländisch	das Waadtland oder die Waadtländer betreffend, aus dem Waadtland kommend
 _waagrecht_a_rel	waagrecht	parallel zu einer flachen Erdoberfläche; im rechten Winkel zur Lotlinie
@@ -108736,6 +108979,7 @@ _wehleidig_a_rel	wehleidig	überempfindlich gegen Schmerz oder Seelenleid
 _wehleidigkeit_n_rel	Wehleidigkeit	Eigenschaft einer Person, überempfindlich gegen Schmerz oder Seelenleid zu sein
 _wehmütig-w99eb98f4fa_a_rel	wehmütig	in einer von Wehmut geprägten Stimmung befindlich
 _wehmütig-wad41d86f78_a_rel	wehmütig	zu Wehmut anregend
+_wehr-w844bc33c1f_n_rel	Wehr	Anlage zur Stauung von Wasser, die quer durch ein fließendes Gewässer verläuft
 _wehranlage_n_rel	Wehranlage	Baulichkeit oder sonstige Anlage, die der Möglichkeit dient, sich wehren zu können
 _wehrdienstgericht_n_rel	Wehrdienstgericht	Gericht, das über Rechtsangelegenheiten bezüglich der Wehrdisziplinarordnung und der Wehrbeschwerdeordnung entscheidet
 _wehrdienstsenat_n_rel	Wehrdienstsenat	Spruchkörper des Bundesverwaltungsgerichts für Beschwerden, Disziplinarverfahren und Rechtsstreitigkeiten von Soldaten
@@ -109706,6 +109950,11 @@ _wichtigtuerisch_a_rel	wichtigtuerisch	Verhalten einer Person, die vermeintlich 
 _wicke-w3e0ea1b0a7_n_rel	Wicke	spitzer, gedrehter Bausch zum Offenhalten von Wunden, meist aus Scharpie; im 19. Jahrhundert außer Gebrauch gekommen
 _wicke-wb105f06f7a_n_rel	Wicke	Vertreter der Pflanzengattung Vicia aus der Familie der Schmetterlingsblütler
 _wicke-wc96455d591_n_rel	Wicke	Faserbündel
+_wickel-w0bf1b62087_n_rel	Wickel	ein oder mehrere zirkulär um den Körper oder einen Körperteil angelegte Tücher, die befeuchtet oder mit einer Substanz bestrichen sind
+_wickel-w4ed3f742c8_n_rel	Wickel	Kurzform für Lockenwickel
+_wickel-w581415c944_n_rel	Wickel	(gegebenenfalls gewalttätiges) Problem (mit anderen Menschen)
+_wickel-w9647d6fadc_n_rel	Wickel	etwas, das zu einem Knäuel oder dergleichen zusammengerollt wird
+_wickel-we2dd2a8cc1_n_rel	Wickel	am Schopf, am Nacken, am Kragen
 _wickelbluse_n_rel	Wickelbluse	Damenbekleidung für den Oberkörper aus leichtem Stoff (eine Art Bluse), die vorderseitig nicht durch Knöpfe oder Ähnliches geschlossen wird, sondern durch Übereinanderschlagen der Stoffränder und Fixierung durch einen Gürtel oder angebrachte Bänder
 _wickelfalzrohr_n_rel	Wickelfalzrohr	aus einem Blechstreifen gewickeltes und durch Falzen verbundenes Rohr
 _wickelkind-w1cc87f2116_n_rel	Wickelkind	Kind, dessen ganzer Körper bis zur Unbeweglichkeit gewickelt wird
@@ -109744,6 +109993,7 @@ _widerrede-w5ce8b4d3d5_n_rel	Widerrede	Vortrag (Gegenrede) als Antwort auf eine 
 _widerrede-w70876ab5ce_n_rel	Widerrede	Worte, mit denen eine gegensätzliche Haltung deutlich gemacht wird
 _widerreden_v_n-haben_rel	widerreden	eine andere Meinung oder das Gegenteil von dem äußern, was (gerade) gesagt wurde
 _widerrist_n_rel	Widerrist	höchster Teil der Schulter
+_widerruf_n_rel	Widerruf	Erklärung/Mitteilung, dass etwas ungültig sein soll
 _widerruflich_a_rel	widerruflich	sich widerrufen lassend; so, dass ein Widerruf möglich ist
 _widersacherin_n_rel	Widersacherin	weibliche Person, die engagiert gegen die Interessen eines anderen/anderer arbeitet
 _widerschein_n_rel	Widerschein	gebrochenes, reflektiertes Licht
@@ -109873,6 +110123,7 @@ _wieke-wfdf8dae2a5_n_rel	Wieke	spitzer, gedrehter Bausch zum Offenhalten von Wun
 _wienaufenthalt_n_rel	Wienaufenthalt	längerer Verbleib in Wien
 _wienerin_n_rel	Wienerin	Einwohnerin der Stadt Wien
 _wienweit_a_rel	wienweit	auf ganz Wien ausgedehnt; sich über ganze Wien erstreckend; für das gesamte Stadtgebiet von Wien geltend
+_wiesbadener_n_rel	Wiesbadener	Bewohner von Wiesbaden, jemand, der aus Wiesbaden stammt
 _wiesbadenerin_n_rel	Wiesbadenerin	in Wiesbaden geborene oder dort auf Dauer lebende weibliche Person
 _wiesbadner_a_rel	Wiesbadner	zu Wiesbaden gehörend, Wiesbaden betreffend, aus Wiesbaden stammend
 _wiesbadner_n_rel	Wiesbadner	Bewohner von Wiesbaden, jemand, der aus Wiesbaden stammt
@@ -110158,6 +110409,8 @@ _windzerzaust_a_rel	windzerzaust	vom Wind zerzaust
 _windähnlich_a_rel	windähnlich	Wind ähnelnd
 _wingert_n_rel	Wingert	Weingarten, Weinberg
 _wingsuit_n_rel	Wingsuit	Sportanzug, bei dem sich zwischen den Armen und Beinen Stoffbahnen befinden, die wie Flügel wirken
+_wink-w24bda99413_n_rel	Wink	eine Art versteckter oder aber auch sehr offensichtlicher Hinweis
+_wink-wa7e46abc4e_n_rel	Wink	ein Zeichen mit Auge, Kopf, Hand oder Finger gegeben
 _winkekatze_n_rel	Winkekatze	Glücksbringer und Talisman in Gestalt einer aufrecht sitzenden Katze, die den Betrachter mit ihrer rechten oder linken Pfote herbeiwinkt
 _winkeladvokat_n_rel	Winkeladvokat	wenig/nicht vertrauenswürdiger Anwalt
 _winkeladvokatin_n_rel	Winkeladvokatin	wenig/nicht vertrauenswürdige Anwältin
@@ -113114,6 +113367,7 @@ _zu+schnallen_v_n-a-haben_rel	zuschnallen	etwas mit Hilfe einer Verschlusses (ge
 _zu+schütten-w0a8e9d5e5a_v_n-a-haben_rel	zuschütten	in (zu) großen Mengen mit etwas versorgen
 _zu+schütten-w7aad46808f_v_n-a-haben_rel	zuschütten	zu etwas schütten, schüttend hinzugeben
 _zu+sichern_v_n-a-d-haben_rel	zusichern	verbindlich versprechen (dem nachzukommen, was [vom Sprecher] beabsichtigt ist, [von jemandem] gefordert wird, …)
+_zu+sichern_v_n-a-haben_rel	zusichern	verbindlich versprechen (dem nachzukommen, was [vom Sprecher] beabsichtigt ist, [von jemandem] gefordert wird, …)
 _zu+sperren-w4a3b841c89_v_n-a-haben_rel	zusperren	einen Geschäftsbetrieb (für immer) beenden
 _zu+stechen_v_n-a-haben_rel	zustechen	einen Stich (zum Beispiel mit einer Stichwaffe oder als Tier mit einem Stachel) ausführen
 _zu+stellen-w35033fc98b_v_n-a-haben_rel	zustellen	etwas zum Kochen auf der Herdplatte platzieren
@@ -114294,6 +114548,8 @@ _zünftig-wf201474027_a_rel	zünftig	angemessen beziehungsweise überangemessen
 _zünftler_n_rel	Zünftler	Person, die einer Zunft angehört
 _zünglein-w3082dd4650_n_rel	Zünglein	kleine Zunge
 _zünglein-w84c47c56ff_n_rel	Zünglein	Stift oder Nadel zum Anzeigen von Messwerten
+_zürcher-w07e40f2d4d_n_rel	Zürcher	(männlicher^☆) Bürger der Stadt oder des Kantons Zürich (oder unbestimmten Geschlechts)
+_zürcher-w9f38946857_n_rel	Zürcher	(männlicher^☆) Einwohner der Stadt oder des Kantons Zürich (oder unbestimmten Geschlechts)
 _zürcherin-w3f4f921b05_n_rel	Zürcherin	Einwohnerin der Stadt oder des Kantons Zürich
 _zürcherin-wa361fc2262_n_rel	Zürcherin	Bürgerin der Stadt oder des Kantons Zürich
 _zürgelbaum_n_rel	Zürgelbaum	ein früher zu den Ulmengewächsen und heute zu den Hanfgewächsen gestellter Baum der Mittelmeerländer mit süßen kirschenähnlichen Früchten
@@ -114969,6 +115225,9 @@ _überschalljet_n_rel	Überschalljet	Düsenflugzeug, das in der Lage ist, mit Ü
 _überschallknall_n_rel	Überschallknall	Knall, der beim Durchbrechen der Schallmauer entsteht
 _überschallrakete_n_rel	Überschallrakete	Rakete, die in der Lage ist, die Schallgeschwindigkeit zu überschreiten
 _überschalltransporter_n_rel	Überschalltransporter	Transportflugzeug, das in der Lage ist, schneller als der Schall zu fliegen
+_überschlag-w68825310a2_n_rel	Überschlag	vollständige Drehung eines Körpers um die eigene Querachse
+_überschlag-w86b4a68be7_n_rel	Überschlag	gerundete Berechnung
+_überschlag-wf02ceb7efc_n_rel	Überschlag	elektrische Entladung
 _überschlägig_a_rel	überschlägig	durch einen Überschlag bestimmt/errechnet
 _überschläglich_a_rel	überschläglich	durch einen Überschlag bestimmt/errechnet; ungefähr
 _überschreitbar_a_rel	überschreitbar	so, dass es überschritten werden kann
@@ -115036,6 +115295,7 @@ _übersättigt_a_rel	übersättigt	zu viel von etwas haben und es deshalb nicht 
 _übertitelungsanlage_n_rel	Übertitelungsanlage	Eine Anlage, die in großen Opernhäusern und Theatern bei fremdsprachigen Aufführungen eine Übersetzung des jeweiligen Textes als Laufband oder als Übertitel hoch über der Bühne darbietet.
 _übertopf_n_rel	Übertopf	Topf, welcher überflüssiges Wasser auffangen und den eigentlichen Blumentopf verbergen soll
 _übertourismus_n_rel	Übertourismus	übermäßiger Tourismus, der das Leben der Einheimischen erheblich beeinträchtigt
+_übertrag_n_rel	Übertrag	Zahl als Ergebnis einer Rechnung, die aus Platzgründen auf ein neues Blatt übertragen wird
 _übertragbar-w98f8b2bf59_a_rel	übertragbar	auf andere Sachen anwendbar
 _übertragbar-wdadfc674f5_a_rel	übertragbar	Medizin sich übertragen lassend, ansteckend
 _übertragbar-we43799f563_a_rel	übertragbar	von anderen Personen nutzbar ohne die Gültigkeit zu verlieren

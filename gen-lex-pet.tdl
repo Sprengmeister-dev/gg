@@ -1,5 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian 2026-12-19 (LGPLLR).
+;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
 ;;; 2002-2009 Berthold Crysmann
@@ -270,12 +271,24 @@ generic_initialism := unmarked-name-form-le &
    SYNSEM.LKEYS [ KEYTAG #name, KEYAGR c-s-g ],
    TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS initialism_ne ] > ].
 
+paired_given_name := basic-proper-noun-le & dotted_sign &
+ [ POSS-AFF -, MORPH.LIST.FIRST.STEM < "_paired_given_name_" >,
+   SYNSEM [ LOC.CONT.KEY.--NAME-SOURCE paired_given_trait,
+            LKEYS [ KEYTAG #name, KEYAGR c-s-mf, KEYSORT human ] ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS paired_given_ne ] > ].
+
+initial_given_name := unmarked-name-form-le &
+ [ MORPH.LIST.FIRST.STEM < "_initial_given_name_" >,
+   SYNSEM [ --FREE-NAME -, LKEYS [ KEYTAG #name, KEYAGR nda-s-g, KEYSORT human ] ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS initial_given_ne ] > ].
+
 generic_surname := unmarked-name-form-le &
  [ MORPH.LIST.FIRST.STEM < "_generic_surname_" >,
    SYNSEM [ --FREE-NAME -, LKEYS [ KEYTAG #name, KEYAGR c-s-g, KEYSORT human ] ],
    TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS surname_ne ] > ].
 
-generic_name := proper-noun-form-le &
+;;; A generic surface name has no inherent genitive exponent.
+generic_name := unmarked-name-form-le &
  [ MORPH.LIST.FIRST.STEM < "_generic_proper_ne_" >,
    SYNSEM.LKEYS.KEYTAG #carg,
    TOKENS.+LIST < [ +TRAIT generic_trait,
@@ -308,6 +321,7 @@ generic_year := cardyear-noun-ty-le &
 		  MORPH.LIST.FIRST.STEM < "_generic_card_" >].
 
 generic_ordinal := numeric-ordinal-number-le &
+ [ TOKENS.+LIST.FIRST.+CLASS.--DAY-SET #set, SYNSEM.LOC.--MOD-CUE.--CALENDAR-DAY #set ] &
  [ MORPH.LIST.FIRST [STEM < "_generic_ord_" > ],
    TOKENS.+LIST < [ +TRAIT generic_trait,
 		    +CLASS ord_ne,
@@ -318,6 +332,17 @@ generic_ordinal := numeric-ordinal-number-le &
 
 ;;; Modified by Nicolai Kilian 2026-12-15 (LGPLLR).
 
+range-count-lex := cardinal-number-le &
+ [ MORPH.LIST.FIRST.STEM < "_generic_card_" >,
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS clock_range_number, +CARG #n ] >,
+   SYNSEM [ --OVERT-COUNT +,
+            LKEYS [ KEYAGR c-p-g, KEYAGR2 p-p-g, KEYTAG #n ] ] ].
+
+hour-reading-lex := clocktime-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "_clock_hour_" >,
+   SYNSEM.LKEYS [ KEYREL "clock_time_rel", KEYTAG #time ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #time, +CLASS clock_hour ] > ].
+
 clock-reading-lex := clocktime-noun-le &
  [ MORPH.LIST.FIRST.STEM < "_clock_reading_" >,
    SYNSEM.LKEYS [ KEYREL "clock_time_hour_minute_rel", KEYTAG #time ],
@@ -327,3 +352,42 @@ technical-prefix-lex := adj-non-prd-unflex-le &
  [ MORPH.LIST.FIRST.STEM < "_technical_prefix_" >,
    SYNSEM.LKEYS [ KEYREL #pred, KEYSORT anything ],
    TOKENS.+LIST < [ +TRAIT generic_trait, +PRED #pred, +CLASS technical_prefix ] > ].
+
+;;; In 2:0-Sieg only the nominal head supplies gender, case and number.
+;;; A free score or an ordinary time token cannot enter this entry.
+score-prefix-lex := adj-non-prd-unflex-le &
+ [ MORPH.LIST.FIRST.STEM < "_score_prefix_" >,
+   SYNSEM [ LKEYS [ KEYREL "_spielstand_a_rel", KEYSORT anything ],
+            LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD noun-head,
+                  CONT.KEY adj-carg-rel & [ CARG #score, ARG1 ref-ind ] ] ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS score_prefix, +CARG #score ] > ].
+
+score-noun-lex := score-noun-le.
+score-gewinnen-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_gewinnen_v_n-haben_rel" ].
+score-verlieren-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verlieren_v_n-haben_rel" ].
+score-spielen-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_spielen_v_n-haben_rel" ].
+score-siegen-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_siegen_v_n-haben_rel" ].
+score-enden-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_enden_v_n-haben_rel" ].
+score-gewinnen-n-a-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_gewinnen_v_n-a-haben_rel" ].
+score-verlieren-n-a-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verlieren_v_n-a-haben_rel" ].
+score-spielen-n-gegen-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_spielen_v_n-gegen-haben_rel" ].
+score-verlieren-n-gegen-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verlieren_v_n-gegen-haben_rel" ].
+score-siegen-n-gegen-lex := score-adverb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_siegen_v_n-gegen-haben_rel" ].
+
+registered_given_name := basic-proper-noun-le & dotted_sign &
+ [ POSS-AFF -, MORPH.LIST.FIRST.STEM < "_registered_given_name_" >,
+   SYNSEM [ --FREE-NAME -, LOC.CONT.KEY.--NAME-SOURCE registered_given_trait,
+            LKEYS [ KEYTAG #name, KEYAGR nda-s-g, KEYSORT human ] ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS registered_given_ne ] > ].
+
+generic_parenthetic_integer := gg-person-number-le.

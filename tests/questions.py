@@ -53,11 +53,14 @@ CONTROLS = {
     'Sie sind vom Weg abgekommen.': ('abkommen_von-i-v-84',),
     'Sie sind vom Plan abgewichen.': ('abweichen_von-i-v-273',),
 }
-STATE = 'Die Frau hat das Haus in Berlin gekauft.'
+# A real dative, not Berlin borrowed from a PP after a detached adjective.
+STATE = 'Die Frau hat das Haus dem Mann gekauft.'
+LOCATIVE = ['Die Frau hat das Haus in Berlin gekauft.', 'Peter hat in Berlin gewohnt.']
+FASHION = 'Das Kleid ist in.'
 MIXED = 'Vom Balkon aus haben sie über das Buch geredet.'
 NEGATIVE = ('Was hast du gesagt.', 'Was hast du gesagt', 'was hast du gesagt?',
             'Was hat du gesagt?', 'Ich weiss nicht wovon sie geredet haben.')
-SENTENCES = [*TOPICS, *QUESTIONS, *CONTROLS, STATE, MIXED, *NEGATIVE]
+SENTENCES = [*TOPICS, *QUESTIONS, *CONTROLS, STATE, *LOCATIVE, FASHION, MIXED, *NEGATIVE]
 
 
 def linked(line, source, role, target):
@@ -98,6 +101,12 @@ def check(rows):
             yield f'{text} Dative incorrectly selected as topic.'
     if not any('_von-aus_p_rel' in r and '_ueber_p_sel_rel' in r for r in results[MIXED]):
         yield f'{MIXED} Missing joint viewpoint and topic.'
+    for text in LOCATIVE:
+        if (not any('_in_p_loc_rel' in row for row in results[text])
+                or any(' in-prd ' in row or '_in_a_rel' in row for row in results[text])):
+            yield f'{text} Lost locative or detached preposition.'
+    if not any(' in-prd ' in row and '_in_a_rel' in row for row in results[FASHION]):
+        yield f'{FASHION} Lost predicative adjective.'
     # A retained dative must not detach a passive participle from its patient.
     states = [r for r in results[STATE] if 'kaufen-ditr ' in r and 'haben-t ' in r]
     if len(states) != 2:
