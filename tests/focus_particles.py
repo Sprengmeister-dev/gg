@@ -44,7 +44,7 @@ SENTENCES = [*FOCUS, *CONNECTORS, *CONTROLS, *BAD]
 
 
 def scoped(row, predicate):
-    q = re.search(fr'"{predicate}"<[^>]*> LBL: h\d+ ARG1: (h\d+)', row)
+    q = re.search(fr'"{re.escape(predicate)}"<[^>]*> LBL: h\d+ ARG1: (h\d+)', row)
     det = re.search(r'"_def_q_rel"<[^>]*> LBL: (h\d+)', row)
     return q and det and f'{q[1]} qeq {det[1]} ' in row
 

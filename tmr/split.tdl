@@ -105,3 +105,18 @@ alphabetic_slash_tmr := one_three_tmt &
               +TRAIT native_trait, +PRED #pred, +CARG #carg, +TNT null_tnt ],
             [ +FORM "${I1:+FORM:2}",
               +TRAIT #trait, +PRED #pred, +CARG #carg, +TNT #tnt ] > ].
+
+;;; A quotation can occupy the first slot of a compound.
+;;; Require physical adjacency as well as adjacent lattice vertices.
+;;; The constituent rule below the compound checks the matching pair.
+quoted_compound_split_tmr := token_mapping_rule & mal_mapping_rule &
+ [ +CONTEXT < [ +FORM ^[“”«»＂]$, +TO #joint ] >,
+   +INPUT < [ +FORM ^-([[:upper:]][[:lower:]]+)$, +CLASS non_ne,
+              +ID #id, +FROM #joint, +TO #end, +TRAIT #trait,
+              +PRED #p, +CARG #c, +TNT #tags ] >,
+   +OUTPUT < [ +FORM "_quote_join_", +ID #id, +FROM #joint, +TO #end,
+               +TRAIT native_trait, +CLASS quoted_join_ne, +MAL #mal,
+               +PRED #p, +CARG #c, +TNT null_tnt, +STAG null_tnt ],
+             [ +FORM "${I1:+FORM:1}", +ID #id, +FROM #joint, +TO #end,
+               +TRAIT #trait, +PRED #p, +CARG #c, +TNT #tags, +MAL #mal ] >,
+   +POSITION "C1<I1, O1<O2, I1@O1, I1@O2" ].

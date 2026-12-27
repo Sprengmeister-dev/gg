@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -60,6 +60,7 @@
 :include "tmr/given-names".
 :include "tmr/registered-names".
 :include "tmr/us-given-names".
+:include "tmr/news-given-names".
 :include "tmr/ne1".
 :include "tmr/split".
 :include "tmr/ne2".
@@ -126,8 +127,11 @@
 :include "supplement.tdl".
 :include "place-adjectives.tdl".
 :include "property-adjectives.tdl".
+:include "compound-properties.tdl".
 :include "institution-names.tdl".
 :include "family-names.tdl".
+:include "corroborated-names.tdl".
+:include "name-homographs.tdl".
 :include "multiword-places.tdl".
 :include "occupation-titles.tdl".
 :include "focus-particles.tdl".

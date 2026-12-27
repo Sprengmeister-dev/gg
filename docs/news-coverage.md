@@ -1,5 +1,7 @@
 # Wie viel Zeitungsdeutsch versteht die GG?
 
+[Aktuelle Untersuchung der syntaktischen Fehlerschwerpunkte](news-syntax.md)
+
 ## Getrennte Messungen
 
 Die bisherige [Fehlerlokalisierung](grammar-localization.md) arbeitet mit
@@ -2108,6 +2110,141 @@ zwischen den Messpunkten. Eine Lexikonkante kann die falsche
 Wortart oder Lesart liefern. Diese Messung ist daher nur eine
 notwendige Bedingung für eine vollständige Satzanalyse.
 
+### Wie viel kann eine einzelne Erweiterung erreichen?
+
+Der letzte vollständige Entwicklungslauf vor GG 1337 hatte 17.296
+Treffer, also 7.704 zu wenig für 50 Prozent. Im dritten, abgebrochenen
+Lauf sind es 13.604 von 37.286. Diese Zahl beschreibt nur den tatsächlich
+verarbeiteten Teil. Für 50 Prozent fehlen dort 5.039 Treffer.
+Die [Aufschlüsselung](../scripts/news_opportunities.py) teilt die Sätze
+nach vorhergesagten UD-Konjunkten auf. Enthält ein Satz mehrere Typen,
+hat ein nominales Konjunkt Vorrang vor einem verbalen. Ohne Konjunkt
+bleibt auch eine Zeile mit einer satzinitialen Konjunktion in der letzten
+Gruppe. Die automatische Annotation ist fehleranfällig.
+
+| Konjunkt im dritten Lauf | Satz | Keine Ableitung | Wortlücke | Limit |
+|---|---:|---:|---:|---:|
+| Nomen oder Eigenname | 1.976 | 4.754 | 1.157 | 574 |
+| Verb oder Hilfsverb, ohne nominales Konjunkt | 1.245 | 2.274 | 692 | 360 |
+| Sonstiges | 326 | 642 | 212 | 59 |
+| Kein Konjunkt vorhergesagt | 10.057 | 9.994 | 2.261 | 703 |
+
+Selbst unter der extremen Annahme, alle 4.754 regulären Fehlschläge
+der ersten Zeile würden gelöst und es ginge kein Treffer verloren,
+fehlten noch 285 Treffer. Die 4.754 sind eine Obergrenze für einen
+Eingriff, der sich auf genau diese Zelle beschränkt. In vielen dieser
+Sätze scheitert bereits eine andere Konstruktion. Für die wiederholt
+verwendeten 5.000 Zeilen mit 1.867 Treffern beträgt die Lücke 633.
+Die unabhängige Prüfhälfte bleibt unberührt.
+
+### Artikellose Reihen mit additivem Abschluss
+
+*Hund, Katze und Maus* zeigt dieselbe Lizenzierung durch die Gruppe
+wie *Hund und Katze*. [Heycock und Zamparelli](https://www.research.ed.ac.uk/en/publications/coordinated-bare-definites/)
+untersuchen die Artikellosigkeit koordinierter Nomina. Die
+[IDS-Beschreibung der Koordination](https://grammis.ids-mannheim.de/terms/view/1233)
+betont die gemeinsame syntaktische Funktion. Die folgende Umsetzung als
+rechtsverzweigende HPSG-Regel ist eine eigene, engere Hypothese.
+
+Die vollständige Verbindung mit *und* ist die rechte Tochter. Links
+steht ein flektiertes Nomen im Singular mit offener Artikelstelle.
+Auch ein kongruierendes Attribut ist möglich.
+Die Regel verlangt den Trennmarker und vererbt den von außen geforderten
+Kasus an beide Seiten. Sie kann dieselbe Reihe weiter verlängern.
+Die Gruppe steht in der dritten Person Plural. Die Regel setzt eine
+neue Gruppenrelation mit eigenem Quantor und einen Quantor für das
+erste Nomen ein. Die bereits quantifizierte rechte Gruppe bleibt
+erhalten. Die semantischen Selektionsbeschränkungen der nominalen
+Koordination gelten auch am impliziten Verbindungsknoten.
+Die Lizenz liegt in `RESTR-COLL`, damit ACE bereits in der gepackten
+Chart gewöhnliche Koordinationen von erweiterbaren Paaren unterscheidet.
+
+Eine zusätzliche Variante für *sowie* wurde zurückgenommen. Sie
+lizenzierte in Verbindung mit einer bestehenden Appositionsanalyse
+etwa *Er sieht Junge, Mutter sowie Kind*. Dabei wurde *Junge* als
+substantiviertes Adjektiv im Plural interpretiert. Die entsprechende
+Ausweichanalyse mit *und* bestand bereits im Ausgangsstand. Eine
+pauschale Sperre für substantivierte Adjektive würde auch korrekt
+flektierte Formen ausschließen.
+
+Die [Kontrasttests](../tests/bare_series.py) prüfen unter anderem
+die drei möglichen Positionen von *Soldat* bzw. *Soldaten* im
+Akkusativ und Dativ. Für jede Position gibt es 32 verschiedene
+Kombinationen anderer Nomen. Das ergibt 192 positive und 192
+negative Fälle. Eine Nominativreihe mit *Jungen* wäre kein
+geeigneter Negativfall, weil das Wort auch ein Plural sein kann.
+Weitere Tests prüfen Pluralkongruenz, Zeichensetzung, die Referenten
+der Einzelglieder und die Rollen der Gruppe.
+
+Die Teilmessung wählt vor dem Parsen nach dem Oberflächenmuster
+`bare_series` aus. Sie enthält auch *sowie* als Kontrolle sowie
+Eigennamen und mehrdeutige Wörter. Diese Trefferquote darf man nicht
+auf das gesamte Korpus übertragen.
+
+
+| Entwicklungsmenge | Stand | Satz | Keine Ableitung | Wortlücke | Limit |
+|---|---|---:|---:|---:|---:|
+| 863 ausgewählte Zeilen | vor der Erweiterung | 225 | 477 | 87 | 74 |
+| dieselben 863 | mit der Reihenregel | 237 | 466 | 87 | 73 |
+| erste 1.000 ohne Vorauswahl | früherer Zwischenstand vor GG 1337 | 391 | 467 | 103 | 39 |
+| dieselben 1.000 | mit der Reihenregel | 391 | 468 | 103 | 38 |
+
+Verglichen wurden für die Teilmenge der letzte Grammatikstand vor der
+Versionsanhebung auf GG 1337 und der lokale Entwurf einschließlich
+der Änderungen an der ACE-Speicherverwaltung. Für die 1.000 Zeilen
+diente der Anfang eines älteren Laufs über 2.081 Zeilen als Vergleich.
+Beide Vergleiche verwenden die drei Satzstartsymbole und die unten
+genannten Standardgrenzen. Durch die unterschiedlichen Ausgangsstände
+und mögliche Schwankungen am Zeitlimit lassen sich Differenzen nicht
+allein der Grammatik zuschreiben.
+
+In der Teilmenge stieg die Trefferquote von 26,07 auf 27,46 Prozent.
+Alle 225 früheren Treffer blieben erhalten. Elf neue kamen aus der
+Spalte ohne Ableitung, einer aus der Spalte mit Ressourcenlimit.
+Bei allen zwölf enthielt die erste gesondert ausgelesene Ableitung
+die neue Regel, unter anderem bei *Feuerwehr, Rettungsdienst und
+Polizei*. Zwei bisher erfolglose Sätze liefen neu ins Limit,
+zwei andere verließen es ohne Analyse.
+
+Die zwölf Treffer sind keine zwölf validierten Bedeutungsanalysen.
+Bei *Schaufenstertafeln* (ID 61994) liefert die erste Ableitung eine
+Nominalisierung von *tafeln*. Gemeint sind wohl Tafeln im Plural.
+Bei *unter einen Hut bringen* (ID 94759) bleibt die idiomatische
+Lesart offen. Beides verlangt eine lexikalische Untersuchung.
+Eine pauschale Sperre für substantivierte Infinitive in Reihen
+würde auch Wörter wie *Lesen* und *Schreiben* betreffen.
+
+Keine der zwölf IDs liegt unter den ersten 1.000 Entwicklungszeilen.
+Dort blieb die Menge der vollständig analysierten Sätze gleich.
+Für 50 Prozent fehlen 109 Treffer. Selbst wenn jede der 103 Zeilen
+mit lexikalischer Lücke sofort eine vollständige Analyse erhielte,
+läge der Anteil bei 49,4 Prozent. Von den 468 regulären Fehlschlägen
+haben 264 kein vorhergesagtes Konjunkt, 117 ein nominales, 66 ein
+verbales ohne nominales und 21 ein anderes. Die Prüfhälfte und
+eine neue Gesamtmessung über die Entwicklungsdaten stehen noch aus.
+
+### Wie ein vermeintlicher Kasusfehler die Steigerung betrifft
+
+Die Gegenprobe *Er sieht junger Mann, Vater und Kind* erhielt über
+`ax-comp_infl_rule` ein komparatives Adverb *junger*. Das Adjektiv
+stand daher außerhalb der Nominalgruppe. Die adverbialen Einträge
+von *arm, dumm, groß, hart, jung, kalt, krank, kurz, lang, schwach,
+schwarz* und *warm* erben jetzt dieselbe Umlautanforderung
+`aclass_+u` wie ihre attributiven und prädikativen Gegenstücke.
+Die [Paradigmentests](../tests/news_paradigms.py) unterscheiden
+*jünger* als Komparativ von *junger* in *ein junger Mann*. Sie
+kontrollieren auch *jungen Mann* und *jüngeren Mann* im Akkusativ.
+
+Die Korpusläufe in der Tabelle fanden vor dieser letzten Korrektur
+statt. Danach wurden alle zwölf neuen Treffer und die Zeilen mit
+möglicherweise betroffenen Zeichenfolgen (Stamm gefolgt von
+`er`, `st` oder `est`, auch innerhalb von Wörtern, ohne Beachtung
+der Großschreibung) erneut analysiert. Alle 25 geprüften IDs
+behielten ihren Status. Sechs gezielte Testgruppen mit zusammen
+726 Fällen und die 211 Paradigmentests liefen ohne Fehler. Diese
+Kontrollen ersetzen weder eine vollständige Regression noch eine
+manuelle Bewertung sämtlicher neuer Lesarten.
+
 ## Reproduktion
 
 Die beiden Repositories liegen hier nebeneinander. Die folgende Folge
@@ -2154,6 +2291,19 @@ PYTHONPATH="$D/udpipe-python" python3 scripts/news_dependencies.py "$F" "$D/hdt.
 (cd ../ace-fork && bash apple-silicon/build.sh --diagnose)
 python3 scripts/news_localize.py "$F" "$D/udnews.jsonl" "$G" "$D/loc.jsonl" --ace "$A/ace-diagnose" --workers 2
 python3 scripts/news_ranking.py "$D/udnews.jsonl" "$D/loc.jsonl" > "$D/ranking.tsv"
+```
+
+Die Aufschlüsselung nach Koordination benötigt eine Ergebnisdatei mit
+Satzstartsymbolen in der ursprünglichen Entwicklungsreihenfolge.
+Für den gepaarten Vergleich der Reihen sind `G0` und `ACE0` das alte
+Grammatikimage und die frühere ACE-Binärdatei. Die zweite Messung
+übernimmt exakt die IDs der ersten.
+
+```sh
+python3 scripts/news_opportunities.py "$F" "$D/udnews.jsonl" "$D/sentences.jsonl" --percent 50
+python3 scripts/news_domains.py "$F" "$G0" "$D/before.jsonl" --domain bare_series --ace "$ACE0" --workers 4
+python3 scripts/news_domains.py "$F" "$G" "$D/after.jsonl" --baseline "$D/before.jsonl" --ace "$A/ace" --workers 4
+python3 tests/test_news_opportunities.py
 ```
 
 Standardmäßig werden die ersten 5.000 Entwicklungszeilen lokalisiert.

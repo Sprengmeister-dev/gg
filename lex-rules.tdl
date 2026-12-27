@@ -38,6 +38,37 @@ pers-passiv-lrule-3 := pers-passiv-lrule-3.
 
 pers-passiv-pp-lrule-1 := pers-passiv-pp-lrule-1.
 
+;;; Stimulus, sustained pressure and spatial relations.
+state-von-bedrohen := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bedrohen_v_n-a-haben_rel" ].
+state-von-beunruhigen := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_beunruhigen_v_n-a-haben_rel" ].
+state-von-beeindrucken := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_beeindrucken_v_n-a-haben_rel" ].
+state-von-begeistern := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_begeistern_v_n-a-haben_rel" ].
+state-von-faszinieren := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_faszinieren_v_n-a-haben_rel" ].
+state-von-überraschen := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_überraschen_v_n-a-haben_rel" ].
+state-von-enttäuschen := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_enttäuschen_v_n-a-haben_rel" ].
+state-von-erfreuen := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_erfreuen_v_n-a-haben_rel" ].
+state-von-überfordern := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_überfordern_v_n-a-haben_rel" ].
+state-von-verunsichern := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_verunsichern_v_n-a-haben_rel" ].
+state-von-belasten := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_belasten_v_n-a-haben_rel" ].
+state-von-umgeben := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_umgeben_v_n-a-haben_rel" ].
+state-von-begrenzen := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_begrenzen_v_n-a-haben_rel" ].
+state-von-bewohnen := state-participant-lrule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bewohnen_v_n-a-haben_rel" ].
+
+
 pers-passiv-pp-lrule-2 := pers-passiv-pp-lrule-2.
 
 pers-passiv-pp-lrule-3 := pers-passiv-pp-lrule-3.
@@ -151,10 +182,17 @@ prd-secondary-predication-lrule :=
 ;;; Separate requirements preserve a caused result with lexical haben
 ;;; even if the bare activity provides no depictive state with sein.
 participle-secondary-predication-lrule :=
+    ;;; A depictive participle does not itself provide a degree cue
+    ;;; for a free consecutive clause attached to the matrix verb.
+    [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue,
+               LOC.CAT.--SEC-HOST.--DASS-HOST.--DASS-REQ + ] ] &
     [ SYNSEM.LOC.CAT.--SEC-HOST.--STATE
           [ --STATE-REQ #state, --COP-REQ #cop, --STATE-HOLDER #holder ],
       ARGS.FIRST.SYNSEM.LOC.CONT.HOOK
-          [ INDEX.--STATE [ --STATE-OK #state, --COP-OK #cop ], XARG #holder ] ] &
+          ;;; Traversal does not supply a simultaneous condition
+            ;;; of the route. Keep ordinary attributive and passive uses.
+          [ INDEX [ --COURSE-END -, --STATE [ --STATE-OK #state, --COP-OK #cop ] ],
+            XARG #holder ] ] &
 			      secondary-predication-lrule &
 			      [ARGS <[SYNSEM.LOC.CAT.HEAD mod-participle-head ]>].
 
@@ -257,6 +295,10 @@ full-postp-noun-to-verb-mod-lrule :=
    ].
 
 prep-pron-to-verb-mod-lrule :=
+    ; Changing the attachment site creates no new nominal antecedent.
+    [ SYNSEM.LOC [ ANC #anc, CONT.KEY.ARG1.--DASS-HOST #restriction ],
+      ARGS.FIRST.SYNSEM.LOC [ ANC #anc, --MOD-CUE.--ANAPHOR-DASS #restriction ] ] &
+    [ SYNSEM.--DASS-CUE #cue, ARGS.FIRST.SYNSEM.--DASS-CUE #cue ] &
     clex-lrule & [
     synsem adj-or-verb-mod-prep-synsem & [
            loc [ cat [head [extra na_or_-,
@@ -279,71 +321,29 @@ prep-pron-to-verb-mod-lrule :=
     ].
 
 def-prep-noun-to-verb-mod-lrule :=
-   clex-lrule & [
-   synsem def-adj-or-verb-mod-preposition-synsem & [
-          loc [ cat [head.mod.loc.cat.head prd-adj-or-participle-or-verb-head,
-		     subcat #sc],
-		cont #cont & [key [arg1 event,
-				   arg0 event & [e no_tam]]]
-              ]
-          ],
-   ARGS <   [
-            synsem def-noun-mod-preposition-synsem & [
-                   loc [ cat [ head.verbmodposs +,
-                               subcat #sc
-                             ],
-                         cont #cont
-                       ]
-                   ]
-            ]
-        >
-   ].
+   event-pp-modifier-rule &
+   [ SYNSEM def-adj-or-verb-mod-preposition-synsem &
+       [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ],
+     ARGS < [ SYNSEM def-noun-mod-preposition-synsem &
+                [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ] ] > ].
 
 indef-prep-noun-to-verb-mod-lrule :=
-   clex-lrule & [
-   synsem indef-adj-or-verb-mod-preposition-synsem & [
-          loc [ cat [head.mod.loc.cat.head prd-adj-or-participle-or-verb-head,
-		     subcat #sc],
-		cont #cont & [key [arg1 event,
-				   arg0 event & [e no_tam]]]
-              ]
-          ],
-   ARGS <   [
-            synsem indef-noun-mod-preposition-synsem & [
-                   loc [ cat [ head.verbmodposs +,
-                               subcat #sc
-                             ],
-                         cont #cont
-                       ]
-                   ]
-            ]
-        >
-   ].
+   event-pp-modifier-rule &
+   [ SYNSEM indef-adj-or-verb-mod-preposition-synsem &
+       [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ],
+     ARGS < [ SYNSEM indef-noun-mod-preposition-synsem &
+                [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ] ] > ].
 
 full-prep-noun-to-verb-mod-lrule :=
    [ SYNSEM.LOC.--MOD-CUE.--GROUND-COMP #end,
      ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--GROUND-COMP #end ] &
    [ SYNSEM.LOC.CAT.HEAD.--COMPARE-LEFT #allow,
      ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--COMPARE-LEFT #allow ] &
-   clex-lrule & [
-   synsem full-adj-or-verb-mod-preposition-synsem & [
-          loc [ cat [head.mod.loc.cat.head adj-or-participle-or-verb-head,
-		     subcat #sc],
-		cont #cont & [key [arg1 event ,
-				   arg0 event & [e no_tam]]]
-              ]
-          ],
-   ARGS <   [
-            synsem full-noun-mod-preposition-synsem & [
-                   loc [ cat [ head.verbmodposs +,
-                               subcat #sc
-                             ],
-                         cont #cont
-                       ]
-                   ]
-            ]
-        >
-   ].
+   event-pp-modifier-rule &
+   [ SYNSEM full-adj-or-verb-mod-preposition-synsem &
+       [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ],
+     ARGS < [ SYNSEM full-noun-mod-preposition-synsem &
+                [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ] ] > ].
 
 
 
@@ -391,3 +391,15 @@ rp-pron-adv-lrule :=
 #|
 year-mod-lr := year-mod-lrule.
 |#
+shared-dem-prep := shared-article-prep-rule &
+ [ ARGS.FIRST.SYNSEM.LKEYS.--COMPAGR d-n-mn,
+   SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.--SPEC-SELECTION
+     [ --LEFT-AGR d-s-mn, --RIGHT-AGR d-s-mn ] ].
+shared-der-prep := shared-article-prep-rule &
+ [ ARGS.FIRST.SYNSEM.LKEYS.--COMPAGR d-n-f,
+   SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.--SPEC-SELECTION
+     [ --LEFT-AGR d-s-f, --RIGHT-AGR d-s-f ] ].
+shared-das-prep := shared-article-prep-rule &
+ [ ARGS.FIRST.SYNSEM.LKEYS.--COMPAGR a-n-n,
+   SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.--SPEC-SELECTION
+     [ --LEFT-AGR a-s-n, --RIGHT-AGR a-s-n ] ].

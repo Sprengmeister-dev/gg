@@ -282,7 +282,11 @@ passiv-sm := non-fin-sm.
 ;; Complementizer Form
 
 cform := *sort*.
-dass-ob-v2-cf := cform.
+;;; Quoted commands have imperative mood and no tense. They are
+;;; independent of both interrogative and declarative complement form.
+speech-cf := cform.
+command-cf := speech-cf.
+dass-ob-v2-cf := speech-cf.
 dass-ob-cf   := dass-ob-v2-cf.
 dass-v2-cf   := dass-ob-v2-cf.
 dass-wenn-cf := cform.
@@ -310,7 +314,10 @@ ab-von-pform      := pform.
 ab-pform          := ab-von-pform.
 abseits-pform := pform.
 abzueglich-pform := pform.
-als_sprep-pform   := pform.
+;;; A comparative standard requires a full NP. Selected role
+;;; complements further allow a locally licensed bare description.
+als_sprep-pform   := als-pform.
+als-bare-role-pform := als-pform.
 an-bei-pform      := pform.
 an-pform          := an-bei-pform.
 angesichts-pform  := pform.

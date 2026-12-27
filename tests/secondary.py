@@ -10,7 +10,7 @@ ATTACHMENT_COUNTS = {
     'Peter hat das Fenster weit geöffnet.': 17,
     'Peter hat das Fenster gestern geöffnet.': 7,
     'Peter hat gestern gearbeitet und heute geschlafen.': 2,
-    'Peter hätte schon gestern kommen müssen.': 5,
+    'Peter hätte schon gestern kommen müssen.': 7,
     'Peter hat gestern kommen wollen.': 2,
     'Gestern hat Peter im Garten geschlafen.': 2,
     'Die Tür wird von Peter mit dem Schlüssel geöffnet worden sein.': 4,

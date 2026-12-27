@@ -14,12 +14,12 @@ rp-pron-slash_infl_rule :=
 			  [needs-affix +].
 
 rp-pron-full_infl_rule :=
-%suffix (durch dadurch) (für dafür) (gegen dagegen) (mit damit) (um darum) (von davon) (zwischen dazwischen) (an daran)  (über darüber) (nach danach) (auf darauf) (in darin) (bei dabei) (zu dazu) (vor davor) (aus daraus)
+%suffix (durch dadurch) (für dafür) (gegen dagegen) (mit damit) (um darum) (von davon) (zwischen dazwischen) (an daran)  (über darüber) (nach danach) (auf darauf) (in darin) (bei dabei) (zu dazu) (vor davor) (aus daraus) (hinter dahinter) (neben daneben) (unter darunter)
 			 rp-da-pron-full-rule-type &
 			 [needs-affix +].
 
 rp-hier-pron-full_infl_rule :=
-%suffix (durch hierdurch) (für hierfür) (gegen hiergegen) (mit hiermit) (von hiervon)  (über hierrüber) (in hierdrin) (bei hierbei) (zu hierzu) (vor hiervor) (aus hierdraus) (auf hierdrauf) (an hierdran)
+%suffix (durch hierdurch) (für hierfür) (gegen hiergegen) (mit hiermit) (von hiervon)  (über hierüber) (an hieran) (auf hierauf) (in hierin) (aus hieraus) (um hierum) (unter hierunter) (nach hiernach) (neben hierneben) (hinter hierhinter) (in hierdrin) (bei hierbei) (zu hierzu) (vor hiervor) (aus hierdraus) (auf hierdrauf) (an hierdran)
 			 rp-hier-pron-full-rule-type &
 			 [needs-affix +].
 
@@ -109,35 +109,35 @@ dx-ein-en_infl_rule :=
   ].
 
 dx-def-es_infl_rule :=
-%suffix (dies dieses) (einig einiges) (etlich etliches) (jed jedes) (jeglich jegliches) (jen jenes) (letzt letztes) (vorig voriges) (manch manches) (nächst nächstes) (uebernächst uebernächstes) (viel vieles) (welch welches) (wieviel wievieles)
+%suffix (dies dieses) (einig einiges) (etlich etliches) (jed jedes) (jeglich jegliches) (jen jenes) (manch manches) (viel vieles) (welch welches) (wieviel wievieles)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-es ] !>
          ] > 
   ].
 
 dx-def-er_infl_rule :=
-%suffix (all aller) (d-det der) (dies dieser) (einig einiger) (etlich etlicher) (irgendwelch irgendwelcher) (jed jeder) (jeglich jeglicher) (jen jener) (letzt letzter) (vorig voriger) (manch mancher) (mehrer mehrerer) (hundert hunderter) (tausend tausender) (nächst nächster) (uebernächst uebernächster) (viel vieler) (welch welcher) (wieviel wievieler)
+%suffix (all aller) (d-det der) (dies dieser) (einig einiger) (etlich etlicher) (irgendwelch irgendwelcher) (jed jeder) (jeglich jeglicher) (jen jener) (letzt letzter) (vorig voriger) (kommend kommender) (vergangen vergangener) (manch mancher) (mehrer mehrerer) (hundert hunderter) (tausend tausender) (nächst nächster) (viel vieler) (welch welcher) (wieviel wievieler)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-er ] !>
          ] > 
   ].
 
 DX-DEF-EM_infl_rule :=
-%suffix (all allem) (d-det dem) (d-jenig demjenigen) (d-selb demselben) (dies diesem) (einig einigem) (etlich etlichem) (jed jedem) (jeglich jeglichem) (jen jenem) (letzt letztem) (vorig vorigem) (manch manchem) (nächst nächstem) (uebernächst uebernächstem) (viel vielem) (welch welchem) (wieviel wievielem)
+%suffix (all allem) (d-det dem) (d-jenig demjenigen) (d-selb demselben) (dies diesem) (einig einigem) (etlich etlichem) (jed jedem) (jeglich jeglichem) (jen jenem) (letzt letztem) (vorig vorigem) (kommend kommendem) (vergangen vergangenem) (manch manchem) (nächst nächstem) (viel vielem) (welch welchem) (wieviel wievielem)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head DX-DEF-EM ] !>
          ] > 
   ].
 
 dx-def-e_infl_rule :=
-%suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (vorig vorige) (manch manche) (mehrer mehrere) (hundert hunderte) (tausend tausende) (nächst nächste) (uebernächst uebernächste) (viel viele) (welch welche) (wieviel wieviele)
+%suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (vorig vorige) (kommend kommende) (vergangen vergangene) (manch manche) (mehrer mehrere) (hundert hunderte) (tausend tausende) (nächst nächste) (viel viele) (welch welche) (wieviel wieviele)
   dx_infl_lrule & [SYNSEM.--CASE-CUE -, needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-e ] !>
          ] > 
   ].
 
 dx-def-en_infl_rule :=
-%suffix (all allen) (d-det den) (d-jenig denjenigen) (d-selb denselben) (dies diesen) (einig einigen) (etlich etlichen) (irgendwelch irgendwelchen) (jed jeden) (jeglich jeglichen) (jen jenen) (letzt letzten) (vorig vorigen) (manch manchen) (mehrer mehreren) (hundert hunderten) (tausend tausenden) (nächst nächsten) (uebernächst uebernächsten) (viel vielen) (welch welchen) (wieviel wievielen)
+%suffix (all allen) (d-det den) (d-jenig denjenigen) (d-selb denselben) (dies diesen) (einig einigen) (etlich etlichen) (irgendwelch irgendwelchen) (jed jeden) (jeglich jeglichen) (jen jenen) (letzt letzten) (vorig vorigen) (kommend kommenden) (vergangen vergangenen) (manch manchen) (mehrer mehreren) (hundert hunderten) (tausend tausenden) (nächst nächsten) (viel vielen) (welch welchen) (wieviel wievielen)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-en ] !>
          ] > 
@@ -221,3 +221,16 @@ old2new_post_infl_rule :=
 		     args < [morph <! [head.mclass vclass-irr] !>,
 			     new-orth +]>].
 
+
+;;; Adjective-like determiners in independent calendar expressions.
+;;; The ending -es in nächstes Jahr is not a genitive exponent.
+;;; The suffix patterns also cover vorletzt- and übernächst-.
+dx-temporal-na_infl_rule :=
+%suffix (letzt letztes) (nächst nächstes) (vorig voriges) (kommend kommendes) (vergangen vergangenes)
+  dx_infl_lrule & [ SYNSEM.--CASE-CUE -, NEEDS-AFFIX +,
+                    ARGS < [ MORPH <! [ HEAD dx-def-das ] !> ] > ].
+
+dx-temporal-gen_infl_rule :=
+%suffix (letzt letzten) (nächst nächsten) (vorig vorigen) (kommend kommenden) (vergangen vergangenen)
+  dx_infl_lrule & [ NEEDS-AFFIX +,
+                    ARGS < [ MORPH <! [ HEAD dx-def-des ] !> ] > ].

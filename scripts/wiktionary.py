@@ -13,6 +13,11 @@ import tempfile
 import shutil
 from urllib.parse import quote
 
+if __package__:
+    from .orthographic_nouns import NOUNS as RECOVERED_NOUNS
+else:
+    from orthographic_nouns import NOUNS as RECOVERED_NOUNS
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "build/wikt"
 SOURCE = "https://kaikki.org/dewiktionary/raw-wiktextract-data.jsonl.gz"
@@ -224,6 +229,10 @@ def adjective(w,tags,forms,examples):
     cls = "aclass-st" if comp == {w+"er"} and sup == {"am "+w+"sten"} else "aclass_-u_-s"
     if comp == {w+"er"} and sup and "am "+w+"sten" in sup:
         cls = "aclass-st"
+    if w.endswith(("arm", "stark", "schwach")):
+        stem = w[::-1].replace("a", "ä", 1)[::-1]
+        if comp == {stem+"er"} and sup == {"am "+stem+"sten"}:
+            cls = "aclass-umlaut-st-comp"
     result = []
     if strong and "predicative-only" not in tags:
         result.append(("adj-non-prd-le",cls))
@@ -480,6 +489,11 @@ def homograph_class(w, labels, forms, sources):
     genders = [GENDERS[t] for t in labels if t in GENDERS]
     if len(genders) != 1:
         return None
+    if w in RECOVERED_NOUNS:
+        gender, number, distribution = RECOVERED_NOUNS[w]
+        if genders == [gender] and noun_forms(w, forms)[0] == number:
+            return distribution
+        return None
     if w in OTHER_HOMOGRAPHS and w not in sources:
         gender, types, kind = OTHER_HOMOGRAPHS[w]
         if genders[0] == gender and sources.get(w.lower()) == types:
@@ -576,10 +590,14 @@ def generate(ace, image, covered=None):
                 key = (typ,stem,cls,frame,sort,extra)
                 records.setdefault(key,{})[text] = topics
             if is_noun:
-                if homograph and tags & {"no-plural", "no-singular", "uncountable", "dialectal", "dated", "historical"}:
+                if homograph and tags & {"dialectal", "dated", "historical"}:
                     reason = "restricted-homograph"
                     continue
-                if homograph == "mass" and tags & {"regional", "colloquial"}:
+                if homograph and w not in RECOVERED_NOUNS and tags & {"no-plural", "no-singular", "uncountable"}:
+                    reason = "restricted-homograph"
+                    continue
+                if homograph == "mass" and ("regional" in tags or
+                        ("colloquial" in tags and w not in RECOVERED_NOUNS)):
                     reason = "restricted-homograph"
                     continue
                 if homograph == "resident" and not re.search(

@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -390,6 +390,35 @@ h-extra-rel-type := anc-retrieval-rule &
 				      ]
 			     ].
      
+;;; Reuse the relative-clause anchor store, including its accessibility
+;;; restrictions. The lexical predicate must license an elaboration.
+;;; Adjacent content clauses remain ordinary N-bar complements.
+h-extra-content-type := anc-retrieval-rule & head-first-rule &
+ headed-binary-rule & head-constr-2-rule & inher-nonloc2 &
+ head-non-valence-rule-type & inher-ltops & no-commapair-binary-rule-type &
+ [ SYNSEM saturated-anc-to-bind-synsem &
+     [ LOC [ CAT [ NO_ADJ #na, EXTRA-POSS s- ],
+             ANC anc-to-bind &
+               [ SELF <! [ I [ LBL #l, INDEX #x ], _I [ --RELH #l, --RELI #x ],
+                           --NOM-PRED std_nom_non_carg_rel &
+                             [ --CONTENT-HOST +, ARG0 #x ] ] !>,
+                 ACTIVE #active, INERT <! !> ],
+             ADJUNCTION modified & unmodifiable, SGF #sgf ],
+       V2 #v2, PHRASE +, LEX - ],
+   C-CONT [ RELS <! [ PRED "nominal_content_rel", LBL #l,
+                      ARG0 event & [ E no_tam ], ARG1 #x, ARG2 #body ] !>,
+            HCONS <! !> ],
+   HEAD-DTR [ SIGNPUNCT.RPUNCT.--OVERT-COMMA +,
+              SYNSEM saturated-synsem &
+                [ LOC [ CAT.HEAD verb-head, ADJUNCTION modifiable,
+                        ANC anc-inher & [ SELF <! !>, ACTIVE #active & [ LIST *cons*, LAST *null* ] ],
+                        SGF #sgf ], NONLOC contains-no-rel, V2 #v2 ] ],
+   NON-HEAD-DTR [ SYNSEM comp-synsem & saturated-synsem &
+                   [ LOC [ CAT [ HEAD [ CFORM dass-cf, EXTRA + ], NO_ADJ #na ],
+                           CONT.HOOK.LTOP #body ],
+                     NONLOC contains-no-rel, PHRASE +, LEX - ],
+                  VF -, KEY-ARG + ] ].
+
 inher-anc-binary :=  cle-binary-rule &
 		    [synsem.loc.anc anc-inher-unbound & 
 				       [active [list #a1,
@@ -410,6 +439,21 @@ inher-anc-binary :=  cle-binary-rule &
 						     last #i3 ],
 					      self [list #i1,
 						    last #i2 ]]]> ].
+
+;;; An extracted argument contributes an open list via inher-anc-slash.
+;;; Across-the-board extraction shares that argument, including its LAST.
+;;; Keep the head's active list final in *both* orders. No local dependent
+;;; may be appended to this shared tail. SELF and INERT remain accessible
+;;; on the left only, as in inher-anc-binary.
+inher-headed-anchors := headed-binary-rule &
+ [ SYNSEM.LOC.ANC anc-inher-unbound &
+     [ ACTIVE [ LIST #a, LAST #e ], INERT [ LIST #i, LAST #k ] ],
+   ARGS < [ SYNSEM.LOC.ANC anc-inher &
+              [ SELF [ LIST #a, LAST #b ], INERT [ LIST #b, LAST #c ] ] ],
+          [ SYNSEM.LOC.ANC anc-inher &
+              [ SELF [ LIST #i, LAST #j ], INERT [ LIST #j, LAST #k ] ] ] >,
+   NON-HEAD-DTR.SYNSEM.LOC.ANC.ACTIVE [ LIST #c, LAST #d ],
+   HEAD-DTR.SYNSEM.LOC.ANC.ACTIVE [ LIST #d, LAST #e ] ].
 
 inher-anc-unary :=  cle-unary-rule &
 		    [synsem.loc.anc anc-inher-unbound & 
@@ -665,10 +709,30 @@ partitive-pronoun :=
                                        HOOK.INDEX #one ] ] ] ],
            [ KEY-ARG +, SYNSEM.LOC.CONT.HOOK.INDEX #set ] > ].
 
+;;; A measured fraction already contains its cardinal or ein. The
+;;; denominator can be singular or plural and bears its own genitive.
+;;; Do not feed the resulting phrase back into the same construction.
+partitive-fraction-rule :=
+  self-less-rule-type & inher-anc-binary & head-first-rule &
+  head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
+  [ SYNSEM complete-ref-comp-noun-synsem &
+      [ LOC [ UNIAGR #agr, COORD - ], LEX -, PHRASE + ],
+    C-CONT [ RELS <! fraction-of-rel & [ LBL #label, ARG1 #share, ARG2 #whole ] !>,
+             HCONS <! !> ],
+    ARGS < [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ],
+             SYNSEM complete-ref-comp-noun-synsem &
+              [ LOC [ UNIAGR #agr & [ PNG.PN #number ],
+                                --NOM-CUE.--RATE-PN #number,
+                                CONT [ KEY prozent_rel & [ LBL #label ],
+                                       HOOK.INDEX #share ] ] ] ],
+           [ KEY-ARG +, POSS-AFF +, SYNSEM complete-comp-noun-synsem &
+               [ LPER +, LEX -, --MEASURE-GEN +,
+                 LOC [ UNIAGR g-n-g, CONT.HOOK.INDEX #whole ] ] ] > ].
+
 partitive-pronoun-genitive := partitive-pronoun &
  [ HEAD-DTR.SYNSEM.LOC.UNIAGR.PNG.GEND #gender,
    NON-HEAD-DTR [ POSS-AFF +, SYNSEM complete-comp-noun-synsem &
-                    [ LPER +, LEX -, LOC.UNIAGR g-p-g & [ PNG.GEND #gender ] ] ] ].
+                    [ LPER +, LEX -, --MEASURE-GEN +, LOC.UNIAGR g-p-g & [ PNG.GEND #gender ] ] ] ].
 
 ;;; The preposition selects the dative. The set is the PP's nominal
 ;;; index. Keep both the overt selected preposition and membership.
@@ -823,7 +887,7 @@ super-general-valence-rule-type :=
 general-valence-rule-type :=
 			    self-less-rule-type &
 			    percolate-pron-2 &
-			    inher-anc-binary &
+			    inher-headed-anchors &
 			    super-general-valence-rule-type &
 			    [non-head-dtr [synsem [loc [cat.head.v1 *undef* ,
 							cont.hook.index.--top na_or_- ]]]].
@@ -860,9 +924,9 @@ general-h-s-corr-rule-type :=
 					       nonloc [rel <! !>]]]
 					      ].
 
-general-h-s-rule-type :=
+general-h-s-rule-type := subject-valence-rule & no-commapair-binary-rule-type.
+subject-valence-rule :=
                         general-valence-rule-type &
-			no-commapair-binary-rule-type &
                         [synsem.loc [sgf sgf-lor+ & [lor <#sind>],
                                      cat [subj <>,
 					  --ucomps #--uc,
@@ -1275,7 +1339,7 @@ h-uc-rule-type :=
                   [head-dtr.key-arg +,
 		   synsem.loc [cat.head initial_+_noncomp-head]].
 
-coord-comp-rule-type := general-h-c-rule-type & 
+general-coord-comp-rule-type := general-h-c-rule-type &
 			head-first-rule &
 			inher-punctpair-binary-rule-type &
 			inher-left-sister-pnctpr-binary-rule-type &
@@ -1283,6 +1347,11 @@ coord-comp-rule-type := general-h-c-rule-type &
 			 synsem.loc [cat.head initial_+_noncomp-head],
 			 ARGS < [ SIGNPUNCT.PAIRED ppair_min ], 
 				 [SYNSEM.LOC.CONT.HOOK._LTOPS <! !> & [LAST <>] ] > ].
+
+coord-comp-rule-type := general-coord-comp-rule-type &
+ ; Only ordinary conjunctions identify --PARALLEL-CAT with the
+ ; left slot. Bare pairs independently constrain both determiner slots.
+ [ HEAD-DTR.SYNSEM.LOC.CAT [ HEAD.--PARALLEL-CAT #cat, SUBCAT.LIST.FIRST.LOC.CAT #cat ] ].
 
 ;; Ordinary non-SGF coordination retains tpc-. The predicative rule
 ;; leaves it open for extraction, e.g. "Heute ist er krank oder müde".
@@ -1309,7 +1378,10 @@ coord-comp-rel-clause-rule-type := coord-comp-non-v-rule-type &
 		     SYNSEM.LOC.CONT.HOOK.INDEX.E.TENSE finite  ] .
 
 
-coord-comp-fin-rule-type := coord-comp-rule-type &
+coord-comp-fin-rule-type := general-coord-comp-rule-type &
+ [ SYNSEM.LOC.SGF.--TAIL #tail, NON-HEAD-DTR.SYNSEM.LOC.SGF.--TAIL #tail,
+   HEAD-DTR.SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CONT.HOOK.INDEX.SF #force,
+   NON-HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.SF #force ] &
     [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--NONSGF-TPC tpc- ] &
                    [synsem [ loc [cont.hook [ltop #t],
 				  coord na,
@@ -1374,7 +1446,8 @@ coord-comp-prd-rule-type := coord-comp-rule-type &
 									  stative #stat] ] ]
 			      ].
 
-h-c-punct-rule-type := general-h-c-rule-type & 
+h-c-punct-rule-type := general-h-c-rule-type & argument-comma-pair.
+argument-comma-pair := binary-rule &
 		      [ SIGNPUNCT.INFPUNCT.--TRANS_INFCOMMA < #rinf . #transinfrest >,
 			ARGS < [ SIGNPUNCT [ PAIRED #paired,
 					     INFPUNCT.--LEFT_INFCOMMA #rinf ] ], 
@@ -1434,7 +1507,44 @@ head-non-cluster-rule-type :=
 ;;; RELS. A type-compatible open value on a participle is insufficient.
 ;;; Like degree modification, preserve PHRASE for predicative VCOMP.
 ;;; LEX + on the head and LEX - on the mother allow just one standard.
-comparative-standard-rule-type :=
+comparative-standard-rule-type := comparative-attachment & subject-standard.
+subject-standard := degree-standard-attachment &
+ [ NON-HEAD-DTR.SYNSEM comp-pp-synsem &
+       [ LOC [ CAT.HEAD.PFORM als_sprep-pform, UNIAGR n-n-g ] ] ].
+
+;;; The implicit situation of comparison is modified by the adverb.
+;;; No case is assigned to a temporal or spatial point of reference.
+comparative-setting-head := dummy-head.
+comparative-setting-phrase := contiguous-mw-rule & collect-constr-2-liszt &
+ [ SYNSEM [ LEX -, PHRASE +, LEX-COMPLETE +, NONLOC contains-no-slash,
+            LOC [ CAT.HEAD comparative-setting-head,
+                  CONT.HOOK [ INDEX #s, LTOP #l, XARG #degree ] ] ],
+   C-CONT [ RELS <! [ PRED "comparison_event_rel", ARG0 #s & event & [ E no_tam ], LBL #l ],
+                    [ PRED _als_p_sel_rel, ARG0 event & [ E no_tam ],
+                      ARG1 #degree, ARG2 #s, LBL #l ] !>, HCONS <! !> ],
+   ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD als-property-head & [ --PROPERTY-FORM als-property-pform ] ],
+          [ SYNSEM intersect-adv-synsem &
+             [ LEX +, PHRASE -,
+               LOC [ --MOD-CUE.--COMPARISON-CONTEXT +,
+                     CONT [ KEY #adverb & [ LBL #l, ARG1 #s ], RELS <! #adverb !> ] ] ] ] > ].
+
+comparative-attachment := degree-standard-attachment &
+ [ HEAD-DTR [ MORPH.LIST.FIRST.HEAD amorph-head & [ CPR comp-uninfl ],
+              SYNSEM.LOC [ --COMPARISON #comp & [ PRED "comp_rel" ],
+                           CONT.RELS.LIST.FIRST #comp ] ] ].
+
+;;; Suppletive degree adverbs carry the comparison on their own EP.
+;;; Their quantifier and adjective-modifier homonyms do not qualify.
+amount-standard := degree-standard-attachment &
+ [ HEAD-DTR.SYNSEM intersect-adv-synsem &
+    [ LOC [ CAT.HEAD [ --QUANTITY-ADV +, MOD.LOC.CAT.HEAD verb-head ],
+            CONT [ KEY #key, RELS <! #key !> ] ] ] ].
+more-standard := amount-standard & [ HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_mehr_a_rel" ].
+less-standard := amount-standard & [ HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED "_weniger_a_rel" ].
+setting-standard := degree-standard-attachment &
+ [ NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD comparative-setting-head ].
+
+degree-standard-attachment :=
   bin-headed-inher-rule-type &
   inher-ltops & inher-anc-binary & self-less-rule-type &
   head-first-rule &
@@ -1444,20 +1554,16 @@ comparative-standard-rule-type :=
              LOC [ CAT #cat, --COMPARISON #comp, ADJ-ORTH #orth, ADJUNCTION #adj,
                    _THIRD -, SGF #sgf, CONT.MODCONT #mod ] ],
     HEAD-DTR [ KEY-ARG +, VF -, LR.BASIC na_or_-,
-               MORPH.LIST.FIRST.HEAD amorph-head & [ CPR comp-uninfl ],
+               SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ],
                SYNSEM [ LEX +, PHRASE #phrase, V2 #v2,
-                        LOC [ --COMPARISON #comp & mod-relation &
-                                [ PRED "comp_rel", LBL #l, ARG0 #degree, ARG2 #standard ],
+                        LOC [ CONT.RELS.LIST.FIRST #comp & mod-relation &
+                                [ LBL #l, ARG0 #degree, ARG2 #standard ],
                               CAT #cat & [ HEAD prd-adj-or-non-prd-adv-head,
                                            VCOMP <>, SUBCAT.LIST <> ],
                               ADJ-ORTH #orth, ADJUNCTION #adj,
                               _THIRD -, SGF #sgf,
-                              CONT [ MODCONT #mod, RELS.LIST.FIRST #comp ] ] ] ],
-    NON-HEAD-DTR [ VF -,
-                   SYNSEM comp-pp-synsem &
-                     [ LOC [ CAT.HEAD.PFORM als_sprep-pform,
-                             UNIAGR n-n-g,
-                             CONT.HOOK [ INDEX #standard, LTOP #l, XARG #degree ] ] ] ] ].
+                              CONT.MODCONT #mod ] ] ],
+    NON-HEAD-DTR [ VF -, SYNSEM.LOC.CONT.HOOK [ INDEX #standard, LTOP #l, XARG #degree ] ] ].
 
 head-non-c-non-spr-rule-type :=
   head-non-spr-rule-type &
@@ -1508,7 +1614,7 @@ basic-h-a-rule-type :=
                           SYNSEM.LOC.ADJ-ORTH #orth,
                           HEAD-DTR.SYNSEM.LOC.ADJ-ORTH #orth ] &
 			self-less-rule-type &
-			inher-anc-binary &
+			inher-headed-anchors &
                         headed-binary-rule &
 			inher-nonloc2 &
                         head-non-spr-rule-type & head-non-cluster-rule-type &
@@ -2137,7 +2243,7 @@ super-vc-rule-type :=
                headed-binary-rule &
                inher-nonloc2      &
                vc-mrs-binary-rule &
-	       inher-anc-binary &
+	       inher-headed-anchors &
 	       self-less-rule-type &
 	       [synsem [loc [ _third #3rd,
 			      cat   [_subcat #_sc,
@@ -2191,7 +2297,7 @@ vc-rule-type :=
                headed-binary-rule &
                inher-nonloc2      &
                vc-mrs-binary-rule &
-	       inher-anc-binary &
+	       inher-headed-anchors &
 	       self-less-rule-type &
 	       [synsem verb-synsem & [loc [ _third #3rd,
 					    cat   [head final-verb-head,
@@ -2680,6 +2786,7 @@ recursive-nom-coord-punct-rule-type := number-boundary-rule & recursive-nom-coor
 				       attach-left-comma-or-semicol-rule-type.
 
 basic-adj-topic-drop-rule :=
+ [ RESTR-COLL.--TURN-EDGE - ] &
 			    headed-unary-rule & 
 			    no-ltops-unary-rule &
 			    collect-constr-1-liszt  & 
@@ -2830,6 +2937,8 @@ basic-topic-drop-rule :=
 				].
 
 topic-drop-rule := basic-topic-drop-rule &
+ [ RESTR-COLL.--TURN-EDGE - ] &
+ [ RESTR-COLL.--DROPPED-SUBJECT #pn, HEAD-DTR.SYNSEM.LOC.SGF.--SUBJECT-TOPIC #pn ] &
 		   get-rpunct-msgpred-rule-type.
 
 
@@ -3084,7 +3193,8 @@ extraposition-rule-type :=
 h-extra-s-rule-type :=
                       [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ] &
                       extraposition-rule-type &
-                      general-h-s-rule-type &
+                      subject-valence-rule & argument-comma-pair &
+                      basic-no-commapair-binary-rule-type &
                       [synsem.loc.cat.extra-poss x_c-,
 		       head-dtr.synsem.loc.cat.extra-poss x_c+,
 		       non-head-dtr.synsem.loc.uniagr n-n-g].
@@ -3131,6 +3241,12 @@ v-extra-a-rule-type :=
 
 
 super-adj-slash-intro-rule :=
+    ;;; Extraction preserves questions already inside the verbal complex.
+    [ SYNSEM.QUE #open, ARGS.FIRST.SYNSEM.QUE #open ] &
+    ;;; An extracted adjunct exposes its local degree contribution
+    ;;; through SLASH just as a sister does in basic-h-isect.
+    [ SYNSEM [ --DASS-CUE #cue,
+               NONLOC.SLASH.LIST.FIRST.--MOD-CUE.--FRONT-RESULT #cue ] ] &
     [ SYNSEM [ NONLOC.SLASH.LIST.FIRST.CONT.HOOK.INDEX.--FRAME-OK #frame,
                LOC.CONT.HOOK.INDEX.--TOPIC-FRAME #frame ] ] &
     [ SYNSEM [ NONLOC.SLASH.LIST.FIRST.CAT.--SEC-HOST #e,
@@ -3279,7 +3395,13 @@ nominative-apposition-rule-type := basic-apposition-rule-type &
 				   [ ARGS < [ ], [ SYNSEM.LOC.CAT.HEAD.CAS struc-nom &
 						   [ MORPH-CASE nom-val ] ]  > ].
 
+;;; The two parts of a full name jointly identify a single referent.
+;;; They cannot act as a sequence of independent labels. A simple
+;;; surname can be shared by siblings, as in die Brüder Grimm.
 enge-apposition-rule-type :=
+ [ SYNSEM.LOC.--NOM-CUE.--LABELLED +,
+   ARGS < [ SYNSEM.LOC [ --NOM-CUE.--LABELLED -, UNIAGR.PNG.PN #n ] ],
+          [ SYNSEM.LOC.--NOM-CUE.--CLASSIFIER-PN #n ] > ] &
 			    cas-agree-apposition-rule-type &
 			    appos-nodash-mrs-rule-type &
 			    no-commapair-binary-rule-type &
@@ -3292,6 +3414,54 @@ enge-apposition-rule-type :=
 				     [ synsem complete-noun-synsem & 
 					      [loc.cont.KEY named_ep ]
 					      ] > ].
+
+;;; Unquoted nominal labels, e.g. zum Thema Bildung. The topic noun
+;;; retains its determiner slot and case. The label is cited in its
+;;; unmarked nominative and cannot itself select arguments here.
+nominal-topic-rule := self-less-rule-type & inher-anc-binary &
+ inher-nonloc2 & head-first-rule & head-constr-2-rule &
+ inher-left-sister-pnctpr-binary-rule-type & no-commapair-binary-rule-type &
+ [ SYNSEM noun-synsem & [ LEX -, PHRASE +, LOC [ CAT #cat, UNIAGR #agr,
+         --NOM-CUE.--LABELLED +, ADJUNCTION #adj ] ],
+   C-CONT [ RELS <! [ PRED "topic_label_rel", LBL #l, ARG0 event & [ E no_tam ],
+                       ARG1 #host, ARG2 #topic ],
+                    [ PRED "udef_q_rel", ARG0 #topic, RSTR #r ] !>,
+            HCONS <! qeq & [ HARG #r, LARG #title ] !> ],
+   ARGS < [ SYNSEM count-nbar-synsem &
+             [ LEX +, PHRASE -, LEX-COMPLETE +,
+               LOC [ CAT #cat & [ SUBCAT <! !> ], UNIAGR #agr & c-s-g, ADJUNCTION #adj,
+                     CONT [ KEY std_nom_non_carg_rel & [ --TOPIC-LABEL + ],
+                            HOOK [ LTOP #l, INDEX #host ] ] ] ],
+            SIGNPUNCT.RPUNCT no_punct_min ],
+          [ KEY-ARG +, SYNSEM noun-synsem &
+              [ LEX +, PHRASE -, LEX-COMPLETE +, NONLOC contains-no-slash,
+                LOC [ CAT [ SUBCAT <! !>, SPR < det-synsem > ], UNIAGR n-n-g,
+                      CONT [ KEY std_nom_non_carg_rel,
+                             HOOK [ LTOP #title, INDEX #topic ] ] ] ] ] > ].
+
+;;; A serial designation is a label, not a possessive. The second
+;;; daughter is the two-part numbered expression in citation form.
+;;; The first daughter supplies case, agreement and the determiner.
+serial-apposition-rule := self-less-rule-type & inher-anc-binary &
+ inher-nonloc2 & head-first-rule & head-constr-2-rule &
+ inher-left-sister-pnctpr-binary-rule-type & no-commapair-binary-rule-type &
+ [ SYNSEM noun-synsem & [ LEX -, PHRASE +, LOC [ CAT #cat, UNIAGR #agr,
+         --NOM-CUE.--LABELLED +, ADJUNCTION #adj ] ],
+   C-CONT [ RELS <! [ PRED "serial_label_rel", LBL #l, ARG0 event & [ E no_tam ],
+                       ARG1 #host, ARG2 #label ],
+                    [ PRED "udef_q_rel", ARG0 #label, RSTR #r ] !>,
+            HCONS <! qeq & [ HARG #r, LARG #title ] !> ],
+   ARGS < [ SYNSEM nominal-classifier-synsem &
+             [ LEX +, PHRASE -, LEX-COMPLETE +,
+               LOC [ CAT #cat & [ SPR < det-synsem >, SUBCAT <! !> ], UNIAGR #agr & c-s-g, ADJUNCTION #adj,
+                     CONT.HOOK [ LTOP #l, INDEX #host & [ SORT non-mass ] ] ] ],
+            SIGNPUNCT.RPUNCT no_punct_min ],
+          [ KEY-ARG +, MORPH <! <! [ HEAD nmorph-head ] !>, <! [ HEAD cardinal ] !> !>,
+            SYNSEM ref-comp-noun-synsem &
+              [ LEX +, PHRASE -, NONLOC contains-no-slash,
+                LOC [ CAT [ SUBCAT <! !>, SPR < det-synsem & [ LOC.CAT.DROP-DET + ] > ],
+                      UNIAGR n-s-f, CONT [ KEY.PRED "_nummer_n_rel",
+                                        HOOK [ LTOP #title, INDEX #label ] ] ] ] ] > ].
 
 basic-lockere-apposition-rule-type :=
 			    basic-apposition-rule-type &
@@ -3316,7 +3486,7 @@ lockere-apposition-rule-type1 := cas-agree-apposition-rule-type &
 						[ LOC [ CAT.SPR < > ]]]  > ].
 
 ;verhindert Relativsaetze als Apposition
-basic-lockere-nondash-noun-apposition-rule-type := basic-lockere-noun-apposition-rule-type &
+basic-lockere-nondash-noun-apposition-rule-type := number-boundary-rule & basic-lockere-noun-apposition-rule-type &
 						   [ ARGS < [], [ RESTR-COLL.REL-CLAUSE-PROJ - ] > ].
 
 lockere-apposition-rule-type1-nodash := number-boundary-rule & lockere-apposition-rule-type1 &
@@ -3364,7 +3534,10 @@ lockere-apposition-nominat-rule-type2-1-dash := basic-lockere-apposition-rule-ty
 ;;; Free names already have a complete NP path with udef_q_rel.
 ;;; Retain the bare path for titles and obligatorily determined names.
 lockere-apposition-rule-type2-2-nodash := basic-lockere-apposition-rule-type2 &
-   [ ARGS < [ ], [ SYNSEM.--APPOS-NE - ] > ] &
+   ;;; A setting expands the appositive beyond a bare designation.
+   ;;; Require an overt boundary for this expanded, determinerless case.
+   [ ARGS < [ SIGNPUNCT.RPUNCT.--OVERT-COMMA #comma ],
+            [ SYNSEM [ --APPOS-NE -, LOC.--MOD-CUE.--PLACE-OUT.--BARE-APPOS-COMMA #comma ] ] > ] &
 					  appos-nodash-rule-type &
 					  basic-lockere-nondash-noun-apposition-rule-type &
 					  [ ARGS < [ ], [ SYNSEM.LPER - ] > ].
@@ -3461,7 +3634,13 @@ appos-dash-rule-type2 := paren-onedash-punct-rule-type &
 ;;; A hyphen cannot turn a bound title into a freestanding noun.
 ;;; US-Präsident has a common noun reading and a title reading which
 ;;; still needs a name, just as Präsident does.
+;;; A hyphen between the two components is internal. It cannot
+;;; license a further join, a comma series or an apposition inside
+;;; the right member. A name may attach to the resulting noun.
 complex-nn-rule-type := self-less-rule-type &
+   [ SIGNPUNCT.RPUNCT #right,
+     HEAD-DTR [ SIGNPUNCT.RPUNCT #right,
+                SYNSEM.LOC.--NOM-CUE.--LABELLED - ] ] &
    [ SYNSEM.LEX-COMPLETE #ready, HEAD-DTR.SYNSEM.LEX-COMPLETE #ready ] &
 			inher-nonloc2 &
 			no-commapair-binary-rule-type &
@@ -3503,7 +3682,7 @@ complex-nn-rule-type := self-less-rule-type &
 						[loc [ cat #cat,
 						       adjunction #adj,
 						       uniagr #agr, 
-						       cont [key non_carg_rel,
+						       cont [key compound-head-rel,
 							     hook [ltop #l,
 								   index #1]
 								 ]
@@ -3520,6 +3699,9 @@ complex-nn-rule-type := self-less-rule-type &
 
 			  
 complex-ne-rule-type :=
+ [ SYNSEM.LOC [ --NOM-CUE.--CLASSIFIER-PN #n, UNIAGR.PNG.PN #n ],
+   ARGS < [ SYNSEM.--BARE-NAME-AGR.PNG.PN #n ],
+          [ SYNSEM.--BARE-NAME-AGR.PNG.PN #n ] > ] &
 		       self-less-rule-type &
 		       inher-nonloc2 &
 		       inher-anc-binary &
@@ -3633,6 +3815,8 @@ eps-vc-rule-part := basic-eps-vc-rule-part &
                     SUBCAT.LIST #sc & *coh-2-no-sp-no-rel-synsem-list* ] ].
 
 basic-eps-vc-rule-part :=
+                   ;;; A bare particle cannot signal a degree itself.
+                   [ SYNSEM.--DASS-CUE - ] &
 		   inher-nonloc &
 		   inher-anc-unary &
 		   super-eps-rule &
@@ -3933,6 +4117,8 @@ inher-anc-slash := *rule* &
 
 		  
 slash-intro-rule-type :=
+    ;;; Extraction preserves questions already inside the verbal complex.
+    [ SYNSEM.QUE #open, ARGS.FIRST.SYNSEM.QUE #open ] &
 			self-less-rule-type &
 			inher-anc-slash &
 			headed-unary-rule-type & 
@@ -3970,7 +4156,9 @@ slash-intro-rule-type :=
 
 
 ;; BC: UNified version of SGF and subj extraction
-subj-slash-intro-rule := 
+subj-slash-intro-rule :=
+ [ SYNSEM.LOC [ SGF.--SUBJECT-TOPIC #pn ],
+   HEAD-DTR.SYNSEM.LOC.CAT.SUBJ.FIRST.LOC.UNIAGR.PNG.PN #pn ] &
 			 slash-intro-rule-type &
 			 [synsem [loc [cont.hook.index  [--tpc tpc-subj],
 				       sgf sgf-lee+ & [LEE <#sind>],
@@ -4065,7 +4253,11 @@ inher-anc-pvp-rule :=
 
 
 ;; Expletive es cannot fill an imperative prefield.
+;;; A lexical predicate licensing a subject correlate uses that analysis
+;;; in the prefield too. Positional es is the independent alternative
+;;; for predicates without this correlate.
 pos-es :=
+         [ SYNSEM.LOC.CONT.HOOK.INDEX.--SUBJ-CORR - ] &
          [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--PRESENTED-VALUE - ] &
          [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ] &
 	 mw-complex-rule &
@@ -4252,6 +4444,22 @@ clause-proj-rule :=
 				    ] 
 			   >
 			   ].
+
+;;; An unintroduced declarative can fill a lexically selected V2
+;;; complement. Use only an overt comma at the actual joining edge.
+selected-v2-projection := clause-proj-rule &
+ [ RESTR-COLL.--QUOTE-CONTENT - ] &
+ [ SYNSEM complete-v2-comp-synsem &
+       [ LOC.--MOD-CUE.--DIRECT-HOST -, QUE <! !>, NONLOC contains-no-slash,
+         PUNCT.--LEFT_SISTER_RPUNCT comma_punct_min &
+           [ --OVERT-COMMA +, --COLON-END -, --SEMICOLON-END -,
+             PUNCTACCURACY strictpunct ] ],
+   RESTR-COLL [ EMBEDDED-ONLY +, GOT-RPUNCT-MSGPRED - ],
+   ARGS < [ SYNSEM complete-s-v2-synsem &
+             [ V2 v2, LEX-COMPLETE +, NONLOC contains-no-slash, QUE <! !> ],
+             RESTR-COLL.SPANNING-ONLY - ] > ].
+
+
 
 #|
 ; conj-less-cond-clause-proj-rule :=
@@ -4531,7 +4739,7 @@ bare-load-rule := bare-abstract-rule &
 ;;; Only the complete pair discharges both article requirements.
 ;;; As with regular coordination, the conjunction quantifies the group.
 bare-pair-rule := coordination-punctuation &
- [ SYNSEM saturated-ref-comp-noun-synsem &
+ [ RESTR-COLL.--BARE-SERIES #add, SYNSEM saturated-ref-comp-noun-synsem &
      [ LEX -, PHRASE +, --CASE-CUE -, NONLOC #nl, QUE <! !>, V2 #v,
        LOC [ COORD +, --ROLE-PN #pn, SGF [ LOR <> ], CAT [ HEAD #head, INFLECTED + ],
              UNIAGR c-n-g & [ PNG.PN #pn, _CAS < #left-agr . #rest > ],
@@ -4543,13 +4751,43 @@ bare-pair-rule := coordination-punctuation &
           [ KEY-ARG +, VF -, SYNSEM saturated-synsem &
              [ LOC [ CAT.HEAD coord-head &
                       [ SPEC #left, COORDFORM bare-pair-form &
-                         [ --RIGHT-N.LOC [ CAT.SPR < [ LOC.CONT.KEY #rq ] >,
+                         [ --ADDITIVE #add, --RIGHT-N.LOC [ CAT.SPR < [ LOC.CONT.KEY #rq ] >,
                                            CONT.HOOK [ INDEX #ri, LTOP #rt ] ] ] ],
                      UNIAGR._CAS #rest,
                      CONT [ KEY #key, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ] ] >,
    C-CONT [ RELS <! #lq & udef_rel & [ PRED "udef_q_rel", ARG0 #li, RSTR #lh ],
                     #rq & udef_rel & [ PRED "udef_q_rel", ARG0 #ri, RSTR #rh ] !>,
             HCONS <! qeq & [ HARG #lh, LARG #lt ], qeq & [ HARG #rh, LARG #rt ] !> ] ].
+
+;;; A required article may be discharged inside the enumeration only.
+;;; The final pair supplies the explicit conjunction. Case is selected
+;;; from outside the group, and person and number belong to the group.
+bare-series-rule := coordination-base & inher-left-sister-pnctpr-binary-rule-type &
+ inher-nonloc2 & attach-left-comma-rule-type & number-boundary-rule &
+ [ RESTR-COLL [ ASYND_COORD +, --BARE-SERIES + ],
+   SYNSEM saturated-ref-comp-noun-synsem &
+    [ LEX -, PHRASE +, LPER #l, --CASE-CUE -, NONLOC #nl, QUE <! !>, V2 #v,
+      LOC [ COORD +, --ROLE-PN pl,
+            SGF sgf-lor-lee-, ANC anc-inher & [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
+            CAT #cat, UNIAGR c-p-g & [ _CAS < #agr . #rest > ],
+            CONT [ KEY #key, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ],
+   ARGS < [ MALRULE.MAL-COMMA-INFL -,
+            SIGNPUNCT.RPUNCT [ --OVERT-COMMA +, PUNCTACCURACY strictpunct ],
+            SYNSEM bare-pair-member &
+             [ LPER #l, NONLOC #nl, V2 #v,
+               LOC [ CAT [ HEAD.CAS #case, SPR < [ LOC [ CAT.--BARE-ARG -, CONT.KEY #lq ] ] > ],
+                     UNIAGR #agr & c-s-g, CONT.HOOK [ INDEX #li, LTOP #lt ] ] ] ],
+          [ KEY-ARG +, RESTR-COLL.--BARE-SERIES +, SYNSEM saturated-ref-comp-noun-synsem &
+             [ LEX -, PHRASE +, NONLOC #nl, V2 #v, QUE <! !>,
+               LOC [ COORD +, CAT #cat & [ HEAD.CAS #case ],
+                     UNIAGR c-p-g & [ _CAS #rest ], CONT.HOOK [ INDEX #ri, XARG #x ] ] ] ] >,
+   C-CONT [ RELS <! #lq & udef_rel & [ PRED "udef_q_rel", ARG0 #li, RSTR #lh ],
+                    udef_rel & [ PRED "udef_q_rel", ARG0 #group, RSTR #gh ],
+                    #key & nominal-link-rel & [ PRED "implicit_coord_rel", LBL #lbl,
+                             ARG0 #group & index & [ PNG 3-p-g, MASS-UNIT #mu ],
+                             L-INDEX #li & [ MASS-UNIT #mu ],
+                             R-INDEX #ri & [ MASS-UNIT #mu ] ] !>,
+            HCONS <! qeq & [ HARG #lh, LARG #lt ], qeq & [ HARG #gh, LARG #lbl ] !> ] ].
 
 bare-pair-right-rule := bare-pair-rule &
  [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.COORDFORM.--RIGHT-N.LOC
@@ -4574,3 +4812,225 @@ weekday-date-rule := appos-nodash-punct-rule-type &
                        ARG1 #day, ARG2 #date ],
                     #q & udef_rel & [ PRED "udef_q_rel", ARG0 #date, RSTR #h ] !>,
             HCONS <! qeq & [ HARG #h, LARG #dl ] !> ] ].
+
+;;; A location or temporal specification after N-bar. The adverb
+;;; contributes its own predicate, restricted by the head quantifier.
+adnominal-setting-base := self-less-rule-type & inher-anc-binary &
+ head-first-rule & inher-nonloc2 & no-commapair-binary-rule-type &
+ [ SYNSEM noun-synsem & [ LEX -, PHRASE +, LOC [ CAT #cat, UNIAGR #agr, COORD - ] ],
+   ARGS < [ SYNSEM ref-comp-noun-synsem &
+                [ LEX-COMPLETE +, --FREE-NAME +,
+                  LOC [ CAT #cat & [ SPR < det-synsem >, SUBCAT <! !> ],
+                        UNIAGR #agr, CONT.KEY non_carg_rel ] ] ],
+          [ KEY-ARG + ] > ] &
+
+ ;;; A postnominal place does not change the left edge of a duration.
+ [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #duration,
+   ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DURATION-START #duration ].
+
+adnominal-interval-rule := adnominal-setting-base & head-constr-2-rule &
+ [ SYNSEM.LOC.--MOD-CUE.--PLACE-OUT place-specified,
+   ARGS < [ SYNSEM.LOC [ --MOD-CUE.--PLACE-OUT place-start,
+                         CONT.HOOK [ INDEX #x & [ SORT temporal ], LTOP #h ] ] ],
+          [ SYNSEM.LOC [ CAT.HEAD day-interval-head, CONT.HOOK.INDEX #time ] ] >,
+   C-CONT [ RELS <! unspec_mod_rel & [ PRED "unspec_mod_rel", LBL #h,
+                    ARG0 event & [ E no_tam ], ARG1 #x, ARG2 #time ] !>,
+            HCONS <! !> ] ].
+
+adnominal-setting-rule := adnominal-setting-base & head-mrs-binary-rule &
+ [ SYNSEM.LOC.--MOD-CUE.--PLACE-OUT #end,
+   ARGS < [ SYNSEM.LOC [ --MOD-CUE.--PLACE-OUT #start, CONT.HOOK.INDEX.SORT #sort ] ],
+          [ SYNSEM.LOC.--MOD-CUE [ --PLACE-IN #start, --PLACE-OUT #end,
+                                    --SETTING-HOST #sort ] ] > ] &
+ [ ARGS < [ SYNSEM.LOC.CONT.HOOK [ LTOP #h, INDEX #x ] ],
+          [ SYNSEM adj-prd-synsem &
+                [ LEX +, PHRASE -, LEX-COMPLETE +, LKEYS.MCLASS aclass,
+                  LOC [ CAT [ HEAD [ --NOMINAL-SETTING +, SUBJ < [ LOC.CONT.HOOK.INDEX #x ] > ],
+                              SUBCAT <! !> ], CONT [ KEY [ LBL #h, ARG1 #x ], HOOK.LTOP #h ] ] ] ] > ].
+
+;;; Locally identified institutions take an unmarked geographical name.
+;;; The full determiner and case requirements stay on the left daughter.
+campus-identifier-rule := cas-agree-apposition-rule-type &
+ appos-nodash-mrs-rule-type & no-commapair-binary-rule-type &
+ [ ARGS < [ SYNSEM proper-noun-det-synsem & [ LEX +, PHRASE - ] ],
+          [ SYNSEM complete-noun-synsem &
+              [ LOC.CONT.KEY named_ep & [ ARG0.SORT geo_location, --NAME-SOURCE native_trait ] ] ] > ].
+
+;;; A corporation with an overt legal form as its inflecting head.
+;;; Independent of headed variants in which the form is an adjunct.
+company-form-rule := self-less-rule-type & inher-anc-binary & inher-nonloc2 &
+ head-last-rule & head-constr-2-rule & no-commapair-binary-rule-type &
+ [ SYNSEM noun-synsem & [ LEX -, PHRASE +, LOC [ CAT #cat, UNIAGR #agr ] ],
+   C-CONT [ RELS <! [ PRED "appos_rel", LBL #lbl, ARG0 event & [ E no_tam ],
+                      ARG1 #org, ARG2 #name ],
+                    [ PRED "udef_q_rel", ARG0 #name, RSTR #r ] !>,
+            HCONS <! qeq & [ HARG #r, LARG #title ] !> ],
+   ARGS < [ SYNSEM proper-noun-synsem &
+              [ LEX +, PHRASE -, LEX-COMPLETE +, --FREE-NAME +,
+                LOC [ UNIAGR nda-n-g, CONT [ KEY named_ep, HOOK [ LTOP #title, INDEX #name ] ] ] ] ],
+          [ KEY-ARG +, SYNSEM noun-synsem &
+              [ LEX +, PHRASE -, LEX-COMPLETE +,
+                LOC [ CAT #cat & [ SPR < det-synsem & [ LOC.CAT.HEAD.DEF + ] >, SUBCAT <! !> ],
+                      UNIAGR #agr & c-s-f, CONT.HOOK [ LTOP #lbl, INDEX #org ] ] ] ] > ].
+
+comparative-setting-rule-type := comparative-attachment & setting-standard.
+more-setting-rule-type := more-standard & setting-standard.
+less-setting-rule-type := less-standard & setting-standard.
+;;; A bare measure after mehr/weniger supplies a threshold.
+;;; Ordinary counted participants remain possible subjects of comparison.
+quantity-subject-standard := subject-standard &
+ [ SYNSEM.LOC.--MOD-CUE.--STANDARD-END #short,
+   NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD [ --UNIT-STANDARD -, --SHORT-STANDARD #short ] ].
+more-subject-rule-type := more-standard & quantity-subject-standard.
+less-subject-rule-type := less-standard & quantity-subject-standard.
+
+;;; The case of an overt antecedent is independent of that of its
+;;; relative pronoun. Share the referent of the whole nominal.
+saturated-antecedent-relative := bin-headed-inher-rule-type &
+ head-first-rule & head-non-valence-rule-type & inher-ltops &
+ no-commapair-binary-rule-type & non-extraposed-rule-type &
+ [ SYNSEM complete-ref-comp-noun-synsem &
+     [ LOC [ CAT #cat, UNIAGR #agr, COORD -, ANC #anc,
+             ADJUNCTION modified & unmodifiable ],
+       LEX -, PHRASE + ],
+   HEAD-DTR [ SIGNPUNCT.RPUNCT.--OVERT-COMMA +,
+              SYNSEM [ LOC [ CAT #cat, UNIAGR #agr, ANC #anc,
+                             CONT [ HOOK.INDEX #x, KEY.LBL #h ] ] ] ],
+   NON-HEAD-DTR [ KEY-ARG +,
+                  SYNSEM complete-noun-modifier-synsem &
+                    [ LOC [ CAT.HEAD rel-clause-head & [ MOD.LOC.CONT.HOOK.INDEX #x ],
+                            CONT.HOOK.LTOP #h ] ] ] ].
+
+demonstrative-relative-rule := saturated-antecedent-relative &
+ [ HEAD-DTR.SYNSEM d-pron-synsem &
+      [ LEX +, LOC [ COORD -, CONT.KEY.PRED "_pron_n_deictic_rel" ] ] ].
+
+;;; The coordinate index controls plural agreement. Ordinary
+;;; attachment to the last conjunct remains independent.
+coordinated-relative-rule := saturated-antecedent-relative &
+ [ HEAD-DTR basic-coordination-rule-type &
+      [ SYNSEM [ NONLOC contains-no-slash, LOC [ COORD +, CONT.HOOK.INDEX.PNG p-p-g ] ] ] ].
+
+;;; Sharing is a property of the exponent, not identity of D synsems.
+;;; The conjunction provides its normal group variable and quantifier.
+;;; A weak determiner is still due, hence neither empty-det nor the
+;;; bare-pair analysis may discharge this particular projection.
+shared-article-pair-rule := coordination-punctuation &
+ [ SYNSEM ref-comp-noun-synsem &
+    [ LEX -, PHRASE +, LEX-COMPLETE +, NONLOC #nl, QUE <! !>, V2 #v,
+      LOC [ COORD +, SGF [ LOR <> ],
+            CAT [ HEAD ref-comp-noun-head & [ CAS #case,
+                    --SPEC-SELECTION shared-spec-selection &
+                    [ --LEFT-AGR #la, --RIGHT-AGR #ra ] ],
+                  SUBCAT <! !>, INFLECTED +,
+                  SPR < det-synsem & [ LOC.CAT.HEAD [ DEF +, INFL.NP-DECL weak ] ] > ],
+            UNIAGR [ CAS #case, _CAS < #la . #rest > ],
+            CONT [ KEY #key & shared-article-link-rel, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ],
+   ARGS < [ SYNSEM #left & [ NONLOC #nl, V2 #v, LOC [ UNIAGR #la,
+                 CAT.HEAD.CAS #case, CONT.HOOK [ INDEX #li, LTOP #lt, XARG #x ] ] ],
+            SIGNPUNCT.RPUNCT.--OVERT-COMMA - ],
+          [ KEY-ARG +, VF -, SYNSEM saturated-synsem &
+           [ LOC [ CAT.HEAD coord-head &
+                    [ SPEC #left, COORDFORM shared-article-form &
+                         [ --RIGHT-BAR.LOC [ UNIAGR #ra,
+                                           CONT.HOOK [ INDEX #ri, LTOP #rt ] ] ] ],
+                   UNIAGR._CAS #rest,
+                   CONT [ KEY #key & shared-article-link-rel, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ] ] >,
+   C-CONT [ RELS <! quant-rel & [ PRED "_def_q_rel", ARG0 #li, RSTR #lh ],
+                    quant-rel & [ PRED "_def_q_rel", ARG0 #ri, RSTR #rh ] !>,
+            HCONS <! qeq & [ HARG #lh, LARG #lt ], qeq & [ HARG #rh, LARG #rt ] !> ] ].
+
+;;; Differential time measure. An accusative duration measures the
+;;; displacement from a reference time. It does not measure the event
+;;; modified by the whole phrase. Only the head provides MOD.
+temporal-distance-base := head-last-rule & head-constr-2-rule &
+ [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #start,
+   ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DURATION-START #start ] &
+ inher-left-sister-pnctpr-binary-rule-type & no-commapair-binary-rule-type &
+ [ SYNSEM [ LOC [ CAT #cat, UNIAGR #agr, COORD #coord, ANC #anc,
+                  CONT [ HOOK #hook, KEY #key, MODCONT #mc ],
+                  --MOD-CUE [ --COMPARISON-CONTEXT #cc, --OFFSET + ] ],
+            V2 #v, NONLOC #nl, LEX -, PHRASE +, LEX-COMPLETE +, QUE #que ],
+   C-CONT [ RELS <! [ PRED "measure_rel", LBL #lbl, ARG0 event & [ E no_tam ],
+                      ARG1 #distance, ARG2 #amount ] !>, HCONS <! !> ],
+   ARGS < [ SYNSEM complete-ref-comp-noun-synsem &
+              [ NONLOC contains-no-slash, QUE <! !>,
+                LOC [ UNIAGR a-n-g, CAT.HEAD.--DURATION-UNIT +,
+                      CONT [ HOOK.INDEX #amount & [ MASS-UNIT + ],
+                             KEY time_rel & [ --UNIT-DIM extent-time ] ] ] ],
+            SIGNPUNCT.RPUNCT no_punct_min ],
+          [ KEY-ARG +, SYNSEM modifier-synsem &
+             [ LEX-COMPLETE +, V2 #v, NONLOC #nl, QUE #que,
+               LOC [ CAT #cat & [ SUBCAT <! !> ], UNIAGR #agr, COORD #coord,
+                     ANC #anc, --MOD-CUE.--COMPARISON-CONTEXT #cc,
+                     CONT [ HOOK #hook, MODCONT #mc,
+                            KEY #key & [ LBL #lbl, ARG0 #distance & event, ARG1 event ] ] ] ] ] > ].
+
+temporal-distance-rule := temporal-distance-base &
+ [ ARGS.REST.FIRST.SYNSEM [ LEX +, PHRASE - ] ].
+
+;;; A situation or a time may serve as an overt reference point.
+;;; The PP has discharged its own case-marked object first.
+temporal-pp-distance-rule := temporal-distance-base &
+ [ ARGS.REST.FIRST.SYNSEM [ LEX -, PHRASE +,
+          LOC [ --MOD-CUE.--OFFSET -, CONT.KEY.ARG2.SORT temporal ] ] ].
+
+;;; A subordinator is not an ordinary modifiable adverb. Only the
+;;; adjunct CP can take a focus associate, once, outside the CP.
+;;; Preserve its paired punctuation and all its attachment conditions.
+focus-subordinate-rule := head-last-rule & head-mod-liszt-2-rule &
+ inher-nonloc2 & inher-headed-anchors & inher-ltops &
+ got-no-rpunct-msgpred-rule-type &
+ [ SYNSEM [ LOC [ CAT #cat, ADJUNCTION modified-unmodifiable, SGF #sgf,
+                   CONT.HOOK [ LTOP #l, XARG #x ] ],
+            V2 #v, LEX -, PHRASE +, PUNCT.--LEFT_SISTER_RPUNCT #left ],
+   HEAD-DTR comp-s-rule-type &
+      [ SIGNPUNCT [ PAIRED #pair, PUNCTPAIR #p, --COORDPAIRED #cp ],
+        SYNSEM [ V2 #v, PUNCT.--LEFT_SISTER_RPUNCT #left,
+          LOC [ CAT #cat & [ HEAD #head ], SGF #sgf, CONT [ KEY.ARG0 #event,
+                                          HOOK [ LTOP #l, XARG #x ] ] ] ] ],
+   NON-HEAD-DTR [ KEY-ARG +, SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ],
+           SYNSEM clause-focus-synsem &
+             [ LEX +, NONLOC undef-nonlocs,
+               LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD #head, CONT.HOOK [ XARG #event, LTOP #l ] ] ] ],
+   SIGNPUNCT [ PAIRED #pair, PUNCTPAIR #p, --COORDPAIRED #cp ] ].
+
+;;; Plural subsets: the determiner contributes the cardinal comparison,
+;;; the construction supplies its implicit restrictor and overt domain.
+;;; The selecting verb controls case on the subset, never on the domain.
+comparative-subset := unheaded-binary-rule & collect-constr-2-liszt &
+ no-commapair-binary-rule-type &
+ [ SYNSEM complete-ref-comp-noun-synsem &
+      [ LOC [ UNIAGR #agr & c-p-g, COORD -,
+              CONT [ KEY #subset, HOOK [ INDEX #x, LTOP #label ] ] ], LEX -, PHRASE + ],
+   C-CONT [ RELS <! #subset & std_nom_rel &
+                  [ PRED "subset_n_rel", LBL #label, --UNIT-DIM no-extent,
+                    ARG0 #x & [ MASS-UNIT -, PNG 3-p-g ] ],
+                  member-of-rel & [ LBL #label, ARG1 #x, ARG2 #group ] !>,
+            HCONS <! !> ],
+   ARGS < [ KEY-ARG +, SYNSEM det-lex-synsem &
+              [ LEX +, PHRASE -, LOC [ UNIAGR #agr,
+                       CAT.HEAD.SPEC.LOC.CONT.HOOK [ INDEX #x, LTOP #label ] ] ] ],
+          [ SYNSEM.LOC.CONT.HOOK.INDEX #group & [ PNG p-p-g ] ] > ].
+comparative-subset-genitive := comparative-subset &
+ [ ARGS.REST.FIRST [ POSS-AFF +, SYNSEM complete-comp-noun-synsem &
+      [ LPER +, LEX -, --MEASURE-GEN +, LOC [ UNIAGR g-p-g, --NOM-CUE.--SET-DOMAIN + ] ] ] ].
+comparative-subset-pp := comparative-subset &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX #x,
+   ARGS.REST.FIRST.SYNSEM complete-comp-pp-synsem &
+    [ LEX -, PHRASE +, LOC [ CAT.HEAD comp-prep-head & [ PFORM von-pform ],
+           CONT [ HOOK.XARG #x, KEY prep_comp_rel & [ PRED _von_p_sel_rel ] ] ] ] ].
+
+topical-filler-rule := head-filler-rule-type &
+ [ RESTR-COLL.--OVERT-SUBJECT #pn, HEAD-DTR.SYNSEM.LOC.SGF.--SUBJECT-TOPIC #pn ] &
+ [ SYNSEM.--LAST-SCOPE #m, HEAD-DTR.SYNSEM.--LAST-SCOPE #m ].
+
+;;; A subject gap can be shared in main and embedded clauses. The
+;;; conjunction shares NONLOC with its left slot. The local valence
+;;; and verbal bracket must be closed on each side independently.
+shared-subject-coordination := coord-comp-fin-rule-type &
+ [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CAT
+    [ SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ],
+   NON-HEAD-DTR.SYNSEM
+    [ V2 non_v2, LOC [ SGF sgf-lee+,
+         CAT [ SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ] ] ] ].

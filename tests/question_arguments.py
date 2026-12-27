@@ -43,6 +43,18 @@ def linked(text, row):
     return body and re.search(fr'"{re.escape(pred)}"<[^>]+> LBL: h\d+ [^>]*?{role}: {body[1]} ', row)
 
 
+def uncertainty(row):
+    """The question can be the subject, or the content of a child's uncertainty."""
+    mrs, _, tree = row.partition(' ; ')
+    if ' es-expl ' in tree and linked('Es ist unsicher, ob er schläft.', mrs):
+        return 'subject'
+    holder = re.search(r'"_pron_n_ppro_rel"<0:2> LBL: h\d+ ARG0: (x\d+) ', mrs)
+    question = re.search(r'"_schlafen_v_n-haben_rel"<[^>]+> LBL: (h\d+) [^>]*?SF: ques ', mrs)
+    if (' es-nom-pis ' in tree and holder and question
+            and re.search(fr'"_unsicher_a_rel"<[^>]+> LBL: h\d+ ARG1: {holder[1]} [^>]*?ARG2: {question[1]} ', mrs)):
+        return 'content'
+
+
 def check(rows):
     for text, readings in zip(SENTENCES, rows):
         if text in INVALID:
@@ -50,5 +62,9 @@ def check(rows):
                 yield f'{text} Unexpected embedded question.'
         elif not readings:
             yield f'{text} Missing analysis.'
+        elif text == 'Es ist unsicher, ob er schläft.':
+            # Expletive es has no experiencer. Anaphoric es can resume das Kind.
+            if sorted(uncertainty(r) or 'invalid' for r in readings) != ['content', 'subject']:
+                yield f'{text} Expected one question subject and one anaphoric holder.'
         elif text in CASES and not all(linked(text, row.split(' ; ')[0]) for row in readings):
             yield f'{text} Missing question handle or force.'

@@ -37,7 +37,7 @@ EXPECTED = {
 }
 INVALID = [
     'Er hat weniger Kind.', 'Er hat mehr Kind.', 'Er sieht weniger Hund.',
-    'Er hilft weniger Kinder.', 'Er hilft weniger als zehn Kinder.',
+    'Er hilft weniger Kinder.', 'Er hilft weniger als einem Kinder.',
     'Weniger als zehn Kinder schläft.', 'Mehr als zehn Kinder schläft.',
     'Mehr als zehn Kind schläft.', 'Er hat weniger als Kinder.',
     'Er hat mehr als Kinder.', 'Er hat mehr als weniger als drei Kinder.',
@@ -45,7 +45,10 @@ INVALID = [
     'Er ist weniger schöner.', 'Mehr als eine Frau schlafen.',
     'Er hat mehr als eine Kinder.', 'Mehr als drei Kinder schlafen',
 ]
-SENTENCES = [*CARD, *EXPECTED, *INVALID]
+# With a nominative standard this compares helpers. It cannot answer
+# the question how many children receive help (dative Kindern).
+STANDARDS = ['Er hilft weniger als zehn Kinder.', 'Er hilft weniger als drei Männer.']
+SENTENCES = [*CARD, *EXPECTED, *INVALID, *STANDARDS]
 
 
 def correct_scope(row, bound, value):
@@ -61,6 +64,11 @@ def check(rows):
         if text in INVALID:
             if readings:
                 yield f'{text} Unexpected quantity analysis.'
+        elif text in STANDARDS:
+            if not readings or any(' less-subject ' not in row or
+                                   '_helfen_v_n-haben_rel' not in row or
+                                   'less-than-cardinal' in row for row in readings):
+                yield f'{text} Only a comparison of helpers is licensed.'
         elif text in CARD:
             if len(readings) != 1 or not correct_scope(readings[0], *CARD[text]):
                 yield f'{text} Expected one bound on the cardinality of children.'

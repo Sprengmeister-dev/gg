@@ -111,3 +111,7 @@ list-colon := gg-delimiter-le &
 report-colon := gg-delimiter-le &
  [ MORPH.LIST.FIRST.STEM < "_report_colon_" >, SYNSEM.LOC.CAT.HEAD gg-colon-head,
    TOKENS.+LIST *native-trait-list* ].
+
+quote-compound-join := gg-delimiter-le &
+ [ MORPH.LIST.FIRST.STEM < "_quote_join_" >, SYNSEM.LOC.CAT.HEAD gg-quote-join-head,
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS quoted_join_ne ] > ].

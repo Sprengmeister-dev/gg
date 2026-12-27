@@ -31,7 +31,20 @@ FAMILY = set(SURNAMES)
 NEW_NAMES = {name for name, state in SURNAMES.items() if state == 'add'}
 PLACES = set(re.findall(r'STEM < "([^"]+)"',
                          (Path(__file__).resolve().parents[1] / 'place-adjectives.tdl').read_text(encoding='utf8')))
+# Fixed surface strata. The union counts each source ID only once.
+FRAME = r'(?<!\d): [A-ZÄÖÜ]'
+ROLE_PP = (r'(?i:\b(?:unter|auf) (?:[\w-]+ ){0,2}(?:Leitung|Führung|Federführung|Aufsicht|Vorsitz|'
+           r'Anleitung|Regie|Hinweis|Berücksichtigung|Nutzung|Einsatz|Vermittlung|Einladung|Wunsch|'
+           r'Antrag|Initiative|Betreiben|Veranlassung|Verlangen|Aufforderung|Drängen|Anraten|Bitte|Weisung)\b)')
+ACTIVE_ATTRIBUTE = r'\b[a-zäöüß-]+(?:end|ernd|elnd)e[mnrs]? [A-ZÄÖÜ]'
 PATTERNS = {
+    'announcement': re.compile(FRAME),
+    'role_pp': re.compile(ROLE_PP),
+    'active_attribute': re.compile(ACTIVE_ATTRIBUTE),
+    'frames_and_attributes': re.compile('|'.join((FRAME, ROLE_PP, ACTIVE_ATTRIBUTE))),
+    'bare_series': re.compile(
+        r'\b[A-ZÄÖÜ][\w-]+(?:, [A-ZÄÖÜ][\w-]+)+ (?:und|sowie) [A-ZÄÖÜ][\w-]+\b'
+        r'|\b[A-ZÄÖÜ][\w-]+ sowie [A-ZÄÖÜ][\w-]+\b'),
     'weekday_date': re.compile(
         r'\b(?:Montag|Dienstag|Mittwoch|Donnerstag|Freitag|Samstag|Sonnabend|Sonntag)'
         r'\w*(?: \(|, (?:de[mn] )?)\d{1,2}\. (?:Januar|Februar|März|April|Mai|Juni|'

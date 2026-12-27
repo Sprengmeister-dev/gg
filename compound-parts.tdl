@@ -4,36 +4,114 @@ bound-abend := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "abend-" >, SYNSEM.LKEYS.KEYREL "_Abend_n_rel" ].
 bound-abfahrts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "abfahrts-" >, SYNSEM.LKEYS.KEYREL "_abfahrt_n_rel" ].
+bound-abfall := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abfall-" >, SYNSEM.LKEYS.KEYREL "_abfall_n_rel" ].
+bound-abfallwirtschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abfallwirtschafts-" >, SYNSEM.LKEYS.KEYREL "_abfallwirtschaft_n_rel" ].
 bound-abgaben := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "abgaben-" >, SYNSEM.LKEYS.KEYREL "_abgabe_n_rel" ].
+bound-abrechnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abrechnungs-" >, SYNSEM.LKEYS.KEYREL "_abrechnung_n_rel" ].
+bound-abschieds := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abschieds-" >, SYNSEM.LKEYS.KEYREL "_abschied_n_rel" ].
+bound-abschluss := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abschluss-" >, SYNSEM.LKEYS.KEYREL "_abschluss_n_rel" ].
+bound-abschreckungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abschreckungs-" >, SYNSEM.LKEYS.KEYREL "_abschreckung_n_rel" ].
+bound-absonderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "absonderungs-" >, SYNSEM.LKEYS.KEYREL "_absonderung_n_rel" ].
 bound-abstiegs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "abstiegs-" >, SYNSEM.LKEYS.KEYREL "_abstieg_n_rel" ].
+bound-abstimmungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abstimmungs-" >, SYNSEM.LKEYS.KEYREL "_abstimmung_n_rel" ].
+bound-abteilungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abteilungs-" >, SYNSEM.LKEYS.KEYREL "_abteilung_n_rel" ].
+bound-abtreibungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abtreibungs-" >, SYNSEM.LKEYS.KEYREL "_abtreibung_n_rel" ].
+bound-abwasser := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abwasser-" >, SYNSEM.LKEYS.KEYREL "_abwasser_n_rel" ].
+bound-abwehr := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abwehr-" >, SYNSEM.LKEYS.KEYREL "_abwehr_n_rel" ].
+bound-abwicklungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abwicklungs-" >, SYNSEM.LKEYS.KEYREL "_abwicklung_n_rel" ].
+bound-abwägungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "abwägungs-" >, SYNSEM.LKEYS.KEYREL "_abwägung_n_rel" ].
+bound-affen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "affen-" >, SYNSEM.LKEYS.KEYREL "_affe_n_rel" ].
+bound-aggressions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aggressions-" >, SYNSEM.LKEYS.KEYREL "_Aggression_n_rel" ].
 bound-akku := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "akku-" >, SYNSEM.LKEYS.KEYREL "_akku_n_rel" ].
+bound-akten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "akten-" >, SYNSEM.LKEYS.KEYREL "_akte_n_rel" ].
 bound-aktien := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "aktien-" >, SYNSEM.LKEYS.KEYREL "_aktie_n_rel" ].
+bound-aktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aktions-" >, SYNSEM.LKEYS.KEYREL "_aktion_n_rel" ].
+bound-aktionärs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aktionärs-" >, SYNSEM.LKEYS.KEYREL "_aktionär_n_rel" ].
+bound-alarm := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "alarm-" >, SYNSEM.LKEYS.KEYREL "_alarm_n_rel" ].
+bound-algen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "algen-" >, SYNSEM.LKEYS.KEYREL "_Alge_n_rel" ].
 bound-alkohol := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "alkohol-" >, SYNSEM.LKEYS.KEYREL "_alkohol_n_rel" ].
+bound-alltags := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "alltags-" >, SYNSEM.LKEYS.KEYREL "_alltag_n_rel" ].
 bound-alters := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "alters-" >, SYNSEM.LKEYS.KEYREL "_alter_n_rel" ].
+bound-aluminium := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aluminium-" >, SYNSEM.LKEYS.KEYREL "_aluminium_n_rel" ].
 bound-amateur := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "amateur-" >, SYNSEM.LKEYS.KEYREL "_amateur_n_rel" ].
+bound-ameisen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ameisen-" >, SYNSEM.LKEYS.KEYREL "_ameise_n_rel" ].
+bound-ampel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ampel-" >, SYNSEM.LKEYS.KEYREL "_ampel_n_rel" ].
 bound-amts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "amts-" >, SYNSEM.LKEYS.KEYREL "_amt_n_rel" ].
+bound-analysten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "analysten-" >, SYNSEM.LKEYS.KEYREL "_analyst_n_rel" ].
+bound-anerkennungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "anerkennungs-" >, SYNSEM.LKEYS.KEYREL "_anerkennung_n_rel" ].
+bound-anforderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "anforderungs-" >, SYNSEM.LKEYS.KEYREL "_anforderung_n_rel" ].
 bound-angebots := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "angebots-" >, SYNSEM.LKEYS.KEYREL "_angebot_n_rel" ].
 bound-angriffs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "angriffs-" >, SYNSEM.LKEYS.KEYREL "_angriff_n_rel" ].
 bound-angst := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "angst-" >, SYNSEM.LKEYS.KEYREL "_angst_n_rel" ].
+bound-animations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "animations-" >, SYNSEM.LKEYS.KEYREL "_animation_n_rel" ].
+bound-ankündigungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ankündigungs-" >, SYNSEM.LKEYS.KEYREL "_ankündigung_n_rel" ].
+bound-anlage := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "anlage-" >, SYNSEM.LKEYS.KEYREL "_anlage_n_rel" ].
 bound-anlagen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "anlagen-" >, SYNSEM.LKEYS.KEYREL "_anlage_n_rel" ].
 bound-annäherungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "annäherungs-" >, SYNSEM.LKEYS.KEYREL "_annäherung_n_rel" ].
+bound-anpassungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "anpassungs-" >, SYNSEM.LKEYS.KEYREL "_anpassung_n_rel" ].
+bound-anschluss := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "anschluss-" >, SYNSEM.LKEYS.KEYREL "_anschluss_n_rel" ].
+bound-ansteckungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ansteckungs-" >, SYNSEM.LKEYS.KEYREL "_ansteckung_n_rel" ].
+bound-antrags := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "antrags-" >, SYNSEM.LKEYS.KEYREL "_antrag_n_rel" ].
+bound-antriebs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "antriebs-" >, SYNSEM.LKEYS.KEYREL "_antrieb_n_rel" ].
+bound-anwalts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "anwalts-" >, SYNSEM.LKEYS.KEYREL "_anwalt_n_rel" ].
 bound-anwendungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "anwendungs-" >, SYNSEM.LKEYS.KEYREL "_anwendung_n_rel" ].
+bound-anzeigen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "anzeigen-" >, SYNSEM.LKEYS.KEYREL "_anzeige_n_rel" ].
 bound-apfel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "apfel-" >, SYNSEM.LKEYS.KEYREL "_apfel_n_rel" ].
+bound-apotheken := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "apotheken-" >, SYNSEM.LKEYS.KEYREL "_apotheke_n_rel" ].
 bound-arbeiter := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "arbeiter-" >, SYNSEM.LKEYS.KEYREL "_arbeiter_n_rel" ].
 bound-arbeitgeber := bound-part-le &
@@ -48,6 +126,14 @@ bound-arbeitsplatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "arbeitsplatz-" >, SYNSEM.LKEYS.KEYREL "_arbeitsplatz_n_rel" ].
 bound-arbeitszeit := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "arbeitszeit-" >, SYNSEM.LKEYS.KEYREL "_arbeitszeit_n_rel" ].
+bound-architekten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "architekten-" >, SYNSEM.LKEYS.KEYREL "_architekt_n_rel" ].
+bound-architektur := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "architektur-" >, SYNSEM.LKEYS.KEYREL "_architektur_n_rel" ].
+bound-argumentations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "argumentations-" >, SYNSEM.LKEYS.KEYREL "_argumentation_n_rel" ].
+bound-armee := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "armee-" >, SYNSEM.LKEYS.KEYREL "_armee_n_rel" ].
 bound-arten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "arten-" >, SYNSEM.LKEYS.KEYREL "_art_n_rel" ].
 bound-arzt := bound-part-le &
@@ -56,46 +142,118 @@ bound-asyl := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "asyl-" >, SYNSEM.LKEYS.KEYREL "_asyl_n_rel" ].
 bound-asylbewerber := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "asylbewerber-" >, SYNSEM.LKEYS.KEYREL "_asylbewerber_n_rel" ].
+bound-atem := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "atem-" >, SYNSEM.LKEYS.KEYREL "_atem_n_rel" ].
+bound-athleten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "athleten-" >, SYNSEM.LKEYS.KEYREL "_athlet_n_rel" ].
 bound-atom := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "atom-" >, SYNSEM.LKEYS.KEYREL "_atom_n_rel" ].
 bound-atomkraft := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "atomkraft-" >, SYNSEM.LKEYS.KEYREL "_atomkraft_n_rel" ].
 bound-atomtest := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "atomtest-" >, SYNSEM.LKEYS.KEYREL "_Atomtest_n_rel" ].
+bound-atomwaffen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "atomwaffen-" >, SYNSEM.LKEYS.KEYREL "_Atomwaffe_n_rel" ].
+bound-audio := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "audio-" >, SYNSEM.LKEYS.KEYREL "_audio_n_rel" ].
+bound-aufbau := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aufbau-" >, SYNSEM.LKEYS.KEYREL "_aufbau_n_rel" ].
 bound-aufenthalts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "aufenthalts-" >, SYNSEM.LKEYS.KEYREL "_aufenthalt_n_rel" ].
+bound-auferstehungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "auferstehungs-" >, SYNSEM.LKEYS.KEYREL "_auferstehung_n_rel" ].
+bound-auffrischungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "auffrischungs-" >, SYNSEM.LKEYS.KEYREL "_auffrischung_n_rel" ].
 bound-aufgaben := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "aufgaben-" >, SYNSEM.LKEYS.KEYREL "_aufgabe_n_rel" ].
+bound-aufklärungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aufklärungs-" >, SYNSEM.LKEYS.KEYREL "_aufklärung_n_rel" ].
+bound-aufnahme := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aufnahme-" >, SYNSEM.LKEYS.KEYREL "_aufnahme_n_rel" ].
+bound-aufrüstungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aufrüstungs-" >, SYNSEM.LKEYS.KEYREL "_aufrüstung_n_rel" ].
+bound-aufstiegs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "aufstiegs-" >, SYNSEM.LKEYS.KEYREL "_aufstieg_n_rel" ].
+bound-auftakt := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "auftakt-" >, SYNSEM.LKEYS.KEYREL "_auftakt_n_rel" ].
 bound-auftrags := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "auftrags-" >, SYNSEM.LKEYS.KEYREL "_auftrag_n_rel" ].
+bound-augen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "augen-" >, SYNSEM.LKEYS.KEYREL "_auge_n_rel" ].
+bound-auktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "auktions-" >, SYNSEM.LKEYS.KEYREL "_Auktion_n_rel" ].
+bound-ausbau := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausbau-" >, SYNSEM.LKEYS.KEYREL "_ausbau_n_rel" ].
 bound-ausbildungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ausbildungs-" >, SYNSEM.LKEYS.KEYREL "_ausbildung_n_rel" ].
 bound-ausbildungsplatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ausbildungsplatz-" >, SYNSEM.LKEYS.KEYREL "_ausbildungsplatz_n_rel" ].
+bound-ausflugs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausflugs-" >, SYNSEM.LKEYS.KEYREL "_ausflug_n_rel" ].
+bound-ausgaben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgaben-" >, SYNSEM.LKEYS.KEYREL "_ausgabe_n_rel" ].
+bound-ausgangs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgangs-" >, SYNSEM.LKEYS.KEYREL "_ausgang_n_rel" ].
+bound-ausgleichs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgleichs-" >, SYNSEM.LKEYS.KEYREL "_ausgleich_n_rel" ].
 bound-auslands := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "auslands-" >, SYNSEM.LKEYS.KEYREL "_ausland_n_rel" ].
+bound-auslieferungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "auslieferungs-" >, SYNSEM.LKEYS.KEYREL "_auslieferung_n_rel" ].
+bound-ausnahme := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausnahme-" >, SYNSEM.LKEYS.KEYREL "_ausnahme_n_rel" ].
+bound-ausschreibungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausschreibungs-" >, SYNSEM.LKEYS.KEYREL "_ausschreibung_n_rel" ].
+bound-ausstattungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausstattungs-" >, SYNSEM.LKEYS.KEYREL "_ausstattung_n_rel" ].
+bound-ausstellungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausstellungs-" >, SYNSEM.LKEYS.KEYREL "_ausstellung_n_rel" ].
+bound-ausstiegs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausstiegs-" >, SYNSEM.LKEYS.KEYREL "_ausstieg_n_rel" ].
+bound-ausstrahlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ausstrahlungs-" >, SYNSEM.LKEYS.KEYREL "_ausstrahlung_n_rel" ].
+bound-austragungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "austragungs-" >, SYNSEM.LKEYS.KEYREL "_austragung_n_rel" ].
 bound-auto := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "auto-" >, SYNSEM.LKEYS.KEYREL "_auto_n_rel" ].
 bound-autobahn := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "autobahn-" >, SYNSEM.LKEYS.KEYREL "_autobahn_n_rel" ].
 bound-autohaus := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "autohaus-" >, SYNSEM.LKEYS.KEYREL "_autohaus_n_rel" ].
+bound-automatisierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "automatisierungs-" >, SYNSEM.LKEYS.KEYREL "_automatisierung_n_rel" ].
 bound-automobil := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "automobil-" >, SYNSEM.LKEYS.KEYREL "_automobil_n_rel" ].
+bound-autoren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "autoren-" >, SYNSEM.LKEYS.KEYREL "_autor_n_rel" ].
+bound-außenwirtschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "außenwirtschafts-" >, SYNSEM.LKEYS.KEYREL "_außenwirtschaft_n_rel" ].
 bound-baby := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "baby-" >, SYNSEM.LKEYS.KEYREL "_baby_n_rel" ].
 bound-bahn := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bahn-" >, SYNSEM.LKEYS.KEYREL "_bahn_n_rel" ].
 bound-bahnhof := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bahnhof-" >, SYNSEM.LKEYS.KEYREL "_bahnhof_n_rel" ].
+bound-ball := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ball-" >, SYNSEM.LKEYS.KEYREL "_ball_n_rel" ].
+bound-bananen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bananen-" >, SYNSEM.LKEYS.KEYREL "_Banane_n_rel" ].
 bound-bank := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bank-" >, SYNSEM.LKEYS.KEYREL "_bank_n_rel" ].
 bound-banken := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "banken-" >, SYNSEM.LKEYS.KEYREL "_bank_finance_n_rel" ].
+bound-barock := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "barock-" >, SYNSEM.LKEYS.KEYREL "_barock_n_rel" ].
 bound-basis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "basis-" >, SYNSEM.LKEYS.KEYREL "_basis_n_rel" ].
+bound-basketball := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "basketball-" >, SYNSEM.LKEYS.KEYREL "_basketball_n_rel" ].
+bound-batterie := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "batterie-" >, SYNSEM.LKEYS.KEYREL "_batterie_n_rel" ].
 bound-bau := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bau-" >, SYNSEM.LKEYS.KEYREL "_bau_n_rel" ].
+bound-bauch := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bauch-" >, SYNSEM.LKEYS.KEYREL "_bauch_n_rel" ].
 bound-bauern := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bauern-" >, SYNSEM.LKEYS.KEYREL "_bauer_n_rel" ].
 bound-baum := bound-part-le &
@@ -106,40 +264,126 @@ bound-baustellen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "baustellen-" >, SYNSEM.LKEYS.KEYREL "_baustelle_n_rel" ].
 bound-baustoff := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "baustoff-" >, SYNSEM.LKEYS.KEYREL "_baustoff_n_rel" ].
+bound-bearbeitungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bearbeitungs-" >, SYNSEM.LKEYS.KEYREL "_bearbeitung_n_rel" ].
+bound-beatmungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beatmungs-" >, SYNSEM.LKEYS.KEYREL "_beatmung_n_rel" ].
+bound-bedarfs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bedarfs-" >, SYNSEM.LKEYS.KEYREL "_bedarf_n_rel" ].
+bound-bedrohungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bedrohungs-" >, SYNSEM.LKEYS.KEYREL "_bedrohung_n_rel" ].
+bound-befehls := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "befehls-" >, SYNSEM.LKEYS.KEYREL "_befehl_n_rel" ].
+bound-befragungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "befragungs-" >, SYNSEM.LKEYS.KEYREL "_befragung_n_rel" ].
+bound-befreiungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "befreiungs-" >, SYNSEM.LKEYS.KEYREL "_befreiung_n_rel" ].
 bound-begegnungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "begegnungs-" >, SYNSEM.LKEYS.KEYREL "_begegnung_n_rel" ].
+bound-begrüßungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "begrüßungs-" >, SYNSEM.LKEYS.KEYREL "_begrüßung_n_rel" ].
+bound-begutachtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "begutachtungs-" >, SYNSEM.LKEYS.KEYREL "_begutachtung_n_rel" ].
+bound-behandlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "behandlungs-" >, SYNSEM.LKEYS.KEYREL "_behandlung_n_rel" ].
+bound-behörden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "behörden-" >, SYNSEM.LKEYS.KEYREL "_behörde_n_rel" ].
 bound-beispiel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "beispiel-" >, SYNSEM.LKEYS.KEYREL "_beispiel_n_rel" ].
 bound-beitrags := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "beitrags-" >, SYNSEM.LKEYS.KEYREL "_beitrag_n_rel" ].
+bound-beitritts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beitritts-" >, SYNSEM.LKEYS.KEYREL "_beitritt_n_rel" ].
+bound-bekanntheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bekanntheits-" >, SYNSEM.LKEYS.KEYREL "_bekanntheit_n_rel" ].
+bound-bekleidungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bekleidungs-" >, SYNSEM.LKEYS.KEYREL "_bekleidung_n_rel" ].
+bound-belastungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "belastungs-" >, SYNSEM.LKEYS.KEYREL "_belastung_n_rel" ].
+bound-beleuchtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beleuchtungs-" >, SYNSEM.LKEYS.KEYREL "_beleuchtung_n_rel" ].
 bound-benutzer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "benutzer-" >, SYNSEM.LKEYS.KEYREL "_benutzer_n_rel" ].
 bound-benzin := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "benzin-" >, SYNSEM.LKEYS.KEYREL "_benzin_n_rel" ].
+bound-beobachtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beobachtungs-" >, SYNSEM.LKEYS.KEYREL "_beobachtung_n_rel" ].
 bound-beratungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "beratungs-" >, SYNSEM.LKEYS.KEYREL "_beratung_n_rel" ].
+bound-berechnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "berechnungs-" >, SYNSEM.LKEYS.KEYREL "_berechnung_n_rel" ].
+bound-bereitschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bereitschafts-" >, SYNSEM.LKEYS.KEYREL "_bereitschaft_n_rel" ].
 bound-berg := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "berg-" >, SYNSEM.LKEYS.KEYREL "_berg_n_rel" ].
+bound-bergbau := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bergbau-" >, SYNSEM.LKEYS.KEYREL "_bergbau_n_rel" ].
 bound-bergungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bergungs-" >, SYNSEM.LKEYS.KEYREL "_Bergung_n_rel" ].
+bound-berichts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "berichts-" >, SYNSEM.LKEYS.KEYREL "_bericht_n_rel" ].
 bound-berufs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "berufs-" >, SYNSEM.LKEYS.KEYREL "_beruf_n_rel" ].
+bound-berufsbildungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "berufsbildungs-" >, SYNSEM.LKEYS.KEYREL "_berufsbildung_n_rel" ].
+bound-besatzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "besatzungs-" >, SYNSEM.LKEYS.KEYREL "_besatzung_n_rel" ].
+bound-beschaffungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beschaffungs-" >, SYNSEM.LKEYS.KEYREL "_beschaffung_n_rel" ].
+bound-beschleunigungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beschleunigungs-" >, SYNSEM.LKEYS.KEYREL "_beschleunigung_n_rel" ].
 bound-beschäftigungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "beschäftigungs-" >, SYNSEM.LKEYS.KEYREL "_beschäftigung_n_rel" ].
+bound-besetzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "besetzungs-" >, SYNSEM.LKEYS.KEYREL "_besetzung_n_rel" ].
+bound-bestands := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bestands-" >, SYNSEM.LKEYS.KEYREL "_bestand_n_rel" ].
+bound-bestattungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bestattungs-" >, SYNSEM.LKEYS.KEYREL "_bestattung_n_rel" ].
 bound-besucher := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "besucher-" >, SYNSEM.LKEYS.KEYREL "_besucher_n_rel" ].
+bound-besuchs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "besuchs-" >, SYNSEM.LKEYS.KEYREL "_besuch_n_rel" ].
+bound-beton := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beton-" >, SYNSEM.LKEYS.KEYREL "_beton-substance_n_rel" ].
+bound-betrachtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "betrachtungs-" >, SYNSEM.LKEYS.KEYREL "_betrachtung_n_rel" ].
 bound-betreuungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "betreuungs-" >, SYNSEM.LKEYS.KEYREL "_betreuung_n_rel" ].
 bound-betriebs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "betriebs-" >, SYNSEM.LKEYS.KEYREL "_betrieb_n_rel" ].
+bound-betrugs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "betrugs-" >, SYNSEM.LKEYS.KEYREL "_betrug_n_rel" ].
+bound-betäubungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "betäubungs-" >, SYNSEM.LKEYS.KEYREL "_Betäubung_n_rel" ].
 bound-bevölkerungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bevölkerungs-" >, SYNSEM.LKEYS.KEYREL "_bevölkerung_n_rel" ].
 bound-bewegungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bewegungs-" >, SYNSEM.LKEYS.KEYREL "_bewegung_n_rel" ].
+bound-beweis := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beweis-" >, SYNSEM.LKEYS.KEYREL "_beweis_n_rel" ].
+bound-bewerbungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bewerbungs-" >, SYNSEM.LKEYS.KEYREL "_bewerbung_n_rel" ].
+bound-bewertungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bewertungs-" >, SYNSEM.LKEYS.KEYREL "_bewertung_n_rel" ].
+bound-bewilligungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bewilligungs-" >, SYNSEM.LKEYS.KEYREL "_bewilligung_n_rel" ].
+bound-bewusstseins := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bewusstseins-" >, SYNSEM.LKEYS.KEYREL "_bewusstsein_n_rel" ].
+bound-bewährungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bewährungs-" >, SYNSEM.LKEYS.KEYREL "_bewährung_n_rel" ].
+bound-bewässerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bewässerungs-" >, SYNSEM.LKEYS.KEYREL "_bewässerung_n_rel" ].
+bound-beziehungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "beziehungs-" >, SYNSEM.LKEYS.KEYREL "_beziehung_n_rel" ].
 bound-bezirks := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bezirks-" >, SYNSEM.LKEYS.KEYREL "_bezirk_n_rel" ].
+bound-bezugs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bezugs-" >, SYNSEM.LKEYS.KEYREL "_bezug_n_rel" ].
 bound-bibliotheks := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bibliotheks-" >, SYNSEM.LKEYS.KEYREL "_bibliothek_n_rel" ].
+bound-bier := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bier-" >, SYNSEM.LKEYS.KEYREL "_bier_n_rel" ].
 bound-bilanz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bilanz-" >, SYNSEM.LKEYS.KEYREL "_bilanz_n_rel" ].
 bound-bild := bound-part-le &
@@ -150,28 +394,56 @@ bound-bildschirm := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bildschirm-" >, SYNSEM.LKEYS.KEYREL "_bildschirm_n_rel" ].
 bound-bildungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bildungs-" >, SYNSEM.LKEYS.KEYREL "_bildung_n_rel" ].
+bound-bindungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bindungs-" >, SYNSEM.LKEYS.KEYREL "_bindung_n_rel" ].
+bound-biodiversitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "biodiversitäts-" >, SYNSEM.LKEYS.KEYREL "_biodiversität_n_rel" ].
 bound-blatt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "blatt-" >, SYNSEM.LKEYS.KEYREL "_blatt_n_rel" ].
 bound-blech := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "blech-" >, SYNSEM.LKEYS.KEYREL "_blech_n_rel" ].
 bound-blitz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "blitz-" >, SYNSEM.LKEYS.KEYREL "_blitz_n_rel" ].
+bound-block := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "block-" >, SYNSEM.LKEYS.KEYREL "_block_n_rel" ].
 bound-blumen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "blumen-" >, SYNSEM.LKEYS.KEYREL "_blume_n_rel" ].
 bound-blut := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "blut-" >, SYNSEM.LKEYS.KEYREL "_blut_n_rel" ].
+bound-blüten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "blüten-" >, SYNSEM.LKEYS.KEYREL "_blüte_n_rel" ].
+bound-bomben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bomben-" >, SYNSEM.LKEYS.KEYREL "_bombe_n_rel" ].
+bound-boom := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "boom-" >, SYNSEM.LKEYS.KEYREL "_boom_n_rel" ].
+bound-boots := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "boots-" >, SYNSEM.LKEYS.KEYREL "_boot_n_rel" ].
+bound-botschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "botschafts-" >, SYNSEM.LKEYS.KEYREL "_botschaft_n_rel" ].
 bound-branchen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "branchen-" >, SYNSEM.LKEYS.KEYREL "_branche_n_rel" ].
 bound-brand := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "brand-" >, SYNSEM.LKEYS.KEYREL "_brand_n_rel" ].
+bound-brennstoffzellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "brennstoffzellen-" >, SYNSEM.LKEYS.KEYREL "_brennstoffzelle_n_rel" ].
 bound-brief := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "brief-" >, SYNSEM.LKEYS.KEYREL "_brief_n_rel" ].
+bound-brillen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "brillen-" >, SYNSEM.LKEYS.KEYREL "_brille_n_rel" ].
 bound-brot := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "brot-" >, SYNSEM.LKEYS.KEYREL "_brot_n_rel" ].
+bound-brunnen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "brunnen-" >, SYNSEM.LKEYS.KEYREL "_brunnen_n_rel" ].
+bound-brust := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "brust-" >, SYNSEM.LKEYS.KEYREL "_brust_n_rel" ].
+bound-brücken := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "brücken-" >, SYNSEM.LKEYS.KEYREL "_brücke_n_rel" ].
 bound-buch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "buch-" >, SYNSEM.LKEYS.KEYREL "_buch_n_rel" ].
 bound-buchstaben := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "buchstaben-" >, SYNSEM.LKEYS.KEYREL "_buchstabe_n_rel" ].
+bound-buchungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "buchungs-" >, SYNSEM.LKEYS.KEYREL "_buchung_n_rel" ].
 bound-budget := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "budget-" >, SYNSEM.LKEYS.KEYREL "_budget_n_rel" ].
 bound-bundes := bound-part-le &
@@ -180,8 +452,14 @@ bound-bundesgesetz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bundesgesetz-" >, SYNSEM.LKEYS.KEYREL "_bundesgesetz_n_rel" ].
 bound-bundesliga := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bundesliga-" >, SYNSEM.LKEYS.KEYREL "_bundesliga_n_rel" ].
+bound-bundesrats := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bundesrats-" >, SYNSEM.LKEYS.KEYREL "_bundesrat_n_rel" ].
+bound-bundestags := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bundestags-" >, SYNSEM.LKEYS.KEYREL "_bundestag_n_rel" ].
 bound-bundeswehr := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bundeswehr-" >, SYNSEM.LKEYS.KEYREL "_bundeswehr_n_rel" ].
+bound-burg := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "burg-" >, SYNSEM.LKEYS.KEYREL "_burg_n_rel" ].
 bound-bus := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bus-" >, SYNSEM.LKEYS.KEYREL "_bus_n_rel" ].
 bound-börsen := bound-part-le &
@@ -194,104 +472,326 @@ bound-bündnis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bündnis-" >, SYNSEM.LKEYS.KEYREL "_bündnis_n_rel" ].
 bound-bürger := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bürger-" >, SYNSEM.LKEYS.KEYREL "_bürger_n_rel" ].
+bound-bürgerbeteiligungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bürgerbeteiligungs-" >, SYNSEM.LKEYS.KEYREL "_bürgerbeteiligung_n_rel" ].
+bound-bürgerschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bürgerschafts-" >, SYNSEM.LKEYS.KEYREL "_Bürgerschaft_n_rel" ].
 bound-büro := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "büro-" >, SYNSEM.LKEYS.KEYREL "_büro_n_rel" ].
+bound-camping := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "camping-" >, SYNSEM.LKEYS.KEYREL "_camping_n_rel" ].
+bound-chancen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "chancen-" >, SYNSEM.LKEYS.KEYREL "_chance_n_rel" ].
 bound-chef := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "chef-" >, SYNSEM.LKEYS.KEYREL "_chef_n_rel" ].
 bound-chemie := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "chemie-" >, SYNSEM.LKEYS.KEYREL "_chemie_n_rel" ].
+bound-chip := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "chip-" >, SYNSEM.LKEYS.KEYREL "_Chip_n_rel" ].
+bound-chor := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "chor-" >, SYNSEM.LKEYS.KEYREL "_chor_n_rel" ].
+bound-city := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "city-" >, SYNSEM.LKEYS.KEYREL "_city_n_rel" ].
+bound-club := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "club-" >, SYNSEM.LKEYS.KEYREL "_club_n_rel" ].
+bound-comic := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "comic-" >, SYNSEM.LKEYS.KEYREL "_comic_n_rel" ].
 bound-computer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "computer-" >, SYNSEM.LKEYS.KEYREL "_computer_n_rel" ].
 bound-computerprogramm := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "computerprogramm-" >, SYNSEM.LKEYS.KEYREL "_Computerprogramm_n_rel" ].
+bound-container := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "container-" >, SYNSEM.LKEYS.KEYREL "_container_n_rel" ].
+bound-cybersicherheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "cybersicherheits-" >, SYNSEM.LKEYS.KEYREL "_cybersicherheit_n_rel" ].
 bound-dach := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "dach-" >, SYNSEM.LKEYS.KEYREL "_dach_n_rel" ].
+bound-damen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "damen-" >, SYNSEM.LKEYS.KEYREL "_dame_n_rel" ].
 bound-dampf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "dampf-" >, SYNSEM.LKEYS.KEYREL "_dampf_n_rel" ].
+bound-darlehens := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "darlehens-" >, SYNSEM.LKEYS.KEYREL "_darlehen_n_rel" ].
+bound-darm := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "darm-" >, SYNSEM.LKEYS.KEYREL "_darm_n_rel" ].
 bound-daten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "daten-" >, SYNSEM.LKEYS.KEYREL "_datum_n_rel" ].
 bound-datenbank := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "datenbank-" >, SYNSEM.LKEYS.KEYREL "_datenbank_n_rel" ].
 bound-datenschutz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "datenschutz-" >, SYNSEM.LKEYS.KEYREL "_datenschutz_n_rel" ].
+bound-dauer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dauer-" >, SYNSEM.LKEYS.KEYREL "_dauer_n_rel" ].
+bound-debatten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "debatten-" >, SYNSEM.LKEYS.KEYREL "_debatte_n_rel" ].
+bound-deckungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "deckungs-" >, SYNSEM.LKEYS.KEYREL "_deckung_n_rel" ].
+bound-delegations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "delegations-" >, SYNSEM.LKEYS.KEYREL "_delegation_n_rel" ].
 bound-demokratie := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "demokratie-" >, SYNSEM.LKEYS.KEYREL "_demokratie_n_rel" ].
+bound-demonstrations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "demonstrations-" >, SYNSEM.LKEYS.KEYREL "_demonstration_n_rel" ].
 bound-design := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "design-" >, SYNSEM.LKEYS.KEYREL "_design_n_rel" ].
+bound-desinformations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "desinformations-" >, SYNSEM.LKEYS.KEYREL "_desinformation_n_rel" ].
+bound-detail := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "detail-" >, SYNSEM.LKEYS.KEYREL "_detail_n_rel" ].
+bound-deutungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "deutungs-" >, SYNSEM.LKEYS.KEYREL "_Deutung_n_rel" ].
 bound-devisen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "devisen-" >, SYNSEM.LKEYS.KEYREL "_devise_n_rel" ].
+bound-dialog := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dialog-" >, SYNSEM.LKEYS.KEYREL "_dialog_n_rel" ].
 bound-dienst := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "dienst-" >, SYNSEM.LKEYS.KEYREL "_dienst_n_rel" ].
 bound-dienstleistungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "dienstleistungs-" >, SYNSEM.LKEYS.KEYREL "_dienstleistung_n_rel" ].
 bound-diesel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "diesel-" >, SYNSEM.LKEYS.KEYREL "_Diesel_n_rel" ].
+bound-digitalisierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "digitalisierungs-" >, SYNSEM.LKEYS.KEYREL "_Digitalisierung_n_rel" ].
+bound-diskriminierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "diskriminierungs-" >, SYNSEM.LKEYS.KEYREL "_diskriminierung_n_rel" ].
+bound-diskussions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "diskussions-" >, SYNSEM.LKEYS.KEYREL "_diskussion_n_rel" ].
+bound-dokumentations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dokumentations-" >, SYNSEM.LKEYS.KEYREL "_dokumentation_n_rel" ].
 bound-dorf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "dorf-" >, SYNSEM.LKEYS.KEYREL "_dorf_n_rel" ].
+bound-dorfgemeinschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dorfgemeinschafts-" >, SYNSEM.LKEYS.KEYREL "_dorfgemeinschaft_n_rel" ].
+bound-dosen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dosen-" >, SYNSEM.LKEYS.KEYREL "_Dose_n_rel" ].
+bound-dringlichkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dringlichkeits-" >, SYNSEM.LKEYS.KEYREL "_dringlichkeit_n_rel" ].
 bound-drogen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "drogen-" >, SYNSEM.LKEYS.KEYREL "_droge_n_rel" ].
 bound-drucker := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "drucker-" >, SYNSEM.LKEYS.KEYREL "_drucker_n_rel" ].
+bound-dschungel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dschungel-" >, SYNSEM.LKEYS.KEYREL "_dschungel_n_rel" ].
+bound-durchgangs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "durchgangs-" >, SYNSEM.LKEYS.KEYREL "_durchgang_n_rel" ].
+bound-durchschnitts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "durchschnitts-" >, SYNSEM.LKEYS.KEYREL "_durchschnitt_n_rel" ].
+bound-durchsuchungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "durchsuchungs-" >, SYNSEM.LKEYS.KEYREL "_durchsuchung_n_rel" ].
 bound-ehren := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ehren-" >, SYNSEM.LKEYS.KEYREL "_ehre_n_rel" ].
+bound-ehrenamts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ehrenamts-" >, SYNSEM.LKEYS.KEYREL "_ehrenamt_n_rel" ].
+bound-eigentums := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "eigentums-" >, SYNSEM.LKEYS.KEYREL "_eigentum_n_rel" ].
+bound-einbruchs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einbruchs-" >, SYNSEM.LKEYS.KEYREL "_einbruch_n_rel" ].
+bound-einbürgerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einbürgerungs-" >, SYNSEM.LKEYS.KEYREL "_Einbürgerung_n_rel" ].
+bound-einführungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einführungs-" >, SYNSEM.LKEYS.KEYREL "_einführung_n_rel" ].
+bound-eingangs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "eingangs-" >, SYNSEM.LKEYS.KEYREL "_eingang_n_rel" ].
 bound-einheits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "einheits-" >, SYNSEM.LKEYS.KEYREL "_einheit_n_rel" ].
 bound-einkaufs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "einkaufs-" >, SYNSEM.LKEYS.KEYREL "_einkauf_n_rel" ].
 bound-einkommens := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "einkommens-" >, SYNSEM.LKEYS.KEYREL "_einkommen_n_rel" ].
+bound-einladungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einladungs-" >, SYNSEM.LKEYS.KEYREL "_einladung_n_rel" ].
+bound-einrichtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einrichtungs-" >, SYNSEM.LKEYS.KEYREL "_einrichtung_n_rel" ].
 bound-einsatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "einsatz-" >, SYNSEM.LKEYS.KEYREL "_einsatz_n_rel" ].
+bound-einstellungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einstellungs-" >, SYNSEM.LKEYS.KEYREL "_einstellung_n_rel" ].
+bound-einstiegs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einstiegs-" >, SYNSEM.LKEYS.KEYREL "_einstieg_n_rel" ].
+bound-eintritts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "eintritts-" >, SYNSEM.LKEYS.KEYREL "_eintritt_n_rel" ].
+bound-einwanderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einwanderungs-" >, SYNSEM.LKEYS.KEYREL "_einwanderung_n_rel" ].
+bound-einzelhandels := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "einzelhandels-" >, SYNSEM.LKEYS.KEYREL "_einzelhandel_n_rel" ].
 bound-eis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "eis-" >, SYNSEM.LKEYS.KEYREL "_eis_n_rel" ].
 bound-eisen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "eisen-" >, SYNSEM.LKEYS.KEYREL "_eisen_n_rel" ].
 bound-eisenbahn := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "eisenbahn-" >, SYNSEM.LKEYS.KEYREL "_eisenbahn_n_rel" ].
+bound-eishockey := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "eishockey-" >, SYNSEM.LKEYS.KEYREL "_eishockey_n_rel" ].
+bound-elefanten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elefanten-" >, SYNSEM.LKEYS.KEYREL "_elefant_n_rel" ].
+bound-elektrizitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elektrizitäts-" >, SYNSEM.LKEYS.KEYREL "_elektrizität_n_rel" ].
 bound-elektronik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "elektronik-" >, SYNSEM.LKEYS.KEYREL "_elektronik_n_rel" ].
+bound-emissions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "emissions-" >, SYNSEM.LKEYS.KEYREL "_emission_n_rel" ].
+bound-empfangs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "empfangs-" >, SYNSEM.LKEYS.KEYREL "_empfang_n_rel" ].
+bound-empfehlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "empfehlungs-" >, SYNSEM.LKEYS.KEYREL "_empfehlung_n_rel" ].
 bound-energie := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "energie-" >, SYNSEM.LKEYS.KEYREL "_energie_n_rel" ].
+bound-energiepreis := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "energiepreis-" >, SYNSEM.LKEYS.KEYREL "_Energiepreis_n_rel" ].
+bound-energieversorgungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "energieversorgungs-" >, SYNSEM.LKEYS.KEYREL "_energieversorgung_n_rel" ].
+bound-engels := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "engels-" >, SYNSEM.LKEYS.KEYREL "_engel_n_rel" ].
+bound-entbindungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entbindungs-" >, SYNSEM.LKEYS.KEYREL "_entbindung_n_rel" ].
+bound-entdeckungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entdeckungs-" >, SYNSEM.LKEYS.KEYREL "_entdeckung_n_rel" ].
+bound-enteignungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "enteignungs-" >, SYNSEM.LKEYS.KEYREL "_Enteignung_n_rel" ].
+bound-enten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "enten-" >, SYNSEM.LKEYS.KEYREL "_ente_n_rel" ].
+bound-entfernungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entfernungs-" >, SYNSEM.LKEYS.KEYREL "_entfernung_n_rel" ].
+bound-enthüllungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "enthüllungs-" >, SYNSEM.LKEYS.KEYREL "_enthüllung_n_rel" ].
+bound-entlastungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entlastungs-" >, SYNSEM.LKEYS.KEYREL "_entlastung_n_rel" ].
+bound-entscheidungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entscheidungs-" >, SYNSEM.LKEYS.KEYREL "_entscheidung_n_rel" ].
+bound-entschädigungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entschädigungs-" >, SYNSEM.LKEYS.KEYREL "_entschädigung_n_rel" ].
+bound-entsorgungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entsorgungs-" >, SYNSEM.LKEYS.KEYREL "_entsorgung_n_rel" ].
+bound-entspannungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entspannungs-" >, SYNSEM.LKEYS.KEYREL "_entspannung_n_rel" ].
+bound-entstehungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entstehungs-" >, SYNSEM.LKEYS.KEYREL "_entstehung_n_rel" ].
 bound-entwicklungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "entwicklungs-" >, SYNSEM.LKEYS.KEYREL "_entwicklung_n_rel" ].
+bound-entwässerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entwässerungs-" >, SYNSEM.LKEYS.KEYREL "_entwässerung_n_rel" ].
+bound-entzündungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "entzündungs-" >, SYNSEM.LKEYS.KEYREL "_entzündung_n_rel" ].
 bound-erdbeer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erdbeer-" >, SYNSEM.LKEYS.KEYREL "_erdbeere_n_rel" ].
+bound-erdgas := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erdgas-" >, SYNSEM.LKEYS.KEYREL "_erdgas_n_rel" ].
+bound-erfahrungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erfahrungs-" >, SYNSEM.LKEYS.KEYREL "_erfahrung_n_rel" ].
 bound-erfolgs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erfolgs-" >, SYNSEM.LKEYS.KEYREL "_erfolg_n_rel" ].
 bound-ergebnis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ergebnis-" >, SYNSEM.LKEYS.KEYREL "_ergebnis_n_rel" ].
+bound-ergänzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ergänzungs-" >, SYNSEM.LKEYS.KEYREL "_ergänzung_n_rel" ].
+bound-erhaltungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erhaltungs-" >, SYNSEM.LKEYS.KEYREL "_erhaltung_n_rel" ].
+bound-erholungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erholungs-" >, SYNSEM.LKEYS.KEYREL "_erholung_n_rel" ].
+bound-erinnerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erinnerungs-" >, SYNSEM.LKEYS.KEYREL "_erinnerung_n_rel" ].
 bound-erkennungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erkennungs-" >, SYNSEM.LKEYS.KEYREL "_erkennung_n_rel" ].
+bound-erklärungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erklärungs-" >, SYNSEM.LKEYS.KEYREL "_erklärung_n_rel" ].
+bound-erkrankungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erkrankungs-" >, SYNSEM.LKEYS.KEYREL "_erkrankung_n_rel" ].
+bound-erkundungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erkundungs-" >, SYNSEM.LKEYS.KEYREL "_Erkundung_n_rel" ].
+bound-erkältungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erkältungs-" >, SYNSEM.LKEYS.KEYREL "_erkältung_n_rel" ].
 bound-erlebnis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erlebnis-" >, SYNSEM.LKEYS.KEYREL "_erlebnis_n_rel" ].
+bound-ermittlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ermittlungs-" >, SYNSEM.LKEYS.KEYREL "_ermittlung_n_rel" ].
+bound-ernennungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ernennungs-" >, SYNSEM.LKEYS.KEYREL "_ernennung_n_rel" ].
+bound-erneuerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erneuerungs-" >, SYNSEM.LKEYS.KEYREL "_erneuerung_n_rel" ].
+bound-ernte := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ernte-" >, SYNSEM.LKEYS.KEYREL "_ernte_n_rel" ].
 bound-ernährungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ernährungs-" >, SYNSEM.LKEYS.KEYREL "_ernährung_n_rel" ].
+bound-eroberungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "eroberungs-" >, SYNSEM.LKEYS.KEYREL "_eroberung_n_rel" ].
+bound-erpressungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erpressungs-" >, SYNSEM.LKEYS.KEYREL "_erpressung_n_rel" ].
 bound-ersatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ersatz-" >, SYNSEM.LKEYS.KEYREL "_ersatz_n_rel" ].
+bound-erscheinungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erscheinungs-" >, SYNSEM.LKEYS.KEYREL "_erscheinung_n_rel" ].
+bound-erschließungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erschließungs-" >, SYNSEM.LKEYS.KEYREL "_erschließung_n_rel" ].
+bound-ertrags := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ertrags-" >, SYNSEM.LKEYS.KEYREL "_ertrag_n_rel" ].
+bound-erweiterungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erweiterungs-" >, SYNSEM.LKEYS.KEYREL "_erweiterung_n_rel" ].
+bound-erwerbs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erwerbs-" >, SYNSEM.LKEYS.KEYREL "_erwerb_n_rel" ].
 bound-erziehungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erziehungs-" >, SYNSEM.LKEYS.KEYREL "_erziehung_n_rel" ].
 bound-eröffnungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "eröffnungs-" >, SYNSEM.LKEYS.KEYREL "_eröffnung_n_rel" ].
+bound-eskalations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "eskalations-" >, SYNSEM.LKEYS.KEYREL "_eskalation_n_rel" ].
+bound-evakuierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "evakuierungs-" >, SYNSEM.LKEYS.KEYREL "_Evakuierung_n_rel" ].
 bound-event := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "event-" >, SYNSEM.LKEYS.KEYREL "_event_n_rel" ].
+bound-evolutions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "evolutions-" >, SYNSEM.LKEYS.KEYREL "_evolution_n_rel" ].
+bound-expansions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "expansions-" >, SYNSEM.LKEYS.KEYREL "_expansion_n_rel" ].
+bound-expeditions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "expeditions-" >, SYNSEM.LKEYS.KEYREL "_expedition_n_rel" ].
+bound-experten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "experten-" >, SYNSEM.LKEYS.KEYREL "_experte_n_rel" ].
+bound-explorations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "explorations-" >, SYNSEM.LKEYS.KEYREL "_exploration_n_rel" ].
+bound-explosions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "explosions-" >, SYNSEM.LKEYS.KEYREL "_explosion_n_rel" ].
 bound-export := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "export-" >, SYNSEM.LKEYS.KEYREL "_export_n_rel" ].
 bound-fach := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fach-" >, SYNSEM.LKEYS.KEYREL "_fach_n_rel" ].
 bound-fachkräfte := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fachkräfte-" >, SYNSEM.LKEYS.KEYREL "_fachkraft_n_rel" ].
+bound-fahndungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fahndungs-" >, SYNSEM.LKEYS.KEYREL "_fahndung_n_rel" ].
+bound-fahnen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fahnen-" >, SYNSEM.LKEYS.KEYREL "_fahne_n_rel" ].
+bound-fahrbahn := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fahrbahn-" >, SYNSEM.LKEYS.KEYREL "_Fahrbahn_n_rel" ].
+bound-fahrer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fahrer-" >, SYNSEM.LKEYS.KEYREL "_fahrer_n_rel" ].
 bound-fahrplan := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fahrplan-" >, SYNSEM.LKEYS.KEYREL "_fahrplan_n_rel" ].
 bound-fahrrad := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fahrrad-" >, SYNSEM.LKEYS.KEYREL "_fahrrad_n_rel" ].
 bound-fahrradfahrer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fahrradfahrer-" >, SYNSEM.LKEYS.KEYREL "_fahrradfahrer_n_rel" ].
+bound-fahrt := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fahrt-" >, SYNSEM.LKEYS.KEYREL "_fahrt_n_rel" ].
 bound-fahrzeug := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fahrzeug-" >, SYNSEM.LKEYS.KEYREL "_fahrzeug_n_rel" ].
+bound-fall := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fall-" >, SYNSEM.LKEYS.KEYREL "_fall_n_rel" ].
 bound-familien := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "familien-" >, SYNSEM.LKEYS.KEYREL "_familie_n_rel" ].
+bound-fang := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fang-" >, SYNSEM.LKEYS.KEYREL "_fang_n_rel" ].
+bound-farben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "farben-" >, SYNSEM.LKEYS.KEYREL "_farbe_n_rel" ].
+bound-fassaden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fassaden-" >, SYNSEM.LKEYS.KEYREL "_fassade_n_rel" ].
+bound-favoriten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "favoriten-" >, SYNSEM.LKEYS.KEYREL "_favorit_n_rel" ].
+bound-feier := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "feier-" >, SYNSEM.LKEYS.KEYREL "_feier_n_rel" ].
 bound-feld := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "feld-" >, SYNSEM.LKEYS.KEYREL "_feld_n_rel" ].
+bound-fels := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fels-" >, SYNSEM.LKEYS.KEYREL "_fels_n_rel" ].
 bound-fenster := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fenster-" >, SYNSEM.LKEYS.KEYREL "_fenster_n_rel" ].
 bound-ferien := bound-part-le &
@@ -300,18 +800,30 @@ bound-fertigungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fertigungs-" >, SYNSEM.LKEYS.KEYREL "_fertigung_n_rel" ].
 bound-fest := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fest-" >, SYNSEM.LKEYS.KEYREL "_fest-n_n_rel" ].
+bound-festival := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "festival-" >, SYNSEM.LKEYS.KEYREL "_festival_n_rel" ].
+bound-feststellungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "feststellungs-" >, SYNSEM.LKEYS.KEYREL "_feststellung_n_rel" ].
 bound-festungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "festungs-" >, SYNSEM.LKEYS.KEYREL "_festung_n_rel" ].
 bound-feuer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "feuer-" >, SYNSEM.LKEYS.KEYREL "_feuer_n_rel" ].
 bound-feuerwehr := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "feuerwehr-" >, SYNSEM.LKEYS.KEYREL "_feuerwehr_n_rel" ].
+bound-feuerwerks := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "feuerwerks-" >, SYNSEM.LKEYS.KEYREL "_feuerwerk_n_rel" ].
+bound-fichten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fichten-" >, SYNSEM.LKEYS.KEYREL "_fichte_n_rel" ].
+bound-figuren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "figuren-" >, SYNSEM.LKEYS.KEYREL "_figur_n_rel" ].
 bound-film := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "film-" >, SYNSEM.LKEYS.KEYREL "_film_n_rel" ].
 bound-filmkritiker := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "filmkritiker-" >, SYNSEM.LKEYS.KEYREL "_Filmkritiker_n_rel" ].
 bound-finanz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "finanz-" >, SYNSEM.LKEYS.KEYREL "_finanzen_n_rel" ].
+bound-finanzdienstleistungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "finanzdienstleistungs-" >, SYNSEM.LKEYS.KEYREL "_finanzdienstleistung_n_rel" ].
 bound-finanzierungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "finanzierungs-" >, SYNSEM.LKEYS.KEYREL "_finanzierung_n_rel" ].
 bound-firmen := bound-part-le &
@@ -320,8 +832,14 @@ bound-fisch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fisch-" >, SYNSEM.LKEYS.KEYREL "_fisch_n_rel" ].
 bound-fitness := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fitness-" >, SYNSEM.LKEYS.KEYREL "_fitness_n_rel" ].
+bound-flammen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "flammen-" >, SYNSEM.LKEYS.KEYREL "_flamme_n_rel" ].
 bound-fleisch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fleisch-" >, SYNSEM.LKEYS.KEYREL "_fleisch_n_rel" ].
+bound-flotten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "flotten-" >, SYNSEM.LKEYS.KEYREL "_flotte_n_rel" ].
+bound-flucht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "flucht-" >, SYNSEM.LKEYS.KEYREL "_flucht_n_rel" ].
 bound-flug := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "flug-" >, SYNSEM.LKEYS.KEYREL "_flug_n_rel" ].
 bound-flughafen := bound-part-le &
@@ -330,38 +848,74 @@ bound-flugzeug := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "flugzeug-" >, SYNSEM.LKEYS.KEYREL "_flugzeug_n_rel" ].
 bound-fluss := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fluss-" >, SYNSEM.LKEYS.KEYREL "_fluss_n_rel" ].
+bound-flächen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "flächen-" >, SYNSEM.LKEYS.KEYREL "_fläche_n_rel" ].
 bound-flüchtlings := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "flüchtlings-" >, SYNSEM.LKEYS.KEYREL "_flüchtling_n_rel" ].
+bound-flüssigkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "flüssigkeits-" >, SYNSEM.LKEYS.KEYREL "_flüssigkeit_n_rel" ].
+bound-folge := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "folge-" >, SYNSEM.LKEYS.KEYREL "_folge_n_rel" ].
+bound-forderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "forderungs-" >, SYNSEM.LKEYS.KEYREL "_forderung_n_rel" ].
 bound-forschungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "forschungs-" >, SYNSEM.LKEYS.KEYREL "_forschung_n_rel" ].
 bound-foto := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "foto-" >, SYNSEM.LKEYS.KEYREL "_foto_n_rel" ].
+bound-fracht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fracht-" >, SYNSEM.LKEYS.KEYREL "_fracht_n_rel" ].
 bound-fraktions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fraktions-" >, SYNSEM.LKEYS.KEYREL "_fraktion_n_rel" ].
 bound-frauen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "frauen-" >, SYNSEM.LKEYS.KEYREL "_frau_n_rel" ].
+bound-freiflächen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "freiflächen-" >, SYNSEM.LKEYS.KEYREL "_freifläche_n_rel" ].
 bound-freiheits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "freiheits-" >, SYNSEM.LKEYS.KEYREL "_freiheit_n_rel" ].
+bound-freiluft := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "freiluft-" >, SYNSEM.LKEYS.KEYREL "_freiluft_n_rel" ].
 bound-freizeit := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "freizeit-" >, SYNSEM.LKEYS.KEYREL "_freizeit_n_rel" ].
+bound-freuden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "freuden-" >, SYNSEM.LKEYS.KEYREL "_freude_n_rel" ].
 bound-freundschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "freundschafts-" >, SYNSEM.LKEYS.KEYREL "_freundschaft_n_rel" ].
 bound-friedens := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "friedens-" >, SYNSEM.LKEYS.KEYREL "_frieden_n_rel" ].
 bound-friedensnobelpreis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "friedensnobelpreis-" >, SYNSEM.LKEYS.KEYREL "_friedensnobelpreis_n_rel" ].
+bound-friedhofs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "friedhofs-" >, SYNSEM.LKEYS.KEYREL "_friedhof_n_rel" ].
+bound-front := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "front-" >, SYNSEM.LKEYS.KEYREL "_front_n_rel" ].
+bound-frucht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "frucht-" >, SYNSEM.LKEYS.KEYREL "_frucht_n_rel" ].
+bound-frühjahrs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "frühjahrs-" >, SYNSEM.LKEYS.KEYREL "_frühjahr_n_rel" ].
 bound-frühlings := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "frühlings-" >, SYNSEM.LKEYS.KEYREL "_frühling_n_rel" ].
+bound-frühstücks := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "frühstücks-" >, SYNSEM.LKEYS.KEYREL "_frühstück_n_rel" ].
+bound-funk := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "funk-" >, SYNSEM.LKEYS.KEYREL "_funk_n_rel" ].
 bound-funktions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "funktions-" >, SYNSEM.LKEYS.KEYREL "_funktion_n_rel" ].
+bound-fusions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fusions-" >, SYNSEM.LKEYS.KEYREL "_fusion_n_rel" ].
 bound-futter := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "futter-" >, SYNSEM.LKEYS.KEYREL "_futter_n_rel" ].
 bound-fuß := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fuß-" >, SYNSEM.LKEYS.KEYREL "_fuß_n_rel" ].
 bound-fußgänger := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "fußgänger-" >, SYNSEM.LKEYS.KEYREL "_fußgänger_n_rel" ].
+bound-förderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "förderungs-" >, SYNSEM.LKEYS.KEYREL "_förderung_n_rel" ].
 bound-führungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "führungs-" >, SYNSEM.LKEYS.KEYREL "_führung_n_rel" ].
+bound-fürsten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fürsten-" >, SYNSEM.LKEYS.KEYREL "_fürst_n_rel" ].
+bound-garagen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "garagen-" >, SYNSEM.LKEYS.KEYREL "_garage_n_rel" ].
 bound-garten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "garten-" >, SYNSEM.LKEYS.KEYREL "_garten_n_rel" ].
 bound-gas := bound-part-le &
@@ -372,6 +926,10 @@ bound-gastronomie := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gastronomie-" >, SYNSEM.LKEYS.KEYREL "_gastronomie_n_rel" ].
 bound-gaststätten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gaststätten-" >, SYNSEM.LKEYS.KEYREL "_gaststätte_n_rel" ].
+bound-gebets := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gebets-" >, SYNSEM.LKEYS.KEYREL "_gebet_n_rel" ].
+bound-gebiets := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gebiets-" >, SYNSEM.LKEYS.KEYREL "_gebiet_n_rel" ].
 bound-gebrauchs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gebrauchs-" >, SYNSEM.LKEYS.KEYREL "_gebrauch_n_rel" ].
 bound-geburts := bound-part-le &
@@ -380,10 +938,34 @@ bound-geburtstags := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "geburtstags-" >, SYNSEM.LKEYS.KEYREL "_geburtstag_n_rel" ].
 bound-gebäude := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gebäude-" >, SYNSEM.LKEYS.KEYREL "_gebäude_n_rel" ].
+bound-gebühren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gebühren-" >, SYNSEM.LKEYS.KEYREL "_gebühr_n_rel" ].
+bound-gedanken := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gedanken-" >, SYNSEM.LKEYS.KEYREL "_gedanke_n_rel" ].
+bound-gefahren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gefahren-" >, SYNSEM.LKEYS.KEYREL "_gefahr_n_rel" ].
+bound-gefechts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gefechts-" >, SYNSEM.LKEYS.KEYREL "_gefecht_n_rel" ].
+bound-gefährdungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gefährdungs-" >, SYNSEM.LKEYS.KEYREL "_gefährdung_n_rel" ].
+bound-gefängnis := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gefängnis-" >, SYNSEM.LKEYS.KEYREL "_gefängnis_n_rel" ].
+bound-gefühls := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gefühls-" >, SYNSEM.LKEYS.KEYREL "_gefühl_n_rel" ].
+bound-gehalts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gehalts-" >, SYNSEM.LKEYS.KEYREL "_gehalt_n_rel" ].
 bound-geheimdienst := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "geheimdienst-" >, SYNSEM.LKEYS.KEYREL "_geheimdienst_n_rel" ].
+bound-geheimhaltungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "geheimhaltungs-" >, SYNSEM.LKEYS.KEYREL "_geheimhaltung_n_rel" ].
+bound-gehirn := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gehirn-" >, SYNSEM.LKEYS.KEYREL "_gehirn_n_rel" ].
+bound-geigen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "geigen-" >, SYNSEM.LKEYS.KEYREL "_geige_n_rel" ].
 bound-geld := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "geld-" >, SYNSEM.LKEYS.KEYREL "_geld_n_rel" ].
+bound-geltungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "geltungs-" >, SYNSEM.LKEYS.KEYREL "_geltung_n_rel" ].
 bound-gemeinde := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gemeinde-" >, SYNSEM.LKEYS.KEYREL "_gemeinde_n_rel" ].
 bound-gemeinderats := bound-part-le &
@@ -396,28 +978,52 @@ bound-genehmigungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "genehmigungs-" >, SYNSEM.LKEYS.KEYREL "_genehmigung_n_rel" ].
 bound-general := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "general-" >, SYNSEM.LKEYS.KEYREL "_general_n_rel" ].
+bound-generations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "generations-" >, SYNSEM.LKEYS.KEYREL "_generation_n_rel" ].
+bound-genesungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "genesungs-" >, SYNSEM.LKEYS.KEYREL "_Genesung_n_rel" ].
+bound-genossenschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "genossenschafts-" >, SYNSEM.LKEYS.KEYREL "_Genossenschaft_n_rel" ].
 bound-genuss := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "genuss-" >, SYNSEM.LKEYS.KEYREL "_genuss_n_rel" ].
+bound-gepäck := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gepäck-" >, SYNSEM.LKEYS.KEYREL "_gepäck_n_rel" ].
+bound-gerechtigkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gerechtigkeits-" >, SYNSEM.LKEYS.KEYREL "_gerechtigkeit_n_rel" ].
 bound-gerichts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gerichts-" >, SYNSEM.LKEYS.KEYREL "_gericht_n_rel" ].
+bound-gersten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gersten-" >, SYNSEM.LKEYS.KEYREL "_gerste_n_rel" ].
 bound-geruchs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "geruchs-" >, SYNSEM.LKEYS.KEYREL "_geruch_n_rel" ].
+bound-gesangs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gesangs-" >, SYNSEM.LKEYS.KEYREL "_gesang_n_rel" ].
 bound-geschenk := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "geschenk-" >, SYNSEM.LKEYS.KEYREL "_geschenk_n_rel" ].
+bound-geschlechts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "geschlechts-" >, SYNSEM.LKEYS.KEYREL "_geschlecht_n_rel" ].
 bound-geschmacks := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "geschmacks-" >, SYNSEM.LKEYS.KEYREL "_geschmack_n_rel" ].
+bound-geschwindigkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "geschwindigkeits-" >, SYNSEM.LKEYS.KEYREL "_geschwindigkeit_n_rel" ].
 bound-geschäfts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "geschäfts-" >, SYNSEM.LKEYS.KEYREL "_geschäft_n_rel" ].
 bound-gesellschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gesellschafts-" >, SYNSEM.LKEYS.KEYREL "_gesellschaft_n_rel" ].
 bound-gesetzes := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gesetzes-" >, SYNSEM.LKEYS.KEYREL "_gesetz_n_rel" ].
+bound-gesetzgebungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gesetzgebungs-" >, SYNSEM.LKEYS.KEYREL "_gesetzgebung_n_rel" ].
 bound-gesichts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gesichts-" >, SYNSEM.LKEYS.KEYREL "_gesicht_n_rel" ].
 bound-gesprächs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gesprächs-" >, SYNSEM.LKEYS.KEYREL "_gespräch_n_rel" ].
+bound-gestaltungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gestaltungs-" >, SYNSEM.LKEYS.KEYREL "_gestaltung_n_rel" ].
 bound-gesundheits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gesundheits-" >, SYNSEM.LKEYS.KEYREL "_gesundheit_n_rel" ].
+bound-getreide := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "getreide-" >, SYNSEM.LKEYS.KEYREL "_getreide_n_rel" ].
 bound-getränke := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "getränke-" >, SYNSEM.LKEYS.KEYREL "_getränk_n_rel" ].
 bound-gewalt := bound-part-le &
@@ -428,34 +1034,86 @@ bound-gewerbesteuer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gewerbesteuer-" >, SYNSEM.LKEYS.KEYREL "_gewerbesteuer_n_rel" ].
 bound-gewerkschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gewerkschafts-" >, SYNSEM.LKEYS.KEYREL "_gewerkschaft_n_rel" ].
+bound-gewichts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gewichts-" >, SYNSEM.LKEYS.KEYREL "_gewicht_n_rel" ].
 bound-gewinn := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gewinn-" >, SYNSEM.LKEYS.KEYREL "_gewinn_n_rel" ].
 bound-gewässer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gewässer-" >, SYNSEM.LKEYS.KEYREL "_gewässer_n_rel" ].
+bound-gift := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gift-" >, SYNSEM.LKEYS.KEYREL "_gift_n_rel" ].
+bound-gitarren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gitarren-" >, SYNSEM.LKEYS.KEYREL "_gitarre_n_rel" ].
 bound-glas := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "glas-" >, SYNSEM.LKEYS.KEYREL "_glas-substance_n_rel" ].
 bound-glaubens := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "glaubens-" >, SYNSEM.LKEYS.KEYREL "_glauben_n_rel" ].
+bound-gleichbehandlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gleichbehandlungs-" >, SYNSEM.LKEYS.KEYREL "_gleichbehandlung_n_rel" ].
+bound-gleichheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gleichheits-" >, SYNSEM.LKEYS.KEYREL "_gleichheit_n_rel" ].
+bound-gleichstellungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gleichstellungs-" >, SYNSEM.LKEYS.KEYREL "_gleichstellung_n_rel" ].
+bound-gleis := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gleis-" >, SYNSEM.LKEYS.KEYREL "_gleis_n_rel" ].
+bound-gletscher := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gletscher-" >, SYNSEM.LKEYS.KEYREL "_gletscher_n_rel" ].
+bound-glücks := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "glücks-" >, SYNSEM.LKEYS.KEYREL "_glück_n_rel" ].
+bound-glücksspiel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "glücksspiel-" >, SYNSEM.LKEYS.KEYREL "_glücksspiel_n_rel" ].
 bound-gold := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gold-" >, SYNSEM.LKEYS.KEYREL "_gold_n_rel" ].
+bound-golf := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "golf-" >, SYNSEM.LKEYS.KEYREL "_golf_n_rel" ].
+bound-grabungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "grabungs-" >, SYNSEM.LKEYS.KEYREL "_grabung_n_rel" ].
+bound-grafen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "grafen-" >, SYNSEM.LKEYS.KEYREL "_graf_n_rel" ].
 bound-grafik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "grafik-" >, SYNSEM.LKEYS.KEYREL "_grafik_n_rel" ].
 bound-grammatik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "grammatik-" >, SYNSEM.LKEYS.KEYREL "_grammatik_n_rel" ].
+bound-gras := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gras-" >, SYNSEM.LKEYS.KEYREL "_gras_n_rel" ].
 bound-grund := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "grund-" >, SYNSEM.LKEYS.KEYREL "_grund_n_rel" ].
 bound-grundgesetz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "grundgesetz-" >, SYNSEM.LKEYS.KEYREL "_grundgesetz_n_rel" ].
 bound-grundsatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "grundsatz-" >, SYNSEM.LKEYS.KEYREL "_grundsatz_n_rel" ].
+bound-grundstücks := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "grundstücks-" >, SYNSEM.LKEYS.KEYREL "_grundstück_n_rel" ].
+bound-grundversorgungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "grundversorgungs-" >, SYNSEM.LKEYS.KEYREL "_Grundversorgung_n_rel" ].
 bound-gruppen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gruppen-" >, SYNSEM.LKEYS.KEYREL "_gruppe_n_rel" ].
+bound-größen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "größen-" >, SYNSEM.LKEYS.KEYREL "_größe_n_rel" ].
+bound-gründer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gründer-" >, SYNSEM.LKEYS.KEYREL "_gründer_n_rel" ].
+bound-gründungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gründungs-" >, SYNSEM.LKEYS.KEYREL "_gründung_n_rel" ].
 bound-grünflächen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "grünflächen-" >, SYNSEM.LKEYS.KEYREL "_grünfläche_n_rel" ].
 bound-gummi := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gummi-" >, SYNSEM.LKEYS.KEYREL "_gummi_n_rel" ].
+bound-gurken := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gurken-" >, SYNSEM.LKEYS.KEYREL "_gurke_n_rel" ].
 bound-haar := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "haar-" >, SYNSEM.LKEYS.KEYREL "_haar_n_rel" ].
+bound-hafen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hafen-" >, SYNSEM.LKEYS.KEYREL "_hafen_n_rel" ].
+bound-haftungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "haftungs-" >, SYNSEM.LKEYS.KEYREL "_haftung_n_rel" ].
+bound-hallen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hallen-" >, SYNSEM.LKEYS.KEYREL "_halle_n_rel" ].
+bound-haltbarkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "haltbarkeits-" >, SYNSEM.LKEYS.KEYREL "_haltbarkeit_n_rel" ].
+bound-haltestellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "haltestellen-" >, SYNSEM.LKEYS.KEYREL "_haltestelle_n_rel" ].
+bound-haltungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "haltungs-" >, SYNSEM.LKEYS.KEYREL "_haltung_n_rel" ].
 bound-hand := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "hand-" >, SYNSEM.LKEYS.KEYREL "_hand_n_rel" ].
 bound-handball := bound-part-le &
@@ -468,6 +1126,10 @@ bound-handwerk := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "handwerk-" >, SYNSEM.LKEYS.KEYREL "_handwerk_n_rel" ].
 bound-handy := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "handy-" >, SYNSEM.LKEYS.KEYREL "_handy_n_rel" ].
+bound-hasen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hasen-" >, SYNSEM.LKEYS.KEYREL "_hase_n_rel" ].
+bound-hass := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hass-" >, SYNSEM.LKEYS.KEYREL "_hass_n_rel" ].
 bound-haupt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "haupt-" >, SYNSEM.LKEYS.KEYREL "_haupt_n_rel" ].
 bound-haus := bound-part-le &
@@ -482,22 +1144,60 @@ bound-haustür := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "haustür-" >, SYNSEM.LKEYS.KEYREL "_haustür_n_rel" ].
 bound-haut := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "haut-" >, SYNSEM.LKEYS.KEYREL "_haut_n_rel" ].
+bound-hebammen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hebammen-" >, SYNSEM.LKEYS.KEYREL "_hebamme_n_rel" ].
+bound-heilungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "heilungs-" >, SYNSEM.LKEYS.KEYREL "_heilung_n_rel" ].
+bound-heim := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "heim-" >, SYNSEM.LKEYS.KEYREL "_heim_n_rel" ].
 bound-heimat := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "heimat-" >, SYNSEM.LKEYS.KEYREL "_heimat_n_rel" ].
 bound-heizungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "heizungs-" >, SYNSEM.LKEYS.KEYREL "_heizung_n_rel" ].
+bound-helden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "helden-" >, SYNSEM.LKEYS.KEYREL "_held_n_rel" ].
 bound-herbst := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "herbst-" >, SYNSEM.LKEYS.KEYREL "_herbst_n_rel" ].
+bound-herrschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "herrschafts-" >, SYNSEM.LKEYS.KEYREL "_herrschaft_n_rel" ].
+bound-herstellungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "herstellungs-" >, SYNSEM.LKEYS.KEYREL "_herstellung_n_rel" ].
 bound-herz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "herz-" >, SYNSEM.LKEYS.KEYREL "_herz_n_rel" ].
+bound-hexen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hexen-" >, SYNSEM.LKEYS.KEYREL "_Hexe_n_rel" ].
+bound-hilfeleistungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hilfeleistungs-" >, SYNSEM.LKEYS.KEYREL "_Hilfeleistung_n_rel" ].
 bound-hilfs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "hilfs-" >, SYNSEM.LKEYS.KEYREL "_hilfe_n_rel" ].
+bound-hirn := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hirn-" >, SYNSEM.LKEYS.KEYREL "_hirn_n_rel" ].
+bound-historien := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "historien-" >, SYNSEM.LKEYS.KEYREL "_historie_n_rel" ].
+bound-hitze := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hitze-" >, SYNSEM.LKEYS.KEYREL "_hitze_n_rel" ].
 bound-hobby := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "hobby-" >, SYNSEM.LKEYS.KEYREL "_hobby_n_rel" ].
+bound-hochleistungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hochleistungs-" >, SYNSEM.LKEYS.KEYREL "_hochleistung_n_rel" ].
+bound-hochspannungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hochspannungs-" >, SYNSEM.LKEYS.KEYREL "_hochspannung_n_rel" ].
+bound-hochwasser := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hochwasser-" >, SYNSEM.LKEYS.KEYREL "_hochwasser_n_rel" ].
 bound-hochzeits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "hochzeits-" >, SYNSEM.LKEYS.KEYREL "_hochzeit_n_rel" ].
+bound-hoffnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hoffnungs-" >, SYNSEM.LKEYS.KEYREL "_hoffnung_n_rel" ].
 bound-holz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "holz-" >, SYNSEM.LKEYS.KEYREL "_holz_n_rel" ].
+bound-horn := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "horn-" >, SYNSEM.LKEYS.KEYREL "_horn_n_rel" ].
+bound-horror := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "horror-" >, SYNSEM.LKEYS.KEYREL "_horror_n_rel" ].
+bound-hosen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hosen-" >, SYNSEM.LKEYS.KEYREL "_hose_n_rel" ].
+bound-hospitalisierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hospitalisierungs-" >, SYNSEM.LKEYS.KEYREL "_hospitalisierung_n_rel" ].
 bound-hotel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "hotel-" >, SYNSEM.LKEYS.KEYREL "_hotel_n_rel" ].
 bound-hund := bound-part-le &
@@ -506,58 +1206,146 @@ bound-hunde := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "hunde-" >, SYNSEM.LKEYS.KEYREL "_hund_n_rel" ].
 bound-hygiene := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "hygiene-" >, SYNSEM.LKEYS.KEYREL "_hygiene_n_rel" ].
+bound-höhen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "höhen-" >, SYNSEM.LKEYS.KEYREL "_höhe_n_rel" ].
+bound-höhlen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "höhlen-" >, SYNSEM.LKEYS.KEYREL "_höhle_n_rel" ].
+bound-höllen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "höllen-" >, SYNSEM.LKEYS.KEYREL "_hölle_n_rel" ].
+bound-hürden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hürden-" >, SYNSEM.LKEYS.KEYREL "_Hürde_n_rel" ].
+bound-hütten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hütten-" >, SYNSEM.LKEYS.KEYREL "_hütte_n_rel" ].
+bound-ideen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ideen-" >, SYNSEM.LKEYS.KEYREL "_idee_n_rel" ].
+bound-identifikations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "identifikations-" >, SYNSEM.LKEYS.KEYREL "_Identifikation_n_rel" ].
+bound-identitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "identitäts-" >, SYNSEM.LKEYS.KEYREL "_identität_n_rel" ].
 bound-immobilien := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "immobilien-" >, SYNSEM.LKEYS.KEYREL "_immobilie_n_rel" ].
+bound-immunitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "immunitäts-" >, SYNSEM.LKEYS.KEYREL "_Immunität_n_rel" ].
+bound-impfstoff := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "impfstoff-" >, SYNSEM.LKEYS.KEYREL "_impfstoff_n_rel" ].
+bound-import := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "import-" >, SYNSEM.LKEYS.KEYREL "_import_n_rel" ].
+bound-improvisations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "improvisations-" >, SYNSEM.LKEYS.KEYREL "_improvisation_n_rel" ].
 bound-industrie := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "industrie-" >, SYNSEM.LKEYS.KEYREL "_industrie_n_rel" ].
 bound-infektions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "infektions-" >, SYNSEM.LKEYS.KEYREL "_infektion_n_rel" ].
 bound-informations := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "informations-" >, SYNSEM.LKEYS.KEYREL "_information_n_rel" ].
+bound-infrastruktur := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "infrastruktur-" >, SYNSEM.LKEYS.KEYREL "_infrastruktur_n_rel" ].
+bound-inhalts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "inhalts-" >, SYNSEM.LKEYS.KEYREL "_inhalt_n_rel" ].
+bound-inlands := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "inlands-" >, SYNSEM.LKEYS.KEYREL "_inland_n_rel" ].
+bound-innenstadt := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "innenstadt-" >, SYNSEM.LKEYS.KEYREL "_innenstadt_n_rel" ].
 bound-innovations := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "innovations-" >, SYNSEM.LKEYS.KEYREL "_innovation_n_rel" ].
+bound-insekten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "insekten-" >, SYNSEM.LKEYS.KEYREL "_Insekt_n_rel" ].
 bound-insel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "insel-" >, SYNSEM.LKEYS.KEYREL "_insel_n_rel" ].
+bound-inseraten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "inseraten-" >, SYNSEM.LKEYS.KEYREL "_inserat_n_rel" ].
+bound-insolvenz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "insolvenz-" >, SYNSEM.LKEYS.KEYREL "_insolvenz_n_rel" ].
+bound-inspektions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "inspektions-" >, SYNSEM.LKEYS.KEYREL "_inspektion_n_rel" ].
+bound-installations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "installations-" >, SYNSEM.LKEYS.KEYREL "_installation_n_rel" ].
+bound-instrumenten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "instrumenten-" >, SYNSEM.LKEYS.KEYREL "_instrument_n_rel" ].
 bound-integrations := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "integrations-" >, SYNSEM.LKEYS.KEYREL "_integration_n_rel" ].
 bound-interessen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "interessen-" >, SYNSEM.LKEYS.KEYREL "_interesse_n_rel" ].
 bound-internet := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "internet-" >, SYNSEM.LKEYS.KEYREL "_internet_n_rel" ].
+bound-interpretations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "interpretations-" >, SYNSEM.LKEYS.KEYREL "_interpretation_n_rel" ].
+bound-interventions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "interventions-" >, SYNSEM.LKEYS.KEYREL "_intervention_n_rel" ].
 bound-investitions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "investitions-" >, SYNSEM.LKEYS.KEYREL "_investition_n_rel" ].
 bound-investment := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "investment-" >, SYNSEM.LKEYS.KEYREL "_investment_n_rel" ].
+bound-investoren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "investoren-" >, SYNSEM.LKEYS.KEYREL "_investor_n_rel" ].
 bound-isolations := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "isolations-" >, SYNSEM.LKEYS.KEYREL "_isolation_n_rel" ].
 bound-jagd := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "jagd-" >, SYNSEM.LKEYS.KEYREL "_jagd_n_rel" ].
 bound-jahres := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "jahres-" >, SYNSEM.LKEYS.KEYREL "_jahr_n_rel" ].
+bound-jazz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "jazz-" >, SYNSEM.LKEYS.KEYREL "_jazz_n_rel" ].
+bound-journalisten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "journalisten-" >, SYNSEM.LKEYS.KEYREL "_journalist_n_rel" ].
+bound-jubiläums := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "jubiläums-" >, SYNSEM.LKEYS.KEYREL "_jubiläum_n_rel" ].
+bound-juden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "juden-" >, SYNSEM.LKEYS.KEYREL "_jude_n_rel" ].
 bound-jugend := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "jugend-" >, SYNSEM.LKEYS.KEYREL "_jugend_n_rel" ].
+bound-junioren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "junioren-" >, SYNSEM.LKEYS.KEYREL "_junior_n_rel" ].
 bound-justiz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "justiz-" >, SYNSEM.LKEYS.KEYREL "_justiz_n_rel" ].
 bound-kabel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kabel-" >, SYNSEM.LKEYS.KEYREL "_kabel_n_rel" ].
+bound-kabinen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kabinen-" >, SYNSEM.LKEYS.KEYREL "_kabine_n_rel" ].
+bound-kabinetts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kabinetts-" >, SYNSEM.LKEYS.KEYREL "_kabinett_n_rel" ].
+bound-kader := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kader-" >, SYNSEM.LKEYS.KEYREL "_kader_n_rel" ].
 bound-kaffee := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kaffee-" >, SYNSEM.LKEYS.KEYREL "_kaffee_n_rel" ].
+bound-kaiser := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kaiser-" >, SYNSEM.LKEYS.KEYREL "_kaiser_n_rel" ].
+bound-kalorien := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kalorien-" >, SYNSEM.LKEYS.KEYREL "_Kalorie_n_rel" ].
+bound-kamera := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kamera-" >, SYNSEM.LKEYS.KEYREL "_kamera_n_rel" ].
+bound-kammer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kammer-" >, SYNSEM.LKEYS.KEYREL "_kammer_n_rel" ].
+bound-kampagnen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kampagnen-" >, SYNSEM.LKEYS.KEYREL "_kampagne_n_rel" ].
 bound-kampf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kampf-" >, SYNSEM.LKEYS.KEYREL "_kampf_n_rel" ].
 bound-kanal := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kanal-" >, SYNSEM.LKEYS.KEYREL "_kanal_n_rel" ].
+bound-kandidaten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kandidaten-" >, SYNSEM.LKEYS.KEYREL "_kandidat_n_rel" ].
 bound-kantinen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kantinen-" >, SYNSEM.LKEYS.KEYREL "_kantine_n_rel" ].
+bound-kapazitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kapazitäts-" >, SYNSEM.LKEYS.KEYREL "_kapazität_n_rel" ].
 bound-kapital := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kapital-" >, SYNSEM.LKEYS.KEYREL "_kapital_n_rel" ].
 bound-kapitalanlage := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kapitalanlage-" >, SYNSEM.LKEYS.KEYREL "_Kapitalanlage_n_rel" ].
 bound-kapitalmarkt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kapitalmarkt-" >, SYNSEM.LKEYS.KEYREL "_kapitalmarkt_n_rel" ].
+bound-karriere := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "karriere-" >, SYNSEM.LKEYS.KEYREL "_karriere_n_rel" ].
 bound-karten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "karten-" >, SYNSEM.LKEYS.KEYREL "_karte_n_rel" ].
 bound-kartenspiel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kartenspiel-" >, SYNSEM.LKEYS.KEYREL "_Kartenspiel_n_rel" ].
+bound-kartoffel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kartoffel-" >, SYNSEM.LKEYS.KEYREL "_kartoffel_n_rel" ].
+bound-kasernen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kasernen-" >, SYNSEM.LKEYS.KEYREL "_kaserne_n_rel" ].
+bound-kastanien := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kastanien-" >, SYNSEM.LKEYS.KEYREL "_kastanie_n_rel" ].
 bound-katastrophen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "katastrophen-" >, SYNSEM.LKEYS.KEYREL "_katastrophe_n_rel" ].
 bound-katzen := bound-part-le &
@@ -568,8 +1356,14 @@ bound-kern := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kern-" >, SYNSEM.LKEYS.KEYREL "_kern_n_rel" ].
 bound-kernkraft := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kernkraft-" >, SYNSEM.LKEYS.KEYREL "_kernkraft_n_rel" ].
+bound-kerzen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kerzen-" >, SYNSEM.LKEYS.KEYREL "_kerze_n_rel" ].
+bound-ketten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ketten-" >, SYNSEM.LKEYS.KEYREL "_kette_n_rel" ].
 bound-kinder := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kinder-" >, SYNSEM.LKEYS.KEYREL "_kind_n_rel" ].
+bound-kinderbetreuungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kinderbetreuungs-" >, SYNSEM.LKEYS.KEYREL "_kinderbetreuung_n_rel" ].
 bound-kinderbuch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kinderbuch-" >, SYNSEM.LKEYS.KEYREL "_kinderbuch_n_rel" ].
 bound-kindergarten := bound-part-le &
@@ -580,6 +1374,8 @@ bound-kinderwagen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kinderwagen-" >, SYNSEM.LKEYS.KEYREL "_kinderwagen_n_rel" ].
 bound-kinderzimmer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kinderzimmer-" >, SYNSEM.LKEYS.KEYREL "_Kinderzimmer_n_rel" ].
+bound-kindheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kindheits-" >, SYNSEM.LKEYS.KEYREL "_kindheit_n_rel" ].
 bound-kino := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kino-" >, SYNSEM.LKEYS.KEYREL "_kino_n_rel" ].
 bound-kirchen := bound-part-le &
@@ -590,38 +1386,86 @@ bound-kirsch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kirsch-" >, SYNSEM.LKEYS.KEYREL "_kirsche_n_rel" ].
 bound-klage := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "klage-" >, SYNSEM.LKEYS.KEYREL "_klage_n_rel" ].
+bound-klang := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "klang-" >, SYNSEM.LKEYS.KEYREL "_klang_n_rel" ].
+bound-klassen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "klassen-" >, SYNSEM.LKEYS.KEYREL "_klasse-n_n_rel" ].
+bound-klavier := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "klavier-" >, SYNSEM.LKEYS.KEYREL "_klavier_n_rel" ].
+bound-kleidungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kleidungs-" >, SYNSEM.LKEYS.KEYREL "_kleidung_n_rel" ].
 bound-klima := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "klima-" >, SYNSEM.LKEYS.KEYREL "_klima_n_rel" ].
 bound-klimaschutz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "klimaschutz-" >, SYNSEM.LKEYS.KEYREL "_klimaschutz_n_rel" ].
+bound-klinik := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "klinik-" >, SYNSEM.LKEYS.KEYREL "_klinik_n_rel" ].
+bound-kloster := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kloster-" >, SYNSEM.LKEYS.KEYREL "_kloster_n_rel" ].
 bound-klub := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "klub-" >, SYNSEM.LKEYS.KEYREL "_klub_n_rel" ].
+bound-kneipen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kneipen-" >, SYNSEM.LKEYS.KEYREL "_kneipe_n_rel" ].
+bound-knochen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "knochen-" >, SYNSEM.LKEYS.KEYREL "_knochen_n_rel" ].
 bound-koalitions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "koalitions-" >, SYNSEM.LKEYS.KEYREL "_koalition_n_rel" ].
 bound-koch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "koch-" >, SYNSEM.LKEYS.KEYREL "_koch_n_rel" ].
 bound-kohle := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kohle-" >, SYNSEM.LKEYS.KEYREL "_kohle_n_rel" ].
+bound-kohlen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kohlen-" >, SYNSEM.LKEYS.KEYREL "_kohle_n_rel" ].
+bound-kollisions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kollisions-" >, SYNSEM.LKEYS.KEYREL "_kollision_n_rel" ].
+bound-kombinations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kombinations-" >, SYNSEM.LKEYS.KEYREL "_kombination_n_rel" ].
+bound-kommissions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kommissions-" >, SYNSEM.LKEYS.KEYREL "_kommission_n_rel" ].
 bound-kommunikations := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kommunikations-" >, SYNSEM.LKEYS.KEYREL "_kommunikation_n_rel" ].
+bound-kompetenz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kompetenz-" >, SYNSEM.LKEYS.KEYREL "_kompetenz_n_rel" ].
 bound-konferenz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "konferenz-" >, SYNSEM.LKEYS.KEYREL "_konferenz_n_rel" ].
 bound-konflikt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "konflikt-" >, SYNSEM.LKEYS.KEYREL "_konflikt_n_rel" ].
 bound-kongress := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kongress-" >, SYNSEM.LKEYS.KEYREL "_kongress_n_rel" ].
+bound-konjunktur := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "konjunktur-" >, SYNSEM.LKEYS.KEYREL "_konjunktur_n_rel" ].
 bound-konkurrenz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "konkurrenz-" >, SYNSEM.LKEYS.KEYREL "_konkurrenz_n_rel" ].
+bound-konsolen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "konsolen-" >, SYNSEM.LKEYS.KEYREL "_konsole_n_rel" ].
+bound-konsolidierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "konsolidierungs-" >, SYNSEM.LKEYS.KEYREL "_konsolidierung_n_rel" ].
+bound-konstruktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "konstruktions-" >, SYNSEM.LKEYS.KEYREL "_konstruktion_n_rel" ].
 bound-konsum := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "konsum-" >, SYNSEM.LKEYS.KEYREL "_konsum_n_rel" ].
+bound-konsumenten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "konsumenten-" >, SYNSEM.LKEYS.KEYREL "_konsument_n_rel" ].
+bound-kontakt := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kontakt-" >, SYNSEM.LKEYS.KEYREL "_kontakt_n_rel" ].
 bound-konto := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "konto-" >, SYNSEM.LKEYS.KEYREL "_konto_n_rel" ].
 bound-kontroll := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kontroll-" >, SYNSEM.LKEYS.KEYREL "_kontrolle_n_rel" ].
+bound-konzentrations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "konzentrations-" >, SYNSEM.LKEYS.KEYREL "_konzentration_n_rel" ].
 bound-konzern := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "konzern-" >, SYNSEM.LKEYS.KEYREL "_konzern_n_rel" ].
 bound-konzert := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "konzert-" >, SYNSEM.LKEYS.KEYREL "_konzert_n_rel" ].
+bound-konzessions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "konzessions-" >, SYNSEM.LKEYS.KEYREL "_konzession_n_rel" ].
+bound-kooperations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kooperations-" >, SYNSEM.LKEYS.KEYREL "_kooperation_n_rel" ].
+bound-koordinations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "koordinations-" >, SYNSEM.LKEYS.KEYREL "_koordination_n_rel" ].
+bound-koordinierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "koordinierungs-" >, SYNSEM.LKEYS.KEYREL "_koordinierung_n_rel" ].
 bound-kopf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kopf-" >, SYNSEM.LKEYS.KEYREL "_kopf_n_rel" ].
 bound-korruptions := bound-part-le &
@@ -630,20 +1474,44 @@ bound-kosmetik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kosmetik-" >, SYNSEM.LKEYS.KEYREL "_kosmetik_n_rel" ].
 bound-kosten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kosten-" >, SYNSEM.LKEYS.KEYREL "_kosten_n-n_rel" ].
+bound-kraft := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kraft-" >, SYNSEM.LKEYS.KEYREL "_kraft-n_n_rel" ].
+bound-kraftstoff := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kraftstoff-" >, SYNSEM.LKEYS.KEYREL "_Kraftstoff_n_rel" ].
+bound-kraftwerks := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kraftwerks-" >, SYNSEM.LKEYS.KEYREL "_kraftwerk_n_rel" ].
 bound-krankenhaus := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "krankenhaus-" >, SYNSEM.LKEYS.KEYREL "_krankenhaus_n_rel" ].
+bound-krankheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "krankheits-" >, SYNSEM.LKEYS.KEYREL "_krankheit_n_rel" ].
+bound-krebs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "krebs-" >, SYNSEM.LKEYS.KEYREL "_krebs_n_rel" ].
 bound-kredit := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kredit-" >, SYNSEM.LKEYS.KEYREL "_kredit_n_rel" ].
+bound-kreditkarten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kreditkarten-" >, SYNSEM.LKEYS.KEYREL "_kreditkarte_n_rel" ].
 bound-kreis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kreis-" >, SYNSEM.LKEYS.KEYREL "_kreis_n_rel" ].
 bound-kreislauf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kreislauf-" >, SYNSEM.LKEYS.KEYREL "_kreislauf_n_rel" ].
+bound-kreuzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kreuzungs-" >, SYNSEM.LKEYS.KEYREL "_kreuzung_n_rel" ].
 bound-kriegs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kriegs-" >, SYNSEM.LKEYS.KEYREL "_krieg_n_rel" ].
+bound-kriminalitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kriminalitäts-" >, SYNSEM.LKEYS.KEYREL "_kriminalität_n_rel" ].
+bound-krippen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "krippen-" >, SYNSEM.LKEYS.KEYREL "_krippe_n_rel" ].
 bound-krisen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "krisen-" >, SYNSEM.LKEYS.KEYREL "_krise_n_rel" ].
+bound-kryptowährungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kryptowährungs-" >, SYNSEM.LKEYS.KEYREL "_kryptowährung_n_rel" ].
 bound-kräuter := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kräuter-" >, SYNSEM.LKEYS.KEYREL "_kraut_n_rel" ].
+bound-kugel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kugel-" >, SYNSEM.LKEYS.KEYREL "_kugel_n_rel" ].
+bound-kult := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kult-" >, SYNSEM.LKEYS.KEYREL "_kult_n_rel" ].
 bound-kultur := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kultur-" >, SYNSEM.LKEYS.KEYREL "_kultur_n_rel" ].
 bound-kunden := bound-part-le &
@@ -652,68 +1520,144 @@ bound-kunst := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kunst-" >, SYNSEM.LKEYS.KEYREL "_kunst_n_rel" ].
 bound-kunststoff := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kunststoff-" >, SYNSEM.LKEYS.KEYREL "_kunststoff_n_rel" ].
+bound-kupfer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kupfer-" >, SYNSEM.LKEYS.KEYREL "_Kupfer_n_rel" ].
+bound-kurden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kurden-" >, SYNSEM.LKEYS.KEYREL "_Kurde_n_rel" ].
 bound-kurs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kurs-" >, SYNSEM.LKEYS.KEYREL "_kurs_n_rel" ].
+bound-kurven := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kurven-" >, SYNSEM.LKEYS.KEYREL "_kurve_n_rel" ].
+bound-kälte := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kälte-" >, SYNSEM.LKEYS.KEYREL "_kälte_n_rel" ].
 bound-körper := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "körper-" >, SYNSEM.LKEYS.KEYREL "_körper_n_rel" ].
 bound-küchen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "küchen-" >, SYNSEM.LKEYS.KEYREL "_küche_n_rel" ].
+bound-kündigungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "kündigungs-" >, SYNSEM.LKEYS.KEYREL "_kündigung_n_rel" ].
 bound-künstler := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "künstler-" >, SYNSEM.LKEYS.KEYREL "_künstler_n_rel" ].
 bound-küsten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "küsten-" >, SYNSEM.LKEYS.KEYREL "_küste_n_rel" ].
+bound-labor := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "labor-" >, SYNSEM.LKEYS.KEYREL "_labor_n_rel" ].
 bound-laden := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "laden-" >, SYNSEM.LKEYS.KEYREL "_laden-n_n_rel" ].
+bound-ladungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ladungs-" >, SYNSEM.LKEYS.KEYREL "_ladung_n_rel" ].
 bound-lager := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lager-" >, SYNSEM.LKEYS.KEYREL "_lager_n_rel" ].
+bound-laien := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "laien-" >, SYNSEM.LKEYS.KEYREL "_laie_n_rel" ].
 bound-land := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "land-" >, SYNSEM.LKEYS.KEYREL "_land_n_rel" ].
 bound-landes := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "landes-" >, SYNSEM.LKEYS.KEYREL "_land_n_rel" ].
 bound-landschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "landschafts-" >, SYNSEM.LKEYS.KEYREL "_landschaft_n_rel" ].
+bound-landtags := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "landtags-" >, SYNSEM.LKEYS.KEYREL "_landtag_n_rel" ].
 bound-landwirtschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "landwirtschafts-" >, SYNSEM.LKEYS.KEYREL "_landwirtschaft_n_rel" ].
+bound-laser := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "laser-" >, SYNSEM.LKEYS.KEYREL "_laser_n_rel" ].
+bound-lasten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lasten-" >, SYNSEM.LKEYS.KEYREL "_last_n_rel" ].
+bound-laternen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "laternen-" >, SYNSEM.LKEYS.KEYREL "_laterne_n_rel" ].
+bound-lawinen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lawinen-" >, SYNSEM.LKEYS.KEYREL "_Lawine_n_rel" ].
 bound-lebens := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lebens-" >, SYNSEM.LKEYS.KEYREL "_leben_n_rel" ].
 bound-lebensmittel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lebensmittel-" >, SYNSEM.LKEYS.KEYREL "_lebensmittel_n_rel" ].
+bound-leder := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "leder-" >, SYNSEM.LKEYS.KEYREL "_leder_n_rel" ].
 bound-lehrer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lehrer-" >, SYNSEM.LKEYS.KEYREL "_lehrer_n_rel" ].
 bound-lehrerinnen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lehrerinnen-" >, SYNSEM.LKEYS.KEYREL "_lehrerin_n_rel" ].
+bound-lehrlings := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lehrlings-" >, SYNSEM.LKEYS.KEYREL "_lehrling_n_rel" ].
+bound-leichen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "leichen-" >, SYNSEM.LKEYS.KEYREL "_leiche_n_rel" ].
 bound-leistungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "leistungs-" >, SYNSEM.LKEYS.KEYREL "_leistung_n_rel" ].
+bound-leitungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "leitungs-" >, SYNSEM.LKEYS.KEYREL "_leitung_n_rel" ].
+bound-lenkungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lenkungs-" >, SYNSEM.LKEYS.KEYREL "_lenkung_n_rel" ].
+bound-lerchen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lerchen-" >, SYNSEM.LKEYS.KEYREL "_lerche_n_rel" ].
 bound-lesben := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lesben-" >, SYNSEM.LKEYS.KEYREL "_lesbe_n_rel" ].
 bound-licht := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "licht-" >, SYNSEM.LKEYS.KEYREL "_licht_n_rel" ].
 bound-liebes := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "liebes-" >, SYNSEM.LKEYS.KEYREL "_liebe_n_rel" ].
+bound-lieferketten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lieferketten-" >, SYNSEM.LKEYS.KEYREL "_lieferkette_n_rel" ].
+bound-liegenschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "liegenschafts-" >, SYNSEM.LKEYS.KEYREL "_liegenschaft_n_rel" ].
+bound-liga := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "liga-" >, SYNSEM.LKEYS.KEYREL "_liga_n_rel" ].
+bound-linien := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "linien-" >, SYNSEM.LKEYS.KEYREL "_linie_n_rel" ].
+bound-linsen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "linsen-" >, SYNSEM.LKEYS.KEYREL "_linse_n_rel" ].
+bound-liquiditäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "liquiditäts-" >, SYNSEM.LKEYS.KEYREL "_Liquidität_n_rel" ].
+bound-listen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "listen-" >, SYNSEM.LKEYS.KEYREL "_liste_n_rel" ].
 bound-literatur := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "literatur-" >, SYNSEM.LKEYS.KEYREL "_literatur_n_rel" ].
+bound-lizenz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lizenz-" >, SYNSEM.LKEYS.KEYREL "_lizenz_n_rel" ].
+bound-lockerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lockerungs-" >, SYNSEM.LKEYS.KEYREL "_Lockerung_n_rel" ].
 bound-logistik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "logistik-" >, SYNSEM.LKEYS.KEYREL "_logistik_n_rel" ].
 bound-lohn := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lohn-" >, SYNSEM.LKEYS.KEYREL "_lohn_n_rel" ].
 bound-luft := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "luft-" >, SYNSEM.LKEYS.KEYREL "_luft_n_rel" ].
+bound-lungen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lungen-" >, SYNSEM.LKEYS.KEYREL "_Lunge_n_rel" ].
 bound-luxus := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "luxus-" >, SYNSEM.LKEYS.KEYREL "_luxus_n_rel" ].
 bound-lärm := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lärm-" >, SYNSEM.LKEYS.KEYREL "_lärm_n_rel" ].
+bound-lösungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lösungs-" >, SYNSEM.LKEYS.KEYREL "_lösung_n_rel" ].
+bound-löwen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "löwen-" >, SYNSEM.LKEYS.KEYREL "_löwe_n_rel" ].
+bound-lüftungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lüftungs-" >, SYNSEM.LKEYS.KEYREL "_lüftung_n_rel" ].
+bound-lügen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lügen-" >, SYNSEM.LKEYS.KEYREL "_lüge_n_rel" ].
 bound-macht := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "macht-" >, SYNSEM.LKEYS.KEYREL "_macht_n_rel" ].
+bound-magistrats := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "magistrats-" >, SYNSEM.LKEYS.KEYREL "_magistrat_n_rel" ].
 bound-mail := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mail-" >, SYNSEM.LKEYS.KEYREL "_mail_n_rel" ].
 bound-management := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "management-" >, SYNSEM.LKEYS.KEYREL "_management_n_rel" ].
+bound-mannschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mannschafts-" >, SYNSEM.LKEYS.KEYREL "_mannschaft_n_rel" ].
+bound-marionetten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "marionetten-" >, SYNSEM.LKEYS.KEYREL "_Marionette_n_rel" ].
 bound-marken := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "marken-" >, SYNSEM.LKEYS.KEYREL "_marke_n_rel" ].
 bound-marketing := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "marketing-" >, SYNSEM.LKEYS.KEYREL "_marketing_n_rel" ].
+bound-markierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "markierungs-" >, SYNSEM.LKEYS.KEYREL "_markierung_n_rel" ].
 bound-markt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "markt-" >, SYNSEM.LKEYS.KEYREL "_markt_n_rel" ].
+bound-marktforschungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "marktforschungs-" >, SYNSEM.LKEYS.KEYREL "_marktforschung_n_rel" ].
 bound-maschinen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "maschinen-" >, SYNSEM.LKEYS.KEYREL "_maschine_n_rel" ].
 bound-masken := bound-part-le &
@@ -722,50 +1666,102 @@ bound-massen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "massen-" >, SYNSEM.LKEYS.KEYREL "_masse_n_rel" ].
 bound-material := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "material-" >, SYNSEM.LKEYS.KEYREL "_material_n_rel" ].
+bound-matratzen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "matratzen-" >, SYNSEM.LKEYS.KEYREL "_Matratze_n_rel" ].
+bound-maßnahmen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "maßnahmen-" >, SYNSEM.LKEYS.KEYREL "_maßnahme_n_rel" ].
+bound-medaillen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "medaillen-" >, SYNSEM.LKEYS.KEYREL "_medaille_n_rel" ].
 bound-medien := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "medien-" >, SYNSEM.LKEYS.KEYREL "_medium_n_rel" ].
+bound-medikamenten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "medikamenten-" >, SYNSEM.LKEYS.KEYREL "_medikament_n_rel" ].
 bound-medizin := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "medizin-" >, SYNSEM.LKEYS.KEYREL "_medizin_n_rel" ].
 bound-meeres := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "meeres-" >, SYNSEM.LKEYS.KEYREL "_meer_n_rel" ].
+bound-mehrheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mehrheits-" >, SYNSEM.LKEYS.KEYREL "_mehrheit_n_rel" ].
 bound-meinungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "meinungs-" >, SYNSEM.LKEYS.KEYREL "_meinung_n_rel" ].
 bound-meister := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "meister-" >, SYNSEM.LKEYS.KEYREL "_meister_n_rel" ].
+bound-meisterschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "meisterschafts-" >, SYNSEM.LKEYS.KEYREL "_meisterschaft_n_rel" ].
 bound-meldungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "meldungs-" >, SYNSEM.LKEYS.KEYREL "_meldung_n_rel" ].
+bound-mengen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mengen-" >, SYNSEM.LKEYS.KEYREL "_menge_n_rel" ].
 bound-menschen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "menschen-" >, SYNSEM.LKEYS.KEYREL "_mensch_n_rel" ].
 bound-menschenrechts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "menschenrechts-" >, SYNSEM.LKEYS.KEYREL "_menschenrecht_n_rel" ].
+bound-menschheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "menschheits-" >, SYNSEM.LKEYS.KEYREL "_menschheit_n_rel" ].
+bound-mentalitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mentalitäts-" >, SYNSEM.LKEYS.KEYREL "_mentalität_n_rel" ].
 bound-messe := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "messe-" >, SYNSEM.LKEYS.KEYREL "_messe_n_rel" ].
 bound-metall := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "metall-" >, SYNSEM.LKEYS.KEYREL "_metall_n_rel" ].
+bound-mieten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mieten-" >, SYNSEM.LKEYS.KEYREL "_miete_n_rel" ].
 bound-milch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "milch-" >, SYNSEM.LKEYS.KEYREL "_milch_n_rel" ].
 bound-militär := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "militär-" >, SYNSEM.LKEYS.KEYREL "_militär_n_rel" ].
 bound-milliarden := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "milliarden-" >, SYNSEM.LKEYS.KEYREL "_milliarde_n_rel" ].
+bound-minderheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "minderheits-" >, SYNSEM.LKEYS.KEYREL "_minderheit_n_rel" ].
+bound-minen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "minen-" >, SYNSEM.LKEYS.KEYREL "_mine_n_rel" ].
+bound-missions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "missions-" >, SYNSEM.LKEYS.KEYREL "_mission_n_rel" ].
+bound-mitarbeiter := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mitarbeiter-" >, SYNSEM.LKEYS.KEYREL "_mitarbeiter_n_rel" ].
+bound-mittags := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mittags-" >, SYNSEM.LKEYS.KEYREL "_mittag_n_rel" ].
+bound-mitteilungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mitteilungs-" >, SYNSEM.LKEYS.KEYREL "_mitteilung_n_rel" ].
 bound-mittel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mittel-" >, SYNSEM.LKEYS.KEYREL "_mittel_n_rel" ].
 bound-mittelklasse := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mittelklasse-" >, SYNSEM.LKEYS.KEYREL "_mittelklasse_n_rel" ].
 bound-mobilfunk := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mobilfunk-" >, SYNSEM.LKEYS.KEYREL "_mobilfunk_n_rel" ].
+bound-mobilisierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mobilisierungs-" >, SYNSEM.LKEYS.KEYREL "_mobilisierung_n_rel" ].
 bound-mobilitäts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mobilitäts-" >, SYNSEM.LKEYS.KEYREL "_mobilität_n_rel" ].
 bound-mobiltelefon := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mobiltelefon-" >, SYNSEM.LKEYS.KEYREL "_mobiltelefon_n_rel" ].
+bound-mode := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mode-" >, SYNSEM.LKEYS.KEYREL "_mode_n_rel" ].
+bound-modell := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "modell-" >, SYNSEM.LKEYS.KEYREL "_modell_n_rel" ].
+bound-moderations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "moderations-" >, SYNSEM.LKEYS.KEYREL "_moderation_n_rel" ].
+bound-modernisierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "modernisierungs-" >, SYNSEM.LKEYS.KEYREL "_modernisierung_n_rel" ].
 bound-monats := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "monats-" >, SYNSEM.LKEYS.KEYREL "_monat_n_rel" ].
+bound-mond := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mond-" >, SYNSEM.LKEYS.KEYREL "_mond_n_rel" ].
+bound-moor := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "moor-" >, SYNSEM.LKEYS.KEYREL "_moor_n_rel" ].
+bound-mord := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mord-" >, SYNSEM.LKEYS.KEYREL "_mord_n_rel" ].
+bound-motivations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "motivations-" >, SYNSEM.LKEYS.KEYREL "_motivation_n_rel" ].
 bound-motor := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "motor-" >, SYNSEM.LKEYS.KEYREL "_motor_n_rel" ].
 bound-motorrad := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "motorrad-" >, SYNSEM.LKEYS.KEYREL "_motorrad_n_rel" ].
 bound-mund := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mund-" >, SYNSEM.LKEYS.KEYREL "_mund_n_rel" ].
+bound-munitions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "munitions-" >, SYNSEM.LKEYS.KEYREL "_Munition_n_rel" ].
 bound-museums := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "museums-" >, SYNSEM.LKEYS.KEYREL "_museum_n_rel" ].
 bound-musik := bound-part-le &
@@ -776,52 +1772,120 @@ bound-muster := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "muster-" >, SYNSEM.LKEYS.KEYREL "_muster_n_rel" ].
 bound-mutter := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mutter-" >, SYNSEM.LKEYS.KEYREL "_mutter_n_rel" ].
+bound-mutterschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mutterschafts-" >, SYNSEM.LKEYS.KEYREL "_mutterschaft_n_rel" ].
 bound-mädchen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mädchen-" >, SYNSEM.LKEYS.KEYREL "_mädchen_n_rel" ].
 bound-männer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "männer-" >, SYNSEM.LKEYS.KEYREL "_mann_n_rel" ].
+bound-märchen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "märchen-" >, SYNSEM.LKEYS.KEYREL "_märchen_n_rel" ].
 bound-möbel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "möbel-" >, SYNSEM.LKEYS.KEYREL "_möbel_n_rel" ].
 bound-möglichkeits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "möglichkeits-" >, SYNSEM.LKEYS.KEYREL "_möglichkeit_n_rel" ].
+bound-mühlen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "mühlen-" >, SYNSEM.LKEYS.KEYREL "_mühle_n_rel" ].
 bound-müll := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "müll-" >, SYNSEM.LKEYS.KEYREL "_müll_n_rel" ].
+bound-nachbar := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nachbar-" >, SYNSEM.LKEYS.KEYREL "_nachbar_n_rel" ].
+bound-nachbarschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nachbarschafts-" >, SYNSEM.LKEYS.KEYREL "_nachbarschaft_n_rel" ].
+bound-nachfolge := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nachfolge-" >, SYNSEM.LKEYS.KEYREL "_nachfolge_n_rel" ].
+bound-nachfrage := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nachfrage-" >, SYNSEM.LKEYS.KEYREL "_nachfrage_n_rel" ].
+bound-nachhaltigkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nachhaltigkeits-" >, SYNSEM.LKEYS.KEYREL "_nachhaltigkeit_n_rel" ].
 bound-nachrichten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "nachrichten-" >, SYNSEM.LKEYS.KEYREL "_nachricht_n_rel" ].
+bound-nachwuchs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nachwuchs-" >, SYNSEM.LKEYS.KEYREL "_nachwuchs_n_rel" ].
 bound-nahrungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "nahrungs-" >, SYNSEM.LKEYS.KEYREL "_nahrung_n_rel" ].
+bound-nahverkehrs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nahverkehrs-" >, SYNSEM.LKEYS.KEYREL "_nahverkehr_n_rel" ].
+bound-narren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "narren-" >, SYNSEM.LKEYS.KEYREL "_narr_n_rel" ].
 bound-nasen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "nasen-" >, SYNSEM.LKEYS.KEYREL "_nase_n_rel" ].
+bound-nationalmannschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nationalmannschafts-" >, SYNSEM.LKEYS.KEYREL "_nationalmannschaft_n_rel" ].
+bound-nationalrats := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nationalrats-" >, SYNSEM.LKEYS.KEYREL "_nationalrat_n_rel" ].
 bound-natur := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "natur-" >, SYNSEM.LKEYS.KEYREL "_natur_n_rel" ].
 bound-naturschutz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "naturschutz-" >, SYNSEM.LKEYS.KEYREL "_naturschutz_n_rel" ].
 bound-naturstein := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "naturstein-" >, SYNSEM.LKEYS.KEYREL "_naturstein_n_rel" ].
+bound-navigations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "navigations-" >, SYNSEM.LKEYS.KEYREL "_navigation_n_rel" ].
+bound-nerven := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nerven-" >, SYNSEM.LKEYS.KEYREL "_nerv_n_rel" ].
 bound-netz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "netz-" >, SYNSEM.LKEYS.KEYREL "_netz_n_rel" ].
 bound-netzwerk := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "netzwerk-" >, SYNSEM.LKEYS.KEYREL "_netzwerk_n_rel" ].
 bound-neujahrs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "neujahrs-" >, SYNSEM.LKEYS.KEYREL "_neujahr_n_rel" ].
+bound-neutralitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "neutralitäts-" >, SYNSEM.LKEYS.KEYREL "_neutralität_n_rel" ].
+bound-nischen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nischen-" >, SYNSEM.LKEYS.KEYREL "_nische_n_rel" ].
+bound-noten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "noten-" >, SYNSEM.LKEYS.KEYREL "_note_n_rel" ].
 bound-notfall := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "notfall-" >, SYNSEM.LKEYS.KEYREL "_notfall_n_rel" ].
+bound-nutzer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nutzer-" >, SYNSEM.LKEYS.KEYREL "_nutzer_n_rel" ].
 bound-nutzungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "nutzungs-" >, SYNSEM.LKEYS.KEYREL "_nutzung_n_rel" ].
+bound-obduktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "obduktions-" >, SYNSEM.LKEYS.KEYREL "_obduktion_n_rel" ].
 bound-oberflächen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "oberflächen-" >, SYNSEM.LKEYS.KEYREL "_oberfläche_n_rel" ].
+bound-oberstufen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "oberstufen-" >, SYNSEM.LKEYS.KEYREL "_oberstufe_n_rel" ].
 bound-obst := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "obst-" >, SYNSEM.LKEYS.KEYREL "_obst_n_rel" ].
+bound-ochsen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ochsen-" >, SYNSEM.LKEYS.KEYREL "_ochse_n_rel" ].
+bound-oligarchen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "oligarchen-" >, SYNSEM.LKEYS.KEYREL "_oligarch_n_rel" ].
+bound-operations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "operations-" >, SYNSEM.LKEYS.KEYREL "_operation_n_rel" ].
+bound-opfer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "opfer-" >, SYNSEM.LKEYS.KEYREL "_opfer_n_rel" ].
 bound-oppositions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "oppositions-" >, SYNSEM.LKEYS.KEYREL "_opposition_n_rel" ].
+bound-optimierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "optimierungs-" >, SYNSEM.LKEYS.KEYREL "_optimierung_n_rel" ].
+bound-options := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "options-" >, SYNSEM.LKEYS.KEYREL "_option_n_rel" ].
+bound-orchester := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "orchester-" >, SYNSEM.LKEYS.KEYREL "_orchester_n_rel" ].
+bound-ordnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ordnungs-" >, SYNSEM.LKEYS.KEYREL "_ordnung_n_rel" ].
 bound-organisations := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "organisations-" >, SYNSEM.LKEYS.KEYREL "_organisation_n_rel" ].
 bound-orgel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "orgel-" >, SYNSEM.LKEYS.KEYREL "_orgel_n_rel" ].
+bound-orientierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "orientierungs-" >, SYNSEM.LKEYS.KEYREL "_orientierung_n_rel" ].
 bound-orts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "orts-" >, SYNSEM.LKEYS.KEYREL "_ort_n_rel" ].
+bound-ortschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ortschafts-" >, SYNSEM.LKEYS.KEYREL "_ortschaft_n_rel" ].
+bound-packungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "packungs-" >, SYNSEM.LKEYS.KEYREL "_packung_n_rel" ].
 bound-paket := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "paket-" >, SYNSEM.LKEYS.KEYREL "_paket_n_rel" ].
+bound-pandemie := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pandemie-" >, SYNSEM.LKEYS.KEYREL "_pandemie_n_rel" ].
+bound-pannen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pannen-" >, SYNSEM.LKEYS.KEYREL "_panne_n_rel" ].
 bound-panzer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "panzer-" >, SYNSEM.LKEYS.KEYREL "_panzer_n_rel" ].
 bound-papier := bound-part-le &
@@ -834,20 +1898,54 @@ bound-parlaments := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "parlaments-" >, SYNSEM.LKEYS.KEYREL "_parlament_n_rel" ].
 bound-partei := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "partei-" >, SYNSEM.LKEYS.KEYREL "_partei_n_rel" ].
+bound-partner := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "partner-" >, SYNSEM.LKEYS.KEYREL "_partner_n_rel" ].
+bound-partnerschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "partnerschafts-" >, SYNSEM.LKEYS.KEYREL "_partnerschaft_n_rel" ].
+bound-party := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "party-" >, SYNSEM.LKEYS.KEYREL "_party_n_rel" ].
+bound-pass := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pass-" >, SYNSEM.LKEYS.KEYREL "_pass_n_rel" ].
+bound-passions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "passions-" >, SYNSEM.LKEYS.KEYREL "_passion_n_rel" ].
 bound-patent := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "patent-" >, SYNSEM.LKEYS.KEYREL "_patent_n_rel" ].
+bound-patienten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "patienten-" >, SYNSEM.LKEYS.KEYREL "_patient_n_rel" ].
+bound-pausen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pausen-" >, SYNSEM.LKEYS.KEYREL "_pause_n_rel" ].
+bound-pensions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pensions-" >, SYNSEM.LKEYS.KEYREL "_pension_n_rel" ].
 bound-personal := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "personal-" >, SYNSEM.LKEYS.KEYREL "_personal_n_rel" ].
 bound-personen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "personen-" >, SYNSEM.LKEYS.KEYREL "_person-n_n_rel" ].
+bound-persönlichkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "persönlichkeits-" >, SYNSEM.LKEYS.KEYREL "_persönlichkeit_n_rel" ].
+bound-pfaffen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pfaffen-" >, SYNSEM.LKEYS.KEYREL "_pfaffe_n_rel" ].
 bound-pferde := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "pferde-" >, SYNSEM.LKEYS.KEYREL "_pferd_n_rel" ].
 bound-pflanzen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "pflanzen-" >, SYNSEM.LKEYS.KEYREL "_pflanze_n_rel" ].
 bound-pflege := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "pflege-" >, SYNSEM.LKEYS.KEYREL "_pflege_n_rel" ].
+bound-pflicht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pflicht-" >, SYNSEM.LKEYS.KEYREL "_pflicht_n_rel" ].
+bound-piloten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "piloten-" >, SYNSEM.LKEYS.KEYREL "_pilot_n_rel" ].
+bound-pilz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pilz-" >, SYNSEM.LKEYS.KEYREL "_pilz_n_rel" ].
 bound-pionier := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "pionier-" >, SYNSEM.LKEYS.KEYREL "_Pionier_n_rel" ].
+bound-piraten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "piraten-" >, SYNSEM.LKEYS.KEYREL "_pirat_n_rel" ].
+bound-pisten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pisten-" >, SYNSEM.LKEYS.KEYREL "_piste_n_rel" ].
+bound-plan := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "plan-" >, SYNSEM.LKEYS.KEYREL "_plan_n_rel" ].
+bound-planeten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "planeten-" >, SYNSEM.LKEYS.KEYREL "_planet_n_rel" ].
 bound-planungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "planungs-" >, SYNSEM.LKEYS.KEYREL "_planung_n_rel" ].
 bound-platten := bound-part-le &
@@ -856,10 +1954,14 @@ bound-platz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "platz-" >, SYNSEM.LKEYS.KEYREL "_platz_n_rel" ].
 bound-plausibilitäts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "plausibilitäts-" >, SYNSEM.LKEYS.KEYREL "_Plausibilität_n_rel" ].
+bound-pokal := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pokal-" >, SYNSEM.LKEYS.KEYREL "_pokal_n_rel" ].
 bound-politik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "politik-" >, SYNSEM.LKEYS.KEYREL "_politik_n_rel" ].
 bound-polizei := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "polizei-" >, SYNSEM.LKEYS.KEYREL "_polizei_n_rel" ].
+bound-positions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "positions-" >, SYNSEM.LKEYS.KEYREL "_position_n_rel" ].
 bound-post := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "post-" >, SYNSEM.LKEYS.KEYREL "_post_n_rel" ].
 bound-praxis := bound-part-le &
@@ -868,6 +1970,14 @@ bound-preis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "preis-" >, SYNSEM.LKEYS.KEYREL "_preis_n_rel" ].
 bound-presse := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "presse-" >, SYNSEM.LKEYS.KEYREL "_presse_n_rel" ].
+bound-prinzen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "prinzen-" >, SYNSEM.LKEYS.KEYREL "_prinz_n_rel" ].
+bound-privatkunden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "privatkunden-" >, SYNSEM.LKEYS.KEYREL "_privatkunde_n_rel" ].
+bound-probe := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "probe-" >, SYNSEM.LKEYS.KEYREL "_probe_n_rel" ].
+bound-proben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "proben-" >, SYNSEM.LKEYS.KEYREL "_probe_n_rel" ].
 bound-problem := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "problem-" >, SYNSEM.LKEYS.KEYREL "_problem_n_rel" ].
 bound-produkt := bound-part-le &
@@ -876,18 +1986,46 @@ bound-produktions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "produktions-" >, SYNSEM.LKEYS.KEYREL "_produktion_n_rel" ].
 bound-professoren := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "professoren-" >, SYNSEM.LKEYS.KEYREL "_professor_n_rel" ].
+bound-profi := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "profi-" >, SYNSEM.LKEYS.KEYREL "_profi_n_rel" ].
 bound-programm := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "programm-" >, SYNSEM.LKEYS.KEYREL "_programm_n_rel" ].
 bound-projekt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "projekt-" >, SYNSEM.LKEYS.KEYREL "_projekt_n_rel" ].
+bound-projektions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "projektions-" >, SYNSEM.LKEYS.KEYREL "_Projektion_n_rel" ].
+bound-propaganda := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "propaganda-" >, SYNSEM.LKEYS.KEYREL "_propaganda_n_rel" ].
+bound-protest := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "protest-" >, SYNSEM.LKEYS.KEYREL "_protest_n_rel" ].
+bound-prozess := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "prozess-" >, SYNSEM.LKEYS.KEYREL "_prozess_n_rel" ].
+bound-prämien := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "prämien-" >, SYNSEM.LKEYS.KEYREL "_prämie_n_rel" ].
+bound-präsentations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "präsentations-" >, SYNSEM.LKEYS.KEYREL "_präsentation_n_rel" ].
+bound-präsidenten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "präsidenten-" >, SYNSEM.LKEYS.KEYREL "_präsident_n_rel" ].
 bound-präsidentschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "präsidentschafts-" >, SYNSEM.LKEYS.KEYREL "_Präsidentschaft_n_rel" ].
+bound-präventions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "präventions-" >, SYNSEM.LKEYS.KEYREL "_prävention_n_rel" ].
 bound-prüfungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "prüfungs-" >, SYNSEM.LKEYS.KEYREL "_prüfung_n_rel" ].
+bound-publikums := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "publikums-" >, SYNSEM.LKEYS.KEYREL "_publikum_n_rel" ].
+bound-puppen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "puppen-" >, SYNSEM.LKEYS.KEYREL "_puppe_n_rel" ].
+bound-qualifikations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "qualifikations-" >, SYNSEM.LKEYS.KEYREL "_qualifikation_n_rel" ].
 bound-qualitäts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "qualitäts-" >, SYNSEM.LKEYS.KEYREL "_qualität_n_rel" ].
 bound-quarantäne := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "quarantäne-" >, SYNSEM.LKEYS.KEYREL "_quarantäne_n_rel" ].
+bound-quartals := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "quartals-" >, SYNSEM.LKEYS.KEYREL "_quartal_n_rel" ].
+bound-quellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "quellen-" >, SYNSEM.LKEYS.KEYREL "_quelle_n_rel" ].
 bound-rad := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rad-" >, SYNSEM.LKEYS.KEYREL "_rad_n_rel" ].
 bound-radfahrer := bound-part-le &
@@ -900,76 +2038,206 @@ bound-rahmen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rahmen-" >, SYNSEM.LKEYS.KEYREL "_rahmen-n_n_rel" ].
 bound-raketen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "raketen-" >, SYNSEM.LKEYS.KEYREL "_rakete_n_rel" ].
+bound-rand := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rand-" >, SYNSEM.LKEYS.KEYREL "_rand_n_rel" ].
+bound-rassen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rassen-" >, SYNSEM.LKEYS.KEYREL "_rasse_n_rel" ].
+bound-rathaus := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rathaus-" >, SYNSEM.LKEYS.KEYREL "_rathaus_n_rel" ].
+bound-rauch := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rauch-" >, SYNSEM.LKEYS.KEYREL "_rauch_n_rel" ].
 bound-raum := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "raum-" >, SYNSEM.LKEYS.KEYREL "_raum_n_rel" ].
 bound-raumfahrt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "raumfahrt-" >, SYNSEM.LKEYS.KEYREL "_raumfahrt_n_rel" ].
+bound-raumordnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "raumordnungs-" >, SYNSEM.LKEYS.KEYREL "_raumordnung_n_rel" ].
+bound-reaktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "reaktions-" >, SYNSEM.LKEYS.KEYREL "_reaktion_n_rel" ].
+bound-realitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "realitäts-" >, SYNSEM.LKEYS.KEYREL "_realität_n_rel" ].
+bound-rebellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rebellen-" >, SYNSEM.LKEYS.KEYREL "_Rebell_n_rel" ].
 bound-rechner := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rechner-" >, SYNSEM.LKEYS.KEYREL "_rechner_n_rel" ].
+bound-rechnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rechnungs-" >, SYNSEM.LKEYS.KEYREL "_rechnung_n_rel" ].
 bound-rechts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rechts-" >, SYNSEM.LKEYS.KEYREL "_recht_n_rel" ].
+bound-recycling := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "recycling-" >, SYNSEM.LKEYS.KEYREL "_recycling_n_rel" ].
+bound-redaktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "redaktions-" >, SYNSEM.LKEYS.KEYREL "_redaktion_n_rel" ].
+bound-referenz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "referenz-" >, SYNSEM.LKEYS.KEYREL "_referenz_n_rel" ].
 bound-reform := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "reform-" >, SYNSEM.LKEYS.KEYREL "_reform_n_rel" ].
+bound-regel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "regel-" >, SYNSEM.LKEYS.KEYREL "_regel_n_rel" ].
 bound-regen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "regen-" >, SYNSEM.LKEYS.KEYREL "_regen_n_rel" ].
+bound-regie := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "regie-" >, SYNSEM.LKEYS.KEYREL "_regie_n_rel" ].
 bound-regierungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "regierungs-" >, SYNSEM.LKEYS.KEYREL "_regierung_n_rel" ].
+bound-regions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "regions-" >, SYNSEM.LKEYS.KEYREL "_region_n_rel" ].
+bound-registrierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "registrierungs-" >, SYNSEM.LKEYS.KEYREL "_registrierung_n_rel" ].
+bound-regulierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "regulierungs-" >, SYNSEM.LKEYS.KEYREL "_regulierung_n_rel" ].
 bound-reichs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "reichs-" >, SYNSEM.LKEYS.KEYREL "_reich_n_rel" ].
+bound-reifen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "reifen-" >, SYNSEM.LKEYS.KEYREL "_reifen_n_rel" ].
+bound-reihen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "reihen-" >, SYNSEM.LKEYS.KEYREL "_reihe_n_rel" ].
+bound-reinigungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "reinigungs-" >, SYNSEM.LKEYS.KEYREL "_reinigung_n_rel" ].
 bound-reise := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "reise-" >, SYNSEM.LKEYS.KEYREL "_reise_n_rel" ].
 bound-reisebüro := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "reisebüro-" >, SYNSEM.LKEYS.KEYREL "_reisebüro_n_rel" ].
 bound-rekord := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rekord-" >, SYNSEM.LKEYS.KEYREL "_rekord_n_rel" ].
+bound-relegations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "relegations-" >, SYNSEM.LKEYS.KEYREL "_relegation_n_rel" ].
 bound-religions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "religions-" >, SYNSEM.LKEYS.KEYREL "_religion_n_rel" ].
+bound-renovierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "renovierungs-" >, SYNSEM.LKEYS.KEYREL "_renovierung_n_rel" ].
 bound-renten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "renten-" >, SYNSEM.LKEYS.KEYREL "_rente_n_rel" ].
+bound-reparatur := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "reparatur-" >, SYNSEM.LKEYS.KEYREL "_reparatur_n_rel" ].
+bound-reproduktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "reproduktions-" >, SYNSEM.LKEYS.KEYREL "_reproduktion_n_rel" ].
+bound-reserve := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "reserve-" >, SYNSEM.LKEYS.KEYREL "_reserve_n_rel" ].
 bound-ressourcen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ressourcen-" >, SYNSEM.LKEYS.KEYREL "_ressource_n_rel" ].
+bound-rest := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rest-" >, SYNSEM.LKEYS.KEYREL "_rest_n_rel" ].
+bound-restaurant := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "restaurant-" >, SYNSEM.LKEYS.KEYREL "_restaurant_n_rel" ].
 bound-rettungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rettungs-" >, SYNSEM.LKEYS.KEYREL "_rettung_n_rel" ].
+bound-revisions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "revisions-" >, SYNSEM.LKEYS.KEYREL "_revision_n_rel" ].
+bound-revolutions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "revolutions-" >, SYNSEM.LKEYS.KEYREL "_revolution_n_rel" ].
+bound-rezessions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rezessions-" >, SYNSEM.LKEYS.KEYREL "_rezession_n_rel" ].
+bound-richter := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "richter-" >, SYNSEM.LKEYS.KEYREL "_richter_n_rel" ].
+bound-richtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "richtungs-" >, SYNSEM.LKEYS.KEYREL "_richtung_n_rel" ].
+bound-ring := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ring-" >, SYNSEM.LKEYS.KEYREL "_ring_n_rel" ].
 bound-risiko := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "risiko-" >, SYNSEM.LKEYS.KEYREL "_risiko_n_rel" ].
+bound-rock := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rock-" >, SYNSEM.LKEYS.KEYREL "_rock_n_rel" ].
+bound-rohr := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rohr-" >, SYNSEM.LKEYS.KEYREL "_rohr_n_rel" ].
 bound-rohstoff := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rohstoff-" >, SYNSEM.LKEYS.KEYREL "_rohstoff_n_rel" ].
+bound-rollen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rollen-" >, SYNSEM.LKEYS.KEYREL "_rolle_n_rel" ].
+bound-rosen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rosen-" >, SYNSEM.LKEYS.KEYREL "_rose_n_rel" ].
+bound-ruhe := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ruhe-" >, SYNSEM.LKEYS.KEYREL "_ruhe_n_rel" ].
+bound-rundfunk := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rundfunk-" >, SYNSEM.LKEYS.KEYREL "_rundfunk_n_rel" ].
+bound-räumungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "räumungs-" >, SYNSEM.LKEYS.KEYREL "_räumung_n_rel" ].
+bound-römer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "römer-" >, SYNSEM.LKEYS.KEYREL "_römer_n_rel" ].
+bound-rüben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rüben-" >, SYNSEM.LKEYS.KEYREL "_rübe_n_rel" ].
+bound-rücktritts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rücktritts-" >, SYNSEM.LKEYS.KEYREL "_rücktritt_n_rel" ].
+bound-rückzugs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "rückzugs-" >, SYNSEM.LKEYS.KEYREL "_rückzug_n_rel" ].
 bound-rüstungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "rüstungs-" >, SYNSEM.LKEYS.KEYREL "_rüstung_n_rel" ].
 bound-sach := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sach-" >, SYNSEM.LKEYS.KEYREL "_sache_n_rel" ].
+bound-saison := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "saison-" >, SYNSEM.LKEYS.KEYREL "_saison_n_rel" ].
 bound-salz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "salz-" >, SYNSEM.LKEYS.KEYREL "_salz_n_rel" ].
+bound-sammlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sammlungs-" >, SYNSEM.LKEYS.KEYREL "_sammlung_n_rel" ].
 bound-sand := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sand-" >, SYNSEM.LKEYS.KEYREL "_sand_n_rel" ].
 bound-sanierungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sanierungs-" >, SYNSEM.LKEYS.KEYREL "_sanierung_n_rel" ].
+bound-sanktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sanktions-" >, SYNSEM.LKEYS.KEYREL "_sanktion_n_rel" ].
 bound-satelliten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "satelliten-" >, SYNSEM.LKEYS.KEYREL "_satellit_n_rel" ].
 bound-satz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "satz-" >, SYNSEM.LKEYS.KEYREL "_satz_n_rel" ].
+bound-satzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "satzungs-" >, SYNSEM.LKEYS.KEYREL "_satzung_n_rel" ].
 bound-satzzeichen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "satzzeichen-" >, SYNSEM.LKEYS.KEYREL "_satzzeichen_n_rel" ].
 bound-schach := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schach-" >, SYNSEM.LKEYS.KEYREL "_schach_n_rel" ].
+bound-schadens := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schadens-" >, SYNSEM.LKEYS.KEYREL "_schaden_n_rel" ].
+bound-schaf := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schaf-" >, SYNSEM.LKEYS.KEYREL "_Schaf_n_rel" ].
+bound-schatten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schatten-" >, SYNSEM.LKEYS.KEYREL "_schatten_n_rel" ].
 bound-schatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schatz-" >, SYNSEM.LKEYS.KEYREL "_schatz_n_rel" ].
 bound-schau := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schau-" >, SYNSEM.LKEYS.KEYREL "_schau_n_rel" ].
 bound-schauspiel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schauspiel-" >, SYNSEM.LKEYS.KEYREL "_schauspiel_n_rel" ].
+bound-scheiben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "scheiben-" >, SYNSEM.LKEYS.KEYREL "_scheibe_n_rel" ].
+bound-scheidungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "scheidungs-" >, SYNSEM.LKEYS.KEYREL "_scheidung_n_rel" ].
 bound-schiff := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schiff-" >, SYNSEM.LKEYS.KEYREL "_schiff_n_rel" ].
 bound-schifffahrts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schifffahrts-" >, SYNSEM.LKEYS.KEYREL "_schifffahrt_n_rel" ].
 bound-schiffs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schiffs-" >, SYNSEM.LKEYS.KEYREL "_schiff_n_rel" ].
+bound-schilddrüsen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schilddrüsen-" >, SYNSEM.LKEYS.KEYREL "_schilddrüse_n_rel" ].
+bound-schlacht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schlacht-" >, SYNSEM.LKEYS.KEYREL "_schlacht_n_rel" ].
 bound-schlaf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schlaf-" >, SYNSEM.LKEYS.KEYREL "_schlaf_n_rel" ].
+bound-schlangen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schlangen-" >, SYNSEM.LKEYS.KEYREL "_schlange_n_rel" ].
+bound-schlichtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schlichtungs-" >, SYNSEM.LKEYS.KEYREL "_schlichtung_n_rel" ].
+bound-schließungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schließungs-" >, SYNSEM.LKEYS.KEYREL "_schließung_n_rel" ].
+bound-schloss := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schloss-" >, SYNSEM.LKEYS.KEYREL "_schloss_n_rel" ].
 bound-schluss := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schluss-" >, SYNSEM.LKEYS.KEYREL "_schluss_n_rel" ].
+bound-schlüssel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schlüssel-" >, SYNSEM.LKEYS.KEYREL "_schlüssel_n_rel" ].
+bound-schmerz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schmerz-" >, SYNSEM.LKEYS.KEYREL "_schmerz_n_rel" ].
+bound-schmetterlings := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schmetterlings-" >, SYNSEM.LKEYS.KEYREL "_schmetterling_n_rel" ].
 bound-schnee := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schnee-" >, SYNSEM.LKEYS.KEYREL "_schnee_n_rel" ].
+bound-schneefall := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schneefall-" >, SYNSEM.LKEYS.KEYREL "_schneefall_n_rel" ].
+bound-schnitt := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schnitt-" >, SYNSEM.LKEYS.KEYREL "_schnitt_n_rel" ].
+bound-schock := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schock-" >, SYNSEM.LKEYS.KEYREL "_schock_n_rel" ].
 bound-schokoladen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schokoladen-" >, SYNSEM.LKEYS.KEYREL "_schokolade_n_rel" ].
 bound-schreibtisch := bound-part-le &
@@ -980,12 +2248,22 @@ bound-schuh := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schuh-" >, SYNSEM.LKEYS.KEYREL "_schuh_n_rel" ].
 bound-schul := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schul-" >, SYNSEM.LKEYS.KEYREL "_schule_n_rel" ].
+bound-schuld := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schuld-" >, SYNSEM.LKEYS.KEYREL "_schuld_n_rel" ].
 bound-schulden := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schulden-" >, SYNSEM.LKEYS.KEYREL "_schuld_n_rel" ].
+bound-schulter := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schulter-" >, SYNSEM.LKEYS.KEYREL "_schulter_n_rel" ].
 bound-schulungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schulungs-" >, SYNSEM.LKEYS.KEYREL "_schulung_n_rel" ].
+bound-schuss := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schuss-" >, SYNSEM.LKEYS.KEYREL "_schuss_n_rel" ].
 bound-schutz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schutz-" >, SYNSEM.LKEYS.KEYREL "_schutz_n_rel" ].
+bound-schwangerschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schwangerschafts-" >, SYNSEM.LKEYS.KEYREL "_schwangerschaft_n_rel" ].
+bound-schwester := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schwester-" >, SYNSEM.LKEYS.KEYREL "_schwester_n_rel" ].
 bound-schwestern := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schwestern-" >, SYNSEM.LKEYS.KEYREL "_schwester_n_rel" ].
 bound-schönheits := bound-part-le &
@@ -994,40 +2272,122 @@ bound-schüler := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schüler-" >, SYNSEM.LKEYS.KEYREL "_schüler_n_rel" ].
 bound-schülerzeitungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schülerzeitungs-" >, SYNSEM.LKEYS.KEYREL "_schülerzeitung_n_rel" ].
+bound-schützen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schützen-" >, SYNSEM.LKEYS.KEYREL "_schütze_n_rel" ].
 bound-see := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "see-" >, SYNSEM.LKEYS.KEYREL "_see_n_rel" ].
+bound-seelen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "seelen-" >, SYNSEM.LKEYS.KEYREL "_seele_n_rel" ].
+bound-segel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "segel-" >, SYNSEM.LKEYS.KEYREL "_segel_n_rel" ].
+bound-seiden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "seiden-" >, SYNSEM.LKEYS.KEYREL "_seide_n_rel" ].
+bound-seifen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "seifen-" >, SYNSEM.LKEYS.KEYREL "_seife_n_rel" ].
 bound-seiten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "seiten-" >, SYNSEM.LKEYS.KEYREL "_seite_n_rel" ].
+bound-sektions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sektions-" >, SYNSEM.LKEYS.KEYREL "_sektion_n_rel" ].
+bound-selbstbedienungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "selbstbedienungs-" >, SYNSEM.LKEYS.KEYREL "_selbstbedienung_n_rel" ].
+bound-senats := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "senats-" >, SYNSEM.LKEYS.KEYREL "_senat_n_rel" ].
+bound-sendungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sendungs-" >, SYNSEM.LKEYS.KEYREL "_sendung_n_rel" ].
 bound-senioren := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "senioren-" >, SYNSEM.LKEYS.KEYREL "_senior_n_rel" ].
+bound-sensations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sensations-" >, SYNSEM.LKEYS.KEYREL "_sensation_n_rel" ].
+bound-separatisten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "separatisten-" >, SYNSEM.LKEYS.KEYREL "_separatist_n_rel" ].
 bound-service := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "service-" >, SYNSEM.LKEYS.KEYREL "_service_n_rel" ].
+bound-seuchen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "seuchen-" >, SYNSEM.LKEYS.KEYREL "_Seuche_n_rel" ].
+bound-show := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "show-" >, SYNSEM.LKEYS.KEYREL "_show_n_rel" ].
 bound-sicherheits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sicherheits-" >, SYNSEM.LKEYS.KEYREL "_sicherheit_n_rel" ].
+bound-sicherungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sicherungs-" >, SYNSEM.LKEYS.KEYREL "_sicherung_n_rel" ].
+bound-sicht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sicht-" >, SYNSEM.LKEYS.KEYREL "_sicht_n_rel" ].
+bound-siedlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "siedlungs-" >, SYNSEM.LKEYS.KEYREL "_siedlung_n_rel" ].
+bound-sieg := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sieg-" >, SYNSEM.LKEYS.KEYREL "_sieg_n_rel" ].
+bound-sieger := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sieger-" >, SYNSEM.LKEYS.KEYREL "_sieger_n_rel" ].
+bound-silber := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "silber-" >, SYNSEM.LKEYS.KEYREL "_silber_n_rel" ].
+bound-simulations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "simulations-" >, SYNSEM.LKEYS.KEYREL "_simulation_n_rel" ].
+bound-sirenen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sirenen-" >, SYNSEM.LKEYS.KEYREL "_sirene_n_rel" ].
+bound-sitten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sitten-" >, SYNSEM.LKEYS.KEYREL "_sitte_n_rel" ].
+bound-situations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "situations-" >, SYNSEM.LKEYS.KEYREL "_situation_n_rel" ].
+bound-sitz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sitz-" >, SYNSEM.LKEYS.KEYREL "_sitz_n_rel" ].
 bound-sitzungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sitzungs-" >, SYNSEM.LKEYS.KEYREL "_sitzung_n_rel" ].
 bound-ski := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ski-" >, SYNSEM.LKEYS.KEYREL "_ski_n_rel" ].
+bound-sklaven := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sklaven-" >, SYNSEM.LKEYS.KEYREL "_sklave_n_rel" ].
 bound-software := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "software-" >, SYNSEM.LKEYS.KEYREL "_software_n_rel" ].
 bound-softwareentwicklungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "softwareentwicklungs-" >, SYNSEM.LKEYS.KEYREL "_softwareentwicklung_n_rel" ].
+bound-soldaten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "soldaten-" >, SYNSEM.LKEYS.KEYREL "_soldat_n_rel" ].
+bound-solidaritäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "solidaritäts-" >, SYNSEM.LKEYS.KEYREL "_solidarität_n_rel" ].
 bound-sommer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sommer-" >, SYNSEM.LKEYS.KEYREL "_sommer_n_rel" ].
 bound-sonnen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sonnen-" >, SYNSEM.LKEYS.KEYREL "_sonne_n_rel" ].
+bound-sorgen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sorgen-" >, SYNSEM.LKEYS.KEYREL "_sorge_n_rel" ].
+bound-sound := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sound-" >, SYNSEM.LKEYS.KEYREL "_sound_n_rel" ].
+bound-sozialversicherungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sozialversicherungs-" >, SYNSEM.LKEYS.KEYREL "_sozialversicherung_n_rel" ].
+bound-spannungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spannungs-" >, SYNSEM.LKEYS.KEYREL "_spannung_n_rel" ].
+bound-sparten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sparten-" >, SYNSEM.LKEYS.KEYREL "_sparte_n_rel" ].
 bound-speicher := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "speicher-" >, SYNSEM.LKEYS.KEYREL "_speicher_n_rel" ].
+bound-speise := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "speise-" >, SYNSEM.LKEYS.KEYREL "_speise_n_rel" ].
+bound-speisen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "speisen-" >, SYNSEM.LKEYS.KEYREL "_speise_n_rel" ].
+bound-spekulations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spekulations-" >, SYNSEM.LKEYS.KEYREL "_spekulation_n_rel" ].
+bound-spenden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spenden-" >, SYNSEM.LKEYS.KEYREL "_spende_n_rel" ].
+bound-spiegel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spiegel-" >, SYNSEM.LKEYS.KEYREL "_spiegel_n_rel" ].
 bound-spiel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "spiel-" >, SYNSEM.LKEYS.KEYREL "_spiel_n_rel" ].
 bound-spieler := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "spieler-" >, SYNSEM.LKEYS.KEYREL "_spieler_n_rel" ].
+bound-spielwaren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spielwaren-" >, SYNSEM.LKEYS.KEYREL "_Spielware_n_rel" ].
 bound-spielzeug := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "spielzeug-" >, SYNSEM.LKEYS.KEYREL "_spielzeug_n_rel" ].
 bound-spionage := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "spionage-" >, SYNSEM.LKEYS.KEYREL "_spionage_n_rel" ].
+bound-spital := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spital-" >, SYNSEM.LKEYS.KEYREL "_spital_n_rel" ].
+bound-spitals := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spitals-" >, SYNSEM.LKEYS.KEYREL "_spital_n_rel" ].
 bound-spitzen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "spitzen-" >, SYNSEM.LKEYS.KEYREL "_spitze-n_n_rel" ].
+bound-sponsoren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sponsoren-" >, SYNSEM.LKEYS.KEYREL "_sponsor_n_rel" ].
 bound-sport := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sport-" >, SYNSEM.LKEYS.KEYREL "_sport_n_rel" ].
 bound-sprach := bound-part-le &
@@ -1038,50 +2398,144 @@ bound-sprachverarbeitungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sprachverarbeitungs-" >, SYNSEM.LKEYS.KEYREL "_sprachverarbeitung_n_rel" ].
 bound-sprachwissenschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sprachwissenschafts-" >, SYNSEM.LKEYS.KEYREL "_sprachwissenschaft_n_rel" ].
+bound-sprung := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sprung-" >, SYNSEM.LKEYS.KEYREL "_sprung_n_rel" ].
+bound-spuren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "spuren-" >, SYNSEM.LKEYS.KEYREL "_spur_n_rel" ].
 bound-staats := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "staats-" >, SYNSEM.LKEYS.KEYREL "_staat_n_rel" ].
+bound-staatsbürgerschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "staatsbürgerschafts-" >, SYNSEM.LKEYS.KEYREL "_Staatsbürgerschaft_n_rel" ].
+bound-stabilisierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stabilisierungs-" >, SYNSEM.LKEYS.KEYREL "_stabilisierung_n_rel" ].
+bound-stabilitäts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stabilitäts-" >, SYNSEM.LKEYS.KEYREL "_stabilität_n_rel" ].
+bound-stadion := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stadion-" >, SYNSEM.LKEYS.KEYREL "_stadion_n_rel" ].
 bound-stadt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "stadt-" >, SYNSEM.LKEYS.KEYREL "_stadt_n_rel" ].
+bound-stadtentwicklungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stadtentwicklungs-" >, SYNSEM.LKEYS.KEYREL "_stadtentwicklung_n_rel" ].
+bound-stadtrats := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stadtrats-" >, SYNSEM.LKEYS.KEYREL "_stadtrat_n_rel" ].
 bound-stadtteil := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "stadtteil-" >, SYNSEM.LKEYS.KEYREL "_stadtteil_n_rel" ].
 bound-stahl := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "stahl-" >, SYNSEM.LKEYS.KEYREL "_stahl_n_rel" ].
 bound-stamm := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "stamm-" >, SYNSEM.LKEYS.KEYREL "_stamm_n_rel" ].
+bound-stand := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stand-" >, SYNSEM.LKEYS.KEYREL "_stand_n_rel" ].
 bound-standard := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "standard-" >, SYNSEM.LKEYS.KEYREL "_standard_n_rel" ].
+bound-standort := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "standort-" >, SYNSEM.LKEYS.KEYREL "_standort_n_rel" ].
+bound-stangen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stangen-" >, SYNSEM.LKEYS.KEYREL "_stange_n_rel" ].
+bound-star := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "star-" >, SYNSEM.LKEYS.KEYREL "_star_n_rel" ].
 bound-start := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "start-" >, SYNSEM.LKEYS.KEYREL "_start_n_rel" ].
+bound-stations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stations-" >, SYNSEM.LKEYS.KEYREL "_station_n_rel" ].
+bound-stau := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stau-" >, SYNSEM.LKEYS.KEYREL "_stau_n_rel" ].
+bound-staub := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "staub-" >, SYNSEM.LKEYS.KEYREL "_staub_n_rel" ].
+bound-steigerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "steigerungs-" >, SYNSEM.LKEYS.KEYREL "_steigerung_n_rel" ].
+bound-stellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stellen-" >, SYNSEM.LKEYS.KEYREL "_stelle_n_rel" ].
+bound-stern := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stern-" >, SYNSEM.LKEYS.KEYREL "_stern_n_rel" ].
 bound-steuer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "steuer-" >, SYNSEM.LKEYS.KEYREL "_steuer_n_rel" ].
+bound-steuerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "steuerungs-" >, SYNSEM.LKEYS.KEYREL "_steuerung_n_rel" ].
+bound-stich := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stich-" >, SYNSEM.LKEYS.KEYREL "_stich_n_rel" ].
+bound-stiftungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stiftungs-" >, SYNSEM.LKEYS.KEYREL "_stiftung_n_rel" ].
+bound-stimmen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stimmen-" >, SYNSEM.LKEYS.KEYREL "_stimme_n_rel" ].
+bound-stock := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stock-" >, SYNSEM.LKEYS.KEYREL "_stock_n_rel" ].
+bound-strahlen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "strahlen-" >, SYNSEM.LKEYS.KEYREL "_strahl_n_rel" ].
 bound-strand := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "strand-" >, SYNSEM.LKEYS.KEYREL "_strand_n_rel" ].
+bound-strategie := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "strategie-" >, SYNSEM.LKEYS.KEYREL "_strategie_n_rel" ].
 bound-straßen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "straßen-" >, SYNSEM.LKEYS.KEYREL "_straße_n_rel" ].
 bound-straßenbahn := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "straßenbahn-" >, SYNSEM.LKEYS.KEYREL "_straßenbahn_n_rel" ].
+bound-streik := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "streik-" >, SYNSEM.LKEYS.KEYREL "_streik_n_rel" ].
+bound-streit := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "streit-" >, SYNSEM.LKEYS.KEYREL "_streit_n_rel" ].
+bound-stress := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stress-" >, SYNSEM.LKEYS.KEYREL "_stress_n_rel" ].
+bound-stroh := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stroh-" >, SYNSEM.LKEYS.KEYREL "_stroh_n_rel" ].
 bound-strom := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "strom-" >, SYNSEM.LKEYS.KEYREL "_strom_n_rel" ].
 bound-struktur := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "struktur-" >, SYNSEM.LKEYS.KEYREL "_struktur_n_rel" ].
+bound-stuben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stuben-" >, SYNSEM.LKEYS.KEYREL "_stube_n_rel" ].
+bound-studenten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "studenten-" >, SYNSEM.LKEYS.KEYREL "_student_n_rel" ].
 bound-studien := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "studien-" >, SYNSEM.LKEYS.KEYREL "_studie_n_rel" ].
+bound-studio := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "studio-" >, SYNSEM.LKEYS.KEYREL "_studio_n_rel" ].
+bound-stufen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "stufen-" >, SYNSEM.LKEYS.KEYREL "_stufe_n_rel" ].
 bound-sturm := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "sturm-" >, SYNSEM.LKEYS.KEYREL "_sturm_n_rel" ].
 bound-städte := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "städte-" >, SYNSEM.LKEYS.KEYREL "_stadt_n_rel" ].
+bound-subventions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "subventions-" >, SYNSEM.LKEYS.KEYREL "_subvention_n_rel" ].
 bound-such := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "such-" >, SYNSEM.LKEYS.KEYREL "_suche_n_rel" ].
+bound-sucht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "sucht-" >, SYNSEM.LKEYS.KEYREL "_sucht_n_rel" ].
+bound-suppen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "suppen-" >, SYNSEM.LKEYS.KEYREL "_suppe_n_rel" ].
+bound-synagogen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "synagogen-" >, SYNSEM.LKEYS.KEYREL "_Synagoge_n_rel" ].
 bound-system := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "system-" >, SYNSEM.LKEYS.KEYREL "_system_n_rel" ].
+bound-süßwaren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "süßwaren-" >, SYNSEM.LKEYS.KEYREL "_Süßware_n_rel" ].
+bound-tabak := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tabak-" >, SYNSEM.LKEYS.KEYREL "_tabak_n_rel" ].
+bound-tabellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tabellen-" >, SYNSEM.LKEYS.KEYREL "_tabelle_n_rel" ].
 bound-tages := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tages-" >, SYNSEM.LKEYS.KEYREL "_tag_n_rel" ].
+bound-tagungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tagungs-" >, SYNSEM.LKEYS.KEYREL "_tagung_n_rel" ].
 bound-tal := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tal-" >, SYNSEM.LKEYS.KEYREL "_tal_n_rel" ].
+bound-tank := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tank-" >, SYNSEM.LKEYS.KEYREL "_tank_n_rel" ].
+bound-tankstellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tankstellen-" >, SYNSEM.LKEYS.KEYREL "_tankstelle_n_rel" ].
 bound-tanz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tanz-" >, SYNSEM.LKEYS.KEYREL "_tanz_n_rel" ].
 bound-tarif := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tarif-" >, SYNSEM.LKEYS.KEYREL "_tarif_n_rel" ].
+bound-taschen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "taschen-" >, SYNSEM.LKEYS.KEYREL "_tasche_n_rel" ].
+bound-tauben := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tauben-" >, SYNSEM.LKEYS.KEYREL "_taube_n_rel" ].
+bound-taxi := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "taxi-" >, SYNSEM.LKEYS.KEYREL "_taxi_n_rel" ].
+bound-team := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "team-" >, SYNSEM.LKEYS.KEYREL "_team_n_rel" ].
 bound-technik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "technik-" >, SYNSEM.LKEYS.KEYREL "_technik_n_rel" ].
 bound-technologie := bound-part-le &
@@ -1096,92 +2550,272 @@ bound-telefon := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "telefon-" >, SYNSEM.LKEYS.KEYREL "_telefon_n_rel" ].
 bound-telekommunikations := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "telekommunikations-" >, SYNSEM.LKEYS.KEYREL "_telekommunikation_n_rel" ].
+bound-temperatur := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "temperatur-" >, SYNSEM.LKEYS.KEYREL "_temperatur_n_rel" ].
+bound-tempo := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tempo-" >, SYNSEM.LKEYS.KEYREL "_tempo_n_rel" ].
 bound-tennis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tennis-" >, SYNSEM.LKEYS.KEYREL "_tennis_n_rel" ].
 bound-termin := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "termin-" >, SYNSEM.LKEYS.KEYREL "_termin_n_rel" ].
+bound-terror := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "terror-" >, SYNSEM.LKEYS.KEYREL "_terror_n_rel" ].
 bound-test := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "test-" >, SYNSEM.LKEYS.KEYREL "_test_n_rel" ].
+bound-teuerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "teuerungs-" >, SYNSEM.LKEYS.KEYREL "_Teuerung_n_rel" ].
+bound-teufels := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "teufels-" >, SYNSEM.LKEYS.KEYREL "_teufel_n_rel" ].
 bound-text := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "text-" >, SYNSEM.LKEYS.KEYREL "_text_n_rel" ].
 bound-theater := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "theater-" >, SYNSEM.LKEYS.KEYREL "_theater_n_rel" ].
+bound-theken := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "theken-" >, SYNSEM.LKEYS.KEYREL "_Theke_n_rel" ].
+bound-themen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "themen-" >, SYNSEM.LKEYS.KEYREL "_theme_n_rel" ].
+bound-therapie := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "therapie-" >, SYNSEM.LKEYS.KEYREL "_therapie_n_rel" ].
 bound-ticket := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ticket-" >, SYNSEM.LKEYS.KEYREL "_ticket_n_rel" ].
 bound-tier := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tier-" >, SYNSEM.LKEYS.KEYREL "_tier_n_rel" ].
 bound-tierschutz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tierschutz-" >, SYNSEM.LKEYS.KEYREL "_tierschutz_n_rel" ].
+bound-tinten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tinten-" >, SYNSEM.LKEYS.KEYREL "_tinte_n_rel" ].
 bound-tisch := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tisch-" >, SYNSEM.LKEYS.KEYREL "_tisch_n_rel" ].
+bound-titel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "titel-" >, SYNSEM.LKEYS.KEYREL "_titel_n_rel" ].
+bound-toiletten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "toiletten-" >, SYNSEM.LKEYS.KEYREL "_Toilette_n_rel" ].
+bound-tomaten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tomaten-" >, SYNSEM.LKEYS.KEYREL "_Tomate_n_rel" ].
 bound-ton := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ton-" >, SYNSEM.LKEYS.KEYREL "_ton_n_rel" ].
+bound-touren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "touren-" >, SYNSEM.LKEYS.KEYREL "_tour_n_rel" ].
 bound-tourismus := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tourismus-" >, SYNSEM.LKEYS.KEYREL "_tourismus_n_rel" ].
+bound-touristen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "touristen-" >, SYNSEM.LKEYS.KEYREL "_tourist_n_rel" ].
+bound-trachten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "trachten-" >, SYNSEM.LKEYS.KEYREL "_tracht_n_rel" ].
+bound-traditions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "traditions-" >, SYNSEM.LKEYS.KEYREL "_tradition_n_rel" ].
+bound-trainer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "trainer-" >, SYNSEM.LKEYS.KEYREL "_trainer_n_rel" ].
 bound-trainings := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "trainings-" >, SYNSEM.LKEYS.KEYREL "_training_n_rel" ].
+bound-transaktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "transaktions-" >, SYNSEM.LKEYS.KEYREL "_transaktion_n_rel" ].
+bound-transfer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "transfer-" >, SYNSEM.LKEYS.KEYREL "_transfer_n_rel" ].
+bound-transformations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "transformations-" >, SYNSEM.LKEYS.KEYREL "_transformation_n_rel" ].
 bound-transport := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "transport-" >, SYNSEM.LKEYS.KEYREL "_transport_n_rel" ].
+bound-trauer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "trauer-" >, SYNSEM.LKEYS.KEYREL "_trauer_n_rel" ].
 bound-traum := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "traum-" >, SYNSEM.LKEYS.KEYREL "_traum_n_rel" ].
+bound-trend := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "trend-" >, SYNSEM.LKEYS.KEYREL "_trend_n_rel" ].
+bound-trennungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "trennungs-" >, SYNSEM.LKEYS.KEYREL "_trennung_n_rel" ].
+bound-treppen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "treppen-" >, SYNSEM.LKEYS.KEYREL "_treppe_n_rel" ].
+bound-trinkwasser := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "trinkwasser-" >, SYNSEM.LKEYS.KEYREL "_trinkwasser_n_rel" ].
+bound-trompeten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "trompeten-" >, SYNSEM.LKEYS.KEYREL "_trompete_n_rel" ].
+bound-tunnel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tunnel-" >, SYNSEM.LKEYS.KEYREL "_tunnel_n_rel" ].
+bound-turm := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "turm-" >, SYNSEM.LKEYS.KEYREL "_turm_n_rel" ].
+bound-turnier := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "turnier-" >, SYNSEM.LKEYS.KEYREL "_turnier_n_rel" ].
+bound-tätigkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tätigkeits-" >, SYNSEM.LKEYS.KEYREL "_tätigkeit_n_rel" ].
+bound-täuschungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "täuschungs-" >, SYNSEM.LKEYS.KEYREL "_täuschung_n_rel" ].
+bound-tötungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tötungs-" >, SYNSEM.LKEYS.KEYREL "_tötung_n_rel" ].
 bound-tür := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tür-" >, SYNSEM.LKEYS.KEYREL "_tür_n_rel" ].
+bound-ufer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ufer-" >, SYNSEM.LKEYS.KEYREL "_ufer_n_rel" ].
+bound-umleitungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "umleitungs-" >, SYNSEM.LKEYS.KEYREL "_umleitung-wa9819a0423_n_rel" ].
 bound-umsatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "umsatz-" >, SYNSEM.LKEYS.KEYREL "_umsatz_n_rel" ].
+bound-umsetzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "umsetzungs-" >, SYNSEM.LKEYS.KEYREL "_umsetzung_n_rel" ].
 bound-umwelt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "umwelt-" >, SYNSEM.LKEYS.KEYREL "_umwelt_n_rel" ].
 bound-umweltschutz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "umweltschutz-" >, SYNSEM.LKEYS.KEYREL "_umweltschutz_n_rel" ].
+bound-umzugs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "umzugs-" >, SYNSEM.LKEYS.KEYREL "_umzug_n_rel" ].
+bound-unabhängigkeits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "unabhängigkeits-" >, SYNSEM.LKEYS.KEYREL "_unabhängigkeit_n_rel" ].
 bound-unfall := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "unfall-" >, SYNSEM.LKEYS.KEYREL "_unfall_n_rel" ].
+bound-unglücks := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "unglücks-" >, SYNSEM.LKEYS.KEYREL "_unglück_n_rel" ].
 bound-unions := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "unions-" >, SYNSEM.LKEYS.KEYREL "_union_n_rel" ].
+bound-unionsfraktions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "unionsfraktions-" >, SYNSEM.LKEYS.KEYREL "_Unionsfraktion_n_rel" ].
 bound-universitäts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "universitäts-" >, SYNSEM.LKEYS.KEYREL "_universität_n_rel" ].
 bound-universitätsbibliotheks := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "universitätsbibliotheks-" >, SYNSEM.LKEYS.KEYREL "_universitätsbibliothek_n_rel" ].
+bound-unterbringungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "unterbringungs-" >, SYNSEM.LKEYS.KEYREL "_unterbringung_n_rel" ].
 bound-unterhaltungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "unterhaltungs-" >, SYNSEM.LKEYS.KEYREL "_unterhaltung_n_rel" ].
 bound-unterhaltungselektronik := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "unterhaltungselektronik-" >, SYNSEM.LKEYS.KEYREL "_unterhaltungselektronik_n_rel" ].
+bound-unterlassungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "unterlassungs-" >, SYNSEM.LKEYS.KEYREL "_unterlassung_n_rel" ].
 bound-unternehmens := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "unternehmens-" >, SYNSEM.LKEYS.KEYREL "_unternehmen-n_n_rel" ].
+bound-unterrichts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "unterrichts-" >, SYNSEM.LKEYS.KEYREL "_unterricht_n_rel" ].
+bound-unterstützungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "unterstützungs-" >, SYNSEM.LKEYS.KEYREL "_unterstützung_n_rel" ].
 bound-untersuchungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "untersuchungs-" >, SYNSEM.LKEYS.KEYREL "_untersuchung_n_rel" ].
+bound-urkunden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "urkunden-" >, SYNSEM.LKEYS.KEYREL "_urkunde_n_rel" ].
 bound-urlaubs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "urlaubs-" >, SYNSEM.LKEYS.KEYREL "_urlaub_n_rel" ].
+bound-urnen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "urnen-" >, SYNSEM.LKEYS.KEYREL "_Urne_n_rel" ].
+bound-urteils := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "urteils-" >, SYNSEM.LKEYS.KEYREL "_urteil_n_rel" ].
+bound-varianten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "varianten-" >, SYNSEM.LKEYS.KEYREL "_variante_n_rel" ].
 bound-vater := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vater-" >, SYNSEM.LKEYS.KEYREL "_vater_n_rel" ].
+bound-vegetations := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vegetations-" >, SYNSEM.LKEYS.KEYREL "_vegetation_n_rel" ].
+bound-velo := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "velo-" >, SYNSEM.LKEYS.KEYREL "_velo_n_rel" ].
 bound-veranstaltungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "veranstaltungs-" >, SYNSEM.LKEYS.KEYREL "_veranstaltung_n_rel" ].
+bound-verantwortungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verantwortungs-" >, SYNSEM.LKEYS.KEYREL "_verantwortung_n_rel" ].
+bound-verarbeitungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verarbeitungs-" >, SYNSEM.LKEYS.KEYREL "_verarbeitung_n_rel" ].
 bound-verbands := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verbands-" >, SYNSEM.LKEYS.KEYREL "_verband_n_rel" ].
+bound-verbesserungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verbesserungs-" >, SYNSEM.LKEYS.KEYREL "_verbesserung_n_rel" ].
+bound-verbindungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verbindungs-" >, SYNSEM.LKEYS.KEYREL "_verbindung_n_rel" ].
+bound-verbots := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verbots-" >, SYNSEM.LKEYS.KEYREL "_verbot_n_rel" ].
 bound-verbraucher := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verbraucher-" >, SYNSEM.LKEYS.KEYREL "_verbraucher_n_rel" ].
 bound-verbraucherschutz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verbraucherschutz-" >, SYNSEM.LKEYS.KEYREL "_verbraucherschutz_n_rel" ].
+bound-verbrauchs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verbrauchs-" >, SYNSEM.LKEYS.KEYREL "_verbrauch_n_rel" ].
+bound-verbrennungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verbrennungs-" >, SYNSEM.LKEYS.KEYREL "_verbrennung_n_rel" ].
+bound-verdauungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verdauungs-" >, SYNSEM.LKEYS.KEYREL "_verdauung_n_rel" ].
+bound-verdrängungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verdrängungs-" >, SYNSEM.LKEYS.KEYREL "_verdrängung_n_rel" ].
 bound-vereins := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vereins-" >, SYNSEM.LKEYS.KEYREL "_verein_n_rel" ].
+bound-verfahrens := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verfahrens-" >, SYNSEM.LKEYS.KEYREL "_verfahren_n_rel" ].
 bound-verfassungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verfassungs-" >, SYNSEM.LKEYS.KEYREL "_verfassung_n_rel" ].
+bound-verfolgungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verfolgungs-" >, SYNSEM.LKEYS.KEYREL "_verfolgung_n_rel" ].
+bound-vergewaltigungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vergewaltigungs-" >, SYNSEM.LKEYS.KEYREL "_vergewaltigung_n_rel" ].
 bound-vergleichs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vergleichs-" >, SYNSEM.LKEYS.KEYREL "_vergleich_n_rel" ].
+bound-vergnügungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vergnügungs-" >, SYNSEM.LKEYS.KEYREL "_vergnügung_n_rel" ].
+bound-vergütungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vergütungs-" >, SYNSEM.LKEYS.KEYREL "_vergütung_n_rel" ].
+bound-verhaltens := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verhaltens-" >, SYNSEM.LKEYS.KEYREL "_verhalten_n_rel" ].
 bound-verhandlungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verhandlungs-" >, SYNSEM.LKEYS.KEYREL "_verhandlung_n_rel" ].
+bound-verhinderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verhinderungs-" >, SYNSEM.LKEYS.KEYREL "_verhinderung_n_rel" ].
+bound-verhütungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verhütungs-" >, SYNSEM.LKEYS.KEYREL "_verhütung_n_rel" ].
 bound-verkaufs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verkaufs-" >, SYNSEM.LKEYS.KEYREL "_verkauf_n_rel" ].
 bound-verkehrs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verkehrs-" >, SYNSEM.LKEYS.KEYREL "_verkehr_n_rel" ].
+bound-verkehrssicherheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verkehrssicherheits-" >, SYNSEM.LKEYS.KEYREL "_Verkehrssicherheit_n_rel" ].
+bound-verlags := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verlags-" >, SYNSEM.LKEYS.KEYREL "_verlag_n_rel" ].
+bound-verletzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verletzungs-" >, SYNSEM.LKEYS.KEYREL "_verletzung_n_rel" ].
+bound-verleumdungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verleumdungs-" >, SYNSEM.LKEYS.KEYREL "_verleumdung_n_rel" ].
+bound-verlobungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verlobungs-" >, SYNSEM.LKEYS.KEYREL "_Verlobung_n_rel" ].
+bound-verlängerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verlängerungs-" >, SYNSEM.LKEYS.KEYREL "_verlängerung_n_rel" ].
+bound-vermarktungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vermarktungs-" >, SYNSEM.LKEYS.KEYREL "_Vermarktung_n_rel" ].
+bound-vermessungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vermessungs-" >, SYNSEM.LKEYS.KEYREL "_vermessung_n_rel" ].
+bound-vermittlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vermittlungs-" >, SYNSEM.LKEYS.KEYREL "_vermittlung_n_rel" ].
 bound-vermögens := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vermögens-" >, SYNSEM.LKEYS.KEYREL "_vermögen_n_rel" ].
+bound-vermögensverwaltungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vermögensverwaltungs-" >, SYNSEM.LKEYS.KEYREL "_vermögensverwaltung_n_rel" ].
+bound-vernetzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vernetzungs-" >, SYNSEM.LKEYS.KEYREL "_vernetzung_n_rel" ].
 bound-vernichtungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vernichtungs-" >, SYNSEM.LKEYS.KEYREL "_vernichtung_n_rel" ].
+bound-verordnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verordnungs-" >, SYNSEM.LKEYS.KEYREL "_verordnung_n_rel" ].
+bound-verpackungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verpackungs-" >, SYNSEM.LKEYS.KEYREL "_verpackung_n_rel" ].
+bound-verpflegungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verpflegungs-" >, SYNSEM.LKEYS.KEYREL "_verpflegung_n_rel" ].
+bound-verpflichtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verpflichtungs-" >, SYNSEM.LKEYS.KEYREL "_verpflichtung_n_rel" ].
+bound-verrechnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verrechnungs-" >, SYNSEM.LKEYS.KEYREL "_Verrechnung_n_rel" ].
+bound-versammlungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "versammlungs-" >, SYNSEM.LKEYS.KEYREL "_versammlung_n_rel" ].
+bound-versand := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "versand-" >, SYNSEM.LKEYS.KEYREL "_versand_n_rel" ].
+bound-verschuldungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verschuldungs-" >, SYNSEM.LKEYS.KEYREL "_verschuldung_n_rel" ].
+bound-verschwiegenheits := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verschwiegenheits-" >, SYNSEM.LKEYS.KEYREL "_verschwiegenheit_n_rel" ].
+bound-verschwörungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verschwörungs-" >, SYNSEM.LKEYS.KEYREL "_verschwörung_n_rel" ].
 bound-versicherungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "versicherungs-" >, SYNSEM.LKEYS.KEYREL "_versicherung_n_rel" ].
+bound-versions := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "versions-" >, SYNSEM.LKEYS.KEYREL "_version_n_rel" ].
 bound-versorgungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "versorgungs-" >, SYNSEM.LKEYS.KEYREL "_versorgung_n_rel" ].
+bound-versuchs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "versuchs-" >, SYNSEM.LKEYS.KEYREL "_versuch_n_rel" ].
 bound-verteidigungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verteidigungs-" >, SYNSEM.LKEYS.KEYREL "_verteidigung_n_rel" ].
+bound-verteilungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verteilungs-" >, SYNSEM.LKEYS.KEYREL "_verteilung_n_rel" ].
 bound-vertrags := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vertrags-" >, SYNSEM.LKEYS.KEYREL "_vertrag_n_rel" ].
 bound-vertrauens := bound-part-le &
@@ -1190,22 +2824,50 @@ bound-vertriebs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vertriebs-" >, SYNSEM.LKEYS.KEYREL "_vertrieb_n_rel" ].
 bound-verwaltungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "verwaltungs-" >, SYNSEM.LKEYS.KEYREL "_verwaltung_n_rel" ].
+bound-verwertungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verwertungs-" >, SYNSEM.LKEYS.KEYREL "_verwertung_n_rel" ].
+bound-verzögerungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "verzögerungs-" >, SYNSEM.LKEYS.KEYREL "_verzögerung_n_rel" ].
+bound-veränderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "veränderungs-" >, SYNSEM.LKEYS.KEYREL "_veränderung_n_rel" ].
+bound-veröffentlichungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "veröffentlichungs-" >, SYNSEM.LKEYS.KEYREL "_veröffentlichung_n_rel" ].
 bound-video := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "video-" >, SYNSEM.LKEYS.KEYREL "_video_n_rel" ].
+bound-vieh := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vieh-" >, SYNSEM.LKEYS.KEYREL "_vieh_n_rel" ].
+bound-virus := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "virus-" >, SYNSEM.LKEYS.KEYREL "_virus_n_rel" ].
 bound-vogel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vogel-" >, SYNSEM.LKEYS.KEYREL "_vogel_n_rel" ].
 bound-volks := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "volks-" >, SYNSEM.LKEYS.KEYREL "_volk_n_rel" ].
+bound-volkswirtschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "volkswirtschafts-" >, SYNSEM.LKEYS.KEYREL "_volkswirtschaft_n_rel" ].
+bound-vollstreckungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vollstreckungs-" >, SYNSEM.LKEYS.KEYREL "_vollstreckung_n_rel" ].
+bound-vorbereitungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vorbereitungs-" >, SYNSEM.LKEYS.KEYREL "_vorbereitung_n_rel" ].
+bound-vorgänger := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vorgänger-" >, SYNSEM.LKEYS.KEYREL "_vorgänger_n_rel" ].
+bound-vorrunden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vorrunden-" >, SYNSEM.LKEYS.KEYREL "_vorrunde_n_rel" ].
 bound-vorstands := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "vorstands-" >, SYNSEM.LKEYS.KEYREL "_vorstand_n_rel" ].
+bound-vorstellungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "vorstellungs-" >, SYNSEM.LKEYS.KEYREL "_vorstellung_n_rel" ].
 bound-wachstums := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wachstums-" >, SYNSEM.LKEYS.KEYREL "_wachstum_n_rel" ].
+bound-waden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "waden-" >, SYNSEM.LKEYS.KEYREL "_Wade_n_rel" ].
 bound-waffen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "waffen-" >, SYNSEM.LKEYS.KEYREL "_waffe_n_rel" ].
 bound-wahl := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wahl-" >, SYNSEM.LKEYS.KEYREL "_wahl_n_rel" ].
 bound-wahlkampf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wahlkampf-" >, SYNSEM.LKEYS.KEYREL "_wahlkampf_n_rel" ].
+bound-wahnsinns := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wahnsinns-" >, SYNSEM.LKEYS.KEYREL "_wahnsinn_n_rel" ].
 bound-wahrheits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wahrheits-" >, SYNSEM.LKEYS.KEYREL "_wahrheit_n_rel" ].
 bound-wahrscheinlichkeits := bound-part-le &
@@ -1214,6 +2876,10 @@ bound-wald := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wald-" >, SYNSEM.LKEYS.KEYREL "_wald_n_rel" ].
 bound-wand := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wand-" >, SYNSEM.LKEYS.KEYREL "_wand_n_rel" ].
+bound-waren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "waren-" >, SYNSEM.LKEYS.KEYREL "_ware_n_rel" ].
+bound-wartungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wartungs-" >, SYNSEM.LKEYS.KEYREL "_Wartung_n_rel" ].
 bound-wasser := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wasser-" >, SYNSEM.LKEYS.KEYREL "_wasser_n_rel" ].
 bound-wassersport := bound-part-le &
@@ -1224,28 +2890,58 @@ bound-wasserstraßen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wasserstraßen-" >, SYNSEM.LKEYS.KEYREL "_wasserstraße_n_rel" ].
 bound-wasserwerk := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wasserwerk-" >, SYNSEM.LKEYS.KEYREL "_wasserwerk_n_rel" ].
+bound-wechsel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wechsel-" >, SYNSEM.LKEYS.KEYREL "_wechsel_n_rel" ].
 bound-weihnachts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "weihnachts-" >, SYNSEM.LKEYS.KEYREL "_weihnachten_n_rel" ].
 bound-weihnachtsbaum := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "weihnachtsbaum-" >, SYNSEM.LKEYS.KEYREL "_weihnachtsbaum_n_rel" ].
 bound-wein := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wein-" >, SYNSEM.LKEYS.KEYREL "_wein_n_rel" ].
+bound-weisungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "weisungs-" >, SYNSEM.LKEYS.KEYREL "_weisung_n_rel" ].
 bound-weiterbildungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "weiterbildungs-" >, SYNSEM.LKEYS.KEYREL "_weiterbildung_n_rel" ].
+bound-wellen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wellen-" >, SYNSEM.LKEYS.KEYREL "_welle_n_rel" ].
 bound-welt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "welt-" >, SYNSEM.LKEYS.KEYREL "_welt_n_rel" ].
 bound-weltmarkt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "weltmarkt-" >, SYNSEM.LKEYS.KEYREL "_weltmarkt_n_rel" ].
+bound-weltraum := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "weltraum-" >, SYNSEM.LKEYS.KEYREL "_Weltraum_n_rel" ].
+bound-weltwirtschafts := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "weltwirtschafts-" >, SYNSEM.LKEYS.KEYREL "_weltwirtschaft_n_rel" ].
 bound-werbe := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "werbe-" >, SYNSEM.LKEYS.KEYREL "_werbung_n_rel" ].
 bound-werk := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "werk-" >, SYNSEM.LKEYS.KEYREL "_werk_n_rel" ].
 bound-werkzeug := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "werkzeug-" >, SYNSEM.LKEYS.KEYREL "_werkzeug_n_rel" ].
+bound-wert := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wert-" >, SYNSEM.LKEYS.KEYREL "_wert_n_rel" ].
+bound-wertpapier := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wertpapier-" >, SYNSEM.LKEYS.KEYREL "_wertpapier_n_rel" ].
+bound-wertschöpfungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wertschöpfungs-" >, SYNSEM.LKEYS.KEYREL "_wertschöpfung_n_rel" ].
+bound-wertungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wertungs-" >, SYNSEM.LKEYS.KEYREL "_wertung_n_rel" ].
+bound-wespen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wespen-" >, SYNSEM.LKEYS.KEYREL "_wespe_n_rel" ].
 bound-wettbewerbs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wettbewerbs-" >, SYNSEM.LKEYS.KEYREL "_wettbewerb_n_rel" ].
 bound-wetter := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wetter-" >, SYNSEM.LKEYS.KEYREL "_wetter_n_rel" ].
+bound-wettkampf := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wettkampf-" >, SYNSEM.LKEYS.KEYREL "_wettkampf_n_rel" ].
+bound-widerstands := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "widerstands-" >, SYNSEM.LKEYS.KEYREL "_widerstand_n_rel" ].
+bound-wiederholungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wiederholungs-" >, SYNSEM.LKEYS.KEYREL "_wiederholung_n_rel" ].
+bound-wiesen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wiesen-" >, SYNSEM.LKEYS.KEYREL "_wiese_n_rel" ].
+bound-wildtier := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wildtier-" >, SYNSEM.LKEYS.KEYREL "_wildtier_n_rel" ].
 bound-wind := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wind-" >, SYNSEM.LKEYS.KEYREL "_wind_n_rel" ].
 bound-windkraft := bound-part-le &
@@ -1254,6 +2950,8 @@ bound-winter := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "winter-" >, SYNSEM.LKEYS.KEYREL "_winter_n_rel" ].
 bound-wintersport := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wintersport-" >, SYNSEM.LKEYS.KEYREL "_wintersport_n_rel" ].
+bound-wirkungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wirkungs-" >, SYNSEM.LKEYS.KEYREL "_wirkung_n_rel" ].
 bound-wirtschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wirtschafts-" >, SYNSEM.LKEYS.KEYREL "_wirtschaft_n_rel" ].
 bound-wissens := bound-part-le &
@@ -1262,14 +2960,26 @@ bound-wissenschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wissenschafts-" >, SYNSEM.LKEYS.KEYREL "_wissenschaft_n_rel" ].
 bound-wochen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wochen-" >, SYNSEM.LKEYS.KEYREL "_woche_n_rel" ].
+bound-wohlstands := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohlstands-" >, SYNSEM.LKEYS.KEYREL "_wohlstand_n_rel" ].
+bound-wohnheim := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohnheim-" >, SYNSEM.LKEYS.KEYREL "_wohnheim_n_rel" ].
 bound-wohnungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wohnungs-" >, SYNSEM.LKEYS.KEYREL "_wohnung_n_rel" ].
+bound-wolfs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wolfs-" >, SYNSEM.LKEYS.KEYREL "_wolf_n_rel" ].
 bound-wolken := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wolken-" >, SYNSEM.LKEYS.KEYREL "_wolke_n_rel" ].
 bound-wort := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wort-" >, SYNSEM.LKEYS.KEYREL "_wort_n_rel" ].
 bound-wortschatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wortschatz-" >, SYNSEM.LKEYS.KEYREL "_wortschatz_n_rel" ].
+bound-wunder := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wunder-" >, SYNSEM.LKEYS.KEYREL "_wunder_n_rel" ].
+bound-wunsch := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wunsch-" >, SYNSEM.LKEYS.KEYREL "_wunsch_n_rel" ].
+bound-wurf := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wurf-" >, SYNSEM.LKEYS.KEYREL "_wurf_n_rel" ].
 bound-wähler := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wähler-" >, SYNSEM.LKEYS.KEYREL "_wähler_n_rel" ].
 bound-währungs := bound-part-le &
@@ -1280,24 +2990,58 @@ bound-wäsche := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wäsche-" >, SYNSEM.LKEYS.KEYREL "_wäsche_n_rel" ].
 bound-wörter := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wörter-" >, SYNSEM.LKEYS.KEYREL "_wort_n_rel" ].
+bound-wüsten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wüsten-" >, SYNSEM.LKEYS.KEYREL "_wüste_n_rel" ].
 bound-zahlungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zahlungs-" >, SYNSEM.LKEYS.KEYREL "_zahlung_n_rel" ].
 bound-zahn := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zahn-" >, SYNSEM.LKEYS.KEYREL "_zahn_n_rel" ].
+bound-zauber := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zauber-" >, SYNSEM.LKEYS.KEYREL "_zauber_n_rel" ].
 bound-zeichen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zeichen-" >, SYNSEM.LKEYS.KEYREL "_zeichen_n_rel" ].
+bound-zeichnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zeichnungs-" >, SYNSEM.LKEYS.KEYREL "_zeichnung_n_rel" ].
 bound-zeit := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zeit-" >, SYNSEM.LKEYS.KEYREL "_zeit_n_rel" ].
 bound-zeitschriften := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zeitschriften-" >, SYNSEM.LKEYS.KEYREL "_zeitschrift_n_rel" ].
 bound-zeitungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zeitungs-" >, SYNSEM.LKEYS.KEYREL "_zeitung_n_rel" ].
+bound-zelt := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zelt-" >, SYNSEM.LKEYS.KEYREL "_zelt_n_rel" ].
+bound-zentrums := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zentrums-" >, SYNSEM.LKEYS.KEYREL "_zentrum_n_rel" ].
+bound-zerstörungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zerstörungs-" >, SYNSEM.LKEYS.KEYREL "_zerstörung_n_rel" ].
+bound-zertifizierungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zertifizierungs-" >, SYNSEM.LKEYS.KEYREL "_Zertifizierung_n_rel" ].
+bound-ziegen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ziegen-" >, SYNSEM.LKEYS.KEYREL "_ziege_n_rel" ].
 bound-ziel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ziel-" >, SYNSEM.LKEYS.KEYREL "_ziel_n_rel" ].
+bound-zigaretten := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zigaretten-" >, SYNSEM.LKEYS.KEYREL "_zigarette_n_rel" ].
 bound-zimmer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zimmer-" >, SYNSEM.LKEYS.KEYREL "_zimmer_n_rel" ].
 bound-zins := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zins-" >, SYNSEM.LKEYS.KEYREL "_zins_n_rel" ].
+bound-zinserhöhungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zinserhöhungs-" >, SYNSEM.LKEYS.KEYREL "_Zinserhöhung_n_rel" ].
+bound-zirkus := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zirkus-" >, SYNSEM.LKEYS.KEYREL "_zirkus_n_rel" ].
+bound-zitronen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zitronen-" >, SYNSEM.LKEYS.KEYREL "_zitrone_n_rel" ].
+bound-zoll := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zoll-" >, SYNSEM.LKEYS.KEYREL "_zoll_n_rel" ].
+bound-zonen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zonen-" >, SYNSEM.LKEYS.KEYREL "_zone_n_rel" ].
+bound-zucht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zucht-" >, SYNSEM.LKEYS.KEYREL "_zucht_n_rel" ].
+bound-zucker := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zucker-" >, SYNSEM.LKEYS.KEYREL "_zucker_n_rel" ].
+bound-zufalls := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zufalls-" >, SYNSEM.LKEYS.KEYREL "_zufall_n_rel" ].
 bound-zug := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zug-" >, SYNSEM.LKEYS.KEYREL "_zug_n_rel" ].
 bound-zugangs := bound-part-le &
@@ -1306,17 +3050,51 @@ bound-zugriffs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zugriffs-" >, SYNSEM.LKEYS.KEYREL "_zugriff_n_rel" ].
 bound-zukunfts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zukunfts-" >, SYNSEM.LKEYS.KEYREL "_zukunft_n_rel" ].
+bound-zulassungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zulassungs-" >, SYNSEM.LKEYS.KEYREL "_zulassung_n_rel" ].
 bound-zusatz := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zusatz-" >, SYNSEM.LKEYS.KEYREL "_zusatz_n_rel" ].
+bound-zuschauer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zuschauer-" >, SYNSEM.LKEYS.KEYREL "_zuschauer_n_rel" ].
+bound-zustimmungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zustimmungs-" >, SYNSEM.LKEYS.KEYREL "_zustimmung_n_rel" ].
+bound-zuwanderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zuwanderungs-" >, SYNSEM.LKEYS.KEYREL "_zuwanderung_n_rel" ].
 bound-zwangs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zwangs-" >, SYNSEM.LKEYS.KEYREL "_zwang_n_rel" ].
+bound-zwergen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zwergen-" >, SYNSEM.LKEYS.KEYREL "_zwerg_n_rel" ].
+bound-zwillings := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zwillings-" >, SYNSEM.LKEYS.KEYREL "_zwilling_n_rel" ].
+bound-änderungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "änderungs-" >, SYNSEM.LKEYS.KEYREL "_aenderung_n_rel" ].
 bound-ärzte := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ärzte-" >, SYNSEM.LKEYS.KEYREL "_arzt_n_rel" ].
 bound-öffentlichkeits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "öffentlichkeits-" >, SYNSEM.LKEYS.KEYREL "_oeffentlichkeit_n_rel" ].
+bound-öffnungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "öffnungs-" >, SYNSEM.LKEYS.KEYREL "_öffnung_n_rel" ].
 bound-öl := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "öl-" >, SYNSEM.LKEYS.KEYREL "_öl_n_rel" ].
 bound-ölpreis := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ölpreis-" >, SYNSEM.LKEYS.KEYREL "_oelpreis_n_rel" ].
+bound-überbrückungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "überbrückungs-" >, SYNSEM.LKEYS.KEYREL "_überbrückung_n_rel" ].
+bound-übergangs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "übergangs-" >, SYNSEM.LKEYS.KEYREL "_übergang_n_rel" ].
+bound-überlebens := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "überlebens-" >, SYNSEM.LKEYS.KEYREL "_ueberleben_n_rel" ].
+bound-übernachtungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "übernachtungs-" >, SYNSEM.LKEYS.KEYREL "_übernachtung_n_rel" ].
+bound-übernahme := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "übernahme-" >, SYNSEM.LKEYS.KEYREL "_übernahme_n_rel" ].
+bound-überraschungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "überraschungs-" >, SYNSEM.LKEYS.KEYREL "_überraschung_n_rel" ].
+bound-übersetzungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "übersetzungs-" >, SYNSEM.LKEYS.KEYREL "_übersetzung_n_rel" ].
+bound-übertragungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "übertragungs-" >, SYNSEM.LKEYS.KEYREL "_Übertragung_n_rel" ].
 bound-überwachungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "überwachungs-" >, SYNSEM.LKEYS.KEYREL "_überwachung_n_rel" ].
+bound-überzeugungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "überzeugungs-" >, SYNSEM.LKEYS.KEYREL "_überzeugung_n_rel" ].

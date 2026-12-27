@@ -8,7 +8,7 @@ from scripts import occupation_titles as titles
 
 PAIRS = {}
 for title in titles.TITLES:
-    given = 'Anna' if title.endswith('in') else 'Peter'
+    given = 'Anna' if title.endswith(('in', 'frau')) else 'Peter'
     PAIRS[f'{title} {given} Müller schläft.'] = (title, given, 'Müller')
 PAIRS.update({
     'Flughafen-Geschäftsführer Lars Redeligx schläft.': ('Geschäftsführer', 'Lars', 'Redeligx'),
@@ -27,6 +27,17 @@ REQUIRED = {
     'Torsten Burrichter schläft.': ('registered-first-name', 'CARG: "Torsten"', 'CARG: "Burrichter"'),
     'Hierfür verdient Torsten Burrichter meinen besonderen Respekt.': ('registered-first-name',),
     'Er kennt Torsten Burrichter.': ('registered-first-name',),
+    'Ken Müller kommt.': ('corroborated-first-name', 'CARG: "Ken"'),
+    'Rennfahrer Ken Block kommt.': ('titel-name-rule', 'CARG: "Ken"'),
+    'Der CEO Peter Müller schläft.': ('_ceo_n_rel', 'enge-apposition-rule'),
+    'Die CEO Anna Müller schläft.': ('_ceo_n_rel', 'enge-apposition-rule'),
+    'Die CEOs kommen.': ('_ceo_n_rel',),
+    'Der Name des CEOs fehlt.': ('_ceo_n_rel',),
+    'Die Brüder Grimm schlafen.': ('enge-apposition-rule',),
+    'Die Städte Berlin und Hamburg sind groß.': ('enge-apposition-rule',),
+    'Die Lehrer Peter und Paul schlafen.': ('enge-apposition-rule',),
+    'Er kennt Manager Peter Müller.': ('titel-name-rule', '_manager_n_rel'),
+    'Er hilft Managerin Anna Müller.': ('titel-name-rule', '_managerin_n_rel'),
     'Frau Mitterrand schläft.': ('titel-name-rule', 'GEND: f ]'),
     'Herr Mitterrand schläft.': ('titel-name-rule', 'GEND: m ]'),
     'Frau Doktor Luger schläft.': ('anrede-titel-name-rule', 'GEND: f ]'),
@@ -58,6 +69,7 @@ ORDINARY = [
     'Der Telekom-Chef schläft.', 'Der US-Präsident schläft.',
 ]
 BAD = [
+    'Ken Tisch kommt.', 'Die Lehrer Peter Müller schlafen.',
     'Jodie Frau schläft.', 'Jodie Buch schläft.', 'Jack Tisch schläft.',
     'Predictive Maintenance schläft.', 'Social Media schläft.', 'Augmented Reality schläft.',
     'Trainer schläft.', 'Trainerin schläft.', 'US-Präsident schläft.',
@@ -71,6 +83,12 @@ BAD = [
     'Barack Zymrax schläft.', 'Barack Berlin schläft.', 'Barack Buch ist interessant.',
     'Präsident Barack Buch ist interessant.',
 ]
+BAD.extend(text.replace(' schläft.', ' schlafen.') for text in PAIRS
+           if text.split()[0] in titles.NEWS_TITLES or text.split()[0] not in titles.BASE)
+BAD.extend(f'{title} {token} schläft.' for title in
+           ['Heimleiterin', 'Studienautor', 'Gesundheitssenatorin', 'Altkanzler',
+            'Unternehmenschef', 'Oberarzt', 'Stammtorhüter', 'Klimaforscherin']
+           for token in ['Berlin', 'Buch', 'Tisch'])
 SENTENCES = [*PAIRS, *REQUIRED, *ORDINARY, *BAD]
 
 

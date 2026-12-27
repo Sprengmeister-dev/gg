@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -401,7 +401,13 @@ non-lexical-sign := sign & [
          ]
   ].
 
+;;; Uninflected words also enter the grammar without a phrasal anchor.
+;;; In particular, reflexive arguments have no nominal content of their
+;;; own. Leaving a difference list open can fabricate antecedents when
+;;; an extraposition rule requests one.
 basic-word :=
+  [ SYNSEM.LOC.--MOD-CUE.--LABEL-ATTRIBUTE - ] &
+  [ SYNSEM.LOC.ANC [ SELF <! !>, ACTIVE <! !>, INERT <! !> ] ] &
   lexical-sign     &
   word-or-stem &
   word-or-arche-form &
@@ -630,6 +636,10 @@ role-selection := *avm* &
 ;;; or eventuality. Only selected senses constrain the unit dimension.
 nominal-spec-selection := *avm* & [ --DIMENSION ontology, --CONTENT-SORT ontology ].
 ordinary-spec-selection := nominal-spec-selection.
+;;; The same article realization must be possible independently on
+;;; both nouns. Its two singular indices must never be equated.
+shared-spec-selection := nominal-spec-selection &
+ [ --LEFT-AGR c-s-g, --RIGHT-AGR c-s-g ].
 measure-spec-selection := nominal-spec-selection.
 ;;; Carry argument indices through attributive modification. Only an
 ;;; object genitive leaves an independent agent for a durch-PP.
@@ -708,7 +718,7 @@ post-head-modifier-head :=
 
 noun-synsem :=  
   non-inf-verb-synsem &
-  [ --FREE-NAME bool, --APPOS-NE bool,
+  [ --FREE-NAME bool, --APPOS-NE bool, --BARE-NAME-AGR c-n-g,
   loc case-png-agr-local & [ cat [ head  noun-head,
 				   vcomp <>
             ]
@@ -772,7 +782,8 @@ saturated-noun-synsem :=
   noun-synsem & 
   saturated-synsem.
 
-anc-intro-sign := 
+anc-intro-sign :=
+  [ HEAD-DTR.SYNSEM.LOC.CONT.KEY #key, SYNSEM.LOC.ANC.SELF.LIST.FIRST.--NOM-PRED #key ] &
 		  headed-phrasal-sign &
 		  noun-sign &
 		  [head-dtr [synsem.loc.cont [hook [index #i,
@@ -1215,6 +1226,7 @@ proper-noun-flex :=
 
 noun-flex :=                                        
   super-num-noun-flex &
+  [ SYNSEM.LOC.--NOM-CUE.--GEN-ATTR unmodified ] &
   [ MORPH <! [ head.INFL [UNIAGR.PNG #png] ] !>,
     synsem [loc.cont.HOOK.INDEX [PNG #png]]
   ].
@@ -1351,10 +1363,12 @@ count-noun-synsem-syn := intr-det-ref-comp-noun-synsem-syn.
 ;;; the latter's multi-relation semantics out of the singleton type.
 nominal-classifier-synsem := ref-comp-noun-synsem.
 
-count-noun-synsem :=
-  nominal-classifier-synsem &
-  count-noun-synsem-syn &
-  count-noun-synsem-sem .
+;;; Both lexical count nouns and quantified measures need an ordinary
+;;; specifier. Only the former contribute a singleton nominal RELS list.
+count-nbar-synsem := nominal-classifier-synsem & count-noun-synsem-syn &
+  [ LOC.CONT nominal-sign-sem-type & [ HOOK.INDEX.SORT non-mass ] ].
+
+count-noun-synsem := count-nbar-synsem & count-noun-synsem-sem.
 
 count-noun-lex-sign :=
   lexical-sign & 
@@ -2276,6 +2290,10 @@ prd-prep-head :=
   complement-noun-or-prep-or-postp-head &
   prd-prep-or-postp-head       &
   prep-head. 
+
+;;; Only a self-contained pronominal predicate can carry final
+;;; punctuation on the preposition itself.
+prd-pron-final-head := prd-prep-head & possib-sent-final-head.
 
 prd-postp-head :=
   prd-prep-or-postp-head &
@@ -3268,7 +3286,7 @@ simple-mw-adj-lex :=
 
 ;; Project PRD onto the temporal attachment guard for verbs only.
 verb-head :=
-            [ PRD #prd, --VERBAL-PRD #prd ] &
+            [ PRD #prd, --VERBAL-PRD #prd, --ZU-PASSIVE bool, --CLUSTER-ZU bool ] &
 	    subj-type &
 	    prd-adj-or-verb-head        & 
 	    participle-or-verb-head &
@@ -3500,7 +3518,7 @@ super-passive-verb-head :=
 
 ;;; Reentrancy for chart dependencies on passives only
 passive-verb-head :=
-		    super-passive-verb-head & [_VFORM non-fin-sm,
+		    super-passive-verb-head & [--ZU-PASSIVE +, _VFORM non-fin-sm,
 					       VFORM  non-fin-sm 
 				    ].
 
@@ -4720,7 +4738,12 @@ complementizer-head :=
   extrapos_head &
   int-or-comp-clause-head.
 
-mod-complementizer-head := [ --FREE-SUBORD bool ] &
+subordination-domain := *sort*.
+boundary-subordination := subordination-domain.
+reason-subordination := subordination-domain.
+other-subordination := subordination-domain.
+
+mod-complementizer-head := [ --FREE-SUBORD bool, --SHORT-IF bool, --SUB-DOMAIN subordination-domain ] &
 			  verb-modifier-head &
 			  complementizer-head &
 			  non-verbal-root-head .
@@ -4762,8 +4785,15 @@ complementizer-synsem-syn :=
 ;;; or by the wh phrase that binds its local question dependency.
 content-clause-synsem := clausal-complement-synsem & saturated-complement-synsem.
 
+;;; Only predicates selecting an actual report may select this
+;;; supertype. Ordinary embedded clauses retain finite tense.
+reported-content-synsem := content-clause-synsem &
+ [ LOC.CAT [ HEAD comp-complementizer-head, VCOMP <>, _DROP -, DROP - ] ].
+
+complete-reported-content-synsem := reported-content-synsem & complete-synsem.
+
 v2-comp-or-comp-synsem :=
-  complementizer-synsem-syn & content-clause-synsem.
+  complementizer-synsem-syn & reported-content-synsem.
 
 v2-comp-synsem :=
   v2-comp-or-comp-synsem & [
@@ -4775,7 +4805,7 @@ complete-v2-comp-synsem :=
   complete-synsem.
 
 complete-v2-comp-or-comp-synsem :=
-  complete-synsem &
+  complete-reported-content-synsem &
   v2-comp-or-comp-synsem.
 
 comp-synsem :=                           
@@ -4873,6 +4903,8 @@ subjless-np-verb-lex :=
   ].
 
 super-subjless-np-pp-verb-synsem-syn :=
+  [ LOC [ CAT.SUBCAT.LIST.FIRST.LOC.--MOD-CUE.--ANAPHOR-DASS #host,
+          CONT.HOOK.INDEX.--DASS-HOST #host ] ] &
   super-subjless-verb-synsem-syn & [
   loc.cat.subcat  <! comp-pp-synsem,
                     lex-saturated-ref-comp-noun-synsem &
@@ -5105,7 +5137,7 @@ super-np-scomp-v2-nerg-verb-synsem-syn :=
   log-subj-nerg-intr-or-lex-verb-synsem & 
   aux-haben-verb-synsem                 & [
   loc.cat [ subj   < saturated-ref-comp-noun-synsem >,
-            subcat <! v2-comp-or-comp-synsem !>
+            subcat <! reported-content-synsem !>
           ]
   ].
 
@@ -5313,7 +5345,7 @@ super-np-scomp-v2-np-verb-synsem-syn :=
             subcat <! saturated-ref-comp-noun-synsem & [
                      loc.cat.gf     gf-obj
                      ],
-                     v2-comp-or-comp-synsem
+                     reported-content-synsem
                    !>
           ] 
   ].
@@ -5433,6 +5465,8 @@ scomp-particle-verb-lex :=
 
 
 super-expl-pp-verb-synsem-syn :=
+  [ LOC [ CAT.SUBCAT.LIST.FIRST.LOC.--MOD-CUE.--ANAPHOR-DASS #host,
+          CONT.HOOK.INDEX.--DASS-HOST #host ] ] &
 				log-subj-erg-verb-synsem & 
 				[loc.cat   [ subj < expl-noun-synsem >,
 					     subcat    <! comp-pp-synsem !>
@@ -5467,6 +5501,8 @@ expl-pp-particle-verb-lex :=
 
 
 super-expl-np-pp-verb-synsem-syn :=
+  [ LOC [ CAT.SUBCAT.LIST.FIRST.LOC.--MOD-CUE.--ANAPHOR-DASS #host,
+          CONT.HOOK.INDEX.--DASS-HOST #host ] ] &
   log-subj-erg-verb-synsem  & 
 				   [loc.cat   [ subj < expl-noun-synsem >,
 						subcat    <! comp-pp-synsem,
@@ -5547,6 +5583,8 @@ expl-refl-pp-verb-lex :=
   ].
 
 super-refl-pp-verb-synsem-syn :=
+  [ LOC [ CAT.SUBCAT.LIST.FIRST.LOC.--MOD-CUE.--ANAPHOR-DASS #host,
+          CONT.HOOK.INDEX.--DASS-HOST #host ] ] &
   log-subj-verb-synsem &
   [ loc [cat [ subj < saturated-ref-comp-noun-synsem &
                           [ loc.cont.hook.index [png #png] ]
@@ -5587,6 +5625,8 @@ refl-pp-particle-verb-lex :=
 
 
 super-np-pp-verb-synsem-syn :=
+  [ LOC [ CAT.SUBCAT.LIST.FIRST.LOC.--MOD-CUE.--ANAPHOR-DASS #host,
+          CONT.HOOK.INDEX.--DASS-HOST #host ] ] &
   log-subj-verb-synsem & [
   loc.cat [subj <ref-comp-noun-synsem>,
 	   subcat  <! comp-pp-synsem !>]
@@ -6459,13 +6499,12 @@ non-refl-state-passive-verb-lex :=
 				  erg-aux-verb-lex & 
 				  [synsem.loc.cont.hook.index event & [e.stative +]].
 
-;[nk] Zum Grund, weshalb inf-count-noun zuerst auf "nackte" Inf-Phrasen beschränkt wird und später mittels count-noun-bare-inf-to-extended-inf-lrule 
-;erweitert werden kann, siehe ebendort.
-
-inf-count-noun-synsem-syn :=
-  trans-det-ref-comp-noun-synsem-syn & [
-  loc.cat.subcat <! complete-comp-inf-verb-synsem & [ LEX +, PHRASE - ] !>
-  ].
+;;; The selected argument retains the same valence and semantic hook
+;;; in both realizations. At a punctuation-free left boundary only
+;;; the lexical (unexpanded) zu infinitive is available.
+inf-count-noun-synsem-syn := trans-det-ref-comp-noun-synsem-syn &
+ [ LOC.CAT.SUBCAT <! complete-comp-inf-verb-synsem &
+      [ LEX #bare, PUNCT.--LEFT_SISTER_RPUNCT.--BARE-ZU #bare ] !> ].
 
 inf-count-noun-synsem :=
   inf-count-noun-synsem-syn &
@@ -6940,6 +6979,7 @@ adj-prd-sign :=
 	       [synsem adj-prd-synsem ].
 
 adj-or-noun-with-adj-flex :=   sign &
+  [ SYNSEM.LOC.--MOD-CUE.--PLACE-DERIVED - ] &
   [ synsem.lkeys.mclass aclass,
     MORPH <! morph-type &
              [ HEAD amorph-head & [cpr infl] 
@@ -7058,7 +7098,7 @@ cardinal-number-synsem-syn :=
 					active <! !>,
 					inert <! !>] ,
 				   cat.head cardinal-number-head & 
-				       [mod ref-noun-synsem &
+				       [mod ref-noun-synsem & [ LOC.--NOM-CUE.--CAN-COUNT + ] &
 					    [ loc [cat [spr <[loc.cat.head.def +]>,
 							subcat <! !>],
 						   uniagr #agr & c-n-g],
@@ -7332,7 +7372,8 @@ adj-inf-subj-prd-sign-lex :=
   simple-subj-adj-prd-lex &
 handle-subj-adj-prd-lex &
 
-  [ synsem.loc.cat [ head.subj < saturated-comp-inf-verb-synsem >,
+  [ synsem.loc.cat [ head.subj < saturated-comp-inf-verb-synsem &
+      [ LEX #bare, PUNCT.--LEFT_SISTER_RPUNCT.--BARE-ZU #bare ] >,
                      subcat    <!  !>
                    ]
   ].
@@ -7428,7 +7469,7 @@ adj-count-noun-lex :=
    non-mass-unit-count-noun-lex-sign.
 
 basic-coord-head :=
-  [ --FREE-COORD bool ] &
+  [ --FREE-COORD bool, --PARALLEL-CAT cat ] &
   non-mod-head    &
   initial_+_noncomp-head & 
   spec-head       &
@@ -7444,8 +7485,9 @@ usw-coord-head := basic-coord-head &
 coord-conjunction-synsem-syn :=
   synsem & [
   loc [ cat [ head coord-head & [
+                   --PARALLEL-CAT #leftcat,
                    spec [
-                        loc [cat  #cat,
+                        loc [cat #leftcat & [head.v1 *undef*],
                              adjunction #adj],                        
                         nonloc  #nonloc,
                         que     #que,
@@ -7453,7 +7495,7 @@ coord-conjunction-synsem-syn :=
                         cat-change -
                         ]
                     ],
-               subcat <! [ loc [ cat   #cat & [head.v1 *undef*],
+               subcat <! [ loc [ cat [head.v1 *undef*],
                                 adjunction #adj,
 				 cont [ MODCONT.HOOK [ INDEX #mind ] ],
 				 coord bool
@@ -7486,7 +7528,9 @@ coord-lex :=
 		     ].
 
 
-fin-coord-lex :=
+;;; Standard coordination imposes identity at complement combination.
+;;; Special lexical constructions can require it directly.
+fin-coord-lex := [ SYNSEM.LOC.CAT [ HEAD.SPEC.LOC.CAT #equalcat, SUBCAT.LIST.FIRST.LOC.CAT #equalcat ] ] &
 		px-all-form &
 		[ synsem coord-conjunction-synsem-syn & 
 			 [loc [cat.subcat <! [loc.cont.hook [index #i,
@@ -7503,7 +7547,7 @@ fin-coord-lex :=
 
 ;;; Distribute the content requirement over both nominal conjuncts.
 ;;; Their semantic sorts, agreement and referents remain independent.
-nom-coord-lex := coord-lex & nominal-coord-content.
+nom-coord-lex := [ SYNSEM.LOC.CAT [ HEAD.SPEC.LOC.CAT #equalcat, SUBCAT.LIST.FIRST.LOC.CAT #equalcat ] ] & coord-lex & nominal-coord-content.
 
 ;;; Group reference and agreement apply equally to coordination
 ;;; of two saturated NPs and constructionally licensed bare pairs.
@@ -7518,11 +7562,18 @@ nominal-alternative-content := nominal-link-content &
        L-INDEX.PNG 3-n-g & [ --ALT-MEMBER #resolution ],
        R-INDEX.PNG 3-n-g & [ --ALT-MEMBER #resolution ] ] ].
 
+nominal-link-rel := conjunction_rel &
+ [ ARG0.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
+   L-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
+   R-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ] ].
+
+;;; D sharing is licensed by an overt link, not by the noun or by a
+;;; coincidental match of the number of an independently saturated NP.
+independent-link-rel := nominal-link-rel.
+shared-article-link-rel := nominal-link-rel.
+
 nominal-link-content := px-all-form &
-                [ SYNSEM.LOC.CONT.KEY
-                    [ ARG0.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
-                      L-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
-                      R-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ] ] ] &
+                [ SYNSEM.LOC.CONT.KEY nominal-link-rel ] &
 		[synsem.loc [cat [head.spec.loc.cont.hook [index #lind & [mass-unit #mu]],
 				  subcat <! [loc.cont.hook [index #rind & [mass-unit #mu]]] !>], 
 			     cont [rels <! [lbl #larg,
@@ -8062,6 +8113,8 @@ pron-noun-mod-pp-sign :=
   ].
 
 pron-noun-mod-pp-lex :=
+  ; The anaphor is a lexical word even before its attachment is fixed.
+  [ SYNSEM.LOC.ANC [ SELF <! !>, ACTIVE <! !>, INERT <! !> ] ] &
   arche-form             &
   pron-noun-mod-pp-sign & [
   MORPH <! [ head px-adv ] !>
@@ -8326,7 +8379,9 @@ q-pron-pp-lex :=
   q-pron-pp-sign.
 
 
-relpron-pron-pp-synsem :=
+ ; A relative pronominal adverb already realizes its nominal
+ ; complement. It is therefore eligible as a saturated filler.
+relpron-pron-pp-synsem := saturated-synsem &
 			 comp-prep-or-postp-synsem & 
 			 [LOC [CAT [SUBJ <>,
 				    SPR <>,

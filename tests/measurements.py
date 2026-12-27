@@ -2,6 +2,8 @@
 import re
 
 DEGREE = {
+    'Es war weniger als 20 Grad warm.': 'warm',
+    'Das Wasser ist mehr als 25 Grad Celsius warm.': 'warm',
     'Es ist 22 Grad warm.': 'warm',
     'Es war mehr als 20 Grad warm.': 'warm',
     'Es wird 22 Grad warm.': 'warm',
@@ -26,7 +28,9 @@ MEASURES = {
     '20 Grad sind warm.': '_grad_n_rel',
     'Es sind 20 Grad möglich.': '_grad_n_rel',
 }
-OTHER = ['Er schläft 20 Tage.', 'Er schläft 20 Minuten.', 'Das Wasser ist kalt.',
+OTHER = ['Er arbeitet mehr als drei Männer.', 'Er arbeitet weniger als der Mann.',
+         'Er läuft schneller als der Mann.', 'Er zahlt mehr als 20 Euro.',
+         'Drei Meter sind weniger als vier Meter.', 'Er schläft 20 Tage.', 'Er schläft 20 Minuten.', 'Das Wasser ist kalt.',
          'Es ist mir zu kalt.', 'Er sieht den Grad der Gefahr.', 'Peter hilft Celsius.']
 INVALID = [
     'Es ist 20 Grad müde.', 'Es ist 12 Grad grün.', 'Er ist 20 Grad alt.',
@@ -57,6 +61,8 @@ def check(rows):
         if not readings:
             yield f'{text} Missing analysis.'
         for row in readings:
+            if text == 'Er zahlt mehr als 20 Euro.' and ' more-subject ' in row:
+                yield f'{text} Currency interpreted as paying subject.'
             if text in DEGREE and not measured(row, DEGREE[text]):
                 yield f'{text} Expected property, degree and cardinal linked in the MRS.'
                 break

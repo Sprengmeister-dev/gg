@@ -2,7 +2,9 @@
 
 from coord_series import predicates
 
+PASSIVE_RELATIVE = 'Der Mann, der von der Frau gesehen wurde, schläft.'
 ATTACHMENT_COUNTS = {
+    PASSIVE_RELATIVE: 6,
     'Der Mann sieht die Frau mit dem Fernglas.': 2,
     'Gesehen worden ist der Mann von der Frau.': 4,
 }
@@ -28,12 +30,16 @@ RELATIVE = (
     'Ich kenne die Spiele, die Kinder im Garten spielen.',
     'Ich kenne die Schauspieler, die Kinder spielen.',
 )
-SENTENCES = LOCAL + EXTRA + FREE + RELATIVE
+SENTENCES = LOCAL + EXTRA + FREE + RELATIVE + (PASSIVE_RELATIVE,)
 
 
 def check(rows):
     errors = []
     for text, readings in zip(SENTENCES, rows):
+        if text == PASSIVE_RELATIVE:
+            if len(readings) != ATTACHMENT_COUNTS[text] or any(' recursive-nom-coord ' in r for r in readings):
+                errors.append(f'{text} Relative clause analysed as a list of nouns.')
+            continue
         if not readings:
             errors.append(f'{text} Missing analysis.')
             continue

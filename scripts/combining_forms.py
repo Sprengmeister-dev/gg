@@ -34,7 +34,7 @@ def inventory():
     predicates = {base: set() for base in COMPLEX}
     lexicon = (ROOT / 'lexicon.tdl').read_text(encoding='utf8')
     entries = set(re.findall(
-        r'(?m)^\S+ := [\w-]*noun-le &\n \[ MORPH.LIST.FIRST.STEM < "([A-ZÄÖÜ][a-zäöüß]+)" >,\n'
+        r'(?m)^\S+ := [\w-]*noun-le &\n \[ MORPH.LIST.FIRST.STEM < "([A-Za-zÄÖÜäöüß][a-zäöüß]+)" >,\n'
         r'(?: [^\n]+\n){0,3}? +KEYREL "(_[^"]+_n_rel)"', lexicon))
     for stem, pred in entries:
         if stem.lower() in predicates:
@@ -47,7 +47,7 @@ def inventory():
     # together, including umlaut, stem truncation and sense distinctions.
     for line in Path(__file__).with_name('suspended_forms.tsv').read_text(encoding='utf8').splitlines():
         form, base, pred = line.split('\t')
-        if form in forms or (base, pred) not in entries or not re.fullmatch('[a-zäöüß]+', form):
+        if forms.get(form, pred) != pred or not {(base, pred), (base.lower(), pred)}.intersection(entries) or not re.fullmatch('[a-zäöüß]+', form):
             raise ValueError(f'Invalid suspended modifier {line}')
         forms[form] = pred
     return forms

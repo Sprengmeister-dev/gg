@@ -507,3 +507,33 @@ nx-unlicensed-e_infl_rule :=
 %suffix (* e)
  mismatched-dative-lrule &
  [ ARGS < [ SYNSEM.LKEYS.MCLASS nclass-only-s ] > ].
+
+nx-nga-p_sse_infl_rule :=
+%suffix (s sse)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+    [ MCLASS nclass-double-s & [ UNIAGR nga-p-g ] ] ] !> ] > ].
+
+nx-d-p_ssen_infl_rule :=
+%suffix (s ssen)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+    [ MCLASS nclass-double-s & [ UNIAGR d-p-g ] ] ] !> ] > ].
+
+nx-g-s_sses_infl_rule :=
+%suffix (s sses)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+    [ MCLASS nclass-double-s & [ UNIAGR g-s-g ] ] ] !> ] > ].
+
+nx-d-s_sse_infl_rule :=
+%suffix (s sse)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+    [ MCLASS nclass-double-s & [ UNIAGR d-s-g ] ] ] !> ] > ].
+
+nx-c-p_replace-en_infl_rule :=
+%suffix (um en) (on en)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+    [ MCLASS nclass-replace-en & [ UNIAGR c-p-g ] ] ] !> ] > ].

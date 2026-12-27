@@ -118,6 +118,7 @@ super-subject-control-verb-synsem-syn :=
 
 
 super-subject-control-inf-verb-synsem-syn :=
+ [ LOC.CAT.SUBCAT.LIST.FIRST [ --DIRECT-CP -, LOC.CAT.HEAD.--ZU-PASSIVE - ] ] &
 					    super-subject-control-verb-synsem-syn & 
 					    aux-haben-verb-synsem                 & 
 					    [loc.cat.subcat <! inf-verb-synsem !>].
@@ -209,6 +210,9 @@ refl-subject-control-incoh-particle-verb-lex :=
 
 
 super-expl-subject-control-incoh-verb-synsem-syn :=
+    ;;; An overt correlate selects an independent infinitive.
+    [ LOC.CAT.SUBCAT.LIST.FIRST [ LEX #b, PUNCT.--LEFT_SISTER_RPUNCT.--BARE-ZU #b,
+                                  LOC.CAT.HEAD.--CLUSTER-ZU - ] ] &
 						   log-subj-nerg-ditrans-verb-synsem & 
 						   aux-haben-verb-synsem             & 
 						   [loc [cat [ head [ aux      -
@@ -404,6 +408,7 @@ super-object-control-verb-synsem-syn :=
 						 ]].
 
 super-object-control-inf-verb-synsem-syn :=
+ [ LOC.CAT.SUBCAT.LIST.FIRST [ --DIRECT-CP -, LOC.CAT.HEAD.--ZU-PASSIVE - ] ] &
 					   super-object-control-verb-synsem-syn & 
 					   aux-haben-verb-synsem                & 
 					   [loc.cat.subcat.list < saturated-comp-inf-verb-synsem , ... >
@@ -414,7 +419,11 @@ object-control-verb-synsem-sem :=
 				 [ LOC [ CONT [ HCONS <! qeq !> ]
 					      ] ].
 
+;;; The second argument controls the infinitive and is the active
+;;; accusative. Personal passive shares CONT and NONLOC, not case.
 super-object-control-inf-str-verb-synsem-syn :=
+ [ LOC.CAT.SUBCAT.LIST.REST.FIRST.LOC
+     [ CAT [ HEAD.CAS struc-acc, GF gf-obj ], UNIAGR a-n-g & [ CAS struc-acc ] ] ] &
 					       super-object-control-inf-verb-synsem-syn & 
 					       log-subj-nerg-ditrans-verb-synsem.
 

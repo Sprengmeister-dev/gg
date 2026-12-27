@@ -204,3 +204,128 @@ focus-pp-vor_allem := pp-focus-le &
  [ MORPH.LIST.FIRST.STEM < "vor", "allem" >,
    SYNSEM.LKEYS [ KEYREL "_vor+allem_a_focus_rel", MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
+
+focus-pp-noch := pp-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "noch" >,
+   SYNSEM.LKEYS [ KEYREL "_noch_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-pp-nicht_einmal := pp-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "nicht", "einmal" >,
+   SYNSEM.LKEYS [ KEYREL "_nicht+einmal_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-np-noch := scopal-grad-np-pre-np-le &
+ [ MORPH.LIST.FIRST.STEM < "noch" >,
+   SYNSEM.LKEYS [ KEYREL "_noch_a_scop_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-np-nicht_einmal := scopal-grad-np-pre-np-le &
+ [ MORPH.LIST.FIRST.STEM < "nicht", "einmal" >,
+   SYNSEM.LKEYS [ KEYREL "_nicht+einmal_a_scop_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-noch := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "noch" >,
+   SYNSEM.LKEYS [ KEYREL "_noch_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-schon := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "schon" >,
+   SYNSEM.LKEYS [ KEYREL "_schon_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-bereits := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "bereits" >,
+   SYNSEM.LKEYS [ KEYREL "_bereits_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-gerade := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "gerade" >,
+   SYNSEM.LKEYS [ KEYREL "_gerade_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-genau := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "genau" >,
+   SYNSEM.LKEYS [ KEYREL "_genau_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-vor_allem := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "vor", "allem" >,
+   SYNSEM.LKEYS [ KEYREL "_vor+allem_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-insbesondere := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "insbesondere" >,
+   SYNSEM.LKEYS [ KEYREL "_insbesondere_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-indexical-besonders := indexical-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "besonders" >,
+   SYNSEM.LKEYS [ KEYREL "_besonders_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-auch := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "auch" >,
+   SYNSEM.LKEYS [ KEYREL "_auch_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-selbst := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "selbst" >,
+   SYNSEM.LKEYS [ KEYREL "_selbst_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-nur := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "nur" >,
+   SYNSEM.LKEYS [ KEYREL "_nur_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-sogar := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "sogar" >,
+   SYNSEM.LKEYS [ KEYREL "_sogar_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-vor_allem := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "vor", "allem" >,
+   SYNSEM.LKEYS [ KEYREL "_vor+allem_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-gerade := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "gerade" >,
+   SYNSEM.LKEYS [ KEYREL "_gerade_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-insbesondere := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "insbesondere" >,
+   SYNSEM.LKEYS [ KEYREL "_insbesondere_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-clause-besonders := clause-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "besonders" >,
+   SYNSEM.LKEYS [ KEYREL "_besonders_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-boundary-schon := boundary-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "schon" >,
+   SYNSEM.LKEYS [ KEYREL "_schon_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-boundary-erst := boundary-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "erst" >,
+   SYNSEM.LKEYS [ KEYREL "_erst_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-boundary-noch := boundary-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "noch" >,
+   SYNSEM.LKEYS [ KEYREL "_noch_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-boundary-bereits := boundary-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "bereits" >,
+   SYNSEM.LKEYS [ KEYREL "_bereits_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+focus-reason-allein := reason-focus-le &
+ [ MORPH.LIST.FIRST.STEM < "allein" >,
+   SYNSEM.LKEYS [ KEYREL "_allein_a_focus_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].

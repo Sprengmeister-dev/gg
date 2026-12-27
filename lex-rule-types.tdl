@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -848,6 +848,14 @@ pers-passiv-lrule-3 :=
 		      erg-subtract-lrule-3.
 
 
+;;; A participant in the state itself can be realized as von + dative.
+;;; Restrict this alternation to licensed lexical senses (lex-rules.tdl).
+;;; Ordinary event passives remain disjoint via E.STATIVE.
+state-participant-lrule := super-pers-passiv-lrule & erg-subtract-lrule-pp-1 &
+ [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.PFORM von-pform,
+                CONT.HOOK.INDEX.E.STATIVE + ],
+   ARGS.FIRST.SYNSEM.LOC.CAT.VCOMP <> ].
+
 pers-passiv-pp-lrule-1 :=
 			 super-pers-passiv-lrule &
 			 erg-subtract-lrule-pp-1 &
@@ -1378,6 +1386,7 @@ participle-zu-inf-sep-lrule-pp-2 :=
 
 
 incoh-to-coh-transport-rule :=
+                              [ ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.--CLUSTER-ZU + ] &
 			      post-infl-lrule &
 			      nonfinal-noninfl-lrule &
                               [synsem [loc [ erg #erg,
@@ -2485,82 +2494,11 @@ state-reflexive-lrule-1 :=
 ; &
 ;			  erg-subtract-lrule-1.
 
-;[nk] Substantive, die eine Infinitivphrase subkategorisieren, verlangen nur dann unbedingt ein Komma, wenn die Infinitivphrase erweitert ist. 
-;Daher lasse ich standardmäßig eine "nackte" Infinitivphrase auf der Subcat-Liste von inf-count-noun-LEs und lasse die Kommata um die Inf-Phrase 
-;herum optional. - "Er hat die Gelegenheit zu schlafen" - "Er hat die Gelegenheit, zu schlafen." 
-;Die folgende Regel nimmt ein solches inf-count-noun-le und wandelt seine Subcat-Liste so um, dass eine erweiterte Inf-Phrase verlangt
-;wird, Kommata aber diesmal obligatorisch sind: "Er hatte die Gelegenheit, ihm zu helfen." - *"Er hatte die Gelegenheit ihm zu helfen."
-;Der Rest wird perkoliert.
-
-subcat-transport-unary-lrule := unary-rule &
-				[ SYNSEM.LOC.CAT.SUBCAT <! [ LOC #scloc,
-							     NONLOC #scnonloc,
-							     QUE #scque,
-							     V2 #scv2,
-							     LEX-COMPLETE #sclexcomplete,
-							     CAT-CHANGE #sccatchange ] !>,
-				  ARGS < [ SYNSEM.LOC.CAT.SUBCAT <! [ LOC #scloc,
-								      NONLOC #scnonloc,
-								      QUE #scque,
-								      V2 #scv2,
-								      LEX-COMPLETE #sclexcomplete,
-								      CAT-CHANGE #sccatchange ] !> ] > ].
-				
-					 
-
-count-noun-bare-inf-to-extended-inf-lrule_min := spell-lrule & 
-						 subcat-transport-unary-lrule &
-  [ NEEDS-AFFIX -,
-    LR #lr,
-    MORPH #morph,
-    SYNSEM 
-	   [ LOC [ CAT [ SUBCAT <! [LEX -,
-				    PHRASE + ] !>,
-			 HEAD #hd,
-			 SUBJ #subj,
-			 SPR #spr,
-			 VCOMP #vcomp ],
-		   UNIAGR #uniagr,
-		   CONT #cont,
-		   ADJUNCTION #adj,
-		   SGF #sgf,
-		   ANC #anc,
-		   COORD #coord ], 
-	     NONLOC #nonlocal,
-	     QUE #que,
-	     LEX #lex,
-	     PHRASE #phrase,
-	     V2 #v2,
-	     LEX-COMPLETE #lex-complete ],
-    ARGS <  inf-count-noun-le & [ 
-             LR #lr,
-	     MORPH #morph,
-             SYNSEM [ LOC [ CAT [ SUBCAT <! [LEX +,
-					     PHRASE - ] !>,
-				  HEAD #hd,
-				  SUBJ #subj,
-				  SPR #spr,
-				  VCOMP #vcomp ],
-			    UNIAGR #uniagr,
-			    CONT #cont,
-			    ADJUNCTION #adj,
-			    SGF #sgf,
-			    ANC #anc,
-			    COORD #coord], 
-		      NONLOC #nonlocal,
-                      QUE #que,
- 	              LEX #lex,
-                      PHRASE #phrase,
-	              V2 #v2,
-                      LEX-COMPLETE #lex-complete ] 
-           ] > 
-   ].    
-
-count-noun-bare-inf-to-extended-inf-lrule := count-noun-bare-inf-to-extended-inf-lrule_min & basic-punct-lrule &
-					     [ SYNSEM.LOC.CAT.SUBCAT <! [ PUNCT.--LEFT_SISTER_RPUNCT advers_comma_punct_min ] !> ].
-
-
-rp-pron-synsem-sem-rule-type := 
+rp-pron-synsem-sem-rule-type :=
+  ; A pronominal PP does not introduce a nominal content host.
+  ; Replace an NP, never a bare N required by a fixed combination.
+  [ SYNSEM.LOC.ANC [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
+    ARGS.FIRST.SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.SPR < > ] &
 				*constr-unary-lrule* &
 				[morph <! [head #h] !>,
 				 lr [basic -],
@@ -2610,6 +2548,8 @@ rp-pron-slash-rule-type :=
 
 
 rp-da-pron-full-rule-type :=
+  ; The anaphoric complement has no additional content slot.
+  [ SYNSEM.LOC.--MOD-CUE.--ANAPHOR-DASS [ --DASS-REQ +, --DASS-ADJ modified ] ] &
 			    sign &
 			    rp-da-pron-type &
 			    basic-punct-lrule &
@@ -2786,6 +2726,9 @@ basic_comma_rule := super_basic_comma_rule &
 		    punctuation_suffix_rule.
 
 punctuation_comma_rule := basic_comma_rule &
+                          [ ARGS.FIRST.TOKENS.+LIST.FIRST.+CLASS [ +COLON-END #colon, +SEMICOLON-END #semi ],
+                            SIGNPUNCT.RPUNCT.--SEMICOLON-END #semi,
+                            SIGNPUNCT.RPUNCT.--COLON-END #colon ] &
 			  [ SIGNPUNCT.PUNCTPAIR ppair_min ].
 
 mal_punctuation_comma_rule := super_basic_comma_rule &
@@ -2891,3 +2834,28 @@ punctuation_rparen_rule := basic_punctuation_rule &
 
 punct-lrule-noarg-lrule := lrule &
 			 [ LR.PUNCT-LR-ARG non-punct-lr-arg ].
+
+;;; The target of a PP adjunct is independent of determiner fusion.
+;;; Restrict the target to a verbal, participial or adjectival head.
+;;; PRD is settled by that head in its own syntactic environment.
+event-pp-modifier-rule := clex-lrule &
+ [ SYNSEM.LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD adj-or-participle-or-verb-head,
+                CONT.KEY [ ARG1 event, ARG0 event & [ E no_tam ] ] ],
+   ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.VERBMODPOSS + ].
+
+;;; A contraction can realize the same D on each conjunct. Retain
+;;; the preposition's lexical meaning and selectional sort. Its
+;;; complement now supplies both definite quantifiers and the group.
+shared-article-prep-rule := event-pp-modifier-rule &
+ [ SYNSEM adj-or-verb-mod-preposition-synsem & preposition-mod-synsem-sem &
+    [ LOC [ CAT [ SUBCAT <! ref-comp-noun-synsem &
+                    [ LEX -, PHRASE +, LOC [ COORD +, CONT.KEY shared-article-link-rel,
+                               CAT [ HEAD.--SPEC-SELECTION shared-spec-selection,
+                              SPR < det-synsem & [ LOC.CAT.HEAD.DEF + ] >,
+                              SUBCAT <! !> ] ] ] !> ],
+            CONT.KEY [ PRED #pred, ARG0 event & [ E no_tam, PSORT #psort ],
+                       ARG1 event & [ SORT #s ], ARG2.SORT #o ] ] ],
+   ARGS < [ SYNSEM def-noun-mod-preposition-synsem &
+                [ LOC [ CAT.HEAD.VERBMODPOSS +,
+                        CONT.KEY [ PRED #pred, ARG0.PSORT #psort,
+                                   ARG1.SORT #s, ARG2.SORT #o ] ] ] ] > ].

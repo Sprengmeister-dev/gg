@@ -1,4 +1,4 @@
-"""Multi-token geographical names including the inflected right boundary."""
+"""Geographical names and nominal homonyms including the inflected right boundary."""
 from pathlib import Path
 import re
 
@@ -7,7 +7,8 @@ from proper_names import named_arguments
 from questions import linked
 
 
-PLACES = ['New York', 'New York City', 'New Jersey', 'New Orleans', 'Los Angeles',
+PLACES = ['Schutzbach', 'Eisenstadt', 'Schattendorf', 'Schneeberg', 'Bergheim', 'Spielfeld', 'Goldau',
+          'New York', 'New York City', 'New Jersey', 'New Orleans', 'Los Angeles',
           'San Francisco', 'Las Vegas', 'Abu Dhabi', 'Bad Nauheim', 'Bad Tölz',
           'Bad Vilbel', 'Bad Oeynhausen', 'Bad Homburg', 'Bad Reichenhall',
           'Bad Kissingen', 'Bad Essen', 'Frankfurt am Main', 'Sankt Gallen',
@@ -18,12 +19,15 @@ GOOD.update({
     'Die Straßen New Yorks sind lang.': ('New York', 'poss_rel', 'ARG2'),
     'Er kennt New York.': ('New York', '_kennen_v_n-a-haben_rel', 'ARG2'),
 })
-BAD = ['Er lebt in New york.', 'Er lebt in new York.', 'Er lebt in new york.',
+BAD = ['Er lebt in schneeberg.', 'Er lebt in schattendorf.', 'Eisenstadt fehlen.',
+       'Schattendorf fehlen.', 'Er lebt in New york.', 'Er lebt in new York.', 'Er lebt in new york.',
        'Er lebt in los Angeles.', 'Er lebt in Los angeles.', 'Er lebt in Bad Berlin.',
        'Er lebt in Bad Haus.', 'Er lebt in Bad.', 'Er lebt in Bad, Nauheim.',
        'Er lebt in Bad nauheim.', 'Er lebt in bad Nauheim.', 'Er lebt in New München.',
        'New York sind schön.', 'Er lebt in Bad überkingen.', 'Er lebt in Los ángeles.']
-KEEP = ['Er lebt im Bad.', 'Er kennt das Bad.', 'Er wohnt in der Schweiz.',
+KEEP = ['Er kennt Frau Schutzbach.', 'Er lebt in mir.', 'Er lebt in ihr.',
+        'Er ist in Peter verliebt.', 'Er sieht den Schneeberg.', 'Er kennt das Spielfeld.', 'Er kennt drei Schattendörfer.',
+        'Er lebt im Bad.', 'Er kennt das Bad.', 'Er wohnt in der Schweiz.',
         'Er lebt in Wien.', 'Er fliegt nach New York.', 'New York ist schön.']
 OTHER = ['Er lebt in New, York.', 'Er lebt in San Berlin.', 'Er lebt in Las München.']
 SENTENCES = [*GOOD, *BAD, *KEEP, *OTHER]
@@ -38,6 +42,10 @@ def run(parse, ace, image):
             continue
         if bool(items) != (text not in BAD):
             yield f'{text} Unexpected acceptability.'
+        if text == 'Er sieht den Schneeberg.' and not any(
+                'compound_rel' in r and '_schnee_n_rel' in r and '_berg_n_rel' in r
+                and 'Schneeberg' not in named_arguments(r) for r in items):
+            yield f'{text} Missing ordinary compound.'
         if text in GOOD:
             name, pred, role = GOOD[text]
             matches = [r for r in items if name in named_arguments(r)

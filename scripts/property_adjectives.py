@@ -32,8 +32,8 @@ def inventory(rows):
         if line.startswith('#'):
             continue
         lemma, use, degree = line.strip().split('\t')
-        if (lemma in items or not re.fullmatch('[a-zäöüß]{4,}', lemma)
-                or use not in ('A', 'AP') or degree not in ('pos', 'st')):
+        if (lemma in items or not re.fullmatch('[a-zäöüß]{3,}', lemma)
+                or use not in ('A', 'P', 'AP') or degree not in ('pos', 'st')):
             raise ValueError(line)
         items[lemma] = (use, degree)
     return items
@@ -64,7 +64,7 @@ def valid(row, use, degree):
             for gender, last in zip(GENDERS, endings):
                 if slots[series, case, gender] != {lemma + 'e' + last.strip('-')}:
                     return False
-    if use == 'AP' and slots['pred'] != {lemma}:
+    if 'P' in use and slots['pred'] != {lemma}:
         return False
     return degree == 'pos' or base == {lemma+'er', 'am '+lemma+'sten'}
 

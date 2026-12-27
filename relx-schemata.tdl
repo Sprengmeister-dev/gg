@@ -9,6 +9,8 @@
 
 h-rel-extraposed := h-extra-rel-type.
 
+h-content-extraposed := h-extra-content-type.
+
 
 bind-anc-1 :=
 	   bind-anc & 

@@ -31,3 +31,15 @@ swiss_ss_tmr := swiss_variant_tmt &
 swiss_first_ss_tmr := swiss_variant_tmt &
 [ +CONTEXT < [ +FORM ^([^ß]*?)ss(s[^ß]*|[^ß]*ss[^ß]*)$ ] >,
   +OUTPUT < [ +FORM "${C1:+FORM:1}ß${C1:+FORM:2}" ] > ].
+
+;;; Keep the regular year/cardinal analysis. Only an independently
+;;; listed multiword lexeme can use this additional native token.
+organization-number-tmr := token_mapping_rule &
+ [ +CONTEXT < [ +CLASS.+CASE capitalized, +TRAIT native_trait ],
+              [ +FORM ^([0-9]{2}[.,!?]?)$, +CLASS card_or_year_ne,
+                +TRAIT generic_trait, +ID #id, +FROM #f, +TO #t,
+                +PRED #p, +CARG #c, +TNT #tnt, +STAG #stag ] >,
+   +OUTPUT < [ +FORM "${C2:+FORM:1}", +CLASS organization_number_ne,
+               +TRAIT native_trait, +ID #id, +FROM #f, +TO #t,
+               +PRED #p, +CARG #c, +TNT #tnt, +STAG #stag ] >,
+   +POSITION "C1<C2, O1@C2" ].

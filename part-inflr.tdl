@@ -1,3 +1,5 @@
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
+;;; SPDX-License-Identifier: LGPLLR
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
 ;;; Authors: 
@@ -904,6 +906,12 @@ nahe_part_infl_rule :=
 	particle-lrule &
 	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form nahe-sp-form,
 cont.key.pred "_nahe_x_sel_rel"]], ...>]>].
+
+stand_part_infl_rule :=
+%prefix (* stand)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form stand-sp-form,
+cont.key.pred "_stand_x_sel_rel"]], ...>]>].
 
 hinreissen_part_infl_rule :=
 %prefix (* hinreissen)

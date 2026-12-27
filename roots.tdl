@@ -40,7 +40,7 @@ utterance-non-v :=
 		  sign & 
 		  [signpunct.rpunct  clause_or_no_punct_min,
 		   synsem complete-synsem & 
-			  [loc.cat.head non-verbal-root-head],
+			  [LEX-COMPLETE +, loc.cat.head non-verbal-root-head],
 		   vf -,
 		   lr lr-syntax
 			  ].

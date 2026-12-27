@@ -14,9 +14,21 @@ LINKS = {'am', 'im', 'in', 'an', 'der', 'de', 'sur', 'du'}
 SHORT = {'Bad Homburg vor der Höhe': 'Bad Homburg', 'New York City': 'New York'}
 
 
+SETTLEMENT_HEADS = {'berg','burg','dorf','feld','heim','stadt','weiler','stein','hain','bach','tal','au'}
+
+
+def settlement(name, forms):
+    if not name.isalpha() or not name.istitle():
+        return False
+    return any(name.lower().endswith(head) and name[:-len(head)].lower() in forms
+               for head in SETTLEMENT_HEADS)
+
+
 def candidates(source):
     if sha256(source.read_bytes()).hexdigest() != SHA:
         raise ValueError('Unexpected cities500 snapshot')
+    forms = set(re.findall(r'%prefix \(\* ([a-zäöüß]+)\)\s+compound-stem-lrule',
+                           (ROOT/'compound-inflr.tdl').read_text(encoding='utf8')))
     with ZipFile(source) as z, z.open('cities500.txt') as raw:
         for row in TextIOWrapper(raw, encoding='utf8'):
             f = row.rstrip('\n').split('\t')
@@ -25,6 +37,9 @@ def candidates(source):
             name = f[1]
             if name in SHORT and SHORT[name] in f[3].split(','):
                 yield SHORT[name]
+            if f[8] in {'DE', 'AT', 'CH', 'LI'} and settlement(name, forms):
+                yield name
+                continue
             words = name.split(' ')
             if not (2 <= len(words) <= 5 and words[0].istitle() and words[-1].istitle()):
                 continue
@@ -52,6 +67,7 @@ def render(source):
     yield ';;; Selection and conversion to GG lexical entries. SHA-256 ' + SHA
     for name in used:
         key = sha256(name.encode()).hexdigest()[:12]
+        trait = '' if ' ' in name else 'SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, '
         stem = '", "'.join(name.split())
         features = ', '.join('[ +TRAIT native_trait, +CLASS.+CASE ' +
                              ('capitalized' if w.istitle() else 'non_capitalized') + ' ]'
@@ -60,7 +76,7 @@ def render(source):
 city-name-{key} := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "{stem}" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "{name}" ],
-   TOKENS.+LIST < {features} > ].'''
+   {trait}TOKENS.+LIST < {features} > ].'''
 
 
 if __name__ == '__main__':

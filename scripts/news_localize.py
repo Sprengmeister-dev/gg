@@ -10,6 +10,23 @@ from localize import diagnose
 from news_coverage import SENTENCE_ROOTS, split
 
 
+def late_conflicts(lines):
+    """Preserve distinct witnesses per sentence, never interpret them as readings."""
+    roots, unpack = {}, {}
+    for line in lines:
+        if not line.startswith(('@R\t', '@U\t')):
+            continue
+        kind, *values = line.rstrip('\n').split('\t')
+        if len(values) != (4 if kind == '@R' else 7):
+            raise ValueError('Invalid late ACE diagnostic')
+        if kind == '@R':
+            roots[tuple(values)] = None
+        else:
+            start, end, rule, daughter, path, left, right = values
+            unpack[(int(start), int(end), rule, int(daughter), path, left, right)] = None
+    return {'root_conflicts': list(roots), 'unpack_conflicts': list(unpack)}
+
+
 def run(args):
     dev, _ = split(args.archive)
     with args.dependencies.open(encoding='utf8') as source:
@@ -20,18 +37,20 @@ def run(args):
     counts = Counter()
 
     def observe(key, lines):
-        traces[key] = [line[3:] for line in lines if line.startswith('@G\t')]
+        chart = [line[3:] for line in lines if line.startswith('@G\t')]
+        traces[key] = chart, late_conflicts(lines)
 
     jobs = [(r['id'], r['text']) for r in rows]
     with args.output.open('x', encoding='utf8') as out:
         for row, result in zip(rows, measure(args, jobs, observe, roots=SENTENCE_ROOTS)):
             if row['id'] != result['id']:
                 raise ValueError('Mismatched chart order')
-            lines = traces.pop(result['id'])
+            lines, conflicts = traces.pop(result['id'])
             if result['status'] in ('ok', 'zero') and not lines:
                 raise ValueError('Missing chart, use ace-diagnose')
             row['status'] = result['status']
             diagnose(row, lines)
+            row.update(conflicts)
             counts[row['stage']] += 1
             # Keep token references. Inspect the original annotations locally.
             for k in ['tokens', 'text', 'sample']:

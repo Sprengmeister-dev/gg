@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -50,6 +50,10 @@ duration-nbar := measure-n1-head-rule-type &
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+ [ SYNSEM.LOC.--NOM-CUE.--SET-DOMAIN + ] &
+ ;;; SPEC shares the head and content, but not local modification.
+ [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--GEN-ATTR #attr,
+   ARGS.REST.FIRST.SYNSEM.LOC.--NOM-CUE.--GEN-ATTR #attr ] &
  [ SYNSEM.LOC.--NOM-CUE.--TIME-COUNT #num,
    ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--QUANT-TIME #num ] &
  [ ARGS.REST.FIRST.SYNSEM.LOC.--MOD-CUE.--PLACE-EXTENT - ] &
@@ -62,6 +66,9 @@ det-nbar := det-n1-head-rule-type &
  [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
 
 empty-noun-modifier-rule :=
+ [ SYNSEM.LOC.CAT.HEAD.--SHORT-STANDARD + ] &
+ [ SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #case,
+   ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ATTR-SPELLING #case ] &
  [ SYNSEM.LOC.--MOD-CUE.--ELL-END #elliptic,
    ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ATTR-ELL #elliptic ] &
  [ SYNSEM.LOC.--NOM-CUE.--BARE-ELL #ell,
@@ -119,7 +126,7 @@ empty-noun-modifier-rule :=
 
 
 rel-clause-proj :=
-               [ RESTR-COLL.EMBEDDED-ONLY #dependent,
+               [ RESTR-COLL [ EMBEDDED-ONLY #dependent, --D-FREE #dependent ],
                  ARGS.FIRST.RESTR-COLL.EMBEDDED-ONLY #dependent ] &
                rs-proj-rule-type & 
                [synsem complete-synsem & 
@@ -139,6 +146,9 @@ rel-clause-proj :=
 
 
 empty-det-proper-noun :=
+ [ SYNSEM.LOC.--NOM-CUE.--CLASSIFIER-PN #n,
+   ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--CLASSIFIER-PN #n ] &
+ [ ARGS.FIRST.SYNSEM [ --BARE-NAME-AGR #bare, LOC.UNIAGR #bare ] ] &
  [ SYNSEM.LOC.--MOD-CUE.--NUMBER-END #numend,
    ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--NUMBER-END #numend ] &
  [ SYNSEM.LOC.--NOM-CUE.--BARE-DAY #day,
@@ -178,6 +188,10 @@ support-bezug := support-object-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bezug_n_rel" ].
 
 empty-det-sg :=
+ [ SYNSEM.--MEASURE-GEN #gen,
+   ARGS.FIRST.SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE.--SERIAL-GEN #gen ] &
+ [ SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #case,
+   ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #case ] &
  [ SYNSEM.LOC.--NOM-CUE [ --BARE-DAY #day, --DAY-NUM #num ],
    ARGS.FIRST.SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE
         [ --BARE-DAY #day, --DAY-NUM #num ] ] &
@@ -209,6 +223,11 @@ bare-nachfragedruck := bare-load-rule &
 ;;; A null plural determiner cannot alone supply a quantity. A numeral
 ;;; or other restriction on the unit, or an overt determiner, can.
 empty-det-pl :=
+ [ SYNSEM.LOC.--NOM-CUE.--SET-DOMAIN - ] &
+ [ SYNSEM.LOC.--MOD-CUE.--AFTER-STANDARD - ] &
+ [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--OPEN-RATE - ] &
+ [ SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #case,
+   ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #case ] &
  [ SYNSEM.LOC.--NOM-CUE.--TIME-COUNT #duration,
    ARGS.FIRST.SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE.--TIME-COUNT #duration ] &
  [ SYNSEM.LOC.--MOD-CUE [ --NUMBER-END #numend, --DURATION-START #start ],
@@ -233,6 +252,12 @@ empty-det-pl :=
 
 
 
+fraction-genitive := partitive-fraction-rule &
+ [ ARGS.FIRST.SYNSEM.PHRASE - ].
+determined-fraction-genitive := partitive-fraction-rule &
+ [ ARGS.FIRST det-n1-head-rule-type &
+     [ HEAD-DTR.SYNSEM count-nbar-synsem &
+        [ LOC.--NOM-CUE [ --OPEN-RATE +, --CAN-COUNT - ] ] ] ].
 partitive-genitive := partitive-pronoun-genitive.
 partitive-von := partitive-pronoun-von.
 
@@ -269,10 +294,25 @@ h-ucomp := h-uc-rule-type & [head-dtr.synsem.loc.coord bool,
 			     non-head-dtr.synsem.loc.sgf sgf-lee- ].
 
 comparative-standard := comparative-standard-rule-type.
+als-setting := comparative-setting-phrase.
+comparative-setting := comparative-setting-rule-type.
+more-setting := more-setting-rule-type.
+less-setting := less-setting-rule-type.
+more-subject := more-subject-rule-type.
+less-subject := less-subject-rule-type.
 
 ;;; An NP at the right edge keeps a local PP attachment available.
 ;;; Do not infer locality across a completed embedded clause.
 h-comp :=
+ [ SYNSEM.LOC.--MOD-CUE.--OFFSET - ] &
+ ;;; Do not split a threshold before a bare plural into an elliptical
+ ;;; standard or clock reading and an independent complement.
+ [ HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--STANDARD-END #prev,
+   NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--AFTER-STANDARD #prev ] &
+ ;;; At a fresh verbal edge the selected V2 must extrapose.
+ ;;; Modification can close that route and permit direct combination.
+ [ HEAD-DTR.SYNSEM.--DIRECT-CP #state,
+   NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DIRECT-HOST #state ] &
  [ SYNSEM.LOC.--MOD-CUE.--NUMBER-END #numend,
    HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--NUMBER-END #boundary,
    NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE [ --NUMBER-END #numend, --DURATION-START #boundary ] ] &
@@ -306,15 +346,43 @@ coord-comp-non-v := normal-coord-comp-non-v-rule-type.
 coord-comp-rel := coord-comp-rel-clause-rule-type.
 
 coord-comp-fin := coord-comp-fin-rule-type &
- [ SYNSEM.LOC.SGF.--TAIL #tail, NON-HEAD-DTR.SYNSEM.LOC.SGF.--TAIL #tail,
-   HEAD-DTR.SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CONT.HOOK.INDEX.SF #force,
-   NON-HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.SF #force ].
+ [ HEAD-DTR.SYNSEM.LOC.CAT [ HEAD.SPEC.LOC.CAT #cat, SUBCAT.LIST.FIRST.LOC.CAT #cat ],
+   NON-HEAD-DTR.SYNSEM [ V2 non_v2, LOC.SGF sgf-lee- ] ].
+
+;;; Conjuncts must agree in verb position, not in auxiliary choice.
+coord-comp-fin-subject := shared-subject-coordination &
+ [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CAT.HEAD initial_+_fin-verb-head,
+   NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD initial_+_fin-verb-head ].
+
+coord-comp-final-subject := shared-subject-coordination &
+ [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.SPEC.LOC.CAT.HEAD initial_-_fin-verb-head,
+   NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD initial_-_fin-verb-head ].
+
+;;; The left constituent still needs a shared prefield. Require full
+;;; category identity as before, even when the right clause is V2.
+coord-comp-fin-open := coord-comp-fin-rule-type &
+ [ HEAD-DTR.SYNSEM.LOC.CAT [ HEAD.SPEC [ V2 non_v2, LOC.CAT #cat ],
+                             SUBCAT.LIST.FIRST.LOC.CAT #cat ],
+   NON-HEAD-DTR.SYNSEM.V2 v2 ].
+
+;;; A complete V2 clause exposes its force, finiteness and nonlocal
+;;; dependencies. The choice of auxiliary stays within each clause.
+coord-comp-fin-v2 := coord-comp-fin-rule-type &
+ [ HEAD-DTR.SYNSEM.LOC.CAT.HEAD.SPEC
+    [ V2 v2, LOC.CAT [ HEAD initial_+_fin-verb-head,
+                        SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ] ],
+   NON-HEAD-DTR.SYNSEM
+    [ V2 v2, LOC.CAT [ HEAD initial_+_fin-verb-head,
+                        SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ] ] ].
 
 coord-comp-nonfin := coord-comp-nonfin-rule-type.
 
 coord-comp-prd := coord-comp-prd-rule-type.
 
-comp-h := [ SYNSEM.--LOAD-EDGE #load, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #load ] &
+comp-h :=
+          [ NON-HEAD-DTR.SYNSEM.--LENGTH-EDGE #length,
+            HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #length ] &
+          [ SYNSEM.--LOAD-EDGE #load, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #load ] &
           [ SYNSEM.--QUANTITY-EDGE #q, NON-HEAD-DTR.SYNSEM.--QUANTITY-EDGE #q ] &
           [ NON-HEAD-DTR.SYNSEM [ --LOCAL-BINDER #b, LOC.--BINDER-PNG #b ] ] & c-h-rule-type.
 
@@ -392,6 +460,9 @@ vcomp-h-4 := vc-head-rule &
 ;;; A bare calendar modifier cannot strand its own attributive
 ;;; adjective as a separate elliptical ground (am frühen Dienstagmorgen).
 h-isect :=
+ [ SYNSEM.--LENGTH-EDGE #extent, NON-HEAD-DTR.SYNSEM.--LENGTH-EDGE #extent ] &
+ [ SYNSEM.LOC.--MOD-CUE.--STANDARD-END #edge1,
+   NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--STANDARD-END #edge1 ] &
     ;;; In a calendar supplement only a temporal postmodifier can
     ;;; extend the month. Keep the ordinal range across the year.
     [ SYNSEM.LOC.--MOD-CUE [ --CALENDAR-DAY #day, --DATE-TAIL #tail ],
@@ -417,7 +488,20 @@ h-isect :=
 ;;; Keep a bare plural duration together with an immediately preceding
 ;;; number. Neither the clock nor a nominal ellipsis can split the measure.
 ;;; The left boundary of a modified duration starts at its modifier.
+;;; Only a lexical place derivative contributes the label cue. It is
+;;; not shared by coordinated HEADs (deutsche und Schweizer Firmen).
 isect-h := isect-h-rule &
+    ;;; In the right bracket keep a length with its immediately
+    ;;; following dimension, as in drei Meter weit springen.
+    [ SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #start,
+      NON-HEAD-DTR.SYNSEM [ --LENGTH-EDGE #prior, LOC.CAT.HEAD.--AFTER-LENGTH #start ],
+      HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #prior ] &
+    [ SYNSEM.LOC.--MOD-CUE.--PLACE-DERIVED - ] &
+    [ SYNSEM.LOC.--MOD-CUE [ --LABEL-ATTRIBUTE #origin, --LABEL-BASE #simple, --LABEL-CLASS #class ],
+      HEAD-DTR.SYNSEM.LEX #simple,
+      NON-HEAD-DTR.SYNSEM [ LOC.--MOD-CUE.--PLACE-DERIVED #origin, LKEYS.MCLASS #class ] ] &
+    ;;; Prenominal modification cannot supply missing genitive marking.
+    [ POSS-AFF #affix, HEAD-DTR.POSS-AFF #affix ] &
     [ SYNSEM.LOC.--MOD-CUE.--CALENDAR-DAY #day,
       NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--CALENDAR-DAY #day ] &
     [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #start,
@@ -428,7 +512,8 @@ isect-h := isect-h-rule &
     [ SYNSEM.LOC.--MOD-CUE.--PLACE-EXTENT #extent,
       HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--PLACE-EXTENT -,
       NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--PLACE-EXTENT #extent ] &
-    [ SYNSEM.LOC.--MOD-CUE.--BARE-CARD-GEN #gen,
+    [ SYNSEM.LOC.--NOM-CUE.--GEN-ATTR #gen,
+      SYNSEM.LOC.--MOD-CUE.--BARE-CARD-GEN #gen,
       NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--CARD-GEN #gen ] &
     [ SYNSEM.--MEASURE-BOUND #measure, NON-HEAD-DTR.SYNSEM.--MEASURE-BOUND #measure ] &
     [ NON-HEAD-DTR [ SYNSEM.LOC.--MOD-CUE.--AMOUNT-EDGE #comma, SIGNPUNCT.RPUNCT.--OVERT-COMMA #comma ] ] &
@@ -441,6 +526,9 @@ isect-h := isect-h-rule &
       NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--PP-ADJ #pp ].
 
 scop-h := scop-h-rule &
+ [ SYNSEM.LOC.--MOD-CUE.--PLACE-DERIVED - ] &
+ [ SYNSEM.LOC.--MOD-CUE.--DISTRIBUTED #dist,
+   NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DISTRIBUTED #dist ] &
  [ SYNSEM.LOC.--MOD-CUE.--UNIT-COUNT #bound, NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--UNIT-COUNT #bound ] &
  [ SYNSEM.--MEASURE-BOUND #measure, NON-HEAD-DTR.SYNSEM.--MEASURE-BOUND #measure ] &
  [ HEAD-DTR.SYNSEM.--LOAD-EDGE #edge, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #edge ].
@@ -458,12 +546,18 @@ v-scop := v-scop-rule &
  [ SYNSEM.--LOAD-EDGE #edge, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #edge ] &
  [ SYNSEM.--LAST-SCOPE < #pred >, NON-HEAD-DTR.SYNSEM.LOC.CONT.KEY.PRED #pred ].
 
-v1-term-noscop := v_ini_term_no_scop_rule & [ SYNSEM.--LAST-SCOPE <> ].
+;;; Do not let a delimited V1 acquire interrogative or conditional
+;;; force through a rule outside the closing quotation mark.
+v1-term-noscop := v_ini_term_no_scop_rule &
+ [ RESTR-COLL.--QUOTE-CONTENT -, ARGS.FIRST.RESTR-COLL.--TURN-EDGE - ] & [ SYNSEM.--LAST-SCOPE <> ].
 
 v1-term-scop := v_ini_term_scop_rule &
+ [ RESTR-COLL.--QUOTE-CONTENT -, ARGS.FIRST.RESTR-COLL.--TURN-EDGE - ] &
  [ SYNSEM.--LAST-SCOPE #m, ARGS.FIRST.SYNSEM.--LAST-SCOPE #m ].
 
 subj-slash-intro :=
+ [ SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #unit,
+   HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #unit ] &
  [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #edge,
    HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DURATION-START #edge ] &
  [ SYNSEM.LOC.--MOD-CUE.--COMPARE-EDGE #degree, HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--COMPARE-EDGE #degree ] &
@@ -475,6 +569,7 @@ subj-slash-intro :=
 			subj-slash-intro-rule.
 
 comp-slash-intro :=
+ [ SYNSEM.--DASS-CUE #cue, HEAD-DTR.SYNSEM.--DASS-CUE #cue ] &
 			comp-slash-intro-rule.
 
 
@@ -550,9 +645,15 @@ imp-get-rpunct-msgpred := imp-get-rpunct-msgpred-rule-type & [signpunct.rpunct c
 
 coord-get-rpunct-msgpred := coord-get-rpunct-msgpred-rule-type.
 
-filler-h := head-filler-rule-type &
- [ SYNSEM.--LAST-SCOPE #m, HEAD-DTR.SYNSEM.--LAST-SCOPE #m ] &
-    [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
+filler-h := topical-filler-rule &
+ [ HEAD-DTR.SYNSEM.QUE [ LIST *null*, LAST *null* ], SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
+
+;;; A non-interrogative prefield can leave a question word in situ.
+;;; Its clause must then be a question. Close the tail to keep the two
+;;; branches disjoint even when the head has an empty difference list.
+echo-wh-filler := topical-filler-rule &
+ [ HEAD-DTR.SYNSEM.QUE [ LIST *cons*, LAST *null* ],
+   SYNSEM.LOC.CONT.HOOK.INDEX.SF ques ].
 
 ;; Require the adjunct to modify this event, not a lower predicate
 ;; with its own subject inside a raising construction.
@@ -582,13 +683,21 @@ wh-np-h := wh-h-rule-type &
           [ LOC.CONT.HOOK.INDEX ref-ind ] ].
 
 rel-clause := extraction-rel-clause-rule-type &
+   ;;; A relative adverb can select the semantic head of its antecedent.
+   [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.KEY.PRED #anchor,
+     SYNSEM.LOC.--MOD-CUE.--FACT-REL #fact,
+     ARGS.FIRST.SYNSEM.LOC.--MOD-CUE [ --REL-ANCHOR #anchor, --FACT-REL #fact ] ] &
    [ RESTR-COLL.EMBEDDED-ONLY #dependent,
      ARGS.FIRST.RESTR-COLL.EMBEDDED-ONLY #dependent ].
 
 ;;; Like ob, an immediately selected wh clause has a direct parse.
-int-clause := extraction-int-clause-rule-type & [ SYNSEM.--DIRECT-CP - ].
+;;; As with ob, question force belongs to the embedded situation.
+int-clause := extraction-int-clause-rule-type &
+ [ SYNSEM [ --DIRECT-CP -, LOC.CONT.HOOK.INDEX.SF ques ] ].
 
 coord :=
+        [ RESTR-COLL.--D-FREE #first, ARGS.FIRST.RESTR-COLL.--D-FREE #first ] &
+        [ RESTR-COLL.--BARE-SERIES - ] &
         [ SYNSEM.LOC.--NOM-CUE.--INDEPENDENT #ref,
           ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--INDEPENDENT #ref ] &
         [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ] &
@@ -655,6 +764,10 @@ bare-pair-plural-left := bare-pair-right-rule &
  [ ARGS.FIRST.SYNSEM.LOC
        [ UNIAGR c-p-g, CAT.SPR.FIRST.LOC.CAT.--BARE-ARG - ] ].
 
+;;; Extend an additive bare pair to the left. The right daughter is
+;;; already quantified. Only the new noun and the new group need scope.
+bare-series := bare-series-rule.
+
 binary-coord :=
 		    coordination-rule-type & 
 		    [synsem [ loc [ cat #cat,
@@ -718,7 +831,12 @@ binary-coord :=
 			    ].
 
 
+;;; A comma-linked subject continuation agrees with a preceding
+;;; subject topic. Object gaps and overt changes of subject are free.
 recursive-ev-coord :=
+ [ ARGS < [ RESTR-COLL.--TURN-EDGE #t ], [ RESTR-COLL.--TURN-EDGE #t ] > ] &
+ [ ARGS < [ RESTR-COLL.--OVERT-SUBJECT #pn ], [ RESTR-COLL.--DROPPED-SUBJECT #pn ] > ] &
+ [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--COLON-END - ] &
 		     recursive-ev-coord-punct-rule-type & 
 		     [SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE finite], 
 		      ARGS <[SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE finite]],
@@ -741,7 +859,17 @@ recursive-ev-coord-none :=
 
 ;;; An implicit list preserves whether the item after its comma
 ;;; is a projected free relative. Explicit und/oder is independent.
+;;; A bare comma before an unheaded d-relative is a relative boundary,
+;;; not an implicit list coordinator. Overt coordination remains available.
 recursive-nom-coord :=
+    ;;; Before an independent infinitive, a comma-delimited nominal
+    ;;; sequence needs a right boundary too.
+    [ SIGNPUNCT.RPUNCT [ --LIST-CLOSED #mark, --OVERT-COMMA #mark ] ] &
+    ;;; Unstressed accusative es is not a comma-list topic.
+    [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--WEAK-OBJECT - ] &
+    [ ARGS.REST.FIRST.RESTR-COLL.--D-FREE - ] &
+    [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--COLON-END - ] &
+    [ RESTR-COLL.--BARE-SERIES - ] &
     [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--ASK.--ASK-REL #rel,
       ARGS.REST.FIRST.RESTR-COLL.REL-CLAUSE-PROJ #rel ] &
 		      recursive-nom-coord-punct-rule-type.
@@ -749,8 +877,11 @@ pos-es :=
 	 pos-es & 
 	 [args <[],[synsem.loc.sgf.lor *ref-ind-or-event-list*]>].
 
-;clause-proj := clause-proj-rule.
+clause-proj := selected-v2-projection &
+ [ ARGS.FIRST head-filler-rule-type ].
 
+coordinated-clause-proj := selected-v2-projection &
+ [ ARGS.FIRST basic-coordination-rule-type ].
 
 ; conj-less-cond-clause-proj := conj-less-cond-clause-proj-rule.
 
@@ -798,6 +929,8 @@ eps-vcomp-1:= eps-vc-rule-1+ &
 ;;; The AP is adjacent until an overt subject or object intervenes.
 ;;; Unlike a HEAD feature this marker is local to that projection.
 eps-vcomp-0 := restr-eps-vc-rule &
+ [ SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #unit,
+   ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #unit ] &
  [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #edge,
    ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DURATION-START #edge ] &
     [ SYNSEM [ --RAISED-AP #ap0, LOC.CAT.HEAD._V1-HD.--ADJ-PRD #ap0 ] ] &
@@ -852,17 +985,54 @@ eps-part-topic := basic-eps-vc-rule-part &
                                   content-clause-synsem & [ LOC.CAT.OPT - ] > ],
    ARGS < [ SYNSEM.LOC.CAT.HEAD._VC sp-form_- ] > ].
 
+;;; Three obligatory slots with a prepositional correlate. Only the
+;;; marked PP may be adjacent to the particle. The clause extraposes.
+eps-part-dat-content := basic-eps-vc-rule-part &
+ [ SYNSEM.LOC.CAT [ VCOMP < >,
+                    HEAD.V1.CAT.SUBCAT.LIST #sc,
+                    SUBCAT.LIST #sc & < content-marker-synsem,
+                        lex-saturated-ref-comp-noun-synsem & [ LOC [ UNIAGR d-n-g, CAT.OPT - ] ],
+                        saturated-complement-synsem & [ LOC.CAT [ HEAD.EXTRA +, OPT - ] ] > ],
+   ARGS < [ SYNSEM.LOC.CAT.HEAD [ _VC sp-form_-, SP-FORM dat-content-sp-form ] ] > ].
+
+;;; For a fronted dative, SLASH must be introduced on the unmodified
+;;; right bracket. Expose only this dependency before attaching the PP.
+eps-part-dat-content-gap := basic-eps-vc-rule-part &
+ [ SYNSEM.LOC.CAT [ VCOMP < >,
+                    HEAD.V1.CAT.SUBCAT.LIST < #pp, #dat, #clause >,
+                    SUBCAT.LIST < #dat & lex-saturated-ref-comp-noun-synsem &
+                                    [ NONLOC contains-slash, LOC [ UNIAGR d-n-g, CAT.OPT - ] ],
+                                  #pp & content-marker-synsem,
+                                  #clause & saturated-complement-synsem &
+                                    [ LOC.CAT [ HEAD.EXTRA +, OPT - ] ] > ],
+   ARGS < [ SYNSEM.LOC.CAT.HEAD [ _VC sp-form_-, SP-FORM dat-content-sp-form ] ] > ].
+
+;;; A particle closes the right bracket. The controlled infinitive
+;;; follows it, while the obligatory controller attaches from the left.
+;;; Share the two arguments with the original lexical valence.
+eps-part-control := basic-eps-vc-rule-part &
+ [ SYNSEM.LOC.CAT [ VCOMP < >,
+                    HEAD.V1.CAT.SUBCAT.LIST < #inf, #object >,
+                    SUBCAT.LIST < #object & [ LOC.CAT [ HEAD noun-head, OPT - ] ],
+                                  #inf & saturated-comp-inf-verb-synsem &
+                                    [ LOC.CAT.HEAD.EXTRA + ] > ],
+   ARGS < [ SYNSEM.LOC.CAT.HEAD._VC sp-form ] > ].
+
 eps-part_+vc-0 := eps-vc-rule-part & 
 		  [synsem.loc.cat [vcomp <prd-adj-or-non-fin-verb-synsem >
 					 ],
 		   args <[synsem.loc.cat.head._vc sp-form_+]>].
 
-imperative := imp-rule-type.
+imperative := imp-rule-type & [ SYNSEM.--DIRECT-CP + ].
 imp-comp-gap := imp-comp-gap-rule-type.
 
 
 
-imperative-3pl := imp-bin-rule-type.
+;;; The polite directive requires the address pronoun Sie. Its
+;;; morphology is the present subjunctive, its illocution a command.
+imperative-3pl := imp-bin-rule-type &
+ [ SYNSEM.--DIRECT-CP +,
+   ARGS.REST.FIRST.SYNSEM.LOC.--NOM-CUE.--ADDRESS-FORM capitalized ].
 
 v-fin-imperative := v-fin-imp-rule-type.
 
@@ -925,3 +1095,44 @@ inf-object-genitive := inf-genitive-projection &
 inf-agent := inf-agent-projection & [ HEAD-DTR.SYNSEM.PHRASE - ].
 inf-genitive-agent := inf-agent-projection &
  [ HEAD-DTR.SYNSEM inf-object-gen-synsem & [ PHRASE + ] ].
+
+demonstrative-relative := demonstrative-relative-rule.
+coordinated-antecedent-relative := coordinated-relative-rule.
+
+shared-article-pair := shared-article-pair-rule.
+
+;;; Earlier/later select the comparative stem. Deictic adverbs and
+;;; pronominal prepositions supply their own reference point.
+distance-later := temporal-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT [ KEY.PRED "_spät_a_rel",
+                                     RELS.LIST.FIRST.PRED "comp_rel" ] ].
+distance-earlier := temporal-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_früher_a_rel" ].
+distance-before := temporal-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_zuvor_a_rel" ].
+distance-prior := temporal-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vorher_a_rel" ].
+distance-after := temporal-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_nachher_a_rel" ].
+distance-anterior := temporal-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vor_p_rel" ].
+distance-posterior := temporal-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_nach_p_rel" ].
+
+distance-before-pp := temporal-pp-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vor_p_loc_rel" ].
+distance-before-landmark := temporal-pp-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vor_p_time_rel" ].
+distance-after-pp := temporal-pp-distance-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_nach_p_rel" ].
+
+focus-subordinate := focus-subordinate-rule.
+
+more-subset-genitive := comparative-subset-genitive &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_mehr_q_qua_rel" ].
+less-subset-genitive := comparative-subset-genitive &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_weniger_q_qua_rel" ].
+more-subset-von := comparative-subset-pp &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_mehr_q_qua_rel" ].
+less-subset-von := comparative-subset-pp &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_weniger_q_qua_rel" ].

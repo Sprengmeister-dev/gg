@@ -51,7 +51,8 @@ def probes(items):
     # Syntactic probes only. No claim that a particular adjective is
     # semantically felicitous with the generic test noun.
     for lemma, (use, degree) in items.items():
-        yield lemma, f'Der {lemma}e Mann schläft.'
+        if 'A' in use:
+            yield lemma, f'Der {lemma}e Mann schläft.'
         if 'P' in use:
             yield lemma, f'Der Mann ist {lemma}.'
         if degree == 'st':

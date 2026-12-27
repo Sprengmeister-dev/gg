@@ -129,7 +129,7 @@ stored_noun_before_compound_lfr := lexical_filtering_rule &
 stored_name_before_compound_lfr := lexical_filtering_rule &
 [ +CONTEXT < [ LR.LR_INFLECTED +,
                TOKENS.+LIST < [ +TRAIT native_trait ] >,
-               SYNSEM.LOC.CONT.KEY.PRED named_rel ] >,
+               SYNSEM.LOC.CONT.KEY [ PRED named_rel, --NAME-SOURCE preferred_name_trait ] ] >,
   +INPUT < [ ORTH.FIRST ^[[:lower:]]+[[:upper:]].*$,
              SYNSEM compound-noun-synsem ] >,
   +OUTPUT < >, +POSITION "I1@C1" ].
@@ -149,7 +149,7 @@ stored_noun_before_dict_compound_lfr := lexical_filtering_rule &
 stored_name_before_dict_compound_lfr := lexical_filtering_rule &
 [ +CONTEXT < [ LR.LR_INFLECTED +,
                TOKENS.+LIST < [ +TRAIT native_trait ] >,
-               SYNSEM.LOC.CONT.KEY.PRED named_rel ] >,
+               SYNSEM.LOC.CONT.KEY [ PRED named_rel, --NAME-SOURCE preferred_name_trait ] ] >,
   +INPUT < [ SYNSEM compound-noun-synsem &
             [ LKEYS.MCLASS nclass-dict,
               LOC.CONT.RELS.LIST.REST.FIRST.PRED "compound_rel" ] ] >,
@@ -243,7 +243,7 @@ proper_ne+name_lfr := lexical_filtering_rule &
                SYNSEM [ LOC [ CAT.HEAD ref-noun-head,
                               UNIAGR.PNG 3-s-g,
                               CONT.KEY.PRED named_rel]] ] >,
-  +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait  ]>,
+  +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS.+BOUND-GIVEN - ]>,
              SYNSEM [ LOC.CONT.KEY.PRED named_rel ] ] >,
   +OUTPUT  < >,
   +POSITION "I1@C1, C1@I1" ].
@@ -258,7 +258,7 @@ proper_ne+name_lfr := lexical_filtering_rule &
 mass_noun+name_lfr := lexical_filtering_rule &
 [ +CONTEXT < [ SYNSEM mass-noun-synsem & [ LOC [ CAT.HEAD noun-head,
                                                  UNIAGR [ PNG 3-s-g ] ] ] ] >,
-  +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait  ]>,
+  +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS.+BOUND-GIVEN - ]>,
              SYNSEM [ LOC.CONT.KEY.PRED named_rel ] ] >,
   +OUTPUT  < >,
   +POSITION "I1@C1, C1@I1" ].
@@ -315,6 +315,12 @@ stored_before_double_name_lfr := lexical_filtering_rule &
 paired_before_surname_guess_lfr := lexical_filtering_rule &
  [ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS paired_given_ne ] > ] >,
    +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS surname_ne ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
+
+;;; Prefer a documented name to the candidate licensed solely by initial case.
+reviewed_before_initial_given_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS news_given_ne ] > ] >,
+   +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS initial_given_ne ] > ] >,
    +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
 
 known_before_initial_given_lfr := lexical_filtering_rule &

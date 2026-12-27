@@ -1,5 +1,5 @@
 ;;; -*- Mode: tdl; Coding: utf-8; -*-
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -55,7 +55,15 @@ anti_trait := token_trait.
 attested_name_trait := token_trait.
 paired_given_trait := attested_name_trait.
 native_trait := attested_name_trait.
-generic_trait := token_trait.
+prospective_given_trait := token_trait.
+generic_trait := prospective_given_trait.
+;;; A settlement name may coexist with productive nominal composition.
+preferred_name_trait := native_trait.
+compound_place_trait := native_trait.
+ordinary_native_trait := preferred_name_trait.
+club_native_trait := preferred_name_trait.
+lexical_given_trait := preferred_name_trait.
+bound_family_trait := token_trait.
 
 lic_generic_trait := generic_trait. 
 nlic_generic_trait := generic_trait. 
@@ -93,7 +101,7 @@ non_string := string.
 ;;;
 ;;; orthographic classes, used in token mapping and lexical filtering
 ;;;
-token_class := *sort*.
+token_class := *sort* & [ +BOUND-GIVEN bool, +COLON-END bool, +SEMICOLON-END bool ].
 no_class := token_class.
 named_entity := token_class.
 ;;; Modified by Nicolai Kilian 2026-12-19 (LGPLLR).
@@ -128,8 +136,11 @@ personal_candidate_ne := named_entity.
 proper_ne := personal_candidate_ne.
 bound_given_ne := named_entity.
 initial_given_ne := personal_candidate_ne & bound_given_ne.
-registered_given_ne := bound_given_ne.
-registered_given_trait := token_trait.
+supported_given_ne := named_entity.
+registered_given_ne := supported_given_ne & bound_given_ne.
+news_given_ne := personal_candidate_ne & supported_given_ne & [ +BOUND-GIVEN + ].
+registered_given_trait := prospective_given_trait.
+corroborated_given_trait := token_trait.
 initialism_ne := named_entity.
 surname_ne := named_entity.
 paired_given_ne := named_entity.
@@ -138,6 +149,8 @@ url_ne := proper_ne.
 email_ne := proper_ne.
 phone_ne := proper_ne.
 card_or_year_ne := named_entity.
+organization_number_ne := named_entity.
+quoted_join_ne := named_entity.
 card_or_dom_ne := named_entity.
 card_or_time_ne := named_entity.
 card_ne := card_or_year_ne & card_or_dom_ne & card_or_time_ne.
@@ -170,7 +183,7 @@ meas_noun_ne := named_entity.
 ;; and (c) whether or not a token appears utterance-initial.
 ;;
 non_ne := token_class &
-[ +INITIAL luk, +TAG-ONSET bool ].
+[ +INITIAL luk, +TAG-ONSET bool, +REPORT-ONSET bool ].
 non_alphanumeric := non_ne.
 alphanumeric := non_ne &
 [ +CASE token_case ].
@@ -398,7 +411,7 @@ ordinary_cap_filter := upper_case_filter &
 known_word_filter := lexical_filtering_rule &
 [ +CONTEXT < [ LR.LR_INFLECTED +, ORTH.CLASS alphabetic,
                TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
-  +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait ] > ] >,
+  +INPUT < [ TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS.+BOUND-GIVEN - ] > ] >,
   +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
 
 ;; Swiss lookup alternatives retain their surface token properties.

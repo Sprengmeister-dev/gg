@@ -1,5 +1,5 @@
 ;;; -*- Mode: tdl; Coding: utf-8; -*-
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 
@@ -239,8 +239,10 @@ capitalized_name_tmr := add_ne_tmt &
 [ +CONTEXT < [ +FORM ^(?![(]?[[:upper:]][[:upper:]]+[[:punct:]]*\z).+$, +CLASS alphanumeric & [ +INITIAL -, +CASE capitalized ] ] >,
   +OUTPUT < [ +CLASS proper_ne ] > ].   
 
+;;; A leading hyphen marks a bound right constituent, not a name.
+;;; Keep its native analysis for suspended and quoted compounds.
 mixed_name_tmr := add_ne_tmt &
-[ +CONTEXT < [ +CLASS alphanumeric & [ +CASE mixed ] ] >,
+[ +CONTEXT < [ +FORM ^(?!-[[:upper:]]).+$, +CLASS alphanumeric & [ +CASE mixed ] ] >,
   +OUTPUT < [ +CLASS proper_ne ] > ].   
 
 upper_name_tmr := add_ne_tmt &
@@ -273,8 +275,19 @@ final_semicolon_hack_tmr := token_mapping_rule &
 			      +POSITION "I1@O1, I1<$"].
 
 
+;;; The legacy punctuation path serves several constructions.
+;;; Keep evidence for a literal colon so a nominal list does not
+;;; treat the introduced sentence subject as another conjunct.
+colon_boundary_tmr := one_one_tmt &
+ [ +INPUT < [ +FORM ^(.*):$, +CLASS #class, +TRAIT #trait,
+              +PRED #pred, +CARG #carg, +TNT #tags,
+              +ID #id, +FROM #a, +TO #b ] >,
+   +OUTPUT < [ +FORM "${I1:+FORM:1},", +CLASS #class & [ +COLON-END + ],
+               +TRAIT #trait, +PRED #pred, +CARG #carg, +TNT #tags,
+               +ID #id, +FROM #a, +TO #b ] > ].
+
 semicolon_hack_tmr := one_one_tmt &
-		      [ +INPUT < [ +FORM ^(.*)[;:]$ , 
+		      [ +INPUT < [ +FORM ^(.*)[;]$ ,
 				 +CLASS #class, 
 				 +TRAIT #trait,
 				 +PRED #pred, 
@@ -283,7 +296,7 @@ semicolon_hack_tmr := one_one_tmt &
 				 +ID #id, +FROM #from, +TO #to]
 				 >,
 			+OUTPUT < [ +FORM "${I1:+FORM:1}," , 
-				  +CLASS #class, 
+				  +CLASS #class & [ +SEMICOLON-END + ],
 				  +TRAIT #trait,
 				  +PRED #pred, 
 				  +CARG #carg, 

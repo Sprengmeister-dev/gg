@@ -128,19 +128,25 @@ bleiben_rel := arg-1-rel &
 		    ]].
 
 
-dm_rel := currency_rel & [pred "_dm_n_currency_rel"].
+;;; Closed unit senses have a lexical predicate, unlike unk_currency_rel.
+;;; This also allows an overt strong adjective to license the plural.
+lexical-currency-rel := currency_rel & non_carg_rel.
 
-dollar_rel := currency_rel & [pred "_dollar_n_currency_rel"].
+dm_rel := lexical-currency-rel & [pred "_dm_n_currency_rel"].
 
-euro_rel := currency_rel  & [pred "_euro_n_currency_rel"].
+dollar_rel := lexical-currency-rel & [pred "_dollar_n_currency_rel"].
 
-franc_rel  := currency_rel  & [pred "_franc_n_currency_rel"].
+euro_rel := lexical-currency-rel  & [pred "_euro_n_currency_rel"].
 
-mark_rel := currency_rel  & [pred "_mark_n_currency_rel"].
+franc_rel  := lexical-currency-rel  & [pred "_franc_n_currency_rel"].
 
-rubel_rel := currency_rel  & [pred "_rubel_n_currency_rel"].
+mark_rel := lexical-currency-rel  & [pred "_mark_n_currency_rel"].
 
-prozent_rel := currency_rel  & [pred "_prozent_n_rel"].
+rubel_rel := lexical-currency-rel  & [pred "_rubel_n_currency_rel"].
+
+cent_rel := lexical-currency-rel & [ PRED "_cent_n_currency_rel" ].
+pfund_rel := lexical-currency-rel & [ PRED "_pfund_n_currency_rel" ].
+prozent_rel := lexical-currency-rel  & [pred "_prozent_n_rel"].
 
 
 a_rel :=  prep-mod-rel & [pred "_à_p_rel"].
@@ -189,11 +195,14 @@ bezueglich_rel :=  prep-mod-rel & [pred "_bezüglich_p_rel"].
 
 binnen_rel :=  prep-mod-rel & [pred "_binnen_p_rel"].
 
-bis_rel :=  wh-boundary-rel & [pred "_bis_p_rel"].
+until-pp-rel := prep-mod-rel & [ --RANGE-FROM ontology ].
+until-adverb-rel := until-pp-rel & nonregional-pp-rel &
+ [ PRED "_bis_p_setting_rel", --RANGE-FROM temporal ].
+bis_rel :=  until-pp-rel & wh-boundary-rel & [pred "_bis_p_rel"].
 
 drinnen_rel :=  prep-mod-rel & [pred "_drinnen_p_rel"].
 
-durch_rel :=  prep-mod-rel & [pred "_durch_p_rel"].
+durch_rel :=  extent-only-pp-rel & [pred "_durch_p_rel"].
 
 
 einschliesslich_rel :=  prep-mod-rel & [pred "_einschließlich_p_rel"].
@@ -280,7 +289,7 @@ unter_rel := ueber-um-unter-prep-mod-rel & [pred "_unter_p_rel"].
 
 via_rel :=  prep-mod-rel & [pred "_via_p_rel"].
 
-von_rel :=  prep-mod-rel & [pred "_von_p_rel"].
+von_rel :=  nonregional-pp-rel & [pred "_von_p_rel"].
 
 von_an_rel :=  prep-mod-rel & [pred "_von-an_p_rel"].
 
@@ -315,7 +324,7 @@ zuliebe_rel :=  prep-mod-rel & [pred "_zuliebe_p_rel"].
 zwecks_rel :=  prep-mod-rel & [pred "_zwecks_p_rel"].
 
 
-zwischen_rel :=  prep-mod-rel & [pred "_zwischen_p_rel"].
+zwischen_rel :=  extent-only-pp-rel & [pred "_zwischen_p_rel"].
 
 
 
@@ -338,3 +347,8 @@ unterhalb_rel := prep-mod-rel & [ PRED "_unterhalb_p_rel" ].
 aufseiten_rel := prep-mod-rel & [ PRED "_aufseiten_p_rel" ].
 
 vonseiten_rel := prep-mod-rel & [ PRED "_vonseiten_p_rel" ].
+
+;;; Inflected monetary denominations with a regular count plural.
+cent-coin-rel := lexical-currency-rel & [ PRED "_cent_n_rel" ].
+pfennig-coin-rel := lexical-currency-rel & [ PRED "_pfennig_n_rel" ].
+penny-coin-rel := lexical-currency-rel & [ PRED "_penny_n_rel" ].

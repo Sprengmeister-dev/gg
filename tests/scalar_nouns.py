@@ -6,7 +6,9 @@ LEXICON = (Path(__file__).resolve().parents[1] / 'lexicon.tdl').read_text(encodi
 NOUNS = re.findall(r':= quantity-alternating-noun-le &(?:(?!\n\n)[\s\S])*?STEM < "([^"]+)"', LEXICON)
 assert len(set(NOUNS)) >= 128
 EXPECTED = {
-    f'Er fordert {quant} {noun}.': rule
+    # The dictionary lookup stem may be lowercase. Test the noun in
+    # its surface spelling, preserving all internal capitalization.
+    f'Er fordert {quant} {noun[:1].upper() + noun[1:]}.': rule
     for noun in NOUNS
     for quant, rule in [('mehr', 'more-mass-det'), ('weniger', 'less-mass-det')]
 }

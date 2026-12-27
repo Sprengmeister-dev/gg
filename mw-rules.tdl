@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -143,7 +143,7 @@ von-bis :=
 			  von_bis_rel &
 		          [ LBL #hand,
 			    ARG1 #ind,
-			    ARG2 #von-ind,
+			    ARG2 #von-ind & [ SORT #origin ],
 			    ARG3 #bis-ind ],
                       MODCONT #modcont &
                              [hook [ INDEX #ind,
@@ -175,7 +175,7 @@ von-bis :=
                 loc [ cat.head.mod   #mod,
                       CONT [ hook [INDEX #ind,
 				   ltop #hand],
-			     KEY bis_rel & [ ARG2 #bis-ind ],
+			     KEY until-pp-rel & [ ARG2 #bis-ind, --RANGE-FROM #origin ],
 			     RELS [ list < [] . #rliszt2 >,
 			             last #llast2 ],
 			     HCONS [ list #sc2,
@@ -192,6 +192,9 @@ von-bis :=
 ;;; An invariable measure already has a whole-NP reading of mehr/weniger
 ;;; als. Do not also build the bound inside that measure.
 cardinal-noun :=
+  [ SYNSEM.LOC.CAT.HEAD.--UNIT-STANDARD + ] &
+  ;;; Two adjacent uninflected amounts cannot supply a marked genitive.
+  [ SYNSEM [ --MEASURE-GEN -, LOC [ UNIAGR nda-n-g, --NOM-CUE.--RATE-PN 3p ] ] ] &
   [ ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--UNIT-COUNT + ] &
   [ SYNSEM.--SCALE-START #start, ARGS.FIRST.SYNSEM.--SCALE-START #start ] &
   [ SYNSEM.LOC.CAT.HEAD.--BARE-SCALE #scale,
@@ -607,6 +610,13 @@ time-region-year-rule-1 :=
 
 ;;; Herr Mueller
 
+league-name := designation-name-construction &
+ [ ARGS < league-title-le,
+          [ SYNSEM proper-noun-synsem &
+              [ LEX +, PHRASE -, LOC.CONT.KEY [ --NAME-SOURCE club_native_trait,
+                                                 ARG0.SORT institution ] ],
+            TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait ] > ] > ].
+
 titel-name-rule := title-name-construction &
   [ ARGS.FIRST title-noun-lex-sign ].
 
@@ -723,6 +733,10 @@ raum-location-rule :=
 
 ;;; Labels like Kapitel zwei require the citation form of the number.
 numbered-noun-rule-1 :=
+   [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG + ] &
+   ;;; A serial number licenses a null article of its own. Mark the
+   ;;; bare label so it cannot double as an unmarked possessive.
+   [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE.--SERIAL-GEN - ] &
    ;;; A serial identifier supplies no month for a calendar apposition.
    ;;; Year modifiers instead preserve the month's own range.
    [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--MOD-CUE.--CALENDAR-DAY dom-invalid ] &
@@ -828,6 +842,8 @@ day-n-mod :=
    ARGS.FIRST.SYNSEM.LOC.--NOM-CUE [ --BARE-DAY #bare, --DAY-NUM sg ] ] &
 	     day-n-mod-rule.
 
+distance-v-mod := traversed-distance-rule.
+
 time-v-mod :=
  [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #start,
    ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DURATION-START #start ] &
@@ -867,6 +883,7 @@ in-ordnung :=
               ] 
           ].
 
+day-interval := day-interval-rule.
 vorgestern-day-part := deictic-day-part-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vorgestern_a_rel" ].
 gestern-day-part := deictic-day-part-rule &
@@ -890,15 +907,10 @@ billion-currency := scale-currency-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_Billion_n_rel" ].
 
 ;;; German inflects ein with the unit. Keep the unit's own case and gender.
-one-currency := tight-pair-rule &
- [ SYNSEM complete-ref-comp-noun-synsem &
-    [ LOC [ UNIAGR #agr, CONT [ HOOK [ INDEX #index, LTOP #q ], KEY #unit ] ] ],
-   ARGS < [ SYNSEM det-synsem &
-            [ LOC [ UNIAGR #agr & c-s-g,
-                    CAT.HEAD.SPEC.LOC [ UNIAGR #agr, CONT.HOOK #hook ],
-                    CONT [ KEY.PRED "_ein_q_rel", HOOK.LTOP #q ] ] ] ],
-          lexical-sign & [ KEY-ARG +, SYNSEM currency-noun-synsem &
-             [ LOC [ UNIAGR #agr, CONT [ HOOK #hook & [ INDEX #index ], KEY #unit ] ] ] ] > ].
+one-currency := singular-currency-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_ein_q_rel" ].
+no-currency := singular-currency-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_kein_q_rel" ].
 
 dash-before-coordinator := dash-coordinator-construction.
 
@@ -977,3 +989,52 @@ ton-count := counted-content-rule &
 
 piece-content := substance-content-rule &
  [ ARGS.FIRST.SYNSEM [ PHRASE +, LOC.CONT.KEY.PRED "_stück_n_rel" ] ].
+
+;;; Number alternatives are available in the nominative only.
+;;; The plural unit and singular content must have the same case.
+duration-subject := measure-subject-rule &
+ [ ARGS < [ SYNSEM.LOC [ UNIAGR n-p-g, CAT.HEAD.--DURATION-UNIT +,
+                         CONT [ KEY time_rel, HOOK.INDEX.SORT time ] ] ],
+          [ SYNSEM duration-content-synsem & [ LOC.UNIAGR n-s-g ] ] > ].
+
+score-margin := measured-content-rule &
+ [ ARGS < [ SYNSEM [ --MEASURE-BOUND +, LOC.CONT.KEY.PRED "_punkt_n_rel" ] ],
+          [ SYNSEM score-margin-synsem & [ LOC.UNIAGR c-s-g ] ] > ].
+score-margin-subject := measure-subject-rule &
+ [ ARGS < [ SYNSEM.LOC [ UNIAGR n-p-g, CONT.KEY.PRED "_punkt_n_rel" ] ],
+          [ SYNSEM score-margin-synsem & [ LOC.UNIAGR n-s-g ] ] > ].
+
+;;; The marker and its selector must agree, e.g. halten fuer vs gelten als.
+als-predicative-adjective := tight-pair-rule &
+ [ SYNSEM complete-comp-pp-synsem &
+    [ LEX -, PHRASE +, LEX-COMPLETE +, LOC [ CAT.HEAD comp-prep-head &
+         [ PFORM #form ], CONT [ HOOK #hook, KEY #key ] ] ],
+   ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD als-property-head & [ --PROPERTY-FORM #form ] ],
+          [ SYNSEM adj-prd-synsem & [ NONLOC contains-no-slash,
+              LOC [ CAT [ HEAD [ PRD +, --DEPICTIVE + ], SUBCAT.LIST <>, VCOMP <> ],
+                    CONT [ HOOK #hook, KEY #key ] ] ] ] > ].
+
+;;; Die fünf Euro / statt genannter fünf Euro. An overt determiner
+;;; or an inflected adjective must still license this projection.
+;;; Put the nominal predicate first as required by the overt
+;;; determiner's nominal restriction. The cardinal still contributes
+;;; all its relations and constraints to that same restriction.
+specified-amount := contiguous-mw-rule &
+ [ SYNSEM.--SCALE-START #scale, ARGS.FIRST.SYNSEM.--SCALE-START #scale ] &
+ [ SYNSEM.LOC.CONT [ RELS [ LIST #rels, LAST #end ], HCONS [ LIST #hc, LAST #he ] ],
+   ARGS < [ SYNSEM.LOC.CONT [ RELS [ LIST #next, LAST #end ], HCONS [ LIST #hn, LAST #he ] ] ],
+          [ SYNSEM.LOC.CONT [ RELS [ LIST #rels, LAST #next ], HCONS [ LIST #hc, LAST #hn ] ] ] > ] &
+ [ SYNSEM count-nbar-synsem &
+    [ LEX -, PHRASE +, LEX-COMPLETE +, NONLOC undef-nonlocs, QUE <! !>,
+      LOC [ --NOM-CUE [ --CAN-COUNT -, --OPEN-RATE + ], UNIAGR c-p-g, COORD -,
+            CAT [ HEAD [ --SPEC-SELECTION ordinary-spec-selection, --BARE-SCALE + ],
+                  SPR < [ LOC.CAT.DROP-DET - ] > ],
+            ANC [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
+            CONT [ HOOK #hook, KEY #unit ] ] ],
+   ARGS < [ SYNSEM complete-adj-non-prd-synsem &
+              [ --MEASURE-BOUND +, LOC [ --MOD-CUE.--UNIT-COUNT +,
+                  CONT [ KEY card_relation, MODCONT [ HOOK #hook, KEY #unit ] ] ] ],
+            SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
+          lexical-sign & [ KEY-ARG +, SYNSEM currency-noun-synsem &
+            [ LOC [ CAT.HEAD.--UNIT-FORM +,
+                    CONT [ HOOK #hook, KEY #unit & currency_rel ] ] ] ] > ].

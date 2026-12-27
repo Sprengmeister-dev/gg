@@ -1,25 +1,23 @@
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 quoted-constituent := gg-basic-quote.
-quoted-before-punct := gg-plain-quote &
+quoted-before-punct := gg-outer-punct &
  [ SIGNPUNCT #p,
    ARGS < [], [ SIGNPUNCT.RPUNCT no_punct_min ],
-          [ SIGNPUNCT #p & [ RPUNCT comma_or_clause_or_semicol_min ] ] > ].
+          punctuation_suffix_rule & [ SIGNPUNCT #p & [ RPUNCT comma_or_clause_or_semicol_min ] ] > ].
 quoted-sentence := basic-additional-get-rpunct-msgpred-rule-type &
  [ SYNSEM.V2 v2, ARGS < gg-plain-quote &
    [ SYNSEM.V2 v2, SIGNPUNCT.RPUNCT clause_or_no_punct_min ] > ].
-direct-speech := gg-report-complement &
+direct-speech := gg-finite-quoted &
  [ ARGS < [], head-filler-rule-type, [] >,
    SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
-direct-question := gg-report-complement &
+direct-question := gg-finite-quoted &
  [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ] ].
 
-so-attribution := gg-attribution &
- [ ARGS < [ SYNSEM.LOC.CAT.HEAD so-dummy-head ],
-          [ SYNSEM.LOC.CAT.HEAD initial_+_fin-verb-head ] > ].
-wie-attribution := gg-attribution &
- [ ARGS < [ SYNSEM.LOC.CAT.HEAD gg-as-head ],
-          [ SYNSEM.LOC.CAT.HEAD initial_-_fin-verb-head ] > ].
+so-attribution := gg-so-source.
+wie-attribution := gg-wie-source.
+fronted-attribution := gg-fronted-source.
+reduced-attribution := gg-reduced-source.
 
 parenthetical-clause := gg-bracketed-clause &
  [ SIGNPUNCT [ RPUNCT #right, PAIRED #pp, PUNCTPAIR #pair ],
@@ -30,9 +28,9 @@ medial-parenthetical-clause := gg-bracketed-clause &
    ARGS < [ SIGNPUNCT #host ], [ SIGNPUNCT.RPUNCT paren_punct_min ] > ].
 
 quoted-title := gg-title.
-title-apposition := gg-supplement &
- [ SIGNPUNCT #p, C-CONT.RELS.LIST.FIRST.PRED "title_rel",
-   ARGS < [ SYNSEM saturated-ref-noun-synsem ], gg-title & [ SIGNPUNCT #p ] > ].
+title-apposition := gg-labelled-work &
+ [ ARGS < [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST work-citation ],
+          gg-title-edge & [ SYNSEM complete-comp-fin-verb-synsem & [ V2 v2 ] ] > ].
 
 interrupted-report := gg-interruption.
 dash-clause := gg-dash-aside.
@@ -60,10 +58,10 @@ colon-adjective-list := gg-list-supplement &
                    [ LOC [ CAT.HEAD prd-adj-head, COORD +, CONT.HOOK.INDEX #list ] ],
             SIGNPUNCT [ RPUNCT #rp & period_punct_min, PAIRED #pp, PUNCTPAIR #pair ] ] > ].
 
-colon-statement := gg-colon-complement &
+colon-statement := gg-finite-colon &
  [ ARGS < [], head-filler-rule-type >,
    SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
-colon-question := gg-colon-complement &
+colon-question := gg-finite-colon &
  [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ] ].
 
 dash-afterthought := gg-afterthought-mod &
@@ -130,3 +128,84 @@ speaker-after-quote := gg-source-last &
                   SYNSEM.LOC.CONT.HOOK #report,
                   C-CONT.RELS.LIST.FIRST.ARG2 #message,
                   ARGS < [], [ SYNSEM gg-speaker-synsem ] > ] > ].
+
+news-dateline := gg-news-dateline.
+
+nominal-topic-frame := gg-topic-frame &
+ [ ARGS.FIRST.SYNSEM complete-ref-noun-synsem,
+   C-CONT [ RELS <! [ ] !>, HCONS <! !> ] ].
+
+;;; Only a headline can bind this singular's otherwise open article.
+bare-topic-frame := gg-topic-frame &
+ [ ARGS.FIRST.SYNSEM bare-pair-member &
+   [ LOC [ UNIAGR c-s-g, CAT.SPR < [ LOC [ CAT.--BARE-ARG -, CONT.KEY #q ] ] >,
+           CONT.HOOK [ INDEX #noun, LTOP #top ] ] ],
+   C-CONT [ RELS <! [ ], #q & udef_rel & [ PRED "udef_q_rel", ARG0 #noun, RSTR #h ] !>,
+            HCONS <! qeq & [ HARG #h, LARG #top ] !> ] ].
+
+quoted-compound := gg-quoted-compound.
+
+nominal-work-title := gg-nominal-work-title.
+cited-nominal := gg-cited-nominal.
+prepositional-frame := gg-pp-frame.
+clause-announcement := gg-announcement.
+
+;;; Do not require the last of two coordinated V2 clauses to supply
+;;; the missing arguments of the first. Keep the coordinate event.
+colon-coordinated-statement := gg-finite-colon &
+ [ ARGS < [], basic-coordination-rule-type & [ SYNSEM.V2 v2 ] >,
+   SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
+quoted-coordinated-statement := gg-finite-quoted &
+ [ ARGS < [], basic-coordination-rule-type & [ SYNSEM.V2 v2 ], [] >,
+   SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
+
+;;; A positional es fills the prefield without binding a SLASH gap.
+colon-presentative := gg-finite-colon &
+ [ ARGS < [], pos-es >,
+   SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
+quoted-presentative := gg-finite-quoted &
+ [ ARGS < [], pos-es, [] >,
+   SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ] ].
+
+colon-directive := gg-directive-colon.
+quoted-directive := gg-directive-quoted.
+
+initial-quoted-statement := gg-initial-assertion &
+ [ ARGS < [], head-filler-rule-type, [] > ].
+initial-quoted-coordination := gg-initial-assertion &
+ [ ARGS < [], basic-coordination-rule-type, [] > ].
+initial-quoted-presentation := gg-initial-assertion &
+ [ ARGS < [], pos-es, [] > ].
+initial-quoted-question := gg-initial-report &
+ [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ],
+   ARGS.REST.FIRST [ SYNSEM.V2 v2,
+                    SIGNPUNCT.RPUNCT qmark_or_excl_mark_min & [ MSGPRED ques ] ] ].
+initial-quoted-command := gg-initial-report &
+ [ SYNSEM complete-reported-content-synsem &
+       [ LOC [ CAT.HEAD.CFORM command-cf, CONT.HOOK.INDEX.SF comm ],
+         NONLOC contains-no-slash, QUE <! !> ],
+   ARGS.REST.FIRST [ SYNSEM [ V2 non_v2, LOC [ CAT.HEAD initial_+_fin-verb-head, CONT.HOOK._LTOPS <! !> ] ],
+                     SIGNPUNCT.RPUNCT qmark_or_excl_mark_min & [ MSGPRED comm ],
+                     RESTR-COLL.GOT-RPUNCT-MSGPRED - ] ].
+reporting-clause-after-quote := gg-final-reporting-clause &
+ [ ARGS.FIRST.SYNSEM reported-content-synsem ].
+reporting-clause-after-question := gg-final-reporting-clause &
+ [ ARGS < [ SYNSEM complete-int-clause-synsem ],
+          [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT communicat_sit ] > ].
+
+title-and-subtitle := gg-subtitled-title.
+subtitled-work := gg-labelled-work &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD gg-subtitled-head ].
+
+short-condition := gg-short-condition.
+
+continuation-was := gg-continuative-relative &
+ [ ARGS.REST.FIRST.ARGS.FIRST [ SYNSEM rel-pron-np-synsem ] ].
+continuation-pp := gg-continuative-relative &
+ [ ARGS.REST.FIRST.ARGS.FIRST.SYNSEM relpron-pron-pp-synsem ].
+continuation-cause := gg-continuative-relative &
+ [ ARGS.REST.FIRST.ARGS.FIRST.SYNSEM rel-pron-adv-synsem & [ LOC.CONT.KEY.PRED "_grund_p_rel" ] ].
+
+inclusion-phrase := gg-inclusion-phrase.
+inclusion-local := gg-inclusion-local.
+inclusion-final := gg-inclusion-final.

@@ -53,7 +53,7 @@ for left in ('Abhol Arzt Babysitter Bring Bürger Doctor Energieberatungs Fahr G
 
 FREE = {}
 for block in (ROOT/'supplement.tdl').read_text().split('\n\n'):
-    if '-independent := count-noun-le' in block:
+    if re.search(r'-independent := (?:count-noun|evidence-count|propositional-count)-le\b', block):
         article = {'m':'Der', 'n':'Das', 'f':'Die'}[re.search(r'KEYAGR c-.-([mfn])', block)[1]]
         word = re.search(r'STEM < "([^"]+)"', block)[1]
         FREE[f'{article} {word} ist wichtig.'] = re.search(r'KEYREL "([^"]+)"', block)[1]

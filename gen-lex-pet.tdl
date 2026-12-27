@@ -288,7 +288,10 @@ generic_surname := unmarked-name-form-le &
    TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS surname_ne ] > ].
 
 ;;; A generic surface name has no inherent genitive exponent.
+;;; Capitalization alone provides no evidence for a count paradigm.
+;;; Keep the separate plural and established proper-name analyses.
 generic_name := unmarked-name-form-le &
+ [ SYNSEM.LOC.--NOM-CUE.--CAN-COUNT - ] &
  [ MORPH.LIST.FIRST.STEM < "_generic_proper_ne_" >,
    SYNSEM.LKEYS.KEYTAG #carg,
    TOKENS.+LIST < [ +TRAIT generic_trait,
@@ -386,8 +389,8 @@ score-siegen-n-gegen-lex := score-adverb-le &
 
 registered_given_name := basic-proper-noun-le & dotted_sign &
  [ POSS-AFF -, MORPH.LIST.FIRST.STEM < "_registered_given_name_" >,
-   SYNSEM [ --FREE-NAME -, LOC.CONT.KEY.--NAME-SOURCE registered_given_trait,
+   SYNSEM [ --FREE-NAME -, --BARE-NAME-AGR c-s-g, LOC.CONT.KEY.--NAME-SOURCE registered_given_trait,
             LKEYS [ KEYTAG #name, KEYAGR nda-s-g, KEYSORT human ] ],
-   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS registered_given_ne ] > ].
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS supported_given_ne ] > ].
 
 generic_parenthetic_integer := gg-person-number-le.

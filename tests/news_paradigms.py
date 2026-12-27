@@ -87,6 +87,17 @@ REJECT = [
     'Sie sieht hunderten Kinder.', 'Die Lehreren schlafen.',
     'Das DVD-audio ist neu.', 'Das dvd-Audio ist neu.', 'Die DVD-Audio ist neu.',
 ]
+# A plain attributive -er is not a comparative adverb. Without
+# this distinction the modifier can escape the case of the first noun.
+for stem in 'arm dumm groß hart jung kalt krank kurz lang schwach schwarz warm'.split():
+    comparative = stem.translate(str.maketrans('aou', 'äöü')) + 'er'
+    EXPECTED[f'Er spricht {comparative}.'] = ('comp_rel',)
+    EXPECTED[f'Ein {stem}er Mann schläft.'] = ('_mann_n_rel',)
+    REJECT.extend([f'Er spricht {stem}er.', f'Er sieht {stem}er Mann, Vater und Kind.'])
+EXPECTED['Er sieht jungen Mann, Vater und Kind.'] = ('_jung_a_rel', '_mann_n_rel', 'implicit_coord_rel')
+EXPECTED['Er sieht jüngeren Mann, Vater und Kind.'] = ('_jung_a_rel', 'comp_rel', 'implicit_coord_rel')
+REJECT.append('Er sieht jungeren Mann, Vater und Kind.')
+
 CONTROLS = ['Hundert Kinder spielen.', 'Tausend Kinder spielen.',
             'Er wohnt oberhalb von Berlin.', 'Er ist mit allen zufrieden.']
 SENTENCES = list(EXPECTED) + REJECT + CONTROLS

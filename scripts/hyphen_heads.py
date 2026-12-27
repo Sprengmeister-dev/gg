@@ -21,7 +21,11 @@ def pattern():
     # Time nouns select time_rel, incompatible with the lexical
     # compound rule's reg-nom-rel. Keep the older syntactic path.
     lexicon = (ROOT / 'lexicon.tdl').read_text()
-    times = re.findall(r':= time-mass-noun-le &\s+\[ MORPH.LIST.FIRST.STEM < "(\w+)"', lexicon)
+    # Both types project time-mass-noun-lex. A sort restriction may
+    # intervene before MORPH, so search only within the same entry.
+    times = re.findall(
+        r':= (?:time-mass-noun-le|temporal-mass-le) &(?:(?!\n\s*\n|:=).)*?'
+        r'MORPH\.LIST\.FIRST\.STEM < "(\w+)" >', lexicon, re.S)
     special = '|'.join(sorted(set(times)))
     # ACE delimits regexes with ^ and $, hence the internal boundary assertion.
     exceptions = '|'.join(sorted(protected))

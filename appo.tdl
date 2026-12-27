@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -12,8 +12,13 @@
 ;;; Copyright: DFKI GmbH
 
 enge-apposition-rule := enge-apposition-rule-type.
+nominal-topic := nominal-topic-rule.
+serial-apposition := serial-apposition-rule.
 
-lockere-apposition-rule1-nodash := lockere-apposition-rule-type1-nodash.
+lockere-apposition-rule1-nodash :=
+    ;;; Before an independent infinitive, a comma-delimited nominal
+    ;;; sequence needs a right boundary too.
+    [ SIGNPUNCT.RPUNCT [ --LIST-CLOSED #mark, --OVERT-COMMA #mark ] ] & lockere-apposition-rule-type1-nodash.
 
 lockere-apposition-rule1-dash := lockere-apposition-rule-type1-dash.
 
@@ -51,7 +56,7 @@ initialism-place-name := complex-ne-rule-type &
                                   ARG0.SORT geo_location ] ] > ].
 
 personal-name-after-guess := complex-ne-rule-type &
- [ ARGS < [ SYNSEM [ LOC.CONT.KEY [ --NAME-SOURCE generic_trait, ARG0.SORT human ] ],
+ [ ARGS < [ SYNSEM [ LOC.CONT.KEY [ --NAME-SOURCE prospective_given_trait, ARG0.SORT human ] ],
             TOKENS.+LIST < [ +CLASS personal_candidate_ne ] > ],
           [ SYNSEM.LOC.CONT.KEY [ --NAME-SOURCE native_trait, ARG0.SORT human ] ] > ].
 
@@ -72,7 +77,7 @@ lockere-apposition-casagr-rule2-2-nodash := lockere-apposition-cas-agree-rule-ty
 ;;; licenses a bare, human name pair. The surname has its own arc.
 registered-first-name := complex-ne-rule-type &
  [ ARGS < [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE registered_given_trait,
-            TOKENS.+LIST < [ +CLASS registered_given_ne ] > ],
+            TOKENS.+LIST < [ +CLASS supported_given_ne ] > ],
           [ SYNSEM.LOC.CONT.KEY [ --NAME-SOURCE generic_trait, ARG0.SORT human ],
             TOKENS.+LIST < [ +CLASS proper_ne ] > ] > ].
 
@@ -81,3 +86,35 @@ weekday-date := weekday-date-rule &
 
 weekday-date-comma := weekday-date-rule &
  [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--OVERT-COMMA + ].
+
+corroborated-first-name := bound-personal-name-rule &
+ [ SYNSEM.LOC [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj ],
+   ARGS < [ SYNSEM.LOC [ CAT.HEAD name-component-head, CONT.KEY.--NAME-SOURCE corroborated_given_trait ] ],
+          [ KEY-ARG +, SYNSEM proper-noun-synsem &
+             [ LEX +, PHRASE -, LOC [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj,
+                  CONT.KEY [ --NAME-SOURCE native_trait, ARG0.SORT human ] ] ] ] > ].
+
+given-bound-family := bound-personal-name-rule &
+ [ SYNSEM.LOC [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj ],
+   ARGS < single-person-name-le & [ KEY-ARG +, SYNSEM.LOC
+            [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj, CONT.KEY.--NAME-SOURCE lexical_given_trait ] ],
+          [ SYNSEM.LOC [ CAT.HEAD name-component-head, CONT.KEY.--NAME-SOURCE bound_family_trait ] ] > ].
+
+n-setting := adnominal-setting-rule.
+n-interval := adnominal-interval-rule.
+
+campus-fu := campus-identifier-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.CARG "Freie Universität" ].
+campus-tu := campus-identifier-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.CARG "Technische Universität" ].
+campus-th := campus-identifier-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.CARG "Technische Hochschule" ].
+
+company-ag := company-form-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_ag_n_rel" ].
+
+company-gmbh := company-form-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_gmbh_n_rel" ].
+
+company-kg := company-form-rule &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_kg_n_rel" ].

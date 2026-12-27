@@ -21,6 +21,8 @@ GOOD = {
     'Das Bild hängt zwei Meter hoch.': ('hängen', 'hoch', 'meter'),
 }
 BAD = [
+    'Heute ist müde.', 'Heute sind müde.', 'Heute ist bisher müde.',
+    'Heute ist mehr als drei Männer müde.',
     'Er fliegt ein Kilometer weit.', 'Er springt zwei Metern weit.',
     'Er springt zwei Kilo hoch.', 'Er schläft zwei Kilometer weit.',
     'Er hat zwei Kilometer weit geschlafen.', 'Er wird zwei Kilometer weit schlafen.',
@@ -31,6 +33,9 @@ BAD = [
     'Er ist heute den Mann bekannt.',
 ]
 UNCHANGED = [
+    'Die nächste ist morgen.', 'Die erste ist heute.', 'Heute ist die erste.',
+    'Die Wahl ist heute.', 'Heute ist die Wahl.', 'Heute ist Weihnachten.',
+    'Heute ist einer müde.', 'Heute ist der Mann extrem müde.',
     'Der Preis des Hauses ist hoch.', 'Die Länge der drei Meter ist bekannt.',
     'Er kennt den Vater der zwei Kinder.', 'Er wirft den Ball des Mannes weit.',
     'Er wirft drei Bälle weit.', 'Er läuft zwei Kilometer schnell.',

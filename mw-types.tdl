@@ -1,6 +1,6 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -15,7 +15,11 @@
 
 		    
 
-inf-zu-rule-type :=  
+inf-zu-rule-type :=
+                     ;;; Distinguish modal sein + zu lesen from ordinary
+                     ;;; control. In gelesen zu werden the zu head is werden.
+                     [ SYNSEM.LOC.CAT.HEAD.--ZU-PASSIVE #pass,
+                       ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.--ZU-PASSIVE #pass ] &
 		     mw-complex-2-underived-derived-rule & 
 		     [synsem non-fin-verb-synsem & 
 			     [loc [ cat [ head [     --zu -,
@@ -157,7 +161,10 @@ comp-am-adv-lex :=
 ;;; name. Its nominal predicate shares the name's index and restrictor.
 ;;; A compound name may have several EPs. Only the name supplies the
 ;;; right-edge possessive marking, as in Professor Müllers Buch.
-title-name-construction :=
+title-name-construction := designation-name-construction &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.HOOK.INDEX.SORT human ].
+
+designation-name-construction :=
    [ SYNSEM.LOC.UNIAGR.CAS.MORPH-CASE #case,
      ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--TITLE-CASE #case ] &
    mw-complex-rule & binary-grammar-or-mw-rule & collect-2-liszt &
@@ -177,7 +184,7 @@ title-name-construction :=
                  LOC [ CAT #cat & [ SUBCAT <! !>, SPR < [ LOC.CAT.DROP-DET + ] > ],
                        UNIAGR #agr & c-s-g,
                        CONT [ RELS.LIST.FIRST named_ep, KEY #key & named_ep,
-                              HOOK #hook & [ LTOP #h, INDEX #i & [ SORT human ] ] ] ] ] ] > ].
+                              HOOK #hook & [ LTOP #h, INDEX #i ] ] ] ] ] > ].
 
 mw-complex-2-rule-collect-constr-2-liszt :=
   mw-complex-2-rule & 
@@ -483,7 +490,7 @@ clocktime-v-mod-rule :=
 		       [args <[synsem complete-ref-comp-noun-synsem &
 				      [loc [uniagr a-n-g,
 					    cont [hook [index #arg2],
-						  key.pred "clock_time_rel"] ]]]>,
+						  key [ pred "clock_time_rel", --BARE-HOUR - ] ] ]]]>,
 			synsem complete-verb-mod-pp-synsem & 
 			     [loc [ coord na_or_-,
 				    cont mod-pp-sem-type &
@@ -511,7 +518,7 @@ clocktime-n-mod-rule :=
 		       [args <[synsem complete-ref-comp-noun-synsem &
 				      [loc [uniagr a-n-g,
 					    cont [hook [index #arg2],
-						  key.pred "clock_time_rel"] ]]]>,
+						  key [ pred "clock_time_rel", --BARE-HOUR - ] ] ]]]>,
 			synsem complete-noun-mod-pp-synsem & 
 			     [loc [ coord na_or_-,
 				    cont mod-pp-sem-type &
@@ -698,7 +705,26 @@ day-n-mod-rule :=
 				HCONS <!  !>]].
 
 
-time-v-mod-rule :=
+;;; Accusative extent, no promotion of a measure to a patient.
+time-v-mod-rule := extent-v-mod-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT [ KEY time_rel, HOOK.INDEX.SORT.--PERFORMANCE - ],
+   SYNSEM.LOC.CONT.KEY.PRED "unspec_temp_rel" ].
+
+traversed-distance-rule := extent-v-mod-rule &
+ [ ARGS.FIRST.SYNSEM [ --MEASURE-BOUND +,
+    LOC [ CAT [ HEAD.--LENGTH-UNIT +, SPR <> ],
+          CONT [ KEY threshold-nom-rel & [ --UNIT-DIM extent-length ],
+                 HOOK.INDEX.MASS-UNIT + ] ] ],
+   SYNSEM [ --LENGTH-EDGE +,
+    LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD verb-head,
+          ;;; A raised copular property is stative even if its sort is
+          ;;; otherwise compatible with the underspecified path features.
+          CONT.KEY [ PRED "distance_rel", ARG1 event &
+            [ E.STATIVE -, MSORT.MODAL -,
+              --STATE [ --PATH-OK +, --TRAVERSED +, --FREE-DISTANCE +,
+                        --PATH-THEME [ SORT entity, --SCALAR-THEME - ] ] ] ] ] ] ].
+
+extent-v-mod-rule :=
 		       self-less-rule-type &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
@@ -706,7 +732,7 @@ time-v-mod-rule :=
 		       [args <[synsem complete-ref-comp-noun-synsem &
 				      [loc [uniagr a-n-g,
 					    cont [hook [index #arg2],
-						  key time_rel] ]]]>,
+						  key nom-rel] ]]]>,
 			synsem complete-verb-mod-pp-synsem & 
 			     [loc [ coord na_or_-,
 				    cont mod-pp-sem-type &
@@ -714,7 +740,7 @@ time-v-mod-rule :=
 						 LTOP #t,
 						 XARG #arg1],
 					   KEY #key &
-						[ PRED "unspec_temp_rel",
+						[
 						  LBL #t,
 						  ARG1 #arg1,
 						  ARG0 #arg0, 
@@ -1419,8 +1445,26 @@ mw-complex-underived-3-rule-prep-2-rule :=
 
 ;;; A relative calendar day restricts the nominal time interval.
 ;;; The complex adjunct locates the event within that interval.
-deictic-day-part-rule :=
-  contiguous-mw-rule &
+deictic-day-part-base := contiguous-mw-rule &
+ [ ARGS < [ KEY-ARG +, SYNSEM [ LEX +, LOC.CONT.KEY [ ARG1 #time, LBL #l ] ] ],
+          [ SYNSEM count-noun-synsem &
+            [ LEX +, LOC [ UNIAGR.PNG 3-s-g, CAT.HEAD.CAS.MORPH-CASE acc-val,
+                           CONT.KEY day-part-rel & [ ARG0 #time, LBL #l ] ] ] ] > ].
+
+;;; As a temporal ground the day part projects its individual, not
+;;; an event modifier. It has no independent NP or root distribution.
+day-interval-rule := deictic-day-part-base &
+ cle-binary-rule-collect-constr-2-liszt &
+ [ SYNSEM complete-synsem &
+    [ NONLOC undef-nonlocs, QUE <! !>,
+      LOC [ CAT.HEAD day-interval-head, CONT [ KEY #part, HOOK [ INDEX #t, LTOP #l ] ] ] ],
+   C-CONT [ RELS <! udef_rel & [ PRED "udef_q_rel", ARG0 #t, RSTR #r ] !>,
+            HCONS <! qeq & [ HARG #r, LARG #l ] !> ],
+   ARGS < [ SYNSEM adj-prd-synsem &
+            [ LEX-COMPLETE +, LOC [ CAT.HEAD.--TIME-PRED +, --MOD-CUE.--RELATIVE-DAY + ] ] ],
+          [ SYNSEM.LOC.CONT.KEY #part & [ ARG0 #t, LBL #l ] ] > ].
+
+deictic-day-part-rule := deictic-day-part-base &
  cle-binary-rule-collect-constr-2-liszt &
  [ SYNSEM complete-mod-adv-synsem &
    [ --DASS-CUE #cue, QUE <! !>, NONLOC undef-nonlocs,
@@ -1433,11 +1477,8 @@ deictic-day-part-rule :=
                          ARG1 #ev, ARG2 #time ],
                     udef_rel & [ PRED "udef_q_rel", ARG0 #time, RSTR #r ] !>,
             HCONS <! qeq & [ HARG #r, LARG #l ] !> ],
-   ARGS < [ KEY-ARG +, SYNSEM intersect-adv-synsem &
-            [ LEX +, LOC.CONT.KEY [ ARG1 #time, LBL #l ] ] ],
-          [ SYNSEM count-noun-synsem &
-            [ LEX +, LOC [ UNIAGR.PNG 3-s-g, CAT.HEAD.CAS.MORPH-CASE acc-val,
-                           CONT.KEY day-part-rel & [ ARG0 #time, LBL #l ] ] ] ] > ].
+   ARGS < [ SYNSEM intersect-adv-synsem ],
+          [ SYNSEM.LOC.CONT.KEY [ ARG0 #time, LBL #l ] ] > ].
 
 ;;; Intensify the amount predication in the determiner, preserving
 ;;; the quantifier, its restriction and the selected noun's agreement.
@@ -1459,6 +1500,7 @@ degree-quantity-det-rule := tight-pair-rule &
 ;;; its referent to the currency via the GG measure relation. Currency
 ;;; words are invariant here and never introduce a second determiner.
 scale-currency-rule := det-or-np-n1-head-rule-type &
+ [ SYNSEM.LOC.CAT.HEAD.--UNIT-STANDARD + ] &
  [ SYNSEM [ --MEASURE-GEN #left, --SCALE-START #onset ],
    ARGS.FIRST.SYNSEM [ LPER #left, --SCALE-START #onset ] ] &
  [ ARGS.FIRST [ KEY-ARG +, SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ] ] &
@@ -1611,3 +1653,33 @@ container-subject-rule := measure-subject-rule &
              CONT.HOOK.INDEX [ MASS-UNIT +, SORT #dimension ] ] ] ],
           [ SYNSEM.LOC [ UNIAGR n-s-g, CONT.HOOK.INDEX.MASS-NOUN +, CAT.HEAD [
                --SPEC-SELECTION.--DIMENSION #dimension ], CONT.HOOK.INDEX.SORT food_subst_poly ] ] > ].
+
+;;; Only a complete pair has nominal distribution. One lexical
+;;; anchor supplies its syntax. The family component provides the
+;;; referential index, independently of which part was bound.
+bound-personal-name-rule :=
+ [ SYNSEM.LOC.--NOM-CUE.--CLASSIFIER-PN 3s ] &
+ mw-complex-rule & binary-grammar-or-mw-rule & collect-constr-2-liszt &
+ no-commapair-binary-rule-type &
+ [ POSS-AFF -, SYNSEM noun-synsem &
+   [ LEX -, PHRASE +, LEX-COMPLETE +, --FREE-NAME +, --APPOS-NE +,
+     LOC [ UNIAGR c-s-g, CAT.SUBCAT <! !>,
+           CONT [ KEY #family, HOOK [ INDEX #person, LTOP #l ] ] ] ],
+   C-CONT [ RELS <! [ PRED "compound_rel", LBL #l, ARG0 event,
+                      ARG1 #person, ARG2 #given ],
+                    [ PRED "udef_q_rel", ARG0 #given, RSTR #h ] !>,
+            HCONS <! qeq & [ HARG #h, LARG #g ] !> ],
+   ARGS < [ POSS-AFF -, SIGNPUNCT.RPUNCT no_punct_min,
+            SYNSEM.LOC.CONT [ KEY named_ep, HOOK [ INDEX #given & [ SORT human ], LTOP #g ] ] ],
+          [ POSS-AFF -, SYNSEM.LOC.CONT [ KEY #family & named_ep,
+                      HOOK [ INDEX #person & [ SORT human, PNG 3-s-g ], LTOP #l ] ] ] > ].
+
+singular-currency-rule := tight-pair-rule &
+ [ SYNSEM complete-ref-comp-noun-synsem &
+    [ LOC [ UNIAGR #agr, CONT [ HOOK [ INDEX #index, LTOP #q ], KEY #unit ] ] ],
+   ARGS < [ SYNSEM det-synsem &
+            [ LOC [ UNIAGR #agr & c-s-g,
+                    CAT.HEAD.SPEC.LOC [ UNIAGR #agr, CONT.HOOK #hook ],
+                    CONT [ HOOK.LTOP #q ] ] ] ],
+          lexical-sign & [ KEY-ARG +, SYNSEM currency-noun-synsem &
+             [ LOC [ UNIAGR #agr, CONT [ HOOK #hook & [ INDEX #index ], KEY #unit ] ] ] ] > ].

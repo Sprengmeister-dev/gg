@@ -120,19 +120,23 @@ def productivity(parse, ace, image):
     """Withhold listed whole words. Probe one novel combination per rule."""
     root = Path(__file__).resolve().parents[1]
     source = (root/'compound-inflr.tdl').read_text()
-    words = set(re.findall(r'STEM < "([^"]+)" >', (root/'lexicon.tdl').read_text()))
+    words = {word.lower() for file in ('lexicon.tdl', 'wiktionary.tdl', 'supplement.tdl')
+             for word in re.findall(r'STEM < "([^"]+)" >', (root/file).read_text())}
     forms = re.findall(r'%prefix \(\* (\w+)\)\s+compound-stem-lrule .*?PRED "([^"]+)"', source)
-    assert len(forms) + source.count(' hyphen-join-lrule &') == source.count('_infl_rule :=') > 0
+    properties = re.findall(r'%prefix \(\* (\w+)\)\s+property-join-lrule .*?PRED "([^"]+)"', source)
+    assert len(forms) + len(properties) + source.count(' hyphen-join-lrule &') == source.count('_infl_rule :=') > 0
+    modifiers = {pred for _, pred in properties}
     heads = [('Die','messe'), ('Das','museum'), ('Der','bericht'),
              ('Die','datenbank'), ('Das','projekt'), ('Der','film')]
     test = {}
-    for i, (left, pred) in enumerate(forms):
+    for i, (left, pred) in enumerate(forms + properties):
         for art, head in heads[i%len(heads):] + heads[:i%len(heads)]:
             word = left.capitalize()+head
-            if word not in words:
+            if word.lower() not in words:
                 test[f'{art} {word} ist gut.'] = (f'nn-{left}_infl_rule ', pred, f'_{head}_n_rel')
                 break
-    assert len(test) == len(forms)
+    assert len(test) == len(forms) + len(properties)
     rows = parse(ace, image, list(test), trees=True)
     return [s for (s, keys), rs in zip(test.items(), rows)
-            if not any(all(k in r for k in (*keys, 'compound_rel')) for r in rs)]
+            if not any(all(k in r for k in keys) and
+                       ('compound_rel' in r) == (keys[1] not in modifiers) for r in rs)]

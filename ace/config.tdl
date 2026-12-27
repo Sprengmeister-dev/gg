@@ -1,4 +1,4 @@
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 ;;; files to load
 
@@ -12,7 +12,7 @@ variable-property-mapping := "../semi.vpm".
 generation-trigger-rules  := "../trigger.mtr".
 version                   := "../Version.lisp".
 
-irregular-forms           := ../vx-infinitive.tab ../nx-irregs.tab ../nx-old.tab ../ax-pos-e-irregs.tab ../wiktionary.tab.
+irregular-forms           := ../vx-infinitive.tab ../nx-irregs.tab ../nx-old.tab ../ax-pos-e-irregs.tab ../wiktionary.tab ../reviewed-nouns.tab.
 irregular-form-rule-suffix := _INFL_RULE.
 
 semantic-interface        := "../gg.smi".
@@ -55,14 +55,18 @@ diff-list-type            := *diff-list* .
 
 process-chart-dependencies-before-lexical-parsing := disabled.
  
+;;; ACE tokenizes each quoted path on whitespace. A dotted string
+;;; would name a single, absent feature. Check only dependencies
+;;; which require an overt lexical witness somewhere in the input.
+;;; Full subcategorization and constituent order are checked later.
+;;; VFORM, unrestricted PP slots and coordination can also be realized
+;;; by constructions. Do not require a lexical witness for them.
 chart-dependencies :=
-  "SYNSEM.LOC.CAT.HEAD.SP-FORM" "SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.CAT.HEAD.SP-FORM"
-  "SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.CAT.HEAD.SP-FORM" "SYNSEM.LOC.CAT.HEAD.SP-FORM"
-  "SYNSEM.LOC.CAT.HEAD._VFORM" "SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.CAT.HEAD._VFORM"
-  "SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.CAT.HEAD._VFORM" "SYNSEM.LOC.CAT.HEAD._VFORM"
-  "SYNSEM.LOC.CAT.HEAD.__VC" "SYNSEM.LOC.CAT.VCOMP.FIRST.LOC.CAT.HEAD.__VC"
-  "SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.PFORM" "SYNSEM.LOC.CAT.HEAD.PFORM"
-  "SYNSEM.LOC.COORD._DEPCOORDFORM" "SYNSEM.LOC.COORD._MYCOORDFORM"
+  "SYNSEM LOC CAT HEAD SP-FORM" "SYNSEM LOC CAT VCOMP FIRST LOC CAT HEAD SP-FORM"
+  "SYNSEM LOC CAT VCOMP FIRST LOC CAT HEAD SP-FORM" "SYNSEM LOC CAT HEAD SP-FORM"
+  "SYNSEM LOC CAT SUBCAT LIST FIRST LOC CAT HEAD PFORM --CORRELATE-ID" "SYNSEM LOC CAT HEAD PFORM --CORRELATE-ID"
+  "SYNSEM LOC CAT SUBCAT LIST REST FIRST LOC CAT HEAD PFORM --CORRELATE-ID" "SYNSEM LOC CAT HEAD PFORM --CORRELATE-ID"
+  "SYNSEM LOC CAT SUBCAT LIST REST REST FIRST LOC CAT HEAD PFORM --CORRELATE-ID" "SYNSEM LOC CAT HEAD PFORM --CORRELATE-ID"
 .
 
 
@@ -77,7 +81,7 @@ deleted-daughters :=
 ;; Local agreement, nominal licensing and event properties remain
 ;; available for full unification at unpacking. These restrictions
 ;; apply only to the shared chart, never to the final derivation.
-parsing-packing-restrictor := --MOD-CUE --NOM-CUE --NAME-MOD --LENGTH-EDGE --LOAD-EDGE --MEASURE-BOUND --MEASURE-GEN --SCALE-START --QUANTITY-EDGE --OVERT-COUNT --COUNT-END --CASE-CUE --LOCAL-BINDER --SPATIAL-GOAL --DIRECTION-GROUND --DIRECT-PNC --PHYSICAL-VALUE --TEMPORAL-POINT --SCALAR-THEME --INDEPENDENT-PATIENT --BARE-LOAD --TOPIC-FRAME --FRAME-OK --FRAME-GROUND --COURSE --OCCURRENCE --CONTACT-RESULT --CLAIM --AMOUNT-MOD --INTENSITY --FREE-QUANTITY --ASK --STATE --DASS-HOST --DASS-CUE --RESULT-PRED --APPOS-NE --FREE-NAME --NN-SITE --INF-GEN --CLUSTER-ADJ --ROLE --ROLE-PN --PP-EXTRA --PP-SITE --NP-EDGE --PP-JUNCTION RELS HCONS SLASH  _CAS  V1  ALTKEY SELF ACTIVE INERT  LEE LOR --RELH --RELI --UCOMPS ARG2 ARG3 ARG4 MAL.
+parsing-packing-restrictor := --MOD-CUE --NOM-CUE --NAME-MOD --LENGTH-EDGE --LOAD-EDGE --MEASURE-BOUND --MEASURE-GEN --SCALE-START --QUANTITY-EDGE --OVERT-COUNT --COUNT-END --CASE-CUE --LOCAL-BINDER --SPATIAL-GOAL --COURSE-END --ENDPOINT-GROUND --PERSONAL-NAME --HUMAN-DENOTATION --DIRECTION-GROUND --DIRECT-PNC --PHYSICAL-VALUE --TEMPORAL-POINT --SCALAR-THEME --INDEPENDENT-PATIENT --BARE-LOAD --TOPIC-FRAME --FRAME-OK --FRAME-GROUND --COURSE --OCCURRENCE --CONTACT-RESULT --CLAIM --AMOUNT-MOD --INTENSITY --FREE-QUANTITY --ASK --STATE --DASS-HOST --DASS-CUE --RESULT-PRED --APPOS-NE --FREE-NAME --NN-SITE --INF-GEN --CLUSTER-ADJ --ROLE --ROLE-PN --PP-EXTRA --PP-SITE --NP-EDGE --PP-JUNCTION RELS HCONS SLASH  _CAS  V1  ALTKEY SELF ACTIVE INERT  LEE LOR --RELH --RELI --UCOMPS ARG2 ARG3 ARG4 MAL.
 ;parsing-packing-restrictor := RELS HCONS SLASH  _CAS  V1  ALTKEY SELF ACTIVE INERT  LEE LOR --RELH --RELI --UCOMPS IBOT ARG2 ARG3 ARG4 MAL.
 ;ORTH RELS HCONS RNAME.
 ; parsing-packing-restrictor := HCONS RELS RNAME ORTH RCLSTR ONSET LTOP --SLTOP GENRE NEGPOL ARG-S TO KEY-ARG --TL FROM IDIOM FORM LKEYS ARG0 +STAG L-HNDL LBL DATIVE +ID IND KEYREL E DIALECT ARG3 HS-LEX LPRED GEN LARG CPNG +PRB +TAG +CASE PROG C-CONT TENSE CPUNCT PSF ND-AFF ASPECT INSTLOC CTX CFROM +INIIAL DTR2 HD-DTR CTO RCONJ-DTR DTR1 IFORM ALT2KEYREL SQPNCT --TPC ADVNGADD DTR CLEX ARG1 BODY RSTR PERF KCMP LNAME LCONJ-DTR PRF POSS L-INDEX RPAREN RFP ADVADD TOKENS +LAST META-PREFIX PASSIVE DTRA R-HNDL.
@@ -220,7 +224,7 @@ lattice-mapping-context-path := +CONTEXT.
 lattice-mapping-position-path := +POSITION.
 
 ;; GG is big.
-freezer-megabytes := 1050.
+freezer-megabytes := 1400.
 
 ; below here are not technically settings, but types that ACE needs to import that PET (owner of english.tdl) doesn't need.
 

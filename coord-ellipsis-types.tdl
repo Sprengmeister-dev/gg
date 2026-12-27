@@ -654,9 +654,12 @@ cc-surface-subject := coordination-rule-type &
                   CONT #cont, ANC #anc, --NOM-CUE.--BARE-SG-GENDER #b ],
    --NOM-R [ --GF-CONTRAST +, CAT [ HEAD #n ], UNIAGR #a, CONT #cont, ANC #anc, --NOM-CUE.--BARE-SG-GENDER #b ] ].
 
+;;; A nominative gap may occur under a relative or interrogative
+;;; filler too. The conjunction's SPEC fixes the shared verb position.
+;;; Opposite underlying functions stay on the two local valence frames.
 cc-nom-atb := cc-surface-subject &
  [ --NOM-L #l, --NOM-R #r,
-   ARGS < [ SYNSEM [ LOC [ CAT [ HEAD initial_+_fin-verb-head, SUBJ <> ], SGF sgf-lee+ ],
+   ARGS < [ SYNSEM [ LOC [ CAT [ HEAD fin-verb-head, SUBJ <> ], SGF sgf-lee+ ],
                      NONLOC [ SLASH <! #l !>, _SLASH <! #l !> ] ] ],
           [ SYNSEM.LOC [ SGF sgf-lee+, CAT.HEAD.SPEC [ LOC.CAT.SUBJ <>,
                  NONLOC [ SLASH <! #r !>, _SLASH <! #r !> ] ] ] ] > ].

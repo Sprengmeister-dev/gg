@@ -11,7 +11,11 @@
 ab-sp-form := sp-form_+.
 bekannt-sp-form := sp-form_+.
 durch-sp-form := sp-form_+.
-an-sp-form := sp-form_+.
+
+;;; Only particles participating in a dative + correlate + clause
+;;; paradigm can project that three-place right bracket.
+dat-content-sp-form := sp-form_+.
+an-sp-form := dat-content-sp-form.
 auf-sp-form := sp-form_+.
 aus-sp-form := sp-form_+.
 bei-sp-form := sp-form_+.
@@ -194,3 +198,9 @@ sp-form_- := sp-form.
 sp-form := *sort*.
 ; The selected predicate distinguishes the fixed complements of idioms.
 dict-sp-form := sp-form_+.
+
+;;; Distinct from instand (instand setzen).
+stand-sp-form := sp-form_+.
+
+sitzen-sp-form := sp-form_+.
+liegen-sp-form := sp-form_+.

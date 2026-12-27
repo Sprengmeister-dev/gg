@@ -1,0 +1,2617 @@
+# Welche Konstruktionen fehlen im Nachrichtendeutsch?
+
+Die [Messmethode](news-coverage.md) verwendet die ersten 5.000 Zeilen
+der vorab permutierten Entwicklungshälfte von Leipzig 2023. Die
+Prüfhälfte bleibt unberührt. Auch Überschriften, orthografische Fehler
+und Ressourcenabbrüche stehen im Nenner. Ein Treffer verlangt eine
+vollständige ACE-Ableitung mit einem der drei Satzstartsymbole und
+strikter Interpunktion. Die automatische Dependenzanalyse dient nur der
+Diagnose. Sie liefert der Grammatik keine Kanten und keine Treffer.
+
+## Was die Häufigkeiten aussagen
+
+Im Arbeitsstand nach den ersten Korrekturen an Nominalreihen und
+Adjektivparadigmen lieferte der Diagnoselauf 1.907 Satztreffer.
+Für 50 Prozent fehlen auf diesem Ausschnitt 593 Treffer. Die folgende
+Rangfolge berücksichtigt die Satzlänge und vergleichbare Kontexte in
+erfolgreichen Analysen. Pro Klasse wird jede Zeile höchstens einmal
+gezählt. Ein Signal bezeichnet eine im Chart fehlende Teilspanne, die
+die automatische Annotation nahelegt.
+
+| Beobachtung | erfolglose Zeilen | erfolgreiche Zeilen mit demselben Signal |
+|---|---:|---:|
+| Präposition und nominaler Kopf | 237 | 46 |
+| Adjektiv und Nomen | 120 | 12 |
+| Determinierer und Nomen | 111 | 10 |
+| Nominale Koordination | 135 | 33 |
+| Nominale Apposition | 110 | 15 |
+| Vereinigung der fünf Gruppen | 593 | 114 |
+
+114 der 593 erfolglosen Zeilen zeigen mehrere der fünf Signale.
+284 zeigen zusätzlich Signale außerhalb der fünf Klassen. Die
+Teilgruppen können sich überschneiden. Beispielsweise kann die
+falsche Flexionsklasse eines Nomens zugleich die Bildung der NP und
+der übergeordneten PP verhindern. Eine automatische Analyse von
+*in Berlin und in Hamburg* als Verbindung zweier Nomen kann eine
+fehlende Kante melden, obwohl zwei PPs zu koordinieren sind. Deshalb
+lässt sich aus der Tabelle kein erwarteter Gewinn ableiten.
+
+## Ergebnisse auf denselben Eingaben
+
+| Arbeitsstand | Satz | ohne Ableitung | Wortlücke | Limit | Anteil |
+|---|---:|---:|---:|---:|---:|
+| Ausgangslauf mit Chartdiagnose | 1.907 | 2.388 | 528 | 177 | 38,14 % |
+| Themenrahmen, Rollen-PPs, Attribute, erste Namen und artikellose Lesarten | 1.935 | 2.351 | 528 | 186 | 38,70 % |
+| Weitere Namen, Maßangaben und erste Paradigmenkorrekturen | 1.945 | 2.335 | 528 | 192 | 38,90 % |
+| Flexion, Zeitangaben und erste Verbrahmen | 1.960 | 2.325 | 528 | 187 | 39,20 % |
+| Prädikative, reflexive Verben und Komposita | 1.966 | 2.316 | 526 | 192 | 39,32 % |
+| Komposita, Ortsangaben, Quellen und Vergleiche | 1.975 | 2.298 | 526 | 201 | 39,50 % |
+| Berufsbezeichnungen, Anteilskonstruktionen, Werktitel und strengere Namensanalyse | 1.972 | 2.302 | 526 | 200 | 39,44 % |
+| Satzanschlüsse, Einheiten und produktive Erstglieder | 1.984 | 2.284 | 525 | 207 | 39,68 % |
+| Ortsnamen, verbale Rektion und Anschluss nach Modifikatoren | 2.010 | 2.254 | 524 | 212 | 40,20 % |
+| Kontrolle, Aufforderungen, modales *es gibt* und feste Verb-PP-Verbindungen | 2.014 | 2.241 | 524 | 221 | 40,28 % |
+| Regionen, Anteile, weitere Namen und prädikative Adjektive | 2.029 | 2.223 | 523 | 225 | 40,58 % |
+| Bezugsgrößen, Pluralbildung und nachgestellte Inhalte | 2.039 | 2.209 | 523 | 229 | 40,78 % |
+| Adjektivkomposita, komplexe Präpositionen, gemeinsame Extraktion | 2.053 | 2.224 | 505 | 218 | 41,06 % |
+| Regierte Pronominaladverbien und zusätzliche Nominalparadigmen | 2.061 | 2.208 | 503 | 228 | 41,22 % |
+| Erste vorangestellte Zitate, koordinierte Bezugsgruppen, Untertitel und Komposition | 2.060 | 2.210 | 499 | 231 | 41,20 % |
+| Redebegleitsätze, Objektsprädikative, Themen und Typografie | 2.080 | 2.198 | 484 | 238 | 41,60 % |
+| Zwischenstand vor der konstruktionsbezogenen Arbeitsphase | 2.084 | 2.197 | 484 | 235 | 41,68 % |
+| Schlussmessung nach der Arbeit mit grammatischen Kontrasten | 2.138 | 2.173 | 429 | 260 | 42,76 % |
+| Satzkomplemente und Korrelate | 2.127 | 2.150 | 429 | 294 | 42,54 % |
+| Koordination vollständiger Sätze, Nummern, Valenz und lexikalische Vorprüfung | 2.149 | 2.140 | 449 | 262 | 42,98 % |
+| Prädikate, Mengen, Satzrelativa und Rückfragen vor Korrektur der Verbletztkoordination | 2.144 | 2.139 | 449 | 268 | 42,88 % |
+| Nach Korrektur der gemeinsamen Subjektlücke bei Verbletztstellung | 2.148 | 2.125 | 449 | 278 | 42,96 % |
+
+### Schlussmessung und Qualität der Ableitungen
+
+Zuerst wurden die Konstruktionsregeln an selbst gebildeten Kontrasten
+entwickelt. Erst im Anschluss wurde das Ergebnis am Entwicklungsausschnitt
+gemessen. Dieser Ausschnitt war bereits in früheren Arbeitsphasen in
+Gebrauch. Er erlaubt keine unabhängige Schätzung für neue Texte.
+Die Differenz umfasst auch lexikalische Änderungen. Sie isoliert
+weder eine einzelne Regel noch den Effekt der Arbeitsweise.
+
+| Vorher, je Satz-ID | jetzt Treffer | ohne Ableitung | Wortlücke | Limit |
+|---|---:|---:|---:|---:|
+| Treffer | 2.071 | 5 | 0 | 8 |
+| ohne Ableitung | 49 | 2.132 | 0 | 16 |
+| Wortlücke | 16 | 34 | 429 | 5 |
+| Limit | 2 | 2 | 0 | 231 |
+
+67 neue Treffer und 13 Verluste ergeben 54 zusätzliche Treffer
+und einen Zuwachs von 1,08 Prozentpunkten. Von 55 geschlossenen
+Wortlücken führen 16 zur vollständigen Ableitung. Zum Ziel von
+2.500 Treffern fehlen 362. Selbst wenn alle 260 Abbrüche zu
+Treffern würden, ergäben sich erst 47,96 Prozent.
+
+Für alle 67 neuen Treffer wurde die erste ausgegebene Ableitung auf
+die beteiligten Regeln hin gesichtet. Nachvollziehbar sind etwa
+die Dativpostposition in *den Angaben nach* (25019, 79179), die
+Abstandsmessung in *einen Tag später* (44599), der Artikel in
+*im Norden und Süden* (36661), die reduzierte Quellenangabe
+*wie angekündigt* (94682) und die Infinitivgruppe bei *es ist
+schwierig* (50224). Das bestätigt jeweils eine Teilstruktur.
+
+Für 14 auffällige Fälle wurden bis zu 64 Ableitungen pro Satz
+auf konkurrierende Analysen geprüft. Die Reihenfolge bezeichnet die
+Ausgabe von ACE. Bei *ist … geworden* (98924) erscheint die Analyse
+mit Perfekthilfsverb an dritter Stelle, bei *hatte … gehalten* (82560)
+an Stelle 33 und beim Passiv *werden … angegeben* (18176) an Stelle 49.
+Bei *ist … vorbeigeflogen* (35413) enthalten alle 40 gelieferten
+Ableitungen eine nominale Kopula statt des erwarteten Hilfsverbs.
+Auch bei *hatte … angekündigt* (11237) fehlt das Perfekthilfsverb
+unter den ersten 64 Ergebnissen. Hier kann eine spätere passende
+Analyse nicht ausgeschlossen werden. Der rohe Zuwachs lässt sich
+daher nicht mit 54 zusätzlichen korrekten Analysen gleichsetzen.
+
+Bei einer Wiederholung der 13 Verluste mit denselben Grenzen meldete
+ACE achtmal ein Speicherlimit beim Entpacken. Bei fünf Eingaben blieb
+die Suche regulär ohne Ergebnis (26507, 32397, 4081, 11015, 52003).
+Eine Einschränkung betrifft zitierte Satztitel. Der Schutz vor einer
+Sprecherangabe ohne Doppelpunkt verlangt einen geeigneten nominalen
+Kopf. Bei 32397 ermöglicht der Austausch von *Postulat* gegen *Buch*
+eine Titelapposition. Bei 4081 reichte der Austausch von *Thema* gegen
+*Motto* nicht aus. Für die übrigen Verluste ist die Ursache offen.
+Keine dieser veränderten Eingaben zählt zur Messung.
+
+Zehn gezielte Regressionsgruppen mit 706 Fällen bestanden. Hinzu
+kommen [200 systematisch kombinierte Kontraste](../tests/transfer_contrasts.py)
+zu Dativrektion, Infinitivkontrolle und Fokus. Alle 94 positiven
+Varianten erhielten eine Ableitung, alle 106 negativen blieben ohne
+Ableitung. Weitere 105 historische Kontrollfälle erfüllten ihre
+Vorgaben. Diese Tests begrenzen bekannte Fehlanalysen. Sie liefern
+keinen allgemeinen Nachweis gegen Übergenerierung.
+
+Der Lauf lässt sich mit dem in der [Messmethode](news-coverage.md)
+genannten Archiv und dem kompilierten Grammatikabbild wiederholen.
+
+```sh
+python3 scripts/news_coverage.py "$ARCHIVE" "$IMAGE" "$OUTPUT" \
+  --development 5000 --sentences --ace ../ace-fork/build/ace-compact \
+  --workers 4 --timeout 14 --memory 900
+```
+
+### Frühere Zwischenstände
+
+Der Stand mit 2.080 Treffern behält 2.058 der vorigen 2.060 Treffer.
+14 reguläre Ablehnungen und acht Lücken der Wortabdeckung werden zu
+Treffern. Zwei bisherige Treffer und fünf zuvor regulär abgelehnte
+Sätze erreichen ein Ressourcenlimit. Sieben Fälle mit zuvor fehlender
+Wortabdeckung werden jetzt regulär abgelehnt. Der Lauf liegt vor den
+zusätzlichen Vornamen und den Korrekturen bei Maßangaben.
+
+Der Schritt von 2.053 auf 2.061 behält 2.047 Treffer. 13 reguläre
+Ablehnungen und ein Abbruch werden zu Treffern. Zwei bisherige
+Treffer scheitern regulär und vier am Limit. Der folgende Lauf
+behält 2.055 dieser 2.061 Treffer. Vier reguläre Ablehnungen und eine
+Wortlücke gehen in Treffer über. Fünf bisherige Treffer scheitern
+regulär, ein weiterer am Limit. Bei drei der fünf regulären Verluste
+hatte die Analyse zwei Sätze koordiniert, obwohl ein Zitat die
+Inhaltsstelle des Redeverbs besetzen sollte. Ein weiteres Beispiel
+analysierte *Bühnenmitte* als Namen. Der rohe Trefferanteil misst
+weder Präzision noch den Anteil vollständig korrekter Lesarten.
+
+Der Stand mit 2.053 Treffern behält 2.027 der 2.039 früheren Treffer.
+Zwölf neue stammen aus regulären Ablehnungen, sechs aus Lücken der
+Wortabdeckung und acht aus Ressourcenabbrüchen. Elf frühere Treffer
+scheitern regulär und einer erreicht ein Limit. Darunter sind auch
+bisherige Fehlanalysen wie ein vermeintliches Kompositum aus
+*Sumatra-Tigern die Namen*. In diesem Lauf fehlen noch die
+Ortsmarken, die neue Analyse der Demonstrativa und die ergänzte
+Valenz von *einbringen*. Die Differenz ist keine Präzisionsmessung.
+
+Im Zwischenstand mit 2.039 Treffern sind 2.024 der 2.029
+früheren Analysen erhalten. Die 15 neuen Treffer stammen aus
+regulären Ablehnungen. Drei bisherige Treffer liegen am Limit.
+Die zwei übrigen Verluste betreffen koordinierte Adjektive und
+einen Relativsatz mit koordinierten Prädikaten. Die folgenden
+Abschnitte dokumentieren die getrennten Ursachen.
+
+Der Schritt auf 2.029 gewinnt 18 Sätze und verliert drei. Ein Satz
+erreicht das Limit, zwei verlieren eine Zirkumposition mit *vom*.
+Die nachfolgende Korrektur erhält den lexikalischen Typ von *von*
+auch in der Verschmelzung. Die [Gegenproben](../tests/setting_grounds.py)
+verlangen ausdrücklich einen Anschluss von *an* oder *aus* an die PP.
+
+Beim Schritt von 1.907 auf 1.935 blieben 1.903 frühere Treffer
+erhalten. 32 neue kamen hinzu. Vier
+frühere Treffer und fünf zuvor regulär erfolglose Zeilen erreichten
+eine Ressourcengrenze. Der zweite Lauf benutzt den regulären Parser
+ohne Chartprotokoll. Rechenlast und Diagnoseaufwand können die
+Grenzfälle beeinflussen. Die Differenz von 28 Treffern umfasst
+mehrere Änderungen. Sie ist weder eine isolierte Effektgröße für
+eine einzelne Regel noch eine Messung der Präzision.
+
+Der dritte Lauf hat gegenüber dem ersten 47 zusätzliche Treffer,
+sieben frühere Treffer am Limit und zwei reguläre Verluste. Beide
+verlorenen Ableitungen interpretierten einen Doppelpunkt als
+Koordinationskomma. Eine erläuternde Spezifikation und ein Titel
+mit Untertitel brauchen eine andere Analyse. Der dritte Stand ist
+ein Zwischenstand vor der Absicherung gebundener Familiennamen
+gegen unerwünschte Koordination.
+
+Im vierten Lauf kamen gegenüber dem ersten 58 zuvor regulär
+erfolglose Eingaben und eine vormals am Limit hinzu. Vier frühere
+Treffer erreichen ein Limit, die beiden Doppelpunktfälle bleiben
+offen. Den nächsten Verbrahmen mit *als* und den neuen
+Komposita geht dieser Lauf noch voraus.
+
+Der fünfte Stand gewinnt gegenüber dem vierten elf reguläre
+Treffer. Vier der früheren Treffer stoßen an ein Limit. Ein weiterer
+verliert eine Fehlanalyse, bei der *Kommissionsmehrheit* einen
+Eigennamen bildete und *die zuständige* allein stand. Der korrekte
+Satz bleibt eine Lücke. Gegenüber dem ersten Lauf sind es netto
+59 zusätzliche Treffer, zum Ziel fehlen 534. Dieser Stand geht
+den weiteren Kongruenzkontrollen, Orts- und Quellenangaben voraus.
+
+Im sechsten Lauf gelangen vierzehn zuvor regulär erfolglose Sätze
+und einer von der Ressourcengrenze. Zwei frühere Treffer erreichen
+jetzt das Limit. Von den vier regulären Verlusten beruhen drei auf
+einem vorangestellten Bindestrich, den ACE als Teil eines geratenen
+Eigennamens las. Bei *Nintendo-Konsolen und -Spiele* fehlt die
+Analyse des gemeinsamen Erstglieds. Ein vierter Verlust betrifft
+einen Filmtitel ohne inneres Satzzeichen. Der Fehler ließ sich
+anschließend isolieren und beheben. Zum Ziel fehlen in diesem Lauf
+525 Treffer.
+
+Beim Schritt von 1.975 auf 1.972 blieben 1.957 Treffer erhalten.
+Zwölf Eingaben wechselten von regulärer Ablehnung zu einer Analyse,
+16 in die Gegenrichtung. Drei weitere Treffer kamen vom Limit und
+zwei gingen ans Limit. Ein Teil des Rückgangs erklärt sich durch
+die Einschränkung von Eigennamen. Insbesondere lieferte die bisherige
+Ersatzanalyse für fehlende Komposita in *drei Einzelpartien* keinen
+Hinweis auf die lexikalische Bedeutung von *Partie*.
+
+Beim Schritt auf 1.984 blieben 1.959 Treffer erhalten. 24 Eingaben
+wechselten von regulärer Ablehnung zur Analyse und zehn in die
+Gegenrichtung. Ein Treffer kam vom Limit und drei gingen ans Limit.
+Neun der zehn regulären Verluste enthalten einen Doppelpunkt. Die
+ältere Analyse verwechselte diese Grenze mit einem Koordinationskomma.
+Beim zehnten fehlte die Ortslesart eines zugleich als Kompositum
+analysierbaren Namens.
+
+Im Lauf mit 2.010 Treffern bleiben 1.981 der vorherigen Treffer
+erhalten. 28 reguläre Ablehnungen und ein Abbruch werden zu Treffern,
+drei Treffer gehen ans Limit. Bei einer weiteren Wortlücke erreicht
+der Parser jetzt die Syntax, findet aber keine vollständige Ableitung.
+Zum Ziel von 2.500 fehlen noch 490. Dieser Messpunkt liegt vor den
+Ergänzungen zum Imperativ und zum modalen *es gibt*. Der Parserlauf
+zählt Treffer unabhängig von der Richtigkeit einzelner Lesarten.
+
+Beim folgenden Lauf mit 2.014 Treffern kamen zehn vormals reguläre
+Ablehnungen hinzu. 2.004 Treffer blieben erhalten, sechs wurden
+abgebrochen. Vier Ablehnungen gingen ans Limit, ein Abbruch wurde
+zu einer regulären Ablehnung. Es fehlen noch 486 Satztreffer.
+Dieser Messpunkt liegt vor den neuen Gradangaben, Regionen,
+gebundenen Familiennamen, prädikativen Adjektiven und den
+satzwertigen Objekten der Funktionsverbgefüge.
+
+Eine zweite Auswertung isoliert die vorab durch `frames_and_attributes`
+ausgewählten 4.841 Entwicklungszeilen. Die Auswahl ist angereichert
+und kann sich mit dem allgemeinen Ausschnitt überschneiden.
+Beim Vergleich der ersten beiden Arbeitsstände blieben alle 1.057
+Treffer erhalten, 178 kamen hinzu. Davon waren 175 zuvor regulär
+erfolglos, zwei am Limit und einer lexikalisch gescheitert. Die Zahl
+der Abbrüche stieg von 264 auf 269. Diese Teilmenge darf weder
+zum allgemeinen Ausschnitt addiert noch auf die Prüfhälfte
+hochgerechnet werden.
+
+### Ableitungen über die ganze Eingabe
+
+Eine vollständige Spanne kann eine unvollständige Valenzliste
+enthalten. Zudem prüft ACE beim Entpacken Bedingungen, die beim
+Zusammenfassen ähnlicher Teilanalysen noch offen waren. Für die
+365 erfolglosen Zeilen mit voller Spanne aus der Ausgangsdiagnose
+wurden in einem späteren Arbeitsstand die Konflikte bei der Wahl
+des Startsymbols und beim Entpacken getrennt protokolliert.
+Bei allen 174 Zeilen mit einem Konflikt in `got-rpunct-msgpred`
+trat auch mindestens ein Konflikt beim Entpacken auf. Eine
+Vereinfachung der Zeichensetzung folgt daraus nicht. Der Befund
+betrifft verschiedene Ableitungsversuche zum selben Satz. Die
+Diagnoseausgabe ist pro Satz und Fehlerquelle auf 128 Meldungen
+beschränkt.
+
+## Die Arbeitsteilung zwischen Lexikon und Syntax
+
+### Themenrahmen und Interpunktion
+
+Nach dem [amtlichen Regelwerk zum Doppelpunkt](https://grammis.ids-mannheim.de/rechtschreibung/6207)
+kann eine Ankündigung einen selbstständigen Satz einleiten.
+Die GG verbindet eine nominativische Themenangabe, einen Doppelpunkt
+und einen vollständigen Hauptsatz. Der Hauptsatz bestimmt die
+Satzart. In *Die Wahl: Wer gewinnt?* bleibt die Frage erhalten.
+`frame_topic_rel` verknüpft das Ereignis in ARG1 mit dem Thema in
+ARG2. Bei *Wahl: Wer gewinnt?* lizenziert die Konstruktion lokal den
+fehlenden Artikel und bindet den Referenten mit einem Quantor.
+Die Beschränkung auf den Nominativ ist eine konservative Entscheidung
+der GG. Bei einer vorangestellten PP wie *In der Stadt: Peter schläft.*
+verlangt die Regel eine vollständige verbmodifizierende PP. Ihr
+erstes Argument ist das Ereignis des folgenden Satzes.
+
+Die ältere Tokenabbildung behandelt auch Doppelpunkte stellenweise
+wie Kommata. Ein Merkmal am rechten Rand bewahrt den Unterschied
+für die asyndetische Nominalkoordination. Andernfalls könnten die
+beiden Singularformen in *Berlin: Peter schlafen.* ein gemeinsames
+Pluralsubjekt bilden. Die Regeln für Redewiedergabe, Aufzählungen
+und Satzverbindungen bleiben eigenständig.
+
+### Präpositionsselektion und Artikellosigkeit
+
+Die [Analyse artikelloser Präposition-Nomen-Verbindungen von Kiss](https://proceedings.hpsg.xyz/article/view/692/868)
+motiviert die Trennung von Präpositionswahl, Nominalklasse und
+Erweiterung. Bei *unter ärztlicher Leitung* und *unter Leitung der
+Polizei* verlangt der ausgewählte Prozess eine Erweiterung.
+*Unter Anleitung* erlaubt die unerweiterte Form. Die auf eine Bitte
+oder Aufforderung bezogene Verwendung von *auf* verlangt Akkusativ.
+Die normalen Präpositionalphrasen mit Artikel bleiben verfügbar.
+
+Für unabhängige artikellose Lesarten sammelt das
+[Diagnoseskript](../scripts/news_nominal_evidence.py) Evidenz aus
+einer Million Nachrichtenzeilen von 2022. Es trennt Mengenwörter,
+Satzanfang vor finitem Singular, mögliche Objektkontexte und PPs.
+Identische Zeilen zählen einmal. Die Oberflächenmuster können sich
+irren. Die Aufnahme erfordert eine lexikografische Entscheidung.
+79 Lesarten wie *Übung* oder *Treibstoff* erhalten die bestehende
+Möglichkeit einer nicht individuierenden Singularlesart. Fälle mit
+eigener Präpositionsselektion wurden zurückgestellt. Für die
+Nominalgruppe bleiben Kongruenz und Kasus verbindlich.
+
+### Attribut, Partizip und Verbvalenz
+
+Das [Partizip I](https://grammis.ids-mannheim.de/terminologie/1996)
+kann im Attribut weiterhin Argumente des Verbs verlangen. Die
+[Unterscheidung von Partizip und Adjektiv](https://grammis.ids-mannheim.de/sgt/2240)
+ist hier wichtig. Die beiden Verwendungen von
+[*überholen*](https://www.duden.de/rechtschreibung/ueberholen_ueberholt)
+erklären *das überholende Fahrzeug* und *das den Bus überholende
+Fahrzeug*. Bei [*entgegenkommen*](https://www.duden.de/rechtschreibung/entgegenkommen)
+sind die Bewegungslesart ohne Dativ und die Verwendung mit Dativ
+jeweils mit *sein* vereinbar. Andere transitive Verben behalten ihre
+Objektanforderung.
+
+Für 109 zusätzliche Adjektive prüft der bestehende
+[Generator](../scripts/property_adjectives.py) die starken,
+schwachen und gemischten Formen anhand der Wörterbuchdaten.
+Vier weitere lexikalisierte Attribute stehen im Ergänzungslexikon,
+darunter [*packend*](https://www.duden.de/rechtschreibung/packend).
+Die Bildung dieser Lesarten setzt keine allgemeine Regel zur
+Tilgung von Objekten voraus.
+
+### Namensbestandteile und Referenz
+
+Ein [Eigenname](https://grammis.ids-mannheim.de/terminologie/504)
+verweist konventionell auf einen Träger. Auch ein Ausdruck mit
+einem gewöhnlichen Substantiv als Homograph kann Bestandteil eines
+Namens sein. *Thomas Mann schläft* allein ist als Ja-Nein-Probe
+ungeeignet. Die GG kann *Thomas* bereits als Genitiv von *Thoma*
+lesen. Die neue Probe verlangt beide Namenswerte, die Relation
+zwischen ihnen und den richtigen Subjektindex von *schlafen*.
+
+Das [Inventar](../scripts/name_homographs.py) verbindet drei Quellen.
+Vornamen stammen aus den [Berliner Daten](https://github.com/berlin/haeufige-vornamen-berlin)
+und [US-Statistiken](https://www.ssa.gov/oact/babynames/limits.html),
+Familiennamen aus [Wikidata](https://names.toolforge.org/). Mindestens
+vier verschiedene Zeilen des Jahrgangs 2022 müssen eine einschlägige
+Kombination belegen. Eine manuelle Sichtung schließt Fehlkandidaten
+wie *Green Deal* aus. Die Schwelle ist eine Heuristik. Die GG speichert
+23 gebundene Vornamen und 190 gebundene Familiennamen. Sie kann
+diese auch mit anderen belegten Partnern verbinden.
+
+Die ältere Behandlung eines gebundenen Bestandteils als Eigenname
+mit gesperrtem Nullartikel ließ Umwege über Attribute, Koordination
+und Apposition zu. Deshalb erhält ein gebundener Bestandteil eine
+eigene Kopfkategorie. Erst die Paarbildung mit einem lexikalisch
+verankerten Namen liefert die Nominalkategorie. Das Vorkommen des
+Nachnamens *Kind* ermöglicht dadurch keinen zusätzlichen Weg zur
+artikellosen Verwendung von *Kind* als Gattungswort.
+
+Bei unmodifizierten Vornamen fordert der Nullartikel Singular.
+*Peter schlafen.* scheitert, *Zwei Peter schlafen.* und *Peter und
+Karl schlafen.* bleiben möglich. Bei *Hans* ist zusätzlich ein
+[Plural von Han](https://de.wiktionary.org/wiki/Han) belegt.
+Die Probe prüft deshalb das konkrete Lexem. Für adjektivisch
+flektierende Eigennamen gelten die
+[amtlichen Großschreibungsregeln](https://grammis.ids-mannheim.de/rechtschreibung/6195).
+Das Inventar enthält 98 zusätzliche flektierte Formen.
+
+### Maß, Inhalt und Kongruenz
+
+Die GG unterscheidet [Maßkonstruktionen](https://grammis.ids-mannheim.de/fragen/29)
+von freien temporalen Angaben. In *Er hat drei Jahre Erfahrung*
+kann *drei Jahre* die Erfahrung quantifizieren. Die ältere Lesart
+als Dauer des Habens allein stellt diese Beziehung nicht her.
+Die neue Analyse verlangt eine gebundene Zeitangabe, einen
+passenden Inhaltskopf und Kasusübereinstimmung. 17 zusätzliche
+Nominalverwendungen lizenzieren Zeitmaße. Punkte bilden eine
+eigene Skala für Vorsprung, Rückstand und Abstand.
+
+Wie bei den [anderen Maßkonstruktionen](news-coverage.md)
+steht im Nominativ die Kongruenz mit der pluralischen Einheit neben
+der mit dem singularischen Inhalt. Die Varianten sind durch die
+[IDS-Darstellung der Kongruenz](https://grammis.ids-mannheim.de/systematische-grammatik/1626)
+motiviert. Die Tests unterscheiden *mit zwei Punkten Vorsprung* von
+*mit zwei Punkte Vorsprung* und schließen *zwei Liter Vorsprung* aus.
+
+### Nominale Flexion
+
+Für 26.403 einfache Schreibungen mit explizitem Genus und
+Flexionsklasse wurden die Angaben der GG mit der deutschen und
+englischen Wiktionary-Ausgabe und dem deutschen
+[HDT-Training](https://github.com/UniversalDependencies/UD_German-HDT/tree/r2.17)
+verglichen. Zwei übereinstimmende Datenquellen bei fehlendem
+Widerspruch der dritten ergaben 103 Kandidaten. Beide
+Wiktionary-Ausgaben können voneinander abhängen. Genusvarianten,
+abweichende Bedeutungen und substantivierte Adjektive erfordern
+eine Einzelfallentscheidung.
+
+Die [Prüftabelle](../scripts/reviewed_paradigms.tsv) dokumentiert
+56 Korrekturen, zwei weitere Paradigmen für *Aus* und *Globus*
+und 188 weitere Nomen mit zuvor offenem Genus und offener
+Flexionsklasse. Für diese 188 Einträge führt die GG Genus und
+Flexion auf das bereits ausgewählte Wort zurück. Die Prüfung ordnet
+die Entscheidung dem jeweiligen Prädikat zu, damit sie bei
+Homonymie nur die überprüfte Bedeutung erfasst.
+Die drei Positionen der Spalte `sources` stehen für das deutsche
+Wörterbuch, das englische Wörterbuch und HDT. Der
+[Generator](../scripts/reviewed_paradigms.py) übernimmt die
+Kasusformen des geprüften Lexems mit der bereits vorhandenen
+Wörterbuchflexion. So kann *Star* in der Personenlesart den Plural
+*Stars* bilden, ohne den Vogelplural *Stare* zu übernehmen.
+Die technische Kleinschreibung der Tabellenschlüssel ist mit dem
+Filter für großgeschriebene Nomina in der Eingabe verbunden.
+
+Für 54 als Plural gespeicherte Formen wie *Jungs* und *Baukosten*
+gilt die vollständige Form bereits in allen vier Kasus. Die
+lexikalische Klasse verhindert eine weitere Pluralendung.
+*Er kennt die Gewölbe* ist als Plural möglich. Der Gegenversuch
+*Er kennt eine Gewölbe* erzwingt die zu prüfende Singularform.
+
+### Institutionen und Spielbezeichnungen
+
+Ein [Vereinsname](https://gfds.de/4-anstoss-fuer-die-namenkunde-typische-vereinsnamen/)
+kann die Benennung der Organisation mit Ort, Beiname oder
+Gründungsjahr verbinden. Für die [Genuswahl](https://grammis.ids-mannheim.de/systematische-grammatik/2271)
+ist die Langform wichtig, etwa *der Fußballclub* und
+[*die Sportgemeinschaft*](https://www.duden.de/rechtschreibung/Sportgemeinschaft).
+Im deduplizierten Jahrgang 2022 standen vor FC 671-mal *der*,
+531-mal *den* und 469-mal *des*. Bei TSG standen 83-mal *die*
+und 59-mal *der*, keinmal *des*. Der Artikel allein identifiziert
+wegen des Kasussynkretismus kein Genus. Die Belege dienen der
+Kontrolle der Langformen. Zwei Lexeme für SG erhalten sowohl
+*die Sportgemeinschaft* als auch *das Sozialgericht*.
+
+Die Zahl in *Schalke 04* ist Teil des Namens. Die zusätzliche
+Tokenspur für eine zweistellige Zahl nach großgeschriebenem Wort
+kann nur ein dafür eingetragener Mehrwortname nutzen. Sie lässt
+die regulären Zahl- und Jahreslesarten bestehen. Ortsnamen und
+[Einwohnerbezeichnungen](https://www.duden.de/rechtschreibung/Bayer)
+haben getrennte Einträge. Bei *Die Bayern gewinnen* ist ein
+Plural möglich, bei *in Bayern* genügt der geografische Name.
+
+Auch die Sportart hat eine andere Distribution als das Spielgerät.
+Der [Basketball](https://www.duden.de/rechtschreibung/Basketball)
+ist in der Spielartlesart typischerweise artikellos, der
+[Handball](https://www.duden.de/rechtschreibung/Handball) als
+Spielgerät zählbar. *Er spielt gegen den Meister Schach* kombiniert
+eine Gegnerangabe mit der artikellosen [Spielbezeichnung](https://www.duden.de/rechtschreibung/Schach).
+Daher kann die GG in *gegen den FC Bayern* weiterhin eine Grenze
+nach FC annehmen. Diese Restmehrdeutigkeit ist keine Grundlage,
+die Kombination aus Gegnerangabe und Objekt generell zu sperren.
+
+Ein Gegenversuch mit *zwei Fußball* deckte eine unabhängige
+Fehlanalyse auf. Die GG ergänzte vor der isolierten Zahl ein
+stummes *um*. Die freie Zeitangabe verlangt jetzt eine zusätzliche
+Kennzeichnung der Uhrzeit. Ein explizites *um* lizenziert nach
+wie vor *um zwei*, auch *zwei Uhr* und *halb drei* behalten ihre
+eigenen Lexeme. Das ist eine konservative Entscheidung für
+geschriebenes Standarddeutsch.
+
+### Lexikalische Alternanzen
+
+Die [Einbettung von Fragen](https://www.leibniz-zas.de/fileadmin/Archiv2019/mitarbeiter/schwabe/papers/Schwabe___Fittler_question_embedding_2009_a.pdf)
+hängt von der Bedeutung des Matrixverbs ab. In *Er erklärt dem
+Mann, warum das so ist* führt der vorhandene GG-Typ für Verben
+mit Dativ und indirekter Frage den Adressaten in ARG2 und das
+Handle der Frage in ARG3. Beim Typ ohne Adressaten steht das
+Handle in ARG2. Die zusätzlichen Einträge verwenden eine
+geschlossene Auswahl von 14 Verben, zehn davon auch mit Adressat.
+Die Deklarativlesarten behalten ihren bisherigen Rahmen.
+
+Die neue Reihe mit zwei nominalen Objekten unterscheidet den
+[Dativ des Nutznießers](https://grammis.ids-mannheim.de/terminologie/2023)
+und den [Pertinenzdativ](https://grammis.ids-mannheim.de/terminologie/1148)
+von den Adressaten eingebetteter Fragen. Die GG setzt für
+*jemandem eine Suppe kochen* und *jemandem die Hände waschen*
+jeweils das Thema in ARG2 und die betroffene Person in ARG3.
+Die MRS stellt damit die Person dar. Die genaue Besitzbeziehung
+bei Körperteilen ist noch nicht als eigene Relation kodiert.
+Beide Objektstellen sind in dieser Variante obligatorisch. Die
+einfache transitive Variante bleibt verfügbar.
+
+Für [*sich fühlen*](https://grammis.ids-mannheim.de/verbvalenz/400617)
+teilt das prädikative Adjektiv seinen externen Referenten mit dem
+Subjekt. Daneben gibt es ein persönliches Zustandspassiv als
+Komplement. Ein Partizip muss dabei einen zum Subjekt gewordenen
+Patienten liefern. Das erklärt *Er fühlt sich bedroht* und den
+Ausschluss von *Er fühlt sich geschlafen*. Das transitive
+Wahrnehmungsverb in *Er fühlt sich selbst* bleibt unabhängig.
+Das [unpersönliche *es handelt sich um*](https://grammis.ids-mannheim.de/verbs/view/400549)
+konkurrierte bisher mit der Warenlesart von *handeln*. Letztere
+verlangt jetzt ein eigenständiges Objekt. *Er handelt mit Aktien*
+und *Er handelt schnell* erlauben die [Verwendung ohne Akkusativ](https://www.duden.de/rechtschreibung/handeln_tun).
+
+[Prädikativkomplemente](https://grammis.ids-mannheim.de/terminologie/202)
+können sich auf Subjekt oder Objekt beziehen. Im Beispiel
+*Der Mann betrachtet die Frau als klug* verbindet ARG3 des
+Verbs die Eigenschaft mit dem Verb und ARG1 von *klug* verweist
+auf die Frau. Bei *gelten* und *sich erweisen* ist das Subjekt
+der Träger der Eigenschaft. Für den nominalen Fall regiert das
+Verb den Kasus der Beschreibung. Eine artikellose Beschreibung
+wie *als guter Freund* benutzt die bestehende lokale Lizenzierung
+von Präposition und Nomen. Die [Vergleichskonstruktion](comparatives.md)
+erhält diese Lizenz nicht.
+
+### Komposition und Anführungszeichen
+
+Das [Fugenelement](https://grammis.ids-mannheim.de/systematische-grammatik/551)
+gehört zur Wahl der Kompositionsform des Erstglieds. Der
+[Generator](../scripts/news_joins.py) prüft feminine Einträge auf
+*-ung, -heit, -keit, -schaft, -ität* und *-ion* mit eindeutigem
+nominalem Prädikat im ausgewerteten Lexikon. Bei schon eingetragenen
+Formen mit oder ohne *s* bleibt die bisherige Entscheidung erhalten.
+Für die übrigen verlangt er im unabhängigen Jahrgang 2022 mindestens
+vier verschiedene im Lexikon bekannte rechte Formen und zusammen
+mindestens zehn Belege. Identische Zeilen und identische Paare pro
+Zeile zählen nur einmal. Das ergibt 380 weitere Kompositionsformen.
+Die Schwellen sind konservative Auswahlkriterien. Sie garantieren
+keine korrekte Segmentierung jedes Belegs.
+
+Die Flexion bleibt beim rechten Nomen. Die Prüfung einer
+unzulässigen Fuge erzeugt keine Lesart. Sie blockiert nur eine
+Ersatzanalyse als Name bei erkanntem Grundwort. Eine Prüfregel
+fasst bis zu 20 gleich lange Präfixe zusammen. Bei der Zerlegung
+kann deshalb pro Regel höchstens ein Präfix zutreffen. Das Lexikon
+behält Vorrang für eingetragene Vollformen wie *Durchsuchungsbericht*.
+Die Speichergröße für den Bau der Grammatik ist auf 1.400 MiB
+gesetzt. Die Messgrenzen im Parser bleiben unverändert.
+
+Bei [zitierten Erstgliedern](https://grammis.ids-mannheim.de/rechtschreibung/6211)
+verlangt die GG ein vollständig analysiertes nominales Zitat,
+zusammengehörige Anführungszeichen und einen unmittelbar folgenden
+Bindestrich mit großgeschriebenem Nomen. In *den „Tatort“-Zuschauern*
+liefert *Zuschauern* Dativ und Plural. Der schon quantifizierte Titel
+ist ARG2 von `compound_rel`, der Kopf ARG1. Eine ungebundene
+Wortfolge im Zitat bleibt ausgeschlossen. Ein abgetrenntes
+*-Zuschauer* erhält keine Ersatzlesart als Eigenname. Die Korrektur
+von *das Raum* betrifft unabhängig davon acht Einträge, deren
+lexikalisches Genus die Kongruenz bisher nicht erreichte.
+
+Auf dem Stand vor der Komposition bestanden 5.062 gezielte
+Prüfungen. Die [Fugentests](../tests/compound_joins.py) umfassen
+1.463 erlaubte und unerlaubte Formen aus 498 Familien. Die
+[zusätzlichen Tests](../tests/news_compounds.py) kontrollieren
+Kongruenz, Interpunktion, Genitiv, innere Abhängigkeiten und
+den Vorrang gespeicherter Wörter. Es handelt sich um gezielt
+ausgewählte Fälle. Die Zahl solcher Tests ist kein Schätzer der
+Fehlakzeptanz in frei geschriebenen Texten.
+
+### Ortsangaben und Namenszusätze
+
+Eine [Adverbphrase](https://grammis.ids-mannheim.de/kontrastive-grammatik/5932)
+kann ein Nomen erweitern. Für *die Menschen dort* verbindet die GG
+das bereits für *Die Menschen sind dort* verwendete Prädikat mit dem
+Referenten von *Menschen*. Es steht im Restriktor des Artikels.
+Diese Analyse setzt ein lexikalisch geeignetes Ortsprädikat voraus.
+Ein gewöhnliches prädikatives Adjektiv reicht dafür nicht aus.
+*Er arbeitet vor Ort* hat weiterhin eine Analyse mit Bezug auf das
+Arbeiten.
+
+Die [lokale Deixis](https://grammis.ids-mannheim.de/systematische-grammatik/524)
+mit *hier* oder *dort* kann einer genaueren Ortsangabe vorausgehen.
+Die GG erlaubt in dieser Konstruktion höchstens einen solchen
+Verweis und höchstens eine nähere Angabe. *Die Kinder hier oben*
+bleibt möglich. Zwei unmittelbar aufeinanderfolgende Verweise wie
+*hier dort* sind gesperrt. Die Begrenzung ist eine Arbeitshypothese
+für unkoordinierte, nicht durch Interpunktion abgesetzte Angaben.
+
+Die enge Apposition hinter *Freie Universität*, *Technische Universität*
+und *Technische Hochschule* verlangt einen lexikalisch belegten
+geografischen Namen. Der Artikel und das flektierte Adjektiv drücken
+den äußeren Kasus aus. Der Ortsname bleibt unverändert. Die Regel
+bestätigt keine tatsächliche Existenz der Institution am genannten Ort.
+
+Nach der [Beschreibung der Kongruenz bei Firmennamen](https://www.duden.de/sprachwissen/sprachratgeber/Genus-und-Numerus-bei-Firmennamen)
+kann eine Rechtsform den Kopf einer Firmenbezeichnung bilden. Die GG
+modelliert diese Variante mit *AG*, *GmbH* und *KG* und einem
+vorausgehenden Eigennamen. Die Rechtsform trägt den Kasus, *appos_rel*
+verknüpft sie mit dem Namen. Bei *Siemens* bleiben zwei lexikalische
+Einträge mit unterschiedlichen semantischen Sorten. Die Analyse
+der Rechtsform als weglassbarer Zusatz zu einem schon selbständigen
+Kopf ist damit noch offen. [Regressionen](../tests/postnominal.py)
+prüfen unter anderem Genus, Zahl und Kasus sowie das Bezugswort
+der Ortsangabe.
+
+### Quellenangaben und Vergleiche
+
+Die [Satzparenthese](https://grammis.ids-mannheim.de/systematische-grammatik/1951)
+kann die Herkunft einer Information angeben. Im Vorfeld von
+*Wie die Polizei mitteilt, kommt er morgen* fehlt dem finiten
+Verb am Ende der Quellenangabe noch sein Inhalt. Dieser Inhalt
+ist die folgende Aussage. Die Grammatik verbindet das offene
+Argument mit deren oberstem Label. Die Relation
+`v1-parenthesis_rel` enthält beide Ereignisse. Das finite Verb
+des folgenden Satzes steht direkt hinter der Quellenangabe.
+Ein unvollständiger Hauptsatz genügt nicht. Die
+[Kommasetzung](https://grammis.ids-mannheim.de/rechtschreibung/6205)
+für diesen voll ausgebildeten Nebensatz gilt unabhängig von den
+Möglichkeiten bei formelhaften Verkürzungen wie *wie angekündigt*.
+[31 Proben](../tests/fronted_sources.py) prüfen Valenz,
+Verbstellung, Satzart und das tatsächliche Trennzeichen.
+
+Ein [Vergleich](https://grammis.ids-mannheim.de/kontrastive-grammatik/5603)
+kann einen Referenten oder eine Situation als Maßstab nennen.
+Bei *Er liest mehr als ich* ist die Vergleichsgröße der Referent
+von *ich*. Bei *Er liest mehr als gestern* führt
+`comparison_event_rel` ein Ereignis ein, auf das sich *gestern*
+bezieht. Die temporale Angabe soll nicht den Zeitpunkt des aktuellen
+Lesens festlegen. Die GG lässt bei diesem Muster 19 Zeit- und
+Ortsangaben zu. Das ist eine partielle Analyse. Sie rekonstruiert
+kein vollständiges getilgtes Prädikat. Die Mehrdeutigkeit von
+*früher* mit einer elliptischen Adjektivgruppe bleibt offen.
+Eine allgemeine Pflicht zur Großschreibung nach Rollen-*als*
+würde auch *als solcher* ausschließen.
+[Proben zu den Vergleichsgrößen](../tests/degree_standards.py).
+
+### Isolierte Nominalgruppen und Präpositionalgruppen
+
+`scripts/news_constituents.py` projiziert vollständige Teilbäume
+mit zwei bis zehn Wörtern aus den automatisch annotierten Zeilen
+des fünften Laufs. Die Proben übernehmen die Wortformen. Eine
+projizierte Subjektgruppe erhält *kommt* oder *kommen*, eine
+vorangestellte PP erhält *arbeitet er*. Überlappende Ausschnitte
+werden nicht als unabhängige Sätze gewertet. Bei den Objektgruppen
+fehlt oft die Kasusannotation. Eindeutige Akkusativproben sind
+zu selten für eine Aussage zur Objektabdeckung.
+
+Von 8.912 Projektionen ergeben sich 8.211 verschiedene Testeingaben.
+Die Tabelle zählt Projektionen einschließlich Wiederholungen.
+Der Nenner enthält jeweils auch Wortlücken. Es gibt acht solche
+Projektionen bei den erfolglosen Sätzen und vier bei den Kontrollen.
+
+| Herkunft | ohne Analyse oder Wortzugriff | mit Analyse |
+|---|---:|---:|
+| Satz ohne Ableitung | 1.093 | 3.919 |
+| Kontrollsatz mit Ableitung | 170 | 3.730 |
+
+865 der 2.316 Sätze ohne Ableitung enthalten mindestens eine
+auffällige Projektion. Bei 191 Sätzen enthält die auffällige
+Gruppe eine Namensverbindung, bei 179 eine Koordination, bei 156
+ein Adjektivattribut. Für diese Aufschlüsselung zählt innerhalb
+einer Projektion zuerst Koordination, dann Name, Apposition,
+Zahlwort und Adjektiv. Eine Zeile kann mehrere Projektionen
+enthalten. Eine PP kann z. B. nur zu einem bestimmten Verb passen,
+das im Testrahmen fehlt. Deshalb zählen diese Resultate ausschließlich
+für die Fehlersuche.
+
+### Zusammengehörende Namen und Berufsbezeichnungen
+
+Die [Bedeutung von Eigennamen](https://grammis.ids-mannheim.de/systematische-grammatik/1792)
+und die [Appositionsstruktur](https://grammis.ids-mannheim.de/systematische-grammatik/1676)
+motivieren den Unterschied zwischen einer Person mit mehreren
+Namensbestandteilen und mehreren Personen mit demselben Nachnamen.
+Ein individuell gebrauchter Vorname schränkt die Kongruenz des
+Gesamtnamens und seines Klassifikators ein. *Die Lehrer Peter Müller
+schlafen* scheitert. *Die Brüder Grimm*, *die Lehrer Peter und Paul*
+und *zwei Peter* bleiben möglich. Dieselbe Kopfposition erhält den
+engen Namenszusatz nur einmal. Damit konkurriert die Zerlegung in
+zwei aufeinanderfolgende Namenszusätze nicht mehr mit *Peter Müller*.
+
+`scripts/news_titles.py` ermittelt im getrennten Jahrgang 2022
+1.960 Kandidaten vor mindestens drei verschiedenen mutmaßlichen
+Vor- und Nachnamenpaaren. Beispielsweise hat *Manager* 90, *CEO* 89,
+*Landrat* 79 und *Obmann* 77 verschiedene Kontexte. Auch *Auch*
+erscheint 408-mal in dieser Auswertung. Sie allein legitimiert
+keinen Eintrag. Manuelle Prüfung, feminine Entsprechungen und
+verwandte Berufsbezeichnungen wie *Rallyefahrer* ergänzen das
+Inventar um 202 auf 357. Für [CEO](https://www.duden.de/rechtschreibung/CEO_Vorstandsvorsitzender)
+gibt es daneben die reguläre Verwendung mit Artikel.
+
+Für einen als Vorname registrierten Wortlaut, der auch ein
+gewöhnliches Nomen sein kann, genügt alternativ eine Verteilung
+über sechs belegte Familiennamen, mit mindestens zwei wiederholt
+belegten Kombinationen. Das ist eine konservative Heuristik für
+die manuell geprüfte Liste in `scripts/name_homographs.py`.
+Sie erlaubt *Ken* als gebundenen ersten Bestandteil. Der Eintrag
+kann allein keine NP bilden. Die [Namensproben](../tests/titled_people.py)
+prüfen auch Numerus, Apposition und die Identität des Referenten.
+
+### Anteile und ihre Bezugsmenge
+
+Die unveränderte Einheit nach einer Zahl und der zählbare Plural
+*Prozente* haben unterschiedliche Verteilungen
+([Duden](https://www.duden.de/rechtschreibung/Prozent)).
+Für *drei Prozent der Stimmen* ist die Einheit bereits quantifiziert.
+`fraction_of_rel` verbindet den Anteil in ARG1 mit der Bezugsmenge
+in ARG2. Die Bezugsmenge steht unabhängig vom äußeren Kasus im
+Genitiv. Eine unmittelbar folgende unmarkierte Maßangabe liefert
+diesen Kasus nicht. Bei *ein Prozent* kongruiert der Artikel mit
+dem Neutrum. Bei einem kardinalen Mehrzahlwert mit Genitiv verlangt
+die Analyse vorerst den Plural. [Kongruenzvarianten bei Maßangaben](https://grammis.ids-mannheim.de/systematische-grammatik/1626)
+sind noch nicht in allen Kontexten modelliert.
+
+*Cent* und *Pfund* haben neben der Zähllesart einen unveränderten
+Plural nach Zahlwörtern. Die Maßangabe *Pfund Butter* ist von der
+Währung unterschieden. Die [Tests](../tests/proportions.py)
+unterscheiden zudem eine falsche schwache Flexion von *Musiker*
+von einer anderen möglichen Segmentierung. *Musikeren* kann der
+Parser weiterhin als *Musik* und das regionale Nomen
+[Eren](https://www.duden.de/rechtschreibung/Eren) analysieren.
+Für die Plausibilität solcher Neubildungen fehlt ein eigenes Modell.
+
+### Zitierte Werktitel
+
+Die [Regelung der Anführungszeichen](https://grammis.ids-mannheim.de/rechtschreibung/6211)
+unterscheidet die Interpunktion des Zitats von jener des Trägersatzes.
+Satzförmige Titel können auch ohne inneres Satzzeichen erscheinen.
+Ein nominaler Titel in Zitierform behält seinen Nominativ, während das
+Bezugsnomen den äußeren Kasus trägt. Für die nominale Konstruktion
+sind 50 Lexikoneinträge aus dem Bereich Werke und Veranstaltungen
+freigeschaltet. Der Titel braucht eine eigene vollständige Ableitung.
+`title_rel` verbindet Werk und Titel. Die [Tests](../tests/work_titles.py)
+prüfen die Argumentrichtung und die passenden Begrenzungszeichen.
+
+### Verbprojektionen als Gegenprobe
+
+[Die Verbdiagnose](../scripts/news_predicates.py) vereinfacht das
+Subjekt, hält die Verbform fest und erzeugt für unklare Objekte
+getrennte Kasushypothesen. Ausgewertet wird je Ausgangszeile, ob
+mindestens ein vollständig gemessener Rahmen analysierbar war.
+Die Spalten beziehen sich auf den Stand mit 1.975 Treffern.
+
+| Verbform | Ablehnung im Korpus und allen Proben | Ablehnung nur im Korpus | Erfolg im Korpus, alle Proben scheitern | Erfolg auf beiden Seiten |
+|---|---:|---:|---:|---:|
+| Finit | 98 | 470 | 58 | 625 |
+| Infinitiv | 8 | 97 | 11 | 128 |
+| Partizip | 10 | 70 | 5 | 95 |
+| Passiv | 15 | 86 | 4 | 149 |
+
+Auch 78 erfolgreiche Sätze verlieren ihre Analyse unter der
+Vereinfachung. Insbesondere kann ein fehlendes Argument die
+Projektion ungrammatisch machen. Ein gescheiterter Rahmen allein
+rechtfertigt daher keine neue Valenz.
+
+### Mitteilung, Ankündigung und abhängiger Verbzweitsatz
+
+Für den [Doppelpunkt](https://grammis.ids-mannheim.de/rechtschreibung/6207)
+unterscheidet die Grammatik eine vom Verb ausgewählte Mitteilung
+von einer selbstständigen Ankündigung. Im ersten Fall besetzt
+der zweite Satz eine Inhaltsstelle des Verbs. Im zweiten Fall
+verbindet `announcement_rel` zwei eigenständige Ereignisse. Die
+[Regressionen](../tests/announcements.py) prüfen unter anderem
+die Satzart, Großschreibung und die Unabhängigkeit der Valenzen.
+
+Für *Er sagt, er schlafe* ist das Komma eine andere Grenze. Die
+Verteilung eingebetteter Verbzweitsätze hängt vom einbettenden
+Prädikat und seinem diskursiven Gebrauch ab
+([Meinunger](https://www.leibniz-zas.de/fileadmin/Archiv2019/mitarbeiter/meinunger/V2-discourse.pdf),
+[Untersuchung zu Objektsätzen](https://staff.germanistik.rub.de/wp-content/uploads/sites/22/2020/10/2013_Akkusativobjektsaetze.pdf#page=9)).
+Die GG nutzt dafür ihre vorhandene lexikalische Auswahl von
+V2-Komplementen. Eine vollständige Aussage mit leerer Fernabhängigkeitsliste
+kann nach einem echten Komma diese Stelle besetzen. Die Inhaltsstelle
+teilt ihr Handle mit dem eingebetteten Satz. Bei *Er glaubt, sie kommt
+und er geht* kann der gesamte koordinierte Satz den Inhalt bilden.
+
+Bei einem frisch gesättigten oder extrahierten Subjekt verwendet die
+GG für die abhängige V2-Aussage die Nachfeldregel. Nach einem
+Modifikator wie *gestern* in *Er sagte gestern, er komme* kann
+der direkte Anschluss nötig sein. Ein lokales Merkmal am Kopf
+sperrt diesen zweiten Weg, solange die erste Ableitung verfügbar ist.
+Der Imperativ kann dieses Merkmal nicht durch eine scheinbare
+Modifikation umgehen. Andere
+Wortstellungen und die kontextuelle Lesart einzelner Prädikate sind
+damit nicht entschieden. Eine unabhängige asyndetische Koordination
+bleibt bei zwei selbstständig vollständigen Äußerungen möglich.
+Die [53 Proben](../tests/v2_contents.py) unterscheiden daher zwischen
+Satzakzeptanz und der tatsächlich gewählten Konstruktion.
+
+### Bestimmte Beträge und abgeleitete Nomina
+
+In *die fünf Euro* liefert der Artikel den Quantor, während die
+Zahl dieselbe Variable wie die Einheit modifiziert. Die Nominalgruppe
+teilt ihre Syntax mit Zählnomina, ohne deren Beschränkung auf eine
+einzige lexikalische Relation zu erben. Eine weitere Kardinalzahl ist
+ausgeschlossen. Für [*statt*](https://grammis.ids-mannheim.de/praepositionen/299317)
+sind der gewöhnliche Genitiv und der seltenere Dativ in einer
+unterspezifizierten Kasusforderung zusammengefasst.
+
+Für 124 geprüfte nominale Erstglieder liegen unabhängige
+Zusammensetzungen im Leipziger Nachrichtenjahrgang 2022 vor.
+Die Nullfuge gilt jeweils für das eingetragene Erstglied. Die
+[Eigenschaften des Zweitglieds](https://grammis.ids-mannheim.de/systematische-grammatik/591)
+bestimmen weiterhin Genus und Flexion des Gesamtworts. *Orts-* und
+*Schneefall-* haben eigene Formen. *Die Wehr* erhält neben dem
+Neutrum eine [feminine Lesart](https://www.duden.de/rechtschreibung/Wehr_Verteidigung).
+Für *Einzel-* und *Doppel-* setzt die GG versuchsweise gebundene
+Eigenschaftslesarten an. Ihr Argument ist der Index des nominalen
+Kopfes. Die [Kontrollen](../tests/news_compounds.py) unterscheiden
+diese Analyse, gewöhnliche Nominalkomposition und gespeicherte
+Gesamtwörter. Die Produktivität einer Fuge sagt noch nichts über
+die pragmatische Plausibilität jeder möglichen Neubildung aus.
+
+### Satzwertige Ergänzungen und Kontrolle
+
+Die [Auswertung des HDT](../scripts/news_clause_evidence.py) benutzt
+die vier Trainingsdateien aus UD German HDT 2.17. Für *auffordern*
+ergeben sich 85 Fälle mit Akkusativ und Infinitiv, verteilt über
+78 verschiedene eingebettete Köpfe. Für *hoffen* sind es 128
+Infinitivbelege ohne eigenes Objekt mit 84 Köpfen. Die Zählung liefert
+Kandidaten. Aus einer Abhängigkeitskante folgt weder, dass sie eine
+Ergänzung ist, noch wer die nicht ausgedrückte Subjektstelle besetzt.
+Die Einträge stützen sich daher zusätzlich auf die Valenzbeschreibung
+und auf Kasus-, Aktiv- und Passivproben.
+
+* Bei [*auffordern*](https://grammis.ids-mannheim.de/verbs/view/400313/1)
+  identifiziert die GG das Objekt mit dem verstandenen Subjekt der
+  [Infinitivkonstruktion](https://grammis.ids-mannheim.de/terminologie/909).
+  Die Variante mit *dazu* und die nominale *zu*-Ergänzung haben eigene
+  Valenzrahmen. Der Akkusativ gehört zum Typ für strukturelle Objekte.
+  Im Passiv bekommt der promovierte Teilnehmer den Subjektkasus.
+  Ein lexikalisch regierter Dativ wie in *Sie wirft ihm vor, zu spät
+  zu kommen* bleibt davon getrennt.
+* Bei [*hoffen*](https://grammis.ids-mannheim.de/verbs/view/400674/1)
+  stellt das Matrixsubjekt den Handelnden. *Sie hofft, gesehen zu
+  werden* enthält dagegen ein Passiv mit *werden*. Die unmarkierte
+  Konstruktion *Das Buch ist zu lesen* darf keine zweite passive
+  Analyse von *Sie hofft, zu lesen* erzeugen.
+* [*Erzählen*](https://grammis.ids-mannheim.de/verbs/view/400570/1)
+  kann eine Adressatin im Dativ nennen. Der abhängige Inhalt bleibt
+  ein eigenes Argument. Die GG sperrt die Analyse als freie
+  *dass*-Angabe bei den alternativen Rahmen, die sonst ein unpassendes
+  Objekt zuließen. Die [Kontrollfälle](../tests/news_control.py)
+  prüfen unter anderem den Index des Handelnden und den Skopus der
+  einbettenden Relation.
+
+Bei einem abgetrennten Verbzusatz kann ein Objekt vor der Partikel und
+der Infinitiv hinter ihr stehen. Die GG teilt die beiden Argumente mit
+der ursprünglichen Valenzliste. Nur die Reihenfolge beim syntaktischen
+Aufbau wechselt. Das Prädikat des Infinitivs behält seinen eigenen
+Beitrag zur Bedeutung.
+
+### Direkte Rede, Aufforderung und Platzhalter
+
+Die [Regeln zum Doppelpunkt](https://grammis.ids-mannheim.de/rechtschreibung/6207)
+und die [Regeln zu Anführungszeichen](https://grammis.ids-mannheim.de/rechtschreibung/6211)
+motivieren getrennte Satzzeichen für Trägersatz und Rede. Die GG
+unterscheidet einen durch ein Verb ausgewählten Inhalt von einer
+eigenständigen Erläuterung. Bei *Er sagt: Geh!* ist das Gehen
+Inhalt von *sagen* und behält die Satzkraft `comm`. Der neue Typ
+`command-cf` liegt außerhalb der üblichen Formen für abhängige
+Aussagen und Fragen. Der grammatische Imperativ hat kein Tempus.
+Die allgemeine Finitheitsanforderung an gewöhnliche Komplementsätze
+bleibt deshalb in deren eigenem Typ. Nur abgeschlossene Projektionen
+mit leerer Liste offener Skopusstellen dürfen die Aufforderung bilden.
+
+In *Es folgen Titel* bindet das erste Wort keine Extraktionslücke.
+Die vorhandene Regel für Vorfeld-*es* lässt sich als Trägerin der
+Aussage nach dem Doppelpunkt verwenden. *Titel* bestimmt die Kongruenz.
+Die [Tests](../tests/announcements.py) prüfen auch fehlende
+Anführungszeichen, Großschreibung und unerlaubte Einbettungen.
+
+### Gleichlautende Ortsnamen und Komposita
+
+Die [Ortsnamengenerierung](../scripts/multiword_places.py) vergleicht
+den fixierten [GeoNames-Datenbestand](https://download.geonames.org/export/dump/)
+mit produktiven Erstgliedern und zwölf Siedlungs- und Landschaftsbezeichnungen.
+93 zusätzliche einteilige Namen aus Deutschland, Österreich, der Schweiz
+und Liechtenstein bestehen diese Auswahl. Die Wortform allein erzeugt
+keinen neuen Ort. *Schneeberg* kann im Kontext von *in Schneeberg* einen
+Ort bezeichnen, während *den Schneeberg* die produktive Nominalanalyse
+behält. Das Filtermerkmal für konkurrierende Lexikoneinträge unterscheidet
+diese Herkunft von den bisher bevorzugten Namensformen.
+
+Bei *in Schutzbach* konkurriert ein Familienname. Die GG schließt bei
+einer wörtlichen Ortsangabe mit *in* an einem Aufenthaltsverb einen
+explizit menschlichen Personennamen als räumlichen Behälter aus. Der
+Ansatz hat Grenzen bei metaphorischen Verwendungen. Die Regel greift
+weder bei *Frau Schutzbach* als Objekt noch bei *Er lebt in mir*.
+Die [Inventarprüfung](../tests/multiword_places.py) kontrolliert für
+alle 1.172 Namen die Verknüpfung der Ortsangabe mit der Namensrelation.
+
+### Modales es gibt
+
+[E-VALBU, *geben, es*, Lesart 9](https://grammis.ids-mannheim.de/verbs/view/400648/9)
+unterscheidet das modale *es gibt* von der bloßen Existenzbehauptung.
+Die GG bildet zunächst die transitive Teilklasse ab. Das obere Verb
+hat ein expletives Subjekt und kein eigenes Akkusativobjekt. Das
+aktive Verb im zweiten Status liefert das Objekt. In *Es gibt ein
+Buch zu lesen* ist das Buch Gegenstand des Lesens. Das Modalprädikat
+nimmt Skopus über das Lesen. Die [Proben](../tests/modal_infinitives.py)
+umfassen Objektvoranstellung, falschen Kasus, Kongruenz und intransitive
+Verben. Absolute Verwendungen wie *Es gibt zu essen* brauchen eine
+gesonderte lexikalische Begründung.
+
+### Wie zuverlässig findet der Austausch einer Wortgruppe den Engpass?
+
+[Die Austauschprobe](../scripts/news_interventions.py) nimmt nur
+regulär abgelehnte Originalsätze des Laufs mit 2.010 Treffern auf.
+Sie nutzt die früheren Trägersätze aus dem Abschnitt über isolierte
+Nominalgruppen. Pro Satz wird die kürzeste ersetzbare, im Trägersatz
+gescheiterte Wortgruppe ausgetauscht. Die neue NP übernimmt nach
+Möglichkeit Kasus, Numerus, Genus und eine vorangehende Präposition.
+Die Kontrollprobe ersetzt im selben Originalsatz eine andere,
+überschneidungsfreie Gruppe, die im Trägersatz gelungen war.
+
+Von 818 Eingriffen führten 299 zu einem Satztreffer, 507 zu keiner
+Ableitung und zwölf zu einem Abbruch. Für 612 Fälle gab es auch eine
+Kontrollprobe. Bei 600 vollständig ausgewerteten Paaren gelang nur
+die Zielprobe 229-mal, beide scheiterten 371-mal. Keine Kontrollprobe
+ergab einen Treffer. Die anderen zwölf Paare enthalten mindestens
+einen Abbruch. Der Befund spricht für die Priorisierung der Zielgruppen.
+Die Austauschprobe kann zugleich die Selektionsbedingungen ändern.
+Zwei weitere Einschränkungen sind die automatische Kasuszuweisung und
+die Auswahl besonders kurzer Spannen. Kein veränderter Satz zählt zur
+Abdeckung.
+
+### Verb und feste Präpositionalgruppe
+
+Das [Extraktionsprogramm](../scripts/news_support_evidence.py) sucht
+im Trainingsteil der Hamburg Dependency Treebank nach wiederkehrenden
+Verb-PP-Kombinationen. Unter der Mindestbedingung von zwei verschiedenen
+Sätzen ergaben sich 181 Kandidaten. Die Objektannotation hilft bei der
+Sichtung. Ob eine feste Verbindung vorliegt, bleibt eine lexikografische
+Entscheidung. Die [IDS-Beschreibung der Funktionsverbgefüge](https://grammis.ids-mannheim.de/vggf/2202)
+motiviert die Unterscheidung von Zustand, Zustandswechsel und Verursachung.
+So kann *in Schwung* mit *kommen* oder *bringen* stehen. Nur das zweite
+Verb hat zusätzlich einen Verursacher. Die GG bindet die ausgewählte
+Nominalbedeutung und die Präpositionsform über den Valenzrahmen.
+Eine falsche Kreuzung wie *in Mitleidenschaft bringen* soll dabei
+keinen Eintrag von *in Mitleidenschaft ziehen* erben.
+
+Bei *in Kauf nehmen*, *in Betracht ziehen* und *in Aussicht stellen*
+kann das Thema ein dass-Satz sein. Die [Korrelatfunktion von es](https://grammis.ids-mannheim.de/systematische-grammatik/395)
+ist vom referenziellen Objekt zu trennen. Die gesonderte Valenzliste
+für *es in Kauf nehmen, dass …* fordert ein expletives *es*. Den Inhalt
+liefert der Satz. *Ihn* kann an dieser Stelle keinen zweiten Inhalt
+eröffnen. Die [Tests](../tests/news_support.py) prüfen außerdem
+Voranstellung, Kasus und die Zuordnung des nominalen Arguments.
+
+### Kontrolle und unpersönliche Phasenverben
+
+Das Subjekt eines persönlichen Phasenverbs wird mit dem unausgedrückten
+Subjekt der eingebetteten Tätigkeit identifiziert. Daneben verlangt
+[aufhören](https://grammis.ids-mannheim.de/verbs/view/400316/6)
+bei [Witterung](https://grammis.ids-mannheim.de/verbs/view/400317/1)
+wie [beginnen](https://grammis.ids-mannheim.de/verbs/view/400219)
+auch einen Rahmen mit expletivem Subjekt. Die GG unterscheidet
+*Er hört auf zu arbeiten* und *Es hört auf zu regnen*. In
+[anbieten](https://grammis.ids-mannheim.de/verbs/view/400286/3)
+bleibt der Adressat vom Träger der angebotenen Handlung getrennt.
+Die Partikel wird durch die bestehende Verbkomplexregel angebunden.
+Ein zweiter Weg für denselben Partikelanschluss entfällt.
+
+### Gradangaben und Regionen
+
+[PP-Modifikation](https://grammis.ids-mannheim.de/systematische-grammatik/1423)
+kann sich auf eine räumliche oder zeitliche Region beziehen. Vier
+Einträge wählen über den Relationstyp der PP eine Region (*direkt*,
+*unmittelbar*), einen Bereich mit innerer Ausdehnung (*mitten*) oder
+eine gerichtete Achse (*weit*). Bei *in* und *unter* können beide
+Eigenschaften zusammentreffen. Ausgeschriebene und verschmolzene
+Präpositionen erhalten dieselbe Klassifikation. Die Einteilung ist
+eine prüfbare Arbeitshypothese. Beispielsweise kann *durch* auch
+kausal gebraucht werden. Diese beiden Bedeutungen sind im alten
+Lexikon noch nicht getrennt.
+
+Bei *knapp einem Drittel der Gäste* ist das Drittel die Zielgröße
+des Modifikators. Die Bezugsmenge bleibt ein eigenes Argument.
+Bei *jeweils drei Frauen* setzt die Verteilung an der Zahl an.
+Daneben kann eine [Fokuspartikel](https://grammis.ids-mannheim.de/systematische-grammatik/408)
+wie *allein* eine ganze NP hervorheben. Die
+[Kontrollen](../tests/region_degree.py) trennen die drei Umgebungen.
+
+### Ergänzung schon vorhandener Wortarten
+
+Die [zweite Gruppe gebundener Familiennamen](../scripts/name_homographs.py)
+verlangt eine Wikidata-Schreibung und mindestens vier verschiedene
+Vornamen in den unabhängigen Meldungen von 2022. Die Formen wurden
+gesichtet, da auch Bestandteile von Institutionen nach Vornamen
+vorkommen. Die neuen Einträge sind keine selbständigen NPs. Steht ein
+lexikalischer Vorname rechts in einer komplexen Namensverbindung,
+gilt die Singularbedingung jetzt auch dort.
+
+Die [attributive und prädikative Verwendung](https://grammis.ids-mannheim.de/terminologie/6)
+eines Adjektivs ist getrennt zu belegen. Für 63 bisher nur attributiv
+erfasste Wörter wie *wachsam* liegen mindestens zwei Belege am Ende
+einer kopulaähnlichen Sequenz im deduplizierten Jahrgang 2022 vor.
+Nach manueller Auswahl prüft der [Generator](../scripts/property_adjectives.py)
+die Flexion und die explizite prädikative Form in der unabhängigen
+englischen Wiktionary-Ausgabe. Der Eintrag P ergänzt nur die
+prädikative Verwendung. Daraus folgen weder ein neues Adverb noch
+ein zweiter attributiver Eintrag.
+
+### Präpositionen mit adverbialem Bezugspunkt
+
+Ein [Direktivkomplement](https://grammis.ids-mannheim.de/terminologie/63)
+kann mit *von dort* erfragt bzw. wiedergegeben werden. Die GG macht
+Orts- und Zeitangaben für ausgewählte Präpositionen zugänglich.
+Das interne Adverb bleibt eine lexikalische Angabe mit einem offenen
+Argument. Die Präposition bindet es an einen Ort oder eine Zeit.
+Im Beispiel *von dort* bezeichnet ARG2 von *von* denselben Ort, den
+*dort* erläutert. Damit wird die Handlung selbst nicht fälschlich dort
+verortet. Eine eigene Quantorenrelation bindet die neue Variable.
+Der Bezugspunkt ist außerhalb der PP keine freie Nominalphrase.
+
+*Von* ist auch in *vom* enthalten. Für eine nachgestellte zweite
+Präposition in *vom ersten Tag an* oder *vom Bahnhof aus* ist die
+lexikalische Identität der Ausgangspräposition entscheidend. Die
+Klassifikation von Regionen darf diese Information nicht überschreiben.
+
+Das [Adverb](https://grammis.ids-mannheim.de/kontrastive-grammatik/3995)
+kann auch einen nominalen Ausdruck näher bestimmen. Für *die Sitzung
+gestern* nutzt die GG denselben Anschluss wie für *die Menschen hier*.
+Eine direkt angefügte Zeitangabe verlangt dabei einen zeitlich
+interpretierbaren Referenten. Bei *die Zeitung von gestern* stellt
+die Präposition die zeitliche Relation her. Der Unterschied wird
+[anhand der Argumente geprüft](../tests/setting_grounds.py). Die
+ontologische Einschränkung ist vorläufig. Zeitlich kontrastierte
+Personenbeschreibungen und komplexe Adverbphrasen wie *von dort oben*
+benötigen eine eigene Untersuchung der Anbindung.
+
+### Ein nachgestellter Inhaltssatz mit nominalem Bezug
+
+[Attributsätze](https://grammis.ids-mannheim.de/systematische-grammatik/1114)
+können im Nachfeld stehen. Die [Untersuchung von Bildhauer und
+Weber](https://grammis.ids-mannheim.de/korpusgrammatik/6931)
+unterscheidet dabei zwei Realisierungen eines nominalen Inhalts,
+einen dass-Satz und eine Infinitivgruppe. Die GG-Erweiterung erfasst
+hier zunächst den finiten Typ. Die Datenbank der Untersuchung wurde
+nicht in die GG übernommen.
+
+Bei *Er zieht die Möglichkeit in Betracht, dass er kommt* ist die
+verbale Valenz schon mit dem Akkusativobjekt und der festen PP
+gesättigt. Die Erweiterung orientiert sich an
+[Crysmanns Behandlung ausgelagerter Relativsätze](https://www.dfki.de/fileadmin/user_upload/import/3558_bc.pdf).
+Sie ist ein neuer Vorschlag für Inhaltssätze. Der vorhandene
+Ankermechanismus der GG führt die geeigneten Bezugsgruppen mit.
+Der Anker enthält zusätzlich das nominale Prädikat. Nur eine
+lexikalisch für propositionalen Inhalt ausgewiesene Lesart erlaubt
+die neue Verbindung. Die Wahl des Ankers und seine Zugänglichkeit
+unterliegen denselben Binderegeln wie beim Relativsatz. Der neue
+Anschluss verlangt ein Komma und einen vollständigen dass-Satz.
+
+Die MRS führt eine Relation `nominal_content_rel` mit dem Index des
+Nomens in ARG1 und dem Handle des Inhaltssatzes in ARG2 ein. Der
+Explorer zeigt den Bezug auch bei einer intervenierenden PP an.
+Der direkt angeschlossene lokale Satz in *die Idee, dass er kommt*
+bleibt dagegen ein Argument des Nomens selbst. Die
+[Regressionstests](../tests/content_anchors.py) unterscheiden beide
+Fälle und prüfen Verwechslungen mit gewöhnlichen Objekten.
+
+[Frei angeschlossene Finalsätze](https://grammis.ids-mannheim.de/konnektoren/407098)
+und [Konsekutivsätze](https://grammis.ids-mannheim.de/systematische-grammatik/2103)
+können ebenfalls mit einfachem *dass* eingeleitet werden. Eine
+allgemeine Forderung nach einem vorausgehenden *so* wäre zu streng.
+Die semantische Plausibilität von Ziel und Folge lässt sich mit
+den hier geprüften syntaktischen Bedingungen allein nicht sichern.
+
+Eine besondere Fehlerquelle waren offene Differenzlisten bei
+unflektierten Wörtern. In *Wir müssen uns beeilen, dass wir den Zug
+noch erreichen* konnte der Abruf selbst einen fehlenden Anker und
+damit eine ungebundene Variable für ein angebliches Bezugsnomen
+erzeugen. Die Listen starten deshalb schon beim lexikalischen Wort
+leer. Der Aufbau der Nominalphrase führt weiterhin einen wirklichen
+Anker ein. Die [Tests](../tests/content_anchors.py) schließen
+zusätzliche nominale Bezüge bei finalen und konsekutiven Sätzen aus.
+Eine versuchsweise Beschränkung aller freien dass-Sätze auf den
+extrapolierten Anschlusstyp verwarf auch *Er läuft so schnell, dass
+er den Bus erreicht* und wurde zurückgenommen.
+
+Bei *Die Frau zieht in Betracht, zu kommen* dagegen ist der Infinitiv
+ein ausgewähltes Argument der Verbverbindung. Das Subjekt des Infinitivs
+teilt seinen Index mit dem Subjekt des finiten Verbs. Die feste PP hat
+einen eigenen Index. Die Erweiterung nutzt die bestehende Kontrollsemantik
+für *in Betracht ziehen*, *in Aussicht stellen* und *in Kauf nehmen*.
+Die [Tests](../tests/news_support.py) verlangen zusätzlich die
+Skopusbeziehung zwischen ARG3 und dem Infinitiv. Für Korrelat-*es* mit
+Infinitiv ist die Analyse noch offen.
+
+### Getrennte Proben für Trägersatz und Nebensatz
+
+Das [Diagnoseprogramm](../scripts/news_clauses.py) prüft auf dem Stand mit
+2.014 Treffern jeweils zwei Eingriffe. Es ersetzt den Nebensatz durch
+einen einfachen gleichen Typs und setzt den ursprünglichen Nebensatz in
+einen kurzen Trägersatz. Die folgende Tabelle beschränkt sich auf regulär
+abgelehnte Eingaben und zwei vollständig ausgewertete Proben. Die Einheit
+ist der Nebensatz. Mehrere Nebensätze können derselben Zeile entstammen.
+
+| Typ | beide gelingen | nur Nebensatz gelingt | nur Trägersatz gelingt | beide scheitern |
+|---|---:|---:|---:|---:|
+| Adverbialsatz | 0 | 34 | 21 | 9 |
+| dass-Satz | 0 | 43 | 34 | 14 |
+| ob-Satz | 0 | 3 | 1 | 3 |
+| Relativsatz | 6 | 42 | 26 | 25 |
+
+Bei 61 von 62 auswertbaren dass-Sätzen aus erfolgreichen Eingaben
+gelingen beide Proben. Bei den W-Ausdrücken scheitert der Ersatz durch
+*wann er kommt* dagegen schon bei 27 von 38 erfolgreichen Eingaben.
+Insbesondere freie Relativsätze und abhängige Fragen brauchen
+unterschiedliche Ersatzformen. Diese Gruppe bleibt deshalb außerhalb
+der Tabelle. Auch bei Relativsätzen sind einzelne Träger mögliche
+Fragmente. Ein Treffer in beiden Proben ist kein Beweis für einen
+Fehler an der ursprünglichen Satzgrenze.
+
+### Mengen, Verteilung und Ziele
+
+Die Unterscheidung von adnominalem und adverbialem *jeweils* folgt
+der Diskussion von [Zimmermann bei Cable](https://people.umass.edu/scable/LING753-SP12/Handouts/16.Zimmermann-2002.pdf)
+und [Champollion](https://platform.openjournals.nl/PAC/article/download/22513/24088).
+Bei *jeweils bis zu drei Männern* selektiert der Verteiler die
+Kardinalkonstruktion über deren Kategorie und semantischen Schlüssel.
+Eine Forderung nach genau einer Elementarprädikation würde die
+Obergrenze ausschließen. Die MRS bildet die Kette vom Verteiler über
+die Obergrenze zur Zahl mit zwei qeq-Bedingungen ab. Das Argument
+der Zahl ist der Index von *Männern*. Die [Tests](../tests/quantity_scope.py)
+überprüfen diese Kette, Dativ, Kongruenz und die Sperre für doppelte
+Verteilung. Der Ansatz legt den Träger der Verteilung im weiteren
+Kontext noch nicht fest. Bei *je einem Euro* liefert die ganze
+quantifizierte NP die einzelne Einheit.
+
+Für *Richtung Berliner Straße* kommen die unveränderliche Ortsableitung
+und ein einfacher lokaler Kopf zusammen. Die Beschränkung gehört zum
+Attribut in dieser Konstruktion. Die Köpfe koordinierter Adjektive
+müssen sie nicht teilen. Die [Kontrollen](../tests/route_labels.py)
+enthalten *am deutschen und Schweizer Ufer*, den regulären Genitiv
+*in Richtung der Berliner Straße* und unpassende Zielbezeichnungen.
+
+### Nomen und ihre Plurale
+
+Der [Wortausgang kann beim en-Plural entfallen](https://grammis.ids-mannheim.de/fragen/10).
+Eine eigene Klasse ersetzt *-um* bzw. *-on* durch *-en* und schließt
+das einfache Anhängen derselben Endung aus. Der lexikalische Eintrag
+bestimmt die Klasse. Die Endung allein genügt nicht. [Stadien](https://www.duden.de/rechtschreibung/Stadien)
+hat zwei mögliche Grundformen, *Stadion* und *Stadium*. *Bus* und
+die Komposita mit diesem Kopf erhalten das zweite s vor der Endung
+in *Busse*, *Bussen*, *Busses* und im traditionellen Dativ *Busse*.
+Bei *Utensil* liefert das vollständige Wörterbuchparadigma den
+Plural *Utensilien*. Die [Proben](../tests/number_allomorphy.py)
+prüfen die konkrete nominale Relation. Eine mögliche Analyse als
+Name bleibt davon getrennt. *Bussen* kann auch der schweizerisch
+geschriebene Plural von *Buße* sein.
+
+### Mehrteilige Namen und Berufsangaben
+
+[Einzelproben](../scripts/news_slots.py) mit der Option `--names`
+setzen zusammenhängende Kandidaten in einen Akkusativrahmen.
+Bei mindestens drei Bestandteilen wird die Folge ohne das erste
+Wort getrennt geprüft. Die Klassifikation als Name ist unsicher.
+Insbesondere können vorangestellte Attribute und weggelassene
+Artikel den Test verfälschen. Von 147 dreiteiligen Gruppen ohne
+erkannten Determinierer aus regulär abgelehnten Zeilen des Stands
+mit 2.029 Treffern scheitern 83 als Ganzes und 39 ohne das erste
+Wort. In den 60 entsprechenden Kontrollgruppen sind es neun bzw.
+sechs. Diese Zählung betrifft Gruppen, keine geretteten Sätze.
+
+Die [Belegprüfung](../scripts/news_titles.py) sucht in Leipzig 2022
+für 560 geprüfte Komposita jeweils mindestens zwei verschiedene
+Folgen aus registriertem Vornamen und weiterem Namenskandidaten.
+Sie speichert nur die Anzahl der verschiedenen Paare. Für transparente
+Köpfe mit etablierter Gegenform wird auch die zugehörige Berufsbezeichnung
+gebildet. Die [Titelliste](../scripts/occupation_titles.py) bleibt
+geschlossen. Die Konstruktion verlangt weiterhin einen Personennamen.
+
+Die Ableitung aus einem Ortsnamen ist eine Eigenschaft des jeweiligen
+Modifikators. Die Köpfe koordinierter Attribute müssen sie nicht
+teilen. Damit sind *am deutschen und Schweizer Ufer* und die umgekehrte
+Reihenfolge möglich. Bei einem Kompositum mit Bindestrich stammt die
+rechte Interpunktion vom Zweitglied. Andernfalls kann die Grammatik
+bei *Telekom-Chef Hans Müller schlafen* ein ungeschriebenes Komma
+ansetzen und die Apposition als Pluralsubjekt deuten.
+
+### Einheiten und mehrteilige Präpositionen
+
+Der Eintrag für [*je* beim IDS](https://grammis.ids-mannheim.de/praepositionen/299650)
+dokumentiert die Variation des Kasus bei Maßeinheiten. Der neue Eintrag
+für den Nenner einer Rate verlangt eine zählbare singularische
+Nominalprojektion ohne Artikel. *Je Aktie* kann am Betrag oder am
+Prädikat stehen. Das konditionale *je nach* verlangt einen Dativ.
+Neben einer vollständigen NP steht ein eigener Zugang für artikellose
+Einheiten. Die Vorgabe eines substantivischen Kerns verhindert das
+Abtrennen eines allein stehenden deiktischen *dem* in *je nach dem Wetter*.
+Demonstrative mit ergänzendem Relativsatz und die Konjunktion *je nachdem*
+brauchen eine eigene Untersuchung.
+
+Die feste Folge *in Begleitung von* regiert den Dativ. *In Begleitung*
+ohne *von* verlangt eine als Genitiv erkennbare Ergänzung. Die gleich
+aufgebauten Folgen *in Zusammenhang mit* und *in Einklang mit*
+bewahren die Rektion des letzten Gliedes. Die [Regressionen](../tests/rate_phrases.py)
+prüfen die Kasusformen, Großschreibung und Verknüpfung mit dem
+richtigen Bezugswort.
+
+### Adjektive mit nominalem Erstglied
+
+Nach der [Beschreibung der Nomen-Adjektiv-Komposita beim IDS](https://grammis.ids-mannheim.de/systematische-grammatik/969)
+sind verschiedene semantische Verhältnisse zwischen den Gliedern
+möglich. Die GG führt deshalb ein Prädikat für das Gesamtwort. Die
+[Wortliste](../scripts/compound_properties.py) enthält 357 geprüfte
+Paare einschließlich der jeweiligen Fuge. Für 350 findet die Option
+`--check-evidence` mindestens eine passende Form in Leipzig 2022.
+Sieben weitere Paare stammen aus der Entwicklung. Die automatische
+Belegsuche weist die Form nach. Sie entscheidet weder über die
+Lesart noch über die Zulässigkeit jeder flektierten Form.
+
+Für die Steigerung ist das rechte Glied maßgeblich. Die neue Klasse
+verbindet Umlaut mit dem Superlativ auf *-st* bei *-arm*, *-schwach*
+und *-stark*. Bei bestehenden Wörterbucheinträgen verlangt die
+Zuordnung beide vollständig ausgewiesenen Steigerungsformen. Die
+[Formproben](../tests/adjective_compounds.py) prüfen die attributive
+und die prädikative Verwendung in konstanten syntaktischen Umgebungen.
+Die Kombination mit *Haus* dient der Formkontrolle. Sie ist kein
+Urteil über die Plausibilität der Aussage.
+
+### Gemeinsame Lücken und lokale Bezugswörter
+
+Bei [Across-the-board-Extraktion](https://refubium.fu-berlin.de/bitstream/handle/fub188/46334/478-M%C3%BCllerEtAl-2024.pdf?isAllowed=y&sequence=1#page=608)
+kann dieselbe Abhängigkeit in beiden Konjunkten vorliegen. In *der
+Mann, der das Buch liest und den Film sieht* teilen die Verben das
+Subjekt. Die Objekte müssen unabhängig bleiben. Umgekehrt teilen
+sie in *das Buch, das der Mann kauft und die Frau liest* das Objekt.
+
+In der GG trägt die extrahierte Phrase eine offene Differenzliste
+für mögliche Bezugswörter nachgestellter Sätze. An ihr Listenende
+wurden bei Kopffinalität die lokalen Ergänzungen angeschlossen.
+Die gemeinsame SLASH-Struktur identifizierte dann auch diese
+Ergänzungen. Das Unifikationsprotokoll zeigt den Konflikt unter
+`SLASH.LIST.FIRST.ANC.INERT.LAST.FIRST.--NOM-PRED`. Ein solcher
+Pfad greift bereits jenseits des eigentlichen Listensegments zu.
+
+Die neue Anordnung für Valenz, Modifikation und Verbalkomplexe
+führt die aktive Liste der Kopftochter zuletzt. Die Zugänglichkeit
+von SELF und INERT bleibt richtungsabhängig. Die drei möglichen
+Bindungspositionen bleiben unverändert. Bei mehr als drei Kandidaten
+kann sich durch die Reihenfolge die Auswahl ändern. Die
+[Proben für gemeinsame Extraktion](../tests/shared_extraction.py)
+prüfen die Verbargumente sowie Kasus, Kongruenz und Interpunktion.
+Die [Proben für Inhaltssätze](../tests/content_anchors.py) prüfen
+die Bindung an das Bezugsnomen.
+
+### Freie und attributive Relativsätze
+
+[Fuß und Grewendorf](https://staff.germanistik.rub.de/eric-fuss/wp-content/uploads/sites/131/2019/12/GGSFreiburgHANDOUTKurz.pdf)
+beschreiben die unterschiedliche Distribution der freien Relativsätze
+mit d- und w-Pronomen. In der GG lizenzierte ein Komma eine zweite
+Struktur für *der Mann, der schläft*. Die Verbindung aus NP und
+freiem Relativsatz ergab ein Pluralsubjekt, das sogar *lachen*
+als Matrixverb zuließ. Die GG nimmt für diese Konkurrenz eine eigene
+Beschränkung an. Ein freier d-Relativsatz eröffnet nach einem bloßen
+Komma kein neues Glied einer nominalen Liste. Ein ausgesprochenes
+*und* ist möglich. Das ist eine konservative Analyse für geschriebenen
+Text. Sie kann bei einer gemeinten unmarkierten Aufzählung mit einem
+freien d-Relativsatz zu eng sein.
+
+Für *dem, der mir hilft* gibt es eine selbständige Konstruktion
+mit einem Demonstrativpronomen als Kopf. Der Dativ stammt vom
+äußeren Prädikat, der Nominativ von *helfen*. Die Indizes sind
+identisch. Bei einer asyndetischen Fortsetzung mit unausgesprochenem
+Subjekt fordert die GG Übereinstimmung in Person und Numerus mit
+dem vorangestellten Subjekt. Der Vergleich greift nur, wenn beide
+Stellen Subjektlücken sind. Die [Regressionen](../tests/shared_extraction.py)
+enthalten Subjektwechsel und Auslassungen eines Objekts.
+
+### Resultat und Empfänger
+
+Die [Beschreibung von *einbringen*](https://www.duden.de/rechtschreibung/einbringen)
+belegt einen Empfänger im Dativ und einen Ertrag oder eine Folge im
+Akkusativ. Das vorhandene zweistellige Verb bleibt für die Variante
+ohne Dativ zuständig. Der ergänzte Eintrag verlangt beide Objekte
+und selektiert dieselbe Verbpartikel. Die [Kontrollen](../tests/relative_heads.py)
+prüfen die Rollenbindung, den Kasus und die Unterscheidung von
+*reinbringen*.
+
+### Ortsmarken
+
+Die [journalistische Spitzmarke](https://journalistikon.de/spitzmarke/)
+kann die Herkunft einer Meldung angeben. Das berichtete Geschehen
+kann anderswo stattfinden. Die GG analysiert einen geografischen
+Eigennamen, einen Gedankenstrich und einen grammatisch eigenständigen
+Satz. Ein unbekanntes großgeschriebenes Wort reicht nicht aus. Die
+Relation `dateline_rel` verknüpft das Ereignis der Meldung mit der
+Ortsmarke. Die eigene Ortsangabe des Verbs bleibt davon unabhängig.
+Das gilt auch in der deutschen und englischen Ansicht des Explorers.
+
+Die Tokenklassifikation berücksichtigt den neuen Satzanfang nach
+einem oder zwei großgeschriebenen Wörtern in Anfangsstellung.
+Die syntaktische Ortsmarke verlangt zusätzlich einen belegten
+Ortsnamen. Ortsmarken mit Agenturkürzel in Klammern oder Schrägstrich
+sind damit nicht allgemein erfasst. Die [Tests](../tests/report_datelines.py)
+umfassen Meldungen, Fragen, Eigennamen, Kleinschreibung, Fragmente
+und die üblichen Verwendungen von Doppelpunkt und Gedankenstrich.
+
+### Regierte Pronominaladverbien und prädikative PPs
+
+Die [Beschreibung der Pronominaladverbien beim IDS](https://grammis.ids-mannheim.de/systematische-grammatik/523)
+motiviert die Unterscheidung von Präposition und Verweiselement.
+Die vorhandenen lexikalischen Regeln erhalten weitere Formen der Reihen
+*da(r)-* und *hier-*. Die Selektion durch das Verb bleibt erhalten.
+*Darunter leiden* hat eine Analyse mit regiertem *unter*. *Hierunter*
+verwendet denselben Rahmen mit proximalem Verweis. Für die Frage
+*Worunter leidet er?* bindet das Fragewort die passende Leerstelle.
+*Hierüber* enthält nur ein r. Für *wo-* und *da-* richtet sich die
+Form nach dem Anlaut der Präposition.
+
+*Für* und *gegen* regieren in der Stellungnahme den Akkusativ.
+Die pronominalen Prädikate *dafür* und *dagegen* haben keinen weiteren
+nominalen Anschluss. Der neue Schnittmengentyp erlaubt am fertigen
+Pronominaladverb ein Satzschlusszeichen. Eine Präposition mit noch
+offenem Komplement erhält diese Eigenschaft dadurch nicht.
+Die [Proben](../tests/pronominal_prepositions.py) trennen valenzgebundene
+Lesarten von bereits vorhandenen adverbialen Verwendungen.
+
+### Eine Wortform kann ihre nominale Lesart vermissen lassen
+
+Der frühe Wörterbuchabgleich hatte bereits eine einzige erkannte Form
+als Grund für das Überspringen eines Paradigmas gewertet. Das trifft
+auch auf Homographen wie *Vorhersage* und *Leihe* zu. Die neue
+[Messung](../scripts/nominal_coverage.py) untersucht vollständige
+passive Wortkanten nach einem vorgeschalteten Artikel. Das vermeidet
+die Sonderbehandlung des Satzanfangs. Auch eine nominale Kante beweist
+noch keine richtige Lesart. Sie kann auf Konversion beruhen.
+
+Von 14.681 auswertbaren Paradigmen hatten 257 gar keine Nominalkante
+und 125 nur bei anderen Formen als dem Lemma eine solche Kante.
+Die [Auswahl](../scripts/orthographic_nouns.py) beschränkt sich auf
+161 geprüfte Lemmata mit übereinstimmendem Genus in beiden Ausgaben
+von Wiktionary und ohne widersprechenden Genusbeleg in HDT. Beide
+Wörterbuchausgaben können dieselben Quellen benutzen. Die Flexion und
+die 388 Bedeutungen werden über den vorhandenen Generator in die
+gemeinsame GG übernommen. Die [Satzproben](../tests/recovered_nominals.py)
+prüfen pro Lemma das nominale Prädikat, einen Genuskontrast und die
+Pluralverteilung. Eine Wortform mit anderer Bedeutung darf dabei
+weiterhin eine Analyse haben.
+
+### Mitteilung im Vorfeld
+
+Die [amtliche Regel zu Anführungszeichen](https://grammis.ids-mannheim.de/rechtschreibung/6211)
+unterscheidet die Satzzeichen der angeführten Äußerung von denen des
+Trägersatzes. Vor einem nachgestellten Redebegleitsatz entfällt der
+innere Schlusspunkt. Fragezeichen und Ausrufezeichen bleiben erhalten.
+Die [Proben](../tests/quoted_messages.py) verlangen das äußere Komma
+und zueinander passende Anführungszeichen. Bei einer Aussage können
+auch zwei koordinierte Teilsätze den zitierten Inhalt bilden.
+
+Eine erste Fassung sättigte direkt die letzte SUBCAT-Stelle des
+Begleitsatzes. Das gelang bei *sagt er*. Bei *hat er gesagt* muss
+die Satzklammer aber vor der Kombination mit dem Vorfeld geschlossen
+sein. Die GG benutzt dafür die bestehende Komplementextraktion.
+Der lokale Wert des Zitats bindet genau eine offene SLASH-Stelle.
+Das Berichtsprädikat wählt die Satzart und teilt sein Inhaltsargument
+mit dem Label der Äußerung. Die früher mögliche Analyse als asyndetische
+Koordination mit einem hinzugedachten Pronomen entfällt.
+
+Die Auswahl orientiert sich an der Verteilung abhängiger Verbzweitsätze
+bei [Meinunger](https://www.leibniz-zas.de/fileadmin/Archiv2019/mitarbeiter/meinunger/V2-discourse.pdf).
+Die Einzelentscheidungen zu berichtenden Verben sind überprüfbare
+lexikalische Hypothesen. So kann *schildern* eine Aussage wiedergeben,
+während für *fragen* eine Frage nötig ist. Ein Perfekt oder ein
+abgetrennter Verbzusatz ändert diese Auswahl nicht. Die Extraktion
+erhält auch den Hinweis auf den Grad einer Handlung. Dieser kann einen
+zusätzlichen [Konsekutivsatz](https://grammis.ids-mannheim.de/systematische-grammatik/2103)
+lizenzieren, etwa bei *so laut gesagt, dass alle ihn hören*.
+
+### Bezugsgruppen und nominale Bezeichnungen
+
+Bei einem [Relativsatz](https://grammis.ids-mannheim.de/terminologie/611)
+zu einer Koordination
+ist die gesamte gesättigte Gruppe ein möglicher Bezugspunkt. Die
+bestehende Regel für bereits bestimmte Bezugsgrößen hat deshalb
+einen zweiten Untertyp. Er identifiziert den Index der ganzen
+Koordination mit dem Bezug des [Relativpronomens](https://grammis.ids-mannheim.de/terminologie/1890). Der Kasus im
+Relativsatz bleibt unabhängig. Die [Tests](../tests/relative_heads.py)
+unterscheiden einen Pluralbezug von einem Bezug allein auf das letzte
+Glied.
+
+Für die [engen Verbindungen von Nomen und Namen](https://dict.leo.org/grammatik/deutsch/Satz/Satzgliedbau/Nomen/Apposition.xml?lang=de)
+erprobt die GG zwei getrennte Analysen. Bei *Zweitligist Hansa
+Rostock* bezeichnet die Spielklasse denselben Referenten wie der
+lexikalisch belegte Vereinsname. Die Konstruktion teilt ihre
+Grundstruktur mit Personenbezeichnungen. Die Spielklasse erlaubt
+weder die beliebige Kombination von zwei Großschreibungen noch den
+artikellosen Gebrauch von *Zweitligist* allein. Die Zugehörigkeit zu
+einer bestimmten Liga ist veränderliches Weltwissen.
+
+Bei *zum Thema Bildung* bestimmt das linke Nomen die externe
+Flexion. Der Inhalt steht in Zitierform und hat einen eigenen Index.
+Die Relation `topic_label_rel` verbindet beide. Die vorläufige
+Regel verlangt einen klassifizierenden Kopf im Singular aus einer
+geschlossenen Klasse und eine einteilige nominale Bezeichnung ohne
+eigene offene Komplemente. Eine allgemeine Apposition beliebiger
+Nomen würde unter anderem *das Haus Bildung* erlauben. Die
+[Kontrastproben](../tests/nominal_labels.py) prüfen auch den
+Unterschied zu einem Genitivattribut und zu einer Berufsbezeichnung.
+
+Bei [Titeln mit Untertitel](../tests/subtitles.py) verlangt die GG
+innerhalb der Anführungszeichen zwei eigenständige nominale
+Zitierformen und dazwischen einen Gedankenstrich. Der Untertitel
+gehört zum Haupttitel. Die gesamte Folge kann die Titelstelle einer
+Werkbezeichnung besetzen. Die neue Zwischenkategorie kann weder frei
+als Argument noch als Satz auftreten.
+
+### Prädikative und Vergleichsgrößen
+
+Die [Valenzbeschreibung von *bezeichnen*](https://grammis.ids-mannheim.de/verbs/view/401503/3)
+und der [Überblick zu Prädikativen](https://grammis.ids-mannheim.de/terminologie/202)
+motivieren getrennte Selektionsrahmen. Bei *Er bezeichnet sie als
+klug* ist die Objektvariable zugleich das externe Argument von
+*klug*. Bei *halten* ist dafür *für* erforderlich. Ein nominales
+Prädikativ folgt dem strukturellen Kasus seines Controllers. Im
+persönlichen Passiv steht es deshalb im Nominativ. Genusgleichheit
+ist keine Voraussetzung. Der Bezug zwischen Kasus und Diathese
+wird im morphologischen Kasuswert ausgedrückt. Der Ereigniswert
+`--PSV` bleibt im semantischen Export atomar.
+[Proben zur Selektion](../tests/selected_predication.py).
+
+Bei *mehr als* und *weniger als* unterscheidet die GG eine Schranke
+für ein Maß von einem [Vergleich](https://grammis.ids-mannheim.de/systematische-grammatik/2117)
+mit einem anderen Handlungsträger. Die Kennzeichnung für eine echte
+Maßeinheit ist enger als die allgemeine Verträglichkeit mit einem
+Zahlwort. So darf *Er arbeitet mehr als drei Männer* einen Vergleich
+ausdrücken. In *Er hilft weniger als zehn Kindern* begrenzt *weniger
+als* die Anzahl der Empfänger. Bei *zehn Kinder* ist nur der
+Nominativvergleich mit anderen Helfern möglich. Die
+[Mengenproben](../tests/quantity_bounds.py) prüfen die Verknüpfung
+der Zahl mit dem Nomen und die Valenz der Vergleichslesart.
+
+### Zusammensetzungen und Schreibvarianten
+
+Die [Validierung der Erstglieder](../scripts/nominal_families.py)
+benutzt Leipzig 2022. Pro geprüftem Erstglied verlangt sie
+mindestens zehn Belege aus deduplizierten Zeilen und je nach
+Fugentyp mindestens acht, zwölf oder 22 verschiedene rechte Lemmata.
+Mehrere Flexionsformen eines Lemmas zählen nur einmal. Links wird
+eine eindeutige Prädikatszuordnung im gefilterten Inventar verlangt.
+Die 477 zusätzlichen Formen laufen durch die bestehende Komposition.
+Der Nachweis einer produktiven Wortfamilie garantiert weder die
+Lesart jedes Kompositums noch die Zulässigkeit einer artikellosen
+Verwendung im Satz.
+
+Die [Schreibproben](../tests/news_typography.py) trennen kanonisch
+äquivalente Umlautschreibungen, gruppierte Zahlen, Temperaturangaben
+und Apostrophe an lizenzierten Kurzformen. Die Zifferngruppen
+müssen vollständig sein. Bei Tausenderpunkten verlangt die neue
+Normalisierung mehrere Gruppen, damit ein einzelner Punkt nicht
+vorschnell als Tausendertrennung gelesen wird. Großschreibung,
+Satzschluss und die Auswahl der Startsymbole bleiben eigenständige
+Bedingungen.
+
+### Belegte Vornamen vor einem möglichen Nachnamen
+
+[Wikidata Names](https://names.toolforge.org/) von Sascha Brawer
+liefert Schreibungen von Vornamen und Familiennamen unter CC0.
+Die beiden Listen enthalten auch Homonyme. Eine Zeile in der
+Vornamenliste genügt daher nicht zur Aufnahme. Die
+[Validierung](../scripts/news_given_names.py) verlangt zusätzlich
+mindestens zwei Kombinationen mit einem belegten Familiennamen in
+Leipzig 2022, höchstens drei Belege der kleingeschriebenen Form und
+eine gesichtete Liste. Pro Zeile zählt dieselbe Kombination höchstens
+einmal. Gespeichert werden nur die 727 ausgewählten Schreibungen.
+Die Daten sind auf konkrete Prüfsummen festgelegt, da der Anbieter
+die Dateien regelmäßig aktualisiert.
+
+Die Tokenspur bleibt gebunden. Sie kann zusammen mit einem eigenen
+Nachnamen eine einzelne Person bezeichnen. Dass *vital* ein Adjektiv
+ist, schließt die Namenslesart von *Vital* in einer solchen Folge
+nicht aus. Das Subjekt aus Vorname und Nachname verlangt als Ganzes
+den Singular. Bei der Koordination mehrerer Namen greift wiederum
+die gewöhnliche Koordinationskongruenz. Die
+[Kontrastproben](../tests/news_persons.py) prüfen die beiden Namen
+auch in der semantischen Darstellung. Sie unterscheiden den
+Genitiv in *Marios Tisch* von einer Lesart mit *Tisch* als Nachnamen.
+Der [Rollenkatalog](../scripts/occupation_titles.py) wird getrennt
+davon gepflegt. Kein Titel kann allein eine Folge beliebiger Nomen
+zu einem Personennamen machen.
+
+### Getrennte Prüfung nominaler Konjunkte
+
+Die [Paarprobe](../scripts/news_conjuncts.py) beschränkt sich auf
+zwei nominale Köpfe, eine explizite Konjunktion, eine zusammenhängende
+Projektion und höchstens 18 syntaktische Wörter ohne Verb. Sie prüft
+die gesamte Wortgruppe und beide Teile im gleichen Kasus. Bei
+Subjekten wird die Verbform an den Numerus angepasst. Der Sonderfall
+*oder* bleibt bei Subjekten außer Betracht. Eine einfache gemeinsame
+Präposition wird für den zweiten Teil wiederholt. Ein verschmolzener
+Artikel lässt sich nicht zuverlässig auf das zweite Glied übertragen.
+Geteilte Determinierer und fehlerhafte Dependenzen können bewirken,
+dass nur die Gesamtgruppe analysierbar ist. Erfolgreiche Originalsätze
+bilden deshalb eine eigene Kontrollgruppe. Diagnostische Sätze zählen
+in keiner Messung als zusätzliche Korpustreffer.
+
+Für den Durchgang mit den ursprünglichen Satzurteilen des Stands
+mit 2.061 Treffern und der Diagnosegrammatik vor der Singularbindung
+der neuen Vornamen ergaben 336 Paare 999 verschiedene Probesätze.
+Die Zeilen zählen Paare, nicht verschiedene Originalsätze.
+
+| Original | alle drei | nur Gesamtgruppe oder ein Teil zusätzlich | nur linkes Glied | nur rechtes Glied | keines | beide Glieder einzeln, nicht gemeinsam | Wortlücke oder Limit |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| keine Analyse | 92 | 19 | 41 | 19 | 15 | 6 | 6 |
+| analysiert | 111 | 20 | 2 | 3 | 0 | 0 | 2 |
+
+Nur sechs der 198 Paare aus Sätzen ohne Analyse legen isoliert ein
+Problem des Verknüpfens nahe. Unter den sechs sind auch fehlerhafte
+Projektionen wie *in der Causa Stanisic und keinen Kontakt zu
+Leverkusen*. Eine pauschale Lockerung der Koordination ist durch
+diese Stichprobe nicht begründet.
+
+### Namen mit unabhängiger Evidenz und Verblesarten
+
+Die zusätzliche [Namensliste](../scripts/corroborated_names.tsv)
+enthält 2.593 Ortsnamen aus Deutschland, Österreich, der Schweiz und
+Liechtenstein sowie 422 Nachnamen. Der [Generator](../scripts/corroborated_names.py)
+prüft die Orte gegen [GeoNames](https://download.geonames.org/export/dump/)
+und die Nachnamen gegen [Wikidata](https://names.toolforge.org/).
+Unabhängig davon muss im Nachrichtenmaterial von 2022 ein lokaler
+Kontext bzw. zweimal die Verbindung mit demselben möglichen Vornamen
+belegt sein. Kleingeschriebener Gebrauch spricht gegen die Aufnahme.
+Die Auswahl ist konservativ. Ein Ortsname kann trotzdem auch eine
+Person bezeichnen. Die Personennamen verlangen die passende Großschreibung
+und tragen Singularmerkmale. Ein gebundener Vorname kann mit einem
+vorhandenen Nachnamen kombiniert werden, auch wenn ein gleichlautendes
+Wort eine andere lexikalische Analyse hat. Die Filter entfernen dabei
+die konkurrierende Namenshypothese aus der Großschreibung.
+
+Für Verben des Mitteilens kann ein Verbzweitsatz den Inhalt ausdrücken.
+*Sie gab zu, sie habe ihn gesehen* und *Sie gab zu, dass sie ihn gesehen
+habe* teilen eine Argumentstelle. Die [Proben zur Redewiedergabe](../tests/quoted_messages.py)
+kontrollieren auch die Bindung des Inhalts an das Verb und die Stellung
+des Redebegleitsatzes. Bei [Partikelverben](../tests/particle_frames.tsv)
+sind Partikel, Hilfsverb, Stammwechsel und Ergänzungen Eigenschaften
+des jeweiligen Lexems. Für die Flexion von *braten* geht die vollständige
+Stammform der Anwendung eines kürzeren Musters für *raten* vor.
+
+### Ein Artikel für koordinierte nominale Köpfe
+
+In *im alten Haus und neuen Garten* kann die Endung von *im* beide
+Artikelstellen abdecken. Die beiden Nomen bezeichnen verschiedene
+Dinge. Entscheidend ist, dass für jedes Glied dieselbe Realisierung
+des [Artikels](https://grammis.ids-mannheim.de/systematische-grammatik/371)
+möglich ist. Im Dativ Singular fallen Maskulinum und Neutrum bei *dem*
+zusammen. Ein gemeinsamer Genuswert würde *Haus und Garten* ausschließen.
+Eine gemeinsame Kasusforderung ohne Prüfung der Artikelform würde
+dagegen auch *im Haus und Küche* zulassen. Adjektive müssen in jedem
+Glied mit der [Flexion nach bestimmtem Artikel](https://grammis.ids-mannheim.de/progr%40mm/4063)
+verträglich sein.
+
+Die konkrete HPSG-Analyse ist eine Hypothese der GG. Die Koordination
+hält die beiden lokalen Kongruenzwerte zugänglich. Eine eigene Selektion
+verhindert, dass eine gewöhnliche Nullartikelregel die offene Stelle
+besetzt. Jedes Glied erhält eine definite Quantifikation mit seiner
+eigenen Restriktion. Die Präposition bezieht sich auf den Index der
+Gruppe. Die [Regression](../tests/shared_articles.py) prüft diese
+Verknüpfungen und das Fortbestehen unabhängiger PPs. Die Konstruktion
+gilt zunächst für zwei singularische Glieder bei verschmolzenem Artikel.
+
+### Referenzzeit, Zeitdauer und zeitlicher Abstand
+
+Die [zeitliche Einordnung](https://grammis.ids-mannheim.de/systematische-grammatik/1318)
+kann sich am Sprechzeitpunkt oder an einer kontextuell gegebenen Zeit
+orientieren. In *kommende Woche* erhält ein zeitliches Nomen eine
+deiktische Lesart. Die gewöhnliche Bedeutung des Partizips in *der
+kommende Zug* bleibt erhalten. Für diese Verwendung folgt die Flexion
+dem [adjektivischen Muster im Genitiv](https://grammis.ids-mannheim.de/fragen/36).
+*Nächstes Jahr* und *Anfang nächsten Jahres* verlangen verschiedene
+Endungen. Das gilt auch für die entsprechend gebildeten längeren Stämme.
+
+In *zwei Stunden später* messen die Stunden die Verschiebung gegenüber
+der Referenzzeit. In *er schläft zwei Stunden* messen sie die Dauer des
+Schlafens. Der erste Fall bildet mit dem rechten Kopf eine Einheit, die
+allein im Vorfeld stehen kann. Die Maßgruppe muss im Akkusativ stehen
+und eine Zeiteinheit enthalten. Bei einer vollständigen PP verlangt die
+Abstandslesart einen zeitlichen oder situativen Bezugspunkt. Die PP
+sättigt ihren Dativ selbst. Die Messung darf nicht erneut auf dieselbe
+PP angewendet werden. In der MRS verweist ARG1 von `measure_rel` auf
+die Abstandsrelation, ARG2 auf die Maßgruppe. Die Abstandsrelation
+verbindet das Matrixereignis mit dem gegebenenfalls ausgesprochenen
+Bezugspunkt. Die gewöhnliche nominale Lesart bleibt für Kontexte wie
+*die zwei Tage nach der Wahl* verfügbar.
+
+### Präpositionen innerhalb erweiterter Attribute
+
+Der Unterschied zwischen *in dem Garten* und *im Garten* betrifft
+die Realisierung des Artikels in der [Präpositionalphrase](https://grammis.ids-mannheim.de/terminologie/209).
+Eine [Partizipialphrase](https://grammis.ids-mannheim.de/terminologie/639)
+kann beide als Modifikator enthalten. Die GG hatte für die Kurzform
+am Ziel des Modifikators zusätzlich `PRD +` verlangt. Die gemeinsame
+lexikalische Regel `event-pp-modifier-rule` lässt den Wert von PRD
+beim Ziel offen. Sie verlangt weiterhin einen verbalen, adjektivischen
+oder partizipialen Kopf und ein Ereignisargument. Kasus, Ergänzungen
+und Determination bleiben lokal. Die [Minimalpaare](../tests/attributive_pp.py)
+prüfen unter anderem, dass *im Garten* in *der im Garten schlafende
+Mann wartet* an das Schlafen anschließt. Die Dativforderung von
+*helfen* und die Objektforderung von *fällen* bleiben erhalten.
+
+### Geltung, Wert und unpersönliche Notwendigkeit
+
+Das [Bedeutungsspektrum von gelten](https://www.duden.de/rechtschreibung/gelten)
+erklärt, weshalb eine rein morphologische Lösung für *die Regeln gilt*
+ungeeignet ist. Der seltene Imperativ ist belegt. Den Fehler erzeugte
+die Annahme eines beliebigen Akkusativobjekts. Das Wertprädikat
+selegiert eine Währung, einen Grad oder einen pronominalen Ausdruck
+für eine Menge. Der Rahmen für *es gilt einen Versuch* hat ein
+Expletivum. In *das gilt es zu prüfen* stammt das vorangestellte Objekt
+vom Infinitiv. Die allgemeine Regel für kohärente Verbindungen liefert
+diese Stellung aus demselben Lexemeintrag, der die abgesetzte Gruppe
+in *es gilt, das Problem zu lösen* lizenziert. Dativ, Anwendungsbereich
+und Geltungsdauer behalten ihre bisherigen Analysen.
+Bei einem verneinten Währungsbetrag trägt *kein* die Kongruenzmerkmale
+derselben Einheit wie *ein*. Siehe die [Kontraste](../tests/value_frames.py).
+
+### Temporale Grenzangaben
+
+*Ab sofort* und *bis dahin* lassen sich über einen von der Präposition
+selegierten Zeitpunkt erklären. Für den anaphorischen Ausdruck *dann*
+sind beide Randpositionen möglich. Die [Grenztypen](../tests/boundary_adverbs.py)
+sind Beschränkungen der jeweiligen lexikalischen Lesart. Sie erzeugen
+keine frei einsetzbaren Nominalgruppen. Der Zeitindex in der MRS wird
+von der Präposition und der Zeitangabe geteilt. Die Intervallregel
+kann auch *von gestern bis heute* bilden. Hat die rechte PP ein solches
+Zeitadverb als Endpunkt, muss der linke Bezug mit einem Zeitintervall
+vereinbar sein.
+
+### Zitierte Einzeltitel und selbständige Ausdrücke
+
+Die Kombination eines Werknomens mit einem [Titel](../tests/work_titles.py)
+kann innerhalb der Anführungszeichen eine Nominalprojektion mit offener
+Artikelstelle sättigen. Die Konstruktion verlangt Singular, Zitiernominativ
+und gegebenenfalls starke Adjektivflexion. Die Beschränkung auf diese
+Kombination schützt vor einer allgemeinen Freigabe artikelloser
+zählbarer Nomen. Außerhalb solcher Konstruktionen setzt die Wurzel
+für nichtverbale Äußerungen lexikalische Vollständigkeit voraus. Damit
+genügt etwa ein gebundener Berufstitel allein noch nicht als Fragment.
+
+Auch ein finiter Satz kann ein Titel sein. Dafür muss das Bezugsnomen
+ein Werk oder eine benennbare sprachliche Einheit bezeichnen. Die
+Einschränkung gilt ebenso für den Fragmentsatzstart. Andernfalls könnte
+die Sprecherangabe in *Peter „Ich komme.“* ohne den Doppelpunkt durch
+eine Titelanalyse ersetzt werden. Die [Kontrollen zur direkten
+Rede](../tests/attributed_turns.py) und die [Titelproben](../tests/work_titles.py)
+prüfen die Lesarten getrennt.
+Der Abschluss der Anführung unterscheidet das titelinterne Satzzeichen
+von einem äußeren Satzzeichen. Für die Variante mit äußerem Satzzeichen
+muss die entsprechende Interpunktionsregel tatsächlich angewandt sein.
+
+### Wer handelt im Infinitiv?
+
+In *Er ist bereit, das Buch zu lesen* liest die durch das Subjekt
+bezeichnete Person. In *Ihr gelingt es, das Buch zu lesen* liefert
+der Dativ den Bezug. In *Sein Ziel ist es, das Buch zu lesen* ist das
+Ziel kein Leser. Die drei Valenzmuster unterscheiden sich sowohl
+syntaktisch als auch in der [semantischen
+Kontrolle](../tests/infinitive_arguments.py). Ein Kontrolleur teilt
+seinen Referenzindex mit dem unausgedrückten Subjekt des Infinitivs.
+Die Kasusmerkmale bleiben unabhängig. Bei einer Inhaltsangabe verweist
+die übergeordnete Relation auf das Label der Handlung. Das Nomen
+wird dadurch kein Argument der Handlung. Vgl. [IDS zu
+Infinitivkonstruktionen](https://grammis.ids-mannheim.de/terminologie/909)
+und [Müller zur HPSG-Analyse komplexer
+Prädikate](https://hpsg.hu-berlin.de/~stefan/Pub/complex.pdf#page=70).
+
+Eine lexikalische Alternation bei *gelingen*, *glücken*, *misslingen*
+und *missglücken* erlaubt eine Infinitivgruppe als Subjekt oder ein
+[Korrelat](https://grammis.ids-mannheim.de/systematische-grammatik/395).
+Das Korrelat ist auch im Vorfeld ein Argument. Das verhindert eine
+zusätzliche Analyse mit reinem Vorfeldfüller und erlaubt Modifikatoren
+zwischen Dativ und Infinitiv. Ohne expliziten Dativ bleibt der Handelnde
+implizit. *Leichtfallen* und *schwerfallen* nutzen für die getrennte
+Partikel die vorhandene Regel für Kontrolle mit rechter Satzklammer.
+Für die Auswahl der Hilfsverben siehe [gelingen](https://www.duden.de/rechtschreibung/gelingen),
+[misslingen](https://www.duden.de/rechtschreibung/misslingen) und
+[glücken](https://www.duden.de/rechtschreibung/gluecken).
+
+Die Lexeme für [schaffen](https://grammis.ids-mannheim.de/verbs/view/400845/1)
+und [lieben](https://grammis.ids-mannheim.de/verbs/view/400763/2)
+selegieren bei nachgestelltem Infinitiv ein Akkusativkorrelat.
+*Vermeiden* verfügt zusätzlich über die Variante ohne Korrelat.
+Unbetontes Akkusativ-*es* kann keine asyndetische Objektreihe eröffnen.
+Eine eigenständige korrelierte Infinitivgruppe kann nicht zugleich
+in den Verbalkomplex integriert werden.
+
+### Satzwertige Infinitive und Zeichensetzung
+
+Die Unterscheidung in [§ 73 E1, E2 und E4](https://grammis.ids-mannheim.de/rechtschreibung/6203)
+betrifft den Projektionsstatus der Gruppe. Wo ein Nomen, ein Adjektiv
+oder ein Korrelat einen eigenständigen Infinitiv verlangt, erfordert
+eine unmarkierte linke Grenze eine lexikalische Projektion. *Der Plan
+zu kommen* und *der Plan, zu kommen,* sind so möglich. Eine erweiterte
+eingeschobene Gruppe wie *der Plan, morgen zu kommen,* erfordert beide
+Kommas. Für ein extrapoliertes Subjekt gilt dieselbe Bedingung zur
+Paarung der Satzzeichen wie für ein extrapoliertes Komplement.
+Die [kohärente Konstruktion](https://grammis.ids-mannheim.de/systematische-grammatik/1618)
+bleibt für die dafür zugelassenen Verben verfügbar. Bewertende Adjektive
+wie *wichtig* ergeben hier keine zweite, kommalose Lesart als freie
+sekundäre Prädikate eines modalen *sein*.
+
+Ein weiterer Kontrast betrifft die rechte Grenze von Aufzählungen
+und lockeren Appositionen. In *Es gelingt ihm, dem Mann zu helfen*
+können zwei Dative nebeneinander stehen. Ein abgetrennter Zusatz zu
+*ihm* bräuchte hier einen Abschluss vor *zu*. Damit fällt die
+Fehlanalyse weg, bei der *ihm, dem Mann* zusammen den Kontrolleur
+bilden. Eine Konjunktion wie in *Es gelingt Peter und Maria zu lesen*
+bildet eine eigenständige abgeschlossene Gruppe.
+
+### Fokus und Vorfeld
+
+In *schon gestern*, *schon im Garten* und *schon als er kam* steht
+jeweils die ganze Gruppe im Vorfeld. Der [Bezugsausdruck einer
+Fokuspartikel](https://grammis.ids-mannheim.de/systematische-grammatik/408)
+kann also verschiedenen Kategorien angehören. Die Analyse trifft eine
+konservative Auswahl zusammenhängender Fälle. Sie erfasst keine freie
+Assoziation über Distanz und rekonstruiert keinen Akzent.
+
+Bei einem deiktischen Adverb muss die Partikel dessen lexikalische
+Projektion auswählen. Bei einem Adverbialsatz kann sie sich einmal
+auf die Relation des Subjunktors beziehen. Die Regel teilt die
+Kopfinformation, den Bezug zum Hauptsatz und die Interpunktion mit
+dem eingebetteten Satz. Eine normale freie Modifikation von
+Komplementsätzen bleibt ausgeschlossen. Die semantische Unterscheidung
+ist in *Sie kommt, auch wenn er schläft* und *Sie kommt auch, wenn er
+schläft* unmittelbar überprüfbar. Die [Fokusproben](../tests/adjunct_focus.py)
+prüfen dazu den Argumentbezug der Partikel, die Verbstellung und
+die Interpunktion. Das bestehende Testprogramm für die [nominalen
+und präpositionalen Fälle](../tests/focus_particles.py) behandelt
+auch mehrteilige Prädikatnamen im Suchmuster als wörtliche Zeichenfolge.
+
+### Bezugsmaßstab und verkürzte Nebensätze
+
+Bei [nach](https://grammis.ids-mannheim.de/praepositionen/299663)
+unterscheiden sich Vor- und Nachstellung. *Nach dem Essen* liefert
+einen Zeitpunkt, *meiner Einschätzung nach* den Bezugsmaßstab für
+eine Aussage. Die postpositionale Variante selegiert eine vollständige
+Dativgruppe mit einer Lesart als Einschätzung, Informationsgrundlage
+oder Norm. Die Auswahl ist eine lexikalische Hypothese. Sie erklärt
+auch die Possessivflexion und die Möglichkeit, die Gruppe zu
+erweitern, etwa in *ihrer eigenen Aussage nach*. Es gibt keine neue
+Stellungsmöglichkeit für temporales oder direktionales *nach*.
+
+Für eine Quellenangabe im Vorfeld sind zwei Formen zu unterscheiden.
+Ein finiter Satz erfordert ein Komma. Bei einer [formelhaften
+Verkürzung](https://grammis.ids-mannheim.de/rechtschreibung/6205)
+kann die Kennzeichnung fehlen. Eine Analyse als Partizip setzt
+eine offene propositionale Argumentstelle voraus. Die vorhergehende
+Teilstruktur darf weder ein Subjekt noch ein zusätzliches Komplement
+eines unausgedrückten Finitums realisieren. Damit bleibt die
+Kommapflicht bei *wie die Polizei berichtet* trotz des Zusammenfalls
+von Partizip und Präsens bestehen. Das Ziel der Verknüpfung ist das
+Berichtsereignis selbst. Der Satzinhalt wird weiterhin durch das
+Prädikat des Hauptsatzes geliefert. Beim Empfänger eines Verbs wie
+[mitteilen](https://grammis.ids-mannheim.de/verbs/view/400794)
+muss auch im reduzierten Fall die lexikalische Kasusforderung gelten.
+
+*Wenn nötig* und *falls möglich* bilden einen anderen Fall. Für die
+Verkürzung im Vorfeld muss der Einleiter eine Bedingung ausdrücken
+und das prädikative Adjektiv die Möglichkeit oder Notwendigkeit einer
+Handlung bewerten können. Die Konjunktion behält ihre Skopusrelation.
+Die Relation `condition_anaphora_rel` bezieht das unausgesprochene
+Argument der Bewertung auf die Handlung im Hauptsatz. Dies ist eine
+Analyse der häufigen ereignisbezogenen Lesart. Ein Kontext, in dem
+sich die Bedingung auf einen anderen Sachverhalt bezieht, kann eine
+andere Auflösung erfordern. Die Konstruktion lizenziert hier die
+Vorfeldvariante. Die [Regressionen](../tests/reduced_adjuncts.py)
+prüfen den Bezug, beide Kommavarianten und die Satzgrenzen.
+
+### Lesarten bei den Gegenproben
+
+*Er sagt dazu, er komme* besitzt zwei mögliche Analysen. In der einen
+ist *dazu* ein Pronominaladverb mit eigenem Bezugsobjekt. In der
+anderen ist es die Partikel des Verbs
+[dazusagen](https://www.duden.de/rechtschreibung/dazusagen).
+Die Perfektformen *er hat dazu gesagt* und *er hat dazugesagt*
+unterscheiden die beiden. Der [Test für eingebettete
+Verbzweitsätze](../tests/v2_contents.py) verlangt jeweils die passende
+Struktur und im getrennten Präsens beide.
+
+Bei *Peter hätte schon gestern kommen müssen* treten zwei zusätzliche
+Ableitungen mit dem lokalen Fokus auf *gestern* auf. Der Kontrollfall
+prüft den Bezug direkt. Bei *der Mann, der von der Frau gesehen wurde,
+schläft* entfielen drei Ableitungen mit einer [nominalen
+Aufzählung](../tests/attachment_roots.py) an der Grenze zum Relativsatz.
+Die verbleibende Mehrdeutigkeit enthält weiterhin Unterschiede
+zwischen Satz- und Fragmentwurzeln.
+
+*Fenster* war im Lexikon als Gegenstand und Zeitangabe zugleich
+eingetragen. Dadurch konnte *gestern* bei *das Fenster gestern
+geöffnet* direkt das Gegenstandsnomen modifizieren. Die zeitliche
+Sortierung sitzt jetzt auf dem bereits vorhandenen Eintrag
+*Zeitfenster*. Diese Entscheidung betrifft den gewöhnlichen Gebrauch.
+Die kontextuelle Verkürzung von *Zeitfenster* zu *Fenster* kann
+weiterhin eine zeitliche Lesart nahelegen, die durch diese
+lexikalische Unterscheidung allein nicht erschlossen wird.
+
+### Satzmodus und Zitatgrenzen
+
+Eine zitierte Frage kann Teil einer Aussage oder einer weiteren
+Frage sein. In *Der Film „Wer kommt?“ beginnt.* trägt nur das Ereignis
+des Kommens den Modus `ques`. In *Beginnt der Film „Wer kommt?“?*
+haben ihn beide Ereignisse. `title_rel` verbindet den Referenten des
+Werks mit dem Index des Zitats. Die binären Regeln teilen die äußeren
+Interpunktionsbedingungen. Die darüber hinausgehende Identifikation
+von `--PUNCT` beider Töchter gilt für die gewöhnliche Kombination,
+während an der Titelgrenze nur der Kopf den Modus weitergibt.
+Paarigkeit und Satzschlusszeichen bleiben getrennt überprüfbar.
+
+Das Zitat modifiziert den nominalen Kopf vor der Sättigung seiner
+Artikelstelle. Deshalb sind *zum Thema „Wer kommt?“* und *zu dem
+Thema „Wer kommt?“* möglich. Nominale Bezeichnungen von Fahrzeugen
+und Sonden lizenzieren allein noch kein satzförmiges Zitat. Eine
+Nummer in *die Raumsonde „Voyager 2“* ist Teil der Bezeichnung.
+Planetennamen können als zweites Glied der bereits vorhandenen
+engen Apposition auftreten. Das entspricht der Unterscheidung
+zwischen [Eigenname](https://grammis.ids-mannheim.de/terminologie/504)
+und [appositiver Verbindung](https://grammis.ids-mannheim.de/terminologie/28).
+
+### Inhalt und Folge im Nachfeld
+
+*Gestern hat die Ministerin Anna Müller angekündigt, dass er kommt*
+hat eine Lesart mit einer benannten Sprecherin und einer Mitteilung.
+Der DASS-Satz kann bei Verben dieser Klasse eine Inhaltsstelle
+besetzen. Ist diese Stelle nominal besetzt, kann das Nomen selbst
+den Inhalt lizenzieren, etwa *den Plan, dass …*. Für die Lesart
+als [Folge](https://grammis.ids-mannheim.de/systematische-grammatik/2103)
+prüft die Grammatik bei diesen Mitteilungsrahmen eine Gradanzeige
+wie *so laut*. Eine herausgestellte Zeit- oder Ortsangabe reicht
+dafür nicht. Das ist eine lokale Beschränkung bestimmter Lesarten,
+keine notwendige Bedingung für sämtliche deutschen *dass*-Sätze.
+Insbesondere gibt es auch [finale Verwendungen](https://grammis.ids-mannheim.de/konnektoren/407098).
+Die Kontraste stehen in `tests/predicate_boundaries.py`.
+
+### Bewegungsereignis, Partikel und Hilfsverb
+
+Die [Hilfsverbwahl](https://grammis.ids-mannheim.de/kontrastive-grammatik/4147)
+ist eine Eigenschaft der jeweiligen Verblesart. Ein bewegtes Subjekt,
+ein bewegtes Objekt und ein resultierender Zustand sind voneinander
+zu unterscheiden. Das gilt auch dann, wenn ihre Partizipien gleich
+aussehen. Die Gegenproben in `tests/lexical_perfect.py` prüfen die
+Prädikate und bei eindeutigen Fehlern die vollständige Zurückweisung.
+Beispielsweise ist *hat in die Tasche gelangt* eine Form von *langen*.
+Daraus folgt keine Variante mit *haben* für *gelangen*.
+
+Die Richtungslesarten belegen die vorhandene VCOMP-Stelle. Das
+erfasst *läuft ihm nach*, *nachgelaufen* und *dass er ihm nachläuft*
+mit einer Valenz. Für *nach*, *hinterher* und *entgegen* führt die
+hier geprüfte Lesart den Bezugspunkt als Dativargument. Für *vorbei*
+kann er fehlen. Bei Voranstellung kann *an der Tür vorbei* als ganze
+Phrase auftreten. Die Präposition verlangt dabei den Dativ.
+Zur Behandlung von Verbpartikeln im Prädikatskomplex siehe
+[Müller, German Particle Verbs and the Predicate Complex](https://www.dfki.de/en/web/research/projects-and-publications/publication/3323).
+Die Liste der Kombinationen in GG ist lexikalisch beschränkt.
+Sie stellt kein Produkt aus allen Verbstämmen und Partikeln dar.
+
+Zwei Verben können im rechten Satzrahmen getrennt stehen, etwa
+*stehen geblieben*. Dafür verwendet die Grammatik bei sechs
+ausgewählten Erstverben die Getrenntschreibung der VCOMP-Verbindung.
+Die [amtliche Regelung zu Verbverbindungen](https://grammis.ids-mannheim.de/rechtschreibung/6153)
+unterscheidet dabei auch übertragene Bedeutungen. Die Grammatik
+entscheidet nicht für jedes Vorkommen, ob eine übertragene Bedeutung
+und damit eine zusätzliche Zusammenschreibung vorliegt.
+
+### Strecke und Leistung
+
+Das [IDS-Valenzwörterbuch zu *laufen*, Lesart 3](https://grammis.ids-mannheim.de/verbs/view/400730/3)
+belegt einen Streckenakkusativ, ein persönliches Vorgangspassiv
+und das Perfekt mit beiden Hilfsverben. In GG trägt die Lesart
+mit Streckenargument daher den unterspezifizierten Hilfsverbtyp
+`auxf`, dessen beide Untertypen *haben* und *sein* sind. Das
+Prädikat `_laufen_v_n-a_rel` bewahrt die Teilnehmerstruktur.
+Die freie Bewegung ohne Streckenargument und das resultative
+*die Schuhe kaputt laufen* behalten ihre eigene Hilfsverbwahl.
+
+Die Selektion nutzt den semantischen Typ des Bezugsnomens. Eine
+Strecke, ein Weg und ein Marathon können ein Laufereignis bestimmen.
+Ein Personenname, ein gewöhnliches Gegenstandsnomen oder eine
+Geldsumme liefern dafür keine hinreichende Information. Ein
+Pronomen wie *ihn* kann auf den Marathon zurückverweisen. Für
+die Lesart als sportliche Leistung kommen etwa *einen Rekord*
+und *Bestzeit* in Betracht. *Bestzeit* ist dabei kein frei
+verfügbarer Zeitmodifikator. Die Übertragung der Leistungslesart
+auf das sportliche Gehen ist eine eigene Hypothese. Der
+[Bericht des DLV](https://www.leichtathletik.de/aktuelles/news/news-detail/drei-normen-fuer-rio-dlv-geher-in-bestform)
+belegt die Verbindung mit *in neuer Bestzeit*, nicht unmittelbar
+den präpositionslosen Akkusativ.
+
+Für Verben ohne entsprechendes Streckenargument verbindet
+`distance-v-mod` eine vollständige akkusativische Längenangabe
+mit einem Ereignis, dessen lexikalischer Rahmen einen zurückgelegten
+Weg und ein bewegtes Individuum vorsieht. `distance_rel` hat das
+Ereignis als ARG1 und die Maßangabe als ARG2. Die modifizierende
+Regel kann bei expliziter Länge auch im Vorfeld greifen. Die
+Kombination mit einem anschließenden Dimensionswort wie *weit*
+hat Vorrang. Subjektextraktion und das Öffnen der Satzklammer
+dürfen diese Nachbarschaft nicht unterbrechen. Die Kontrollen
+in `tests/measured_paths.py` prüfen hier auch die Zahl der Analysen.
+Der Explorer zeigt den Messwert in beiden Konstruktionen als
+Strecke und lässt die verschiedenen MRS-Belege sichtbar.
+
+Auch Modus und Ereignistyp schränken den Bezug ein. In *Er kann
+drei Meter springen* muss die Entfernung zum Sprung gehören. Das
+Modalverb hat einen eigenen Index, auf den sie sich nicht beziehen
+darf. Andernfalls würde auch *Er kann drei Meter schlafen* eine
+Ableitung bekommen. Eine Kopulaprädikation drückt ihrerseits keine
+zurückgelegte Wegstrecke aus. Wenn ein Pronomen sich auf einen Weg
+bezieht, kann seine Länge aber selbst das Prädikat bilden.
+Zwei mehrdeutige Kontrollen in `tests/traversed_distance.py`
+verbieten daher die Bewegungsrelation und lassen die Interpretation
+als nominales Prädikat offen.
+
+Eine ältere unabhängige Fehlerquelle betraf das Maßnomen selbst.
+Bei *ein Kilo Freiheit* wurde der Inhalt als Bezeichnung wie in
+*das Thema Bildung* zugelassen. Bei Maß- und Behältereinheiten
+schließt jetzt schon der nominale Relationstyp diese Auswahl aus.
+Die Gegenproben zur regulären Inhaltsangabe stehen in
+`tests/measure_content.py`.
+
+### Kontrollierte Kontraste der zweiten Arbeitsphase
+
+Diese Gruppen wurden auf der Grundlage der Konstruktionsanalysen
+zusammengestellt. Die Beispiele sind Teil der Entwicklung. Die
+Zahlen messen den Effekt an diesen Beispielen und erlauben keine
+Hochrechnung auf die Nachrichtentexte. Der Ausgangsstand ist das
+Abbild der letzten Messung mit 2.138 Satzanalysen. Gezählt wird
+jeweils, ob mindestens eine vollständige Ableitung existiert.
+Bei den Negativbeispielen sind kleinere Zahlen besser.
+
+| Gruppe | Positive Fälle | vorher erkannt | jetzt erkannt | Negative Fälle | vorher akzeptiert | jetzt akzeptiert |
+|---|---:|---:|---:|---:|---:|---:|
+| Hilfsverbwahl | 109 | 50 | 109 | 15 | 10 | 0 |
+| Namen, Zitate und Prädikatsgrenzen | 88 | 57 | 88 | 16 | 2 | 0 |
+| Weg und Strecke | 70 | 26 | 70 | 60 | 18 | 0 |
+| Verbpartikeln und Verbindungen mit *bleiben* | 276 | 61 | 276 | 129 | 0 | 0 |
+| Summe | 543 | 194 | 543 | 220 | 30 | 0 |
+
+Die Einheiten sind Testfälle, einzelne Sätze können in mehreren
+Gruppen vorkommen. Von den 850 Prüfungen der vier neuen Module
+sind 85 weitere Hilfsverbkontraste und die beiden Kontrollen zur
+Kopula von der binären Auswertung ausgenommen. Dort muss die
+betreffende Lesart geprüft werden. Die vollständigen Prüfungen
+sind in `tests/regression.py` registriert. Die binäre Auszählung
+lässt sich separat ausführen.
+
+```sh
+python3 tests/construction_coverage.py "$IMAGE" --ace ../ace-fork/build/ace-compact
+```
+
+Eine korrekte Entscheidung über die bloße Analysierbarkeit schließt
+falsche zusätzliche Lesarten nicht aus. Beispielsweise bleiben bei
+*Er geht an der Tür vorbei* konkurrierende Analysen als Partikelverb
+und als frei angeschlossene Wegangabe. Die Urteile zur syntaktischen
+und semantischen Struktur gelten jeweils für die explizit geprüften
+Relationen.
+
+Am aktuellen Testabbild bestanden 2.578 Prüfungen aus 23 gezielten
+Regressionsgruppen und der historischen Kontrollliste zusammen.
+Die 850 neuen Prüfungen sind darin enthalten. Für den Explorer
+wurden 220 Lesarten zu 143 Eingaben und die zweisprachigen
+Regelhinweise für 2.541 aktive Regeln geprüft. Die Korpusmessung
+oben bezieht sich weiterhin auf den vorherigen Stand.
+
+### Korrelate und der Inhalt einer Präpositionalergänzung
+
+Die syntaktische Stelle, die eine gewöhnliche PP besetzt, kann auch
+durch ein Pronominaladverb und einen Inhaltssatz realisiert werden.
+Die [IDS-Beschreibung der Korrelatkonstruktion](https://grammis.ids-mannheim.de/terminologie/727)
+motiviert die Trennung von Verweis und Inhalt. Eine Vergleichsreihe
+mit unverändertem Inhalt zeigt eine Lücke bei *Es geht darum, den
+Mann zu finden* und *Es kommt darauf an, den Mann zu finden*. Zu
+unterscheiden sind [*gehen, es*](https://grammis.ids-mannheim.de/verbs/view/400654/4)
+und [*ankommen, es*](https://grammis.ids-mannheim.de/verbs/view/400292/1)
+sowie die jeweilige Lesart mit abhängiger Frage.
+Auch die [Abhängigkeitslesart von *ankommen*](https://grammis.ids-mannheim.de/verbs/view/400292/2)
+ist hier einschlägig. Die folgenden Entscheidungen sind ein
+Implementierungsvorschlag für die GG. Die IDS-Einträge motivieren die
+Alternationen, sie liefern keine fertige Merkmalstruktur.
+
+#### Ein Inhalt, zwei syntaktische Teile
+
+Bei *Paul rechnet damit, dass Lea kommt* kann die Frage *Womit rechnet
+Paul?* durch den Inhaltssatz beantwortet werden. Der Satz spezifiziert
+kein zusätzliches Objekt neben *damit*. Ein Eintrag mit gewöhnlicher
+PP bleibt für *Paul rechnet mit dem Besuch* und *Paul rechnet damit*
+verfügbar. Für die diskontinuierliche Realisierung enthält die Valenz
+ein formal regiertes Korrelat und einen gesondert zu sättigenden Satz.
+Beide sind obligatorisch. Der Marker hat eine eigene PFORM und führt
+keinen Gegenstand ein. Der oberste Handle des Nebensatzes besetzt
+direkt eine Argumentstelle der Verbrelation. So kann weder die PP eines
+beliebigen Verbs noch ein beliebiges Vorkommen von *damit* einen
+Inhaltssatz nach sich ziehen.
+
+Die Lexeme legen fest, ob ein Aussagesatz, eine abhängige Frage oder
+ein kontrollierter Infinitiv möglich ist. Das ist eine Auswahl pro
+Bedeutung. Insbesondere folgt aus *mit etwas rechnen* kein **ob**-Satz.
+Das Subjekt eines finiten Satzes wird selbständig realisiert. Bei
+*Ich rechne damit, zu gewinnen* ist der mitverstandene Gewinner der
+Sprecher. Bei *Mir geht es darum, zu gewinnen* kommt der Bezug aus
+dem Dativ. Ohne Dativ ist die Referenz kontextabhängig. Das formale
+*es* liefert keine Person. Kasus und grammatische Funktion des Dativs
+werden nicht auf den Infinitiv übertragen.
+
+Bei Partikelverben kann die rechte Klammer im Mittelfeld zwei
+Ergänzungen und anschließend das Satzkomplement verlangen. Der
+Dativ im Vorfeld wird am noch unmodifizierten rechten Klammerteil als
+SLASH-Abhängigkeit eingeführt. Die Ableitung erhält dieselben
+Argumentstellen wie die Mittelfeldfolge. Eine bloße Analysezahl wäre
+hier irreführend. Bei *Mir kommt es darauf an, dass Paul kommt* konnte
+auch eine Dativstelle des unteren *kommen* den Vorfeldfüller binden.
+Der Test verlangt daher eine Lesart mit dem Dativ am Matrixprädikat.
+
+#### Grenzen der Ankerbildung
+
+Die Wortbildungsregel für pronominale PPs und die Konversion eines
+Pronominaladverbs zum Verbalmodifikator dürfen keine offenen Listen
+von nominalen Antezedenten hinterlassen. Andernfalls kann die
+Extraposition einen scheinbaren Bezug ohne einführendes Nomen
+unifizieren. Die Listen beginnen leer und bleiben bei der Konversion
+identisch. Eine anaphorische PP als Verbalmodifikator kann in den
+betroffenen Fällen nur zusammen mit einem eigenständigen Gradreiz
+einen freien konsekutiven *dass*-Satz stützen. Die Einschränkung
+gilt am Ereignis und erzwingt keinen Ereignistyp für ein modifiziertes
+Nomen. Echte nominale Anker und unabhängige Gradkonstruktionen sind
+Kontrollfälle.
+
+#### Prädikative Konstruktionen mit Infinitiv
+
+Bei *Er ist dabei, das Buch zu lesen* und *Er ist in der Lage, das
+Buch zu lesen* übernehmen die prädikativen Ausdrücke die Unterscheidung
+zwischen Verlauf und Fähigkeit. Zum Verlauf siehe das
+[FrameNet-Konstruktikon der HHU](https://framenet-constructicon.hhu.de/constructicon/construction?id=694).
+Der Infinitiv gibt den Vorgang an. Die eingebettete Subjektstelle ist
+mit dem Index des Matrixsubjekts verbunden. Die GG stellt die beiden
+Bedeutungen durch verschiedene Prädikate dar. *In der Lage* ist hier
+als feste Wortgruppe angesetzt. Das deckt keine interne Erweiterung
+durch Adjektive und keine freie Extraktion einzelner Wörter daraus ab.
+Die Regeln für räumliches *in* und für eigenständiges *dabei* bleiben
+verfügbar. Einen Beleg für den Abschluss der Handlung liefert keine der
+beiden Konstruktionen.
+
+Für die Kontrolle der Akzeptabilität müssen zwei Ebenen getrennt
+werden. *Er ist in die Lage, das Buch zu lesen* erlaubt in der älteren
+Grammatik die Gruppierung *in [die Lage, das Buch]* mit modalem
+*ist zu lesen*. Die neue Fähigkeitskonstruktion darf diese Folge nicht
+lizenzieren. Eine allgemeine Beschränkung von Reihungen auf drei
+Glieder wäre aber auch für *Sie kaufte Brot, Butter* wirksam.
+Aus demselben Grund wird eine freie *dass*-Angabe bei einer
+gewöhnlichen Kopula getrennt von der Selektion durch die
+Verlaufskonstruktion geprüft.
+
+#### Prüfkriterien
+
+Das Modul `tests/correlated_arguments.py` enthält 97 Fälle mit
+vorgegebener Argumentbeziehung, 33 weitere positive Kontrollen,
+57 erwartete Ablehnungen und vier Kontrollen für einzelne Lesarten.
+Die letzte Gruppe misst keine Ablehnung des Gesamtsatzes. Die
+Frageeigenschaft des eingebetteten Ereignisses muss lokal bleiben.
+Die Ausgabe für *Es kommt mir darauf an, wann Paul kommt* soll neben
+dem Dativ die Frage als Inhalt von *darauf* erkennbar machen.
+
+Für die binäre Auswertung ist die Gruppe über
+`tests/construction_coverage.py --group correlated_arguments` auswählbar.
+Gemessen wird mit denselben drei Satzwurzeln wie im Nachrichtenversuch.
+Das Abbild nach der zweiten Arbeitsphase analysierte 69 von 130
+positiven und fünf von 57 negativen Eingaben. Nach der Erweiterung
+sind es 130 von 130 und null von 57. Diese Zählung enthält keine
+Bewertung der alten Bedeutungsstrukturen. In den 97 Rollenprüfungen
+am neuen Stand muss mindestens eine Ableitung den erwarteten
+Zusammenhang aufweisen. Weitere Lesarten mit fingiertem nominalem
+Anker gelten als Fehler. Die Beispiele wurden konstruiert und
+gehören zur Entwicklung. Sie sagen nicht voraus, wie viele
+Zeitungssätze zusätzlich eine vollständige Analyse bekommen.
+
+### Schlussmessung nach der Erweiterung der Satzkomplemente
+
+Mit identischen Satzwurzeln und den bisherigen Grenzen von 14 Sekunden
+und 900 MB ergab der nächste vollständige Lauf auf den 5.000 Zeilen
+2.127 Treffer (42,54 %), 2.150 regulär beendete Suchen ohne Ableitung,
+429 Wortlücken und 294 Abbrüche. Gegenüber 2.138 Treffern kamen zwölf
+hinzu und 23 entfielen. Von diesen 23 endeten 17 am Ressourcenlimit.
+Weitere 17 zuvor erfolglose Suchen liefen ebenfalls ins Limit. Beim
+Nachvollziehen der 34 zusätzlichen Abbrüche erreichten 33 die
+Speichergrenze und einer die Zeitgrenze. Die Entwicklungshälfte gibt
+damit einen anderen Befund als die konstruierten Positivbeispiele.
+
+Bei den sechs verbliebenen Verlusten war jeweils eine andere Frage
+zu klären. Dreimal fehlte eine Lesart mit ausgewähltem Pronominaladverb
+und Inhaltssatz, zweimal eine Nummernangabe am Nomen und einmal eine
+Koordination von Sätzen mit verschieden gebildeten Verbalkomplexen.
+Eine wiedergewonnene Analyse ist nur dann ein Fortschritt, wenn sie
+die beabsichtigte Struktur tatsächlich herleitet. Die folgenden
+Änderungen sind in den 42,54 % noch nicht enthalten.
+
+#### Welche Eigenschaften müssen Konjunkte teilen?
+
+Bei der Kombination *Peter kann müde sein und Maria hat geschlafen*
+bleibt die Wahl des Hilfsverbs in jedem Teilsatz lokal. Die Identität
+der beiden vollständigen CAT-Werte verlangte bislang sogar gleiche
+Werte für HEAD.AUX. Der neue Zweig `coord-comp-fin-v2` setzt auf
+beiden Seiten ein finites Verb in Initialstellung unter einem besetzten
+Vorfeld voraus. SUBJ, SUBCAT, VCOMP und UCOMPS sind abgearbeitet.
+Satzmodus und nichtlokale Abhängigkeiten bleiben zwischen den Konjunkten
+verknüpft. Die MRS-Koordination hat weiterhin zwei Ereignisindizes und
+zwei Skopusargumente. Die Ergebniskategorie kommt vom linken Konjunkt.
+
+Bei offenem linken Vorfeld und bei rechtem Nicht-V2-Satz bleibt die
+Identität der Kategorien bestehen. Die drei Fälle sind durch V2 und
+non_v2 disjunkt. Auch bei nichtfiniten und prädikativen Konjunkten
+bleibt die bisherige Gleichsetzung erhalten. Die schon vorhandene
+Sonderkonstruktion für *mit Bargeld oder Karte* verlangt Kasuskongruenz,
+lässt aber die Artikelanforderungen der beiden Nomen unabhängig.
+`tests/complete_conjuncts.py` prüft auch die Lesart *Maria hat die Frau
+geholfen*. Die Frau hilft Maria. Ein alleinstehender Personenname
+kann im Vorfeld Dativ sein.
+
+#### Benennung durch eine Nummer
+
+Die Nummer in *das Fenster des Hauses Nummer zwei* identifiziert
+das Haus. Die Nummernangabe ist ein nummeriertes Nomen in Zitierform.
+Der nominale Kopf behält seine Rektion und die Flexion des Genitivs.
+Die Regel verlangt ein lexikalisch fertiges zählbares Nomen im
+Singular mit offener Determiniererstelle, auch bei produktiver
+Wortbildung. Die rechte Tochter enthält die Einheit *Nummer* und
+ein Kardinale. `serial_label_rel` verbindet den Index des Kopfes mit
+dem der Kennzeichnung. Der Explorer folgt von dort der bestehenden
+Relation zur Zahl. Die Regel führt keinen zweiten Besitzer ein.
+
+#### Explizite und implizite Beteiligte
+
+In *Peter bringt ihr das Buch mit* hat der Dativ eine andere Funktion
+als in *Mir liegt daran, das Buch zu lesen*. Im zweiten Fall kontrolliert
+der Dativ das Subjekt von *lesen*. In der Empfängerlesart von
+*mitbringen* ist der Dativ bei kontextuell erschließbarem Empfänger
+weglassbar. Zur Unterscheidung von Realisierungsformen und semantischer
+Zugehörigkeit siehe die [Komplemente in E-VALBU](https://grammis.ids-mannheim.de/systematische-grammatik/6468)
+und die [Diskussion der Dativanalysen im IDS](https://grammis.ids-mannheim.de/terminologie/2023).
+Die konkrete Verbauswahl und die Modellierung in der GG sind
+Arbeitshypothesen.
+
+`implicit-recipient-frame` erhält das dreistellige Prädikat mit
+ungebundenem dritten Argument vom Typ *individual*. Die ausgedrückte
+Sache oder Mitteilung bleibt als strukturelles Objekt erhalten. Nur
+einzeln lizenzierte Lesarten der Übergabe, Präsentation und Mitteilung
+haben diese Variante. Als Beispiel für die Grenze dient *Er spendiert
+dem Bier*. Neben der fragwürdigen Analyse des ganzen Ausdrucks als
+Dativ kommt die Gliederung *[dem] [Bier]* in Frage. Die Kontrolle
+prüft den Empfänger am Demonstrativpronomen und das übergebene Gut am
+Massennomen. Passiv und Partikelstellung werden unabhängig davon geprüft.
+
+#### Notwendige lexikalische Voraussetzungen
+
+ACE zerlegt die Pfade in `chart-dependencies` an Leerzeichen.
+Ein mit Punkten geschriebener Pfad wurde als ein einziger Merkmalsname
+behandelt. In der korrigierten Konfiguration werden nach der Flexion
+nur Partikelformen und die eigens markierten Formen von Korrelaten
+geprüft. Die Richtung der Selektion ist wesentlich. Ein Vorkommen von
+*daran* setzt kein bestimmtes Verb voraus. Ein Verb mit einem obligatorischen
+Korrelat setzt aber eine kompatible Form voraus. Die Vorprüfung entscheidet
+weder über die Position noch über die Bindung dieses Ausdrucks.
+Die bloße Forderung nach einem beliebigen PP- oder Verbkomplement
+löst keine solche Prüfung aus. Die Konstruktion kann die benötigte
+Kategorie selbst erzeugen. `tests/chart_dependencies.py` kontrolliert
+die Aktivierung im Lexikon und die Akzeptanz ganzer Sätze getrennt.
+
+#### Wegakkusativ und Ziel
+
+*Er geht ihn* kann bei passendem Kontext auf den zuvor genannten
+Weg verweisen. Für diese Lesart muss der Endpunkt eines zusätzlich
+angegebenen Ziels räumlich interpretierbar sein. Ein kleines,
+lexikalisch markiertes Inventar von Bezeichnungen für Empfindungen,
+mentale Zustände und das Nervensystem schließt diese Interpretation
+im normalen Gebrauch aus. So bleiben *Er geht ihn auf den Berg* und
+*Sie drückt auf den Nerv* möglich. *Er geht ihm auf die Nerven*
+hat einen Dativ und eine ausgewählte PP. Bei dieser Lesart gilt die
+Beschränkung für den Wegakkusativ nicht. Das Merkmal betrifft weder
+das allgemeine Genus und den Kasus eines Pronomens noch sämtliche
+PPs mit *auf*. Spezielle räumliche Metaphern oder Erzählwelten mit
+einer Reise durch den Körper können die Auswahlbeschränkung verletzen.
+
+### Erneute Messung nach den Korrekturen
+
+Unter denselben Bedingungen wurden 2.149 von 5.000 Zeilen analysiert
+(42,98 %). Bis zur Hälfte fehlen 351 Treffer. Gegenüber 42,54 %
+kamen 24 Treffer hinzu und zwei fielen weg. Gegenüber dem älteren
+Höchststand von 42,76 % beträgt der Nettogewinn elf Treffer.
+Eine Trefferquote misst die Existenz einer vollständigen Ableitung.
+Sie bewertet weder die beste Lesart noch die Korrektheit aller Lesarten.
+
+| Vorher | jetzt Treffer | ohne Ableitung | lexikalische Lücke | Limit |
+|---|---:|---:|---:|---:|
+| Treffer | 2.125 | 1 | 0 | 1 |
+| Ohne Ableitung | 8 | 2.122 | 19 | 1 |
+| Lexikalische Lücke | 0 | 0 | 429 | 0 |
+| Limit | 16 | 17 | 1 | 260 |
+
+Bei 20 Zeilen meldet ACE zusätzlich eine Lücke nach der Reduktion des
+lexikalischen Charts. Alle 20 waren zuvor erfolglos. Der Fehlerzeitpunkt
+allein beweist keinen fehlenden Wörterbucheintrag. Die beiden
+verlorenen Treffer wurden separat geprüft. Bei ID 85473 ist der
+Speicher ausgeschöpft. Bei ID 25268 hatte die frühere erste Ableitung
+die Formen *überzeugt* und *hofft* als Imperative koordiniert.
+Die beabsichtigte deklarative Analyse mit prädikativem Partizip und
+geteiltem Subjekt steht noch aus.
+
+Vor der Messung bestanden 3.784 Prüfungen aus 32 ausgewählten
+Grammatikmodulen, die Kontrollen der Satzwurzeln und 105 Prüfungen
+zur Zahl der Lesarten. Die Explorer-Prüfungen umfassen 225 Lesarten
+aus 148 Eingaben. Positive und negative Kontrollen können Fehler
+aufdecken, aber keine allgemeine Freiheit von Übergenerierung
+nachweisen. Die Prüfhälfte der Nachrichtendaten wurde nicht verwendet.
+
+Alle 24 neu analysierten Zeilen lieferten auch bei der separaten
+Nachprüfung eine Ableitung. Von den acht zuvor regulär erfolglosen
+Zeilen enthielten drei in der ersten Ableitung die Koordination
+vollständiger V2-Sätze, drei die ergänzten Korrelatrahmen und zwei
+eine Nummernangabe. Weitere 16 Gewinne kamen aus der Gruppe der
+Ressourcenabbrüche. Einzelne dieser Ableitungen nutzen ebenfalls
+neue Regeln. Der Vergleich trennt daher keine kausalen Effekte der
+einzelnen Änderungen.
+
+### Prädikate mit einem gemeinsamen Subjekt
+
+Die Unterscheidung zwischen einer offenen und einer abgearbeiteten
+Valenz lässt sich auf *Er hat geschlafen und will gehen* übertragen.
+Die Nominativlücke gehört zur nichtlokalen Abhängigkeit. In beiden
+Konjunkten hat das finite Verb jeweils seinen eigenen Verbalkomplex
+gebildet. Ein Perfekt auf der linken Seite verlangt also kein Perfekt
+auf der rechten Seite. Das entspricht der Trennung zwischen lokaler
+Selektion und weitergereichten Abhängigkeiten in der GG.
+
+Der frühere Nicht-V2-Zweig zerfällt hier in zwei Fälle. Bei
+`sgf-lee-` bleibt die volle Kategorieidentität erhalten. Bei
+`sgf-lee+` verlangt `coord-comp-fin-subject` zwei finite initiale
+Köpfe mit leeren SUBJ, SUBCAT, VCOMP und UCOMPS. Die Koordination
+teilt weiterhin die nichtlokalen Anforderungen und den Satzmodus.
+Der Subjektausdruck muss zu beiden finiten Formen passen. In
+*Er sagt, dass sie kommt, und will gehen* schließt das zweite Komma
+den eingeschobenen Nebensatz ab. Der Test mit fehlendem Komma hat
+bewusst ein zweites Prädikat in Erststellung. Bei *… dass sie kommt
+und gehen will* kann die Koordination im Nebensatz liegen. Siehe
+[amtliches Regelwerk zur Kommasetzung](https://grammis.ids-mannheim.de/rechtschreibung/6204).
+Die Tests in `tests/shared_predicates.py` verfolgen auch die Referenten
+bei zwei verschiedenen nachgestellten Ergänzungen.
+
+### Wer erscheint wie und wer ist wovon überzeugt?
+
+Die reflexiven Lesarten von [geben](https://www.duden.de/rechtschreibung/geben)
+und [zeigen](https://www.duden.de/rechtschreibung/zeigen) beschreiben,
+wie jemand auftritt. Das unterscheidet sie vom subjektiven Befinden
+bei *sich fühlen*. Die GG analysiert die Eigenschaft jeweils als
+prädikative Ergänzung. Der Träger entspricht dem Subjekt. Ein
+Skopusargument verweist über qeq auf das Prädikat der Eigenschaft.
+Die frühere Gleichsetzung beider Handles machte diese Bedingung bei
+reflexiven Prädikaten inhaltsleer.
+
+Der Inhalt der Überzeugung gehört zum Adjektiv. Bei *Er gibt sich
+überzeugt, dass sie kommt* erhält *überzeugt* seinen zweiten Wert aus
+dem LTOP des Nebensatzes. Ein freier Folgesatz braucht weiterhin einen
+passenden Auslöser, etwa *so* in *Sie ist so froh, dass sie tanzt*.
+Bei *Ich bin mir nicht sicher, wann Paul kommt* verlangt das Adjektiv
+im reflexiven Rahmen einen Dativ mit passender Person und passendem
+Numerus. Den Fragemodus trägt das eingebettete Ereignis. Die Matrix
+bleibt eine Aussage. `tests/adjective_contents.py` prüft die Rollen
+und die Unterscheidung der Satzmodi am Ereignisindex.
+
+### Beteiligte am Zustand
+
+[Gehrke, Passive states, Abschnitt 1.4](https://www.beritgehrke.com/uploads/1/0/6/4/106403025/gehrke_passivestates_oup.pdf)
+unterscheidet den Bezug einer *von*-Phrase auf einen konkreten Zustand
+vom Bezug auf einen Ereignistyp. Unsere Umsetzung ist eine eigene,
+engere Arbeitshypothese. Bei fortbestehenden räumlichen Beziehungen
+und bestimmten psychischen Zuständen kann die Präpositionalgruppe
+den anderen Beteiligten der Relation ausdrücken. In *Das Haus ist von
+einem Garten umgeben* ist der Garten Teil der beschriebenen Situation.
+In *Er fühlt sich von dem Mann bedroht* ist der Mann Quelle der
+Bedrohung. Die GG verknüpft ihn mit ARG1 von *bedrohen*. ARG2 fällt
+mit dem Wahrnehmenden zusammen.
+
+`state-participant-lrule` verlangt ein persönliches Passiv, eine
+obligatorische *von*-Phrase mit Dativ und ein statives Ergebnis.
+Die Instanzen wählen einzelne transitive Prädikate aus. Damit wird
+weder jedes transitive Verb freigeschaltet noch jede *von*-Phrase
+zwangsläufig zum Argument. Freie Lesarten bleiben bestehen. Das
+Vorgangspassiv hat eine eigene Regel. Die transitive Verwendung von
+*beeindrucken* und *faszinieren* benötigt einen strukturellen Akkusativ,
+damit das betroffene Objekt in beiden Passiven Subjekt werden kann.
+`tests/state_participants.py` trennt die Konstruktionen anhand der
+Ableitungen und ihrer semantischen Rollen.
+
+Eine weitere Einschränkung betrifft den freien prädikativen Gebrauch
+von Streckenpartizipien. Das Zurücklegen eines Weges liefert für sich
+allein keinen begleitenden Zustand des Weges. Die Regel für solche
+freien Partizipien schließt diesen Valenzrahmen aus. Das gewöhnliche
+Passiv in *Der Weg wird gegangen* bleibt verfügbar.
+
+Bei *Es ist unsicher, ob er schläft* sind zwei Lesarten zu trennen.
+Das Vorfeld kann ein Korrelat enthalten. Dann ist die Frage selbst
+das Subjekt der Prädikation und belegt ARG1. Im Kontext *Das Kind
+zögert* kann *es* auch das Kind wiederaufnehmen. Dann ist das Kind
+Träger der Unsicherheit und die Frage steht in ARG2. Die frühere
+Prüfung in `tests/question_arguments.py` verlangte ausschließlich
+ARG1. Sie fordert jetzt genau eine Ableitung je Konstruktion, die
+richtige Art des Pronomens, den richtigen Bezug und Fragemodus beim
+eingebetteten Verb. Die Prüfung der vorangestellten Subjektfrage
+bleibt unverändert.
+
+### Grad, Menge und Zeit
+
+Die Verteilung im Vorfeld und nach Präpositionen liefert eine Probe
+für den Bezugsbereich. *Immer mehr Kinder* kann als Ganzes vor dem
+finiten Verb und im Komplement von *mit* stehen. In *Er sieht immer
+mehr Kinder* kann sich *immer* dagegen auch auf das Sehen beziehen.
+Die vorhandene Verbadjunktion entscheidet zwischen diesen Möglichkeiten
+allein durch die Wortstellung nicht zuverlässig.
+
+Das [IDS zu Intensitätspartikeln](https://grammis.ids-mannheim.de/kontrastive-grammatik/3948)
+beschreibt die unterschiedliche Verträglichkeit mit Steigerungsstufen.
+Unsere Modellierung überträgt diese Unterscheidung auf Mengenvergleiche.
+Sie prüft die Quantorenrelation der gesamten unmodifizierten NP und
+deren referenziellen Index. Die MRS drückt eine Veränderung oder den
+Umfang eines Unterschieds mit einem zusätzlichen Gradprädikat aus.
+Es teilt Index und Label mit der nominalen Restriktion. Die Richtung
+steckt in *mehr* oder *weniger*. Das bisher abweichende *weniger* vor
+einem Stoffnamen erhält dazu denselben Quantor wie vor einem Plural.
+Die Darstellung kodiert keine explizite mathematische Zeitreihe. Bei
+*mehr als die Hälfte der Kinder* betrifft die Grenze die Fraktion. Die
+definite Quantifizierung grenzt diese Regel gegen *mehr als ein Drittel*
+ab. Ein Treffer durch die formal mögliche Pluralaufforderung bei
+synkretischem *kommt* genügt für diesen Test nicht.
+
+Die [Genitivregel nach Gallmann](https://gallmann.uni-jena.de/Wort/Wort_NP_Genitiv.pdf)
+motiviert eine zusätzliche Bedingung. Ein unveränderlicher
+Mengendeterminierer allein liefert keinen sichtbaren Genitiv. Bei der
+Genitivlesart verlangt die GG daher eine modifizierte nominale
+Projektion. Das ist eine notwendige Näherung. Die volle Sichtbarkeit
+jeder möglichen Endung wird damit noch nicht überprüft. *Weniger*
+kann daneben das flektierte Genitivattribut zu *wenig* sein. Diese
+Ableitung in *die Eltern weniger Kinder* bleibt möglich.
+
+Die Nachstellung von *hier* ändert den linken Rand einer Zeitangabe
+nicht. Die Regel für nominale Ortsangaben reicht deshalb das vorhandene
+Merkmal für den Beginn einer Dauer weiter. Damit lässt sich ein
+Kasusfehler in *seit zwei Tage hier* nicht durch die Aufteilung in
+eine Uhrzeit und eine Dauer verdecken. In `tests/scalar_nouns.py` wird
+der substantivische Wortanfang für die Testeingabe großgeschrieben,
+auch wenn der interne Nachschlageschlüssel wie bei *Schwung* klein
+beginnt. Die Kleinschreibung hat eine eigene Negativprobe in
+`tests/comparative_amounts.py`.
+
+#### Umfang der Prüfungen vor der nächsten Korpusmessung
+
+Der Arbeitsstand mit gemeinsamer Subjektlücke, Adjektivvalenz und
+Zustandspassiv bestand 4.251 Fälle aus 37 ausgewählten Modulen nach
+erneuter Prüfung des Moduls für eingebettete Fragen. Nach den
+Änderungen zu Mengen, Genitiv und Zeitangaben bestanden 1.109 Fälle
+aus 14 ausgewählten Modulen und die Explorer-Prüfungen für 229 Lesarten
+aus 150 Eingaben. Die Mengen überschneiden sich. Eine neue Messung
+auf den 5.000 Nachrichtensätzen steht für diese Änderungen noch aus.
+
+### Bezug auf eine Aussage
+
+Der [Überblick des IDS über Relativsätze](https://grammis.ids-mannheim.de/terminologie/611)
+unterscheidet den nominalen Bezug vom Bezug auf den ganzen Satz.
+Das ergibt ein Minimalpaar für die GG. In *Das ist das Buch, worüber
+wir reden* steht das Buch zur Diskussion. In *Er schläft, worüber ich
+mich freue* ist das Schlafen der Anlass zur Freude. Die Präposition
+bleibt in beiden Fällen vom eingebetteten Verb ausgewählt. Die
+Analyse der lokalen Lücke folgt dem Prinzip der Fernabhängigkeit
+bei [Müller](https://hpsg.hu-berlin.de/~stefan/PS/hpsg-lehrbuch.2.pdf#page=98).
+
+Die GG verwendet dafür dieselbe gesättigte pronominale PP und
+dieselbe Relativsatzregel. Ein eigener Konstruktionstyp bindet den
+Zusatz an eine vollständige V2-Aussage mit sichtbarem Komma und
+Satzschluss am rechten Rand. Er führt einen Sachverhaltsreferenten
+mit eigener Quantifizierung ein. `clausal_antecedent_rel` verbindet
+diesen mit dem Ereignis der Aussage. `continuation_rel` verbindet das
+Ereignis mit dem Handle des Zusatzes. So kann der Referent im Zusatz
+die Stelle eines nominalen Arguments besetzen. Das Modell legt die
+Skopusverhältnisse bei Negation und Fokus nicht vollständig fest.
+
+Ein d-Pronomen erhält diese Lizenz nicht. Die [kausalen W-Formen](https://grammis.ids-mannheim.de/systematische-grammatik/2093)
+sind weiter differenziert. Bei *der Grund, warum er geht* liefert das
+Nomen den Bezug. *Weshalb* und *weswegen* können darüber hinaus eine
+Folge der vorherigen Aussage einleiten. Bei *wissen*, *verstehen*
+und *fragen* hat die Lesart mit implizitem Inhalt eine besondere
+Beschränkung. Sie darf nicht allein mit dem folgenden Relativsatz
+die Analyse als eingebettete Frage verdoppeln. Bei *Er weiß es,
+was mich freut* ist der Inhalt bereits vertreten. Diese Entscheidung
+ist eine konservative Annäherung bei Sätzen ohne Prosodie und kann
+bei einer deutlichen Sprechpause auch eine beabsichtigte Lesart
+ausblenden. Die Tests in `tests/continuative_relatives.py` prüfen
+unter anderem die Referenten, die gewählte Präposition und den
+Unterschied zwischen nominalem und satzförmigem Bezug.
+
+### Teilmenge und Vergleichsgrenze
+
+Bei *immer mehr der Kinder* bezeichnet das Subjekt eine Teilmenge.
+Das [IDS zur Bedeutung erweiterter Nominalphrasen](https://grammis.ids-mannheim.de/systematische-grammatik/2932)
+beschreibt den partitiven Genitiv. Die GG behandelt die bestimmte
+Genitivgruppe und *von* mit Dativ als zwei Realisierungen der
+Bezugsmenge für vergleichendes *mehr* und *weniger*. Sie trennt
+den Index der Teilmenge vom Index der Bezugsmenge und verknüpft
+beide durch `member_of_rel`. Der erste Index trägt die Anzahlangabe
+und steht als Argument des Verbs oder einer übergeordneten
+Präposition zur Verfügung. Die Bezugsmenge hat hier Plural.
+Stoffmengen wie *mehr vom Wasser* verlangen eine andere Analyse.
+
+In *mehr als jeder zweite Mann* quantifiziert *jeder* über eine
+ordinal gegliederte Gruppe. Die Vergleichsgrenze setzt diese
+Kombination voraus. Ordinal und Quantor müssen zum selben Index
+gehören. Die Grenze teilt das Label mit dem Ordinal. Kasus und
+Kongruenz bleiben erhalten. Der Unterschied ist an *Er hilft mehr
+als jedem zweiten Mann* und *Er hilft mehr als jeder zweite Mann*
+prüfbar. Die zweite Äußerung erlaubt den Vergleich mit einem
+anderen Helfer. Die MRS repräsentiert die Komponenten der Grenze,
+ohne einen Zahlenwert für den Anteil auszurechnen.
+`tests/comparative_groups.py` prüft beide Lesarten sowie unter
+anderem Kasus, Numerus und die Bindung der Gradangabe.
+
+### Offene Fragen im Verbzweitsatz
+
+Ein nicht interrogatives Vorfeld ist mit einer Ergänzungsfrage
+vereinbar. *Er schläft wann?* kann zum Beispiel eine Rückfrage sein.
+Zur Rolle der Prosodie bei deutschen Rückfragen
+siehe [Repp und Rosin](https://idsl1.phil-fak.uni-koeln.de/sites/IDSLI/dozentenseiten/Repp/ReppRosin2015_Interspeech_Echo_final.pdf).
+Die GG unterscheidet hier nur die grammatische Frage und die Aussage.
+Ob der Sprecher eine Wiederholung erbittet oder etwas Neues erfahren
+möchte, bleibt eine Frage des Kontexts.
+
+Bei der Einleitung einer Lücke für das Vorfeld gibt der Kopf seine
+Liste offener W-Ausdrücke (`QUE`) weiter. Die Lücke selbst steht auf
+`SLASH`. Diese Trennung ist bei *Er ist wo gewesen?* entscheidend.
+*Wo* ist bereits Teil des Verbalkomplexes, wenn die Subjektlücke
+eingeführt wird. Bei *Er schläft wann?* kommt der Modifikator später
+hinzu. In beiden Fällen muss die Liste im Moment der Vorfeldbesetzung
+vollständig sein. Die normale Regel schließt eine leere Liste ab.
+Die zweite Regel verlangt mindestens einen offenen W-Ausdruck und
+den Satzmodus Frage. Dadurch bleiben Entscheidungsfragen mit
+unmarkiertem Vorfeld auf dem bisherigen Ableitungsweg.
+
+`tests/insitu_questions.py` kontrolliert die Satzmodi, Mehrfachfragen
+und eingebettete Fragen einschließlich *ob*. Bei *Er hat wen gesehen*
+und *Er hat was gesehen* bleibt die indefinite Verwendung möglich.
+Eine Fragewortanalyse ist für diese Lesart unpassend. Bei *wo*
+kontrolliert die Testsuite die Abwesenheit einer Fragewortanalyse mit
+Punkt, ohne die Verfügbarkeit aller regionalen Indefinita zu fordern.
+
+#### Gegenproben vor der gemeinsamen Messung
+
+Der Arbeitsstand nach den Änderungen an Prädikaten, Mengen,
+Relativsätzen und Rückfragen bestand 4.544 Fälle aus 45 ausgewählten
+Modulen. Darunter waren 52 Fälle zu weiterführenden Relativsätzen
+und ihren Alternativen, 57 zu Teilmengen und Anteilen sowie 50 zu
+Fragen und Indefinita. Die 200 vorab kombinierten Kontraste in
+`tests/transfer_contrasts.py` sind in der Gesamtsumme enthalten.
+Die Summe zählt Testfälle. Einzelne Beispielsätze kommen in mehr als
+einem Modul vor. Hinzu kommen die Kontrollen für Satzstartsymbole,
+105 Kontrollen zu den Lesarten und die zweisprachige Explorer-Prüfung
+von 238 Lesarten für 157 Eingaben. Ein bestandener Test auf Existenz
+einer passenden Lesart bewertet die übrigen Analysen nicht automatisch.
+
+### Gemeinsame Messung und Analyse der Verluste
+
+Das Ergebnis für die beiden Arbeitsphasen zusammen beträgt 2.144
+von 5.000 vollständigen Ableitungen (42,88 %). Die Differenz gegenüber
+2.149 beträgt −0,10 Prozentpunkte. Bei unverändert 449 lexikalisch
+blockierten Zeilen kommen neun Treffer hinzu, während 14 wegfallen.
+Vier der Verluste sind Ressourcenabbrüche. Die übrigen zehn wurden
+mit dem früheren und einem dazwischenliegenden Stand nachgeprüft.
+
+| Vorher | jetzt Treffer | ohne Ableitung | lexikalische Lücke | Limit |
+|---|---:|---:|---:|---:|
+| Treffer | 2.135 | 10 | 0 | 4 |
+| Ohne Ableitung | 9 | 2.127 | 0 | 4 |
+| Lexikalische Lücke | 0 | 0 | 449 | 0 |
+| Limit | 0 | 2 | 0 | 260 |
+
+Der Zwischenstand nach den Änderungen an Prädikaten und Mengen
+verlor schon sechs dieser zehn Zeilen. In der früheren ersten
+Ableitung hatten alle sechs eine Koordination finiter Prädikate
+unter einem Relativ- oder Frageausdruck. Die vier weiteren Verluste
+zeigen in der früheren ersten Ableitung unter anderem *warum* als
+freies Fragewort ohne Fragesatz (74789), *welche Partei* in einer
+asyndetischen Koordination (50448) und eine Gradlesart von *wie*
+bei einer eingeschobenen Quellenangabe (24880). Die Zeile 27832
+hat mehrere W-Ausdrücke und einen Redebegleitsatz. Ein Wegfall
+dieser Ableitungen entscheidet nicht, ob der Text eine andere
+zulässige Analyse haben sollte.
+
+### Gemeinsame Subjektlücke im Verbletztsatz
+
+Die erste Fassung der Regel für ein gemeinsam realisiertes Subjekt
+setzte die Verberststellung beider Prädikate voraus. Das war für
+*Er hat geschlafen und will gehen* zutreffend, im Relativsatz *der
+geschlafen hat und gehen will* aber zu eng. Die einzige andere
+Möglichkeit der Koordination verlangte bereits ein leeres
+`SGF.LEE`. Damit ging genau die Kombination zweier Prädikate mit
+derselben noch offenen Subjektabhängigkeit im Verbletztsatz verloren.
+
+Der gemeinsame Obertyp `shared-subject-coordination` verlangt
+geschlossene lokale Valenzlisten und eine Subjektlücke. Zwei
+Untertypen sichern die gleiche Verbstellung. Im ersten Fall steht
+das finite Verb jeweils links, im zweiten rechts. Der relative,
+interrogative oder topikalisierte Ausdruck wird erst außerhalb der
+Koordination eingesetzt. Eine eigene Realisierung beider Subjekte
+bleibt über die gewöhnliche Satzkoordination möglich. Der Fall der
+Objektlücke in *den sie sieht und er kennt* bleibt davon getrennt.
+
+Eine zweite Unterscheidung betrifft den Unterschied zwischen
+Nominativ und der grammatischen Funktion im jeweiligen Lexikoneintrag.
+Bei *was ihn ärgert und sie freut* steht das Fragepronomen nur einmal.
+Die GG klassifiziert *ärgern* hier als nicht ergativ und *freuen*
+als ergativ. Eine Identifikation der gesamten lokalen Information
+würde `gf-subj` mit `gf-obj` gleichsetzen. Der schon vorhandene
+Typ `cc-nom-atb` teilt deshalb die nominalen Eigenschaften, die
+Kongruenz und die Interpretation bei getrennten Funktionen. Er ist
+nun auch unter einem Frage- oder Relativausdruck verfügbar. Die
+beiden spezielleren Regeln verlangen explizit entgegengesetzte
+Funktionen. Bei gleicher Funktion genügt weiterhin die gewöhnliche
+Koordination. Siehe auch die [Analyse der Koordination in der GG](coord-series.md).
+Die Zuordnung der beiden Verben beschreibt die Lexikoneinträge der
+GG und ist keine Behauptung über die einzig mögliche Klassifikation
+deutscher psychologischer Verben.
+
+### Messung nach der Korrektur der gemeinsamen Subjektlücke
+
+Bei unveränderten Bedingungen erreichte die GG 2.148 von 5.000
+Entwicklungszeilen (42,96 %). Bis 2.500 fehlen 352. Die sechs bei
+der Diagnose identifizierten Zeilen (60398, 96110, 25821, 34682,
+94210, 50610) haben wieder vollständige Analysen. Alle sechs
+enthalten in der separat geprüften ersten Ableitung die neue Regel
+`coord-comp-final-subject`. Die Zeilen 99897 und 57450 wechseln von
+Treffer zu Ressourcenlimit. Acht vorher regulär erfolglose Zeilen
+erreichen ebenfalls ein Limit. Gegenüber dem Zwischenstand mit
+2.144 Treffern ergibt das netto vier zusätzliche Treffer.
+
+Der Vergleich mit dem früheren Höchststand von 2.149 lautet wie folgt.
+
+| Vorher | jetzt Treffer | ohne Ableitung | lexikalische Lücke | Limit |
+|---|---:|---:|---:|---:|
+| Treffer | 2.139 | 3 | 0 | 7 |
+| Ohne Ableitung | 9 | 2.122 | 0 | 9 |
+| Lexikalische Lücke | 0 | 0 | 449 | 0 |
+| Limit | 0 | 0 | 0 | 262 |
+
+Wegen der zusätzlichen Abbrüche und der drei verbliebenen regulären
+Verluste ergibt sich kein Fortschritt gegenüber diesem Höchststand.
+Selbst wenn alle 278 Abbrüche zu vollständigen Treffern würden, wären
+erst 48,52 % erreicht. Es fehlen dann immer noch 74 Treffer aus der
+Gruppe der grammatischen oder lexikalischen Fehlschläge.
+
+Nach der Korrektur bestanden 1.074 gezielte Fälle aus zehn Modulen,
+darunter 70 Fälle in `tests/shared_predicates.py`, 105 zusätzliche
+Kontrollen der Lesarten sowie 238 Explorer-Lesarten für 157 Eingaben.
+Für 2.570 aktive Regeln wurden die Erklärungen in beiden Sprachen
+geprüft. Die 4.544 Prüfungen des vorherigen Arbeitsstands wurden
+nach dieser Korrektur nicht alle wiederholt.
+
+## Zeitspannen, Teilmengen und Speicherbedarf
+
+Für diesen Schritt standen die syntaktischen Kontraste vor der Auswertung
+des Entwicklungsausschnitts fest. Änderungen an ACE und an der GG haben
+getrennte Kontrollen. Als Treffer zählt wie bisher eine vollständige
+Ableitung unter einer der drei Satzwurzeln bei strikter Interpunktion.
+
+### Ein Zeitintervall in drei Funktionen
+
+Das IDS beschreibt sowohl die Erweiterung eines Tagesadverbs durch
+ein Substantiv als auch die Verwendung nachgestellter Adverbphrasen
+als nominale Attribute ([Adverbphrase](https://grammis.ids-mannheim.de/progr%40mm/90115)).
+Die konkrete Typisierung und die semantischen Beschränkungen sind
+Arbeitsannahmen der GG.
+
+„Gestern Abend kam er“, „die Sitzung gestern Abend“ und „seit gestern
+Abend“ enthalten dieselbe innere Beziehung. Der Tag schränkt die
+Tageszeit ein. Beide Prädikate teilen sich das Label, und das Argument
+des Tagesadverbs ist der Index der Tageszeit. Der neue Typ
+`deictic-day-part-base` erfasst die gemeinsame innere Struktur einschliesslich
+Singular und zusammenhängender Schreibung ohne internes Satzzeichen.
+
+Die bisherige adverbiale Konstruktion bindet das Intervall an das Ereignis.
+Für die anderen Verwendungen projiziert `day-interval` den durch genau
+einen Existenzquantor gebundenen Zeitindex. `n-interval` bindet ihn an
+ein temporal interpretierbares Nomen und übernimmt dessen Valenz und
+Kongruenz. Bei einer Präposition ist er unmittelbar deren zweites Argument.
+Der Typ ist keine frei als Subjekt oder Objekt verwendbare NP. „Die
+Situation heute“ erhält eine zeitliche Interpretation über die
+Sortierung des Substantivs als Situation. Die Erweiterung lokaler
+Angaben umfasst deiktisches „da“ und räumliche Geltungsbereiche wie
+„hierzulande“ und „weltweit“. Ihre adverbialen Verwendungen bleiben separat.
+
+Ein Negativtest deckte einen Umweg über eine lose Apposition auf.
+Die Zerlegung „[das Spiel heute] [Abend gestern]“ umging die
+Reihenfolgebeschränkung für Zeitangaben. Hat die zweite,
+artikellose Einheit bereits eine nachgestellte Orts- oder Zeitangabe,
+braucht sie in dieser Konstruktion eine sichtbare Kommagrenze.
+Der Kontrast „Die Kinder da oben spielen“ bleibt zulässig.
+Die Kopula mit komplexer Tageszeit („Das Treffen war gestern Abend“)
+ist durch diese beiden neuen Verwendungen noch nicht abgedeckt.
+
+### Gruppe und Teilmenge
+
+Ein Zusatz kann im Inneren eines Satzes oder als Nachtrag stehen.
+Grundlage für die sichtbaren Grenzen sind die
+[Regeln zu Zusätzen](https://grammis.ids-mannheim.de/rechtschreibung/6202).
+Eine Gleichsetzung beider nominaler Referenten wäre für „drei Männer,
+darunter ein Arzt“ falsch. Die GG unterscheidet die Referenten
+und setzt `member_of_rel(ARG1 Mitglied, ARG2 Gruppe)`. Das Verb
+behält die Gruppe als Argument. Die zweite NP kann selbst pluralisch
+sein. Die Relation umfasst hier auch eine Teilgruppe. Sie erzwingt
+keine arithmetische Prüfung der Mengen und keine Weltwissensprüfung.
+
+Bei „darunter“ kommen sowohl die Fortsetzung im Kasus der Gruppe
+als auch ein selbständiger Nominativ mit elliptischer Interpretation
+in Betracht ([Bopp 2020](https://blog.leo.org/2020/08/13/welcher-fall-steht-nach-darunter/)).
+Die GG bildet die Formmöglichkeiten durch das Kasusgitter ab. Im
+Dativ umfasst die zulässige Menge Nominativ und Dativ. Im Nominativ
+fällt die Alternative zusammen. Diese Implementierung unterscheidet
+keine zwei Herleitungen allein aufgrund einer synkretischen Form.
+„Zum Beispiel“ und „etwa“ verlangen hier den Anschlusskasus, „unter
+ihnen“ erhält die nominativische Analyse. Integriertes „wie etwa“
+und „wie zum Beispiel“ verwenden die nominale Vergleichsvalenz mit
+einem eigenen Beispielprädikat. Ein entfernter Nachtrag ist zunächst
+auf ein pluralisches Subjekt im Vorfeld eines gesättigten Aussagesatzes
+beschränkt. Diese Einschränkung gilt für die implementierte Suche
+nach dem Bezug und ist keine allgemeine Regel des Deutschen.

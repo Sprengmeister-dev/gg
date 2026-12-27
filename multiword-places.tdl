@@ -143,6 +143,11 @@ city-name-a03d96636152 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Altenstadt an der Waldnaab" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-a42711fa8e97 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Altersbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Altersbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-68735d6978a6 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Alzenau", "in", "Unterfranken" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Alzenau in Unterfranken" ],
@@ -162,6 +167,16 @@ city-name-d08a2ae09b0c := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Annweiler", "am", "Trifels" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Annweiler am Trifels" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-a1cd0923f97e := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Apfelberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Apfelberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-f19a84e3001d := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Apfeldorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Apfeldorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-e2a19fd06aef := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Arzl", "im", "Pitztal" >,
@@ -1073,10 +1088,25 @@ city-name-4e9728f838b1 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bergen an der Dumme" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-837c2e7c9a01 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bergfeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bergfeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-c52959732275 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bergheim" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bergheim" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-6327d998f6b4 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bergisch", "Gladbach" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bergisch Gladbach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-815121bcd3f5 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bergweiler" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bergweiler" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-e2bfa86c2945 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bernau", "am", "Chiemsee" >,
@@ -1093,6 +1123,11 @@ city-name-f45c89b65fcd := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bierbaum am Auersbach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-076b8a7b88aa := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bildstein" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bildstein" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-cf3d32e6d9e6 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bingen", "am", "Rhein" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bingen am Rhein" ],
@@ -1107,6 +1142,11 @@ city-name-4ddfec1208ff := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bissingen", "an", "der", "Teck" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bissingen an der Teck" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-f6793cd5d7e3 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Blumenstein" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Blumenstein" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-1597519d8423 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bobenheim", "am", "Berg" >,
@@ -1208,20 +1248,55 @@ city-name-d0e7ae9a4321 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Buch in Tirol" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-3965594bd9e1 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Buchbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Buchbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-6d3dbec2f7bc := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Buchberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Buchberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-13b61ca766d8 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Buchdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Buchdorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-b876cc1227d4 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Buchen", "in", "Odenwald" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Buchen in Odenwald" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-9ca710d6919b := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Buchheim" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Buchheim" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-04bcfa72d843 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Buchholz", "in", "der", "Nordheide" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Buchholz in der Nordheide" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-48b03d632522 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Burgberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Burgberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-7e64983dcc95 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Burgheim" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Burgheim" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-850d354c9f12 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Burgkirchen", "an", "der", "Alz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Burgkirchen an der Alz" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-9dfb4d42fb6a := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Busdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Busdorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-420543852eb8 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bächingen", "an", "der", "Brenz" >,
@@ -1298,6 +1373,11 @@ city-name-4de14445029e := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Deutsch Tschantschendorf" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-9a2e6a79baa8 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Dienstweiler" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Dienstweiler" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-f6df071cb45e := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Dienten", "am", "Hochkönig" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Dienten am Hochkönig" ],
@@ -1317,6 +1397,16 @@ city-name-cb2ad47af1a6 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Dillingen", "an", "der", "Donau" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Dillingen an der Donau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-a7071fc38629 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Dorfhain" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Dorfhain" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-4e949addb4d0 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Dorfheim" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Dorfheim" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-5eda05c79737 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Dörfl", "im", "Burgenland" >,
@@ -1348,10 +1438,50 @@ city-name-3a77d4701b62 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eggendorf im Traunkreis" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-0303e4a17c6a := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ehrenberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ehrenberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-b43d05da3904 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ehrenburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ehrenburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-b855e023b6f3 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ehrenhain" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ehrenhain" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-7970e1878307 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Eisbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eisbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-cc4c1ba6d539 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Eisdorf", "am", "Harz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eisdorf am Harz" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-4503e2dedd48 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Eisenbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eisenbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-e1bddf79e8b2 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Eisenburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eisenburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-d615ac3c5fe6 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Eisendorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eisendorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-b943ba438eff := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Eisenstadt" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eisenstadt" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-03c498f176b1 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "El", "Achir" >,
@@ -1463,6 +1593,11 @@ city-name-d0f63a0144ac := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Faak am See" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-78ddcfca2dba := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Fachbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Fachbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-1a1ad2ceb2c2 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Feistritz", "am", "Wechsel" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Feistritz am Wechsel" ],
@@ -1487,6 +1622,11 @@ city-name-b342b38bdcde := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Feld", "am", "See" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Feld am See" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-99598fad1d02 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Feldbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Feldbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-c9b2bdf094c7 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Feldkirchen", "an", "der", "Donau" >,
@@ -1522,6 +1662,31 @@ city-name-2a1c4f4a12da := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Frankfurt", "am", "Main" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Frankfurt am Main" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-5798b156fdaa := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Frauenau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Frauenau" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-7533f25e1161 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Frauenberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Frauenberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-95b5cdf17b66 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Frauenburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Frauenburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-dd495cf1c2df := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Frauendorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Frauendorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-1cd8ad856c95 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Frauenstein" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Frauenstein" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-5024f056df27 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Freiberg", "am", "Neckar" >,
@@ -1563,6 +1728,11 @@ city-name-f08a748b8e35 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Gars am Kamp" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-ef59947a277d := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gartenstadt" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Gartenstadt" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-ea70ea58194a := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Geislingen", "an", "der", "Steige" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Geislingen an der Steige" ],
@@ -1593,10 +1763,25 @@ city-name-d61fb2ca7352 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Gingen an der Fils" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-b5889ee941e9 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Glasau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Glasau" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-0d7e2b31316f := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gmund", "am", "Tegernsee" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Gmund am Tegernsee" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-c4c83d715584 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Goldau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Goldau" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-0eb994d8ff7e := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Goldbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Goldbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-3345ef1fb574 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Golling", "an", "der", "Salzach" >,
@@ -1913,6 +2098,11 @@ city-name-836cd5bb1c37 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Haag in Oberbayern" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-13066595cc84 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Haarbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Haarbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-6326eab1cb96 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hadersdorf", "am", "Kamp" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hadersdorf am Kamp" ],
@@ -2003,6 +2193,11 @@ city-name-3bb71403258e := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hausen am Tann" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-d033efb1175d := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hausweiler" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hausweiler" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-d4af3c5ad62d := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Heidenheim", "an", "der", "Brenz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Heidenheim an der Brenz" ],
@@ -2017,6 +2212,11 @@ city-name-1ff63c490270 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Heiligenkreuz", "im", "Lafnitztal" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Heiligenkreuz im Lafnitztal" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-e2b4d187225a := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Heimburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Heimburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-4e841ca17fcf := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Henndorf", "am", "Wallersee" >,
@@ -2038,10 +2238,20 @@ city-name-545bef6658bd := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Herxheim am Berg" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-4a5122181999 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Herzberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Herzberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-1df9ed924b74 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Herzberg", "am", "Harz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Herzberg am Harz" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-cb52e204cbed := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Herzfeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Herzfeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-f789518dbb7c := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hirschberg", "an", "der", "Bergstraße" >,
@@ -2122,6 +2332,11 @@ city-name-857b457e1d76 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hollersbach", "im", "Pinzgau" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hollersbach im Pinzgau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-9f30f76361fe := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Holzdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Holzdorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-cf5054de9b31 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Holzhausen", "an", "der", "Haide" >,
@@ -2223,6 +2438,11 @@ city-name-2a5b1e7696da := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kammern im Liesingtal" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-881a63a4cb8f := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kammerstein" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kammerstein" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-9733e704ca17 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kappel", "am", "Krappfeld" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kappel am Krappfeld" ],
@@ -2232,6 +2452,11 @@ city-name-737b36c13c86 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Katsch", "an", "der", "Mur" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Katsch an der Mur" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-488f94a0c9e6 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Katzenbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Katzenbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-fa6054ebc02a := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kell", "am", "See" >,
@@ -2538,6 +2763,11 @@ city-name-c574b8db4990 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kressbronn am Bodensee" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-a3fa346c0837 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kriegsfeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kriegsfeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-751602cbba57 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Krumau", "am", "Kamp" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Krumau am Kamp" ],
@@ -2572,6 +2802,11 @@ city-name-d78f8659ce1f := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Laa", "an", "der", "Thaya" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Laa an der Thaya" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-26d6787fd646 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ladendorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ladendorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-6b267365c3fe := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Laimbach", "am", "Ostrong" >,
@@ -2653,6 +2888,11 @@ city-name-213396b91cd8 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Limburg an der Lahn" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-46e726911007 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Lohnweiler" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Lohnweiler" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-bb803c411e22 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Lohr", "am", "Main" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Lohr am Main" ],
@@ -2707,6 +2947,11 @@ city-name-479ad79d2745 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Lutter", "am", "Barenberge" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Lutter am Barenberge" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-f7c9d598ed7c := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mailberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mailberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-fc2fa3d12337 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mannersdorf", "am", "Leithagebirge" >,
@@ -2923,6 +3168,11 @@ city-name-cddb5af36ef8 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Micheldorf in Oberösterreich" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-074eb877cac4 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mittelberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mittelberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-3bc7a36ba6b2 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mitterbach", "am", "Erlaufsee" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mitterbach am Erlaufsee" ],
@@ -2973,6 +3223,11 @@ city-name-357b7028f937 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Murnau am Staffelsee" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-8e798365b5fb := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mutterstadt" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mutterstadt" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-2c210c2217f8 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mörbisch", "am", "See" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mörbisch am See" ],
@@ -2998,6 +3253,11 @@ city-name-1c545dcb9157 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mühlheim an der Donau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-c59da51ec282 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Müllheim" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Müllheim" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-82691cdd940a := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Münchweiler", "am", "Klingbach" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Münchweiler am Klingbach" ],
@@ -3022,6 +3282,11 @@ city-name-1fae00a3a19b := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Nestelbach", "im", "Ilztal" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Nestelbach im Ilztal" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-909a5b2edc74 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Netzbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Netzbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-3e619ffcf8a6 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Neu", "Boltenhagen" >,
@@ -3458,6 +3723,11 @@ city-name-72a58722d84c := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ottnang am Hausruck" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-a79b134e0d90 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Parkstein" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Parkstein" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-2f2549568e60 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Peilstein", "im", "Mühlviertel" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Peilstein im Mühlviertel" ],
@@ -3498,6 +3768,11 @@ city-name-6f2f78e3179d := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Pischelsdorf in der Steiermark" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-436e39791483 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Plattenburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Plattenburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-f08fa554f794 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Plau", "am", "See" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Plau am See" ],
@@ -3512,6 +3787,16 @@ city-name-cb91e170904d := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Polling", "in", "Tirol" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Polling in Tirol" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-e7f9ffd94b45 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Postau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Postau" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-8003fd6315bf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Postfeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Postfeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-750a965dfdb0 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Prien", "am", "Chiemsee" >,
@@ -3593,6 +3878,16 @@ city-name-43ff5609c3a6 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Rabenstein an der Pielach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-e6e6cb63c96f := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Radfeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Radfeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-38435df0750b := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Radstadt" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Radstadt" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-5b8ee5183d43 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Rainbach", "im", "Mühlkreis" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Rainbach im Mühlkreis" ],
@@ -3612,6 +3907,11 @@ city-name-e8944f45744f := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ratsch", "an", "der", "Weinstraße" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ratsch an der Weinstraße" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-b2a5515c4670 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Raumbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Raumbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-dfdadfc201f8 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Redwitz", "an", "der", "Rodach" >,
@@ -3637,6 +3937,11 @@ city-name-62eab1a59b89 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Reichenbach", "an", "der", "Fils" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Reichenbach an der Fils" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-41029ff1ee06 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Reifenberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Reifenberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-4fc620f2b19d := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Reit", "im", "Winkl" >,
@@ -3947,6 +4252,11 @@ city-name-53cd7c5830a0 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "San", "Tung", "Chung", "Hang" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "San Tung Chung Hang" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-4ecf29a11b03 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Sandberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Sandberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-f173ad2b9935 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sankt", "Aegidi" >,
@@ -4628,6 +4938,11 @@ city-name-c10e5dd86182 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Santa Tecla" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-6a33c7702b16 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schattendorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schattendorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-2620750b26a0 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Scheffau", "am", "Tennengebirge" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Scheffau am Tennengebirge" ],
@@ -4643,10 +4958,30 @@ city-name-bca37465355f := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schiefling am See" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-5a19b62f67fb := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schiffdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schiffdorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-555574082b29 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schiffweiler" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schiffweiler" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-a93ce8dff4ee := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schlossberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schlossberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-7cad102f8d65 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schmiedefeld", "am", "Rennsteig" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schmiedefeld am Rennsteig" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-eddafe930138 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schneeberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schneeberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-bb4e941857e3 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schonach", "im", "Schwarzwald" >,
@@ -4662,6 +4997,11 @@ city-name-145a09b89df7 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schulenberg", "im", "Oberharz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schulenberg im Oberharz" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-2589a1d80a40 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schutzbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schutzbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-19285b0d9816 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schwalbach", "am", "Taunus" >,
@@ -4743,6 +5083,26 @@ city-name-ef389cb08b47 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schützen am Gebirge" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-0110df815f24 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Seeberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Seeberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-e4c591fab1dc := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Seeburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Seeburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-6ca71c463c47 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Seedorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Seedorf" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-1b1c7cb873b0 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Seefeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Seefeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-20d2346d9f88 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Seefeld", "in", "Tirol" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Seefeld in Tirol" ],
@@ -4763,10 +5123,20 @@ city-name-c7c1a6f5ee43 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Seibersdorf am Hammerwald" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-727e19193f50 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Seitenberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Seitenberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-0cc40156bc99 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Siegendorf", "im", "Burgenland" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Siegendorf im Burgenland" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-c2134088d4c9 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Silbertal" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Silbertal" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-fd829ae31dc8 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sils", "im", "Domleschg" >,
@@ -4788,6 +5158,11 @@ city-name-3f8b98cc8791 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Sohland am Rotstein" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-a1eddc9b150c := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Sommerau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Sommerau" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-900f8dc07e25 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sonnberg", "im", "Mühlkreis" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Sonnberg im Mühlkreis" ],
@@ -4797,6 +5172,11 @@ city-name-b85edc4eae20 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sontheim", "an", "der", "Brenz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Sontheim an der Brenz" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-edaa01a658e4 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Spielfeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Spielfeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-cdc3c4f1bda0 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Spital", "am", "Pyhrn" >,
@@ -4903,6 +5283,11 @@ city-name-4c42ea92d3e7 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stetten am Kalten Markt" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-b03955e00585 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Steuerberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Steuerberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-cb20a7e3d15a := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stockstadt", "am", "Main" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stockstadt am Main" ],
@@ -4927,6 +5312,11 @@ city-name-1637b32f0e4d := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Straß", "in", "Steiermark" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Straß in Steiermark" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-cac12990835a := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Stromberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stromberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-1159ed2eb22e := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stötten", "am", "Auerberg" >,
@@ -5103,6 +5493,16 @@ city-name-cc34f7e33407 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Waging am See" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-fb413263d96d := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wahlbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wahlbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-e0d0dfe1dd14 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wahlheim" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wahlheim" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-83c8ca0e93b0 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Waidhofen", "an", "der", "Ybbs" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Waidhofen an der Ybbs" ],
@@ -5123,6 +5523,16 @@ city-name-f6d02ecfd931 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wald im Pinzgau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-cc51f9080e46 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Waldau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Waldau" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-c012a724033d := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Waldburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Waldburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-969d5cf74ad9 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Waldhausen", "im", "Strudengau" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Waldhausen im Strudengau" ],
@@ -5137,6 +5547,11 @@ city-name-4129c122fcd6 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Waldkirchen", "an", "der", "Thaya" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Waldkirchen an der Thaya" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-e046c26ae23e := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Waldweiler" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Waldweiler" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-362893fbffa1 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wallern", "an", "der", "Trattnach" >,
@@ -5157,6 +5572,11 @@ city-name-734648d637b3 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wartberg", "an", "der", "Krems" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wartberg an der Krems" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-96e9a99f9cdf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wasserburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wasserburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-0a78629c92e1 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wasserburg", "am", "Inn" >,
@@ -5187,6 +5607,16 @@ city-name-e0a25492d621 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Weilheim", "an", "der", "Teck" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Weilheim an der Teck" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-4ae7b04debea := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Weinbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Weinbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-a1685200aa96 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Weinburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Weinburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-c52e8f14ff6b := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Weinburg", "am", "Saßbach" >,
@@ -5293,10 +5723,30 @@ city-name-dfe4348f4577 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wimpassing im Schwarzatale" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-7a9434feaba6 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Windberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Windberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-099b0e9ebd9d := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Winden", "am", "See" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Winden am See" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-b0d0b9d9a186 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Winterbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Winterbach" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-c12004a276bd := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Winterburg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Winterburg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-f80d4c1dc3b5 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Winterfeld" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Winterfeld" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-80953d1e1df5 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wolfpassing", "an", "der", "Hochleithen" >,
@@ -5313,10 +5763,20 @@ city-name-98804068ee12 := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wolfsegg am Hausruck" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+city-name-309dd69ac73d := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wolkenstein" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wolkenstein" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 city-name-447d87c46ffc := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wolkersdorf", "im", "Weinviertel" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wolkersdorf im Weinviertel" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-3b223020b041 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wörterberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wörterberg" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-020abccbcfe0 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wörth", "am", "Main" >,
@@ -5352,6 +5812,11 @@ city-name-96d3ec4d34f9 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zarrentin", "am", "Schaalsee" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Zarrentin am Schaalsee" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ], [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+city-name-1ba1a17313d9 := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zeithain" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Zeithain" ],
+   SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 city-name-ec702d23c7c6 := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zell", "am", "Main" >,

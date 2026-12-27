@@ -77,6 +77,41 @@ strict_case_title_initial_tmr := token_case_tmt &
               +ID #id, +FROM #from, +TO #to ] >,
   +POSITION "C1<I1<C2, O1@I1" ].
 
+;; Within a quoted work the subtitle may have its own initial.
+;; Require material on both sides of the dash within quote boundaries.
+;; Matching pairs and the two citation forms are checked in the grammar.
+strict_case_subtitle_initial_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[–—-]$ ], [ +FORM ^[„“»«＂]$ ], [ +FORM ^[“”»«＂]$ ] >,
+  +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "C2<<C1, C1<I1, I1<<C3, O1@I1" ].
+
+;; A dash can separate a short place name from a complete news sentence.
+;; Restrict the new onset to an initial name-shaped string. A lower-case
+;; continuation remains available to ordinary parentheticals only.
+strict_case_medial_dash_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[[:lower:]].*$ ] >,
+  +INPUT < [ +FORM ^[–—-]$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL -, +TAG-ONSET -, +REPORT-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "I1<C1, O1@I1" ].
+
+strict_case_dateline_initial_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[[:upper:]][[:alpha:]]+$ ], [ +FORM ^[–—-]$ ] >,
+  +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "^<C1, C1<C2, C2<I1, O1@I1" ].
+
+strict_case_two_word_dateline_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[[:upper:]][[:alpha:]]+$ ], [ +FORM ^[[:upper:]][[:alpha:]]+$ ],
+             [ +FORM ^[–—-]$ ] >,
+  +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "^<C1, C1<C2, C2<C3, C3<I1, O1@I1" ].
+
 strict_case_report_initial_tmr := token_case_tmt &
 [ +CONTEXT < [ +FORM ":" ] >,
   +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,

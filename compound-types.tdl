@@ -16,9 +16,8 @@ compound-stem-lrule := nominal-join-lrule &
 hyphen-join-lrule := nominal-join-lrule &
   [ TOKENS.+LIST < [ +CLASS alphanumeric ] > ].
 
-nominal-join-lrule := lexical-sign & spell-lrule & basic-punct-lrule & constr-type &
+headed-join-lrule := lexical-sign & spell-lrule & basic-punct-lrule & constr-type &
   [ NEEDS-AFFIX +, SIGNPUNCT no_sign_punct,
-    --NN-SITE hook_min & [ LTOP #left, INDEX #y ],
     TOKENS.+LIST < [ +TRAIT native_trait ] >,
     LR #lr & [ LR_INFLECTED #checked, U #umlaut ],
     MORPH <! [ HEAD #mh, STEM #st, --STEM #st ] !>,
@@ -28,15 +27,9 @@ nominal-join-lrule := lexical-sign & spell-lrule & basic-punct-lrule & constr-ty
               CONT [ MODCONT #mc, KEY #key, HOOK #hook,
                      RELS [ LIST #rels, LAST #rend ],
                      HCONS [ LIST #hcs, LAST #hend ] ] ] ],
-    C-CONT [ RELS [ LIST #in & < [ PRED "compound_rel", LBL #lbl,
-                                    ARG0 event & [ E no_tam ], ARG1 #x, ARG2 #y ],
-                                  reg-nom-rel & [ LBL #left, ARG0 #y ],
-                                  [ PRED "udef_q_rel", ARG0 #y, RSTR #r ] . #rend >,
-                    LAST #rend ],
-             HCONS [ LIST #hin & < qeq & [ HARG #r, LARG #left ] . #hend >,
-                     LAST #hend ] ],
+    C-CONT [ RELS [ LIST #in, LAST #rend ], HCONS [ LIST #hin, LAST #hend ] ],
     ARGS < stem-or-lex-sign &
-      [ --NN-SITE hook_min & [ LTOP #lbl, INDEX #x ],
+      [ --NN-SITE hook_min,
         LR #lr, MORPH <! [ HEAD #mh ] !>,
         SYNSEM noun-synsem &
          [ LKEYS #keys & [ MCLASS nclass & [ U #umlaut, --JOIN-AFTER #checked ] ], LEX #lex, LEX-COMPLETE #complete, NONLOC #nl, QUE #que,
@@ -45,6 +38,26 @@ nominal-join-lrule := lexical-sign & spell-lrule & basic-punct-lrule & constr-ty
                         HOOK #hook,
                         RELS [ LIST #rels, LAST #in ],
                         HCONS [ LIST #hcs, LAST #hin ] ] ] ] ] > ].
+
+nominal-join-lrule := headed-join-lrule &
+  [ --NN-SITE hook_min & [ LTOP #left, INDEX #y ],
+    ARGS.FIRST.--NN-SITE [ LTOP #lbl, INDEX #x ],
+    C-CONT [ RELS [ LIST #in & < [ PRED "compound_rel", LBL #lbl,
+                                    ARG0 event & [ E no_tam ], ARG1 #x, ARG2 #y ],
+                                  reg-nom-rel & [ LBL #left, ARG0 #y ],
+                                  [ PRED "udef_q_rel", ARG0 #y, RSTR #r ] . #rend >,
+                    LAST #rend ],
+             HCONS [ LIST #hin & < qeq & [ HARG #r, LARG #left ] . #hend >,
+                     LAST #hend ] ] ].
+
+;;; A bound property modifies the exposed nominal index. It neither
+;;; introduces a second referent nor opens a new nominal join site.
+property-join-lrule := headed-join-lrule &
+  [ TOKENS.+LIST < [ +CLASS alphabetic ] >,
+    --NN-SITE closed-join-site,
+    ARGS.FIRST.--NN-SITE [ LTOP #lbl, INDEX #x ],
+    C-CONT [ RELS <! isect_adj_rel & [ LBL #lbl, ARG0 event & [ E no_tam ], ARG1 #x ] !>,
+             HCONS <! !> ] ].
 
 ;;; A non-productive diagnostic. The ordinary nominal inflection rules
 ;;; check the right stem. The filter removes this edge before syntax.
@@ -131,3 +144,10 @@ shared-compound-rule := grammar-rule &
                      CONT [ MODCONT #mc, KEY #key & reg-nom-rel & [ LBL #lbl ],
                             HOOK #hook & [ INDEX #head ],
                             RELS [ LIST #rels, LAST #in ], HCONS [ LIST #hcs, LAST #hin ] ] ] ] ] > ].
+
+;;; The right to a shared determiner does not depend on whether the
+;;; noun is lexical or a compound. Keep each nominal semantics.
+article-sharing-count := shared-article-member & count-noun-synsem.
+article-sharing-mass := shared-article-member & mass-noun-synsem.
+article-sharing-compound := shared-article-member & compound-noun-synsem.
+article-sharing-quantity := shared-article-member & quantity-alternating-synsem.

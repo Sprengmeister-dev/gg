@@ -1422,6 +1422,14 @@ nn-schluss_infl_rule :=
 %prefix (* schluss)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schluss_n_rel" ].
 
+nn-orts_infl_rule :=
+%prefix (* orts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ort_n_rel" ].
+
+nn-schneefall_infl_rule :=
+%prefix (* schneefall)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schneefall_n_rel" ].
+
 nn-schnee_infl_rule :=
 %prefix (* schnee)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schnee_n_rel" ].
@@ -2143,3 +2151,3945 @@ nn-hyph-download_infl_rule :=
 nn-hyph-upload_infl_rule :=
 %prefix (* upload-)
  hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_upload_n_rel" ].
+
+;;; Bound property stems. Not the independent sports nouns.
+nn-einzel_infl_rule :=
+%prefix (* einzel)
+ property-join-lrule & [ C-CONT.RELS.LIST.FIRST.PRED "_einzeln_a_rel" ].
+
+nn-doppel_infl_rule :=
+%prefix (* doppel)
+ property-join-lrule & [ C-CONT.RELS.LIST.FIRST.PRED "_doppelt_a_rel" ].
+
+;;; Independently attested zero-link first members.
+nn-abfall_infl_rule :=
+%prefix (* abfall)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abfall_n_rel" ].
+
+nn-abschluss_infl_rule :=
+%prefix (* abschluss)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abschluss_n_rel" ].
+
+nn-abwehr_infl_rule :=
+%prefix (* abwehr)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abwehr_n_rel" ].
+
+nn-alkohol_infl_rule :=
+%prefix (* alkohol)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_alkohol_n_rel" ].
+
+nn-ampel_infl_rule :=
+%prefix (* ampel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ampel_n_rel" ].
+
+nn-architektur_infl_rule :=
+%prefix (* architektur)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_architektur_n_rel" ].
+
+nn-atem_infl_rule :=
+%prefix (* atem)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_atem_n_rel" ].
+
+nn-autobahn_infl_rule :=
+%prefix (* autobahn)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_autobahn_n_rel" ].
+
+nn-ball_infl_rule :=
+%prefix (* ball)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ball_n_rel" ].
+
+nn-beton_infl_rule :=
+%prefix (* beton)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beton-substance_n_rel" ].
+
+nn-bier_infl_rule :=
+%prefix (* bier)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bier_n_rel" ].
+
+nn-boom_infl_rule :=
+%prefix (* boom)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_boom_n_rel" ].
+
+nn-brand_infl_rule :=
+%prefix (* brand)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_brand_n_rel" ].
+
+nn-brust_infl_rule :=
+%prefix (* brust)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_brust_n_rel" ].
+
+nn-budget_infl_rule :=
+%prefix (* budget)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_budget_n_rel" ].
+
+nn-bundesliga_infl_rule :=
+%prefix (* bundesliga)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bundesliga_n_rel" ].
+
+nn-burg_infl_rule :=
+%prefix (* burg)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_burg_n_rel" ].
+
+nn-chip_infl_rule :=
+%prefix (* chip)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Chip_n_rel" ].
+
+nn-chor_infl_rule :=
+%prefix (* chor)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_chor_n_rel" ].
+
+nn-club_infl_rule :=
+%prefix (* club)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_club_n_rel" ].
+
+nn-dauer_infl_rule :=
+%prefix (* dauer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dauer_n_rel" ].
+
+nn-erdgas_infl_rule :=
+%prefix (* erdgas)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erdgas_n_rel" ].
+
+nn-event_infl_rule :=
+%prefix (* event)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_event_n_rel" ].
+
+nn-fahrer_infl_rule :=
+%prefix (* fahrer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fahrer_n_rel" ].
+
+nn-feuerwehr_infl_rule :=
+%prefix (* feuerwehr)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_feuerwehr_n_rel" ].
+
+nn-fitness_infl_rule :=
+%prefix (* fitness)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fitness_n_rel" ].
+
+nn-fleisch_infl_rule :=
+%prefix (* fleisch)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fleisch_n_rel" ].
+
+nn-flucht_infl_rule :=
+%prefix (* flucht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_flucht_n_rel" ].
+
+nn-flughafen_infl_rule :=
+%prefix (* flughafen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_flughafen_n_rel" ].
+
+nn-futter_infl_rule :=
+%prefix (* futter)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_futter_n_rel" ].
+
+nn-gold_infl_rule :=
+%prefix (* gold)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gold_n_rel" ].
+
+nn-golf_infl_rule :=
+%prefix (* golf)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_golf_n_rel" ].
+
+nn-hafen_infl_rule :=
+%prefix (* hafen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hafen_n_rel" ].
+
+nn-heim_infl_rule :=
+%prefix (* heim)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_heim_n_rel" ].
+
+nn-hirn_infl_rule :=
+%prefix (* hirn)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hirn_n_rel" ].
+
+nn-hobby_infl_rule :=
+%prefix (* hobby)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hobby_n_rel" ].
+
+nn-infrastruktur_infl_rule :=
+%prefix (* infrastruktur)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_infrastruktur_n_rel" ].
+
+nn-jazz_infl_rule :=
+%prefix (* jazz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_jazz_n_rel" ].
+
+nn-kader_infl_rule :=
+%prefix (* kader)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kader_n_rel" ].
+
+nn-kaiser_infl_rule :=
+%prefix (* kaiser)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kaiser_n_rel" ].
+
+nn-kamera_infl_rule :=
+%prefix (* kamera)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kamera_n_rel" ].
+
+nn-kammer_infl_rule :=
+%prefix (* kammer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kammer_n_rel" ].
+
+nn-kanal_infl_rule :=
+%prefix (* kanal)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kanal_n_rel" ].
+
+nn-kindergarten_infl_rule :=
+%prefix (* kindergarten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kindergarten_n_rel" ].
+
+nn-klang_infl_rule :=
+%prefix (* klang)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klang_n_rel" ].
+
+nn-klavier_infl_rule :=
+%prefix (* klavier)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klavier_n_rel" ].
+
+nn-klimaschutz_infl_rule :=
+%prefix (* klimaschutz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klimaschutz_n_rel" ].
+
+nn-klinik_infl_rule :=
+%prefix (* klinik)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klinik_n_rel" ].
+
+nn-kloster_infl_rule :=
+%prefix (* kloster)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kloster_n_rel" ].
+
+nn-klub_infl_rule :=
+%prefix (* klub)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klub_n_rel" ].
+
+nn-knochen_infl_rule :=
+%prefix (* knochen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_knochen_n_rel" ].
+
+nn-konjunktur_infl_rule :=
+%prefix (* konjunktur)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konjunktur_n_rel" ].
+
+nn-konsum_infl_rule :=
+%prefix (* konsum)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konsum_n_rel" ].
+
+nn-kontakt_infl_rule :=
+%prefix (* kontakt)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kontakt_n_rel" ].
+
+nn-kraft_infl_rule :=
+%prefix (* kraft)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kraft-n_n_rel" ].
+
+nn-krebs_infl_rule :=
+%prefix (* krebs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_krebs_n_rel" ].
+
+nn-kunststoff_infl_rule :=
+%prefix (* kunststoff)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kunststoff_n_rel" ].
+
+nn-kupfer_infl_rule :=
+%prefix (* kupfer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Kupfer_n_rel" ].
+
+nn-labor_infl_rule :=
+%prefix (* labor)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_labor_n_rel" ].
+
+nn-leder_infl_rule :=
+%prefix (* leder)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_leder_n_rel" ].
+
+nn-liga_infl_rule :=
+%prefix (* liga)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_liga_n_rel" ].
+
+nn-logistik_infl_rule :=
+%prefix (* logistik)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_logistik_n_rel" ].
+
+nn-marketing_infl_rule :=
+%prefix (* marketing)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_marketing_n_rel" ].
+
+nn-material_infl_rule :=
+%prefix (* material)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_material_n_rel" ].
+
+nn-medizin_infl_rule :=
+%prefix (* medizin)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_medizin_n_rel" ].
+
+nn-mitarbeiter_infl_rule :=
+%prefix (* mitarbeiter)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mitarbeiter_n_rel" ].
+
+nn-modell_infl_rule :=
+%prefix (* modell)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_modell_n_rel" ].
+
+nn-mond_infl_rule :=
+%prefix (* mond)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mond_n_rel" ].
+
+nn-mord_infl_rule :=
+%prefix (* mord)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mord_n_rel" ].
+
+nn-motorrad_infl_rule :=
+%prefix (* motorrad)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_motorrad_n_rel" ].
+
+nn-muskel_infl_rule :=
+%prefix (* muskel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Muskel_n_rel" ].
+
+nn-nachwuchs_infl_rule :=
+%prefix (* nachwuchs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nachwuchs_n_rel" ].
+
+nn-naturschutz_infl_rule :=
+%prefix (* naturschutz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_naturschutz_n_rel" ].
+
+nn-netzwerk_infl_rule :=
+%prefix (* netzwerk)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_netzwerk_n_rel" ].
+
+nn-notfall_infl_rule :=
+%prefix (* notfall)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_notfall_n_rel" ].
+
+nn-orchester_infl_rule :=
+%prefix (* orchester)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_orchester_n_rel" ].
+
+nn-partner_infl_rule :=
+%prefix (* partner)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_partner_n_rel" ].
+
+nn-party_infl_rule :=
+%prefix (* party)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_party_n_rel" ].
+
+nn-pflicht_infl_rule :=
+%prefix (* pflicht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pflicht_n_rel" ].
+
+nn-pokal_infl_rule :=
+%prefix (* pokal)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pokal_n_rel" ].
+
+nn-profi_infl_rule :=
+%prefix (* profi)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_profi_n_rel" ].
+
+nn-protest_infl_rule :=
+%prefix (* protest)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_protest_n_rel" ].
+
+nn-rathaus_infl_rule :=
+%prefix (* rathaus)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rathaus_n_rel" ].
+
+nn-reifen_infl_rule :=
+%prefix (* reifen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reifen_n_rel" ].
+
+nn-ring_infl_rule :=
+%prefix (* ring)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ring_n_rel" ].
+
+nn-rohstoff_infl_rule :=
+%prefix (* rohstoff)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rohstoff_n_rel" ].
+
+nn-rundfunk_infl_rule :=
+%prefix (* rundfunk)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rundfunk_n_rel" ].
+
+nn-saison_infl_rule :=
+%prefix (* saison)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_saison_n_rel" ].
+
+nn-schatten_infl_rule :=
+%prefix (* schatten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schatten_n_rel" ].
+
+nn-schloss_infl_rule :=
+%prefix (* schloss)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schloss_n_rel" ].
+
+nn-schlüssel_infl_rule :=
+%prefix (* schlüssel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schlüssel_n_rel" ].
+
+nn-show_infl_rule :=
+%prefix (* show)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_show_n_rel" ].
+
+nn-sieger_infl_rule :=
+%prefix (* sieger)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sieger_n_rel" ].
+
+nn-silber_infl_rule :=
+%prefix (* silber)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_silber_n_rel" ].
+
+nn-sitz_infl_rule :=
+%prefix (* sitz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sitz_n_rel" ].
+
+nn-stadion_infl_rule :=
+%prefix (* stadion)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stadion_n_rel" ].
+
+nn-standort_infl_rule :=
+%prefix (* standort)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_standort_n_rel" ].
+
+nn-stern_infl_rule :=
+%prefix (* stern)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stern_n_rel" ].
+
+nn-sturm_infl_rule :=
+%prefix (* sturm)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sturm_n_rel" ].
+
+nn-tank_infl_rule :=
+%prefix (* tank)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tank_n_rel" ].
+
+nn-tanz_infl_rule :=
+%prefix (* tanz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tanz_n_rel" ].
+
+nn-team_infl_rule :=
+%prefix (* team)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_team_n_rel" ].
+
+nn-technik_infl_rule :=
+%prefix (* technik)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_technik_n_rel" ].
+
+nn-temperatur_infl_rule :=
+%prefix (* temperatur)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_temperatur_n_rel" ].
+
+nn-terror_infl_rule :=
+%prefix (* terror)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_terror_n_rel" ].
+
+nn-titel_infl_rule :=
+%prefix (* titel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_titel_n_rel" ].
+
+nn-trainer_infl_rule :=
+%prefix (* trainer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_trainer_n_rel" ].
+
+nn-transfer_infl_rule :=
+%prefix (* transfer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_transfer_n_rel" ].
+
+nn-trauer_infl_rule :=
+%prefix (* trauer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_trauer_n_rel" ].
+
+nn-trend_infl_rule :=
+%prefix (* trend)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_trend_n_rel" ].
+
+nn-tunnel_infl_rule :=
+%prefix (* tunnel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tunnel_n_rel" ].
+
+nn-turnier_infl_rule :=
+%prefix (* turnier)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_turnier_n_rel" ].
+
+nn-unfall_infl_rule :=
+%prefix (* unfall)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_unfall_n_rel" ].
+
+nn-virus_infl_rule :=
+%prefix (* virus)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_virus_n_rel" ].
+
+nn-wahlkampf_infl_rule :=
+%prefix (* wahlkampf)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wahlkampf_n_rel" ].
+
+nn-weltraum_infl_rule :=
+%prefix (* weltraum)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Weltraum_n_rel" ].
+
+nn-wert_infl_rule :=
+%prefix (* wert)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wert_n_rel" ].
+
+nn-wettkampf_infl_rule :=
+%prefix (* wettkampf)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wettkampf_n_rel" ].
+
+nn-wohnheim_infl_rule :=
+%prefix (* wohnheim)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wohnheim_n_rel" ].
+
+nn-wunsch_infl_rule :=
+%prefix (* wunsch)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wunsch_n_rel" ].
+
+nn-zirkus_infl_rule :=
+%prefix (* zirkus)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zirkus_n_rel" ].
+
+nn-zoll_infl_rule :=
+%prefix (* zoll)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zoll_n_rel" ].
+
+nn-zucker_infl_rule :=
+%prefix (* zucker)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zucker_n_rel" ].
+
+nn-zuschauer_infl_rule :=
+%prefix (* zuschauer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zuschauer_n_rel" ].
+
+;;; Additional nominal combining forms from scripts/nominal_families.py.
+
+nn-abgaben_infl_rule :=
+%prefix (* abgaben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abgabe_n_rel" ].
+
+nn-abschieds_infl_rule :=
+%prefix (* abschieds)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abschied_n_rel" ].
+
+nn-abstiegs_infl_rule :=
+%prefix (* abstiegs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abstieg_n_rel" ].
+
+nn-abwasser_infl_rule :=
+%prefix (* abwasser)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abwasser_n_rel" ].
+
+nn-affen_infl_rule :=
+%prefix (* affen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_affe_n_rel" ].
+
+nn-akten_infl_rule :=
+%prefix (* akten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_akte_n_rel" ].
+
+nn-aktionärs_infl_rule :=
+%prefix (* aktionärs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aktionär_n_rel" ].
+
+nn-alarm_infl_rule :=
+%prefix (* alarm)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_alarm_n_rel" ].
+
+nn-algen_infl_rule :=
+%prefix (* algen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Alge_n_rel" ].
+
+nn-alltags_infl_rule :=
+%prefix (* alltags)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_alltag_n_rel" ].
+
+nn-aluminium_infl_rule :=
+%prefix (* aluminium)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aluminium_n_rel" ].
+
+nn-ameisen_infl_rule :=
+%prefix (* ameisen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ameise_n_rel" ].
+
+nn-analysten_infl_rule :=
+%prefix (* analysten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_analyst_n_rel" ].
+
+nn-anlage_infl_rule :=
+%prefix (* anlage)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anlage_n_rel" ].
+
+nn-anschluss_infl_rule :=
+%prefix (* anschluss)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anschluss_n_rel" ].
+
+nn-antrags_infl_rule :=
+%prefix (* antrags)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_antrag_n_rel" ].
+
+nn-antriebs_infl_rule :=
+%prefix (* antriebs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_antrieb_n_rel" ].
+
+nn-anwalts_infl_rule :=
+%prefix (* anwalts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anwalt_n_rel" ].
+
+nn-anzeigen_infl_rule :=
+%prefix (* anzeigen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anzeige_n_rel" ].
+
+nn-apotheken_infl_rule :=
+%prefix (* apotheken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_apotheke_n_rel" ].
+
+nn-architekten_infl_rule :=
+%prefix (* architekten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_architekt_n_rel" ].
+
+nn-armee_infl_rule :=
+%prefix (* armee)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_armee_n_rel" ].
+
+nn-athleten_infl_rule :=
+%prefix (* athleten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_athlet_n_rel" ].
+
+nn-atomwaffen_infl_rule :=
+%prefix (* atomwaffen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Atomwaffe_n_rel" ].
+
+nn-audio_infl_rule :=
+%prefix (* audio)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_audio_n_rel" ].
+
+nn-aufbau_infl_rule :=
+%prefix (* aufbau)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aufbau_n_rel" ].
+
+nn-aufnahme_infl_rule :=
+%prefix (* aufnahme)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aufnahme_n_rel" ].
+
+nn-aufstiegs_infl_rule :=
+%prefix (* aufstiegs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aufstieg_n_rel" ].
+
+nn-auftakt_infl_rule :=
+%prefix (* auftakt)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_auftakt_n_rel" ].
+
+nn-augen_infl_rule :=
+%prefix (* augen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_auge_n_rel" ].
+
+nn-ausbau_infl_rule :=
+%prefix (* ausbau)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausbau_n_rel" ].
+
+nn-ausflugs_infl_rule :=
+%prefix (* ausflugs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausflug_n_rel" ].
+
+nn-ausgaben_infl_rule :=
+%prefix (* ausgaben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausgabe_n_rel" ].
+
+nn-ausgangs_infl_rule :=
+%prefix (* ausgangs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausgang_n_rel" ].
+
+nn-ausgleichs_infl_rule :=
+%prefix (* ausgleichs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausgleich_n_rel" ].
+
+nn-ausnahme_infl_rule :=
+%prefix (* ausnahme)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausnahme_n_rel" ].
+
+nn-ausstiegs_infl_rule :=
+%prefix (* ausstiegs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausstieg_n_rel" ].
+
+nn-autoren_infl_rule :=
+%prefix (* autoren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_autor_n_rel" ].
+
+nn-bananen_infl_rule :=
+%prefix (* bananen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Banane_n_rel" ].
+
+nn-barock_infl_rule :=
+%prefix (* barock)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_barock_n_rel" ].
+
+nn-basketball_infl_rule :=
+%prefix (* basketball)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_basketball_n_rel" ].
+
+nn-batterie_infl_rule :=
+%prefix (* batterie)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_batterie_n_rel" ].
+
+nn-bauch_infl_rule :=
+%prefix (* bauch)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bauch_n_rel" ].
+
+nn-bedarfs_infl_rule :=
+%prefix (* bedarfs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bedarf_n_rel" ].
+
+nn-befehls_infl_rule :=
+%prefix (* befehls)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_befehl_n_rel" ].
+
+nn-behörden_infl_rule :=
+%prefix (* behörden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_behörde_n_rel" ].
+
+nn-beitritts_infl_rule :=
+%prefix (* beitritts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beitritt_n_rel" ].
+
+nn-bergbau_infl_rule :=
+%prefix (* bergbau)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bergbau_n_rel" ].
+
+nn-berichts_infl_rule :=
+%prefix (* berichts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bericht_n_rel" ].
+
+nn-bestands_infl_rule :=
+%prefix (* bestands)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bestand_n_rel" ].
+
+nn-besuchs_infl_rule :=
+%prefix (* besuchs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_besuch_n_rel" ].
+
+nn-betrugs_infl_rule :=
+%prefix (* betrugs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_betrug_n_rel" ].
+
+nn-beweis_infl_rule :=
+%prefix (* beweis)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beweis_n_rel" ].
+
+nn-bewusstseins_infl_rule :=
+%prefix (* bewusstseins)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bewusstsein_n_rel" ].
+
+nn-bezugs_infl_rule :=
+%prefix (* bezugs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bezug_n_rel" ].
+
+nn-block_infl_rule :=
+%prefix (* block)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_block_n_rel" ].
+
+nn-blüten_infl_rule :=
+%prefix (* blüten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_blüte_n_rel" ].
+
+nn-bomben_infl_rule :=
+%prefix (* bomben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bombe_n_rel" ].
+
+nn-boots_infl_rule :=
+%prefix (* boots)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_boot_n_rel" ].
+
+nn-brennstoffzellen_infl_rule :=
+%prefix (* brennstoffzellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_brennstoffzelle_n_rel" ].
+
+nn-brillen_infl_rule :=
+%prefix (* brillen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_brille_n_rel" ].
+
+nn-brunnen_infl_rule :=
+%prefix (* brunnen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_brunnen_n_rel" ].
+
+nn-brücken_infl_rule :=
+%prefix (* brücken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_brücke_n_rel" ].
+
+nn-bundesrats_infl_rule :=
+%prefix (* bundesrats)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bundesrat_n_rel" ].
+
+nn-bundestags_infl_rule :=
+%prefix (* bundestags)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bundestag_n_rel" ].
+
+nn-bühnen_infl_rule :=
+%prefix (* bühnen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bühne_n_rel" ].
+
+nn-bündnis_infl_rule :=
+%prefix (* bündnis)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bündnis_n_rel" ].
+
+nn-camping_infl_rule :=
+%prefix (* camping)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_camping_n_rel" ].
+
+nn-chancen_infl_rule :=
+%prefix (* chancen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_chance_n_rel" ].
+
+nn-city_infl_rule :=
+%prefix (* city)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_city_n_rel" ].
+
+nn-comic_infl_rule :=
+%prefix (* comic)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_comic_n_rel" ].
+
+nn-container_infl_rule :=
+%prefix (* container)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_container_n_rel" ].
+
+nn-damen_infl_rule :=
+%prefix (* damen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dame_n_rel" ].
+
+nn-darlehens_infl_rule :=
+%prefix (* darlehens)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_darlehen_n_rel" ].
+
+nn-darm_infl_rule :=
+%prefix (* darm)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_darm_n_rel" ].
+
+nn-datenschutz_infl_rule :=
+%prefix (* datenschutz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_datenschutz_n_rel" ].
+
+nn-debatten_infl_rule :=
+%prefix (* debatten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_debatte_n_rel" ].
+
+nn-design_infl_rule :=
+%prefix (* design)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_design_n_rel" ].
+
+nn-detail_infl_rule :=
+%prefix (* detail)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_detail_n_rel" ].
+
+nn-dialog_infl_rule :=
+%prefix (* dialog)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dialog_n_rel" ].
+
+nn-dosen_infl_rule :=
+%prefix (* dosen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Dose_n_rel" ].
+
+nn-dschungel_infl_rule :=
+%prefix (* dschungel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dschungel_n_rel" ].
+
+nn-durchgangs_infl_rule :=
+%prefix (* durchgangs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_durchgang_n_rel" ].
+
+nn-durchschnitts_infl_rule :=
+%prefix (* durchschnitts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_durchschnitt_n_rel" ].
+
+nn-ehrenamts_infl_rule :=
+%prefix (* ehrenamts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ehrenamt_n_rel" ].
+
+nn-eigentums_infl_rule :=
+%prefix (* eigentums)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_eigentum_n_rel" ].
+
+nn-einbruchs_infl_rule :=
+%prefix (* einbruchs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einbruch_n_rel" ].
+
+nn-eingangs_infl_rule :=
+%prefix (* eingangs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_eingang_n_rel" ].
+
+nn-einstiegs_infl_rule :=
+%prefix (* einstiegs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einstieg_n_rel" ].
+
+nn-eintritts_infl_rule :=
+%prefix (* eintritts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_eintritt_n_rel" ].
+
+nn-einzelhandels_infl_rule :=
+%prefix (* einzelhandels)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einzelhandel_n_rel" ].
+
+nn-eishockey_infl_rule :=
+%prefix (* eishockey)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_eishockey_n_rel" ].
+
+nn-elefanten_infl_rule :=
+%prefix (* elefanten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_elefant_n_rel" ].
+
+nn-elektronik_infl_rule :=
+%prefix (* elektronik)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_elektronik_n_rel" ].
+
+nn-empfangs_infl_rule :=
+%prefix (* empfangs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_empfang_n_rel" ].
+
+nn-energiepreis_infl_rule :=
+%prefix (* energiepreis)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Energiepreis_n_rel" ].
+
+nn-engels_infl_rule :=
+%prefix (* engels)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_engel_n_rel" ].
+
+nn-enten_infl_rule :=
+%prefix (* enten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ente_n_rel" ].
+
+nn-ergebnis_infl_rule :=
+%prefix (* ergebnis)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ergebnis_n_rel" ].
+
+nn-erlebnis_infl_rule :=
+%prefix (* erlebnis)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erlebnis_n_rel" ].
+
+nn-ernte_infl_rule :=
+%prefix (* ernte)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ernte_n_rel" ].
+
+nn-ertrags_infl_rule :=
+%prefix (* ertrags)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ertrag_n_rel" ].
+
+nn-erwerbs_infl_rule :=
+%prefix (* erwerbs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erwerb_n_rel" ].
+
+nn-experten_infl_rule :=
+%prefix (* experten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_experte_n_rel" ].
+
+nn-fahnen_infl_rule :=
+%prefix (* fahnen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fahne_n_rel" ].
+
+nn-fahrbahn_infl_rule :=
+%prefix (* fahrbahn)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Fahrbahn_n_rel" ].
+
+nn-fahrt_infl_rule :=
+%prefix (* fahrt)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fahrt_n_rel" ].
+
+nn-fall_infl_rule :=
+%prefix (* fall)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fall_n_rel" ].
+
+nn-fang_infl_rule :=
+%prefix (* fang)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fang_n_rel" ].
+
+nn-farben_infl_rule :=
+%prefix (* farben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_farbe_n_rel" ].
+
+nn-fassaden_infl_rule :=
+%prefix (* fassaden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fassade_n_rel" ].
+
+nn-favoriten_infl_rule :=
+%prefix (* favoriten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_favorit_n_rel" ].
+
+nn-feier_infl_rule :=
+%prefix (* feier)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_feier_n_rel" ].
+
+nn-fels_infl_rule :=
+%prefix (* fels)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fels_n_rel" ].
+
+nn-festival_infl_rule :=
+%prefix (* festival)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_festival_n_rel" ].
+
+nn-feuerwerks_infl_rule :=
+%prefix (* feuerwerks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_feuerwerk_n_rel" ].
+
+nn-fichten_infl_rule :=
+%prefix (* fichten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fichte_n_rel" ].
+
+nn-figuren_infl_rule :=
+%prefix (* figuren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_figur_n_rel" ].
+
+nn-flammen_infl_rule :=
+%prefix (* flammen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_flamme_n_rel" ].
+
+nn-flotten_infl_rule :=
+%prefix (* flotten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_flotte_n_rel" ].
+
+nn-flächen_infl_rule :=
+%prefix (* flächen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fläche_n_rel" ].
+
+nn-folge_infl_rule :=
+%prefix (* folge)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_folge_n_rel" ].
+
+nn-fracht_infl_rule :=
+%prefix (* fracht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fracht_n_rel" ].
+
+nn-freiflächen_infl_rule :=
+%prefix (* freiflächen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_freifläche_n_rel" ].
+
+nn-freiluft_infl_rule :=
+%prefix (* freiluft)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_freiluft_n_rel" ].
+
+nn-freuden_infl_rule :=
+%prefix (* freuden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_freude_n_rel" ].
+
+nn-friedhofs_infl_rule :=
+%prefix (* friedhofs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_friedhof_n_rel" ].
+
+nn-front_infl_rule :=
+%prefix (* front)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_front_n_rel" ].
+
+nn-frucht_infl_rule :=
+%prefix (* frucht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_frucht_n_rel" ].
+
+nn-frühjahrs_infl_rule :=
+%prefix (* frühjahrs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_frühjahr_n_rel" ].
+
+nn-frühstücks_infl_rule :=
+%prefix (* frühstücks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_frühstück_n_rel" ].
+
+nn-funk_infl_rule :=
+%prefix (* funk)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_funk_n_rel" ].
+
+nn-fürsten_infl_rule :=
+%prefix (* fürsten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fürst_n_rel" ].
+
+nn-garagen_infl_rule :=
+%prefix (* garagen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_garage_n_rel" ].
+
+nn-gaststätten_infl_rule :=
+%prefix (* gaststätten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gaststätte_n_rel" ].
+
+nn-gebets_infl_rule :=
+%prefix (* gebets)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gebet_n_rel" ].
+
+nn-gebiets_infl_rule :=
+%prefix (* gebiets)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gebiet_n_rel" ].
+
+nn-gebühren_infl_rule :=
+%prefix (* gebühren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gebühr_n_rel" ].
+
+nn-gedanken_infl_rule :=
+%prefix (* gedanken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gedanke_n_rel" ].
+
+nn-gefahren_infl_rule :=
+%prefix (* gefahren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gefahr_n_rel" ].
+
+nn-gefechts_infl_rule :=
+%prefix (* gefechts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gefecht_n_rel" ].
+
+nn-gefängnis_infl_rule :=
+%prefix (* gefängnis)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gefängnis_n_rel" ].
+
+nn-gefühls_infl_rule :=
+%prefix (* gefühls)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gefühl_n_rel" ].
+
+nn-gehalts_infl_rule :=
+%prefix (* gehalts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gehalt_n_rel" ].
+
+nn-gehirn_infl_rule :=
+%prefix (* gehirn)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gehirn_n_rel" ].
+
+nn-geigen_infl_rule :=
+%prefix (* geigen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geige_n_rel" ].
+
+nn-gemeinderats_infl_rule :=
+%prefix (* gemeinderats)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gemeinderat_n_rel" ].
+
+nn-gemüse_infl_rule :=
+%prefix (* gemüse)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gemuese_n_rel" ].
+
+nn-gepäck_infl_rule :=
+%prefix (* gepäck)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gepäck_n_rel" ].
+
+nn-gersten_infl_rule :=
+%prefix (* gersten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gerste_n_rel" ].
+
+nn-geruchs_infl_rule :=
+%prefix (* geruchs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geruch_n_rel" ].
+
+nn-gesangs_infl_rule :=
+%prefix (* gesangs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gesang_n_rel" ].
+
+nn-geschlechts_infl_rule :=
+%prefix (* geschlechts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geschlecht_n_rel" ].
+
+nn-geschmacks_infl_rule :=
+%prefix (* geschmacks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geschmack_n_rel" ].
+
+nn-getreide_infl_rule :=
+%prefix (* getreide)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_getreide_n_rel" ].
+
+nn-gewichts_infl_rule :=
+%prefix (* gewichts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gewicht_n_rel" ].
+
+nn-gewässer_infl_rule :=
+%prefix (* gewässer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gewässer_n_rel" ].
+
+nn-gift_infl_rule :=
+%prefix (* gift)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gift_n_rel" ].
+
+nn-gitarren_infl_rule :=
+%prefix (* gitarren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gitarre_n_rel" ].
+
+nn-gleis_infl_rule :=
+%prefix (* gleis)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gleis_n_rel" ].
+
+nn-gletscher_infl_rule :=
+%prefix (* gletscher)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gletscher_n_rel" ].
+
+nn-glücks_infl_rule :=
+%prefix (* glücks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_glück_n_rel" ].
+
+nn-glücksspiel_infl_rule :=
+%prefix (* glücksspiel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_glücksspiel_n_rel" ].
+
+nn-grafen_infl_rule :=
+%prefix (* grafen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_graf_n_rel" ].
+
+nn-gras_infl_rule :=
+%prefix (* gras)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gras_n_rel" ].
+
+nn-grundsatz_infl_rule :=
+%prefix (* grundsatz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_grundsatz_n_rel" ].
+
+nn-grundstücks_infl_rule :=
+%prefix (* grundstücks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_grundstück_n_rel" ].
+
+nn-größen_infl_rule :=
+%prefix (* größen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_größe_n_rel" ].
+
+nn-gründer_infl_rule :=
+%prefix (* gründer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gründer_n_rel" ].
+
+nn-gurken_infl_rule :=
+%prefix (* gurken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gurke_n_rel" ].
+
+nn-hallen_infl_rule :=
+%prefix (* hallen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_halle_n_rel" ].
+
+nn-haltestellen_infl_rule :=
+%prefix (* haltestellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_haltestelle_n_rel" ].
+
+nn-hasen_infl_rule :=
+%prefix (* hasen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hase_n_rel" ].
+
+nn-hass_infl_rule :=
+%prefix (* hass)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hass_n_rel" ].
+
+nn-hebammen_infl_rule :=
+%prefix (* hebammen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hebamme_n_rel" ].
+
+nn-helden_infl_rule :=
+%prefix (* helden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_held_n_rel" ].
+
+nn-hexen_infl_rule :=
+%prefix (* hexen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Hexe_n_rel" ].
+
+nn-historien_infl_rule :=
+%prefix (* historien)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_historie_n_rel" ].
+
+nn-hitze_infl_rule :=
+%prefix (* hitze)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hitze_n_rel" ].
+
+nn-hochwasser_infl_rule :=
+%prefix (* hochwasser)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hochwasser_n_rel" ].
+
+nn-horn_infl_rule :=
+%prefix (* horn)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_horn_n_rel" ].
+
+nn-horror_infl_rule :=
+%prefix (* horror)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_horror_n_rel" ].
+
+nn-hosen_infl_rule :=
+%prefix (* hosen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hose_n_rel" ].
+
+nn-hygiene_infl_rule :=
+%prefix (* hygiene)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hygiene_n_rel" ].
+
+nn-höhen_infl_rule :=
+%prefix (* höhen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_höhe_n_rel" ].
+
+nn-höhlen_infl_rule :=
+%prefix (* höhlen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_höhle_n_rel" ].
+
+nn-höllen_infl_rule :=
+%prefix (* höllen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hölle_n_rel" ].
+
+nn-hürden_infl_rule :=
+%prefix (* hürden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Hürde_n_rel" ].
+
+nn-hütten_infl_rule :=
+%prefix (* hütten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hütte_n_rel" ].
+
+nn-ideen_infl_rule :=
+%prefix (* ideen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_idee_n_rel" ].
+
+nn-impfstoff_infl_rule :=
+%prefix (* impfstoff)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_impfstoff_n_rel" ].
+
+nn-import_infl_rule :=
+%prefix (* import)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_import_n_rel" ].
+
+nn-inhalts_infl_rule :=
+%prefix (* inhalts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_inhalt_n_rel" ].
+
+nn-inlands_infl_rule :=
+%prefix (* inlands)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_inland_n_rel" ].
+
+nn-innenstadt_infl_rule :=
+%prefix (* innenstadt)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_innenstadt_n_rel" ].
+
+nn-insekten_infl_rule :=
+%prefix (* insekten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Insekt_n_rel" ].
+
+nn-inseraten_infl_rule :=
+%prefix (* inseraten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_inserat_n_rel" ].
+
+nn-insolvenz_infl_rule :=
+%prefix (* insolvenz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_insolvenz_n_rel" ].
+
+nn-instrumenten_infl_rule :=
+%prefix (* instrumenten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_instrument_n_rel" ].
+
+nn-investoren_infl_rule :=
+%prefix (* investoren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_investor_n_rel" ].
+
+nn-journalisten_infl_rule :=
+%prefix (* journalisten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_journalist_n_rel" ].
+
+nn-jubiläums_infl_rule :=
+%prefix (* jubiläums)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_jubiläum_n_rel" ].
+
+nn-juden_infl_rule :=
+%prefix (* juden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_jude_n_rel" ].
+
+nn-junioren_infl_rule :=
+%prefix (* junioren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_junior_n_rel" ].
+
+nn-kabinen_infl_rule :=
+%prefix (* kabinen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kabine_n_rel" ].
+
+nn-kabinetts_infl_rule :=
+%prefix (* kabinetts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kabinett_n_rel" ].
+
+nn-kalorien_infl_rule :=
+%prefix (* kalorien)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Kalorie_n_rel" ].
+
+nn-kampagnen_infl_rule :=
+%prefix (* kampagnen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kampagne_n_rel" ].
+
+nn-kandidaten_infl_rule :=
+%prefix (* kandidaten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kandidat_n_rel" ].
+
+nn-karriere_infl_rule :=
+%prefix (* karriere)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_karriere_n_rel" ].
+
+nn-kartoffel_infl_rule :=
+%prefix (* kartoffel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kartoffel_n_rel" ].
+
+nn-kasernen_infl_rule :=
+%prefix (* kasernen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kaserne_n_rel" ].
+
+nn-kastanien_infl_rule :=
+%prefix (* kastanien)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kastanie_n_rel" ].
+
+nn-katastrophen_infl_rule :=
+%prefix (* katastrophen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_katastrophe_n_rel" ].
+
+nn-kerzen_infl_rule :=
+%prefix (* kerzen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kerze_n_rel" ].
+
+nn-ketten_infl_rule :=
+%prefix (* ketten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kette_n_rel" ].
+
+nn-klassen_infl_rule :=
+%prefix (* klassen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_klasse-n_n_rel" ].
+
+nn-kneipen_infl_rule :=
+%prefix (* kneipen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kneipe_n_rel" ].
+
+nn-kohle_infl_rule :=
+%prefix (* kohle)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kohle_n_rel" ].
+
+nn-kohlen_infl_rule :=
+%prefix (* kohlen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kohle_n_rel" ].
+
+nn-kompetenz_infl_rule :=
+%prefix (* kompetenz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kompetenz_n_rel" ].
+
+nn-kongress_infl_rule :=
+%prefix (* kongress)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kongress_n_rel" ].
+
+nn-konsolen_infl_rule :=
+%prefix (* konsolen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konsole_n_rel" ].
+
+nn-konsumenten_infl_rule :=
+%prefix (* konsumenten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konsument_n_rel" ].
+
+nn-kraftstoff_infl_rule :=
+%prefix (* kraftstoff)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Kraftstoff_n_rel" ].
+
+nn-kraftwerks_infl_rule :=
+%prefix (* kraftwerks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kraftwerk_n_rel" ].
+
+nn-kreditkarten_infl_rule :=
+%prefix (* kreditkarten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kreditkarte_n_rel" ].
+
+nn-krippen_infl_rule :=
+%prefix (* krippen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_krippe_n_rel" ].
+
+nn-kugel_infl_rule :=
+%prefix (* kugel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kugel_n_rel" ].
+
+nn-kult_infl_rule :=
+%prefix (* kult)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kult_n_rel" ].
+
+nn-kurden_infl_rule :=
+%prefix (* kurden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Kurde_n_rel" ].
+
+nn-kurven_infl_rule :=
+%prefix (* kurven)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kurve_n_rel" ].
+
+nn-kälte_infl_rule :=
+%prefix (* kälte)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kälte_n_rel" ].
+
+nn-küsten_infl_rule :=
+%prefix (* küsten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_küste_n_rel" ].
+
+nn-laien_infl_rule :=
+%prefix (* laien)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_laie_n_rel" ].
+
+nn-landtags_infl_rule :=
+%prefix (* landtags)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_landtag_n_rel" ].
+
+nn-laser_infl_rule :=
+%prefix (* laser)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_laser_n_rel" ].
+
+nn-lasten_infl_rule :=
+%prefix (* lasten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_last_n_rel" ].
+
+nn-laternen_infl_rule :=
+%prefix (* laternen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_laterne_n_rel" ].
+
+nn-lawinen_infl_rule :=
+%prefix (* lawinen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Lawine_n_rel" ].
+
+nn-lehrlings_infl_rule :=
+%prefix (* lehrlings)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lehrling_n_rel" ].
+
+nn-leichen_infl_rule :=
+%prefix (* leichen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_leiche_n_rel" ].
+
+nn-lerchen_infl_rule :=
+%prefix (* lerchen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lerche_n_rel" ].
+
+nn-lieferketten_infl_rule :=
+%prefix (* lieferketten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lieferkette_n_rel" ].
+
+nn-linien_infl_rule :=
+%prefix (* linien)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_linie_n_rel" ].
+
+nn-linsen_infl_rule :=
+%prefix (* linsen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_linse_n_rel" ].
+
+nn-listen_infl_rule :=
+%prefix (* listen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_liste_n_rel" ].
+
+nn-lizenz_infl_rule :=
+%prefix (* lizenz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lizenz_n_rel" ].
+
+nn-lungen_infl_rule :=
+%prefix (* lungen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Lunge_n_rel" ].
+
+nn-lärm_infl_rule :=
+%prefix (* lärm)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lärm_n_rel" ].
+
+nn-löwen_infl_rule :=
+%prefix (* löwen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_löwe_n_rel" ].
+
+nn-lügen_infl_rule :=
+%prefix (* lügen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lüge_n_rel" ].
+
+nn-magistrats_infl_rule :=
+%prefix (* magistrats)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_magistrat_n_rel" ].
+
+nn-marionetten_infl_rule :=
+%prefix (* marionetten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Marionette_n_rel" ].
+
+nn-masken_infl_rule :=
+%prefix (* masken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_maske_n_rel" ].
+
+nn-matratzen_infl_rule :=
+%prefix (* matratzen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Matratze_n_rel" ].
+
+nn-maßnahmen_infl_rule :=
+%prefix (* maßnahmen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_maßnahme_n_rel" ].
+
+nn-medaillen_infl_rule :=
+%prefix (* medaillen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_medaille_n_rel" ].
+
+nn-medikamenten_infl_rule :=
+%prefix (* medikamenten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_medikament_n_rel" ].
+
+nn-mengen_infl_rule :=
+%prefix (* mengen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_menge_n_rel" ].
+
+nn-mieten_infl_rule :=
+%prefix (* mieten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_miete_n_rel" ].
+
+nn-minen_infl_rule :=
+%prefix (* minen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mine_n_rel" ].
+
+nn-mittags_infl_rule :=
+%prefix (* mittags)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mittag_n_rel" ].
+
+nn-mode_infl_rule :=
+%prefix (* mode)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mode_n_rel" ].
+
+nn-moor_infl_rule :=
+%prefix (* moor)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_moor_n_rel" ].
+
+nn-mund_infl_rule :=
+%prefix (* mund)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mund_n_rel" ].
+
+nn-museums_infl_rule :=
+%prefix (* museums)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_museum_n_rel" ].
+
+nn-märchen_infl_rule :=
+%prefix (* märchen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_märchen_n_rel" ].
+
+nn-mühlen_infl_rule :=
+%prefix (* mühlen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mühle_n_rel" ].
+
+nn-nachbar_infl_rule :=
+%prefix (* nachbar)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nachbar_n_rel" ].
+
+nn-nachfolge_infl_rule :=
+%prefix (* nachfolge)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nachfolge_n_rel" ].
+
+nn-nachfrage_infl_rule :=
+%prefix (* nachfrage)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nachfrage_n_rel" ].
+
+nn-nahverkehrs_infl_rule :=
+%prefix (* nahverkehrs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nahverkehr_n_rel" ].
+
+nn-narren_infl_rule :=
+%prefix (* narren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_narr_n_rel" ].
+
+nn-nasen_infl_rule :=
+%prefix (* nasen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nase_n_rel" ].
+
+nn-nationalrats_infl_rule :=
+%prefix (* nationalrats)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nationalrat_n_rel" ].
+
+nn-nerven_infl_rule :=
+%prefix (* nerven)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nerv_n_rel" ].
+
+nn-nischen_infl_rule :=
+%prefix (* nischen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nische_n_rel" ].
+
+nn-noten_infl_rule :=
+%prefix (* noten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_note_n_rel" ].
+
+nn-nutzer_infl_rule :=
+%prefix (* nutzer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nutzer_n_rel" ].
+
+nn-oberstufen_infl_rule :=
+%prefix (* oberstufen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_oberstufe_n_rel" ].
+
+nn-ochsen_infl_rule :=
+%prefix (* ochsen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ochse_n_rel" ].
+
+nn-oligarchen_infl_rule :=
+%prefix (* oligarchen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_oligarch_n_rel" ].
+
+nn-opfer_infl_rule :=
+%prefix (* opfer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_opfer_n_rel" ].
+
+nn-pandemie_infl_rule :=
+%prefix (* pandemie)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pandemie_n_rel" ].
+
+nn-pannen_infl_rule :=
+%prefix (* pannen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_panne_n_rel" ].
+
+nn-pass_infl_rule :=
+%prefix (* pass)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pass_n_rel" ].
+
+nn-patienten_infl_rule :=
+%prefix (* patienten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_patient_n_rel" ].
+
+nn-pausen_infl_rule :=
+%prefix (* pausen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pause_n_rel" ].
+
+nn-pfaffen_infl_rule :=
+%prefix (* pfaffen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pfaffe_n_rel" ].
+
+nn-pflanzen_infl_rule :=
+%prefix (* pflanzen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pflanze_n_rel" ].
+
+nn-piloten_infl_rule :=
+%prefix (* piloten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pilot_n_rel" ].
+
+nn-pilz_infl_rule :=
+%prefix (* pilz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pilz_n_rel" ].
+
+nn-piraten_infl_rule :=
+%prefix (* piraten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pirat_n_rel" ].
+
+nn-pisten_infl_rule :=
+%prefix (* pisten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_piste_n_rel" ].
+
+nn-plan_infl_rule :=
+%prefix (* plan)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_plan_n_rel" ].
+
+nn-planeten_infl_rule :=
+%prefix (* planeten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_planet_n_rel" ].
+
+nn-prinzen_infl_rule :=
+%prefix (* prinzen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_prinz_n_rel" ].
+
+nn-privatkunden_infl_rule :=
+%prefix (* privatkunden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_privatkunde_n_rel" ].
+
+nn-probe_infl_rule :=
+%prefix (* probe)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_probe_n_rel" ].
+
+nn-proben_infl_rule :=
+%prefix (* proben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_probe_n_rel" ].
+
+nn-propaganda_infl_rule :=
+%prefix (* propaganda)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_propaganda_n_rel" ].
+
+nn-prozess_infl_rule :=
+%prefix (* prozess)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_prozess_n_rel" ].
+
+nn-prämien_infl_rule :=
+%prefix (* prämien)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_prämie_n_rel" ].
+
+nn-präsidenten_infl_rule :=
+%prefix (* präsidenten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_präsident_n_rel" ].
+
+nn-publikums_infl_rule :=
+%prefix (* publikums)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_publikum_n_rel" ].
+
+nn-puppen_infl_rule :=
+%prefix (* puppen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_puppe_n_rel" ].
+
+nn-quarantäne_infl_rule :=
+%prefix (* quarantäne)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_quarantäne_n_rel" ].
+
+nn-quartals_infl_rule :=
+%prefix (* quartals)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_quartal_n_rel" ].
+
+nn-quellen_infl_rule :=
+%prefix (* quellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_quelle_n_rel" ].
+
+nn-raketen_infl_rule :=
+%prefix (* raketen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rakete_n_rel" ].
+
+nn-rand_infl_rule :=
+%prefix (* rand)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rand_n_rel" ].
+
+nn-rassen_infl_rule :=
+%prefix (* rassen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rasse_n_rel" ].
+
+nn-rauch_infl_rule :=
+%prefix (* rauch)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rauch_n_rel" ].
+
+nn-raumfahrt_infl_rule :=
+%prefix (* raumfahrt)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_raumfahrt_n_rel" ].
+
+nn-rebellen_infl_rule :=
+%prefix (* rebellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Rebell_n_rel" ].
+
+nn-recycling_infl_rule :=
+%prefix (* recycling)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_recycling_n_rel" ].
+
+nn-referenz_infl_rule :=
+%prefix (* referenz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_referenz_n_rel" ].
+
+nn-regel_infl_rule :=
+%prefix (* regel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_regel_n_rel" ].
+
+nn-regie_infl_rule :=
+%prefix (* regie)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_regie_n_rel" ].
+
+nn-reihen_infl_rule :=
+%prefix (* reihen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reihe_n_rel" ].
+
+nn-reparatur_infl_rule :=
+%prefix (* reparatur)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reparatur_n_rel" ].
+
+nn-reserve_infl_rule :=
+%prefix (* reserve)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reserve_n_rel" ].
+
+nn-ressourcen_infl_rule :=
+%prefix (* ressourcen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ressource_n_rel" ].
+
+nn-rest_infl_rule :=
+%prefix (* rest)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rest_n_rel" ].
+
+nn-restaurant_infl_rule :=
+%prefix (* restaurant)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_restaurant_n_rel" ].
+
+nn-richter_infl_rule :=
+%prefix (* richter)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_richter_n_rel" ].
+
+nn-rock_infl_rule :=
+%prefix (* rock)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rock_n_rel" ].
+
+nn-rohr_infl_rule :=
+%prefix (* rohr)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rohr_n_rel" ].
+
+nn-rollen_infl_rule :=
+%prefix (* rollen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rolle_n_rel" ].
+
+nn-rosen_infl_rule :=
+%prefix (* rosen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rose_n_rel" ].
+
+nn-ruhe_infl_rule :=
+%prefix (* ruhe)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ruhe_n_rel" ].
+
+nn-römer_infl_rule :=
+%prefix (* römer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_römer_n_rel" ].
+
+nn-rüben_infl_rule :=
+%prefix (* rüben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rübe_n_rel" ].
+
+nn-rücktritts_infl_rule :=
+%prefix (* rücktritts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rücktritt_n_rel" ].
+
+nn-rückzugs_infl_rule :=
+%prefix (* rückzugs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rückzug_n_rel" ].
+
+nn-schadens_infl_rule :=
+%prefix (* schadens)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schaden_n_rel" ].
+
+nn-schaf_infl_rule :=
+%prefix (* schaf)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Schaf_n_rel" ].
+
+nn-schauspiel_infl_rule :=
+%prefix (* schauspiel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schauspiel_n_rel" ].
+
+nn-scheiben_infl_rule :=
+%prefix (* scheiben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_scheibe_n_rel" ].
+
+nn-schilddrüsen_infl_rule :=
+%prefix (* schilddrüsen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schilddrüse_n_rel" ].
+
+nn-schlacht_infl_rule :=
+%prefix (* schlacht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schlacht_n_rel" ].
+
+nn-schlangen_infl_rule :=
+%prefix (* schlangen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schlange_n_rel" ].
+
+nn-schmerz_infl_rule :=
+%prefix (* schmerz)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schmerz_n_rel" ].
+
+nn-schmetterlings_infl_rule :=
+%prefix (* schmetterlings)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schmetterling_n_rel" ].
+
+nn-schnitt_infl_rule :=
+%prefix (* schnitt)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schnitt_n_rel" ].
+
+nn-schock_infl_rule :=
+%prefix (* schock)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schock_n_rel" ].
+
+nn-schuld_infl_rule :=
+%prefix (* schuld)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schuld_n_rel" ].
+
+nn-schulter_infl_rule :=
+%prefix (* schulter)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schulter_n_rel" ].
+
+nn-schuss_infl_rule :=
+%prefix (* schuss)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schuss_n_rel" ].
+
+nn-schwester_infl_rule :=
+%prefix (* schwester)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schwester_n_rel" ].
+
+nn-schützen_infl_rule :=
+%prefix (* schützen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schütze_n_rel" ].
+
+nn-seelen_infl_rule :=
+%prefix (* seelen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_seele_n_rel" ].
+
+nn-segel_infl_rule :=
+%prefix (* segel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_segel_n_rel" ].
+
+nn-seiden_infl_rule :=
+%prefix (* seiden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_seide_n_rel" ].
+
+nn-seifen_infl_rule :=
+%prefix (* seifen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_seife_n_rel" ].
+
+nn-senats_infl_rule :=
+%prefix (* senats)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_senat_n_rel" ].
+
+nn-senioren_infl_rule :=
+%prefix (* senioren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_senior_n_rel" ].
+
+nn-separatisten_infl_rule :=
+%prefix (* separatisten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_separatist_n_rel" ].
+
+nn-seuchen_infl_rule :=
+%prefix (* seuchen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Seuche_n_rel" ].
+
+nn-sicht_infl_rule :=
+%prefix (* sicht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sicht_n_rel" ].
+
+nn-sieg_infl_rule :=
+%prefix (* sieg)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sieg_n_rel" ].
+
+nn-sirenen_infl_rule :=
+%prefix (* sirenen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sirene_n_rel" ].
+
+nn-sitten_infl_rule :=
+%prefix (* sitten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sitte_n_rel" ].
+
+nn-sklaven_infl_rule :=
+%prefix (* sklaven)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sklave_n_rel" ].
+
+nn-soldaten_infl_rule :=
+%prefix (* soldaten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_soldat_n_rel" ].
+
+nn-sorgen_infl_rule :=
+%prefix (* sorgen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sorge_n_rel" ].
+
+nn-sound_infl_rule :=
+%prefix (* sound)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sound_n_rel" ].
+
+nn-sparten_infl_rule :=
+%prefix (* sparten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sparte_n_rel" ].
+
+nn-speise_infl_rule :=
+%prefix (* speise)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_speise_n_rel" ].
+
+nn-speisen_infl_rule :=
+%prefix (* speisen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_speise_n_rel" ].
+
+nn-spenden_infl_rule :=
+%prefix (* spenden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spende_n_rel" ].
+
+nn-spiegel_infl_rule :=
+%prefix (* spiegel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spiegel_n_rel" ].
+
+nn-spielwaren_infl_rule :=
+%prefix (* spielwaren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Spielware_n_rel" ].
+
+nn-spital_infl_rule :=
+%prefix (* spital)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spital_n_rel" ].
+
+nn-spitals_infl_rule :=
+%prefix (* spitals)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spital_n_rel" ].
+
+nn-sponsoren_infl_rule :=
+%prefix (* sponsoren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sponsor_n_rel" ].
+
+nn-sprung_infl_rule :=
+%prefix (* sprung)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sprung_n_rel" ].
+
+nn-spuren_infl_rule :=
+%prefix (* spuren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spur_n_rel" ].
+
+nn-stadtrats_infl_rule :=
+%prefix (* stadtrats)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stadtrat_n_rel" ].
+
+nn-stadtteil_infl_rule :=
+%prefix (* stadtteil)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stadtteil_n_rel" ].
+
+nn-stand_infl_rule :=
+%prefix (* stand)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stand_n_rel" ].
+
+nn-stangen_infl_rule :=
+%prefix (* stangen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stange_n_rel" ].
+
+nn-star_infl_rule :=
+%prefix (* star)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_star_n_rel" ].
+
+nn-stau_infl_rule :=
+%prefix (* stau)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stau_n_rel" ].
+
+nn-staub_infl_rule :=
+%prefix (* staub)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_staub_n_rel" ].
+
+nn-stellen_infl_rule :=
+%prefix (* stellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stelle_n_rel" ].
+
+nn-stich_infl_rule :=
+%prefix (* stich)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stich_n_rel" ].
+
+nn-stimmen_infl_rule :=
+%prefix (* stimmen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stimme_n_rel" ].
+
+nn-stock_infl_rule :=
+%prefix (* stock)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stock_n_rel" ].
+
+nn-strahlen_infl_rule :=
+%prefix (* strahlen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_strahl_n_rel" ].
+
+nn-strategie_infl_rule :=
+%prefix (* strategie)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_strategie_n_rel" ].
+
+nn-straßenbahn_infl_rule :=
+%prefix (* straßenbahn)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_straßenbahn_n_rel" ].
+
+nn-streik_infl_rule :=
+%prefix (* streik)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_streik_n_rel" ].
+
+nn-streit_infl_rule :=
+%prefix (* streit)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_streit_n_rel" ].
+
+nn-stress_infl_rule :=
+%prefix (* stress)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stress_n_rel" ].
+
+nn-stroh_infl_rule :=
+%prefix (* stroh)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stroh_n_rel" ].
+
+nn-stuben_infl_rule :=
+%prefix (* stuben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stube_n_rel" ].
+
+nn-studenten_infl_rule :=
+%prefix (* studenten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_student_n_rel" ].
+
+nn-studio_infl_rule :=
+%prefix (* studio)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_studio_n_rel" ].
+
+nn-stufen_infl_rule :=
+%prefix (* stufen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stufe_n_rel" ].
+
+nn-sucht_infl_rule :=
+%prefix (* sucht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sucht_n_rel" ].
+
+nn-suppen_infl_rule :=
+%prefix (* suppen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_suppe_n_rel" ].
+
+nn-synagogen_infl_rule :=
+%prefix (* synagogen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Synagoge_n_rel" ].
+
+nn-süßwaren_infl_rule :=
+%prefix (* süßwaren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Süßware_n_rel" ].
+
+nn-tabak_infl_rule :=
+%prefix (* tabak)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tabak_n_rel" ].
+
+nn-tabellen_infl_rule :=
+%prefix (* tabellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tabelle_n_rel" ].
+
+nn-tankstellen_infl_rule :=
+%prefix (* tankstellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tankstelle_n_rel" ].
+
+nn-taschen_infl_rule :=
+%prefix (* taschen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tasche_n_rel" ].
+
+nn-tauben_infl_rule :=
+%prefix (* tauben)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_taube_n_rel" ].
+
+nn-taxi_infl_rule :=
+%prefix (* taxi)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_taxi_n_rel" ].
+
+nn-tempo_infl_rule :=
+%prefix (* tempo)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tempo_n_rel" ].
+
+nn-teufels_infl_rule :=
+%prefix (* teufels)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_teufel_n_rel" ].
+
+nn-theken_infl_rule :=
+%prefix (* theken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Theke_n_rel" ].
+
+nn-themen_infl_rule :=
+%prefix (* themen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_theme_n_rel" ].
+
+nn-therapie_infl_rule :=
+%prefix (* therapie)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_therapie_n_rel" ].
+
+nn-tinten_infl_rule :=
+%prefix (* tinten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tinte_n_rel" ].
+
+nn-toiletten_infl_rule :=
+%prefix (* toiletten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Toilette_n_rel" ].
+
+nn-tomaten_infl_rule :=
+%prefix (* tomaten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Tomate_n_rel" ].
+
+nn-touren_infl_rule :=
+%prefix (* touren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tour_n_rel" ].
+
+nn-tourismus_infl_rule :=
+%prefix (* tourismus)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tourismus_n_rel" ].
+
+nn-touristen_infl_rule :=
+%prefix (* touristen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tourist_n_rel" ].
+
+nn-trachten_infl_rule :=
+%prefix (* trachten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tracht_n_rel" ].
+
+nn-trainings_infl_rule :=
+%prefix (* trainings)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_training_n_rel" ].
+
+nn-treppen_infl_rule :=
+%prefix (* treppen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_treppe_n_rel" ].
+
+nn-trinkwasser_infl_rule :=
+%prefix (* trinkwasser)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_trinkwasser_n_rel" ].
+
+nn-trompeten_infl_rule :=
+%prefix (* trompeten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_trompete_n_rel" ].
+
+nn-turm_infl_rule :=
+%prefix (* turm)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_turm_n_rel" ].
+
+nn-ufer_infl_rule :=
+%prefix (* ufer)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ufer_n_rel" ].
+
+nn-umzugs_infl_rule :=
+%prefix (* umzugs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_umzug_n_rel" ].
+
+nn-unglücks_infl_rule :=
+%prefix (* unglücks)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_unglück_n_rel" ].
+
+nn-unterrichts_infl_rule :=
+%prefix (* unterrichts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_unterricht_n_rel" ].
+
+nn-urkunden_infl_rule :=
+%prefix (* urkunden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_urkunde_n_rel" ].
+
+nn-urnen_infl_rule :=
+%prefix (* urnen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Urne_n_rel" ].
+
+nn-urteils_infl_rule :=
+%prefix (* urteils)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_urteil_n_rel" ].
+
+nn-varianten_infl_rule :=
+%prefix (* varianten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_variante_n_rel" ].
+
+nn-velo_infl_rule :=
+%prefix (* velo)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_velo_n_rel" ].
+
+nn-verbots_infl_rule :=
+%prefix (* verbots)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verbot_n_rel" ].
+
+nn-verbrauchs_infl_rule :=
+%prefix (* verbrauchs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verbrauch_n_rel" ].
+
+nn-verfahrens_infl_rule :=
+%prefix (* verfahrens)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verfahren_n_rel" ].
+
+nn-verhaltens_infl_rule :=
+%prefix (* verhaltens)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verhalten_n_rel" ].
+
+nn-verlags_infl_rule :=
+%prefix (* verlags)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verlag_n_rel" ].
+
+nn-versand_infl_rule :=
+%prefix (* versand)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_versand_n_rel" ].
+
+nn-versuchs_infl_rule :=
+%prefix (* versuchs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_versuch_n_rel" ].
+
+nn-vieh_infl_rule :=
+%prefix (* vieh)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vieh_n_rel" ].
+
+nn-vorgänger_infl_rule :=
+%prefix (* vorgänger)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vorgänger_n_rel" ].
+
+nn-vorrunden_infl_rule :=
+%prefix (* vorrunden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vorrunde_n_rel" ].
+
+nn-waden_infl_rule :=
+%prefix (* waden)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Wade_n_rel" ].
+
+nn-wahnsinns_infl_rule :=
+%prefix (* wahnsinns)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wahnsinn_n_rel" ].
+
+nn-waren_infl_rule :=
+%prefix (* waren)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ware_n_rel" ].
+
+nn-wechsel_infl_rule :=
+%prefix (* wechsel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wechsel_n_rel" ].
+
+nn-wellen_infl_rule :=
+%prefix (* wellen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_welle_n_rel" ].
+
+nn-wertpapier_infl_rule :=
+%prefix (* wertpapier)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wertpapier_n_rel" ].
+
+nn-wespen_infl_rule :=
+%prefix (* wespen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wespe_n_rel" ].
+
+nn-widerstands_infl_rule :=
+%prefix (* widerstands)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_widerstand_n_rel" ].
+
+nn-wiesen_infl_rule :=
+%prefix (* wiesen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wiese_n_rel" ].
+
+nn-wildtier_infl_rule :=
+%prefix (* wildtier)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wildtier_n_rel" ].
+
+nn-windkraft_infl_rule :=
+%prefix (* windkraft)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Windkraft_n_rel" ].
+
+nn-wohlstands_infl_rule :=
+%prefix (* wohlstands)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wohlstand_n_rel" ].
+
+nn-wolfs_infl_rule :=
+%prefix (* wolfs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wolf_n_rel" ].
+
+nn-wunder_infl_rule :=
+%prefix (* wunder)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wunder_n_rel" ].
+
+nn-wurf_infl_rule :=
+%prefix (* wurf)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wurf_n_rel" ].
+
+nn-wüsten_infl_rule :=
+%prefix (* wüsten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wüste_n_rel" ].
+
+nn-zauber_infl_rule :=
+%prefix (* zauber)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zauber_n_rel" ].
+
+nn-zelt_infl_rule :=
+%prefix (* zelt)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zelt_n_rel" ].
+
+nn-zentrums_infl_rule :=
+%prefix (* zentrums)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zentrum_n_rel" ].
+
+nn-ziegen_infl_rule :=
+%prefix (* ziegen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ziege_n_rel" ].
+
+nn-zigaretten_infl_rule :=
+%prefix (* zigaretten)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zigarette_n_rel" ].
+
+nn-zitronen_infl_rule :=
+%prefix (* zitronen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zitrone_n_rel" ].
+
+nn-zonen_infl_rule :=
+%prefix (* zonen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zone_n_rel" ].
+
+nn-zucht_infl_rule :=
+%prefix (* zucht)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zucht_n_rel" ].
+
+nn-zufalls_infl_rule :=
+%prefix (* zufalls)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zufall_n_rel" ].
+
+nn-zwergen_infl_rule :=
+%prefix (* zwergen)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zwerg_n_rel" ].
+
+nn-zwillings_infl_rule :=
+%prefix (* zwillings)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zwilling_n_rel" ].
+
+nn-übergangs_infl_rule :=
+%prefix (* übergangs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_übergang_n_rel" ].
+
+nn-überlebens_infl_rule :=
+%prefix (* überlebens)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ueberleben_n_rel" ].
+
+nn-übernahme_infl_rule :=
+%prefix (* übernahme)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_übernahme_n_rel" ].
+
+;;; Feminine deverbal and abstract s-joins from scripts/news_joins.py.
+
+nn-abfallwirtschafts_infl_rule :=
+%prefix (* abfallwirtschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abfallwirtschaft_n_rel" ].
+
+nn-abrechnungs_infl_rule :=
+%prefix (* abrechnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abrechnung_n_rel" ].
+
+nn-abschreckungs_infl_rule :=
+%prefix (* abschreckungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abschreckung_n_rel" ].
+
+nn-absonderungs_infl_rule :=
+%prefix (* absonderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_absonderung_n_rel" ].
+
+nn-abstimmungs_infl_rule :=
+%prefix (* abstimmungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abstimmung_n_rel" ].
+
+nn-abteilungs_infl_rule :=
+%prefix (* abteilungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abteilung_n_rel" ].
+
+nn-abtreibungs_infl_rule :=
+%prefix (* abtreibungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abtreibung_n_rel" ].
+
+nn-abwicklungs_infl_rule :=
+%prefix (* abwicklungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abwicklung_n_rel" ].
+
+nn-abwägungs_infl_rule :=
+%prefix (* abwägungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abwägung_n_rel" ].
+
+nn-aggressions_infl_rule :=
+%prefix (* aggressions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Aggression_n_rel" ].
+
+nn-aktions_infl_rule :=
+%prefix (* aktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aktion_n_rel" ].
+
+nn-anerkennungs_infl_rule :=
+%prefix (* anerkennungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anerkennung_n_rel" ].
+
+nn-anforderungs_infl_rule :=
+%prefix (* anforderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anforderung_n_rel" ].
+
+nn-animations_infl_rule :=
+%prefix (* animations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_animation_n_rel" ].
+
+nn-ankündigungs_infl_rule :=
+%prefix (* ankündigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ankündigung_n_rel" ].
+
+nn-anpassungs_infl_rule :=
+%prefix (* anpassungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_anpassung_n_rel" ].
+
+nn-ansteckungs_infl_rule :=
+%prefix (* ansteckungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ansteckung_n_rel" ].
+
+nn-argumentations_infl_rule :=
+%prefix (* argumentations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_argumentation_n_rel" ].
+
+nn-auferstehungs_infl_rule :=
+%prefix (* auferstehungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_auferstehung_n_rel" ].
+
+nn-auffrischungs_infl_rule :=
+%prefix (* auffrischungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_auffrischung_n_rel" ].
+
+nn-aufklärungs_infl_rule :=
+%prefix (* aufklärungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aufklärung_n_rel" ].
+
+nn-aufrüstungs_infl_rule :=
+%prefix (* aufrüstungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aufrüstung_n_rel" ].
+
+nn-auktions_infl_rule :=
+%prefix (* auktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Auktion_n_rel" ].
+
+nn-auslieferungs_infl_rule :=
+%prefix (* auslieferungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_auslieferung_n_rel" ].
+
+nn-ausschreibungs_infl_rule :=
+%prefix (* ausschreibungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausschreibung_n_rel" ].
+
+nn-ausstattungs_infl_rule :=
+%prefix (* ausstattungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausstattung_n_rel" ].
+
+nn-ausstellungs_infl_rule :=
+%prefix (* ausstellungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausstellung_n_rel" ].
+
+nn-ausstrahlungs_infl_rule :=
+%prefix (* ausstrahlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ausstrahlung_n_rel" ].
+
+nn-austragungs_infl_rule :=
+%prefix (* austragungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_austragung_n_rel" ].
+
+nn-automatisierungs_infl_rule :=
+%prefix (* automatisierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_automatisierung_n_rel" ].
+
+nn-außenwirtschafts_infl_rule :=
+%prefix (* außenwirtschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_außenwirtschaft_n_rel" ].
+
+nn-bearbeitungs_infl_rule :=
+%prefix (* bearbeitungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bearbeitung_n_rel" ].
+
+nn-beatmungs_infl_rule :=
+%prefix (* beatmungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beatmung_n_rel" ].
+
+nn-bedrohungs_infl_rule :=
+%prefix (* bedrohungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bedrohung_n_rel" ].
+
+nn-befragungs_infl_rule :=
+%prefix (* befragungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_befragung_n_rel" ].
+
+nn-befreiungs_infl_rule :=
+%prefix (* befreiungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_befreiung_n_rel" ].
+
+nn-begegnungs_infl_rule :=
+%prefix (* begegnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_begegnung_n_rel" ].
+
+nn-begrüßungs_infl_rule :=
+%prefix (* begrüßungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_begrüßung_n_rel" ].
+
+nn-begutachtungs_infl_rule :=
+%prefix (* begutachtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_begutachtung_n_rel" ].
+
+nn-behandlungs_infl_rule :=
+%prefix (* behandlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_behandlung_n_rel" ].
+
+nn-bekanntheits_infl_rule :=
+%prefix (* bekanntheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bekanntheit_n_rel" ].
+
+nn-bekleidungs_infl_rule :=
+%prefix (* bekleidungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bekleidung_n_rel" ].
+
+nn-belastungs_infl_rule :=
+%prefix (* belastungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_belastung_n_rel" ].
+
+nn-beleuchtungs_infl_rule :=
+%prefix (* beleuchtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beleuchtung_n_rel" ].
+
+nn-beobachtungs_infl_rule :=
+%prefix (* beobachtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beobachtung_n_rel" ].
+
+nn-berechnungs_infl_rule :=
+%prefix (* berechnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_berechnung_n_rel" ].
+
+nn-bereitschafts_infl_rule :=
+%prefix (* bereitschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bereitschaft_n_rel" ].
+
+nn-bergungs_infl_rule :=
+%prefix (* bergungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Bergung_n_rel" ].
+
+nn-berufsbildungs_infl_rule :=
+%prefix (* berufsbildungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_berufsbildung_n_rel" ].
+
+nn-besatzungs_infl_rule :=
+%prefix (* besatzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_besatzung_n_rel" ].
+
+nn-beschaffungs_infl_rule :=
+%prefix (* beschaffungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beschaffung_n_rel" ].
+
+nn-beschleunigungs_infl_rule :=
+%prefix (* beschleunigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beschleunigung_n_rel" ].
+
+nn-besetzungs_infl_rule :=
+%prefix (* besetzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_besetzung_n_rel" ].
+
+nn-bestattungs_infl_rule :=
+%prefix (* bestattungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bestattung_n_rel" ].
+
+nn-betrachtungs_infl_rule :=
+%prefix (* betrachtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_betrachtung_n_rel" ].
+
+nn-betreuungs_infl_rule :=
+%prefix (* betreuungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_betreuung_n_rel" ].
+
+nn-betäubungs_infl_rule :=
+%prefix (* betäubungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Betäubung_n_rel" ].
+
+nn-bevölkerungs_infl_rule :=
+%prefix (* bevölkerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bevölkerung_n_rel" ].
+
+nn-bewegungs_infl_rule :=
+%prefix (* bewegungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bewegung_n_rel" ].
+
+nn-bewerbungs_infl_rule :=
+%prefix (* bewerbungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bewerbung_n_rel" ].
+
+nn-bewertungs_infl_rule :=
+%prefix (* bewertungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bewertung_n_rel" ].
+
+nn-bewilligungs_infl_rule :=
+%prefix (* bewilligungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bewilligung_n_rel" ].
+
+nn-bewährungs_infl_rule :=
+%prefix (* bewährungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bewährung_n_rel" ].
+
+nn-bewässerungs_infl_rule :=
+%prefix (* bewässerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bewässerung_n_rel" ].
+
+nn-beziehungs_infl_rule :=
+%prefix (* beziehungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_beziehung_n_rel" ].
+
+nn-bindungs_infl_rule :=
+%prefix (* bindungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bindung_n_rel" ].
+
+nn-biodiversitäts_infl_rule :=
+%prefix (* biodiversitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_biodiversität_n_rel" ].
+
+nn-botschafts_infl_rule :=
+%prefix (* botschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_botschaft_n_rel" ].
+
+nn-buchungs_infl_rule :=
+%prefix (* buchungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_buchung_n_rel" ].
+
+nn-bürgerbeteiligungs_infl_rule :=
+%prefix (* bürgerbeteiligungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bürgerbeteiligung_n_rel" ].
+
+nn-bürgerschafts_infl_rule :=
+%prefix (* bürgerschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Bürgerschaft_n_rel" ].
+
+nn-cybersicherheits_infl_rule :=
+%prefix (* cybersicherheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_cybersicherheit_n_rel" ].
+
+nn-deckungs_infl_rule :=
+%prefix (* deckungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_deckung_n_rel" ].
+
+nn-delegations_infl_rule :=
+%prefix (* delegations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_delegation_n_rel" ].
+
+nn-demonstrations_infl_rule :=
+%prefix (* demonstrations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_demonstration_n_rel" ].
+
+nn-desinformations_infl_rule :=
+%prefix (* desinformations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_desinformation_n_rel" ].
+
+nn-deutungs_infl_rule :=
+%prefix (* deutungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Deutung_n_rel" ].
+
+nn-digitalisierungs_infl_rule :=
+%prefix (* digitalisierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Digitalisierung_n_rel" ].
+
+nn-diskriminierungs_infl_rule :=
+%prefix (* diskriminierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_diskriminierung_n_rel" ].
+
+nn-diskussions_infl_rule :=
+%prefix (* diskussions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_diskussion_n_rel" ].
+
+nn-dokumentations_infl_rule :=
+%prefix (* dokumentations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dokumentation_n_rel" ].
+
+nn-dorfgemeinschafts_infl_rule :=
+%prefix (* dorfgemeinschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dorfgemeinschaft_n_rel" ].
+
+nn-dringlichkeits_infl_rule :=
+%prefix (* dringlichkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_dringlichkeit_n_rel" ].
+
+nn-durchsuchungs_infl_rule :=
+%prefix (* durchsuchungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_durchsuchung_n_rel" ].
+
+nn-einbürgerungs_infl_rule :=
+%prefix (* einbürgerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Einbürgerung_n_rel" ].
+
+nn-einführungs_infl_rule :=
+%prefix (* einführungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einführung_n_rel" ].
+
+nn-einladungs_infl_rule :=
+%prefix (* einladungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einladung_n_rel" ].
+
+nn-einrichtungs_infl_rule :=
+%prefix (* einrichtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einrichtung_n_rel" ].
+
+nn-einstellungs_infl_rule :=
+%prefix (* einstellungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einstellung_n_rel" ].
+
+nn-einwanderungs_infl_rule :=
+%prefix (* einwanderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_einwanderung_n_rel" ].
+
+nn-elektrizitäts_infl_rule :=
+%prefix (* elektrizitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_elektrizität_n_rel" ].
+
+nn-emissions_infl_rule :=
+%prefix (* emissions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_emission_n_rel" ].
+
+nn-empfehlungs_infl_rule :=
+%prefix (* empfehlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_empfehlung_n_rel" ].
+
+nn-energieversorgungs_infl_rule :=
+%prefix (* energieversorgungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_energieversorgung_n_rel" ].
+
+nn-entbindungs_infl_rule :=
+%prefix (* entbindungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entbindung_n_rel" ].
+
+nn-entdeckungs_infl_rule :=
+%prefix (* entdeckungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entdeckung_n_rel" ].
+
+nn-enteignungs_infl_rule :=
+%prefix (* enteignungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Enteignung_n_rel" ].
+
+nn-entfernungs_infl_rule :=
+%prefix (* entfernungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entfernung_n_rel" ].
+
+nn-enthüllungs_infl_rule :=
+%prefix (* enthüllungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_enthüllung_n_rel" ].
+
+nn-entlastungs_infl_rule :=
+%prefix (* entlastungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entlastung_n_rel" ].
+
+nn-entscheidungs_infl_rule :=
+%prefix (* entscheidungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entscheidung_n_rel" ].
+
+nn-entschädigungs_infl_rule :=
+%prefix (* entschädigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entschädigung_n_rel" ].
+
+nn-entsorgungs_infl_rule :=
+%prefix (* entsorgungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entsorgung_n_rel" ].
+
+nn-entspannungs_infl_rule :=
+%prefix (* entspannungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entspannung_n_rel" ].
+
+nn-entstehungs_infl_rule :=
+%prefix (* entstehungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entstehung_n_rel" ].
+
+nn-entwässerungs_infl_rule :=
+%prefix (* entwässerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entwässerung_n_rel" ].
+
+nn-entzündungs_infl_rule :=
+%prefix (* entzündungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_entzündung_n_rel" ].
+
+nn-erfahrungs_infl_rule :=
+%prefix (* erfahrungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erfahrung_n_rel" ].
+
+nn-ergänzungs_infl_rule :=
+%prefix (* ergänzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ergänzung_n_rel" ].
+
+nn-erhaltungs_infl_rule :=
+%prefix (* erhaltungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erhaltung_n_rel" ].
+
+nn-erholungs_infl_rule :=
+%prefix (* erholungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erholung_n_rel" ].
+
+nn-erinnerungs_infl_rule :=
+%prefix (* erinnerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erinnerung_n_rel" ].
+
+nn-erklärungs_infl_rule :=
+%prefix (* erklärungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erklärung_n_rel" ].
+
+nn-erkrankungs_infl_rule :=
+%prefix (* erkrankungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erkrankung_n_rel" ].
+
+nn-erkundungs_infl_rule :=
+%prefix (* erkundungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Erkundung_n_rel" ].
+
+nn-erkältungs_infl_rule :=
+%prefix (* erkältungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erkältung_n_rel" ].
+
+nn-ermittlungs_infl_rule :=
+%prefix (* ermittlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ermittlung_n_rel" ].
+
+nn-ernennungs_infl_rule :=
+%prefix (* ernennungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ernennung_n_rel" ].
+
+nn-erneuerungs_infl_rule :=
+%prefix (* erneuerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erneuerung_n_rel" ].
+
+nn-eroberungs_infl_rule :=
+%prefix (* eroberungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_eroberung_n_rel" ].
+
+nn-erpressungs_infl_rule :=
+%prefix (* erpressungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erpressung_n_rel" ].
+
+nn-erscheinungs_infl_rule :=
+%prefix (* erscheinungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erscheinung_n_rel" ].
+
+nn-erschließungs_infl_rule :=
+%prefix (* erschließungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erschließung_n_rel" ].
+
+nn-erweiterungs_infl_rule :=
+%prefix (* erweiterungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_erweiterung_n_rel" ].
+
+nn-eskalations_infl_rule :=
+%prefix (* eskalations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_eskalation_n_rel" ].
+
+nn-evakuierungs_infl_rule :=
+%prefix (* evakuierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Evakuierung_n_rel" ].
+
+nn-evolutions_infl_rule :=
+%prefix (* evolutions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_evolution_n_rel" ].
+
+nn-expansions_infl_rule :=
+%prefix (* expansions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_expansion_n_rel" ].
+
+nn-expeditions_infl_rule :=
+%prefix (* expeditions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_expedition_n_rel" ].
+
+nn-explorations_infl_rule :=
+%prefix (* explorations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_exploration_n_rel" ].
+
+nn-explosions_infl_rule :=
+%prefix (* explosions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_explosion_n_rel" ].
+
+nn-fahndungs_infl_rule :=
+%prefix (* fahndungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fahndung_n_rel" ].
+
+nn-feststellungs_infl_rule :=
+%prefix (* feststellungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_feststellung_n_rel" ].
+
+nn-finanzdienstleistungs_infl_rule :=
+%prefix (* finanzdienstleistungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_finanzdienstleistung_n_rel" ].
+
+nn-flüssigkeits_infl_rule :=
+%prefix (* flüssigkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_flüssigkeit_n_rel" ].
+
+nn-forderungs_infl_rule :=
+%prefix (* forderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_forderung_n_rel" ].
+
+nn-fusions_infl_rule :=
+%prefix (* fusions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_fusion_n_rel" ].
+
+nn-förderungs_infl_rule :=
+%prefix (* förderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_förderung_n_rel" ].
+
+nn-gefährdungs_infl_rule :=
+%prefix (* gefährdungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gefährdung_n_rel" ].
+
+nn-geheimhaltungs_infl_rule :=
+%prefix (* geheimhaltungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geheimhaltung_n_rel" ].
+
+nn-geltungs_infl_rule :=
+%prefix (* geltungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geltung_n_rel" ].
+
+nn-genehmigungs_infl_rule :=
+%prefix (* genehmigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_genehmigung_n_rel" ].
+
+nn-generations_infl_rule :=
+%prefix (* generations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_generation_n_rel" ].
+
+nn-genesungs_infl_rule :=
+%prefix (* genesungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Genesung_n_rel" ].
+
+nn-genossenschafts_infl_rule :=
+%prefix (* genossenschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Genossenschaft_n_rel" ].
+
+nn-gerechtigkeits_infl_rule :=
+%prefix (* gerechtigkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gerechtigkeit_n_rel" ].
+
+nn-geschwindigkeits_infl_rule :=
+%prefix (* geschwindigkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_geschwindigkeit_n_rel" ].
+
+nn-gesetzgebungs_infl_rule :=
+%prefix (* gesetzgebungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gesetzgebung_n_rel" ].
+
+nn-gestaltungs_infl_rule :=
+%prefix (* gestaltungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gestaltung_n_rel" ].
+
+nn-gleichbehandlungs_infl_rule :=
+%prefix (* gleichbehandlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gleichbehandlung_n_rel" ].
+
+nn-gleichheits_infl_rule :=
+%prefix (* gleichheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gleichheit_n_rel" ].
+
+nn-gleichstellungs_infl_rule :=
+%prefix (* gleichstellungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gleichstellung_n_rel" ].
+
+nn-grabungs_infl_rule :=
+%prefix (* grabungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_grabung_n_rel" ].
+
+nn-grundversorgungs_infl_rule :=
+%prefix (* grundversorgungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Grundversorgung_n_rel" ].
+
+nn-gründungs_infl_rule :=
+%prefix (* gründungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_gründung_n_rel" ].
+
+nn-haftungs_infl_rule :=
+%prefix (* haftungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_haftung_n_rel" ].
+
+nn-haltbarkeits_infl_rule :=
+%prefix (* haltbarkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_haltbarkeit_n_rel" ].
+
+nn-haltungs_infl_rule :=
+%prefix (* haltungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_haltung_n_rel" ].
+
+nn-heilungs_infl_rule :=
+%prefix (* heilungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_heilung_n_rel" ].
+
+nn-herrschafts_infl_rule :=
+%prefix (* herrschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_herrschaft_n_rel" ].
+
+nn-herstellungs_infl_rule :=
+%prefix (* herstellungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_herstellung_n_rel" ].
+
+nn-hilfeleistungs_infl_rule :=
+%prefix (* hilfeleistungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Hilfeleistung_n_rel" ].
+
+nn-hochleistungs_infl_rule :=
+%prefix (* hochleistungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hochleistung_n_rel" ].
+
+nn-hochspannungs_infl_rule :=
+%prefix (* hochspannungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hochspannung_n_rel" ].
+
+nn-hoffnungs_infl_rule :=
+%prefix (* hoffnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hoffnung_n_rel" ].
+
+nn-hospitalisierungs_infl_rule :=
+%prefix (* hospitalisierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_hospitalisierung_n_rel" ].
+
+nn-identifikations_infl_rule :=
+%prefix (* identifikations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Identifikation_n_rel" ].
+
+nn-identitäts_infl_rule :=
+%prefix (* identitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_identität_n_rel" ].
+
+nn-immunitäts_infl_rule :=
+%prefix (* immunitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Immunität_n_rel" ].
+
+nn-improvisations_infl_rule :=
+%prefix (* improvisations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_improvisation_n_rel" ].
+
+nn-infektions_infl_rule :=
+%prefix (* infektions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_infektion_n_rel" ].
+
+nn-innovations_infl_rule :=
+%prefix (* innovations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_innovation_n_rel" ].
+
+nn-inspektions_infl_rule :=
+%prefix (* inspektions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_inspektion_n_rel" ].
+
+nn-installations_infl_rule :=
+%prefix (* installations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_installation_n_rel" ].
+
+nn-integrations_infl_rule :=
+%prefix (* integrations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_integration_n_rel" ].
+
+nn-interpretations_infl_rule :=
+%prefix (* interpretations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_interpretation_n_rel" ].
+
+nn-interventions_infl_rule :=
+%prefix (* interventions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_intervention_n_rel" ].
+
+nn-isolations_infl_rule :=
+%prefix (* isolations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_isolation_n_rel" ].
+
+nn-kapazitäts_infl_rule :=
+%prefix (* kapazitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kapazität_n_rel" ].
+
+nn-kinderbetreuungs_infl_rule :=
+%prefix (* kinderbetreuungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kinderbetreuung_n_rel" ].
+
+nn-kindheits_infl_rule :=
+%prefix (* kindheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kindheit_n_rel" ].
+
+nn-kleidungs_infl_rule :=
+%prefix (* kleidungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kleidung_n_rel" ].
+
+nn-kollisions_infl_rule :=
+%prefix (* kollisions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kollision_n_rel" ].
+
+nn-kombinations_infl_rule :=
+%prefix (* kombinations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kombination_n_rel" ].
+
+nn-kommissions_infl_rule :=
+%prefix (* kommissions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kommission_n_rel" ].
+
+nn-konsolidierungs_infl_rule :=
+%prefix (* konsolidierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konsolidierung_n_rel" ].
+
+nn-konstruktions_infl_rule :=
+%prefix (* konstruktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konstruktion_n_rel" ].
+
+nn-konzentrations_infl_rule :=
+%prefix (* konzentrations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konzentration_n_rel" ].
+
+nn-konzessions_infl_rule :=
+%prefix (* konzessions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_konzession_n_rel" ].
+
+nn-kooperations_infl_rule :=
+%prefix (* kooperations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kooperation_n_rel" ].
+
+nn-koordinations_infl_rule :=
+%prefix (* koordinations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_koordination_n_rel" ].
+
+nn-koordinierungs_infl_rule :=
+%prefix (* koordinierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_koordinierung_n_rel" ].
+
+nn-korruptions_infl_rule :=
+%prefix (* korruptions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_korruption_n_rel" ].
+
+nn-krankheits_infl_rule :=
+%prefix (* krankheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_krankheit_n_rel" ].
+
+nn-kreuzungs_infl_rule :=
+%prefix (* kreuzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kreuzung_n_rel" ].
+
+nn-kriminalitäts_infl_rule :=
+%prefix (* kriminalitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kriminalität_n_rel" ].
+
+nn-kryptowährungs_infl_rule :=
+%prefix (* kryptowährungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kryptowährung_n_rel" ].
+
+nn-kündigungs_infl_rule :=
+%prefix (* kündigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_kündigung_n_rel" ].
+
+nn-ladungs_infl_rule :=
+%prefix (* ladungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ladung_n_rel" ].
+
+nn-landschafts_infl_rule :=
+%prefix (* landschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_landschaft_n_rel" ].
+
+nn-landwirtschafts_infl_rule :=
+%prefix (* landwirtschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_landwirtschaft_n_rel" ].
+
+nn-leitungs_infl_rule :=
+%prefix (* leitungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_leitung_n_rel" ].
+
+nn-lenkungs_infl_rule :=
+%prefix (* lenkungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lenkung_n_rel" ].
+
+nn-liegenschafts_infl_rule :=
+%prefix (* liegenschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_liegenschaft_n_rel" ].
+
+nn-liquiditäts_infl_rule :=
+%prefix (* liquiditäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Liquidität_n_rel" ].
+
+nn-lockerungs_infl_rule :=
+%prefix (* lockerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Lockerung_n_rel" ].
+
+nn-lösungs_infl_rule :=
+%prefix (* lösungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lösung_n_rel" ].
+
+nn-lüftungs_infl_rule :=
+%prefix (* lüftungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_lüftung_n_rel" ].
+
+nn-mannschafts_infl_rule :=
+%prefix (* mannschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mannschaft_n_rel" ].
+
+nn-markierungs_infl_rule :=
+%prefix (* markierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_markierung_n_rel" ].
+
+nn-marktforschungs_infl_rule :=
+%prefix (* marktforschungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_marktforschung_n_rel" ].
+
+nn-mehrheits_infl_rule :=
+%prefix (* mehrheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mehrheit_n_rel" ].
+
+nn-meisterschafts_infl_rule :=
+%prefix (* meisterschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_meisterschaft_n_rel" ].
+
+nn-menschheits_infl_rule :=
+%prefix (* menschheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_menschheit_n_rel" ].
+
+nn-mentalitäts_infl_rule :=
+%prefix (* mentalitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mentalität_n_rel" ].
+
+nn-minderheits_infl_rule :=
+%prefix (* minderheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_minderheit_n_rel" ].
+
+nn-missions_infl_rule :=
+%prefix (* missions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mission_n_rel" ].
+
+nn-mitteilungs_infl_rule :=
+%prefix (* mitteilungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mitteilung_n_rel" ].
+
+nn-mobilisierungs_infl_rule :=
+%prefix (* mobilisierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mobilisierung_n_rel" ].
+
+nn-mobilitäts_infl_rule :=
+%prefix (* mobilitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mobilität_n_rel" ].
+
+nn-moderations_infl_rule :=
+%prefix (* moderations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_moderation_n_rel" ].
+
+nn-modernisierungs_infl_rule :=
+%prefix (* modernisierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_modernisierung_n_rel" ].
+
+nn-motivations_infl_rule :=
+%prefix (* motivations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_motivation_n_rel" ].
+
+nn-munitions_infl_rule :=
+%prefix (* munitions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Munition_n_rel" ].
+
+nn-mutterschafts_infl_rule :=
+%prefix (* mutterschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_mutterschaft_n_rel" ].
+
+nn-nachbarschafts_infl_rule :=
+%prefix (* nachbarschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nachbarschaft_n_rel" ].
+
+nn-nachhaltigkeits_infl_rule :=
+%prefix (* nachhaltigkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nachhaltigkeit_n_rel" ].
+
+nn-nahrungs_infl_rule :=
+%prefix (* nahrungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nahrung_n_rel" ].
+
+nn-nationalmannschafts_infl_rule :=
+%prefix (* nationalmannschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_nationalmannschaft_n_rel" ].
+
+nn-navigations_infl_rule :=
+%prefix (* navigations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_navigation_n_rel" ].
+
+nn-neutralitäts_infl_rule :=
+%prefix (* neutralitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_neutralität_n_rel" ].
+
+nn-obduktions_infl_rule :=
+%prefix (* obduktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_obduktion_n_rel" ].
+
+nn-operations_infl_rule :=
+%prefix (* operations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_operation_n_rel" ].
+
+nn-optimierungs_infl_rule :=
+%prefix (* optimierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_optimierung_n_rel" ].
+
+nn-options_infl_rule :=
+%prefix (* options)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_option_n_rel" ].
+
+nn-ordnungs_infl_rule :=
+%prefix (* ordnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ordnung_n_rel" ].
+
+nn-organisations_infl_rule :=
+%prefix (* organisations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_organisation_n_rel" ].
+
+nn-orientierungs_infl_rule :=
+%prefix (* orientierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_orientierung_n_rel" ].
+
+nn-ortschafts_infl_rule :=
+%prefix (* ortschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ortschaft_n_rel" ].
+
+nn-packungs_infl_rule :=
+%prefix (* packungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_packung_n_rel" ].
+
+nn-partnerschafts_infl_rule :=
+%prefix (* partnerschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_partnerschaft_n_rel" ].
+
+nn-passions_infl_rule :=
+%prefix (* passions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_passion_n_rel" ].
+
+nn-pensions_infl_rule :=
+%prefix (* pensions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_pension_n_rel" ].
+
+nn-persönlichkeits_infl_rule :=
+%prefix (* persönlichkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_persönlichkeit_n_rel" ].
+
+nn-positions_infl_rule :=
+%prefix (* positions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_position_n_rel" ].
+
+nn-projektions_infl_rule :=
+%prefix (* projektions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Projektion_n_rel" ].
+
+nn-präsentations_infl_rule :=
+%prefix (* präsentations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_präsentation_n_rel" ].
+
+nn-präsidentschafts_infl_rule :=
+%prefix (* präsidentschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Präsidentschaft_n_rel" ].
+
+nn-präventions_infl_rule :=
+%prefix (* präventions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_prävention_n_rel" ].
+
+nn-qualifikations_infl_rule :=
+%prefix (* qualifikations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_qualifikation_n_rel" ].
+
+nn-raumordnungs_infl_rule :=
+%prefix (* raumordnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_raumordnung_n_rel" ].
+
+nn-reaktions_infl_rule :=
+%prefix (* reaktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reaktion_n_rel" ].
+
+nn-realitäts_infl_rule :=
+%prefix (* realitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_realität_n_rel" ].
+
+nn-rechnungs_infl_rule :=
+%prefix (* rechnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rechnung_n_rel" ].
+
+nn-redaktions_infl_rule :=
+%prefix (* redaktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_redaktion_n_rel" ].
+
+nn-regions_infl_rule :=
+%prefix (* regions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_region_n_rel" ].
+
+nn-registrierungs_infl_rule :=
+%prefix (* registrierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_registrierung_n_rel" ].
+
+nn-regulierungs_infl_rule :=
+%prefix (* regulierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_regulierung_n_rel" ].
+
+nn-reinigungs_infl_rule :=
+%prefix (* reinigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reinigung_n_rel" ].
+
+nn-relegations_infl_rule :=
+%prefix (* relegations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_relegation_n_rel" ].
+
+nn-renovierungs_infl_rule :=
+%prefix (* renovierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_renovierung_n_rel" ].
+
+nn-reproduktions_infl_rule :=
+%prefix (* reproduktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_reproduktion_n_rel" ].
+
+nn-rettungs_infl_rule :=
+%prefix (* rettungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rettung_n_rel" ].
+
+nn-revisions_infl_rule :=
+%prefix (* revisions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_revision_n_rel" ].
+
+nn-revolutions_infl_rule :=
+%prefix (* revolutions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_revolution_n_rel" ].
+
+nn-rezessions_infl_rule :=
+%prefix (* rezessions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_rezession_n_rel" ].
+
+nn-richtungs_infl_rule :=
+%prefix (* richtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_richtung_n_rel" ].
+
+nn-räumungs_infl_rule :=
+%prefix (* räumungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_räumung_n_rel" ].
+
+nn-sammlungs_infl_rule :=
+%prefix (* sammlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sammlung_n_rel" ].
+
+nn-sanktions_infl_rule :=
+%prefix (* sanktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sanktion_n_rel" ].
+
+nn-satzungs_infl_rule :=
+%prefix (* satzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_satzung_n_rel" ].
+
+nn-scheidungs_infl_rule :=
+%prefix (* scheidungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_scheidung_n_rel" ].
+
+nn-schlichtungs_infl_rule :=
+%prefix (* schlichtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schlichtung_n_rel" ].
+
+nn-schließungs_infl_rule :=
+%prefix (* schließungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schließung_n_rel" ].
+
+nn-schwangerschafts_infl_rule :=
+%prefix (* schwangerschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_schwangerschaft_n_rel" ].
+
+nn-sektions_infl_rule :=
+%prefix (* sektions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sektion_n_rel" ].
+
+nn-selbstbedienungs_infl_rule :=
+%prefix (* selbstbedienungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_selbstbedienung_n_rel" ].
+
+nn-sendungs_infl_rule :=
+%prefix (* sendungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sendung_n_rel" ].
+
+nn-sensations_infl_rule :=
+%prefix (* sensations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sensation_n_rel" ].
+
+nn-sicherungs_infl_rule :=
+%prefix (* sicherungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sicherung_n_rel" ].
+
+nn-siedlungs_infl_rule :=
+%prefix (* siedlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_siedlung_n_rel" ].
+
+nn-simulations_infl_rule :=
+%prefix (* simulations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_simulation_n_rel" ].
+
+nn-situations_infl_rule :=
+%prefix (* situations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_situation_n_rel" ].
+
+nn-solidaritäts_infl_rule :=
+%prefix (* solidaritäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_solidarität_n_rel" ].
+
+nn-sozialversicherungs_infl_rule :=
+%prefix (* sozialversicherungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_sozialversicherung_n_rel" ].
+
+nn-spannungs_infl_rule :=
+%prefix (* spannungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spannung_n_rel" ].
+
+nn-spekulations_infl_rule :=
+%prefix (* spekulations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_spekulation_n_rel" ].
+
+nn-staatsbürgerschafts_infl_rule :=
+%prefix (* staatsbürgerschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Staatsbürgerschaft_n_rel" ].
+
+nn-stabilisierungs_infl_rule :=
+%prefix (* stabilisierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stabilisierung_n_rel" ].
+
+nn-stabilitäts_infl_rule :=
+%prefix (* stabilitäts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stabilität_n_rel" ].
+
+nn-stadtentwicklungs_infl_rule :=
+%prefix (* stadtentwicklungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stadtentwicklung_n_rel" ].
+
+nn-stations_infl_rule :=
+%prefix (* stations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_station_n_rel" ].
+
+nn-steigerungs_infl_rule :=
+%prefix (* steigerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_steigerung_n_rel" ].
+
+nn-steuerungs_infl_rule :=
+%prefix (* steuerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_steuerung_n_rel" ].
+
+nn-stiftungs_infl_rule :=
+%prefix (* stiftungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_stiftung_n_rel" ].
+
+nn-subventions_infl_rule :=
+%prefix (* subventions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_subvention_n_rel" ].
+
+nn-tagungs_infl_rule :=
+%prefix (* tagungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tagung_n_rel" ].
+
+nn-teuerungs_infl_rule :=
+%prefix (* teuerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Teuerung_n_rel" ].
+
+nn-traditions_infl_rule :=
+%prefix (* traditions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tradition_n_rel" ].
+
+nn-transaktions_infl_rule :=
+%prefix (* transaktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_transaktion_n_rel" ].
+
+nn-transformations_infl_rule :=
+%prefix (* transformations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_transformation_n_rel" ].
+
+nn-trennungs_infl_rule :=
+%prefix (* trennungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_trennung_n_rel" ].
+
+nn-tätigkeits_infl_rule :=
+%prefix (* tätigkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tätigkeit_n_rel" ].
+
+nn-täuschungs_infl_rule :=
+%prefix (* täuschungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_täuschung_n_rel" ].
+
+nn-tötungs_infl_rule :=
+%prefix (* tötungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tötung_n_rel" ].
+
+nn-umleitungs_infl_rule :=
+%prefix (* umleitungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_umleitung-wa9819a0423_n_rel" ].
+
+nn-umsetzungs_infl_rule :=
+%prefix (* umsetzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_umsetzung_n_rel" ].
+
+nn-unabhängigkeits_infl_rule :=
+%prefix (* unabhängigkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_unabhängigkeit_n_rel" ].
+
+nn-unionsfraktions_infl_rule :=
+%prefix (* unionsfraktions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Unionsfraktion_n_rel" ].
+
+nn-unterbringungs_infl_rule :=
+%prefix (* unterbringungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_unterbringung_n_rel" ].
+
+nn-unterlassungs_infl_rule :=
+%prefix (* unterlassungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_unterlassung_n_rel" ].
+
+nn-unterstützungs_infl_rule :=
+%prefix (* unterstützungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_unterstützung_n_rel" ].
+
+nn-vegetations_infl_rule :=
+%prefix (* vegetations)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vegetation_n_rel" ].
+
+nn-veranstaltungs_infl_rule :=
+%prefix (* veranstaltungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_veranstaltung_n_rel" ].
+
+nn-verantwortungs_infl_rule :=
+%prefix (* verantwortungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verantwortung_n_rel" ].
+
+nn-verarbeitungs_infl_rule :=
+%prefix (* verarbeitungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verarbeitung_n_rel" ].
+
+nn-verbesserungs_infl_rule :=
+%prefix (* verbesserungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verbesserung_n_rel" ].
+
+nn-verbindungs_infl_rule :=
+%prefix (* verbindungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verbindung_n_rel" ].
+
+nn-verbrennungs_infl_rule :=
+%prefix (* verbrennungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verbrennung_n_rel" ].
+
+nn-verdauungs_infl_rule :=
+%prefix (* verdauungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verdauung_n_rel" ].
+
+nn-verdrängungs_infl_rule :=
+%prefix (* verdrängungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verdrängung_n_rel" ].
+
+nn-verfolgungs_infl_rule :=
+%prefix (* verfolgungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verfolgung_n_rel" ].
+
+nn-vergewaltigungs_infl_rule :=
+%prefix (* vergewaltigungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vergewaltigung_n_rel" ].
+
+nn-vergnügungs_infl_rule :=
+%prefix (* vergnügungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vergnügung_n_rel" ].
+
+nn-vergütungs_infl_rule :=
+%prefix (* vergütungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vergütung_n_rel" ].
+
+nn-verhinderungs_infl_rule :=
+%prefix (* verhinderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verhinderung_n_rel" ].
+
+nn-verhütungs_infl_rule :=
+%prefix (* verhütungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verhütung_n_rel" ].
+
+nn-verkehrssicherheits_infl_rule :=
+%prefix (* verkehrssicherheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Verkehrssicherheit_n_rel" ].
+
+nn-verletzungs_infl_rule :=
+%prefix (* verletzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verletzung_n_rel" ].
+
+nn-verleumdungs_infl_rule :=
+%prefix (* verleumdungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verleumdung_n_rel" ].
+
+nn-verlobungs_infl_rule :=
+%prefix (* verlobungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Verlobung_n_rel" ].
+
+nn-verlängerungs_infl_rule :=
+%prefix (* verlängerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verlängerung_n_rel" ].
+
+nn-vermarktungs_infl_rule :=
+%prefix (* vermarktungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Vermarktung_n_rel" ].
+
+nn-vermessungs_infl_rule :=
+%prefix (* vermessungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vermessung_n_rel" ].
+
+nn-vermittlungs_infl_rule :=
+%prefix (* vermittlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vermittlung_n_rel" ].
+
+nn-vermögensverwaltungs_infl_rule :=
+%prefix (* vermögensverwaltungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vermögensverwaltung_n_rel" ].
+
+nn-vernetzungs_infl_rule :=
+%prefix (* vernetzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vernetzung_n_rel" ].
+
+nn-vernichtungs_infl_rule :=
+%prefix (* vernichtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vernichtung_n_rel" ].
+
+nn-verordnungs_infl_rule :=
+%prefix (* verordnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verordnung_n_rel" ].
+
+nn-verpackungs_infl_rule :=
+%prefix (* verpackungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verpackung_n_rel" ].
+
+nn-verpflegungs_infl_rule :=
+%prefix (* verpflegungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verpflegung_n_rel" ].
+
+nn-verpflichtungs_infl_rule :=
+%prefix (* verpflichtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verpflichtung_n_rel" ].
+
+nn-verrechnungs_infl_rule :=
+%prefix (* verrechnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Verrechnung_n_rel" ].
+
+nn-versammlungs_infl_rule :=
+%prefix (* versammlungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_versammlung_n_rel" ].
+
+nn-verschuldungs_infl_rule :=
+%prefix (* verschuldungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verschuldung_n_rel" ].
+
+nn-verschwiegenheits_infl_rule :=
+%prefix (* verschwiegenheits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verschwiegenheit_n_rel" ].
+
+nn-verschwörungs_infl_rule :=
+%prefix (* verschwörungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verschwörung_n_rel" ].
+
+nn-versions_infl_rule :=
+%prefix (* versions)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_version_n_rel" ].
+
+nn-verteilungs_infl_rule :=
+%prefix (* verteilungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verteilung_n_rel" ].
+
+nn-verwertungs_infl_rule :=
+%prefix (* verwertungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verwertung_n_rel" ].
+
+nn-verzögerungs_infl_rule :=
+%prefix (* verzögerungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_verzögerung_n_rel" ].
+
+nn-veränderungs_infl_rule :=
+%prefix (* veränderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_veränderung_n_rel" ].
+
+nn-veröffentlichungs_infl_rule :=
+%prefix (* veröffentlichungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_veröffentlichung_n_rel" ].
+
+nn-volkswirtschafts_infl_rule :=
+%prefix (* volkswirtschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_volkswirtschaft_n_rel" ].
+
+nn-vollstreckungs_infl_rule :=
+%prefix (* vollstreckungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vollstreckung_n_rel" ].
+
+nn-vorbereitungs_infl_rule :=
+%prefix (* vorbereitungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vorbereitung_n_rel" ].
+
+nn-vorstellungs_infl_rule :=
+%prefix (* vorstellungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_vorstellung_n_rel" ].
+
+nn-wartungs_infl_rule :=
+%prefix (* wartungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Wartung_n_rel" ].
+
+nn-weisungs_infl_rule :=
+%prefix (* weisungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_weisung_n_rel" ].
+
+nn-weiterbildungs_infl_rule :=
+%prefix (* weiterbildungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_weiterbildung_n_rel" ].
+
+nn-weltwirtschafts_infl_rule :=
+%prefix (* weltwirtschafts)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_weltwirtschaft_n_rel" ].
+
+nn-wertschöpfungs_infl_rule :=
+%prefix (* wertschöpfungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wertschöpfung_n_rel" ].
+
+nn-wertungs_infl_rule :=
+%prefix (* wertungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wertung_n_rel" ].
+
+nn-wiederholungs_infl_rule :=
+%prefix (* wiederholungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wiederholung_n_rel" ].
+
+nn-wirkungs_infl_rule :=
+%prefix (* wirkungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_wirkung_n_rel" ].
+
+nn-zeichnungs_infl_rule :=
+%prefix (* zeichnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zeichnung_n_rel" ].
+
+nn-zerstörungs_infl_rule :=
+%prefix (* zerstörungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zerstörung_n_rel" ].
+
+nn-zertifizierungs_infl_rule :=
+%prefix (* zertifizierungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Zertifizierung_n_rel" ].
+
+nn-zinserhöhungs_infl_rule :=
+%prefix (* zinserhöhungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Zinserhöhung_n_rel" ].
+
+nn-zulassungs_infl_rule :=
+%prefix (* zulassungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zulassung_n_rel" ].
+
+nn-zustimmungs_infl_rule :=
+%prefix (* zustimmungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zustimmung_n_rel" ].
+
+nn-zuwanderungs_infl_rule :=
+%prefix (* zuwanderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_zuwanderung_n_rel" ].
+
+nn-änderungs_infl_rule :=
+%prefix (* änderungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_aenderung_n_rel" ].
+
+nn-öffentlichkeits_infl_rule :=
+%prefix (* öffentlichkeits)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_oeffentlichkeit_n_rel" ].
+
+nn-öffnungs_infl_rule :=
+%prefix (* öffnungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_öffnung_n_rel" ].
+
+nn-überbrückungs_infl_rule :=
+%prefix (* überbrückungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_überbrückung_n_rel" ].
+
+nn-übernachtungs_infl_rule :=
+%prefix (* übernachtungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_übernachtung_n_rel" ].
+
+nn-überraschungs_infl_rule :=
+%prefix (* überraschungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_überraschung_n_rel" ].
+
+nn-übersetzungs_infl_rule :=
+%prefix (* übersetzungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_übersetzung_n_rel" ].
+
+nn-übertragungs_infl_rule :=
+%prefix (* übertragungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_Übertragung_n_rel" ].
+
+nn-überzeugungs_infl_rule :=
+%prefix (* überzeugungs)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_überzeugung_n_rel" ].

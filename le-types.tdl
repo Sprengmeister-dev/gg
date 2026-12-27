@@ -1,5 +1,5 @@
 ;;; -*- Mode: TDL; Coding: utf-8 -*- 
-;;; Modified by Nicolai Kilian on 2026-12-20 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;; Authors: 
@@ -22,23 +22,61 @@ motion-result-adj-le := [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ] &
   [ SYNSEM.LOC.CONT.KEY.--MOTION-RESULT + ].
 
 basic-property-adj-le := presented-property-adj-le &
+   [ SYNSEM.LOC.CAT.HEAD.--MODAL-IF - ] &
    [ SYNSEM.LOC [ CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX.--PHYSICAL-VALUE #value,
                   CONT.HOOK.INDEX.--STATE.--PRESENTED-VALUE #value ] ].
 
 ;;; Evaluation and modal predication license the value itself in
 ;;; presentational clauses, e.g. Es sind 20 Grad möglich.
-value-evaluation-le := [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ] &
+;;; Modal evaluations are not simultaneous states of a participant.
+modal-evaluation-le := evaluation-base-le &
+ [ SYNSEM.LOC.CAT.HEAD [ --DEPICTIVE -, --MODAL-IF + ] ].
+
+value-evaluation-le := evaluation-base-le & [ SYNSEM.LOC.CAT.HEAD.--MODAL-IF - ].
+evaluation-base-le := [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ] &
  presented-property-adj-le &
    [ SYNSEM.LOC.CONT.KEY [ --TEMPERATURE -, --MOTION-RESULT - ] ].
 
-presented-property-adj-le := simple-ref-subj-adj-prd-lex &
+presented-property-adj-le := simple-property-base-le &
+ [ SYNSEM.LOC.CAT.HEAD.--NOMINAL-SETTING - ].
+
+;;; Only independently locative settings can modify a noun to the right.
+;;; The same relation and subject argument are used in copular predication.
+deictic-setting-le := locative-setting-le &
+ [ SYNSEM.LOC.--MOD-CUE [ --PLACE-IN place-start, --PLACE-OUT place-anchored ] ].
+specific-setting-le := locative-setting-le &
+ [ SYNSEM.LOC.--MOD-CUE [ --PLACE-IN place-open, --PLACE-OUT place-specified ] ].
+locative-setting-le := adnominal-setting-le &
+ [ SYNSEM.LOC [ CAT.HEAD.--TIME-PRED -, --MOD-CUE.--GROUND-REL place_rel ] ].
+axis-setting-le := specific-setting-le &
+ [ SYNSEM.LOC.--MOD-CUE.--SETTING-AXIS + ].
+adnominal-setting-le := simple-property-base-le &
+ [ SYNSEM.LOC [ CAT.HEAD [ --DEPICTIVE -, --NOMINAL-SETTING +,
+                          SUBJ.FIRST.LOC.CONT.HOOK.INDEX.--PHYSICAL-VALUE #value ],
+                CONT [ KEY [ --EXTENT-DIM no-extent, --MOTION-RESULT -, --TEMPERATURE - ],
+                       HOOK.INDEX.--STATE.--PRESENTED-VALUE #value ] ] ].
+
+simple-property-base-le := simple-ref-subj-adj-prd-lex &
 	      reg-keyrel-keysort-lex &
 	      reg-adj-morph-le.
 
 ;;; Pure settings have independent adverbial entries. They remain
 ;;; available as complements of a copula and as selected predicates.
 setting-pred-le := adj-prd-le & [ SYNSEM.LOC.CAT.HEAD.--DEPICTIVE - ].
-time-pred-le := setting-pred-le & [ SYNSEM.LOC.CAT.HEAD.--TIME-PRED + ].
+;;; The temporal sort restriction applies in adnominal use only.
+;;; In copular predication an articleless lower-case adjective cannot
+;;; introduce a time-bearing event all by itself. A determiner, as in
+;;; "Die nächste ist morgen", keeps its contextual noun available.
+relative-day-pred-le := time-pred-base-le &
+ [ SYNSEM.LOC.--MOD-CUE.--RELATIVE-DAY + ].
+time-pred-le := time-pred-base-le &
+ [ SYNSEM.LOC.--MOD-CUE.--RELATIVE-DAY - ].
+time-pred-base-le := adnominal-setting-le &
+ [ SYNSEM.LOC.CAT.HEAD.SUBJ.FIRST.LOC.--NOM-CUE.--BARE-SPELLING capitalized ] &
+ [ SYNSEM.LOC [ CAT.HEAD.--TIME-PRED +,
+                --MOD-CUE [ --PLACE-IN place-start, --PLACE-OUT place-specified,
+                            --SETTING-HOST temporal, --SETTING-AXIS -,
+                            --GROUND-REL generic_time_rel ] ] ].
 
 adj-prd-abbrev-le := [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ] &
  simple-ref-subj-adj-prd-lex &
@@ -47,7 +85,8 @@ adj-prd-abbrev-le := [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ] &
 
 adj-non-prd-le := gradable-att-le & [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ].
 gradable-att-le := simple-adj-non-prd-lex &
-                  [ SYNSEM.LOC.CAT.HEAD.--ATTR-ELL + ] &
+                  [ SYNSEM.LOC.CAT.HEAD [ --ATTR-ELL +, --ATTR-SPELLING #case ],
+                    TOKENS.+LIST.FIRST.+CLASS.+CASE #case ] &
 		  reg-keyrel-keysort-lex &
 		  reg-adj-morph-le &
 		  [SYNSEM [LKEYS.KEYAGR #agr,
@@ -59,7 +98,9 @@ adj-non-prd-abbrev-le := [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ] &
 			 dotted_sign &
 			 [LR.LR_INFLECTED +].
 
-adj-non-prd-unflex-le := simple-adj-non-prd-sign-unflex &
+adj-non-prd-unflex-le := uninflected-attribute-le &
+ [ SYNSEM.LOC.--MOD-CUE.--PLACE-DERIVED - ].
+uninflected-attribute-le := simple-adj-non-prd-sign-unflex &
 			 reg-keyrel-keysort-lex  &
 			 [MORPH <! [HEAD.MCLASS pclass]!>].
 
@@ -142,6 +183,34 @@ adj-refl-np-prd-le := adj-refl-np-prd-sign-lex &
 		      reg-keyrel-lex & 
 		      nonv-reg-subj-lex.
 
+ ; The dative reflexive is selected by the adjective. Its agreement
+ ; follows the holder of the attitude. Only the clause supplies ARG2.
+adj-reflexive-content-le := simple-subj-adj-prd-lex &
+ index-subj-adj-prd-lex & reg-adj-morph-le & reg-keyrel-lex & nonv-reg-subj-lex &
+ [ SYNSEM.LOC [ CAT [ HEAD.SUBJ < saturated-ref-comp-noun-synsem &
+                                  [ LOC.CONT.HOOK.INDEX.PNG #png ] >,
+                      SUBCAT <! refl-pronoun-synsem &
+                                 [ LOC [ CAT [ HEAD.CAS lex-dat, DROP -, _DROP - ],
+                                         CONT.HOOK.INDEX.PNG #png,
+                                         UNIAGR d-n-g & [ CAS lex-dat ] ] ],
+                                content-clause-synsem & [ LOC.CONT.HOOK.LTOP #clause ] !> ],
+                CONT [ KEY.ARG2 #clause, HOOK.INDEX.--DASS-HOST
+                      [ --DASS-ADJ modified, --DASS-REQ + ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+adj-refl-declaration-le := adj-reflexive-content-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.REST.FIRST comp-synsem & [ LOC.CAT.HEAD.CFORM dass-cf ] ].
+
+adj-refl-question-le := adj-reflexive-content-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.REST.FIRST int-clause-synsem ].
+
+adj-question-content-le := simple-subj-adj-prd-lex &
+ index-subj-adj-prd-lex & reg-adj-morph-le & reg-keyrel-lex & nonv-reg-subj-lex &
+ [ SYNSEM.LOC [ CAT [ HEAD.SUBJ < saturated-ref-comp-noun-synsem >,
+                      SUBCAT <! int-clause-synsem & [ LOC.CONT.HOOK.LTOP #clause ] !> ],
+                CONT.KEY.ARG2 #clause ],
+   TOKENS.+LIST *native-trait-list* ].
+
 adj-refl-gen-le := adj-refl-gen-sign-lex &
 		   reg-adj-morph-le & 
 		   reg-keyrel-lex &
@@ -197,15 +266,20 @@ adj-np-non-prd-le := adj-non-prd-sign &
 			     ].
 
 
-adj-scomp-prd-le := adj-scomp-prd-sign-lex &
-		    reg-adj-morph-le & 
-		    reg-keyrel-lex &
-		    reg-comp-lex &
-		    nonv-reg-subj-lex &
-		    [synsem [lkeys [--compform #form],
-			     loc.cat.subcat    <! [ loc.cat.head.cform #form ] !>
-                     ]].
+content-capable-adj-le := adj-prd-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ].
 
+;;; The content of a predicative adjective is an argument of the
+;;; adjective. Its holder is supplied by index-subj-adj-prd-lex.
+adj-scomp-prd-le := adj-scomp-prd-sign-lex &
+ reg-adj-morph-le & reg-keyrel-lex & reg-comp-lex & nonv-reg-subj-lex &
+ [ SYNSEM [ LKEYS.--COMPFORM #form,
+            LOC [ CAT.SUBCAT <! [ LOC [ CAT.HEAD.CFORM #form, CONT.HOOK.LTOP #clause ] ] !>,
+                  CONT [ KEY.ARG2 #clause, HOOK.INDEX.--DASS-HOST
+                       [ --DASS-ADJ modified, --DASS-REQ + ] ] ] ] ].
+
+content-adjective-le := adj-scomp-prd-le &
+ [ SYNSEM.LKEYS.--COMPFORM dass-cf, TOKENS.+LIST *native-trait-list* ].
 
 adj-scomp-v2-prd-le := adj-scomp-v2-prd-sign-lex &
 		       reg-adj-morph-le & 
@@ -238,22 +312,26 @@ adj-mass-np-le := adj-mass-np-lex &
 part-mass-np-le := part-mass-np-lex &
 		   reg-keyrel-lex.
 
-basic-intersect-adv-le := 
+basic-intersect-adv-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT - ] & common-intersect-adv-le.
+common-intersect-adv-le :=
 			  intersect-adv-lex &
 			  reg-keyrel-lex & [lr [u #u],
 				      morph <! [head.mclass.u #u] !>].
 
 ;; Attach a local adjectival modifier to the AP before raising.
 ;; A fronted temporal predicate supplies no local manner host.
-local-intersect-adv-le := basic-intersect-adv-le &
+local-intersect-adv-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT - ] & common-local-intersect-le.
+common-local-intersect-le := common-intersect-adv-le &
    [ SYNSEM [ LKEYS.MCLASS.--POST-CLASS #post,
               LOC [ CAT.HEAD.--POST-TIME #post,
                     --LOCAL-HOST - ] ] ].
 
 ;;; Bare manner and frequency adverbs preserve the current value.
 ;;; A degree modifier may still license the larger phrase (so fest).
-intersect-adv-le := local-intersect-adv-le &
-   [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ].
+context-intersect-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT + ] & local-adv-base-le.
+intersect-adv-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT - ] & local-adv-base-le.
+local-adv-base-le := common-local-intersect-le &
+   [ SYNSEM [ --DASS-CUE #cue, LOC [ --MOD-CUE.--FRONT-RESULT #cue, CAT.HEAD.MOD.--DASS-CUE #cue ] ] ].
 
 ;;; Intellectual ability as a trait or as an evaluation of conduct.
 ;;; A mere state of staying supplies neither an independent activity
@@ -278,8 +356,10 @@ iterative-adv-le := iterative-adv-lex &
 ;; At local attachment the temporal modifier can attach to the AP.
 ;; A fronted modifier needs the gap on the raised projection instead.
 ;; The cluster guard blocks adjacency, but allows an intervening complement.
-basic-temp-adv-le :=
-                     [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD.--DASS-CUE #cue ] ] &
+context-temporal-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT + ] & common-temporal-base-le.
+basic-temp-adv-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT - ] & common-temporal-base-le.
+common-temporal-base-le :=
+                     [ SYNSEM [ --DASS-CUE #cue, LOC [ --MOD-CUE.--FRONT-RESULT #cue, CAT.HEAD.MOD.--DASS-CUE #cue ] ] ] &
                      [ SYNSEM.LOC [ --LOCAL-HOST -,
                                     CAT.HEAD.MOD.--CLUSTER-ADJ - ] ] &
 		     intersect-adv-lex &
@@ -319,6 +399,7 @@ pron-mod-pp-le := pron-noun-mod-pp-lex &
 				    keysort #sort] ]].
 		  
 pron-prd-pp-le := pron-prd-pp-lex &
+                  [ SYNSEM.LOC.CAT.HEAD prd-pron-final-head ] &
 		  [ synsem [ loc.cont.key #reln & [psort #sort ],
 			     lkeys [ keyrel #reln,
 				     keysort #sort ] ] ].
@@ -417,7 +498,9 @@ unflex-rel-pron-np-le := unflex-rel-pron-np-lex &
 
 ;;; D-relatives can modify an antecedent or participate in a larger
 ;;; construction. They do not by themselves constitute an utterance.
-d-relative-np-le := unflex-rel-pron-np-le & [ RESTR-COLL.EMBEDDED-ONLY + ].
+nonclausal-relative-np-le := unflex-rel-pron-np-le &
+ [ SYNSEM.LOC.--MOD-CUE.--FACT-REL - ].
+d-relative-np-le := nonclausal-relative-np-le & [ RESTR-COLL.EMBEDDED-ONLY + ].
 
 unflex-rel-pron-det-le := unflex-rel-pron-det-lex &
 			  [ synsem [ lkeys.keyagr2 #agr,
@@ -647,7 +730,13 @@ proper-noun-form-le := basic-proper-noun-le &
 		       dotted_sign &
 		       [poss-aff + ].		     
 			
-proper-noun-name-le := no-gend-proper-noun-lex &
+;;; A human proper name is not the interior of a literal abode.
+;;; Leave pronouns, ordinary nouns and selected PP complements open.
+proper-noun-name-le := stored-proper-name-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX [ --PERSONAL-NAME #p, SORT.--HUMAN-DENOTATION #p ] ] &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE ordinary_native_trait ].
+
+stored-proper-name-le := no-gend-proper-noun-lex &
 		       reg-keysort-lex &
 		       reg-keyagr-lex &
 		       [poss-aff -,
@@ -656,6 +745,12 @@ proper-noun-name-le := no-gend-proper-noun-lex &
 				  LOC [ CONT.KEY.CARG #reln ]],
 			 morph <! [ head.infl.uniagr #agr ] !> ].
 	   
+;;; A personal name used by itself has a singular referent. Only the
+;;; empty article checks this constraint. Keep the paradigm for an
+;;; overt determiner and the resolved agreement of a coordination.
+single-person-name-le := stored-proper-name-le &
+ [ SYNSEM [ --BARE-NAME-AGR c-s-g, LOC.CONT.KEY.--NAME-SOURCE lexical_given_trait ] ].
+
 basic-proper-noun-det-le := proper-noun-det-lex &
 			    reg-keysort-lex &
 			    reg-keyagr-lex &
@@ -689,6 +784,12 @@ anrede-title-noun-le := title-gender-noun-lex &
 			reg-keysort-lex &
 			[synsem [ lkeys.keyrel #reln,
 				   loc.cont.key.pred #reln ]].
+
+club-name-le := stored-proper-name-le &
+ [ SYNSEM [ LOC.CONT.KEY.--NAME-SOURCE club_native_trait, LKEYS.KEYSORT institution ] ].
+league-title-le := title-noun-le &
+ [ SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT institution, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
 
 title-noun-le := title-noun-lex &
 		 reg-keysort-lex &
@@ -801,7 +902,8 @@ mod-postp-le :=
 ;;; Share the ground type with the event only on directional adjuncts.
 ;;; Leave temporal extent, selected complements and nominal PP hosts open.
 goal-ground-lex := stem-or-lex-sign & [ SYNSEM.LOC.CONT.KEY
-                     [ ARG1.--SPATIAL-GOAL #goal, ARG2.SORT.--DIRECTION-GROUND #goal ] ].
+                     [ ARG1 [ --SPATIAL-GOAL #goal, --COURSE-END #end ],
+                       ARG2.SORT [ --DIRECTION-GROUND #goal, --ENDPOINT-GROUND #end ] ] ].
 residence-lex := stem-or-lex-sign & [ SYNSEM.LOC.CONT.HOOK.INDEX.--SPATIAL-GOAL - ].
 
 wechsel-prep-le :=
@@ -986,6 +1088,13 @@ intrans-nerg-particle-separat-verb-le :=
 						   subj <[loc.cont.hook.index #ref]>],
 					      cont.key.arg1 #ref]]].
 
+;;; Two verbal components can be written separately even in the
+;;; right bracket. Only the designated first verbs have a VCOMP entry.
+continuative-verb-le := intrans-nerg-particle-separat-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bleib" >,
+   SYNSEM.LKEYS [ KEYFORM sein-auxf, --SUBJOPT -, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
 stative-stay-le := intrans-erg-verb-le &
   [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--COGNITIVE-ADJ - ].
 
@@ -1040,7 +1149,9 @@ intrans-refl-particle-verb-le :=
 					      cont.key.arg1 #ref]]].
 
 
+;;; Weather predicates have no referential moving theme.
 intrans-expl-nerg-verb-le :=
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--PATH-OK - ] &
 			    reg-key-lex &
 			    intrans-expl-nerg-verb-lex. 
 
@@ -1103,6 +1214,11 @@ basic-object-binder := basic-reg-subj-noinh-lex & verb-inh-subj-lex &
  [ SYNSEM.LOC.CAT [ SUBJ.FIRST.LOC.CONT.HOOK.INDEX.PNG #png,
                      SUBCAT.LIST.FIRST.--LOCAL-BINDER #png ] ].
 
+;;; In the absolute reading the information argument is implicit.
+;;; Do not close a matrix predication before a following w-complement.
+implicit-information-le := intrans-nerg-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--ASSERTED-CONTENT - ].
+
 trans-nerg-str-verb-le := basic-trans-nerg-str-verb-le & local-object-binder.
 path-transitive-le := basic-trans-nerg-str-verb-le & path-object-lex.
 basic-trans-nerg-str-verb-le := basic-object-binder & trans-nerg-str-verb-lex &
@@ -1144,6 +1260,7 @@ recipient-dative-verb-le := trans-nerg-lex-verb-le & cc-actor-le &
 
 ;;; A measured path or performance is distinct from an animate patient.
 course-object-verb-le := actor-transitive-le &
+  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.KEY non_carg_rel ] &
   [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC
                    [ --NOM-CUE.--BARE-SG-GENDER neu, CONT.HOOK.INDEX.SORT.--COURSE + ],
                  CONT.RELS cc-selection & [ --SECOND-THEME.LOC
@@ -1166,11 +1283,38 @@ motion-result-verb-le :=
 ;;; individual verb's valence, including course objects and selected PPs.
 motion-activity-lex := verb-reg-subj-lex &
   [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE motion-activity-state ].
+;;; Directional particles occupy VCOMP. Their nonfinite and V-final
+;;; forms are realized by the existing particle rules. A reference
+;;; participant with nach/hinterher/entgegen bears lexical dative.
+motion-particle-base := stem-or-lex-sign &
+ [ SYNSEM [ LKEYS [ KEYFORM sein-auxf, --SUBJOPT -, KEYSORT move_sit ],
+            LOC.CONT.HOOK.INDEX.--STATE intransitive-route-state ],
+   TOKENS.+LIST *native-trait-list* ].
+directional-particle-le := motion-particle-base & intrans-nerg-particle-verb-le.
+oriented-particle-le := motion-particle-base & trans-nerg-lex-particle-verb-le &
+ [ SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPOPT - ] ].
+passing-motion-lex := stem-or-lex-sign &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--AN-TARGET - ].
+passing-particle-le := passing-motion-lex & directional-particle-le &
+ [ SYNSEM.LKEYS [ --VCOMPFORM vorbei-sp-form, --VCOMPKEY "_vorbei_x_sel_rel" ] ].
+route-particle-le := intrans-erg-particle-verb-le &
+  [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE intransitive-route-state ].
 travel-activity-le := path-intrans-erg-verb-le &
   [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE motion-activity-state ].
 transport-activity-le := motion-activity-lex & actor-transitive-le.
 directed-transport-activity-le := motion-activity-lex & np-np-acc-pp-verb-le.
-course-activity-le := motion-activity-lex & course-object-verb-le.
+;;; An itinerary can be walked. A record or time is instead a
+;;; performance, and a bare distance is an extent with these verbs.
+itinerary-verb-le := measured-course-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.SORT.--PERFORMANCE - ].
+measured-course-le := course-activity-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.MASS-UNIT - ].
+;;; A traversed course requires a spatially interpretable endpoint.
+;;; This feature is shared only by directional adjuncts, never selected
+;;; PPs of an idiom or a prepositional object.
+course-activity-le := motion-activity-lex & course-object-verb-le &
+  [ SYNSEM.LOC.CONT.HOOK.INDEX.--COURSE-END + ] &
+  [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ].
 transitive-motion-activity-le := motion-activity-lex & trans-nerg-str-verb-le.
 
 ;;; Contact alone does not change a person or institution.
@@ -2014,9 +2158,18 @@ scomp-np-erg-particle-verb-le  :=
 					 ].
 
 
+;;; The sole individual argument is the source of a proposition.
+;;; Material consistency and degree of abstraction are not states
+;;; of this controller. Ordinary depictives remain possible.
+;;; Once a report fills the content slot, a separate consecutive
+;;; dass adjunct needs an independent degree cue on that predicate.
+report-content-host := verb-reg-subj-lex & selected-content-host.
+selected-content-host := stem-or-lex-sign &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-REQ +, --DASS-ADJ modified ] ].
 np-scomp-v2-nerg-verb-le :=
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--THEME-STATE - ] &
 				    np-scomp-v2-nerg-verb-lex & 
-				    verb-reg-subj-lex &
+				    report-content-host &
 				    reg-comp-lex &
 			   [synsem [ lkeys [--compform #cform],
 				     loc [ cat [ subj < [loc.cont.hook.index #ref1]>,
@@ -2078,7 +2231,7 @@ das-heisst_heisst-form := word &
 
 np-scomp-v2-nerg-particle-verb-le :=
 				    np-scomp-v2-nerg-particle-verb-lex & 
-				    verb-reg-subj-lex &
+				    report-content-host &
 				    reg-prefixverb-lex &
 				    reg-comp-lex &
 				    [synsem [ lkeys [--compform #cform],
@@ -2379,7 +2532,7 @@ np-scomp-np-particle-separat-verb-le :=
 
 np-scomp-v2-np-verb-le :=
 				  np-scomp-v2-np-verb-lex & 
-				  verb-reg-subj-lex &
+				  report-content-host &
 				  reg-ocomp-comp-lex &
 				  [synsem [ lkeys [--compform #cform],
 					    loc [ cat [ subj < [loc.cont.hook.index #ref1]>,
@@ -2401,7 +2554,7 @@ np-scomp-v2-np-verb-le :=
 np-scomp-v2-np-particle-verb-le :=
   
 				  np-scomp-v2-np-particle-verb-lex & 
-				  verb-reg-subj-lex &
+				  report-content-host &
 				  reg-ocomp-comp-lex &
 				  reg-prefixverb-lex &
 				  [synsem [ loc [ cat [ subj < [loc.cont.hook.index #ref1]>,
@@ -2497,6 +2650,14 @@ ask-nominal-le := verb-reg-subj-lex &
       --DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] ].
 
 ask-one-np-le := ask-nominal-le & trans-nerg-str-verb-le.
+
+;;; An overt NP realizes the message slot. A separate free result
+;;; clause then needs a degree or manner cue. The clausal alternant
+;;; independently selects the message and never inherits this condition.
+reported-theme-lex := verb-reg-subj-lex &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ].
+reported-theme-le := reported-theme-lex & trans-nerg-str-verb-le.
+reported-theme-particle-le := reported-theme-lex & trans-nerg-str-particle-verb-le.
 ask-two-np-le := ask-nominal-le & ditrans-nerg-verb-le.
 
 ;;; An addressee and an embedded question. The same clause type as
@@ -2632,7 +2793,8 @@ trans-theme-scomp-particle-verb-le :=
 					     ].
 
 
-phasen-verb-le := 
+phasen-verb-le :=
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.--DIRECT-CP - ] &
 		  incoherent-inf-raising-verb-lex &
 		  reg-comp-lex.
 ; &
@@ -2981,18 +3143,17 @@ object-raising-adj-verb-le :=
 
 
 
-refl-adj-verb-le := 
-		    refl-adj-verb-lex &
-		    verb-reg-subj-lex &
-		    [synsem.loc [ cat [ subj < [ loc.cont.hook.index #arg1 ] >,
-					vcomp <[loc.cont.hook.ltop #h]>,
-					SUBCAT.LIST.FIRST.LOC.CAT [drop -,
-								   _drop - ]
-					     ],
-				  CONT [KEY [ARG1 #arg1,
-					     ARG2 #h ],
-					HCONS <! qeq !> ]
-				      ] ].
+refl-adj-verb-le := refl-adj-verb-lex & verb-reg-subj-lex &
+ [ SYNSEM.LOC [ CAT [ SUBJ < [ LOC.CONT.HOOK.INDEX #holder ] >,
+                      SUBCAT.LIST.FIRST.LOC.CAT [ DROP -, _DROP - ] ],
+                CONT.KEY.ARG1 #holder ] ].
+
+;;; ARG2 and the AP label are related by qeq in adj-verb-synsem-sem.
+;;; Direct identity would create a reflexive handle constraint.
+presentation-state-le := refl-adj-verb-le &
+ [ SYNSEM.LOC [ CAT.SUBCAT.LIST.FIRST.LOC.UNIAGR a-n-g,
+                CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ],
+   TOKENS.+LIST *native-trait-list* ].
 
 refl-adj-particle-verb-le := 
 			     refl-adj-particle-verb-lex &
@@ -3076,7 +3237,10 @@ depictive-copula-lex := sign &
  [ SYNSEM.LOC [ CAT.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #holder,
                 CONT.HOOK.INDEX.--STATE [ --STATE-HOLDER #holder, --COP-REQ + ] ] ].
 
+;;; The identity copula hosts a participant-oriented state. Its own
+;;; perfect participle supplies no independent state on a second copula.
 copula-id-verb-le := depictive-copula-lex &
+                    [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--COP-OK - ] &
 		    copula-id-verb-lex &
 		    reg-keyrel-lex.
 
@@ -3152,13 +3316,50 @@ deverbal-noun-le :=
 			   ].
 
 
-regular-count-base :=
+;;; Identify the course on the noun, including inside a definite
+;;; description. A neutral sort such as anything is not path evidence.
+common-count-base := individual-count-base &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ].
+itinerary-noun-le := course-noun-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--PERFORMANCE - ].
+performance-noun-le := course-noun-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--PERFORMANCE + ].
+course-noun-le := individual-count-base & common-nominal-key &
+ [ SYNSEM [ LOC [ CONT.HOOK.INDEX.SORT.--COURSE +,
+                  CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
+            LKEYS.--SUBJOPT #free ] ].
+individual-count-base :=
  [ SYNSEM.LOC.CONT.HOOK.INDEX.MASS-NOUN - ] &
 		 std-count-noun-lex &
 		 nom-reg-key-lex &
 		 reg-noun-morph-le &
-		 non-carg-noun-lex &
-		 [synsem.loc.cont [hook.index.mass-unit -]].
+                 [ SYNSEM.LOC.CONT [ KEY non_carg_rel, HOOK.INDEX.MASS-UNIT - ] ].
+
+regular-count-base := common-count-base & non-carg-noun-lex.
+
+;;; A content clause in the postfield can elaborate a referential
+;;; object independently of local complementation inside N-bar.
+propositional-count-le := content-count-base & [ SYNSEM.LOC.CONT.KEY.--EVIDENCE-NOUN - ].
+content-count-base := common-count-base &
+ [ SYNSEM [ LOC [ CONT.KEY [ --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST + ],
+                  CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
+            LKEYS.--SUBJOPT #free ] ].
+work-title-host-noun-le := citation-host-noun-le &
+ [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST work-citation ].
+named-artifact-noun-le := citation-host-noun-le &
+ [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST name-citation ].
+citation-host-noun-le := common-count-base &
+ [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST nominal-citation, --CONTENT-HOST - ], CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
+            LKEYS.--SUBJOPT #free ] ].
+
+topic-classifier-le := topic-base-le &
+ [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST no-citation ].
+citation-topic-le := topic-base-le &
+ [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST work-citation ].
+topic-base-le := common-count-base &
+ [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL +, --CONTENT-HOST - ],
+                  CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
+            LKEYS.--SUBJOPT #free ] ].
 
 count-noun-le := regular-count-base &
  [ SYNSEM [ LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free,
@@ -3191,7 +3392,8 @@ time-count-noun-le :=
 		      reg-noun-morph-le  &
 		      [synsem.loc.cont.hook.index.mass-unit -].
 
-time-mass-noun-le := 
+time-mass-noun-le := temporal-mass-le & [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ].
+temporal-mass-le :=
 		 time-mass-noun-lex &
 		 nom-reg-key-lex &
 		 reg-noun-morph-le.
@@ -3202,15 +3404,18 @@ count-noun-form-le := std-count-noun-lex &
 		      [synsem.loc.cont.hook.index.mass-unit -,
 		       LR.LR_INFLECTED + ].
 
-count-noun-mass-unit-le := dimensioned-noun-le & [ SYNSEM.LOC.CONT.KEY.--UNIT-DIM no-extent ].
-length-noun-le := [ SYNSEM.LOC.CAT.HEAD [ --BARE-SCALE +, --LENGTH-UNIT + ] ] &
+count-noun-mass-unit-le := [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ] & dimensioned-noun-le & [ SYNSEM.LOC.CONT.KEY.--UNIT-DIM no-extent ].
+length-noun-le := [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE + ] & [ SYNSEM.LOC.CAT.HEAD [ --BARE-SCALE +, --LENGTH-UNIT + ] ] &
  dimensioned-noun-le &
  [ SYNSEM [ --MEASURE-BOUND -, LOC.CONT.KEY [ --UNIT-DIM extent-length, --CONTENT-MEASURE - ] ] ].
-weight-noun-le := [ SYNSEM.LOC.CAT.HEAD.--BARE-SCALE + ] &
+weight-noun-le := [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ] & [ SYNSEM.LOC.CAT.HEAD.--BARE-SCALE + ] &
  dimensioned-noun-le &
  [ SYNSEM [ --MEASURE-BOUND -, LOC [ CONT.KEY.--UNIT-DIM extent-weight,
                                     CAT.HEAD.--SPEC-SELECTION.--CONTENT-SORT food_subst_poly ] ] ].
-dimensioned-noun-le :=
+;;; Unit nouns select quantities or contents. They cannot introduce a
+;;; topic or a quoted title by virtue of an underspecified relation.
+dimensioned-noun-le := common-nominal-key &
+ [ SYNSEM.LOC.CAT.HEAD.--UNIT-STANDARD + ] &
 			   std-count-noun-lex &
 			   nom-reg-key-lex &
 			   reg-noun-morph-le &
@@ -3229,7 +3434,7 @@ duration-unit-le := temporal-unit-base-le &
  [ SYNSEM.LOC.CONT.KEY.--UNIT-DIM extent-time ] &
  [ SYNSEM [ --MEASURE-BOUND -, LOC.CAT.HEAD.--DURATION-UNIT + ] ].
 
-temporal-unit-base-le :=
+temporal-unit-base-le := [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ] &
 			   time-count-noun-lex &
 			   nom-reg-key-lex &
 			   reg-noun-morph-le &
@@ -3261,7 +3466,7 @@ inf-count-noun-le :=
 		     non-carg-noun-lex.
 
 
-currency-noun-le := 
+currency-noun-le := [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ] &
 		    reg-noun-morph-le &
  		    currency-noun-lex &
 		    reg-keysort-lex &
@@ -3280,7 +3485,7 @@ unknown-currency-noun-le :=
 				  ].
 
 
-unit-noun-le := 
+unit-noun-le :=
 		reg-noun-morph-le &
 		unit-noun-lex &
 		reg-key-lex &
@@ -3362,7 +3567,12 @@ mass-noun-le := [ SYNSEM.LOC [ CONT.HOOK.INDEX.MASS-NOUN +, --NOM-CUE.--UNCOUNTE
 		 nom-reg-key-lex &
 		 non-carg-noun-lex.
 
-non-carg-noun-lex := stem-or-lex-sign &
+;;; Bare abstract nouns, relational nouns and ordinary count nouns
+;;; cannot acquire a course reading by unifying an open semantic sort.
+non-carg-noun-lex := common-nominal-key &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ].
+common-nominal-key := stem-or-lex-sign &
+                     [ SYNSEM.LOC.CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST - ] ] &
 		     [synsem.loc.cont.key non_carg_rel].
 
 generic-mass-noun-le :=  
@@ -3440,7 +3650,13 @@ day-noun-le :=
 	       day-noun-lex &
 	       reg-keyrel-keytag-lex.
 
+;;; A bare numeral names an hour in an explicit temporal context.
+;;; It cannot supply its own implicit preposition.
+bare-clocktime-noun-le := clocktime-noun-le &
+ [ SYNSEM.LOC.CONT.KEY.--BARE-HOUR + ].
+
 clocktime-noun-le :=
+ [ SYNSEM.LOC.CAT.HEAD.--SHORT-STANDARD + ] &
  [ SYNSEM.LOC.--MOD-CUE.--NUMBER-END - ] &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.--TEMPORAL-POINT + ] &
 		     reg-particle-morph-le &
@@ -3511,6 +3727,7 @@ unk-time-mod-noun-ty-le :=
 				       ]].
 
 cardyear-noun-ty-le :=
+ [ SYNSEM.LOC.CAT.HEAD.--SHORT-STANDARD + ] &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.--TEMPORAL-POINT + ] &
 		      form-noun-flex &
 		      reg-keyrel-keytag-lex &
@@ -3557,7 +3774,8 @@ special-count-noun-le :=
 				       ]
 				  ].
 
-special-mass-noun-le :=  
+special-mass-noun-le :=
+                         reg-keyagr-lex &
 			 reg-noun-morph-le &
 			 mass-noun-lex &
 			 reg-keyrel-keysort-lex &
@@ -3691,7 +3909,8 @@ participant-alternative-le := nom-non_advers-coord-conj-le &
 
 nominal-alternative-le := nominal-link-le & non_advers-coord-lex & nominal-alternative-content.
 *nom-coord-conj-le* := nominal-link-le & nom-coord-lex.
-nominal-link-le :=
+nominal-link-le := [ SYNSEM.LOC.CAT [ HEAD.SPEC.LOC.CAT #equalcat, SUBCAT.LIST.FIRST.LOC.CAT #equalcat ] ] &
+ [ SYNSEM.LOC.CONT.KEY independent-link-rel ] &
                       [ SYNSEM.LOC.CAT [ HEAD.SPEC.LOC.--NOM-CUE.--INDEPENDENT #ref,
                                          SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--INDEPENDENT #ref ] ] &
                       coord-lex &
@@ -3721,11 +3940,14 @@ bare-pair-member := inflected-noun-synsem & nominal-classifier-synsem &
          CAT [ HEAD [ V1 *undef*, --SPEC-SELECTION ordinary-spec-selection ],
                SPR < [ LOC.CAT.HEAD.INFL [ UNIAGR #a, NODEF-AGR #a, NP-DECL strong ] ] > ] ] ].
 
-bare-pair-form := non_advers-coord & [ --RIGHT-N bare-pair-member ].
+bare-pair-form := non_advers-coord & [ --RIGHT-N bare-pair-member, --ADDITIVE bool ].
 
-bare-pair-le := nominal-coord-content & bare-link-le.
-bare-alternative-le := nominal-alternative-content & bare-link-le.
-bare-link-le := non_advers-coord-lex & reg-keyrel-keysort-lex &
+bare-pair-le := nominal-coord-content & bare-link-le &
+ [ SYNSEM.LKEYS.KEYFORM.--ADDITIVE + ].
+bare-alternative-le := nominal-alternative-content & bare-link-le &
+ [ SYNSEM.LKEYS.KEYFORM.--ADDITIVE - ].
+bare-link-le := non_advers-coord-lex &
+ [ SYNSEM.LOC.CONT.KEY independent-link-rel ] & reg-keyrel-keysort-lex &
  [ SYNSEM coord-conjunction-synsem-sem &
     [ LKEYS.KEYFORM #form & bare-pair-form & [ --RIGHT-N #right ],
       LOC [ COORD #form,
@@ -6577,7 +6799,20 @@ in-hoehe-von-rel := prep-mod-rel & [ PRED "_in+höhe+von_p_rel" ].
 ;;; The deprivation-of-liberty reading is measured in time. It has
 ;;; no independent null determiner and does not denote a building.
 duration-content-synsem := intr-det-ref-comp-noun-synsem-syn &
- common-noun-synsem-sem.
+ common-noun-synsem-sem &
+ [ LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION time ].
+
+;;; A margin measured in points is a separate scale. Time, liquid
+;;; and weight measures cannot saturate the same specifier.
+score-scale := ontology.
+score-margin-synsem := intr-det-ref-comp-noun-synsem-syn &
+ common-noun-synsem-sem &
+ [ LOC.CAT.HEAD.--SPEC-SELECTION measure-spec-selection & [ --DIMENSION score-scale ] ].
+score-margin-le := form-noun-flex & lexical-sign & nocomma-sign &
+ nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+ [ SYNSEM score-margin-synsem &
+   [ LKEYS [ --SUBJOPT -, KEYSORT situation ], NONLOC undef-nonlocs_min, QUE <! !>,
+     LOC.CONT [ KEY std_nom_rel, HOOK.INDEX [ MASS-UNIT -, --DIRECT-PNC - ] ] ] ].
 duration-content-le := form-noun-flex & lexical-sign & nocomma-sign &
  nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
  [ SYNSEM duration-content-synsem &
@@ -6598,6 +6833,7 @@ free-object-support-le := fixed-transitive-support-le &
 fixed-transitive-support-le := selected-transitive-support-le &
  [ SYNSEM.LKEYS.--OCOMPAGR a-n-g ].
 selected-transitive-support-le := np-np-acc-pp-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-ADJ modified, --DASS-REQ + ] ] &
  [ SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPOPT -,
                   KEYSORT situation ], TOKENS.+LIST *native-trait-list* ].
 in-state-bare-rel := prep-mod-rel & [ PRED "_in_p_state_rel" ].
@@ -6746,7 +6982,8 @@ geographic-extent-le := adj-non-prd-unflex-le &
 
 ;;; Indeclinable geographical modifiers, including contracted stems
 ;;; (Dresden to Dresdner). Number and gender belong to the modified noun.
-place-er-le := adj-non-prd-unflex-le &
+place-er-le := uninflected-attribute-le &
+ [ SYNSEM.LOC.--MOD-CUE.--PLACE-DERIVED + ] &
  [ SYNSEM.LOC.--NOM-CUE.--ADJ-BARE-SG - ] &
  [ SYNSEM.LKEYS [ KEYSORT anything, MCLASS pclass ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
@@ -6783,12 +7020,18 @@ named-heading-le := mod-prep-le &
             LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.KEY named_ep &
                   [ ARG0.SORT geo_location ] ],
    TOKENS.+LIST *native-trait-list* ].
-label-heading-le := mod-indef-prep-le &
+label-heading-le := location-heading-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST [ LEX +, PHRASE -,
+       LOC.CAT.SPR.FIRST.LOC.CAT.DROP-DET - ] ].
+qualified-heading-le := location-heading-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST [ LEX -,
+     LOC [ ADJUNCTION modified,
+           --MOD-CUE [ --LABEL-BASE +, --LABEL-ATTRIBUTE +, --LABEL-CLASS pclass ] ] ] ].
+location-heading-le := mod-indef-prep-le &
  [ SYNSEM [ LKEYS [ --COMPAGR nda-s-g, KEYREL direction-mod-rel,
                     KEYSORT directional-adj, MCLASS pclass ],
-            LOC.CAT.SUBCAT.LIST.FIRST [ LEX +, PHRASE -,
-                 LOC [ CAT.SPR.FIRST.LOC.CAT.DROP-DET -,
-                       CONT.KEY non_abstr_nom_rel & [ ARG0.SORT location ] ] ] ],
+            LOC.CAT.SUBCAT.LIST.FIRST
+               [ LOC.CONT.KEY non_abstr_nom_rel & [ ARG0.SORT location ] ] ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; A source can be realized as a bare singular with laut. Ordinary
@@ -6821,7 +7064,11 @@ quantity-alternating-noun-le := form-noun-flex & lexical-sign & nocomma-sign &
      LOC [ CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free,
            CONT [ KEY std_nom_rel, HOOK.INDEX.MASS-UNIT - ] ] ] ].
 
-strong-unflex-det-le := unflex-det-le & strong-quantity-det.
+;;; An invariant amount determiner cannot mark genitive. Require an
+;;; attributive projection for genitive, preserving bare nom/acc/dat.
+strong-unflex-det-le := unflex-det-le & strong-quantity-det &
+ [ SYNSEM.LOC [ --NOM-CUE.--GEN-ATTR #marked,
+                UNIAGR.CAS.MORPH-CASE.--GEN-MOD #marked ] ].
 strong-mass-grad-det-le := mass-grad-det-le & strong-quantity-det.
 
 ;;; A state and a transition have distinct case and valence. The
@@ -6982,14 +7229,34 @@ bound-origin-name-le := unmarked-name-form-le &
  [ SYNSEM [ --FREE-NAME -, LKEYS [ KEYAGR c-s-g, KEYSORT human ] ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+;;; Bound components contribute a name relation, never a noun phrase.
+;;; A human name on the other side supplies the category of the pair.
+name-component-head := dummy-head & possib-sent-final-head.
+bound-name-component-le := dummy-form & nocomma-sign &
+ [ LR.LR_INFLECTED +, MORPH.LIST.FIRST.HEAD.MCLASS pclass ] &
+ [ POSS-AFF -, SYNSEM [ LKEYS [ KEYTAG #name, MCLASS pclass ],
+       LOC [ CAT.HEAD name-component-head,
+             CONT proper-name-sem-type & [ KEY.CARG #name,
+                    HOOK.INDEX [ SORT human, PNG 3-s-g ] ] ] ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+bound-given-component-le := bound-name-component-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE corroborated_given_trait ].
+bound-family-component-le := bound-name-component-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE bound_family_trait ].
+
 ;;; Nominal standards agree in case with the anchor, independently
 ;;; of the two referents' gender and number. A nominative standard can
 ;;; also compare the subject's behaviour in the modified situation.
 wie-comparison-rel := prep-mod-rel & [ PRED "_wie_p_compare_rel" ].
-wie-nominal-le := noun-mod-prep-le &
+wie-nominal-le := wie-nominal-base-le &
+ [ SYNSEM.LKEYS.KEYREL wie-comparison-rel ].
+wie-example-rel := prep-mod-rel & [ PRED "_wie_p_example_rel" ].
+wie-example-le := wie-nominal-base-le &
+ [ SYNSEM [ LOC.CAT.HEAD.MOD.LOC.UNIAGR c-p-g, LKEYS.KEYREL wie-example-rel ] ].
+wie-nominal-base-le := noun-mod-prep-le &
  [ SYNSEM [ LOC.CAT [ HEAD.MOD.LOC.UNIAGR.CAS.MORPH-CASE #case,
                        SUBCAT.LIST.FIRST.LOC.UNIAGR.CAS.MORPH-CASE #case ],
-            LKEYS [ --COMPAGR c-n-g, KEYREL wie-comparison-rel,
+            LKEYS [ --COMPAGR c-n-g,
                     KEYSORT any-adj, MCLASS pclass ] ],
    TOKENS.+LIST *native-trait-list* ].
 wie-event-le := mod-prep-le &
@@ -7015,11 +7282,16 @@ clausal-stimulus-le := subcat-closed-verb-lex & verb-reg-subj-lex & reg-comp-lex
 
 ;;; The pronominal adverb is a correlate. Its content comes from one
 ;;; selected clause. A free anaphoric PP still has its own lexical entry.
-topic-correlate-pform := pform.
-topic-correlate-le := nocomma-sign & form &
+;;; The lexical lattice must contain an overt realization of this
+;;; marker even if scrambling moves the PP off the first SUBCAT slot.
+;;; The label is fixed by the selected pform, never by a corpus token.
+correlate-pform := pform & [ --CORRELATE-ID string ].
+topic-correlate-pform := correlate-pform & [ --CORRELATE-ID "ueber" ].
+topic-correlate-le := selected-correlate-le & [ SYNSEM.LOC.CAT.HEAD.PFORM topic-correlate-pform ].
+selected-correlate-le := nocomma-sign & form &
  [ MORPH <! [ HEAD px-adv ] !>,
    SYNSEM comp-pp-synsem & [ LOC.CAT.HEAD.EXTRA na_or_- ] &
-          [ LOC [ CAT.HEAD.PFORM topic-correlate-pform,
+          [ LOC [ ANC [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
                   CONT [ RELS <! !>, HCONS <! !> ] ] ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -7087,3 +7359,698 @@ ingestion-intransitive-le := ingester-lex & intrans-nerg-verb-le.
 ingestion-transitive-le := ingester-lex & actor-transitive-le.
 belief-source-le := belief-holder-lex & np-scomp-v2-np-verb-le.
 belief-content-le := belief-holder-lex & np-scomp-v2-nerg-verb-le.
+
+;;; Experiencer and subject of a personal state passive coincide.
+;;; Select a verbal participle with a promoted patient, retaining its
+;;; inherited complements. The accusative reflexive is obligatory.
+refl-state-participle-le := subcat-closed-verb-lex & verb-reg-subj-lex &
+ [ SYNSEM super-refl-adj-verb-synsem-syn & verb-synsem-sem &
+    [ LOC [ CAT [ SUBJ #subj & < [ LOC.CONT.HOOK.INDEX #who & [ SORT.--COURSE - ] ] >,
+                  SUBCAT <! [ LOC [ UNIAGR a-n-g, CAT [ DROP -, _DROP - ] ] ] !>,
+                  VCOMP < passive-verb-synsem &
+                           [ LOC [ CAT.HEAD [ SUBJ #subj, AUX -, VFORM ppp-sm, _VFORM ppp-sm ],
+                                   CONT.HOOK [ LTOP #ltop,
+                                               INDEX [ --PSV apsv, E.STATIVE + ] ] ] ] > ],
+            CONT [ KEY #rel & [ ARG1 #who, ARG2 #h ], RELS <! #rel !>,
+                   HCONS <! qeq & [ HARG #h, LARG #ltop ] !> ] ] ] ].
+
+;;; Selected als + AP. Unlike the comparative standard, the embedded
+;;; predicate receives an external argument from the selecting verb.
+als-property-head := dummy-head & [ --PROPERTY-FORM pform ].
+als-property-marker-le := dummy-form & nocomma-sign &
+ [ MORPH.LIST.FIRST.HEAD.MCLASS pclass, LR.LR_INFLECTED +,
+   SYNSEM [ LKEYS.MCLASS pclass, LEX-COMPLETE +,
+            LOC [ CAT.HEAD als-property-head, CONT [ RELS <! !>, HCONS <! !> ] ] ] ].
+
+als-property-pform := pform.
+fuer-property-pform := pform.
+;;; A bare or expanded nominal predicative in als receives its
+;;; structural case after voice is resolved. Gender is independent.
+object-role-selection := reg-morph-le &
+ [ SYNSEM [ LKEYS [ --OCOMPFORM als-pform, --OCOMPAGR na-n-g,
+                    --OCOMPOPT -, --COMPOPT -, --SUBJOPT - ],
+            LOC [ CONT.HOOK.INDEX.--PSV #voice,
+                  CAT.SUBCAT.LIST.FIRST.LOC.UNIAGR.CAS.MORPH-CASE.--CASE-VOICE #voice ] ] ].
+als-object-role-le := np-np-acc-pp-verb-le & object-role-selection.
+als-object-role-particle-le := np-np-acc-pp-particle-verb-le & object-role-selection.
+als-subject-property-le := np-pp-verb-le &
+ [ SYNSEM.LOC.CAT [ SUBJ < [ LOC.CONT.HOOK.INDEX #subject ] >,
+                    SUBCAT.LIST.FIRST.LOC.CONT.HOOK.XARG #subject ] ].
+
+als-reflexive-property-le := refl-pp-verb-le &
+ [ SYNSEM.LOC.CAT [ SUBJ < [ LOC.CONT.HOOK.INDEX #subject ] >,
+                    SUBCAT.LIST.FIRST.LOC.CONT.HOOK.XARG #subject ] ].
+
+als-object-property-le := np-np-acc-pp-verb-le & object-property-selection.
+als-object-property-particle-le := np-np-acc-pp-particle-verb-le & object-property-selection.
+object-property-selection := reg-morph-le &
+ [ SYNSEM.LOC.CAT.SUBCAT <! [ LOC.CONT.HOOK.XARG #object ],
+                            [ LOC.CONT.HOOK.INDEX #object ] !> ].
+
+;;; E-VALBU geben, es 9. The upper subject is expletive. A transitive
+;;; active infinitive supplies its own patient, not a second object of
+;;; geben. Its external argument is implicit and never coindexed with es.
+existential-modal-synsem := lexical-verb-synsem & modal-verb-synsem-sem &
+ [ LOC [ ERG <>, CAT [ HEAD [ AUX -, FLIP -, PASSIVE psv- ],
+           SUBJ < expl-noun-synsem >, SUBCAT <! !>,
+           VCOMP < coherent-complement-inf-verb-synsem &
+            [ LOC [ CONT.HOOK.INDEX.--TPC tpc,
+                    CAT [ HEAD [ VFORM inf-sm, AUX -, FLIP -, PASSIVE psv-,
+                                 SUBJ < ref-noun-synsem > ],
+                          SUBCAT <! saturated-ref-comp-noun-synsem &
+                           [ LOC [ CAT [ HEAD.CAS struc-acc, GF gf-obj ],
+                                   UNIAGR a-n-g & [ CAS struc-acc ] ] ] !> ] ] ] > ] ] ].
+existential-modal-le := non-aux-verb-flex & reg-keyrel-lex &
+ [ SYNSEM existential-modal-synsem ].
+
+;;; The preposition contributes a lexically selected nominal predicate.
+;;; Verbs share the frame when they select the same alternation.
+;;; Keep process onset, an ongoing state and causation separate.
+result-in-le := fixed-support-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM.LKEYS [ --COMPAGR a-s-g, KEYREL _in_p_sel_rel ] ].
+entry-gehen-pform := pform.
+adverse-state-pform := pform.
+consideration-pform := pform.
+entry-treten-pform := pform.
+prospect-pform := stellen-support-pform &
+ [ --SUPPORT-PRED "_stellen_v_n-a-prospect-haben_rel", --SUPPORT-RESULT - ].
+commission-pform := pform.
+recourse-pform := pform.
+inform-pform := pform.
+involvement-pform := pform.
+fashion-pform := pform.
+broadcast-pform := pform.
+circulation-pform := pform.
+penal-state-pform := pform.
+
+fraction-noun-le := count-noun-lex & nom-reg-key-lex & reg-noun-morph-le &
+ non-carg-noun-lex &
+ [ SYNSEM [ LOC [ CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free,
+                  CONT [ KEY fraction-nom-rel,
+                         HOOK.INDEX [ MASS-NOUN -, MASS-UNIT - ] ] ],
+            LKEYS.--SUBJOPT #free ] ].
+
+;;; The quantifier contributes its own restrictor. The degree particle
+;;; targets the value of the portion, never the genitive denominator.
+fraction-approx-le := dim-grad-np-le &
+ [ SYNSEM.LOC [ CAT.HEAD pre-np-ad-np-head &
+                 [ MOD saturated-ref-comp-noun-synsem &
+                    [ LOC [ UNIAGR c-s-g, ADJUNCTION unmodified,
+                            CONT.KEY fraction-nom-rel & [ ARG0 #i, LBL #h ] ] ] ],
+                CONT [ HOOK.XARG #i & ref-ind, KEY [ ARG1 #i, LBL #h ] ] ] ].
+
+ ; A degree modifier of a comparative amount belongs to the nominal.
+ ; Require the quantifier of that very nominal, not a comparative
+ ; buried in its complement. Case and number come from the selected NP.
+comparative-amount-le := dim-grad-np-le &
+ [ SYNSEM.LOC [ CAT.HEAD pre-np-ad-np-head &
+                 [ MOD saturated-ref-comp-noun-synsem &
+                    [ LOC [ ADJUNCTION unmodified,
+                            CONT [ KEY non_abstr_nom_rel & [ ARG0 #i, LBL #h ],
+                                   RELS.LIST.FIRST.ARG0 #i ] ] ] ],
+                CONT [ HOOK.XARG #i & ref-ind, KEY [ ARG1 #i, LBL #h ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+higher-amount-le := comparative-amount-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.RELS.LIST.FIRST.PRED "_mehr_q_qua_rel" ].
+lower-amount-le := comparative-amount-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.RELS.LIST.FIRST.PRED "_weniger_q_qua_rel" ].
+
+;;; 'ein Drittel' is already covered by one-bound-le. Here the
+;;; definite article supplies the value of a fraction, e.g. die Hälfte.
+definite-fraction-bound-le := fraction-approx-le &
+ [ SYNSEM [ --MEASURE-BOUND -,
+            LOC [ --MOD-CUE.--AMOUNT-EDGE -,
+                  CAT.HEAD.MOD.LOC.CONT [ KEY.ARG0 #x,
+                       RELS.LIST.FIRST [ PRED "_def_q_rel", ARG0 #x ] ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A distributive can scope over a complex numeral, including a
+;;; threshold. It is not a second threshold selecting an empty noun.
+distributed-cardinal-le := scopal-adv-le &
+ [ SYNSEM [ --MEASURE-BOUND #bound,
+            LOC [ --MOD-CUE.--DISTRIBUTED +,
+                  CAT.HEAD.MOD cardinal-number-synsem-syn &
+                    [ --MEASURE-BOUND #bound,
+                      LOC [ --MOD-CUE.--DISTRIBUTED -,
+                            CONT.KEY card_relation,
+                            CAT.HEAD.MOD.LOC.CONT.KEY non_abstr_nom_rel ] ] ] ] ].
+
+;;; Region modifiers require the overt location or path relation of
+;;; the target PP. Selected prepositions without a region do not qualify.
+region-modifier-le := pp-focus-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC [ ADJUNCTION unmodified, CONT.KEY prep-mod-rel ] ].
+
+;;; Accusative es realizes the content correlate, without a second
+;;; referent. The PP and the postfield clause retain their two roles.
+support-correlate-le := subcat-closed-verb-lex & verb-reg-subj-lex &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--PSV psv- ] &
+ [ SYNSEM log-subj-nerg-intr-or-lex-verb-synsem & aux-haben-verb-synsem &
+          no-particle-verb-synsem & main-verb-synsem-sem &
+    [ LKEYS.--COMPFORM #p,
+      LOC [ CAT [ SUBJ < saturated-ref-comp-noun-synsem &
+                          [ LOC.CAT.OPT -, LOC.CONT.HOOK.INDEX #actor ] >,
+                  SUBCAT <! comp-pp-synsem &
+                            [ LOC [ CAT [ HEAD.PFORM #p, OPT - ],
+                                    UNIAGR a-n-g, CONT.HOOK.INDEX #pp ] ],
+                            expl-noun-synsem & [ LOC.UNIAGR a-s-n ],
+                            comp-synsem & [ LOC [ CAT [ HEAD.CFORM dass-cf, OPT - ],
+                                                  CONT.HOOK.LTOP #h ] ] !> ],
+            CONT.KEY [ ARG1 #actor, ARG2 #pp, ARG3 #h ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A preposition can select a lexical place or time expression without
+;;; recategorizing that expression as a free noun. Its individual is
+;;; bound inside the PP and supplies the ground of the P relation.
+day-interval-head := dummy-head & no-eps-head & possib-sent-final-head.
+interval-prep-le := px-p-prfx-form & prep-sign & reg-keyrel-lex &
+ [ SYNSEM modifying-prep-or-postp-synsem &
+   [ LKEYS.MCLASS pclass,
+     LOC [ CAT.SUBCAT <! complete-synsem &
+              [ LOC [ CAT.HEAD day-interval-head, CONT.HOOK.INDEX #t ] ] !>,
+           CONT mod-pp-sem-type &
+              [ KEY #p & nonregional-pp-rel & [ ARG2 #t ],
+                RELS <! #p !>, HCONS <! !> ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+event-interval-prep-le := interval-prep-le &
+ [ SYNSEM adj-or-verb-mod-prep-synsem &
+   [ LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD adj-or-participle-or-verb-head,
+           CONT.KEY.ARG1 event ] ] ].
+noun-interval-prep-le := interval-prep-le &
+ [ SYNSEM noun-mod-prep-synsem & [ LOC.CONT.KEY.ARG1 ref-ind ] ].
+
+setting-prep-le := px-p-prfx-form & prep-sign & reg-keyrel-lex &
+ [ SYNSEM modifying-prep-or-postp-synsem &
+   [ LKEYS.MCLASS pclass,
+     LOC [ CAT.SUBCAT <! adj-prd-synsem &
+              [ LEX +, PHRASE -, LEX-COMPLETE +, LKEYS.MCLASS aclass,
+                LOC [ --MOD-CUE [ --GROUND-REL #ground, --BOUNDARY-LEXEME - ],
+                      CAT [ HEAD [ --NOMINAL-SETTING +,
+                                   SUBJ < [ LOC.CONT.HOOK.INDEX #x ] > ],
+                            SUBCAT <! !> ],
+                      CONT [ KEY [ LBL #label, ARG1 #x ], HOOK.LTOP #label ] ] ] !>,
+           CONT mod-pp-sem-type &
+              [ KEY #p & nonregional-pp-rel & [ ARG2 #x ],
+                RELS <! #p, #ground & [ LBL #label, ARG0 #x & ref-ind ],
+                        [ PRED "udef_q_rel", ARG0 #x, RSTR #h ] !>,
+                HCONS <! qeq & [ HARG #h, LARG #label ] !> ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+event-setting-prep-le := setting-prep-le &
+ [ SYNSEM adj-or-verb-mod-prep-synsem &
+   [ LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD adj-or-participle-or-verb-head,
+           CONT.KEY.ARG1 event ] ] ].
+noun-setting-prep-le := setting-prep-le &
+ [ SYNSEM noun-mod-prep-synsem & [ LOC.CONT.KEY.ARG1 ref-ind ] ].
+
+;;; With an infinitival content, the agent of the support predicate
+;;; controls the understood subject. The fixed PP cannot control it.
+support-zu-le := subcat-closed-verb-lex & verb-reg-subj-lex &
+ [ SYNSEM log-subj-nerg-intr-or-lex-verb-synsem & aux-haben-verb-synsem &
+          no-particle-verb-synsem & verb-synsem-sem &
+    [ LKEYS.--COMPFORM #p,
+      LOC [ CAT [ HEAD.AUX -,
+                  SUBJ < saturated-ref-comp-noun-synsem &
+                         [ LOC.CAT.OPT -, LOC.CONT.HOOK.INDEX #agent ] >,
+                  SUBCAT <! saturated-verb-synsem & inf-verb-synsem &
+                          [ --DIRECT-CP -,
+                            LOC [ CAT.HEAD [ EXTRA luk, --ZU-PASSIVE -,
+                                    SUBJ < saturated-ref-comp-noun-synsem &
+                                        [ LOC [ CAT.HEAD.CAS struc-nom,
+                                                UNIAGR n-n-g & [ CAS struc-nom ],
+                                                CONT.HOOK.INDEX #agent ] ] > ],
+                                  CONT.HOOK [ INDEX.E [ TENSE no_tense, MOOD no_mood ], LTOP #l ] ] ],
+                          comp-pp-synsem & [ LOC [ CAT [ HEAD.PFORM #p, OPT - ],
+                                                   UNIAGR a-n-g, CONT.HOOK.INDEX #ground ] ] !> ],
+            CONT control-verb-sem-type &
+             [ KEY [ ARG1 #agent, ARG2 #ground, ARG3 #h ],
+               HCONS <! qeq & [ HARG #h, LARG #l ] !> ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A distributive denominator is a nominal unit. It cannot be an
+;;; elliptical cardinal (contrast je drei Stunden), nor the interrogative
+;;; expression that can follow the adverb je.
+rate-denominator-le := mod-indef-prep-le &
+ [ SYNSEM [ LKEYS [ --COMPAGR nda-s-g, KEYREL [ PRED "_je_p_rate_rel" ],
+                    KEYSORT any-adj, MCLASS pclass ],
+            LOC [ CONT.KEY nonregional-pp-rel,
+                  CAT.SUBCAT.LIST.FIRST.LOC [ --NOM-CUE.--CAN-COUNT +,
+                                             CONT.KEY non_abstr_nom_rel ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; In complex prepositions the medial noun is still capitalized.
+relational-sequence-le := mod-prep-le &
+ [ SYNSEM [ LKEYS [ --COMPAGR d-n-g, KEYSORT any-adj, MCLASS pclass ],
+            LOC.CONT.KEY nonregional-pp-rel ],
+   TOKENS.+LIST < [ +TRAIT native_trait ],
+                  [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                  [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+;;; A temporal point may be a boundary (dative ab) or a clock
+;;; location (accusative um).
+ab-landmark-rel := prep-mod-rel & [ PRED "_ab_p_time_rel" ].
+ab-landmark-le := temporal-pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "ab" >, SYNSEM.LKEYS.KEYREL ab-landmark-rel ].
+um-landmark-rel := prep-mod-rel & [ PRED "_um_p_time_rel" ].
+um-landmark-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "um" >,
+   SYNSEM.LKEYS [ KEYREL um-landmark-rel, --COMPAGR a-s-g ] ].
+
+;;; Only common N-bars with an unfilled definite article. Weak
+;;; inflection is checked locally, on each independent SPR slot.
+shared-article-member := intr-det-ref-comp-noun-synsem-syn &
+ [ ELLIPSE -, QUE <! !>, NONLOC contains-no-slash,
+   LOC [ CONT.KEY reg-nom-rel & non_carg_rel,
+         UNIAGR c-s-g, COORD -,
+         CAT [ HEAD.--SPEC-SELECTION ordinary-spec-selection,
+               SPR < det-synsem & [ LOC.CAT.HEAD
+                  [ DEF +, INFL [ UNIAGR #a, DEF-AGR #a, NP-DECL weak ] ] ] > ] ] ].
+
+shared-article-form := non_advers-coord &
+ [ --RIGHT-BAR shared-article-member ].
+shared-article-link-le := non_advers-coord-lex & reg-keyrel-keysort-lex &
+ [ SYNSEM coord-conjunction-synsem-sem &
+    [ LKEYS.KEYFORM #form & shared-article-form & [ --RIGHT-BAR #right ],
+      LOC [ COORD #form,
+            CAT [ HEAD coord-head &
+                  [ COORDFORM #form, SPEC shared-article-member &
+                       [ LOC.CAT.HEAD.CAS #case, NONLOC #nl ] ],
+                  SUBCAT <! #right & [ LOC [ CAT.HEAD.CAS #case,
+                                             CONT.MODCONT.HOOK.INDEX #mi ], NONLOC #nl ] !>,
+                  VCOMP <> ],
+            CONT [ KEY shared-article-link-rel, MODCONT.HOOK.INDEX #mi ] ] ] ].
+shared-additive-le := nominal-coord-content & shared-article-link-le.
+shared-alternative-le := nominal-alternative-content & shared-article-link-le.
+
+;;; The subject of the upper predicate has no thematic role.
+;;; The infinitive supplies its own implicit human argument.
+impersonal-directive-synsem := no-particle-verb-synsem &
+     incoherent-inf-raising-verb-synsem-sem &
+     [ LOC.CAT [ SUBJ < expl-noun-synsem >,
+                 SUBCAT <! saturated-comp-inf-verb-synsem &
+                   [ --DIRECT-CP -, LOC.CAT.HEAD.SUBJ < ref-noun-synsem > ] !> ] ].
+impersonal-directive-le := non-aux-verb-lex & reg-comp-lex & reg-keyrel-keysort-lex &
+ [ SYNSEM impersonal-directive-synsem ].
+
+;;; Some adverbs can supply a time argument only under the government
+;;; of a boundary P. They are neither free NPs nor copular predicates.
+boundary-use := *avm*.
+from-use := boundary-use.
+onset-use := boundary-use.
+until-use := boundary-use.
+since-use := boundary-use.
+;;; Leaf types keep immediate onset distinct from pure endpoints.
+;;; Without them, onset and end can unify at the common subtype.
+immediate-use := onset-use.
+deadline-use := until-use.
+source-only-use := from-use.
+prospective-use := onset-use & until-use.
+retrospective-use := from-use & since-use.
+
+boundary-head := dummy-head & possib-sent-final-head & [ --BOUNDARY-USE boundary-use ].
+boundary-term-le := dummy-form & nocomma-sign &
+ [ MORPH.LIST.FIRST.HEAD.MCLASS pclass, LR.LR_INFLECTED +,
+   SYNSEM [ LKEYS [ MCLASS pclass, KEYREL #pred ], LEX-COMPLETE +,
+            LOC [ CAT [ HEAD boundary-head, SUBCAT <! !> ],
+                  CONT [ HOOK [ INDEX #t & ref-ind & [ SORT time ], LTOP #l ],
+                         KEY #a,
+                         RELS <! #a & [ PRED #pred, LBL #l, ARG0 event & [ E no_tam ], ARG1 #t ],
+                                 generic_time_rel & [ LBL #l, ARG0 #t ],
+                                 [ PRED "udef_q_rel", ARG0 #t, RSTR #h ] !>,
+                         HCONS <! qeq & [ HARG #h, LARG #l ] !> ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+boundary-adverb-prep-le := px-p-prfx-form & prep-sign & reg-keyrel-lex &
+ [ SYNSEM adj-or-verb-mod-prep-synsem &
+   [ LKEYS.MCLASS pclass,
+     LOC [ CAT [ HEAD.MOD.LOC.CAT.HEAD adj-or-participle-or-verb-head,
+                 SUBCAT <! [ LEX +, LEX-COMPLETE +, PHRASE -,
+                             LOC [ CAT.HEAD boundary-head, CONT.HOOK.INDEX #t ] ] !> ],
+           CONT mod-pp-sem-type &
+              [ KEY #p & nonregional-pp-rel & [ ARG1 event, ARG2 #t ],
+                RELS <! #p !>, HCONS <! !> ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A control adjective shares the subject index, never the whole NP,
+;;; with the understood subject of the infinitive. Its second role is
+;;; the content, as in other clausal adjective complements.
+subject-control-property-le := simple-subj-adj-prd-lex & index-subj-adj-prd-lex &
+ reg-adj-morph-le & reg-keyrel-lex &
+ [ SYNSEM.LOC [ CAT [ HEAD [ --DEPICTIVE -, SUBJ < saturated-ref-comp-noun-synsem &
+                                     [ LOC.CONT.HOOK.INDEX #x ] > ],
+                       SUBCAT <! saturated-comp-inf-verb-synsem &
+                         [ --DIRECT-CP -, LEX #bare, PUNCT.--LEFT_SISTER_RPUNCT.--BARE-ZU #bare,
+                             LOC [ CAT.HEAD [ --ZU-PASSIVE -,
+                                   SUBJ < ref-comp-noun-synsem & [ LOC.CONT.HOOK.INDEX #x ] > ],
+                                   CONT.HOOK.LTOP #h ] ] !> ],
+                CONT.KEY.ARG2 #h ] ].
+
+;;; In "ihm gelingt (es), das Buch zu lesen", only the index of
+;;; the dative controls the embedded subject. In particular, the
+;;; infinitive does not share the case or grammatical function of ihm.
+dative-control-common := lexical-erg-verb-synsem &
+ [ LOC.CONT.HOOK.INDEX.--SUBJ-CORR + ] & aux-sein-verb-synsem &
+ trans-verb-scomp-synsem-sem &
+ [ LOC [ CAT.HEAD.AUX -, CONT.KEY [ ARG1 ref-ind, ARG2 handle ] ] ].
+
+dative-controlled-content := saturated-comp-inf-verb-synsem &
+ [ LEX #b, PUNCT.--LEFT_SISTER_RPUNCT [ --BARE-ZU #b, --LIST-CLOSED + ], LOC.CAT.HEAD.--CLUSTER-ZU - ] &
+ [ --DIRECT-CP -, LOC.CAT.HEAD [ --ZU-PASSIVE -,
+                    SUBJ < saturated-ref-comp-noun-synsem & [ LOC.CAT.HEAD.CAS struc-nom ] > ] ].
+dative-inf-subject := dative-control-common &
+ [ LOC [ CAT [ SUBJ < dative-controlled-content &
+                        [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #d, CONT.HOOK.LTOP #h ] ] >,
+               SUBCAT <! lex-saturated-ref-comp-noun-synsem &
+                  [ LOC [ UNIAGR d-n-g & [ CAS lex-dat ], CAT [ HEAD.CAS lex-dat, OPT - ],
+                          CONT.HOOK.INDEX #d ] ] !> ],
+         CONT.KEY [ ARG1 #d, ARG2 #h ] ] ].
+dative-inf-correlate := dative-control-common &
+ [ LOC [ CAT [ SUBJ < expl-noun-synsem >,
+               SUBCAT <! dative-controlled-content &
+                        [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #d, CONT.HOOK.LTOP #h ] ],
+                         lex-saturated-ref-comp-noun-synsem &
+                  [ LOC [ UNIAGR d-n-g & [ CAS lex-dat ], CAT [ HEAD.CAS lex-dat, OPT - ],
+                          CONT.HOOK.INDEX #d ] ] !> ],
+         CONT.KEY [ ARG1 #d, ARG2 #h ] ] ].
+dative-inf-lex := subcat-closed-verb-lex & reg-keyrel-keysort-lex.
+dative-inf-subject-le := dative-inf-lex & [ SYNSEM dative-inf-subject-synsem ].
+dative-inf-correlate-le := dative-inf-lex & [ SYNSEM dative-inf-correlate-synsem ].
+dative-particle-subject-le := dative-inf-lex & reg-prefixverb-lex &
+ [ SYNSEM dative-particle-subject-synsem ].
+dative-particle-correlate-le := dative-inf-lex & reg-prefixverb-lex &
+ [ SYNSEM dative-particle-correlate-synsem ].
+
+dative-particle-subject-synsem := dative-inf-subject & particle-verb-synsem.
+
+dative-particle-correlate-synsem := dative-inf-correlate & particle-verb-synsem.
+
+dative-inf-subject-synsem := dative-inf-subject & no-particle-verb-synsem.
+
+dative-inf-correlate-synsem := dative-inf-correlate & no-particle-verb-synsem.
+
+;;; An action can specify the content of a purpose, task or proposal.
+;;; The identifying predicate has nominative case. No index sharing
+;;; between the nominal description and an actor is licensed here.
+project-noun-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST - ].
+project-content-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST + ].
+project-base-le := common-count-base &
+ [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN +, --TITLE-HOST no-citation,
+                             --TOPIC-LABEL - ],
+                  CAT.SPR.FIRST.LOC.CAT.--BARE-ARG - ] ] ].
+project-role-le := project-noun-le &
+ [ SYNSEM.LOC.CAT.HEAD [ CAS #case,
+     --ROLE [ --ROLE-CASE #case, --ROLE-ONLY +, --ROLE-SG sg, --ROLE-PL pl,
+              --ROLE-MOD #bare, --ROLE-BARE #bare ] ] ].
+
+inf-description-copula := copula-verb-synsem-syn &
+ [ LOC.CONT.HOOK.INDEX.--SUBJ-CORR + ] & main-verb-synsem-sem &
+ [ LOC [ CAT [ HEAD [ AUX -, PASSIVE psv- ], VCOMP <> ],
+         CONT.KEY [ ARG1 ref-ind, ARG2 handle ] ] ].
+inf-description-subj := inf-description-copula &
+ [ LOC [ CAT [ SUBJ < saturated-comp-inf-verb-synsem &
+                   [ LEX #b, PUNCT.--LEFT_SISTER_RPUNCT.--BARE-ZU #b,
+                     LOC.CONT.HOOK.LTOP #h ] >,
+               SUBCAT <! saturated-ref-comp-noun-synsem &
+                [ LOC [ CAT [ HEAD.CAS lex-nom, OPT - ], UNIAGR n-s-g & [ CAS lex-nom ],
+                        CONT [ KEY std_nom_non_carg_rel & [ --SPECIFIES-PLAN + ],
+                               HOOK.INDEX #x ] ] ] !> ],
+         CONT.KEY [ ARG1 #x, ARG2 #h ] ] ].
+inf-description-corr := inf-description-copula &
+ [ LOC [ CAT [ SUBJ < expl-noun-synsem >,
+               SUBCAT <! saturated-comp-inf-verb-synsem &
+                   [ --DIRECT-CP -, LEX #b, PUNCT.--LEFT_SISTER_RPUNCT.--BARE-ZU #b,
+                     LOC.CONT.HOOK.LTOP #h ],
+                   saturated-ref-comp-noun-synsem &
+                [ LOC [ CAT [ HEAD.CAS lex-nom, OPT - ], UNIAGR n-s-g & [ CAS lex-nom ],
+                        CONT [ KEY std_nom_non_carg_rel & [ --SPECIFIES-PLAN + ],
+                               HOOK.INDEX #x ] ] ] !> ],
+         CONT.KEY [ ARG1 #x, ARG2 #h ] ] ].
+inf-description-le := subcat-closed-verb-lex & reg-keyrel-lex &
+ [ MORPH.LIST.FIRST.STEM < "sei" >,
+   SYNSEM.LKEYS [ KEYREL "_sein_v_content-sein_rel", MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Without an overt experiencer the action has an implicit actor.
+;;; Its predicate contributes the sole content argument of the result.
+impersonal-result-synsem := lexical-erg-verb-synsem & aux-sein-verb-synsem &
+ no-particle-verb-synsem & incoherent-inf-raising-verb-synsem-sem &
+ [ LOC [ CAT [ HEAD.AUX -, SUBJ < expl-noun-synsem >,
+               SUBCAT <! dative-controlled-content !> ],
+         CONT.HOOK.INDEX.--SUBJ-CORR + ] ].
+impersonal-result-le := dative-inf-lex & [ SYNSEM impersonal-result-synsem ].
+
+;;; Association with a temporal or local adverb, or with the relation
+;;; contributed by an adjunct subordinator. MOD identifies that relation.
+;;; The focused expression keeps its valence and attachment requirements.
+adjunct-focus-le := px-all-adj-form & reg-keyrel-lex &
+ [ SYNSEM saturated-modifier-synsem & i-sect-adv-synsem-sem &
+   [ LOC [ CAT.HEAD pre-head-modifier-head & [ EXTRA na_or_- ],
+           CONT modcont-i-sect-adv-sem-type ] ] ].
+
+indexical-focus-le := adjunct-focus-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD intersect-adv-synsem & [ LEX +,
+     LOC.--MOD-CUE.--COMPARISON-CONTEXT + ] ].
+clause-focus-synsem := saturated-modifier-synsem & i-sect-adv-synsem-sem &
+ [ LOC.CAT.HEAD.MOD [ PHRASE +,
+     LOC.CAT.HEAD mod-complementizer-head & [ --FREE-SUBORD + ] ] ].
+clause-focus-le := adjunct-focus-le & [ SYNSEM clause-focus-synsem ].
+boundary-focus-le := clause-focus-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD.--SUB-DOMAIN boundary-subordination ].
+reason-focus-le := clause-focus-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.HEAD.--SUB-DOMAIN reason-subordination ].
+
+;;; A judgment, indication or norm can identify the standard of a
+;;; statement. Postposed "nach" selects this reading of the noun.
+evidence-noun-lex := stem-or-lex-sign &
+ [ SYNSEM.LOC.CONT.KEY non_carg_rel & [ --EVIDENCE-NOUN +, --SPECIFIES-PLAN -,
+      --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST - ] ].
+evidence-count-le := common-count-base & evidence-noun-lex &
+ [ SYNSEM [ LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free, LKEYS.--SUBJOPT #free ] ].
+evidence-content-le := content-count-base & [ SYNSEM.LOC.CONT.KEY.--EVIDENCE-NOUN + ].
+evidence-scomp-le := reg-noun-morph-le & scomp-noun-lex & nom-reg-key-lex & evidence-noun-lex.
+basis-postposition-rel := prep-mod-rel & [ PRED "_nach_p_basis_rel", ARG1 event ].
+basis-postposition-le := mod-postp-le &
+ [ SYNSEM [ LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.KEY std_nom_non_carg_rel & [ --EVIDENCE-NOUN + ],
+            LKEYS [ --COMPAGR d-n-g, KEYREL basis-postposition-rel, KEYSORT any-adj ] ] ].
+
+;;; With an accusative theme the message slot is already filled.
+transfer-theme-le := trans-nerg-str-particle-verb-le & report-content-host.
+
+waypoint-rel := extent-only-pp-rel & [ PRED "_an_p_loc_rel" ].
+passing-waypoint-rel := prep-mod-rel & [ PRED "_an-vorbei_p_rel", ARG1 event ].
+
+;;; A selected da-PP realizes the prepositional part of a discontinuous
+;;; argument. The clause contributes its content, without an additional
+;;; abstract nominal or a free purpose relation.
+um-content-pform := correlate-pform & [ --CORRELATE-ID "um" ].
+auf-content-pform := correlate-pform & [ --CORRELATE-ID "auf" ].
+an-content-pform := correlate-pform & [ --CORRELATE-ID "an" ].
+mit-content-pform := correlate-pform & [ --CORRELATE-ID "mit" ].
+von-content-pform := correlate-pform & [ --CORRELATE-ID "von" ].
+
+content-marker-synsem := comp-pp-synsem & [ LOC.CAT [ HEAD.PFORM correlate-pform, OPT - ] ].
+correlated-verb-le := subcat-closed-verb-lex & reg-keyrel-keysort-lex &
+ selected-content-host &
+ [ SYNSEM main-verb-synsem-sem & [ LOC.CAT.HEAD.AUX - ],
+   TOKENS.+LIST *native-trait-list* ].
+
+impersonal-correlated-synsem := log-subj-erg-verb-synsem & aux-sein-verb-synsem & main-verb-synsem-sem.
+impersonal-correlated-le := correlated-verb-le &
+ [ SYNSEM impersonal-correlated-synsem &
+   [ LOC.CAT.SUBJ < expl-noun-synsem > ] ].
+
+;;; Do not assign the subject of a subjectless matrix to a lower verb.
+impersonal-correlated-cp-le := impersonal-correlated-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT.SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                          content-clause-synsem &
+                           [ LOC [ CAT [ HEAD.CFORM dass-ob-cf, OPT - ],
+                                   CONT.HOOK [ INDEX.E.TENSE finite, LTOP #h ] ] ] !>,
+           CONT.KEY.ARG1 #h ] ] ].
+impersonal-correlated-zu-le := impersonal-correlated-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT.SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                          dative-controlled-content & [ LOC.CONT.HOOK.LTOP #h ] !>,
+           CONT.KEY.ARG1 #h ] ] ].
+
+impersonal-dat-correlated-cp-le := impersonal-correlated-le & dat-correlated-cp-le.
+dat-correlated-cp-le := correlated-verb-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT.SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                          lex-saturated-ref-comp-noun-synsem &
+                           [ LOC [ UNIAGR d-n-g & [ CAS lex-dat ], CAT [ HEAD.CAS lex-dat, OPT - ],
+                                   CONT.HOOK.INDEX #d ] ],
+                          content-clause-synsem &
+                           [ LOC [ CAT [ HEAD.CFORM dass-ob-cf, OPT - ],
+                                   CONT.HOOK [ INDEX.E.TENSE finite, LTOP #h ] ] ] !>,
+           CONT.KEY [ ARG1 #d, ARG2 #h ] ] ] ].
+impersonal-dat-correlated-zu-le := impersonal-correlated-le & dat-correlated-zu-le.
+dat-correlated-zu-le := correlated-verb-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT.SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                          lex-saturated-ref-comp-noun-synsem &
+                           [ LOC [ UNIAGR d-n-g & [ CAS lex-dat ], CAT [ HEAD.CAS lex-dat, OPT - ],
+                                   CONT.HOOK.INDEX #d ] ],
+                          dative-controlled-content &
+                            [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #d,
+                                    CONT.HOOK.LTOP #h ] ] !>,
+           CONT.KEY [ ARG1 #d, ARG2 #h ] ] ] ].
+
+personal-correlated-le := actor-correlated-le &
+ [ SYNSEM no-particle-verb-synsem & aux-haben-verb-synsem ].
+actor-correlated-le := correlated-verb-le & verb-reg-subj-lex &
+ [ SYNSEM log-subj-nerg-verb-synsem &
+   [ LKEYS.--SUBJOPT -,
+     LOC [ ERG < >, CAT.SUBJ < saturated-ref-comp-noun-synsem & [ LOC.CONT.HOOK.INDEX #x ] >,
+           CONT.KEY.ARG1 #x ] ] ].
+personal-correlated-cp-le := personal-correlated-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT.SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                          content-clause-synsem & [ LOC [ CAT [ HEAD.CFORM dass-cf, OPT - ],
+                                                            CONT.HOOK.LTOP #h ] ] !>,
+           CONT.KEY.ARG2 #h ] ] ].
+personal-correlated-zu-le := personal-correlated-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT [ SUBJ.FIRST.LOC.CONT.HOOK.INDEX #x,
+                 SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                           dative-controlled-content &
+                            [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #x,
+                                    CONT.HOOK.LTOP #h ] ] !> ],
+           CONT.KEY.ARG2 #h ] ] ].
+
+plain-impersonal-content-synsem := impersonal-correlated-synsem & no-particle-verb-synsem.
+particle-impersonal-content-synsem := impersonal-correlated-synsem & particle-verb-synsem.
+particle-impersonal-correlated-cp-le := reg-prefixverb-lex & impersonal-correlated-cp-le.
+particle-impersonal-correlated-zu-le := reg-prefixverb-lex & impersonal-correlated-zu-le.
+particle-impersonal-dat-correlated-cp-le := reg-prefixverb-lex & impersonal-dat-correlated-cp-le.
+particle-impersonal-dat-correlated-zu-le := reg-prefixverb-lex & impersonal-dat-correlated-zu-le.
+
+;;; The anaphoric use of the same pronominal adverb has no open
+;;; content slot. A free consecutive clause needs its own degree cue.
+anaphoric-content-pp-le := pron-mod-pp-le &
+ [ SYNSEM.LOC.--MOD-CUE.--ANAPHOR-DASS [ --DASS-REQ +, --DASS-ADJ modified ] ].
+
+
+;;; Declarative contents and questions differ in selection. The
+;;; embedded wh phrase supplies its own interrogative dependency.
+fuer-content-pform := correlate-pform & [ --CORRELATE-ID "fuer" ].
+zu-content-pform := correlate-pform & [ --CORRELATE-ID "zu" ].
+
+personal-correlated-issue-le := personal-correlated-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT.SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                         content-clause-synsem &
+                           [ LOC [ CAT [ HEAD.CFORM dass-ob-cf, OPT - ],
+                                   CONT.HOOK [ INDEX.E.TENSE finite, LTOP #h ] ] ] !>,
+           CONT.KEY.ARG2 #h ] ] ].
+
+personal-correlated-particle-le := actor-correlated-le & reg-prefixverb-lex &
+ [ SYNSEM particle-verb-synsem &
+     [ LKEYS [ --COMPFORM #p, KEYFORM #aux ],
+       LOC [ CAT [ AUXF #aux, SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                          content-clause-synsem &
+                           [ LOC [ CAT.OPT -, CONT.HOOK [ INDEX.E.TENSE finite, LTOP #h ] ] ] !> ],
+             CONT.KEY.ARG2 #h ] ] ].
+particle-correlated-issue-le := personal-correlated-particle-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.REST.FIRST.LOC.CAT.HEAD.CFORM dass-ob-cf ].
+particle-correlated-cp-le := personal-correlated-particle-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.REST.FIRST.LOC.CAT.HEAD.CFORM dass-cf ].
+
+;;; The reflexive agrees with the matrix subject but introduces no
+;;; semantic participant of its own. The controlled infinitive shares
+;;; the subject index, never the subject's syntactic case.
+reflexive-correlated-le := personal-correlated-le &
+ [ SYNSEM [ LKEYS.--COMPFORM #p,
+     LOC [ CAT [ SUBJ.FIRST.LOC.CONT.HOOK.INDEX.PNG #png,
+                 SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                           refl-pronoun-synsem & [ LOC [ UNIAGR a-n-g, CONT.HOOK.INDEX.PNG #png ] ],
+                           [ LOC.CONT.HOOK.LTOP #h ] !> ],
+           CONT.KEY.ARG2 #h ] ] ].
+reflexive-correlated-cp-le := reflexive-correlated-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.REST.REST.FIRST content-clause-synsem &
+     [ LOC.CAT [ HEAD.CFORM dass-cf, OPT - ] ] ].
+reflexive-correlated-zu-le := reflexive-correlated-le &
+ [ SYNSEM.LOC.CAT [ SUBJ.FIRST.LOC.CONT.HOOK.INDEX #x,
+                    SUBCAT.LIST.REST.REST.FIRST dative-controlled-content &
+                      [ LOC.CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #x ] ] ].
+
+;;; Deliberation permits both an issue and a course of action.
+particle-correlated-zu-le := actor-correlated-le & reg-prefixverb-lex &
+ [ SYNSEM particle-verb-synsem & aux-haben-verb-synsem &
+    [ LKEYS.--COMPFORM #p,
+      LOC [ CAT [ SUBJ.FIRST.LOC.CONT.HOOK.INDEX #x,
+                  SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                            dative-controlled-content &
+                             [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #x,
+                                     CONT.HOOK.LTOP #h ] ] !> ],
+            CONT.KEY.ARG2 #h ] ] ].
+
+;;; A predicative expression of capacity or ongoing activity, realized
+;;; only in combination with the copula and a controlled infinitive.
+progress-content-pform := correlate-pform & [ --CORRELATE-ID "progress" ].
+ability-content-pform := correlate-pform & [ --CORRELATE-ID "ability" ].
+inf-predication-synsem := copula-verb-synsem-syn & main-verb-synsem-sem &
+ [ LKEYS.--COMPFORM #p,
+   LOC [ CAT [ HEAD [ AUX -, PASSIVE psv- ], VCOMP <>,
+               SUBJ < saturated-ref-comp-noun-synsem &
+                       [ LOC [ CAT.OPT -, CONT.HOOK.INDEX #x ] ] >,
+               SUBCAT <! content-marker-synsem & [ LOC.CAT.HEAD.PFORM #p ],
+                         dative-controlled-content &
+                          [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC.CONT.HOOK.INDEX #x,
+                                  CONT.HOOK.LTOP #h ] ] !> ],
+         CONT.KEY [ ARG1 #x, ARG2 #h ] ] ].
+inf-predication-le := subcat-closed-verb-lex & reg-keyrel-lex &
+ [ MORPH.LIST.FIRST.STEM < "sei" >,
+   SYNSEM inf-predication-synsem & [ LKEYS.MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A subjectless predicate may realize positional es but does not
+;;; identify it with the experiencer. The dative and the selected
+;;; content share their realization with the obligatory-es paradigm.
+subjless-content-synsem := super-subjless-verb-synsem-syn &
+ no-particle-verb-synsem & main-verb-synsem-sem &
+ [ LOC.CAT.SUBCAT.LIST.REST.FIRST.LOC.CAT.GF gf-obj ].
+subjless-correlated-cp-le := dat-correlated-cp-le & [ SYNSEM subjless-content-synsem ].
+subjless-correlated-zu-le := dat-correlated-zu-le & [ SYNSEM subjless-content-synsem ].
+
+;;; In the non-realization alternant only the theme is on SUBCAT.
+;;; Preserve the lexical three-place relation with an implicit participant
+;;; (individual, no nominal EP). A dative cannot be omitted in general.
+implicit-recipient-frame := reg-comp-lex &
+ [ SYNSEM [ LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf ],
+            LOC.CONT.KEY.ARG3 individual ],
+   TOKENS.+LIST *native-trait-list* ].
+
+implicit-recipient-le := trans-nerg-str-verb-le & implicit-recipient-frame.
+implicit-recipient-particle-le := trans-nerg-str-particle-verb-le & implicit-recipient-frame.
+
+;;; The causal adverb binds the adjunct position of a verb-final
+;;; clause. Its REL index denotes the reason, not the questioned event.
+cause-relative-le := rel-pron-adv-le &
+ [ RESTR-COLL.EMBEDDED-ONLY +,
+   SYNSEM.LKEYS [ KEYREL "_grund_p_rel", KEYSORT causal-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+nominal-cause-relative-le := cause-relative-le &
+ [ SYNSEM.LOC.--MOD-CUE.--REL-ANCHOR "_grund_n_rel" ].
+clausal-cause-relative-le := cause-relative-le &
+ [ SYNSEM.LOC.--MOD-CUE.--REL-ANCHOR "clausal_antecedent_rel" ].
+
+;;; The ordinal expresses the denominator in jeder dritte (Mann).
+;;; Both nominal ellipsis and an overt noun carry the same index.
+ordinal-share-bound-le := dim-grad-np-le &
+ [ SYNSEM [ --MEASURE-BOUND -,
+       LOC [ --MOD-CUE.--AMOUNT-EDGE -,
+             CAT.HEAD pre-np-ad-np-head &
+                [ MOD saturated-ref-comp-noun-synsem &
+                   [ LOC [ UNIAGR c-s-g, ADJUNCTION unmodified,
+                           CONT [ KEY [ ARG0 #x, LBL #l ],
+                                  RELS.LIST.FIRST [ PRED "_jed_q_rel", ARG0 #x ] ] ] ] ],
+             CONT [ HOOK.XARG #x & ref-ind, KEY [ ARG1 #x, LBL #l ] ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+overt-share-bound-le := ordinal-share-bound-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT
+    [ KEY non_abstr_nom_rel & [ ARG0 #x, LBL #l ],
+      RELS.LIST.REST.FIRST ord_relation & [ ARG1 #x, LBL #l ] ] ].
+elliptic-share-bound-le := ordinal-share-bound-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT
+    [ KEY #n & abstr_nom_rel & [ ARG0 #x, LBL #l ],
+      RELS.LIST.REST < #n, ord_relation & [ ARG1 #x, LBL #l ], ... > ] ].

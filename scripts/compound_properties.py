@@ -1,0 +1,165 @@
+"""Lexicalize reviewed N+A combinations with the right head's gradation.
+
+The list contains combining forms, including their linking elements.
+No arbitrary segmentation, prefix guessing or inherited argument deletion.
+Whole-word predicates retain the interpretation of each lexical compound.
+"""
+from pathlib import Path
+import argparse
+import re
+
+OUTPUT = Path(__file__).resolve().parents[1] / 'compound-properties.tdl'
+# Evidence from Leipzig News 2022, with reviewed members of the same
+# paradigms. These are pairs, never a cross-product of nouns and adjectives.
+HEADS = {
+    'stark': '''
+        absatz abschluss abwehr angriffs aussage auswärts besucher bevölkerungs
+        bonitäts charakter dividenden drittmittel durchsetzungs einwohner farb
+        form forschungs geburten gewerbesteuer gewinn heim innovations kampf
+        kapital kauf konkurrenz konter leucht licht meinungs nachfrage passagier
+        publikums quoten spiel sprint sprung stimm stimmen symbol verkehrs
+        wachstums wettbewerbs wirtschafts zweikampf auflagen lauf
+        ''',
+    'schwach': '''
+        abschluss besucher bevölkerungs form geburten heim infrastruktur licht
+        margen reaktions start willens wind zweikampf
+        ''',
+    'arm': '''
+        arten auto barriere bewegungs chancen einkommens energie fleisch histamin
+        holz informations kalk kohlendioxid kohlenstoff konflikt kontakt
+        licht lärm masse metaphern nachrichten regen reibungs reiz risiko schnee
+        sonnen staub text touristen vegetations verbrauchs verkehrs wind
+        ''',
+    'reich': '''
+        aktions alkohol anekdoten ballaststoff blumen blüten edelmetall einsatz
+        energie erkenntnis fakten fels formen frost gas geburten höhlen impuls
+        kalium kinder konflikt krisen kupfer magnesium material metaphern opfer
+        pannen prestige risiko schnee schwankungs seen sonnen stau substanz
+        titel verkehrs wasser wind wolken wort
+        ''',
+    'frei': '''
+        abfall abschlags abwasser anfalls anmeldungs anrechnungs antibiotika
+        antrags arzneimittel baum bedeutungs beschränkungs böller dialekt
+        einschränkungs eintritts erdöl erlaubnis fett feuerwerks flecken fleisch
+        floskel fluor fraktions führerschein gas gefahr grenzkontroll harz
+        honorar humor infektions kalorien koalitions konflikt konsum kontakt
+        konzert krankheits kratzer kritik laub lizenz masken medikamenten
+        mehrkosten pacht partei patent pathogen pelz pestizid pflege plastikmüll
+        progressions provisions punktspiel renn schaum skandal sozialabgaben
+        spiel splitter spoiler sport steigungs streit stufen tabak tier
+        tierversuchs tumor verbands verkehrs verschreibungs versicherungs
+        vertrags virus weisungs wettkampf zug zulassungs öl bildschirm
+        ''',
+    'sicher': '''
+        ausfall beweis bruch flut form frost hochwasser inflations klima lawinen
+        manipulations pannen pass planungs rechts regen revisions rutsch schnitt
+        stand treff tritt winter ziel rezessions
+        ''',
+    'haltig': '''
+        asbest fleisch folsäure gewalt gluten glyphosat kakao kalorien nitrat
+        nitroglyzerin protein sand störstoff wirkstoff östrogen torf
+        ''',
+    'ähnlich': '''
+        biotop blatt brillen erkältungs explosions fell fjord hai hotel käfig
+        knoblauch kriegs organ roboter schlaganfall schwert silikon wahn tornado
+        hubschrauber
+        ''',
+    'fähig': '''
+        abschluss alltags anschluss atomwaffen befruchtungs beihilfe betriebs
+        bewilligungs bindungs einigungs entwicklungs fortpflanzungs förder geh
+        grundlast keim kompromiss kreislauf leidens netzwerk spiel
+        ''',
+    'nah': '''
+        alltags anwendungs branchen flughafen front gegenwarts haushalts heimat
+        innenstadt orts patienten publikums staats verkehrs wald wohnort technik
+        ''',
+    'freundlich': '''
+        bienen einsteiger insekten investoren kunden laien leser menschen
+        patienten publikums rad studenten unternehmens wirtschafts zuschauer
+        ''',
+    'fest': 'wetter feuer zukunfts ofen erdbeben krisen stand wind rutsch',
+    'pflichtig': 'anzeige einkommensteuer erlaubnis unterhalts bezahl',
+    'relevant': 'klima gesundheits jugend werbe spiel gesellschafts nachhaltigkeits',
+}
+CLASS = {
+    'stark':'aclass-umlaut-st-comp', 'arm':'aclass-umlaut-st-comp',
+    'schwach':'aclass-umlaut-st-comp', 'reich':'aclass-st-comp',
+    'sicher':'aclass-st-comp', 'ähnlich':'aclass-st-comp',
+    'freundlich':'aclass-st-comp', 'fähig':'aclass-st-comp',
+}
+
+
+def inventory():
+    pairs = {}
+    for head, firsts in HEADS.items():
+        for first in firsts.split():
+            lemma = first + head
+            if not lemma.islower() or not lemma.isalpha() or lemma in pairs:
+                raise ValueError(lemma)
+            pairs[lemma] = (first, head)
+    return pairs
+
+
+def render():
+    lines = [';;; Reviewed compound properties. Generated by scripts/compound_properties.py.',
+             ';;; SPDX-License-Identifier: LGPLLR', '']
+    for lemma, (form, head) in sorted(inventory().items()):
+        cls = CLASS.get(head, 'aclass_-u_-s')
+        for kind, typ in [('att','adj-non-prd-le'),('prd','adj-prd-le')]:
+            if kind == 'att' and lemma == 'laufstark':  # Wiktionary already supplies the attributive
+                continue
+            lines += [f'na-{form}-{head}-{kind} := {typ} &',
+                      f' [ MORPH.LIST.FIRST.STEM < "{lemma}" >,',
+                      f'   SYNSEM.LKEYS [ KEYREL "_{lemma}_a_rel", KEYSORT anything, MCLASS {cls} ],',
+                      '   TOKENS.+LIST *native-trait-list* ].', '']
+    return '\n'.join(lines)
+
+
+# Additional reviewed pairs from the development set, kept separate
+# from the evidence in the previous year's sample.
+DEVELOPMENT = set('auflagenstark bildschirmfrei hubschrauberähnlich rezessionssicher '
+                  'techniknah torfhaltig tornadoähnlich'.split())
+
+
+def check_evidence(archive):
+    from news_family_names import training
+
+    # One full token in a predicative or attributive context is enough
+    # to attest the *form*. These contexts do not certify an analysis.
+    stems = {}
+    for lemma, (_, head) in inventory().items():
+        stems[lemma] = lemma
+        grade = lemma
+        if head in ('stark', 'arm', 'schwach'):
+            grade = lemma[::-1].replace('a', 'ä', 1)[::-1]
+        for suffix in ['er', 'st']:
+            stems[grade+suffix] = lemma
+    found = set()
+    for text in training(archive):
+        for match in re.finditer(r'(?<![\w-])([a-zäöüß]+)(?![\w-])', text):
+            word = match[1]
+            if word in stems and (text[match.end():match.end()+1] in ('.', ',', '!') or
+                    re.search(r'\b(ist|sind|war|waren|wäre|bleibt|blieb|wird) (?:sehr |besonders |nicht |ganz |so |als |noch |auch |nur |immer )?$', text[:match.start()])):
+                found.add(stems[word])
+            if word.endswith(('e', 'er', 'en', 'em', 'es')):
+                base = word[:-1] if word.endswith('e') else word[:-2]
+                if base in stems and re.match(' [A-ZÄÖÜ]', text[match.end():]):
+                    found.add(stems[base])
+    missing = set(inventory()) - found
+    if missing != DEVELOPMENT:
+        raise ValueError(f'Unexpected evidence difference: {sorted(missing ^ DEVELOPMENT)}')
+    print(len(found), 'forms in the independent sample')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--write', action='store_true')
+    parser.add_argument('--check-evidence', type=Path)
+    args = parser.parse_args()
+    if args.check_evidence:
+        check_evidence(args.check_evidence)
+    if args.write:
+        OUTPUT.write_text(render(), encoding='utf8')
+    if OUTPUT.read_text(encoding='utf8') != render():
+        raise SystemExit('Regenerate compound-properties.tdl')
+    print(len(inventory()), 'reviewed compound adjectives')

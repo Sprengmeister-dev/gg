@@ -2563,11 +2563,13 @@ abfragesprache nx-dict-c-s abfragesprache
 abfragesprachen nx-dict-c-p abfragesprache
 abfressen nx-dict-nda-s abfressen
 abfressens nx-dict-g-s abfressen
+abfuhr nx-dict-c-s abfuhr
 abfuhrbezirk nx-dict-nda-s abfuhrbezirk
 abfuhrbezirke nx-dict-nga-p abfuhrbezirk
 abfuhrbezirken nx-dict-d-p abfuhrbezirk
 abfuhrbezirkes nx-dict-g-s abfuhrbezirk
 abfuhrbezirks nx-dict-g-s abfuhrbezirk
+abfuhren nx-dict-c-p abfuhr
 abfuhrkalender nx-dict-nda-s abfuhrkalender
 abfuhrkalender nx-dict-nga-p abfuhrkalender
 abfuhrkalendern nx-dict-d-p abfuhrkalender
@@ -3419,6 +3421,8 @@ ablässe nx-dict-nga-p ablass
 ablässe nx-dict-nga-p ablaß
 ablässen nx-dict-d-p ablass
 ablässen nx-dict-d-p ablaß
+ablöse nx-dict-c-s ablöse
+ablösen nx-dict-c-p ablöse
 ablösesumme nx-dict-c-s ablösesumme
 ablösesummen nx-dict-c-p ablösesumme
 ablösungsgesuch nx-dict-nda-s ablösungsgesuch
@@ -12140,6 +12144,8 @@ anrufsammeltaxis nx-dict-c-p anrufsammeltaxi
 anrufsammeltaxis nx-dict-g-s anrufsammeltaxi
 anrufschutz nx-dict-nda-s anrufschutz
 anrufschutzes nx-dict-g-s anrufschutz
+ansage nx-dict-c-s ansage
+ansagen nx-dict-c-p ansage
 ansager nx-dict-nda-s ansager
 ansager nx-dict-nga-p ansager
 ansagerin nx-dict-c-s ansagerin
@@ -12255,6 +12261,9 @@ anspitzer nx-dict-nda-s anspitzer
 anspitzer nx-dict-nga-p anspitzer
 anspitzern nx-dict-d-p anspitzer
 anspitzers nx-dict-g-s anspitzer
+ansporn nx-dict-nda-s ansporn
+anspornes nx-dict-g-s ansporn
+ansporns nx-dict-g-s ansporn
 anspruchsdenken nx-dict-nda-s anspruchsdenken
 anspruchsdenkens nx-dict-g-s anspruchsdenken
 anspruchslosigkeit nx-dict-c-s anspruchslosigkeit
@@ -15652,6 +15661,7 @@ aspirintablette nx-dict-c-s aspirintablette
 aspirintabletten nx-dict-c-p aspirintablette
 aspisviper nx-dict-c-s aspisviper
 aspisvipern nx-dict-c-p aspisviper
+ass nx-dict-nda-s ass
 assamtee nx-dict-nda-s assamtee
 assamtees nx-dict-c-p assamtee
 assamtees nx-dict-g-s assamtee
@@ -15659,6 +15669,8 @@ assanierung nx-dict-c-s assanierung
 assanierungen nx-dict-c-p assanierung
 assassine nx-dict-c-s assassine
 assassinen nx-dict-c-p assassine
+asse nx-dict-d-s ass
+asse nx-dict-nga-p ass
 assegai nx-dict-c-s assegai
 assegais nx-dict-c-p assegai
 assegais nx-dict-g-s assegai
@@ -15683,6 +15695,7 @@ assemblersprachen nx-dict-c-p assemblersprache
 assembling nx-dict-nda-s assembling
 assemblings nx-dict-c-p assembling
 assemblings nx-dict-g-s assembling
+assen nx-dict-d-p ass
 assentierung nx-dict-c-s assentierung
 assentierungen nx-dict-c-p assentierung
 assertion nx-dict-c-s assertion
@@ -15697,6 +15710,7 @@ asservatenkonto nx-dict-nda-s asservatenkonto
 asservatenkontos nx-dict-g-s asservatenkonto
 asservates nx-dict-g-s asservat
 asservats nx-dict-g-s asservat
+asses nx-dict-g-s ass
 assessmentcenter nx-dict-nda-s assessmentcenter
 assessmentcenter nx-dict-nga-p assessmentcenter
 assessmentcentern nx-dict-d-p assessmentcenter
@@ -16632,11 +16646,14 @@ auflagern nx-dict-d-p auflager
 auflagers nx-dict-g-s auflager
 auflassung nx-dict-c-s auflassung
 auflassungen nx-dict-c-p auflassung
+auflauf nx-dict-nda-s auflauf
+auflaufes nx-dict-g-s auflauf
 auflaufkind nx-dict-nda-s auflaufkind
 auflaufkinder nx-dict-nga-p auflaufkind
 auflaufkindern nx-dict-d-p auflaufkind
 auflaufkindes nx-dict-g-s auflaufkind
 auflaufkinds nx-dict-g-s auflaufkind
+auflaufs nx-dict-g-s auflauf
 aufleuchten nx-dict-nda-s aufleuchten
 aufleuchtens nx-dict-g-s aufleuchten
 auflicht nx-dict-nda-s auflicht
@@ -16652,6 +16669,8 @@ aufliegern nx-dict-d-p auflieger
 aufliegers nx-dict-g-s auflieger
 auflockerung nx-dict-c-s auflockerung
 auflockerungen nx-dict-c-p auflockerung
+aufläufe nx-dict-nga-p auflauf
+aufläufen nx-dict-d-p auflauf
 auflösungsprozess nx-dict-nda-s auflösungsprozess
 auflösungsprozesse nx-dict-nga-p auflösungsprozess
 auflösungsprozessen nx-dict-d-p auflösungsprozess
@@ -17716,6 +17735,11 @@ ausgräbern nx-dict-d-p ausgräber
 ausgräbers nx-dict-g-s ausgräber
 ausgründung nx-dict-c-s ausgründung
 ausgründungen nx-dict-c-p ausgründung
+ausguck nx-dict-nda-s ausguck
+ausgucke nx-dict-nga-p ausguck
+ausgucken nx-dict-d-p ausguck
+ausguckes nx-dict-g-s ausguck
+ausgucks nx-dict-g-s ausguck
 ausguss nx-dict-nda-s ausguss
 ausgusse nx-dict-d-s ausguss
 ausgusses nx-dict-g-s ausguss
@@ -17747,6 +17771,12 @@ ausholzungen nx-dict-c-p ausholzung
 aushub nx-dict-nda-s aushub
 aushubes nx-dict-g-s aushub
 aushubs nx-dict-g-s aushub
+ausklang nx-dict-nda-s ausklang
+ausklange nx-dict-d-s ausklang
+ausklanges nx-dict-g-s ausklang
+ausklangs nx-dict-g-s ausklang
+ausklänge nx-dict-nga-p ausklang
+ausklängen nx-dict-d-p ausklang
 auskofferung nx-dict-c-s auskofferung
 auskofferungen nx-dict-c-p auskofferung
 auskragung nx-dict-c-s auskragung
@@ -17794,6 +17824,9 @@ auslassungspunkts nx-dict-g-s auslassungspunkt
 auslassungszeichen nx-dict-c-p auslassungszeichen
 auslassungszeichen nx-dict-nda-s auslassungszeichen
 auslassungszeichens nx-dict-g-s auslassungszeichen
+auslauf nx-dict-nda-s auslauf
+auslaufes nx-dict-g-s auslauf
+auslaufs nx-dict-g-s auslauf
 auslaufsicherheit nx-dict-c-s auslaufsicherheit
 auslaufsicherheiten nx-dict-c-p auslaufsicherheit
 auslaut nx-dict-nda-s auslaut
@@ -17822,6 +17855,8 @@ auslegungstabelle nx-dict-c-s auslegungstabelle
 auslegungstabellen nx-dict-c-p auslegungstabelle
 auslegware nx-dict-c-s auslegware
 auslegwaren nx-dict-c-p auslegware
+auslese nx-dict-c-s auslese
+auslesen nx-dict-c-p auslese
 auslieferungsabkommen nx-dict-c-p auslieferungsabkommen
 auslieferungsabkommen nx-dict-nda-s auslieferungsabkommen
 auslieferungsabkommens nx-dict-g-s auslieferungsabkommen
@@ -17857,6 +17892,8 @@ ausländerwohnheimes nx-dict-g-s ausländerwohnheim
 ausländerwohnheims nx-dict-g-s ausländerwohnheim
 auslässe nx-dict-nga-p auslass
 auslässen nx-dict-d-p auslass
+ausläufe nx-dict-nga-p auslauf
+ausläufen nx-dict-d-p auslauf
 ausläufer nx-dict-nda-s ausläufer
 ausläufer nx-dict-nga-p ausläufer
 ausläufern nx-dict-d-p ausläufer
@@ -17917,6 +17954,9 @@ auspufftöpfe nx-dict-nga-p auspufftopf
 auspufftöpfen nx-dict-d-p auspufftopf
 auspuffwolke nx-dict-c-s auspuffwolke
 auspuffwolken nx-dict-c-p auspuffwolke
+ausrede nx-dict-c-s ausrede
+ausreden nx-dict-c-p ausrede
+ausreise nx-dict-c-s ausreise
 ausreiseantrag nx-dict-nda-s ausreiseantrag
 ausreiseantrage nx-dict-d-s ausreiseantrag
 ausreiseantrages nx-dict-g-s ausreiseantrag
@@ -17928,6 +17968,7 @@ ausreiseerlaubnisse nx-dict-nga-p ausreiseerlaubnis
 ausreiseerlaubnissen nx-dict-d-p ausreiseerlaubnis
 ausreisegenehmigung nx-dict-c-s ausreisegenehmigung
 ausreisegenehmigungen nx-dict-c-p ausreisegenehmigung
+ausreisen nx-dict-c-p ausreise
 ausreisepflicht nx-dict-c-s ausreisepflicht
 ausreisepflichten nx-dict-c-p ausreisepflicht
 ausreiseproblem nx-dict-nda-s ausreiseproblem
@@ -17966,6 +18007,9 @@ ausritte nx-dict-nga-p ausritt
 ausritten nx-dict-d-p ausritt
 ausrittes nx-dict-g-s ausritt
 ausritts nx-dict-g-s ausritt
+ausruf nx-dict-nda-s ausruf
+ausrufe nx-dict-nga-p ausruf
+ausrufen nx-dict-d-p ausruf
 ausrufer nx-dict-nda-s ausrufer
 ausrufer nx-dict-nga-p ausrufer
 ausruferin nx-dict-c-s ausruferin
@@ -17982,6 +18026,7 @@ ausrufewortes nx-dict-g-s ausrufewort
 ausrufeworts nx-dict-g-s ausrufewort
 ausrufewörter nx-dict-nga-p ausrufewort
 ausrufewörtern nx-dict-d-p ausrufewort
+ausrufs nx-dict-g-s ausruf
 ausrufungszeichen nx-dict-c-p ausrufungszeichen
 ausrufungszeichen nx-dict-nda-s ausrufungszeichen
 ausrufungszeichens nx-dict-g-s ausrufungszeichen
@@ -18058,6 +18103,9 @@ ausschlaftage nx-dict-nga-p ausschlaftag
 ausschlaftagen nx-dict-d-p ausschlaftag
 ausschlaftages nx-dict-g-s ausschlaftag
 ausschlaftags nx-dict-g-s ausschlaftag
+ausschlag nx-dict-nda-s ausschlag
+ausschlages nx-dict-g-s ausschlag
+ausschlags nx-dict-g-s ausschlag
 ausschleichung nx-dict-c-s ausschleichung
 ausschleichungen nx-dict-c-p ausschleichung
 ausschließung nx-dict-c-s ausschließung
@@ -18068,6 +18116,8 @@ ausschlusskriteriums nx-dict-g-s ausschlusskriterium
 ausschlussverfahren nx-dict-c-p ausschlussverfahren
 ausschlussverfahren nx-dict-nda-s ausschlussverfahren
 ausschlussverfahrens nx-dict-g-s ausschlussverfahren
+ausschläge nx-dict-nga-p ausschlag
+ausschlägen nx-dict-d-p ausschlag
 ausschreibungsfrist nx-dict-c-s ausschreibungsfrist
 ausschreibungsfristen nx-dict-c-p ausschreibungsfrist
 ausschweifung nx-dict-c-s ausschweifung
@@ -24649,6 +24699,8 @@ beibootes nx-dict-g-s beiboot
 beiboots nx-dict-g-s beiboot
 beibringung nx-dict-c-s beibringung
 beibringungen nx-dict-c-p beibringung
+beichte nx-dict-c-s beichte
+beichten nx-dict-c-p beichte
 beichtgeheimnis nx-dict-nda-s beichtgeheimnis
 beichtgeheimnisse nx-dict-d-s beichtgeheimnis
 beichtgeheimnisses nx-dict-g-s beichtgeheimnis
@@ -25389,12 +25441,14 @@ bengelchens nx-dict-g-s bengelchen
 bengeln nx-dict-d-p bengel
 bengels nx-dict-g-s bengel
 benignität nx-dict-c-s benignität
+benimm nx-dict-nda-s benimm
 benimmbuch nx-dict-nda-s benimmbuch
 benimmbuche nx-dict-d-s benimmbuch
 benimmbuches nx-dict-g-s benimmbuch
 benimmbuchs nx-dict-g-s benimmbuch
 benimmbücher nx-dict-nga-p benimmbuch
 benimmbüchern nx-dict-d-p benimmbuch
+benimms nx-dict-g-s benimm
 beniner nx-dict-nda-s beniner
 beniner nx-dict-nga-p beniner
 beninerin nx-dict-c-s beninerin
@@ -26684,6 +26738,7 @@ betazerfalles nx-dict-g-s betazerfall
 betazerfalls nx-dict-g-s betazerfall
 betazerfälle nx-dict-nga-p betazerfall
 betazerfällen nx-dict-d-p betazerfall
+bete nx-dict-c-s bete
 beteigeuze nx-dict-c-s beteigeuze
 beteilung nx-dict-c-s beteilung
 beteilungen nx-dict-c-p beteilung
@@ -26703,6 +26758,7 @@ betelsaftes nx-dict-g-s betelsaft
 betelsafts nx-dict-g-s betelsaft
 betelsäfte nx-dict-nga-p betelsaft
 betelsäften nx-dict-d-p betelsaft
+beten nx-dict-c-p bete
 beter nx-dict-nda-s beter
 beter nx-dict-nga-p beter
 beterei nx-dict-c-s beterei
@@ -27323,6 +27379,7 @@ betäubungspistolen nx-dict-c-p betäubungspistole
 betäubungsspritze nx-dict-c-s betäubungsspritze
 betäubungsspritzen nx-dict-c-p betäubungsspritze
 betörtheit nx-dict-c-s betörtheit
+beuge nx-dict-c-s beuge
 beugel nx-dict-nda-s beugel
 beugel nx-dict-nga-p beugel
 beugeln nx-dict-d-p beugel
@@ -27330,6 +27387,7 @@ beugels nx-dict-g-s beugel
 beugemuskel nx-dict-nda-s beugemuskel
 beugemuskeln nx-dict-c-p beugemuskel
 beugemuskels nx-dict-g-s beugemuskel
+beugen nx-dict-c-p beuge
 beuger nx-dict-nda-s beuger
 beuger nx-dict-nga-p beuger
 beugern nx-dict-d-p beuger
@@ -27640,6 +27698,9 @@ bewirtungszeltes nx-dict-g-s bewirtungszelt
 bewirtungszelts nx-dict-g-s bewirtungszelt
 bewohnerschaft nx-dict-c-s bewohnerschaft
 bewohnerschaften nx-dict-c-p bewohnerschaft
+bewuchs nx-dict-nda-s bewuchs
+bewuchse nx-dict-d-s bewuchs
+bewuchses nx-dict-g-s bewuchs
 bewunderer nx-dict-nda-s bewunderer
 bewunderer nx-dict-nga-p bewunderer
 bewunderern nx-dict-d-p bewunderer
@@ -30089,6 +30150,9 @@ bissanzeiger nx-dict-nda-s bissanzeiger
 bissanzeiger nx-dict-nga-p bissanzeiger
 bissanzeigern nx-dict-d-p bissanzeiger
 bissanzeigers nx-dict-g-s bissanzeiger
+bissen nx-dict-c-p bissen
+bissen nx-dict-nda-s bissen
+bissens nx-dict-g-s bissen
 bissgurn nx-dict-c-p bissgurn
 bissgurn nx-dict-c-s bissgurn
 bissspur nx-dict-c-s bissspur
@@ -30292,12 +30356,14 @@ blankvers nx-dict-nda-s blankvers
 blankverse nx-dict-nga-p blankvers
 blankversen nx-dict-d-p blankvers
 blankverses nx-dict-g-s blankvers
+blase nx-dict-c-s blase
 blasebalg nx-dict-nda-s blasebalg
 blasebalge nx-dict-d-s blasebalg
 blasebalges nx-dict-g-s blasebalg
 blasebalgs nx-dict-g-s blasebalg
 blasebälge nx-dict-nga-p blasebalg
 blasebälgen nx-dict-d-p blasebalg
+blasen nx-dict-c-p blase
 blasenexstrophie nx-dict-c-s blasenexstrophie
 blasenexstrophien nx-dict-c-p blasenexstrophie
 blasenkatheter nx-dict-nda-s blasenkatheter
@@ -30872,6 +30938,8 @@ bleibeperspektive nx-dict-c-s bleibeperspektive
 bleibeperspektiven nx-dict-c-p bleibeperspektive
 bleichcreme nx-dict-c-s bleichcreme
 bleichcremes nx-dict-c-p bleichcreme
+bleiche nx-dict-c-s bleiche
+bleichen nx-dict-c-p bleiche
 bleichgesicht nx-dict-nda-s bleichgesicht
 bleichgesichte nx-dict-d-s bleichgesicht
 bleichgesichter nx-dict-nga-p bleichgesicht
@@ -33216,6 +33284,7 @@ bostontische nx-dict-nga-p bostontisch
 bostontischen nx-dict-d-p bostontisch
 bostontisches nx-dict-g-s bostontisch
 bostontischs nx-dict-g-s bostontisch
+bot nx-dict-nda-s bot
 botaniker nx-dict-nda-s botaniker
 botaniker nx-dict-nga-p botaniker
 botanikerin nx-dict-c-s botanikerin
@@ -33259,6 +33328,8 @@ botokudin nx-dict-c-s botokudin
 botokudinnen nx-dict-c-p botokudin
 botryomykose nx-dict-c-s botryomykose
 botryomykosen nx-dict-c-p botryomykose
+bots nx-dict-c-p bot
+bots nx-dict-g-s bot
 botschafter nx-dict-nda-s botschafter
 botschafter nx-dict-nga-p botschafter
 botschafterbesuch nx-dict-nda-s botschafterbesuch
@@ -34178,6 +34249,8 @@ braubetriebes nx-dict-g-s braubetrieb
 braubetriebs nx-dict-g-s braubetrieb
 brauchwasser nx-dict-nda-s brauchwasser
 brauchwassers nx-dict-g-s brauchwasser
+braue nx-dict-c-s braue
+brauen nx-dict-c-p braue
 brauer nx-dict-nda-s brauer
 brauer nx-dict-nga-p brauer
 brauereibetrieb nx-dict-nda-s brauereibetrieb
@@ -34320,6 +34393,8 @@ braurechte nx-dict-nga-p braurecht
 braurechten nx-dict-d-p braurecht
 braurechtes nx-dict-g-s braurecht
 braurechts nx-dict-g-s braurecht
+brause nx-dict-c-s brause
+brausen nx-dict-c-p brause
 brausepulver nx-dict-nda-s brausepulver
 brausepulver nx-dict-nga-p brausepulver
 brausepulvern nx-dict-d-p brausepulver
@@ -34533,6 +34608,8 @@ breme nx-dict-c-s breme
 bremen nx-dict-c-p breme
 bremsanlage nx-dict-c-s bremsanlage
 bremsanlagen nx-dict-c-p bremsanlage
+bremse nx-dict-c-s bremse
+bremsen nx-dict-c-p bremse
 bremsenschwarm nx-dict-nda-s bremsenschwarm
 bremsenschwarme nx-dict-d-s bremsenschwarm
 bremsenschwarmes nx-dict-g-s bremsenschwarm
@@ -35906,6 +35983,7 @@ brätstrudel nx-dict-nda-s brätstrudel
 brätstrudel nx-dict-nga-p brätstrudel
 brätstrudeln nx-dict-d-p brätstrudel
 brätstrudels nx-dict-g-s brätstrudel
+bräune nx-dict-c-s bräune
 bräunungscreme nx-dict-c-s bräunungscreme
 bräunungscremes nx-dict-c-p bräunungscreme
 bräunungsspray nx-dict-nda-s bräunungsspray
@@ -36217,6 +36295,12 @@ buchmachers nx-dict-g-s buchmacher
 buchrücken nx-dict-c-p buchrücken
 buchrücken nx-dict-nda-s buchrücken
 buchrückens nx-dict-g-s buchrücken
+buchsbaum nx-dict-nda-s buchsbaum
+buchsbaume nx-dict-d-s buchsbaum
+buchsbaumes nx-dict-g-s buchsbaum
+buchsbaums nx-dict-g-s buchsbaum
+buchsbäume nx-dict-nga-p buchsbaum
+buchsbäumen nx-dict-d-p buchsbaum
 buchschließe nx-dict-c-s buchschließe
 buchschließen nx-dict-c-p buchschließe
 buchse nx-dict-c-s buchse
@@ -37105,6 +37189,8 @@ buschwindröschen nx-dict-nda-s buschwindröschen
 buschwindröschens nx-dict-g-s buschwindröschen
 buschwälder nx-dict-nga-p buschwald
 buschwäldern nx-dict-d-p buschwald
+busen nx-dict-c-p busen
+busen nx-dict-nda-s busen
 busenfreund nx-dict-nda-s busenfreund
 busenfreunde nx-dict-d-s busenfreund
 busenfreunde nx-dict-nga-p busenfreund
@@ -37117,6 +37203,7 @@ busengrapscher nx-dict-nda-s busengrapscher
 busengrapscher nx-dict-nga-p busengrapscher
 busengrapschern nx-dict-d-p busengrapscher
 busengrapschers nx-dict-g-s busengrapscher
+busens nx-dict-g-s busen
 busenwunder nx-dict-nda-s busenwunder
 busenwunder nx-dict-nga-p busenwunder
 busenwundern nx-dict-d-p busenwunder
@@ -38160,6 +38247,9 @@ bünzlis nx-dict-c-p bünzli
 bünzlis nx-dict-g-s bünzli
 bürette nx-dict-c-s bürette
 büretten nx-dict-c-p bürette
+bürge nx-dict-n-s bürge
+bürgen nx-dict-c-p bürge
+bürgen nx-dict-gda-s bürge
 bürgereid nx-dict-nda-s bürgereid
 bürgereide nx-dict-nga-p bürgereid
 bürgereiden nx-dict-d-p bürgereid
@@ -44760,6 +44850,8 @@ diagnosemöglichkeiten nx-dict-c-p diagnosemöglichkeit
 diagnoseverfahren nx-dict-c-p diagnoseverfahren
 diagnoseverfahren nx-dict-nda-s diagnoseverfahren
 diagnoseverfahrens nx-dict-g-s diagnoseverfahren
+diagonale nx-dict-c-s diagonale
+diagonalen nx-dict-c-p diagonale
 diagonalkraft nx-dict-c-s diagonalkraft
 diagonalkräfte nx-dict-nga-p diagonalkraft
 diagonalkräften nx-dict-d-p diagonalkraft
@@ -49658,6 +49750,9 @@ durbars nx-dict-c-p durbar
 durbars nx-dict-g-s durbar
 durchbruchinfektion nx-dict-c-s durchbruchinfektion
 durchbruchinfektionen nx-dict-c-p durchbruchinfektion
+durchfahrt nx-dict-c-s durchfahrt
+durchfahrt nx-dict-c-s durchfahrt~57db2adf04cb
+durchfahrten nx-dict-c-p durchfahrt
 durchfahrtshöhe nx-dict-c-s durchfahrtshöhe
 durchfahrtshöhen nx-dict-c-p durchfahrtshöhe
 durchfahrtsverbot nx-dict-nda-s durchfahrtsverbot
@@ -49800,6 +49895,8 @@ durchreisevisa nx-dict-c-p durchreisevisum
 durchreisevisen nx-dict-c-p durchreisevisum
 durchreisevisum nx-dict-nda-s durchreisevisum
 durchreisevisums nx-dict-g-s durchreisevisum
+durchsage nx-dict-c-s durchsage
+durchsagen nx-dict-c-p durchsage
 durchschlafstörung nx-dict-c-s durchschlafstörung
 durchschlafstörungen nx-dict-c-p durchschlafstörung
 durchschlag nx-dict-nda-s durchschlag
@@ -51624,6 +51721,8 @@ eichbosonen nx-dict-c-p eichboson
 eichbosons nx-dict-g-s eichboson
 eichbäume nx-dict-nga-p eichbaum
 eichbäumen nx-dict-d-p eichbaum
+eiche nx-dict-c-s eiche
+eiche nx-dict-c-s eiche~6d6c0fa73558
 eichelberg nx-dict-nda-s eichelberg
 eichelberges nx-dict-g-s eichelberg
 eichelbergs nx-dict-g-s eichelberg
@@ -51642,6 +51741,7 @@ eichelkäsen nx-dict-d-p eichelkäse
 eichelkäses nx-dict-g-s eichelkäse
 eichelmast nx-dict-c-s eichelmast
 eichelmasten nx-dict-c-p eichelmast
+eichen nx-dict-c-p eiche
 eichenallee nx-dict-c-s eichenallee
 eichenalleen nx-dict-c-p eichenallee
 eichenast nx-dict-nda-s eichenast
@@ -52448,6 +52548,10 @@ einbalsamierern nx-dict-d-p einbalsamierer
 einbalsamierers nx-dict-g-s einbalsamierer
 einbalsamierung nx-dict-c-s einbalsamierung
 einbalsamierungen nx-dict-c-p einbalsamierung
+einband nx-dict-nda-s einband
+einbande nx-dict-d-s einband
+einbandes nx-dict-g-s einband
+einbands nx-dict-g-s einband
 einbauküche nx-dict-c-s einbauküche
 einbauküchen nx-dict-c-p einbauküche
 einbaum nx-dict-nda-s einbaum
@@ -52542,6 +52646,8 @@ einbruchswerkzeuges nx-dict-g-s einbruchswerkzeug
 einbruchswerkzeugs nx-dict-g-s einbruchswerkzeug
 einbuchtung nx-dict-c-s einbuchtung
 einbuchtungen nx-dict-c-p einbuchtung
+einbände nx-dict-nga-p einband
+einbänden nx-dict-d-p einband
 einbäume nx-dict-nga-p einbaum
 einbäumen nx-dict-d-p einbaum
 einbürgerungsfeier nx-dict-c-s einbürgerungsfeier
@@ -52878,6 +52984,10 @@ einlagerungen nx-dict-c-p einlagerung
 einlassungsfahrlässigkeit nx-dict-c-s einlassungsfahrlässigkeit
 einlastung nx-dict-c-s einlastung
 einlastungen nx-dict-c-p einlastung
+einlauf nx-dict-nda-s einlauf
+einlaufe nx-dict-d-s einlauf
+einlaufes nx-dict-g-s einlauf
+einlaufs nx-dict-g-s einlauf
 einlaufstelle nx-dict-c-s einlaufstelle
 einlaufstellen nx-dict-c-p einlaufstelle
 einlegearbeit nx-dict-c-s einlegearbeit
@@ -52914,6 +53024,8 @@ einling nx-dict-nda-s einling
 einlinge nx-dict-nga-p einling
 einlingen nx-dict-d-p einling
 einlings nx-dict-g-s einling
+einläufe nx-dict-nga-p einlauf
+einläufen nx-dict-d-p einlauf
 einmach nx-dict-c-s einmach
 einmachglas nx-dict-nda-s einmachglas
 einmachglase nx-dict-d-s einmachglas
@@ -53018,6 +53130,7 @@ einreichfrist nx-dict-c-s einreichfrist
 einreichfristen nx-dict-c-p einreichfrist
 einreichungsfrist nx-dict-c-s einreichungsfrist
 einreichungsfristen nx-dict-c-p einreichungsfrist
+einreise nx-dict-c-s einreise
 einreiseantrag nx-dict-nda-s einreiseantrag
 einreiseantrage nx-dict-d-s einreiseantrag
 einreiseantrages nx-dict-g-s einreiseantrag
@@ -53029,6 +53142,7 @@ einreiseerlaubnisse nx-dict-nga-p einreiseerlaubnis
 einreiseerlaubnissen nx-dict-d-p einreiseerlaubnis
 einreisegenehmigung nx-dict-c-s einreisegenehmigung
 einreisegenehmigungen nx-dict-c-p einreisegenehmigung
+einreisen nx-dict-c-p einreise
 einreisepapier nx-dict-nda-s einreisepapier
 einreisepapiere nx-dict-nga-p einreisepapier
 einreisepapieren nx-dict-d-p einreisepapier
@@ -53076,6 +53190,9 @@ einschlafstörung nx-dict-c-s einschlafstörung
 einschlafstörungen nx-dict-c-p einschlafstörung
 einschlafzeit nx-dict-c-s einschlafzeit
 einschlafzeiten nx-dict-c-p einschlafzeit
+einschlag nx-dict-nda-s einschlag
+einschlage nx-dict-d-s einschlag
+einschlages nx-dict-g-s einschlag
 einschlaghülse nx-dict-c-s einschlaghülse
 einschlaghülsen nx-dict-c-p einschlaghülse
 einschlagloch nx-dict-nda-s einschlagloch
@@ -53084,6 +53201,7 @@ einschlagloches nx-dict-g-s einschlagloch
 einschlaglochs nx-dict-g-s einschlagloch
 einschlaglöcher nx-dict-nga-p einschlagloch
 einschlaglöchern nx-dict-d-p einschlagloch
+einschlags nx-dict-g-s einschlag
 einschlagskrater nx-dict-nda-s einschlagskrater
 einschlagskrater nx-dict-nga-p einschlagskrater
 einschlagskratern nx-dict-d-p einschlagskrater
@@ -53096,6 +53214,8 @@ einschließung nx-dict-c-s einschließung
 einschließungen nx-dict-c-p einschließung
 einschläferung nx-dict-c-s einschläferung
 einschläferungen nx-dict-c-p einschläferung
+einschläge nx-dict-nga-p einschlag
+einschlägen nx-dict-d-p einschlag
 einschreibbrief nx-dict-nda-s einschreibbrief
 einschreibbriefe nx-dict-d-s einschreibbrief
 einschreibbriefe nx-dict-nga-p einschreibbrief
@@ -66478,8 +66598,12 @@ fitzelchens nx-dict-g-s fitzelchen
 fitzeln nx-dict-d-p fitzel
 fitzels nx-dict-g-s fitzel
 fixa nx-dict-c-p fixum
+fixer nx-dict-nda-s fixer
+fixer nx-dict-nga-p fixer
 fixerin nx-dict-c-s fixerin
 fixerinnen nx-dict-c-p fixerin
+fixern nx-dict-d-p fixer
+fixers nx-dict-g-s fixer
 fixigkeit nx-dict-c-s fixigkeit
 fixigkeiten nx-dict-c-p fixigkeit
 fixleintuch nx-dict-nda-s fixleintuch
@@ -66628,13 +66752,16 @@ flachreliefe nx-dict-nga-p flachrelief
 flachreliefen nx-dict-d-p flachrelief
 flachreliefs nx-dict-c-p flachrelief
 flachreliefs nx-dict-g-s flachrelief
+flachs nx-dict-nda-s flachs
 flachschuss nx-dict-nda-s flachschuss
 flachschusse nx-dict-d-s flachschuss
 flachschusses nx-dict-g-s flachschuss
 flachschüsse nx-dict-nga-p flachschuss
 flachschüssen nx-dict-d-p flachschuss
 flachse nx-dict-c-s flachse
+flachse nx-dict-d-s flachs
 flachsen nx-dict-c-p flachse
+flachses nx-dict-g-s flachs
 flachwasser nx-dict-nda-s flachwasser
 flachwassers nx-dict-g-s flachwasser
 flachwasserzone nx-dict-c-s flachwasserzone
@@ -71705,6 +71832,8 @@ fränkler nx-dict-nda-s fränkler
 fränkler nx-dict-nga-p fränkler
 fränklern nx-dict-d-p fränkler
 fränklers nx-dict-g-s fränkler
+fräse nx-dict-c-s fräse
+fräsen nx-dict-c-p fräse
 fräser nx-dict-nda-s fräser
 fräser nx-dict-nga-p fräser
 fräserin nx-dict-c-s fräserin
@@ -75372,8 +75501,12 @@ gebeinhause nx-dict-d-s gebeinhaus
 gebeinhauses nx-dict-g-s gebeinhaus
 gebeinhäuser nx-dict-nga-p gebeinhaus
 gebeinhäusern nx-dict-d-p gebeinhaus
+gebell nx-dict-nda-s gebell
+gebelle nx-dict-d-s gebell
 gebelle nx-dict-nda-s gebelle
+gebelles nx-dict-g-s gebell
 gebelles nx-dict-g-s gebelle
+gebells nx-dict-g-s gebell
 geberin nx-dict-c-s geberin
 geberinnen nx-dict-c-p geberin
 gebersprache nx-dict-c-s gebersprache
@@ -75666,6 +75799,9 @@ gebrauchtwarenhändlern nx-dict-d-p gebrauchtwarenhändler
 gebrauchtwarenhändlers nx-dict-g-s gebrauchtwarenhändler
 gebrechlichkeit nx-dict-c-s gebrechlichkeit
 gebrechlichkeiten nx-dict-c-p gebrechlichkeit
+gebrumm nx-dict-nda-s gebrumm
+gebrummes nx-dict-g-s gebrumm
+gebrumms nx-dict-g-s gebrumm
 gebräch nx-dict-nda-s gebräch
 gebräche nx-dict-d-s gebräch
 gebräche nx-dict-nda-s gebräche
@@ -75684,8 +75820,12 @@ gebräue nx-dict-nga-p gebräu
 gebräuen nx-dict-d-p gebräu
 gebräues nx-dict-g-s gebräu
 gebräus nx-dict-g-s gebräu
+gebrüll nx-dict-nda-s gebrüll
+gebrülle nx-dict-d-s gebrüll
 gebrülle nx-dict-nda-s gebrülle
+gebrülles nx-dict-g-s gebrüll
 gebrülles nx-dict-g-s gebrülle
+gebrülls nx-dict-g-s gebrüll
 geburi nx-dict-c-s geburi
 geburis nx-dict-c-p geburi
 geburis nx-dict-g-s geburi
@@ -75911,6 +76051,12 @@ gedankenvorbehaltes nx-dict-g-s gedankenvorbehalt
 gedankenvorbehalts nx-dict-g-s gedankenvorbehalt
 gedankenübertragung nx-dict-c-s gedankenübertragung
 gedankenübertragungen nx-dict-c-p gedankenübertragung
+gedeck nx-dict-nda-s gedeck
+gedecke nx-dict-d-s gedeck
+gedecke nx-dict-nga-p gedeck
+gedecken nx-dict-d-p gedeck
+gedeckes nx-dict-g-s gedeck
+gedecks nx-dict-g-s gedeck
 gedenkaltar nx-dict-nda-s gedenkaltar
 gedenkaltars nx-dict-g-s gedenkaltar
 gedenkaltäre nx-dict-nga-p gedenkaltar
@@ -76152,6 +76298,8 @@ gefangenschaftsflüchtling nx-dict-nda-s gefangenschaftsflüchtling
 gefangenschaftsflüchtlinge nx-dict-nga-p gefangenschaftsflüchtling
 gefangenschaftsflüchtlingen nx-dict-d-p gefangenschaftsflüchtling
 gefangenschaftsflüchtlings nx-dict-g-s gefangenschaftsflüchtling
+gefasel nx-dict-nda-s gefasel
+gefasels nx-dict-g-s gefasel
 gefasstheit nx-dict-c-s gefasstheit
 gefechtskopf nx-dict-nda-s gefechtskopf
 gefechtskopfes nx-dict-g-s gefechtskopf
@@ -76218,6 +76366,8 @@ geflügelwürste nx-dict-nga-p geflügelwurst
 geflügelwürsten nx-dict-d-p geflügelwurst
 geflügelzucht nx-dict-c-s geflügelzucht
 geflügelzuchten nx-dict-c-p geflügelzucht
+geflüster nx-dict-nda-s geflüster
+geflüsters nx-dict-g-s geflüster
 gefolgschaftsmitglied nx-dict-nda-s gefolgschaftsmitglied
 gefolgschaftsmitgliede nx-dict-d-s gefolgschaftsmitglied
 gefolgschaftsmitglieder nx-dict-nga-p gefolgschaftsmitglied
@@ -76598,6 +76748,8 @@ gefühlszustände nx-dict-nga-p gefühlszustand
 gefühlszuständen nx-dict-d-p gefühlszustand
 gefühlsäußerung nx-dict-c-s gefühlsäußerung
 gefühlsäußerungen nx-dict-c-p gefühlsäußerung
+gegacker nx-dict-nda-s gegacker
+gegackers nx-dict-g-s gegacker
 gege nx-dict-n-s gege
 gegen nx-dict-c-p gege
 gegen nx-dict-gda-s gege
@@ -77355,6 +77507,10 @@ geherin nx-dict-c-s geherin
 geherinnen nx-dict-c-p geherin
 gehern nx-dict-d-p geher
 gehers nx-dict-g-s geher
+geheul nx-dict-nda-s geheul
+geheule nx-dict-d-s geheul
+geheules nx-dict-g-s geheul
+geheuls nx-dict-g-s geheul
 gehfußball nx-dict-nda-s gehfußball
 gehfußballe nx-dict-d-s gehfußball
 gehfußballes nx-dict-g-s gehfußball
@@ -77896,8 +78052,10 @@ geißenmilch nx-dict-c-s geißenmilch
 geißlerröhre nx-dict-c-s geißlerröhre
 geißlerröhren nx-dict-c-p geißlerröhre
 geißmilch nx-dict-c-s geißmilch
+gejammer nx-dict-nda-s gejammer
 gejammere nx-dict-nda-s gejammere
 gejammeres nx-dict-g-s gejammere
+gejammers nx-dict-g-s gejammer
 gejaule nx-dict-nda-s gejaule
 gejaules nx-dict-g-s gejaule
 gejohle nx-dict-nda-s gejohle
@@ -77906,6 +78064,8 @@ gekeife nx-dict-nda-s gekeife
 gekeifes nx-dict-g-s gekeife
 gekicher nx-dict-nda-s gekicher
 gekichers nx-dict-g-s gekicher
+geklapper nx-dict-nda-s geklapper
+geklappers nx-dict-g-s geklapper
 geklimper nx-dict-nda-s geklimper
 geklimpers nx-dict-g-s geklimper
 geklopfe nx-dict-nda-s geklopfe
@@ -78178,8 +78338,13 @@ geleise nx-dict-nda-s geleise
 geleise nx-dict-nga-p geleise
 geleisen nx-dict-d-p geleise
 geleises nx-dict-g-s geleise
+geleit nx-dict-nda-s geleit
+geleite nx-dict-nga-p geleit
+geleiten nx-dict-d-p geleit
 geleiterin nx-dict-c-s geleiterin
 geleiterinnen nx-dict-c-p geleiterin
+geleites nx-dict-g-s geleit
+geleits nx-dict-g-s geleit
 geleitsleute nx-dict-nga-p geleitsmann
 geleitsleuten nx-dict-d-p geleitsmann
 geleitsmann nx-dict-nda-s geleitsmann
@@ -78302,12 +78467,22 @@ geländespiele nx-dict-nga-p geländespiel
 geländespielen nx-dict-d-p geländespiel
 geländespieles nx-dict-g-s geländespiel
 geländespiels nx-dict-g-s geländespiel
+geläut nx-dict-nda-s geläut
+geläut nx-dict-nda-s geläut~5cbbc34178eb
+geläute nx-dict-d-s geläut
+geläute nx-dict-d-s geläut~5cbbc34178eb
 geläute nx-dict-nda-s geläute
 geläute nx-dict-nda-s geläute~c81582a4a5af
 geläute nx-dict-nga-p geläute~c81582a4a5af
+geläute nx-dict-nga-p geläut~5cbbc34178eb
 geläuten nx-dict-d-p geläute~c81582a4a5af
+geläuten nx-dict-d-p geläut~5cbbc34178eb
+geläutes nx-dict-g-s geläut
 geläutes nx-dict-g-s geläute
 geläutes nx-dict-g-s geläute~c81582a4a5af
+geläutes nx-dict-g-s geläut~5cbbc34178eb
+geläuts nx-dict-g-s geläut
+geläuts nx-dict-g-s geläut~5cbbc34178eb
 gelübde nx-dict-nda-s gelübde
 gelübde nx-dict-nga-p gelübde
 gelübden nx-dict-d-p gelübde
@@ -78322,7 +78497,13 @@ gelüsten nx-dict-d-p gelüste
 gelüstes nx-dict-g-s gelüst
 gelüstes nx-dict-g-s gelüste
 gelüsts nx-dict-g-s gelüst
+gemach nx-dict-nda-s gemach
+gemache nx-dict-d-s gemach
+gemaches nx-dict-g-s gemach
+gemachs nx-dict-g-s gemach
 gemara nx-dict-c-s gemara
+gemecker nx-dict-nda-s gemecker
+gemeckers nx-dict-g-s gemecker
 gemeinderatswahl nx-dict-c-s gemeinderatswahl
 gemeinderatswahlen nx-dict-c-p gemeinderatswahl
 gemeinderätin nx-dict-c-s gemeinderätin
@@ -78369,6 +78550,12 @@ geminata nx-dict-c-s geminata
 geminaten nx-dict-c-p geminata
 gemination nx-dict-c-s gemination
 geminationen nx-dict-c-p gemination
+gemisch nx-dict-nda-s gemisch
+gemische nx-dict-d-s gemisch
+gemische nx-dict-nga-p gemisch
+gemischen nx-dict-d-p gemisch
+gemisches nx-dict-g-s gemisch
+gemischs nx-dict-g-s gemisch
 gemischtsprachigkeit nx-dict-c-s gemischtsprachigkeit
 gemischtwarenhandlung nx-dict-c-s gemischtwarenhandlung
 gemischtwarenhandlungen nx-dict-c-p gemischtwarenhandlung
@@ -78388,6 +78575,10 @@ gemmenabdrücken nx-dict-d-p gemmenabdruck
 gemmologie nx-dict-c-s gemmologie
 gemoser nx-dict-nda-s gemoser
 gemosers nx-dict-g-s gemoser
+gemurmel nx-dict-nda-s gemurmel
+gemurmels nx-dict-g-s gemurmel
+gemächer nx-dict-nga-p gemach
+gemächern nx-dict-d-p gemach
 gemäldereproduktion nx-dict-c-s gemäldereproduktion
 gemäldereproduktionen nx-dict-c-p gemäldereproduktion
 gemälderestaurator nx-dict-nda-s gemälderestaurator
@@ -79079,6 +79270,8 @@ gepiepe nx-dict-nda-s gepiepe
 gepiepes nx-dict-g-s gepiepe
 geplapper nx-dict-nda-s geplapper
 geplappers nx-dict-g-s geplapper
+geplauder nx-dict-nda-s geplauder
+geplauders nx-dict-g-s geplauder
 geplärre nx-dict-nda-s geplärre
 geplärres nx-dict-g-s geplärre
 gepolter nx-dict-nda-s gepolter
@@ -80586,6 +80779,9 @@ geseiers nx-dict-g-s geseier
 geseire nx-dict-nda-s geseire
 geseires nx-dict-c-s geseires
 geseires nx-dict-g-s geseire
+geselle nx-dict-n-s geselle
+gesellen nx-dict-c-p geselle
+gesellen nx-dict-gda-s geselle
 gesellenbrief nx-dict-nda-s gesellenbrief
 gesellenbriefe nx-dict-nga-p gesellenbrief
 gesellenbriefen nx-dict-d-p gesellenbrief
@@ -80800,6 +80996,12 @@ gesteinsstücke nx-dict-nga-p gesteinsstück
 gesteinsstücken nx-dict-d-p gesteinsstück
 gesteinsstückes nx-dict-g-s gesteinsstück
 gesteinsstücks nx-dict-g-s gesteinsstück
+gestell nx-dict-nda-s gestell
+gestelle nx-dict-d-s gestell
+gestelle nx-dict-nga-p gestell
+gestellen nx-dict-d-p gestell
+gestelles nx-dict-g-s gestell
+gestells nx-dict-g-s gestell
 gestellungsbefehl nx-dict-nda-s gestellungsbefehl
 gestellungsbefehle nx-dict-d-s gestellungsbefehl
 gestellungsbefehle nx-dict-nga-p gestellungsbefehl
@@ -80824,6 +81026,12 @@ gestühle nx-dict-nga-p gestühl
 gestühlen nx-dict-d-p gestühl
 gestühles nx-dict-g-s gestühl
 gestühls nx-dict-g-s gestühl
+gesuch nx-dict-nda-s gesuch
+gesuche nx-dict-d-s gesuch
+gesuche nx-dict-nga-p gesuch
+gesuchen nx-dict-d-p gesuch
+gesuches nx-dict-g-s gesuch
+gesuchs nx-dict-g-s gesuch
 gesundenuntersuchung nx-dict-c-s gesundenuntersuchung
 gesundenuntersuchungen nx-dict-c-p gesundenuntersuchung
 gesunderhaltung nx-dict-c-s gesunderhaltung
@@ -81187,6 +81395,11 @@ gewehrschäfte nx-dict-nga-p gewehrschaft
 gewehrschäften nx-dict-d-p gewehrschaft
 gewehrschüsse nx-dict-nga-p gewehrschuss
 gewehrschüssen nx-dict-d-p gewehrschuss
+geweih nx-dict-nda-s geweih
+geweihe nx-dict-nga-p geweih
+geweihen nx-dict-d-p geweih
+geweihes nx-dict-g-s geweih
+geweihs nx-dict-g-s geweih
 gewerk nx-dict-nda-s gewerk
 gewerke nx-dict-d-s gewerk
 gewerke nx-dict-n-s gewerke
@@ -81236,6 +81449,8 @@ gewieftheit nx-dict-c-s gewieftheit
 gewieftheiten nx-dict-c-p gewieftheit
 gewiegtheit nx-dict-c-s gewiegtheit
 gewiegtheiten nx-dict-c-p gewiegtheit
+gewimmel nx-dict-nda-s gewimmel
+gewimmels nx-dict-g-s gewimmel
 gewinde nx-dict-nda-s gewinde
 gewinde nx-dict-nga-p gewinde
 gewindebohrer nx-dict-nda-s gewindebohrer
@@ -81298,6 +81513,8 @@ gewissenspein nx-dict-c-s gewissenspein
 gewissenspeinen nx-dict-c-p gewissenspein
 gewissensqual nx-dict-c-s gewissensqual
 gewissensqualen nx-dict-c-p gewissensqual
+gewitter nx-dict-nda-s gewitter
+gewitter nx-dict-nga-p gewitter
 gewitterabend nx-dict-nda-s gewitterabend
 gewitterabende nx-dict-nga-p gewitterabend
 gewitterabenden nx-dict-d-p gewitterabend
@@ -81311,6 +81528,7 @@ gewittergottes nx-dict-g-s gewittergott
 gewittergotts nx-dict-g-s gewittergott
 gewittergötter nx-dict-nga-p gewittergott
 gewittergöttern nx-dict-d-p gewittergott
+gewittern nx-dict-d-p gewitter
 gewitternacht nx-dict-c-s gewitternacht
 gewitternächte nx-dict-nga-p gewitternacht
 gewitternächten nx-dict-d-p gewitternacht
@@ -81320,6 +81538,7 @@ gewitterregens nx-dict-g-s gewitterregen
 gewitterrisiken nx-dict-c-p gewitterrisiko
 gewitterrisiko nx-dict-nda-s gewitterrisiko
 gewitterrisikos nx-dict-g-s gewitterrisiko
+gewitters nx-dict-g-s gewitter
 gewitterschauer nx-dict-nda-s gewitterschauer
 gewitterschauer nx-dict-nga-p gewitterschauer
 gewitterschauern nx-dict-d-p gewitterschauer
@@ -81453,6 +81672,10 @@ gewölle nx-dict-nda-s gewölle
 gewölle nx-dict-nga-p gewölle
 gewöllen nx-dict-d-p gewölle
 gewölles nx-dict-g-s gewölle
+gewühl nx-dict-nda-s gewühl
+gewühle nx-dict-d-s gewühl
+gewühles nx-dict-g-s gewühl
+gewühls nx-dict-g-s gewühl
 gewürm nx-dict-nda-s gewürm
 gewürme nx-dict-d-s gewürm
 gewürme nx-dict-nga-p gewürm
@@ -85933,6 +86156,8 @@ grossulars nx-dict-g-s grossular
 grosz nx-dict-c-s grosz
 grosze nx-dict-nga-p grosz
 groszen nx-dict-d-p grosz
+groteske nx-dict-c-s groteske
+grotesken nx-dict-c-p groteske
 groteskfilm nx-dict-nda-s groteskfilm
 groteskfilme nx-dict-d-s groteskfilm
 groteskfilme nx-dict-nga-p groteskfilm
@@ -88703,6 +88928,8 @@ hackbretter nx-dict-nga-p hackbrett
 hackbrettern nx-dict-d-p hackbrett
 hackbrettes nx-dict-g-s hackbrett
 hackbretts nx-dict-g-s hackbrett
+hacke nx-dict-c-s hacke
+hacken nx-dict-c-p hacke
 hackenporsche nx-dict-c-s hackenporsche
 hackenporsche nx-dict-nga-p hackenporsche
 hackenporschen nx-dict-d-p hackenporsche
@@ -90269,6 +90496,8 @@ handgranatensplitter nx-dict-nga-p handgranatensplitter
 handgranatensplittern nx-dict-d-p handgranatensplitter
 handgranatensplitters nx-dict-g-s handgranatensplitter
 handhabbarkeit nx-dict-c-s handhabbarkeit
+handhabe nx-dict-c-s handhabe
+handhaben nx-dict-c-p handhabe
 handharmonien nx-dict-c-p handharmonium
 handharmonium nx-dict-nda-s handharmonium
 handharmoniums nx-dict-c-p handharmonium
@@ -96512,6 +96741,8 @@ hochzucht nx-dict-c-s hochzucht
 hochämter nx-dict-nga-p hochamt
 hochämtern nx-dict-d-p hochamt
 hochöfen nx-dict-c-p hochofen
+hocke nx-dict-c-s hocke
+hocken nx-dict-c-p hocke
 hocker nx-dict-nda-s hocker
 hocker nx-dict-nga-p hocker
 hockergrab nx-dict-nda-s hockergrab
@@ -102743,6 +102974,9 @@ inletten nx-dict-d-p inlett
 inlettes nx-dict-g-s inlett
 inletts nx-dict-c-p inlett
 inletts nx-dict-g-s inlett
+inlineskate nx-dict-nda-s inlineskate
+inlineskates nx-dict-c-p inlineskate
+inlineskates nx-dict-g-s inlineskate
 inländerin nx-dict-c-s inländerin
 inländerinnen nx-dict-c-p inländerin
 innatismus nx-dict-c-s innatismus
@@ -109841,9 +110075,11 @@ karpfenteichs nx-dict-g-s karpfenteich
 karpfenzucht nx-dict-c-s karpfenzucht
 karpfenzuchten nx-dict-c-p karpfenzucht
 karpologie nx-dict-c-s karpologie
+karre nx-dict-c-s karre
 karree nx-dict-nda-s karree
 karrees nx-dict-c-p karree
 karrees nx-dict-g-s karree
+karren nx-dict-c-p karre
 karrenpost nx-dict-c-s karrenpost
 karrenposten nx-dict-c-p karrenpost
 karriereaussicht nx-dict-c-s karriereaussicht
@@ -111533,6 +111769,8 @@ kehrbleche nx-dict-nga-p kehrblech
 kehrblechen nx-dict-d-p kehrblech
 kehrbleches nx-dict-g-s kehrblech
 kehrblechs nx-dict-g-s kehrblech
+kehre nx-dict-c-s kehre
+kehren nx-dict-c-p kehre
 kehricht nx-dict-nda-s kehricht
 kehrichtkübel nx-dict-nda-s kehrichtkübel
 kehrichtkübel nx-dict-nga-p kehrichtkübel
@@ -113462,6 +113700,8 @@ kipfln nx-dict-d-p kipfl
 kipfls nx-dict-g-s kipfl
 kippa nx-dict-c-s kippa
 kippah nx-dict-c-s kippah
+kippe nx-dict-c-s kippe
+kippen nx-dict-c-p kippe
 kippenstummel nx-dict-nda-s kippenstummel
 kippenstummel nx-dict-nga-p kippenstummel
 kippenstummeln nx-dict-d-p kippenstummel
@@ -114340,6 +114580,8 @@ klatschblättchen nx-dict-nda-s klatschblättchen
 klatschblättchens nx-dict-g-s klatschblättchen
 klatschblätter nx-dict-nga-p klatschblatt
 klatschblättern nx-dict-d-p klatschblatt
+klatsche nx-dict-c-s klatsche
+klatschen nx-dict-c-p klatsche
 klatschgeschichte nx-dict-c-s klatschgeschichte
 klatschgeschichten nx-dict-c-p klatschgeschichte
 klatschkies nx-dict-nda-s klatschkies
@@ -114367,6 +114609,8 @@ klaubsteinmauerwerke nx-dict-nga-p klaubsteinmauerwerk
 klaubsteinmauerwerken nx-dict-d-p klaubsteinmauerwerk
 klaubsteinmauerwerkes nx-dict-g-s klaubsteinmauerwerk
 klaubsteinmauerwerks nx-dict-g-s klaubsteinmauerwerk
+klaue nx-dict-c-s klaue
+klauen nx-dict-c-p klaue
 klauenabdruck nx-dict-nda-s klauenabdruck
 klauenabdruckes nx-dict-g-s klauenabdruck
 klauenabdrucks nx-dict-g-s klauenabdruck
@@ -115322,6 +115566,7 @@ klimpern nx-dict-nda-s klimpern
 klimperns nx-dict-g-s klimpern
 kline nx-dict-c-s kline
 klinen nx-dict-c-p kline
+klinge nx-dict-c-s klinge
 klingelberger nx-dict-nda-s klingelberger
 klingelberger nx-dict-nga-p klingelberger
 klingelbergern nx-dict-d-p klingelberger
@@ -115365,6 +115610,7 @@ klingeltonanbieters nx-dict-g-s klingeltonanbieter
 klingelzeichen nx-dict-c-p klingelzeichen
 klingelzeichen nx-dict-nda-s klingelzeichen
 klingelzeichens nx-dict-g-s klingelzeichen
+klingen nx-dict-c-p klinge
 klingenlänge nx-dict-c-s klingenlänge
 klingenlängen nx-dict-c-p klingenlänge
 klingenparade nx-dict-c-s klingenparade
@@ -115405,6 +115651,8 @@ klinikärzte nx-dict-nga-p klinikarzt
 klinikärzten nx-dict-d-p klinikarzt
 klinikärztin nx-dict-c-s klinikärztin
 klinikärztinnen nx-dict-c-p klinikärztin
+klinke nx-dict-c-s klinke
+klinken nx-dict-c-p klinke
 klinkenputzer nx-dict-nda-s klinkenputzer
 klinkenputzer nx-dict-nga-p klinkenputzer
 klinkenputzern nx-dict-d-p klinkenputzer
@@ -117785,9 +118033,13 @@ koloskopes nx-dict-g-s koloskop
 koloskopie nx-dict-c-s koloskopie
 koloskopien nx-dict-c-p koloskopie
 koloskops nx-dict-g-s koloskop
+koloss nx-dict-nda-s koloss
 kolossalität nx-dict-c-s kolossalität
 kolossalstatue nx-dict-c-s kolossalstatue
 kolossalstatuen nx-dict-c-p kolossalstatue
+kolosse nx-dict-d-s koloss
+kolosse nx-dict-nga-p koloss
+kolossen nx-dict-d-p koloss
 kolosser nx-dict-nda-s kolosser
 kolosser nx-dict-nda-s kolosser~d9e5aff7adf6
 kolosser nx-dict-nga-p kolosser
@@ -117798,6 +118050,7 @@ kolosserbriefs nx-dict-g-s kolosserbrief
 kolossern nx-dict-d-p kolosser
 kolossers nx-dict-g-s kolosser
 kolossers nx-dict-g-s kolosser~d9e5aff7adf6
+kolosses nx-dict-g-s koloss
 kolostomiebeutel nx-dict-nda-s kolostomiebeutel
 kolostomiebeutel nx-dict-nga-p kolostomiebeutel
 kolostomiebeuteln nx-dict-d-p kolostomiebeutel
@@ -125568,6 +125821,7 @@ kühlcontainerschiffe nx-dict-nga-p kühlcontainerschiff
 kühlcontainerschiffen nx-dict-d-p kühlcontainerschiff
 kühlcontainerschiffes nx-dict-g-s kühlcontainerschiff
 kühlcontainerschiffs nx-dict-g-s kühlcontainerschiff
+kühle nx-dict-c-s kühle
 kühlerfigur nx-dict-c-s kühlerfigur
 kühlerfiguren nx-dict-c-p kühlerfigur
 kühlergrill nx-dict-nda-s kühlergrill
@@ -126226,6 +126480,8 @@ lachanfalles nx-dict-g-s lachanfall
 lachanfalls nx-dict-g-s lachanfall
 lachanfälle nx-dict-nga-p lachanfall
 lachanfällen nx-dict-d-p lachanfall
+lache nx-dict-c-s lache
+lachen nx-dict-c-p lache
 lachfalte nx-dict-c-s lachfalte
 lachfalten nx-dict-c-p lachfalte
 lachfältchen nx-dict-c-p lachfältchen
@@ -126397,6 +126653,7 @@ lactodensimeter nx-dict-nga-p lactodensimeter
 lactodensimetern nx-dict-d-p lactodensimeter
 lactodensimeters nx-dict-g-s lactodensimeter
 lactose nx-dict-c-s lactose
+lade nx-dict-c-s lade
 ladebordwand nx-dict-c-s ladebordwand
 ladebordwände nx-dict-nga-p ladebordwand
 ladebordwänden nx-dict-d-p ladebordwand
@@ -126415,6 +126672,7 @@ ladeluftkühlern nx-dict-d-p ladeluftkühler
 ladeluftkühlers nx-dict-g-s ladeluftkühler
 ladeluke nx-dict-c-s ladeluke
 ladeluken nx-dict-c-p ladeluke
+laden nx-dict-c-p lade
 ladendetektivin nx-dict-c-s ladendetektivin
 ladendetektivinnen nx-dict-c-p ladendetektivin
 ladendiebin nx-dict-c-s ladendiebin
@@ -128612,6 +128870,8 @@ lautbildes nx-dict-g-s lautbild
 lautbilds nx-dict-g-s lautbild
 lautdauer nx-dict-c-s lautdauer
 lautdauern nx-dict-c-p lautdauer
+laute nx-dict-c-s laute
+lauten nx-dict-c-p laute
 lautenmacher nx-dict-nda-s lautenmacher
 lautenmacher nx-dict-nga-p lautenmacher
 lautenmachern nx-dict-d-p lautenmacher
@@ -129570,6 +129830,8 @@ legationsräten nx-dict-d-p legationsrat
 legats nx-dict-g-s legat~57f0f64e73c8
 legebatterie nx-dict-c-s legebatterie
 legebatterien nx-dict-c-p legebatterie
+legende nx-dict-c-s legende
+legenden nx-dict-c-p legende
 legendenschatz nx-dict-nda-s legendenschatz
 legendenschatzes nx-dict-g-s legendenschatz
 legendenschätze nx-dict-nga-p legendenschatz
@@ -129748,6 +130010,8 @@ lehnbedeutung nx-dict-c-s lehnbedeutung
 lehnbedeutungen nx-dict-c-p lehnbedeutung
 lehnbildung nx-dict-c-s lehnbildung
 lehnbildungen nx-dict-c-p lehnbildung
+lehne nx-dict-c-s lehne
+lehnen nx-dict-c-p lehne
 lehnformung nx-dict-c-s lehnformung
 lehnformungen nx-dict-c-p lehnformung
 lehnpferd nx-dict-nda-s lehnpferd
@@ -130413,6 +130677,8 @@ leihbibliothek nx-dict-c-s leihbibliothek
 leihbibliotheken nx-dict-c-p leihbibliothek
 leihbücherei nx-dict-c-s leihbücherei
 leihbüchereien nx-dict-c-p leihbücherei
+leihe nx-dict-c-s leihe
+leihen nx-dict-c-p leihe
 leihfahrrad nx-dict-nda-s leihfahrrad
 leihfahrrade nx-dict-d-s leihfahrrad
 leihfahrrades nx-dict-g-s leihfahrrad
@@ -133569,6 +133835,8 @@ lockduftes nx-dict-g-s lockduft
 lockdufts nx-dict-g-s lockduft
 lockdüfte nx-dict-nga-p lockduft
 lockdüften nx-dict-d-p lockduft
+locke nx-dict-c-s locke
+locken nx-dict-c-p locke
 lockenkopf nx-dict-nda-s lockenkopf
 lockenkopfes nx-dict-g-s lockenkopf
 lockenköpfe nx-dict-nga-p lockenkopf
@@ -134022,6 +134290,10 @@ losentscheide nx-dict-nga-p losentscheid
 losentscheiden nx-dict-d-p losentscheid
 losentscheides nx-dict-g-s losentscheid
 losentscheids nx-dict-g-s losentscheid
+loser nx-dict-nda-s loser
+loser nx-dict-nga-p loser
+losern nx-dict-d-p loser
+losers nx-dict-g-s loser
 loses nx-dict-g-s los
 losglück nx-dict-nda-s losglück
 losglücke nx-dict-d-s losglück
@@ -134086,6 +134358,9 @@ lotosfüße nx-dict-nga-p lotosfuß
 lotosfüßen nx-dict-d-p lotosfuß
 lotrichtung nx-dict-c-s lotrichtung
 lotrichtungen nx-dict-c-p lotrichtung
+lotse nx-dict-n-s lotse
+lotsen nx-dict-c-p lotse
+lotsen nx-dict-gda-s lotse
 lotsenboot nx-dict-nda-s lotsenboot
 lotsenboote nx-dict-d-s lotsenboot
 lotsenboote nx-dict-nga-p lotsenboot
@@ -143507,6 +143782,7 @@ milchviehfarm nx-dict-c-s milchviehfarm
 milchviehfarmen nx-dict-c-p milchviehfarm
 milchzisterne nx-dict-c-s milchzisterne
 milchzisternen nx-dict-c-p milchzisterne
+milde nx-dict-c-s milde
 milf nx-dict-c-s milf
 milfs nx-dict-c-p milf
 miliaria nx-dict-c-p miliarium
@@ -145322,6 +145598,9 @@ mobbingopfer nx-dict-nda-s mobbingopfer
 mobbingopfer nx-dict-nga-p mobbingopfer
 mobbingopfern nx-dict-d-p mobbingopfer
 mobbingopfers nx-dict-g-s mobbingopfer
+mobile nx-dict-nda-s mobile
+mobiles nx-dict-c-p mobile
+mobiles nx-dict-g-s mobile
 mobilisierungspotenzial nx-dict-nda-s mobilisierungspotenzial
 mobilisierungspotenziale nx-dict-nga-p mobilisierungspotenzial
 mobilisierungspotenzialen nx-dict-d-p mobilisierungspotenzial
@@ -150663,6 +150942,12 @@ nachschieber nx-dict-nda-s nachschieber
 nachschieber nx-dict-nga-p nachschieber
 nachschiebern nx-dict-d-p nachschieber
 nachschiebers nx-dict-g-s nachschieber
+nachschlag nx-dict-nda-s nachschlag
+nachschlage nx-dict-d-s nachschlag
+nachschlages nx-dict-g-s nachschlag
+nachschlags nx-dict-g-s nachschlag
+nachschläge nx-dict-nga-p nachschlag
+nachschlägen nx-dict-d-p nachschlag
 nachschlüssel nx-dict-nda-s nachschlüssel
 nachschlüssel nx-dict-nga-p nachschlüssel
 nachschlüsseln nx-dict-d-p nachschlüssel
@@ -151634,6 +151919,7 @@ nahsinne nx-dict-nga-p nahsinn
 nahsinnen nx-dict-d-p nahsinn
 nahsinnes nx-dict-g-s nahsinn
 nahsinns nx-dict-g-s nahsinn
+naht nx-dict-c-s naht
 nahtoderfahrung nx-dict-c-s nahtoderfahrung
 nahtoderfahrungen nx-dict-c-p nahtoderfahrung
 nahtstelle nx-dict-c-s nahtstelle
@@ -157274,6 +157560,8 @@ nähseide nx-dict-c-s nähseide
 nähseiden nx-dict-c-p nähseide
 nähstube nx-dict-c-s nähstube
 nähstuben nx-dict-c-p nähstube
+nähte nx-dict-nga-p naht
+nähten nx-dict-d-p naht
 nähtling nx-dict-nda-s nähtling
 nähtlinge nx-dict-nga-p nähtling
 nähtlingen nx-dict-d-p nähtling
@@ -165109,6 +165397,8 @@ peilwagens nx-dict-g-s peilwagen
 peilwägen nx-dict-c-p peilwagen
 peinigerin nx-dict-c-s peinigerin
 peinigerinnen nx-dict-c-p peinigerin
+peitsche nx-dict-c-s peitsche
+peitschen nx-dict-c-p peitsche
 peitschenhieb nx-dict-nda-s peitschenhieb
 peitschenhiebe nx-dict-d-s peitschenhieb
 peitschenhiebe nx-dict-nga-p peitschenhieb
@@ -166671,6 +166961,8 @@ pfeidlerin nx-dict-c-s pfeidlerin
 pfeidlerinnen nx-dict-c-p pfeidlerin
 pfeidlern nx-dict-d-p pfeidler
 pfeidlers nx-dict-g-s pfeidler
+pfeife nx-dict-c-s pfeife
+pfeifen nx-dict-c-p pfeife
 pfeifendeckel nx-dict-nda-s pfeifendeckel
 pfeifendeckel nx-dict-nga-p pfeifendeckel
 pfeifendeckeln nx-dict-d-p pfeifendeckel
@@ -166954,15 +167246,21 @@ pferdlein nx-dict-nda-s pferdlein
 pferdleins nx-dict-g-s pferdlein
 pfette nx-dict-c-s pfette
 pfetten nx-dict-c-p pfette
+pfiff nx-dict-nda-s pfiff
+pfiffe nx-dict-d-s pfiff
+pfiffe nx-dict-nga-p pfiff
+pfiffen nx-dict-d-p pfiff
 pfifferling nx-dict-nda-s pfifferling
 pfifferlinge nx-dict-nga-p pfifferling
 pfifferlingen nx-dict-d-p pfifferling
 pfifferlings nx-dict-g-s pfifferling
+pfiffes nx-dict-g-s pfiff
 pfiffigkeit nx-dict-c-s pfiffigkeit
 pfiffikus nx-dict-c-s pfiffikus
 pfiffikusse nx-dict-nga-p pfiffikus
 pfiffikussen nx-dict-d-p pfiffikus
 pfiffikusses nx-dict-g-s pfiffikus
+pfiffs nx-dict-g-s pfiff
 pfingstbewegung nx-dict-c-s pfingstbewegung
 pfingstbewegungen nx-dict-c-p pfingstbewegung
 pfingstbrauch nx-dict-nda-s pfingstbrauch
@@ -169289,12 +169587,14 @@ placomusophilie nx-dict-c-s placomusophilie
 plafond nx-dict-nda-s plafond
 plafonds nx-dict-c-p plafond
 plafonds nx-dict-g-s plafond
+plage nx-dict-c-s plage
 plagegeist nx-dict-nda-s plagegeist
 plagegeiste nx-dict-d-s plagegeist
 plagegeister nx-dict-nga-p plagegeist
 plagegeistern nx-dict-d-p plagegeist
 plagegeistes nx-dict-g-s plagegeist
 plagegeists nx-dict-g-s plagegeist
+plagen nx-dict-c-p plage
 plagiarismen nx-dict-c-p plagiarismus
 plagiarismus nx-dict-c-s plagiarismus
 plagiat nx-dict-nda-s plagiat
@@ -171961,6 +172261,8 @@ posamentierin nx-dict-c-s posamentierin
 posamentierinnen nx-dict-c-p posamentierin
 posamentiers nx-dict-g-s posamentier
 posaments nx-dict-g-s posament
+posaune nx-dict-c-s posaune
+posaunen nx-dict-c-p posaune
 posaunenengel nx-dict-nda-s posaunenengel
 posaunenengel nx-dict-nga-p posaunenengel
 posaunenengeln nx-dict-d-p posaunenengel
@@ -173350,8 +173652,12 @@ probierstücke nx-dict-nga-p probierstück
 probierstücken nx-dict-d-p probierstück
 probierstückes nx-dict-g-s probierstück
 probierstücks nx-dict-g-s probierstück
+problemlöser nx-dict-nda-s problemlöser
+problemlöser nx-dict-nga-p problemlöser
 problemlöserin nx-dict-c-s problemlöserin
 problemlöserinnen nx-dict-c-p problemlöserin
+problemlösern nx-dict-d-p problemlöser
+problemlösers nx-dict-g-s problemlöser
 procain nx-dict-nda-s procain
 procains nx-dict-g-s procain
 procedere nx-dict-c-s procedere
@@ -175991,6 +176297,7 @@ putzwerkzeuges nx-dict-g-s putzwerkzeug
 putzwerkzeugs nx-dict-g-s putzwerkzeug
 putzzeug nx-dict-nda-s putzzeug
 putzzeugs nx-dict-g-s putzzeug
+puzzle nx-dict-nda-s puzzle
 puzzlearbeit nx-dict-c-s puzzlearbeit
 puzzlearbeiten nx-dict-c-p puzzlearbeit
 puzzler nx-dict-nda-s puzzler
@@ -175999,6 +176306,8 @@ puzzlerin nx-dict-c-s puzzlerin
 puzzlerinnen nx-dict-c-p puzzlerin
 puzzlern nx-dict-d-p puzzler
 puzzlers nx-dict-g-s puzzler
+puzzles nx-dict-c-p puzzle
+puzzles nx-dict-g-s puzzle
 puzzlespiel nx-dict-nda-s puzzlespiel
 puzzlespiele nx-dict-nga-p puzzlespiel
 puzzlespielen nx-dict-d-p puzzlespiel
@@ -177073,6 +177382,8 @@ quese nx-dict-c-s quese
 quesen nx-dict-c-p quese
 quest nx-dict-c-s quest
 quests nx-dict-c-p quest
+quetsche nx-dict-c-s quetsche
+quetschen nx-dict-c-p quetsche
 quetschkartoffeln nx-dict-c-p quetschkartoffeln
 quetschkommode nx-dict-c-s quetschkommode
 quetschkommoden nx-dict-c-p quetschkommode
@@ -177834,6 +178145,7 @@ raffzähne nx-dict-nga-p raffzahn
 raffzähnen nx-dict-d-p raffzahn
 rafting nx-dict-nda-s rafting
 raftings nx-dict-g-s rafting
+rage nx-dict-c-s rage
 ragebait nx-dict-nda-s ragebait
 ragebaits nx-dict-c-p ragebait
 ragebaits nx-dict-g-s ragebait
@@ -179476,6 +179788,11 @@ rausschmeißer nx-dict-nda-s rausschmeißer
 rausschmeißer nx-dict-nga-p rausschmeißer
 rausschmeißern nx-dict-d-p rausschmeißer
 rausschmeißers nx-dict-g-s rausschmeißer
+rausschmiss nx-dict-nda-s rausschmiss
+rausschmisse nx-dict-d-s rausschmiss
+rausschmisse nx-dict-nga-p rausschmiss
+rausschmissen nx-dict-d-p rausschmiss
+rausschmisses nx-dict-g-s rausschmiss
 raute nx-dict-c-s raute
 rauten nx-dict-c-p raute
 rautenhirn nx-dict-nda-s rautenhirn
@@ -180876,6 +181193,7 @@ reibbeiwert nx-dict-nda-s reibbeiwert
 reibbeiwerte nx-dict-nga-p reibbeiwert
 reibbeiwerten nx-dict-d-p reibbeiwert
 reibbeiwerts nx-dict-g-s reibbeiwert
+reibe nx-dict-c-s reibe
 reibeisen nx-dict-c-p reibeisen
 reibeisen nx-dict-nda-s reibeisen
 reibeisens nx-dict-g-s reibeisen
@@ -180890,6 +181208,7 @@ reibelaute nx-dict-nga-p reibelaut
 reibelauten nx-dict-d-p reibelaut
 reibelautes nx-dict-g-s reibelaut
 reibelauts nx-dict-g-s reibelaut
+reiben nx-dict-c-p reibe
 reiberdatschi nx-dict-c-p reiberdatschi
 reiberdatschi nx-dict-nda-s reiberdatschi
 reiberdatschis nx-dict-g-s reiberdatschi
@@ -183945,6 +184264,8 @@ riedgras nx-dict-nda-s riedgras
 riedgrases nx-dict-g-s riedgras
 riedgräser nx-dict-nga-p riedgras
 riedgräsern nx-dict-d-p riedgras
+riefe nx-dict-c-s riefe
+riefen nx-dict-c-p riefe
 riegelhaus nx-dict-nda-s riegelhaus
 riegelhause nx-dict-d-s riegelhaus
 riegelhauses nx-dict-g-s riegelhaus
@@ -185319,6 +185640,8 @@ ringwalles nx-dict-g-s ringwall
 ringwalls nx-dict-g-s ringwall
 ringwälle nx-dict-nga-p ringwall
 ringwällen nx-dict-d-p ringwall
+rinne nx-dict-c-s rinne
+rinnen nx-dict-c-p rinne
 rinnstein nx-dict-nda-s rinnstein
 rinnsteine nx-dict-d-s rinnstein
 rinnsteine nx-dict-nga-p rinnstein
@@ -185424,10 +185747,14 @@ ritsche nx-dict-c-s ritsche
 ritschen nx-dict-c-p ritsche
 ritschert nx-dict-nda-s ritschert
 ritscherts nx-dict-g-s ritschert
+ritt nx-dict-nda-s ritt
 rittberger nx-dict-nda-s rittberger
 rittberger nx-dict-nga-p rittberger
 rittbergern nx-dict-d-p rittberger
 rittbergers nx-dict-g-s rittberger
+ritte nx-dict-d-s ritt
+ritte nx-dict-nga-p ritt
+ritten nx-dict-d-p ritt
 ritterburg nx-dict-c-s ritterburg
 ritterburgen nx-dict-c-p ritterburg
 ritterdienst nx-dict-nda-s ritterdienst
@@ -185527,10 +185854,12 @@ ritterturnier nx-dict-nda-s ritterturnier
 ritterturniere nx-dict-nga-p ritterturnier
 ritterturnieren nx-dict-d-p ritterturnier
 ritterturniers nx-dict-g-s ritterturnier
+rittes nx-dict-g-s ritt
 rittmeister nx-dict-nda-s rittmeister
 rittmeister nx-dict-nga-p rittmeister
 rittmeistern nx-dict-d-p rittmeister
 rittmeisters nx-dict-g-s rittmeister
+ritts nx-dict-g-s ritt
 ritualbad nx-dict-nda-s ritualbad
 ritualbade nx-dict-d-s ritualbad
 ritualbades nx-dict-g-s ritualbad
@@ -185746,6 +186075,9 @@ robustheit nx-dict-c-s robustheit
 rocaille nx-dict-c-s rocaille
 rocaillen nx-dict-c-p rocaille
 rocailles nx-dict-c-p rocaille
+rochen nx-dict-c-p rochen
+rochen nx-dict-nda-s rochen
+rochens nx-dict-g-s rochen
 rochus nx-dict-c-s rochus
 rochusprozession nx-dict-c-s rochusprozession
 rochusprozessionen nx-dict-c-p rochusprozession
@@ -187095,6 +187427,8 @@ rotstiches nx-dict-g-s rotstich
 rotstichs nx-dict-g-s rotstich
 rottanne nx-dict-c-s rottanne
 rottannen nx-dict-c-p rottanne
+rotte nx-dict-c-s rotte
+rotten nx-dict-c-p rotte
 rottenführer nx-dict-nda-s rottenführer
 rottenführer nx-dict-nga-p rottenführer
 rottenführern nx-dict-d-p rottenführer
@@ -189472,6 +189806,8 @@ saganaki nx-dict-nda-s saganaki
 saganakis nx-dict-g-s saganaki
 sagazeit nx-dict-c-s sagazeit
 sagazität nx-dict-c-s sagazität
+sage nx-dict-c-s sage
+sagen nx-dict-c-p sage
 sagenbuch nx-dict-nda-s sagenbuch
 sagenbuche nx-dict-d-s sagenbuch
 sagenbuches nx-dict-g-s sagenbuch
@@ -189500,6 +189836,7 @@ sahelzone nx-dict-c-s sahelzone
 sahib nx-dict-c-s sahib
 sahibs nx-dict-c-p sahib
 sahibs nx-dict-g-s sahib
+sahne nx-dict-c-s sahne
 sahnebonbon nx-dict-nda-s sahnebonbon
 sahnebonbons nx-dict-c-p sahnebonbon
 sahnebonbons nx-dict-g-s sahnebonbon
@@ -191665,6 +192002,8 @@ saurierarten nx-dict-c-p saurierart
 sauropode nx-dict-n-s sauropode
 sauropoden nx-dict-c-p sauropode
 sauropoden nx-dict-gda-s sauropode
+sause nx-dict-c-s sause
+sausen nx-dict-c-p sause
 sauser nx-dict-nda-s sauser
 sauser nx-dict-nga-p sauser
 sausern nx-dict-d-p sauser
@@ -192310,6 +192649,8 @@ schaltbilder nx-dict-nga-p schaltbild
 schaltbildern nx-dict-d-p schaltbild
 schaltbildes nx-dict-g-s schaltbild
 schaltbilds nx-dict-g-s schaltbild
+schalte nx-dict-c-s schalte
+schalten nx-dict-c-p schalte
 schalterhalle nx-dict-c-s schalterhalle
 schalterhallen nx-dict-c-p schalterhalle
 schalterraum nx-dict-nda-s schalterraum
@@ -193820,6 +194161,7 @@ schengenraum nx-dict-nda-s schengenraum
 schengenraume nx-dict-d-s schengenraum
 schengenraumes nx-dict-g-s schengenraum
 schengenraums nx-dict-g-s schengenraum
+schenke nx-dict-c-s schenke
 schenkelbruch nx-dict-nda-s schenkelbruch
 schenkelbruche nx-dict-d-s schenkelbruch
 schenkelbruches nx-dict-g-s schenkelbruch
@@ -193846,6 +194188,7 @@ schenkelklopfers nx-dict-g-s schenkelklopfer
 schenkelknochen nx-dict-c-p schenkelknochen
 schenkelknochen nx-dict-nda-s schenkelknochen
 schenkelknochens nx-dict-g-s schenkelknochen
+schenken nx-dict-c-p schenke
 schenker nx-dict-nda-s schenker
 schenker nx-dict-nga-p schenker
 schenkerin nx-dict-c-s schenkerin
@@ -193890,6 +194233,8 @@ scherbetts nx-dict-g-p scherbett
 scherbetts nx-dict-g-s scherbett
 scherbäume nx-dict-nga-p scherbaum
 scherbäumen nx-dict-d-p scherbaum
+schere nx-dict-c-s schere
+scheren nx-dict-c-p schere
 scherenfernrohr nx-dict-nda-s scherenfernrohr
 scherenfernrohre nx-dict-nga-p scherenfernrohr
 scherenfernrohren nx-dict-d-p scherenfernrohr
@@ -193994,12 +194339,14 @@ scherzworten nx-dict-d-p scherzwort
 scherzwortes nx-dict-g-s scherzwort
 scherzwörter nx-dict-nga-p scherzwort
 scherzwörtern nx-dict-d-p scherzwort
+scheuer nx-dict-c-s scheuer
 scheuerfrau nx-dict-c-s scheuerfrau
 scheuerfrauen nx-dict-c-p scheuerfrau
 scheuerhader nx-dict-nda-s scheuerhader
 scheuerhader nx-dict-nga-p scheuerhader
 scheuerhadern nx-dict-d-p scheuerhader
 scheuerhaders nx-dict-g-s scheuerhader
+scheuern nx-dict-c-p scheuer
 scheuerpulver nx-dict-nda-s scheuerpulver
 scheuerpulver nx-dict-nga-p scheuerpulver
 scheuerpulvern nx-dict-d-p scheuerpulver
@@ -194277,6 +194624,8 @@ schienbeinkopfs nx-dict-g-s schienbeinkopf
 schienbeinköpfe nx-dict-nga-p schienbeinkopf
 schienbeinköpfen nx-dict-d-p schienbeinkopf
 schienbeins nx-dict-g-s schienbein
+schiene nx-dict-c-s schiene
+schienen nx-dict-c-p schiene
 schienenersatzverkehr nx-dict-nda-s schienenersatzverkehr
 schienenersatzverkehre nx-dict-nga-p schienenersatzverkehr
 schienenersatzverkehren nx-dict-d-p schienenersatzverkehr
@@ -195688,6 +196037,8 @@ schleifbockes nx-dict-g-s schleifbock
 schleifbocks nx-dict-g-s schleifbock
 schleifböcke nx-dict-nga-p schleifbock
 schleifböcken nx-dict-d-p schleifbock
+schleife nx-dict-c-s schleife
+schleifen nx-dict-c-p schleife
 schleifenfeder nx-dict-c-s schleifenfeder
 schleifenfedern nx-dict-c-p schleifenfeder
 schleifenquantengravitation nx-dict-c-s schleifenquantengravitation
@@ -195819,6 +196170,8 @@ schleppdampfern nx-dict-d-p schleppdampfer
 schleppdampfers nx-dict-g-s schleppdampfer
 schleppdächer nx-dict-nga-p schleppdach
 schleppdächern nx-dict-d-p schleppdach
+schleppe nx-dict-c-s schleppe
+schleppen nx-dict-c-p schleppe
 schlepperbande nx-dict-c-s schlepperbande
 schlepperbanden nx-dict-c-p schlepperbande
 schlepperei nx-dict-c-s schlepperei
@@ -195984,6 +196337,8 @@ schließbleche nx-dict-nga-p schließblech
 schließblechen nx-dict-d-p schließblech
 schließbleches nx-dict-g-s schließblech
 schließblechs nx-dict-g-s schließblech
+schließe nx-dict-c-s schließe
+schließen nx-dict-c-p schließe
 schließer nx-dict-nda-s schließer
 schließer nx-dict-nga-p schließer
 schließerin nx-dict-c-s schließerin
@@ -196016,10 +196371,12 @@ schliffe nx-dict-nga-p schliff
 schliffen nx-dict-d-p schliff
 schliffes nx-dict-g-s schliff
 schliffs nx-dict-g-s schliff
+schlinge nx-dict-c-s schlinge
 schlingel nx-dict-nda-s schlingel
 schlingel nx-dict-nga-p schlingel
 schlingeln nx-dict-d-p schlingel
 schlingels nx-dict-g-s schlingel
+schlingen nx-dict-c-p schlinge
 schlingerkurs nx-dict-nda-s schlingerkurs
 schlingerkurse nx-dict-d-s schlingerkurs
 schlingerkurse nx-dict-nga-p schlingerkurs
@@ -196645,6 +197002,8 @@ schmeißfliegeneier nx-dict-nga-p schmeißfliegenei
 schmeißfliegeneiern nx-dict-d-p schmeißfliegenei
 schmeißfliegeneies nx-dict-g-s schmeißfliegenei
 schmeißfliegeneis nx-dict-g-s schmeißfliegenei
+schmelze nx-dict-c-s schmelze
+schmelzen nx-dict-c-p schmelze
 schmelzer nx-dict-nda-s schmelzer
 schmelzer nx-dict-nga-p schmelzer
 schmelzerin nx-dict-c-s schmelzerin
@@ -196964,6 +197323,11 @@ schmirgelpapieren nx-dict-d-p schmirgelpapier
 schmirgelpapieres nx-dict-g-s schmirgelpapier
 schmirgelpapiers nx-dict-g-s schmirgelpapier
 schmirgels nx-dict-g-s schmirgel
+schmiss nx-dict-nda-s schmiss
+schmisse nx-dict-d-s schmiss
+schmisse nx-dict-nga-p schmiss
+schmissen nx-dict-d-p schmiss
+schmisses nx-dict-g-s schmiss
 schmitzring nx-dict-nda-s schmitzring
 schmitzringe nx-dict-d-s schmitzring
 schmitzringe nx-dict-nga-p schmitzring
@@ -197624,6 +197988,7 @@ schneidbretter nx-dict-nga-p schneidbrett
 schneidbrettern nx-dict-d-p schneidbrett
 schneidbrettes nx-dict-g-s schneidbrett
 schneidbretts nx-dict-g-s schneidbrett
+schneide nx-dict-c-s schneide
 schneidebrett nx-dict-nda-s schneidebrett
 schneidebrette nx-dict-d-s schneidebrett
 schneidebretter nx-dict-nga-p schneidebrett
@@ -197633,6 +197998,7 @@ schneidebretts nx-dict-g-s schneidebrett
 schneideisen nx-dict-c-p schneideisen
 schneideisen nx-dict-nda-s schneideisen
 schneideisens nx-dict-g-s schneideisen
+schneiden nx-dict-c-p schneide
 schneideraum nx-dict-nda-s schneideraum
 schneideraume nx-dict-d-s schneideraum
 schneideraumes nx-dict-g-s schneideraum
@@ -201009,6 +201375,8 @@ schwellwerke nx-dict-nga-p schwellwerk
 schwellwerken nx-dict-d-p schwellwerk
 schwellwerkes nx-dict-g-s schwellwerk
 schwellwerks nx-dict-g-s schwellwerk
+schwemme nx-dict-c-s schwemme
+schwemmen nx-dict-c-p schwemme
 schwemmgut nx-dict-nda-s schwemmgut
 schwemmgute nx-dict-d-s schwemmgut
 schwemmgutes nx-dict-g-s schwemmgut
@@ -201044,6 +201412,7 @@ schwenkgläsern nx-dict-d-p schwenkglas
 schwenkgrill nx-dict-nda-s schwenkgrill
 schwenkgrills nx-dict-c-p schwenkgrill
 schwenkgrills nx-dict-g-s schwenkgrill
+schwere nx-dict-c-s schwere
 schwerenöter nx-dict-nda-s schwerenöter
 schwerenöter nx-dict-nga-p schwerenöter
 schwerenötern nx-dict-d-p schwerenöter
@@ -201517,10 +201886,12 @@ schwingbesen nx-dict-nda-s schwingbesen
 schwingbesens nx-dict-g-s schwingbesen
 schwingbäume nx-dict-nga-p schwingbaum
 schwingbäumen nx-dict-d-p schwingbaum
+schwinge nx-dict-c-s schwinge
 schwingel nx-dict-nda-s schwingel
 schwingel nx-dict-nga-p schwingel
 schwingeln nx-dict-d-p schwingel
 schwingels nx-dict-g-s schwingel
+schwingen nx-dict-c-p schwinge
 schwinger nx-dict-nda-s schwinger
 schwinger nx-dict-nga-p schwinger
 schwingern nx-dict-d-p schwinger
@@ -202076,11 +202447,13 @@ schüsschens nx-dict-g-s schüsschen
 schüsselchen nx-dict-c-p schüsselchen
 schüsselchen nx-dict-nda-s schüsselchen
 schüsselchens nx-dict-g-s schüsselchen
+schütte nx-dict-c-s schütte
 schüttelbewegung nx-dict-c-s schüttelbewegung
 schüttelbewegungen nx-dict-c-p schüttelbewegung
 schüttelfrost nx-dict-nda-s schüttelfrost
 schüttelfrostes nx-dict-g-s schüttelfrost
 schüttelfrosts nx-dict-g-s schüttelfrost
+schütten nx-dict-c-p schütte
 schüttgelb nx-dict-c-s schüttgelb
 schüttgelbs nx-dict-g-s schüttgelb
 schüttgut nx-dict-nda-s schüttgut
@@ -204315,10 +204688,12 @@ senkbleie nx-dict-nga-p senkblei
 senkbleien nx-dict-d-p senkblei
 senkbleies nx-dict-g-s senkblei
 senkbleis nx-dict-g-s senkblei
+senke nx-dict-c-s senke
 senkel nx-dict-nda-s senkel
 senkel nx-dict-nga-p senkel
 senkeln nx-dict-d-p senkel
 senkels nx-dict-g-s senkel
+senken nx-dict-c-p senke
 senkfußeinlage nx-dict-c-s senkfußeinlage
 senkfußeinlagen nx-dict-c-p senkfußeinlage
 senkrechtstart nx-dict-nda-s senkrechtstart
@@ -210519,6 +210894,8 @@ sperrbrecher nx-dict-nda-s sperrbrecher
 sperrbrecher nx-dict-nga-p sperrbrecher
 sperrbrechern nx-dict-d-p sperrbrecher
 sperrbrechers nx-dict-g-s sperrbrecher
+sperre nx-dict-c-s sperre
+sperren nx-dict-c-p sperre
 sperrfeuer nx-dict-nda-s sperrfeuer
 sperrfeuer nx-dict-nga-p sperrfeuer
 sperrfeuern nx-dict-d-p sperrfeuer
@@ -211345,6 +211722,10 @@ spitzenunterwäsche nx-dict-c-s spitzenunterwäsche
 spitzenunterwäschen nx-dict-c-p spitzenunterwäsche
 spitzenverdienerin nx-dict-c-s spitzenverdienerin
 spitzenverdienerinnen nx-dict-c-p spitzenverdienerin
+spitzer nx-dict-nda-s spitzer
+spitzer nx-dict-nga-p spitzer
+spitzern nx-dict-d-p spitzer
+spitzers nx-dict-g-s spitzer
 spitzgatter nx-dict-nda-s spitzgatter
 spitzgatter nx-dict-nga-p spitzgatter
 spitzgattern nx-dict-d-p spitzgatter
@@ -211852,6 +212233,8 @@ spreizdübel nx-dict-nda-s spreizdübel
 spreizdübel nx-dict-nga-p spreizdübel
 spreizdübeln nx-dict-d-p spreizdübel
 spreizdübels nx-dict-g-s spreizdübel
+spreize nx-dict-c-s spreize
+spreizen nx-dict-c-p spreize
 spreizsitz nx-dict-nda-s spreizsitz
 spreizsitze nx-dict-d-s spreizsitz
 spreizsitze nx-dict-nga-p spreizsitz
@@ -212280,6 +212663,7 @@ spuckbeutel nx-dict-nda-s spuckbeutel
 spuckbeutel nx-dict-nga-p spuckbeutel
 spuckbeuteln nx-dict-d-p spuckbeutel
 spuckbeutels nx-dict-g-s spuckbeutel
+spucke nx-dict-c-s spucke
 spuckerl nx-dict-nda-s spuckerl
 spuckerl nx-dict-nga-p spuckerl
 spuckerln nx-dict-c-p spuckerl
@@ -213629,6 +214013,7 @@ starpianisten nx-dict-c-p starpianist
 starpianisten nx-dict-gda-s starpianist
 starpianistin nx-dict-c-s starpianistin
 starpianistinnen nx-dict-c-p starpianistin
+starre nx-dict-c-s starre
 starreporter nx-dict-nda-s starreporter
 starreporter nx-dict-nga-p starreporter
 starreportern nx-dict-d-p starreporter
@@ -215713,6 +216098,8 @@ stiefsohnes nx-dict-g-s stiefsohn
 stiefsohns nx-dict-g-s stiefsohn
 stiefsöhne nx-dict-nga-p stiefsohn
 stiefsöhnen nx-dict-d-p stiefsohn
+stiege nx-dict-c-s stiege
+stiegen nx-dict-c-p stiege
 stiegengeländer nx-dict-nda-s stiegengeländer
 stiegengeländer nx-dict-nga-p stiegengeländer
 stiegengeländern nx-dict-d-p stiegengeländer
@@ -217084,6 +217471,8 @@ streamingdienstes nx-dict-g-s streamingdienst
 streamingdiensts nx-dict-g-s streamingdienst
 streamings nx-dict-c-p streaming
 streamings nx-dict-g-s streaming
+strebe nx-dict-c-s strebe
+streben nx-dict-c-p strebe
 streber nx-dict-nda-s streber
 streber nx-dict-nga-p streber
 streberin nx-dict-c-s streberin
@@ -217214,6 +217603,8 @@ streichriemen nx-dict-c-p streichriemen
 streichriemen nx-dict-nda-s streichriemen
 streichriemens nx-dict-g-s streichriemen
 streichs nx-dict-g-s streich
+streife nx-dict-c-s streife
+streifen nx-dict-c-p streife
 streifenbarsch nx-dict-nda-s streifenbarsch
 streifenbarsche nx-dict-nga-p streifenbarsch
 streifenbarschen nx-dict-d-p streifenbarsch
@@ -217375,6 +217766,10 @@ stresshormons nx-dict-g-s stresshormon
 stressor nx-dict-nda-s stressor
 stressoren nx-dict-c-p stressor
 stressors nx-dict-g-s stressor
+stresstest nx-dict-nda-s stresstest
+stressteste nx-dict-d-s stresstest
+stresstests nx-dict-c-p stresstest
+stresstests nx-dict-g-s stresstest
 stretch nx-dict-nda-s stretch
 stretchanteil nx-dict-nda-s stretchanteil
 stretchanteile nx-dict-d-s stretchanteil
@@ -223181,6 +223576,8 @@ taufbeckens nx-dict-g-s taufbecken
 taufbrunnen nx-dict-c-p taufbrunnen
 taufbrunnen nx-dict-nda-s taufbrunnen
 taufbrunnens nx-dict-g-s taufbrunnen
+taufe nx-dict-c-s taufe
+taufen nx-dict-c-p taufe
 taufkapelle nx-dict-c-s taufkapelle
 taufkapellen nx-dict-c-p taufkapelle
 taufkleid nx-dict-nda-s taufkleid
@@ -228328,6 +228725,7 @@ tragblattes nx-dict-g-s tragblatt
 tragblatts nx-dict-g-s tragblatt
 tragblätter nx-dict-nga-p tragblatt
 tragblättern nx-dict-d-p tragblatt
+trage nx-dict-c-s trage
 tragegefühl nx-dict-nda-s tragegefühl
 tragegefühle nx-dict-c-p tragegefühl
 tragegefühle nx-dict-d-s tragegefühl
@@ -228345,6 +228743,7 @@ tragegurten nx-dict-d-p tragegurt
 tragegurts nx-dict-g-s tragegurt
 tragekomfort nx-dict-nda-s tragekomfort
 tragekomforts nx-dict-g-s tragekomfort
+tragen nx-dict-c-p trage
 tragerl nx-dict-nda-s tragerl
 tragerl nx-dict-nga-p tragerl
 tragerln nx-dict-c-p tragerl
@@ -228749,10 +229148,14 @@ trangeruches nx-dict-g-s trangeruch
 trangeruchs nx-dict-g-s trangeruch
 trangerüche nx-dict-nga-p trangeruch
 trangerüchen nx-dict-d-p trangeruch
+trank nx-dict-nda-s trank
+tranke nx-dict-d-s trank
+trankes nx-dict-g-s trank
 trankopfer nx-dict-nda-s trankopfer
 trankopfer nx-dict-nga-p trankopfer
 trankopfern nx-dict-d-p trankopfer
 trankopfers nx-dict-g-s trankopfer
+tranks nx-dict-g-s trank
 tranlampe nx-dict-c-s tranlampe
 tranlampen nx-dict-c-p tranlampe
 transactinid nx-dict-nda-s transactinid
@@ -231236,6 +231639,10 @@ tränentropfens nx-dict-g-s tränentropfen
 tränkchen nx-dict-c-p tränkchen
 tränkchen nx-dict-nda-s tränkchen
 tränkchens nx-dict-g-s tränkchen
+tränke nx-dict-c-s tränke
+tränke nx-dict-nga-p trank
+tränken nx-dict-c-p tränke
+tränken nx-dict-d-p trank
 tränklein nx-dict-c-p tränklein
 tränklein nx-dict-nda-s tränklein
 tränkleins nx-dict-g-s tränklein
@@ -233372,6 +233779,10 @@ umra nx-dict-c-s umra
 umrandung nx-dict-c-s umrandung
 umrandungen nx-dict-c-p umrandung
 umras nx-dict-c-p umra
+umriss nx-dict-nda-s umriss
+umrisse nx-dict-nga-p umriss
+umrissen nx-dict-d-p umriss
+umrisses nx-dict-g-s umriss
 umsatzplus nx-dict-c-p umsatzplus
 umsatzplus nx-dict-c-s umsatzplus
 umsatzplusse nx-dict-nga-p umsatzplus
@@ -233458,6 +233869,11 @@ umstellungsarbeit nx-dict-c-s umstellungsarbeit
 umstellungsarbeiten nx-dict-c-p umstellungsarbeit
 umstellungstransformation nx-dict-c-s umstellungstransformation
 umstellungstransformationen nx-dict-c-p umstellungstransformation
+umstieg nx-dict-nda-s umstieg
+umstiege nx-dict-nga-p umstieg
+umstiegen nx-dict-d-p umstieg
+umstieges nx-dict-g-s umstieg
+umstiegs nx-dict-g-s umstieg
 umsturz nx-dict-nda-s umsturz
 umsturzbewegung nx-dict-c-s umsturzbewegung
 umsturzbewegungen nx-dict-c-p umsturzbewegung
@@ -234842,6 +235258,10 @@ unterstamm nx-dict-nda-s unterstamm
 unterstamme nx-dict-d-s unterstamm
 unterstammes nx-dict-g-s unterstamm
 unterstamms nx-dict-g-s unterstamm
+unterstand nx-dict-nda-s unterstand
+unterstande nx-dict-d-s unterstand
+unterstandes nx-dict-g-s unterstand
+unterstands nx-dict-g-s unterstand
 unterstreichung nx-dict-c-s unterstreichung
 unterstreichungen nx-dict-c-p unterstreichung
 unterströmung nx-dict-c-s unterströmung
@@ -234850,6 +235270,8 @@ unterstädte nx-dict-nga-p unterstadt
 unterstädten nx-dict-d-p unterstadt
 unterstämme nx-dict-nga-p unterstamm
 unterstämmen nx-dict-d-p unterstamm
+unterstände nx-dict-nga-p unterstand
+unterständen nx-dict-d-p unterstand
 unterstützer nx-dict-nda-s unterstützer
 unterstützer nx-dict-nga-p unterstützer
 unterstützerin nx-dict-c-s unterstützerin
@@ -235017,6 +235439,7 @@ untiere nx-dict-nga-p untier
 untieren nx-dict-d-p untier
 untieres nx-dict-g-s untier
 untiers nx-dict-g-s untier
+untreue nx-dict-c-s untreue
 untribium nx-dict-nda-s untribium
 untribiums nx-dict-g-s untribium
 untrinilium nx-dict-nda-s untrinilium
@@ -237732,6 +238155,11 @@ verliebtheit nx-dict-c-s verliebtheit
 verliebtheiten nx-dict-c-p verliebtheit
 verliererin nx-dict-c-s verliererin
 verliererinnen nx-dict-c-p verliererin
+verlies nx-dict-nda-s verlies
+verliese nx-dict-d-s verlies
+verliese nx-dict-nga-p verlies
+verliesen nx-dict-d-p verlies
+verlieses nx-dict-g-s verlies
 verlobungsanzeige nx-dict-c-s verlobungsanzeige
 verlobungsanzeigen nx-dict-c-p verlobungsanzeige
 verlobungsfeier nx-dict-c-s verlobungsfeier
@@ -240719,6 +241147,8 @@ vorarlbergern nx-dict-d-p vorarlberger
 vorarlbergers nx-dict-g-s vorarlberger
 voraufführung nx-dict-c-s voraufführung
 voraufführungen nx-dict-c-p voraufführung
+voraussage nx-dict-c-s voraussage
+voraussagen nx-dict-c-p voraussage
 voraussagung nx-dict-c-s voraussagung
 voraussagungen nx-dict-c-p voraussagung
 vorauswahl nx-dict-c-s vorauswahl
@@ -240952,6 +241382,9 @@ voressens nx-dict-g-s voressen
 vorfach nx-dict-nda-s vorfach
 vorfaches nx-dict-g-s vorfach
 vorfachs nx-dict-g-s vorfach
+vorfahre nx-dict-n-s vorfahre
+vorfahren nx-dict-c-p vorfahre
+vorfahren nx-dict-gda-s vorfahre
 vorfahrin nx-dict-c-s vorfahrin
 vorfahrinnen nx-dict-c-p vorfahrin
 vorfahrtsstraße nx-dict-c-s vorfahrtsstraße
@@ -241075,6 +241508,8 @@ vorherbestimmung nx-dict-c-s vorherbestimmung
 vorherbestimmungen nx-dict-c-p vorherbestimmung
 vorherrschaft nx-dict-c-s vorherrschaft
 vorherrschaften nx-dict-c-p vorherrschaft
+vorhersage nx-dict-c-s vorhersage
+vorhersagen nx-dict-c-p vorhersage
 vorhof nx-dict-nda-s vorhof
 vorhofe nx-dict-d-s vorhof
 vorhofes nx-dict-g-s vorhof
@@ -241230,6 +241665,7 @@ vorlässe nx-dict-nga-p vorlass
 vorlässen nx-dict-d-p vorlass
 vorläuferzelle nx-dict-c-s vorläuferzelle
 vorläuferzellen nx-dict-c-p vorläuferzelle
+vormacht nx-dict-c-s vormacht
 vormachtstellung nx-dict-c-s vormachtstellung
 vormachtstellungen nx-dict-c-p vormachtstellung
 vormarsch nx-dict-nda-s vormarsch
@@ -241280,6 +241716,8 @@ vormunden nx-dict-d-p vormund
 vormundes nx-dict-g-s vormund
 vormunds nx-dict-g-s vormund
 vormutter nx-dict-c-s vormutter
+vormächte nx-dict-nga-p vormacht
+vormächten nx-dict-d-p vormacht
 vormärsche nx-dict-nga-p vormarsch
 vormärschen nx-dict-d-p vormarsch
 vormärz nx-dict-c-s vormärz
@@ -243701,6 +244139,8 @@ warenverkäufe nx-dict-nga-p warenverkauf
 warenverkäufen nx-dict-d-p warenverkauf
 warenzufuhr nx-dict-c-s warenzufuhr
 warenzufuhren nx-dict-c-p warenzufuhr
+warft nx-dict-c-s warft
+warften nx-dict-c-p warft
 warlord nx-dict-nda-s warlord
 warlords nx-dict-c-p warlord
 warlords nx-dict-g-s warlord
@@ -243838,6 +244278,7 @@ warrants nx-dict-c-p warrant
 warrants nx-dict-g-s warrant
 wartberg nx-dict-nda-s wartberg
 wartbergs nx-dict-g-s wartberg
+warte nx-dict-c-s warte
 wartebereich nx-dict-nda-s wartebereich
 wartebereiche nx-dict-d-s wartebereich
 wartebereiche nx-dict-nga-p wartebereich
@@ -243849,6 +244290,7 @@ wartehallen nx-dict-c-p wartehalle
 wartehäuschen nx-dict-c-p wartehäuschen
 wartehäuschen nx-dict-nda-s wartehäuschen
 wartehäuschens nx-dict-g-s wartehäuschen
+warten nx-dict-c-p warte
 warteraum nx-dict-nda-s warteraum
 warteraume nx-dict-d-s warteraum
 warteraumes nx-dict-g-s warteraum
@@ -245103,6 +245545,8 @@ weichziele nx-dict-nga-p weichziel
 weichzielen nx-dict-d-p weichziel
 weichzieles nx-dict-g-s weichziel
 weichziels nx-dict-g-s weichziel
+weide nx-dict-c-s weide
+weide nx-dict-c-s weide~7457a0763910
 weidefläche nx-dict-c-s weidefläche
 weideflächen nx-dict-c-p weidefläche
 weidegang nx-dict-nda-s weidegang
@@ -245127,6 +245571,7 @@ weidegängern nx-dict-d-p weidegänger
 weidegängers nx-dict-g-s weidegänger
 weidemöglichkeit nx-dict-c-s weidemöglichkeit
 weidemöglichkeiten nx-dict-c-p weidemöglichkeit
+weiden nx-dict-c-p weide
 weidenast nx-dict-nda-s weidenast
 weidenaste nx-dict-d-s weidenast
 weidenastes nx-dict-g-s weidenast
@@ -248575,6 +249020,10 @@ wirtszimmer nx-dict-nda-s wirtszimmer
 wirtszimmer nx-dict-nga-p wirtszimmer
 wirtszimmern nx-dict-d-p wirtszimmer
 wirtszimmers nx-dict-g-s wirtszimmer
+wischer nx-dict-nda-s wischer
+wischer nx-dict-nga-p wischer
+wischern nx-dict-d-p wischer
+wischers nx-dict-g-s wischer
 wischiwaschi nx-dict-nda-s wischiwaschi
 wischiwaschis nx-dict-g-s wischiwaschi
 wischlappen nx-dict-c-p wischlappen
@@ -255035,6 +255484,10 @@ zuarbeiters nx-dict-g-s zuarbeiter
 zuave nx-dict-n-s zuave
 zuaven nx-dict-c-p zuave
 zuaven nx-dict-gda-s zuave
+zubau nx-dict-nda-s zubau
+zubaues nx-dict-g-s zubau
+zubaus nx-dict-g-s zubau
+zubauten nx-dict-c-p zubau
 zubehörhandel nx-dict-nda-s zubehörhandel
 zubehörhandels nx-dict-g-s zubehörhandel
 zubehörkatalog nx-dict-nda-s zubehörkatalog
@@ -255638,6 +256091,11 @@ zurschaustellen nx-dict-nda-s zurschaustellen
 zurschaustellens nx-dict-g-s zurschaustellen
 zurschaustellung nx-dict-c-s zurschaustellung
 zurschaustellungen nx-dict-c-p zurschaustellung
+zuruf nx-dict-nda-s zuruf
+zurufe nx-dict-nga-p zuruf
+zurufen nx-dict-d-p zuruf
+zurufes nx-dict-g-s zuruf
+zurufs nx-dict-g-s zuruf
 zurückgezogenheit nx-dict-c-s zurückgezogenheit
 zurückgezogenheiten nx-dict-c-p zurückgezogenheit
 zurückkunft nx-dict-c-s zurückkunft
@@ -255741,6 +256199,11 @@ zusendung nx-dict-c-s zusendung
 zusendungen nx-dict-c-p zusendung
 zuspeise nx-dict-c-s zuspeise
 zuspeisen nx-dict-c-p zuspeise
+zuspiel nx-dict-nda-s zuspiel
+zuspiele nx-dict-nga-p zuspiel
+zuspielen nx-dict-d-p zuspiel
+zuspieles nx-dict-g-s zuspiel
+zuspiels nx-dict-g-s zuspiel
 zustandsdiagramm nx-dict-nda-s zustandsdiagramm
 zustandsdiagramme nx-dict-d-s zustandsdiagramm
 zustandsdiagramme nx-dict-nga-p zustandsdiagramm
@@ -255816,6 +256279,8 @@ zuträgerin nx-dict-c-s zuträgerin
 zuträgerinnen nx-dict-c-p zuträgerin
 zuträgern nx-dict-d-p zuträger
 zuträgers nx-dict-g-s zuträger
+zutun nx-dict-nda-s zutun
+zutuns nx-dict-g-s zutun
 zuversichtlichkeit nx-dict-c-s zuversichtlichkeit
 zuvorkommenheit nx-dict-c-s zuvorkommenheit
 zuwaage nx-dict-c-s zuwaage
@@ -256685,6 +257150,8 @@ zwillingswörter nx-dict-nga-p zwillingswort
 zwillingswörtern nx-dict-d-p zwillingswort
 zwingburg nx-dict-c-s zwingburg
 zwingburgen nx-dict-c-p zwingburg
+zwinge nx-dict-c-s zwinge
+zwingen nx-dict-c-p zwinge
 zwinger nx-dict-nda-s zwinger
 zwinger nx-dict-nga-p zwinger
 zwingern nx-dict-d-p zwinger
@@ -257705,6 +258172,8 @@ zürichers nx-dict-g-s züricher
 äskulapstabs nx-dict-g-s äskulapstab
 äskulapstäbe nx-dict-nga-p äskulapstab
 äskulapstäben nx-dict-d-p äskulapstab
+ässer nx-dict-nga-p ass
+ässern nx-dict-d-p ass
 ästchen nx-dict-c-p ästchen
 ästchen nx-dict-nda-s ästchen
 ästchens nx-dict-g-s ästchen
@@ -257789,6 +258258,10 @@ zürichers nx-dict-g-s züricher
 öchsle nx-dict-c-p öchsle
 öchsle nx-dict-c-s öchsle
 öchsles nx-dict-g-s öchsle
+ödem nx-dict-nda-s ödem
+ödeme nx-dict-nga-p ödem
+ödemen nx-dict-d-p ödem
+ödems nx-dict-g-s ödem
 ödipuskomplex nx-dict-nda-s ödipuskomplex
 ödipuskomplexe nx-dict-d-s ödipuskomplex
 ödipuskomplexe nx-dict-nga-p ödipuskomplex
@@ -258495,6 +258968,12 @@ zürichers nx-dict-g-s züricher
 übergewands nx-dict-g-s übergewand
 übergewänder nx-dict-nga-p übergewand
 übergewändern nx-dict-d-p übergewand
+übergriff nx-dict-nda-s übergriff
+übergriffe nx-dict-d-s übergriff
+übergriffe nx-dict-nga-p übergriff
+übergriffen nx-dict-d-p übergriff
+übergriffes nx-dict-g-s übergriff
+übergriffs nx-dict-g-s übergriff
 übergröße nx-dict-c-s übergröße
 übergrößen nx-dict-c-p übergröße
 überhandknoten nx-dict-c-p überhandknoten

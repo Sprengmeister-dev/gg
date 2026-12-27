@@ -28,7 +28,7 @@ modal-type := *avm* &
 ;;; ref-ind. Only refl_ind rules out an independent patient here.
 individual :=
 	     handle_or_individual &
-	     [ --SPATIAL-GOAL bool, --SCALAR-THEME bool, --PHYSICAL-VALUE bool, --BARE-LOAD bool, --DIRECT-PNC bool, --TEMPORAL-POINT bool, --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool ] &
+	     [ --PERSONAL-NAME bool, --SPATIAL-GOAL bool, --COURSE-END bool, --AN-TARGET bool, --SCALAR-THEME bool, --PHYSICAL-VALUE bool, --BARE-LOAD bool, --DIRECT-PNC bool, --TEMPORAL-POINT bool, --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool, --FREE-ROLE bool ] &
 	     --top-type &
 	     --bnd-type &
 	     sort-type &  [--sind *sort*,
@@ -55,10 +55,10 @@ anti:= mrs-thing.
 ;;; Private agreement for secondary predicates. Instantiate the record only
 ;;; on events that need it, leaving ordinary events underspecified.
 secondary-state := *avm* &
-    [ --PATH-OK bool, --TRAVERSED bool, --RESULT-PATH bool, --PATH-THEME *top*, --PRESENTED-VALUE bool, --STATE-HOLDER individual,
+    [ --PATH-OK bool, --FREE-DISTANCE bool, --TRAVERSED bool, --RESULT-PATH bool, --PATH-THEME *top*, --PRESENTED-VALUE bool, --STATE-HOLDER individual,
       --STATE-REQ bool,
       --STATE-OK bool,
-      --COP-REQ bool, --COP-OK bool, --COGNITIVE-ADJ bool ].
+      --COP-REQ bool, --COP-OK bool, --COGNITIVE-ADJ bool, --THEME-STATE bool, --ASSERTED-CONTENT bool ].
 
 ;;; A sport result identifies one state of the event. Only score
 ;;; modifiers record the source of this state.
@@ -66,6 +66,7 @@ score-annotation := secondary-state & [ --RESULT-ORIGIN string ].
 
 ;;; Manner of motion alone supplies no state for a copular host.
 motion-activity-state := secondary-state & [ --COP-OK - ].
+intransitive-route-state := motion-activity-state & [ --STATE-OK - ].
 
 ;;; Only events selecting or hosting free dass need this record.
 ;;; Avoid a separate feature on every event in the chart.
@@ -75,7 +76,7 @@ free-dass-host := *avm* &
 event := 
 	 ref-ind-or-event & 
 	 e-type &
-	 [SF iforce, --STATE *top*, --DASS-HOST *top*, --RESULT-PRED *top* ].
+	 [SF iforce, --SUBJ-CORR bool, --FOLLOW-UP-FORCE iforce, --STATE *top*, --DASS-HOST *top*, --RESULT-PRED *top* ].
 
 
 
@@ -355,7 +356,10 @@ std_nom_dim_rel :=
   dim_rel.
 
 
-enum_nom_rel := pred-reg-nom-rel.
+;;; Enumerated spatial nouns can head compounds. Preserve all other
+;;; distinctions between enumeration and ordinary nominal relations.
+compound-head-rel := nom-rel.
+enum_nom_rel := pred-reg-nom-rel & compound-head-rel.
 
 ;; empty nouns
 ;; und einhundert für das Flugzeug
@@ -407,7 +411,15 @@ day_rel := temp_rel.
 
 std-day-rel := non_carg_rel & day_rel. 
 
-non_carg_rel := nom-rel.
+;;; Only works and verbal labels can carry a sentence as their title.
+;;; Artifacts can bear a nominal name. Neither class admits a speaker
+;;; without the punctuation of an independent reporting construction.
+citation-selection := *avm*.
+no-citation := citation-selection.
+nominal-citation := citation-selection.
+name-citation := nominal-citation.
+work-citation := nominal-citation.
+non_carg_rel := compound-head-rel & [ --EVIDENCE-NOUN bool, --SPECIFIES-PLAN bool, --TOPIC-LABEL bool, --TITLE-HOST citation-selection, --CONTENT-HOST bool ].
 ; & *carg-type* & [carg bool].
 
 named_day_rel := day_rel & carg-type &
@@ -423,7 +435,7 @@ time_rel := threshold-nom-rel & *time_rel* &
 generic_time_rel := time_rel &
 		    [pred "time_rel"].
 
-time_carg_rel := *time_rel* &
+time_carg_rel := *time_rel* & [ --BARE-HOUR bool ] &
 		 carg-rel.
 
 month_rel := *time_rel* &
@@ -438,7 +450,7 @@ dofw_rel := named_day_rel & [PRED "dofw_rel"].
 
 holiday_rel := std-day-rel.
 
-day-part-rel := temp_rel &
+day-part-rel := temp_rel & non_carg_rel &
                 dim_rel.
 
 ctime_rel := non_day_rel &
@@ -493,7 +505,7 @@ title_carg_rel := title_rel & carg-type.
 unk_rel := named_ep.
 
 measurable-unit-rel := non_abstr_nom_rel.
-currency_rel := measurable-unit-rel.
+currency_rel := measurable-unit-rel & threshold-nom-rel.
 physical-unit-rel := measurable-unit-rel & non_carg_rel &
    [ ARG0.--PHYSICAL-VALUE + ].
 weight-unit-rel := physical-unit-rel & [ --UNIT-DIM extent-weight ].
@@ -621,6 +633,10 @@ cop-id-rel := pred-relation &
 	       ARG2 ref-ind ].
 
 
+fraction-of-rel := pred-relation & relational-adj-psort-type &
+    event-rel & arg-2-rel &
+    [ ARG0 [ E no_tam ], PRED "fraction_of_rel", ARG1 ref-ind, ARG2 ref-ind ].
+
 member-of-rel := pred-relation & relational-adj-psort-type &
     event-rel & arg-2-rel &
     [ ARG0 [ E no_tam ], PRED "member_of_rel", ARG1 ref-ind, ARG2 ref-ind ].
@@ -646,6 +662,19 @@ prep-rel := pred-relation &
 prep-mod-rel := prep-rel & 
                 any-adj-psort-type & 
 		[ARG1 individual].
+
+;;; Region-denoting relations. Only an extent has an internal middle,
+;;; only an ordered axis licenses a distance from a reference point.
+region-pp-rel := prep-mod-rel.
+extent-pp-rel := region-pp-rel.
+axis-pp-rel := region-pp-rel.
+extent-axis-pp-rel := extent-pp-rel & axis-pp-rel.
+;;; Leave no open dimension on a lexical relation. Otherwise unification
+;;; with an intersecting modifier would silently supply the missing axis.
+extent-only-pp-rel := extent-pp-rel.
+axis-only-pp-rel := axis-pp-rel.
+adjacent-pp-rel := region-pp-rel.
+nonregional-pp-rel := prep-mod-rel.
 
 pred-prep-mod-rel :=
   prep-mod-rel &
@@ -688,6 +717,8 @@ unspec_mod_rel := prep-mod-rel.
 unspec_rel := unspec_mod_rel.
 
 adv-rel := event-rel & arg-rel & [arg0 event].
+
+degree-adv-rel := adv-rel & arg-2-rel & [ ARG2 individual ].
 
 adv-carg-rel := adv-rel & carg-type.
 
@@ -845,3 +876,15 @@ _als_p_sel_rel:= prep-sel-rel.
 ;;; Degree with an explicit judge (Nicolai Kilian, 2026-12-15, LGPLLR).
 judge-gradual-rel := gradual_rel & arg-2-rel & [ ARG2 ref-ind ].
 pair-unit-rel := measurable-unit-rel & non_carg_rel & [ ARG0.--PHYSICAL-VALUE + ].
+
+;;; Numerical parts retain ordinary nominal argument structure.
+;;; Do not identify the fraction with an arbitrary standard count noun.
+fraction-nom-rel := pred-reg-nom-rel & non_carg_rel.
+
+;;; Amount readings of a value predicate. A price, a pronominal
+;;; quantity (etwas/nichts), a degree or a question about the amount.
+valuation-rel := relation.
+currency_rel :+ valuation-rel.
+valuation-amount-rel := valuation-rel & abstr_nom_rel & [ PRED "_thing_n_rel" ].
+valuation-degree-rel := valuation-rel & adj-rel.
+valuation-question-rel := valuation-rel & whq-rel & [ ARG0.SORT non-agentive ].

@@ -1,5 +1,5 @@
 ;;; -*- mode: fundamental; coding: utf-8; indent-tabs-mode: t; -*-
-;;; Modified by Nicolai Kilian on 2026-12-19 for the independent GG fork.
+;;; Modified by Nicolai Kilian on 2026-12-27 for the independent GG fork.
 ;;; SPDX-License-Identifier: LGPLLR
 
 ;;;
@@ -75,12 +75,26 @@
 ;; these modules can be activated selectively by name in the REPP environment
 ;; or the top-level call into REPP.
 ;;
+;; Canonically equivalent decomposed German umlauts. Preserve case.
+!ä			ä
+!ö			ö
+!ü			ü
+!Ä			Ä
+!Ö			Ö
+!Ü			Ü
 >xml
 >latex
 >ascii
 ;; Normalize before quote processing separates the clitic.
-!\b([Ss]timmt)’s\b			\1's
+!\b([Ss]timmt)[’‘]s\b			\1's
 >wiki
+;; Nonbreaking separators are only interpreted as grouping marks
+;; between full groups of three. No decimal or arbitrary date repair.
+!\b([1-9][0-9]{0,2})([.    '’])([0-9]{3})\2([0-9]{3})\2([0-9]{3})\b			\1\3\4\5
+!\b([1-9][0-9]{0,2})([.    '’])([0-9]{3})\2([0-9]{3})\b			\1\3\4
+!\b([1-9][0-9]{0,2})[    '’]([0-9]{3})\b			\1\2
+!\b([0-9]+(?:,[0-9]+)?)[    ]?°C(?=[ .,;:!?)]|$)			\1 Grad Celsius
+!( )‒( )			\1–\2
 ;; Preserve the spelling class of the host before final punctuation.
 !([[:alpha:]])([:;])$			\1 \2
 ;; Only free-standing signs at the right edge. No parenthesis repair.
@@ -88,7 +102,7 @@
 ! (;-?\))\.?$			 😉
 ! (:-?\()\.?$			 ☹
 !([[:alpha:]])\.\.\.(?= |$)			\1 …
-!\b([Ff]and|[Gg]ibt|[Hh]at|[Gg]eht|[Ww]ar|[Ii]st|[Kk]ann|[Ss]ieht|[Bb]raucht) ?['’]s\b			\1 es
+!\b([Ff]and|[Gg]ibt|[Hh]at|[Gg]eht|[Ww]ar|[Ii]st|[Kk]ann|[Ss]ieht|[Bb]raucht|[Ss]oll|[Mm]uss|[Dd]arf|[Ww]ird|[Mm]acht|[Kk]ommt|[Ss]agt|[Kk]lappt|[Gg]ing|[Hh]ätte|[Ww]äre|[Ww]enn|[Ww]ie|[Oo]b|[Ww]eil) ?['’‘]s\b			\1 es
 !\b([0-9]+) ?(?:g)(?=[ .,;:!?)]|$)			\1 Gramm
 !\b([0-9]+) ?(?:kg)(?=[ .,;:!?)]|$)			\1 Kilogramm
 !\b([0-9]+) ?(?:qm|m²)(?=[ .,;:!?)]|$)			\1 Quadratmeter

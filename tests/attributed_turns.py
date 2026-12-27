@@ -20,7 +20,7 @@ REPLIES = ['Er antwortet: „Er schläft.“', 'Er antwortet mir: „Er schläft
 CONTROLS = ['Er antwortet.', 'Er antwortet der Frau.', 'Peter sagt: „Er schläft.“',
             '„Er schläft“, sagt Peter.']
 INVALID = [
-    'Peter „Ich komme.“', 'Peter: „ich komme.“', 'Peter: „Ich komme“', 'Peter: „Ich komme.«',
+    'Peter „Ich komme.“', 'Maria „Er kommt.“', 'Peter „Er schläft“.', 'Peter: „ich komme.“', 'Peter: „Ich komme“', 'Peter: „Ich komme.«',
     'Peter: „Ich kommen.“', 'Peter: „Ich komme.“.', 'Peter: „Wenn er kommt.“',
     'Dem Mann: „Er schläft.“', 'Den Mann: „Er schläft.“', 'Der Tisch: „Er schläft.“',
     '„Ich komme“, so dem Arzt.', '„Ich komme“, so der Tisch.', '„Ich komme“ so der Arzt.',
