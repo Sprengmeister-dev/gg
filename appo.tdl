@@ -118,3 +118,9 @@ company-gmbh := company-form-rule &
 
 company-kg := company-form-rule &
  [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_kg_n_rel" ].
+
+company-label-legal := company-label-rule &
+ [ ARGS.REST.FIRST company-form-rule ].
+company-label-registered := company-label-rule &
+ [ ARGS.REST.FIRST.SYNSEM proper-noun-det-synsem &
+    [ LEX +, PHRASE -, LOC [ UNIAGR n-s-f, CONT.KEY named_ep & [ --NAME-SOURCE company_native_trait ] ] ] ].

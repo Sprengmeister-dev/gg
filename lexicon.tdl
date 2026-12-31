@@ -5631,7 +5631,7 @@ abstimmen_mit-i := np-np-acc-pp-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-abstimmung-n := count-noun-le &
+abstimmung-n := nc-q-count-le &
  [ MORPH.LIST.FIRST.STEM < "Abstimmung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -9168,7 +9168,7 @@ agententätigkeit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-agentur-n := count-noun-le &
+agentur-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Agentur" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -17594,7 +17594,7 @@ angebot-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-angebot-n := count-noun-le &
+angebot-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Angebot" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -18373,7 +18373,7 @@ angst-n := scomp-noun-le &
                     MCLASS nclass-7_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-angst_n-n := mass-noun-le &
+angst_n-n := nc-pi-mass-le &
  [ MORPH.LIST.FIRST.STEM < "Angst" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYREL "_angst_n_rel",
@@ -19235,7 +19235,7 @@ ankuendigen-i := intrans-refl-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-ankuendigen-i-pcv13 := np-scomp-v2-nerg-particle-verb-le &
+ankuendigen-i-pcv13 := baseline-np-scomp-v2-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "kündig" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -19268,7 +19268,7 @@ ankuendigung-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-ankuendigung-n := count-noun-le &
+ankuendigung-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Ankündigung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -19507,7 +19507,7 @@ anlagevermoegen-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-anlass-n := process-base-noun-le &
+anlass-n := nc-i-process-le &
  [ MORPH.LIST.FIRST.STEM < "Anlass" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -20060,7 +20060,7 @@ annehmen_accept-i-var := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-annehmen_assume-i-var := np-scomp-v2-nerg-particle-verb-le &
+annehmen_assume-i-var := baseline-np-scomp-v2-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "nehm" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -20626,7 +20626,7 @@ anreisezeit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-anreiz-n := count-noun-le &
+anreiz-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Anreiz" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -21622,7 +21622,7 @@ anspruch-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-anspruch-n := count-noun-le &
+anspruch-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Anspruch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -22894,7 +22894,7 @@ antrag-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-antrag-n := propositional-count-le &
+antrag-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Antrag" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -23730,7 +23730,7 @@ anzahlung-n3 := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-anzeichen-n := count-noun-le &
+anzeichen-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Anzeichen" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -24277,7 +24277,7 @@ appel-ne := proper-noun-le &
                     KEYTAG "Appel" ],
    TOKENS.+LIST *native-trait-list* ].
 
-appell-n := count-noun-le &
+appell-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Appell" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -31292,7 +31292,7 @@ auffassen-i-v13 := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-auffassung-n := evidence-count-le &
+auffassung-n := nc-p-evidence-le &
  [ MORPH.LIST.FIRST.STEM < "Auffassung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -31398,7 +31398,7 @@ auffordern_zu-inf-i := np-np-acc-pp-control-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-aufforderung-n := count-noun-le &
+aufforderung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Aufforderung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -32125,7 +32125,7 @@ aufladen-4 := ditrans-nerg-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-auflage-n := count-noun-le &
+auflage-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Auflage" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -32671,7 +32671,7 @@ aufruetteln-i-v-854 := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-aufruf-n := count-noun-le &
+aufruf-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Aufruf" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -33430,7 +33430,7 @@ auftisch-adv := intersect-adv-le &
    SYNSEM.LKEYS.KEYREL "_auftisch_a_rel",
    TOKENS.+LIST *native-trait-list* ].
 
-auftrag-n := count-noun-le &
+auftrag-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Auftrag" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -39035,7 +39035,7 @@ aussetzen_an-i := np-np-acc-pp-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-aussicht-n := count-noun-le &
+aussicht-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Aussicht" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -44281,7 +44281,7 @@ banja-ne := proper-noun-le &
                     KEYTAG "Banja" ],
    TOKENS.+LIST *native-trait-list* ].
 
-bank-n := count-noun-le &
+bank-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bank" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -48927,7 +48927,7 @@ bedingt-adv := intersect-adv-le &
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-bedingung-n := count-noun-le &
+bedingung-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Bedingung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -49968,7 +49968,7 @@ befuellung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-befuerchten-pcv13 := np-scomp-v2-nerg-verb-le &
+befuerchten-pcv13 := baseline-np-scomp-v2-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "befürcht" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -50800,7 +50800,7 @@ begruenden_mit-v := np-np-acc-pp-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-begruendung-n := count-noun-le &
+begruendung-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Begründung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -54168,7 +54168,7 @@ bemuehung-inf-n := inf-count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bemuehung-n := count-noun-le &
+bemuehung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Bemühung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -55118,7 +55118,7 @@ berechenbarkeit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-berechnen-pcv13 := np-scomp-nerg-verb-le &
+berechnen-pcv13 := baseline-np-scomp-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "berechn" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -55433,7 +55433,7 @@ bereits-var := intersect-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-bereitschaft-n3 := abstract-common-noun-le &
+bereitschaft-n3 := nc-i-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Bereitschaft" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -56029,7 +56029,7 @@ bergzone-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bericht-n := evidence-count-le &
+bericht-n := nc-p-evidence-le &
  [ MORPH.LIST.FIRST.STEM < "Bericht" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -58059,7 +58059,7 @@ beschliessen-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-beschluss-n := evidence-count-le &
+beschluss-n := nc-i-evidence-le &
  [ MORPH.LIST.FIRST.STEM < "Beschluss" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -60814,7 +60814,7 @@ betreuungsgesetz-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-betrieb-n := count-noun-le &
+betrieb-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Betrieb" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -63062,7 +63062,7 @@ bewusstlosigkeit-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bewusstsein-n := quantity-alternating-noun-le &
+bewusstsein-n := nc-p-quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bewusstsein" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -88184,7 +88184,7 @@ debakel-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-debatte-n := count-noun-le &
+debatte-n := nc-q-count-le &
  [ MORPH.LIST.FIRST.STEM < "Debatte" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -89925,7 +89925,7 @@ denken-var-refl := np-scomp-v2-refl-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-denken-var-s2 := np-scomp-v2-nerg-verb-le &
+denken-var-s2 := baseline-np-scomp-v2-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "denk" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -94936,7 +94936,7 @@ diskursmarker-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-diskussion-n := count-noun-le &
+diskussion-n := nc-q-count-le &
  [ MORPH.LIST.FIRST.STEM < "Diskussion" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -109270,7 +109270,7 @@ einplanen-inf-i-vvfin := subject-control-inf-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-einplanen-s-i-vvfin := np-scomp-nerg-particle-verb-le &
+einplanen-s-i-vvfin := baseline-np-scomp-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "plan" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -110295,7 +110295,7 @@ einsetzen-i-v-2692 := intrans-refl-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-einsicht-n := count-noun-le &
+einsicht-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Einsicht" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -111501,7 +111501,7 @@ einwaehlen := trans-refl-nerg-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-einwaende-n := count-noun-le &
+einwaende-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Einwand" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -114918,7 +114918,7 @@ empfehlenswert-isect-prd := modal-evaluation-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-empfehlung-n := count-noun-le &
+empfehlung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Empfehlung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -117971,7 +117971,7 @@ entscheidend-isect-prd := value-evaluation-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-entscheidung-n := project-content-le &
+entscheidung-n := nc-piq-project-base-le &
  [ MORPH.LIST.FIRST.STEM < "Entscheidung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -122895,7 +122895,7 @@ erlauben-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-erlaubnis-n := count-noun-le &
+erlaubnis-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Erlaubnis" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -126256,7 +126256,7 @@ erwarten-var := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-erwarten_s-var := np-scomp-nerg-verb-le &
+erwarten_s-var := baseline-np-scomp-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "erwart" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -132340,7 +132340,7 @@ faehig-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-faehigkeit-n := count-noun-le &
+faehigkeit-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Fähigkeit" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -141781,7 +141781,7 @@ firewall-n := count-noun-le &
                     MCLASS nclass-10 ],
    TOKENS.+LIST *native-trait-list* ].
 
-firma-n := count-noun-le &
+firma-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Firma" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -146013,7 +146013,7 @@ fordern_s-var := np-scomp-nerg-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-forderung-n := propositional-count-le &
+forderung-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Forderung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -147853,7 +147853,7 @@ fraeulein-ttl := anrede-form-noun-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-frage-n := work-title-host-noun-le &
+frage-n := nc-q-title-le &
  [ MORPH.LIST.FIRST.STEM < "Frage" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -154505,7 +154505,7 @@ funkwelle-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-furcht-n := abstract-common-noun-le &
+furcht-n := nc-pi-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Furcht" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-f,
@@ -158531,7 +158531,7 @@ gedaechtnis-n := count-noun-le &
                     MCLASS nclass-1_-u_+e ],
    TOKENS.+LIST *native-trait-list* ].
 
-gedanke-n := propositional-count-le &
+gedanke-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Gedanke" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -159058,7 +159058,7 @@ gefaess-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-gefahr-n := pnc-alternating-noun-le &
+gefahr-n := nc-pi-nonindividual-noun-base-le &
  [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE [ --STATE-IN +, --DANGER-IN + ] ] &
  [ MORPH.LIST.FIRST.STEM < "Gefahr" >,
    SYNSEM.LKEYS [ --SUBJOPT bool,
@@ -163079,7 +163079,7 @@ genehmigen-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-genehmigung-n := count-noun-le &
+genehmigung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Genehmigung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -167834,7 +167834,7 @@ geselligkeit-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-gesellschaft-n := count-noun-le &
+gesellschaft-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gesellschaft" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -171116,7 +171116,7 @@ gewissermassen-scopal := scopal-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-gewissheit-n := abstract-common-noun-le &
+gewissheit-n := nc-p-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Gewissheit" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -178823,7 +178823,7 @@ grummeln-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-grund-n := process-base-noun-le &
+grund-n := nc-i-process-le &
  [ MORPH.LIST.FIRST.STEM < "Grund" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -193894,7 +193894,7 @@ herstellen-i-v13 := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-hersteller-n := count-noun-le &
+hersteller-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hersteller" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -197770,7 +197770,7 @@ hinwegtroesten-ueber-i-v-4387 := np-np-acc-pp-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-hinweis-n := process-base-noun-le &
+hinweis-n := nc-p-process-le &
  [ MORPH.LIST.FIRST.STEM < "Hinweis" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -200192,7 +200192,7 @@ hoffart-ne := proper-noun-name-le &
                     KEYTAG "Hoffart" ],
    TOKENS.+LIST *native-trait-list* ].
 
-hoffen_dass-var := np-scomp-v2-nerg-verb-le &
+hoffen_dass-var := baseline-np-scomp-v2-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "hoff" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -200248,7 +200248,7 @@ hoffner-ne := proper-noun-name-le &
                     KEYTAG "hoffner" ],
    TOKENS.+LIST *native-trait-list* ].
 
-hoffnung-n := quantity-alternating-noun-le &
+hoffnung-n := nc-pi-quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hoffnung" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -204747,7 +204747,7 @@ ideallinie-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-idee-n := propositional-count-le &
+idee-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Idee" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYREL "_idee_n_rel",
@@ -207162,7 +207162,7 @@ individuum-n := count-noun-le &
                     MCLASS nclass-replace-en ],
    TOKENS.+LIST *native-trait-list* ].
 
-indiz-n := count-noun-le &
+indiz-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Indiz" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -208108,7 +208108,7 @@ informatikneubau-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-information-n := quantity-alternating-noun-le &
+information-n := nc-p-quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Information" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -211536,7 +211536,7 @@ interesse-inf-n := inf-count-noun-le &
                     MCLASS nclass-3_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-interesse-n := mass-noun-le &
+interesse-n := nc-i-mass-le &
  [ MORPH.LIST.FIRST.STEM < "Interesse" >,
    SYNSEM.LKEYS [ KEYAGR c-n-n,
                     KEYREL "_interesse_n_rel",
@@ -238027,7 +238027,7 @@ kontrovers-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-kontroversen-n := count-noun-le &
+kontroversen-n := nc-q-count-le &
  [ MORPH.LIST.FIRST.STEM < "Kontroverse" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -238369,7 +238369,7 @@ konzern-aktivitaet-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-konzern-n := count-noun-le &
+konzern-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Konzern" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -264344,7 +264344,7 @@ luschberger-ne := proper-noun-name-le &
                     KEYTAG "Luschberger" ],
    TOKENS.+LIST *native-trait-list* ].
 
-lust-n := count-noun-le &
+lust-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Lust" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -265353,7 +265353,7 @@ macho-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-macht-n := quantity-alternating-noun-le &
+macht-n := nc-i-quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Macht" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -274806,7 +274806,7 @@ meldepflicht-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-meldung-n := evidence-count-le &
+meldung-n := nc-p-evidence-le &
  [ MORPH.LIST.FIRST.STEM < "Meldung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -281814,7 +281814,7 @@ mitteilen-i-var := ditrans-nerg-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-mitteilung-n := count-noun-le &
+mitteilung-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Mitteilung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -283938,7 +283938,7 @@ moeglicherweise-scopal := scopal-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-moeglichkeit-n := propositional-count-le &
+moeglichkeit-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Möglichkeit" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -286655,7 +286655,7 @@ muedigkeit-n := mass-noun-le &
                     MCLASS nclass-invariant-f-sg ],
    TOKENS.+LIST *native-trait-list* ].
 
-muehe-n := abstract-common-noun-le &
+muehe-n := nc-i-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Mühe" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -288583,7 +288583,7 @@ musée-ne := proper-noun-le &
                     KEYTAG "Musée" ],
    TOKENS.+LIST *native-trait-list* ].
 
-mut-n := quantity-alternating-noun-le &
+mut-n := nc-i-quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mut" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
@@ -291389,7 +291389,7 @@ nachwahl-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-nachweis-n := count-noun-le &
+nachweis-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Nachweis" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -317833,7 +317833,7 @@ pfleiderer-ne := proper-noun-le &
                     KEYTAG "Pfleiderer" ],
    TOKENS.+LIST *native-trait-list* ].
 
-pflicht-n := project-noun-le &
+pflicht-n := nc-i-project-base-le &
  [ MORPH.LIST.FIRST.STEM < "Pflicht" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -320240,7 +320240,7 @@ planen-var-tr := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-planen_s-var := np-scomp-nerg-verb-le &
+planen_s-var := baseline-np-scomp-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "plan" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -328563,7 +328563,7 @@ prognos-ne := proper-noun-le &
                     KEYTAG "Prognos" ],
    TOKENS.+LIST *native-trait-list* ].
 
-prognose-n := evidence-count-le &
+prognose-n := nc-p-evidence-le &
  [ MORPH.LIST.FIRST.STEM < "Prognose" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -335455,7 +335455,7 @@ raszewski-ne := proper-noun-name-le &
                     KEYTAG "Raszewski" ],
    TOKENS.+LIST *native-trait-list* ].
 
-rat-n := count-noun-le &
+rat-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Rat" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -337778,7 +337778,7 @@ recht-dat-adj := adj-np-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-recht-n := count-noun-le &
+recht-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Recht" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -349036,7 +349036,7 @@ rischette-ne := proper-noun-name-le &
                     KEYTAG "rischette" ],
    TOKENS.+LIST *native-trait-list* ].
 
-risiko-n := quantity-alternating-noun-le &
+risiko-n := nc-pi-quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Risiko" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -359429,7 +359429,7 @@ schaetzen-auf-v-5734 := np-np-acc-pp-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-schaetzen_guess-var := np-scomp-v2-nerg-verb-le &
+schaetzen_guess-var := baseline-np-scomp-v2-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "schätz" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -383927,7 +383927,7 @@ sorent-n := proper-noun-le &
                     KEYTAG "sorent" ],
    TOKENS.+LIST *native-trait-list* ].
 
-sorge-n := abstract-common-noun-le &
+sorge-n := nc-pi-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Sorge" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -387319,7 +387319,7 @@ spekulanten-n := count-noun-le &
                     MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
-spekulation-n := count-noun-le &
+spekulation-n := nc-pq-count-le &
  [ MORPH.LIST.FIRST.STEM < "Spekulation" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -425509,7 +425509,7 @@ ueberlegenheit-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ueberlegung-n := count-noun-le &
+ueberlegung-n := nc-iq-count-le &
  [ MORPH.LIST.FIRST.STEM < "Überlegung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -426836,7 +426836,7 @@ ueberzeugt-isect-prd := content-capable-adj-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-ueberzeugung-n := abstract-common-noun-le &
+ueberzeugung-n := nc-p-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Überzeugung" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -433805,7 +433805,7 @@ unfaehig-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unfaehigkeit-n := abstract-common-noun-le &
+unfaehigkeit-n := nc-i-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Unfähigkeit" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -435203,7 +435203,7 @@ ungewiss-adj-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-ungewissheit-n := abstract-common-noun-le &
+ungewissheit-n := nc-q-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Ungewissheit" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -438200,7 +438200,7 @@ unsicher-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unsicherheit-n := abstract-common-noun-le &
+unsicherheit-n := nc-q-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Unsicherheit" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
@@ -439443,7 +439443,7 @@ untern-apprart-prd := def-prd-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-unternehmen-n := count-noun-le &
+unternehmen-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Unternehmen" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -439945,7 +439945,7 @@ unternehmerverband-n := count-noun-le &
                     MCLASS nclass-4 ],
    TOKENS.+LIST *native-trait-list* ].
 
-unternehmung-n := count-noun-le &
+unternehmung-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Unternehmung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -447112,7 +447112,7 @@ verbmobil-nd := proper-noun-name-le &
                     KEYTAG "verbmobil" ],
    TOKENS.+LIST *native-trait-list* ].
 
-verbot-n := count-noun-le &
+verbot-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Verbot" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -447647,7 +447647,7 @@ vercelli-ne := proper-noun-name-le &
                     KEYTAG "Vercelli" ],
    TOKENS.+LIST *native-trait-list* ].
 
-verdacht-n := count-noun-le &
+verdacht-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Verdacht" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-s-m,
@@ -448378,7 +448378,7 @@ vereinbarkeit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-vereinbarung-n := count-noun-le &
+vereinbarung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Vereinbarung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -452732,7 +452732,7 @@ verlag-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-verlag-n := count-noun-le &
+verlag-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verlag" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -454109,7 +454109,7 @@ vermummt-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-vermuten-pcv13 := np-scomp-v2-nerg-verb-le &
+vermuten-pcv13 := baseline-np-scomp-v2-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "vermut" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -454828,7 +454828,7 @@ verpflichten-zu-v123 := np-np-acc-pp-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-verpflichtung-n := count-noun-le &
+verpflichtung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Verpflichtung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -456724,7 +456724,7 @@ versicherung-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-versicherung-n := count-noun-le &
+versicherung-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Versicherung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -457434,7 +457434,7 @@ versprechen-v-7321 := ditrans-nerg-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-versprechen-v-7322 := np-scomp-v2-nerg-verb-le &
+versprechen-v-7322 := baseline-np-scomp-v2-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "versprech" >,
    SYNSEM.LKEYS [ --COMPFORM dass-v2-cf,
                     --COMPOPT -,
@@ -458026,7 +458026,7 @@ verstümmeln-t-v := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-versuch-n := count-noun-le &
+versuch-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Versuch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -458117,7 +458117,7 @@ versuchsteilnehmer-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-versuchung-n := count-noun-le &
+versuchung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Versuchung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -465858,7 +465858,7 @@ vorauslegen-i-v13 := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-voraussagen-dass-i-var := np-scomp-nerg-particle-verb-le &
+voraussagen-dass-i-var := baseline-np-scomp-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "sag" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -467158,7 +467158,7 @@ vorhaben-i-var := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorhaben-n := count-noun-le &
+vorhaben-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Vorhaben" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -467268,7 +467268,7 @@ vorhersagen-i := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorhersagen-scomp := np-scomp-nerg-particle-verb-le &
+vorhersagen-scomp := baseline-np-scomp-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "sag" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
 		  --COMPOPT -,
@@ -467292,7 +467292,7 @@ vorhersehen-i := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorhersehen-scomp := np-scomp-nerg-particle-verb-le &
+vorhersehen-scomp := baseline-np-scomp-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "seh" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
 		  --COMPOPT -,
@@ -468511,7 +468511,7 @@ vorschweben-i-var := trans-theme-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorsehen-dass-i-var := np-scomp-nerg-particle-verb-le &
+vorsehen-dass-i-var := baseline-np-scomp-nerg-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "seh" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -469536,7 +469536,7 @@ vorwiegend-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorwurf-n := propositional-count-le &
+vorwurf-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Vorwurf" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -472198,7 +472198,7 @@ wahrscheinlich-scopal := scopal-adv-le &
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-wahrscheinlichkeit-n := abstract-common-noun-le &
+wahrscheinlichkeit-n := nc-p-abstract-le &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.--SCALAR-THEME + ] &
  [ MORPH.LIST.FIRST.STEM < "Wahrscheinlichkeit" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
@@ -473558,7 +473558,7 @@ warnstreiks-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-warnung-n := count-noun-le &
+warnung-n := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Warnung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -476050,7 +476050,7 @@ weigern_refl-v13 := intrans-refl-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-weigerung-n := count-noun-le &
+weigerung-n := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Weigerung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -483066,7 +483066,7 @@ will-ne := single-person-name-le &
                     KEYTAG "Will" ],
    TOKENS.+LIST *native-trait-list* ].
 
-wille-n := abstract-common-noun-le &
+wille-n := nc-i-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Wille" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
@@ -485552,7 +485552,7 @@ wissen-von-v-7936 := np-np-acc-pp-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-wissen_n-n := abstract-common-noun-le &
+wissen_n-n := nc-p-abstract-le &
  [ MORPH.LIST.FIRST.STEM < "Wissen" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-n,
@@ -487847,7 +487847,7 @@ wollen-vmfin := moechte-modal-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-wollen_s-var := np-scomp-nerg-verb-le &
+wollen_s-var := baseline-np-scomp-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "woll" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -488735,7 +488735,7 @@ wuenschen-tr := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-wuenschen_s-var := np-scomp-nerg-verb-le &
+wuenschen_s-var := baseline-np-scomp-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "wünsch" >,
    SYNSEM.LKEYS [ --COMPFORM dass-cf,
                     --COMPOPT -,
@@ -499796,7 +499796,7 @@ zusaetzlich-isect-prd := adj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-zusage-n := count-noun-le &
+zusage-n := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Zusage" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -502727,7 +502727,7 @@ zweifamilienhaus-n := count-noun-le &
                     MCLASS nclass-4 ],
    TOKENS.+LIST *native-trait-list* ].
 
-zweifel-n := propositional-count-le &
+zweifel-n := nc-pq-count-le &
  [ MORPH.LIST.FIRST.STEM < "Zweifel" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,

@@ -482,8 +482,14 @@ hour-minute-rule :=
 					      LARG #mlbl]!>
 				   ]].
 
+;;; Conversion to a modifier adds no antecedent. Preserve the
+;;; daughter's anchors and their list ends, just as for other unary
+;;; projections. Leaving ACTIVE open would permit bind-anc to invent
+;;; an antecedent for a clause after a time or distance expression.
+measure-mod-anchors := self-less-rule-type & inher-anc-unary.
+
 clocktime-v-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -511,7 +517,7 @@ clocktime-v-mod-rule :=
 
 
 clocktime-n-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -535,7 +541,7 @@ clocktime-n-mod-rule :=
 				HCONS <! !>]].
 
 year-v-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -569,7 +575,7 @@ year-v-mod-rule :=
 
 
 year-n-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -600,7 +606,7 @@ year-n-mod-rule :=
 
 
 month-v-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -627,7 +633,7 @@ month-v-mod-rule :=
 
 
 month-n-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -653,7 +659,7 @@ month-n-mod-rule :=
 
 
 day-v-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -680,7 +686,7 @@ day-v-mod-rule :=
 
 
 day-n-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -725,7 +731,7 @@ traversed-distance-rule := extent-v-mod-rule &
                         --PATH-THEME [ SORT entity, --SCALAR-THEME - ] ] ] ] ] ] ].
 
 extent-v-mod-rule :=
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &
@@ -753,7 +759,7 @@ extent-v-mod-rule :=
 
 time-n-mod-rule :=
                        [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--TIME-COUNT sg ] &
-		       self-less-rule-type &
+		       measure-mod-anchors &
 		       collect-constr-1-liszt &
 		       inher-nonloc &
 		       cle-unary-rule &

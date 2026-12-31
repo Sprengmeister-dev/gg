@@ -62,6 +62,7 @@ preferred_name_trait := native_trait.
 compound_place_trait := native_trait.
 ordinary_native_trait := preferred_name_trait.
 club_native_trait := preferred_name_trait.
+company_native_trait := preferred_name_trait.
 lexical_given_trait := preferred_name_trait.
 bound_family_trait := token_trait.
 

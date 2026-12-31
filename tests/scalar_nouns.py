@@ -3,7 +3,7 @@ from pathlib import Path
 import re
 
 LEXICON = (Path(__file__).resolve().parents[1] / 'lexicon.tdl').read_text(encoding='utf8')
-NOUNS = re.findall(r':= quantity-alternating-noun-le &(?:(?!\n\n)[\s\S])*?STEM < "([^"]+)"', LEXICON)
+NOUNS = re.findall(r':= (?:nc-[piq]+-)?quantity-alternating-noun-le &(?:(?!\n\n)[\s\S])*?STEM < "([^"]+)"', LEXICON)
 assert len(set(NOUNS)) >= 128
 EXPECTED = {
     # The dictionary lookup stem may be lowercase. Test the noun in

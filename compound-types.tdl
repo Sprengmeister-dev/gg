@@ -141,7 +141,7 @@ shared-compound-rule := grammar-rule &
             SYNSEM inflected-noun-synsem &
              [ LEX +, PHRASE -, LEX-COMPLETE +, LKEYS #keys,
                LOC [ CAT #cat, UNIAGR #agr, ANC #anc, ADJUNCTION #adj,
-                     CONT [ MODCONT #mc, KEY #key & reg-nom-rel & [ LBL #lbl ],
+                     CONT [ MODCONT #mc, KEY #key & reg-nom-rel & compound-head-rel & [ LBL #lbl ],
                             HOOK #hook & [ INDEX #head ],
                             RELS [ LIST #rels, LAST #in ], HCONS [ LIST #hcs, LAST #hin ] ] ] ] ] > ].
 

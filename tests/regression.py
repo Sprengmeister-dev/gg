@@ -15,6 +15,7 @@ import news_morphology
 import news_compounds
 import news_combinations
 import news_organizations
+import company_labels
 import postnominal
 import degree_standards
 import proportions
@@ -69,6 +70,7 @@ import number_allomorphy
 import quantity_scope
 import route_labels
 import content_anchors
+import nominal_clauses
 import setting_grounds
 import editorial_frames
 import support_themes
@@ -351,6 +353,7 @@ def main():
     errors.extend(rate_phrases.run(parse, args.ace, args.image))
     errors.extend(adjective_compounds.run(parse, args.ace, args.image))
     errors.extend(content_anchors.run(parse, args.ace, args.image))
+    errors.extend(nominal_clauses.run(parse, args.ace, args.image))
     errors.extend(editorial_frames.run(parse, args.ace, args.image))
     errors.extend(support_themes.run(parse, args.ace, args.image))
     errors.extend(attested_attributes.run(parse, args.ace, args.image))
@@ -367,6 +370,7 @@ def main():
     errors.extend(degree_standards.run(parse, args.ace, args.image))
     errors.extend(postnominal.run(parse, args.ace, args.image))
     errors.extend(news_organizations.run(parse, args.ace, args.image))
+    errors.extend(company_labels.run(parse, args.ace, args.image))
     errors.extend(news_valency.run(parse, args.ace, args.image))
     errors.extend(selected_predication.run(parse, args.ace, args.image))
     errors.extend(news_frames.run(parse, args.ace, args.image))
@@ -484,6 +488,7 @@ def main():
     print(f"Passed {len(rate_phrases.SENTENCES)} rate phrases cases.")
     print(f"Passed {len(adjective_compounds.SENTENCES)} compound properties cases.")
     print(f"Passed {len(content_anchors.SENTENCES)} nominal content cases.")
+    print(f"Passed {len(nominal_clauses.SENTENCES)} nominal clause links.")
     print(f"Passed {len(editorial_frames.SENTENCES)} editorial frames cases.")
     print(f"Passed {len(support_themes.SENTENCES)} support themes cases.")
     print(f"Passed {len(attested_attributes.SENTENCES)} attested attributes cases.")
@@ -500,6 +505,7 @@ def main():
     print(f"Passed {len(degree_standards.SENTENCES)} degree and amount standards.")
     print(f"Passed {len(postnominal.SENTENCES)} postnominal cases.")
     print(f"Passed {len(news_organizations.SENTENCES)} organization name and agreement cases.")
+    print(f"Passed {len(company_labels.SENTENCES)} business labels and fixed names.")
     print(f"Passed {len(news_valency.SENTENCES)} news valency cases.")
     print(f"Passed {len(selected_predication.SENTENCES)} selected predication and reflexive cases.")
     print(f"Passed {len(news_frames.SENTENCES)} frame, PP and active participle cases.")

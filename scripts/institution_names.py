@@ -1,7 +1,7 @@
 """Generate weakly inflected forms of reviewed multiword proper names.
 
-Store one name per paradigm. The first field is the adjective stem, the
-second the noun, the optional third the longer genitive or dative form.
+Store one name per paradigm. One adjective stem (two for STACKED)
+precedes the noun and its optional longer genitive or dative form.
 Each tuple refers to one named entity. No Cartesian product of modifiers
 and heads, no statistical authorization of names at runtime.
 """
@@ -18,6 +18,12 @@ FEMININE = (
     'International Funkausstellung', 'Alt Pinakothek', 'Neu Pinakothek',
     'Frei Universität', 'Bayerisch Staatsregierung', 'Österreichisch Nationalbank',
     'Schweizerisch Nationalbank',
+    'Rot Hilfe', 'Russisch Föderation', 'Kommunistisch Partei',
+    'International Atomenergiebehörde',
+    'International Raumstation', 'Allgemein Zeitung', 'Europäisch Investitionsbank',
+    'Deutsch Bundespost', 'Deutsch Lufthansa',
+    'Bayerisch Landesbank', 'Bayerisch Polizei',
+    'Katholisch Universität', 'Zweit Liga', 'Erst Liga', 'Dritt Liga',
     'Technisch Hochschule', 'Freiwillig Feuerwehr', 'Grün Partei',
     'Letzt Generation', 'Tschechisch Republik',
     'Rheinisch Post', 'Mitteldeutsch Zeitung', 'Evangelisch Kirche',
@@ -34,6 +40,9 @@ MASCULINE = (
     'Nah Osten Ostens', 'Fern Osten Ostens', 'Deutsch Fußball-Bund Fußball-Bundes Fußball-Bunds',
     'Deutsch Bauernverband Bauernverbandes Bauernverbands', 'International Gerichtshof Gerichtshofs Gerichtshofes',
     'Erst Weltkrieg Weltkriegs Weltkrieges', 'Zweit Weltkrieg Weltkriegs Weltkrieges',
+    'Groß Preis Preises', 'Heilig Abend Abends', 'Oberst Gerichtshof Gerichtshofs Gerichtshofes',
+    'Atlantisch Ozean Ozeans', 'Pazifisch Ozean Ozeans',
+    'Indisch Ozean Ozeans', 'National Sicherheitsrat Sicherheitsrats Sicherheitsrates',
     'Kalt Krieg Kriegs Krieges', 'Dreißigjährig Krieg Kriegs Krieges',
 )
 NEUTER = (
@@ -43,16 +52,28 @@ NEUTER = (
     'Rot Kreuz Kreuzes', 'Grün Gewölbe Gewölbes', 'Auswärtig Amt Amts Amtes',
     'Schwarz Meer Meeres Meers', 'Rot Meer Meeres Meers', 'Tot Meer Meeres Meers',
     'Deutsch Patentamt Patentamts Patentamtes', 'Deutsch Museum Museums',
-    'Heilig Land Landes Lands',
+    'Heilig Land Landes Lands', 'Deutsch Rot Kreuz Kreuzes',
+    'Asowsch Meer Meeres Meers', 'Kaspisch Meer Meeres Meers',
+    'Arabisch Meer Meeres Meers',
 )
 PLURAL = (
     'Bayerisch Staatsgemäldesammlungen', 'Vereinigt Staaten', 'Vereint Nationen',
+    'Olympisch Winterspiele Winterspielen', 'Olympisch Sommerspiele Sommerspielen',
+    'Paralympisch Spiele Spielen', 'Vereinigt Arabisch Emirate Emiraten',
     'Olympisch Spiele Spielen', 'Frei Wähler Wählern', 'Britisch Inseln',
 )
 LOCATIONS = {'Vereinigt Staaten', 'Vereinigt Königreich', 'Nah Osten', 'Fern Osten',
              'Schwarz Meer', 'Rot Meer', 'Tot Meer', 'Britisch Inseln', 'Heilig Land',
              'Schwäbisch Alb', 'Iberisch Halbinsel', 'Tschechisch Republik'}
 EVENTS = {'Erst Weltkrieg', 'Zweit Weltkrieg', 'Kalt Krieg', 'Dreißigjährig Krieg'}
+LOCATIONS.update({'Russisch Föderation', 'Vereinigt Arabisch Emirate', 'Atlantisch Ozean',
+                  'Pazifisch Ozean', 'Indisch Ozean', 'Asowsch Meer', 'Kaspisch Meer', 'Arabisch Meer'})
+EVENTS.update({'Olympisch Winterspiele', 'Olympisch Sommerspiele', 'Paralympisch Spiele',
+               'Groß Preis', 'Heilig Abend'})
+COMPANIES = {'Deutsch Bank', 'Deutsch Bahn', 'Deutsch Post', 'Deutsch Telekom', 'Deutsch Börse',
+             'Deutsch Lufthansa', 'Bayerisch Landesbank', 'Deutsch Bundesbahn', 'Deutsch Bundespost'}
+# More than one attributive stem shares a single agreement paradigm.
+STACKED = {'Deutsch Rot Kreuz', 'Vereinigt Arabisch Emirate'}
 CITATION = {'f': 'e', 'm': 'er', 'n': 'es', 'pl': 'e'}
 
 
@@ -81,21 +102,29 @@ def generate():
     keys = set()
     for group, names in [('f', FEMININE), ('m', MASCULINE), ('n', NEUTER), ('pl', PLURAL)]:
         for words in names:
-            stem, head = words.split()[:2]
-            name = stem+CITATION[group]+' '+head
-            key_pair = stem + ' ' + head
+            parts = words.split()
+            n = 2 if ' '.join(parts[:3]) in STACKED else 1
+            stems, head = parts[:n], parts[n]
+            name = ' '.join([stem+CITATION[group] for stem in stems] + [head])
+            key_pair = ' '.join(parts[:n+1])
+            entry = 'declined-company-le' if key_pair in COMPANIES else 'declined-proper-name-le'
             sort = ('geo_location' if key_pair in LOCATIONS else
                     'situation' if key_pair in EVENTS else 'institution')
-            for case, adj, noun in paradigm(group, words):
+            for case, first, noun in paradigm(group, ' '.join(parts[n-1:])):
+                ending = first[len(stems[-1]):]
+                adj = ' '.join(stem+ending for stem in stems)
                 key = re.sub('[^a-z0-9-]', '-', f'org-{adj}-{noun}-{case}'.casefold())
-                assert key not in keys
+                assert key not in keys, key
                 keys.add(key)
                 # Token mapping keeps the hyphen on the left member.
-                parts = noun.split('-')
-                stems = '", "'.join([adj] + [x+'-' for x in parts[:-1]] + parts[-1:])
+                chunks = noun.split('-')
+                surface = '", "'.join(adj.split() + [x+'-' for x in chunks[:-1]] + chunks[-1:])
+                tail = ''
+                if n > 1:
+                    tail = '\n   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,'
                 entries.append(f'''
-{key} := declined-proper-name-le &
- [ MORPH.LIST.FIRST.STEM < "{stems}" >,
+{key} := {entry} &
+ [ MORPH.LIST.FIRST.STEM < "{surface}" >,{tail}
    SYNSEM.LKEYS [ KEYAGR {case}, KEYSORT {sort}, KEYTAG "{name}" ] ].''')
     return '\n'.join(entries)+'\n'
 

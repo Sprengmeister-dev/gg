@@ -235,7 +235,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
-          [ --LENGTH-EDGE bool, --LOAD-EDGE bool, --MEASURE-BOUND bool, --MEASURE-GEN bool, --COUNT-END bool, --SCALE-START bool, --OVERT-COUNT bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --RAISED-AP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
+          [ --LENGTH-EDGE bool, --LOAD-EDGE bool, --MEASURE-BOUND bool, --MEASURE-GEN bool, --COUNT-END bool, --SCALE-START bool, --OVERT-COUNT bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --SPECIFICATION bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --RAISED-AP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,

@@ -393,15 +393,15 @@ h-extra-rel-type := anc-retrieval-rule &
 ;;; Reuse the relative-clause anchor store, including its accessibility
 ;;; restrictions. The lexical predicate must license an elaboration.
 ;;; Adjacent content clauses remain ordinary N-bar complements.
-h-extra-content-type := anc-retrieval-rule & head-first-rule &
+h-extra-nominal-type := anc-retrieval-rule & head-first-rule &
  headed-binary-rule & head-constr-2-rule & inher-nonloc2 &
- head-non-valence-rule-type & inher-ltops & no-commapair-binary-rule-type &
+ head-non-valence-rule-type & inher-ltops &
  [ SYNSEM saturated-anc-to-bind-synsem &
      [ LOC [ CAT [ NO_ADJ #na, EXTRA-POSS s- ],
              ANC anc-to-bind &
                [ SELF <! [ I [ LBL #l, INDEX #x ], _I [ --RELH #l, --RELI #x ],
                            --NOM-PRED std_nom_non_carg_rel &
-                             [ --CONTENT-HOST +, ARG0 #x ] ] !>,
+                             [ ARG0 #x ] ] !>,
                  ACTIVE #active, INERT <! !> ],
              ADJUNCTION modified & unmodifiable, SGF #sgf ],
        V2 #v2, PHRASE +, LEX - ],
@@ -413,11 +413,28 @@ h-extra-content-type := anc-retrieval-rule & head-first-rule &
                 [ LOC [ CAT.HEAD verb-head, ADJUNCTION modifiable,
                         ANC anc-inher & [ SELF <! !>, ACTIVE #active & [ LIST *cons*, LAST *null* ] ],
                         SGF #sgf ], NONLOC contains-no-rel, V2 #v2 ] ],
-   NON-HEAD-DTR [ SYNSEM comp-synsem & saturated-synsem &
-                   [ LOC [ CAT [ HEAD [ CFORM dass-cf, EXTRA + ], NO_ADJ #na ],
-                           CONT.HOOK.LTOP #body ],
-                     NONLOC contains-no-rel, PHRASE +, LEX - ],
+   NON-HEAD-DTR [ SYNSEM saturated-synsem &
+                   [ LOC [ CAT.NO_ADJ #na, CONT.HOOK.LTOP #body ],
+                     NONLOC contains-no-rel, LEX - ],
                   VF -, KEY-ARG + ] ].
+
+h-extra-content-type := h-extra-nominal-type & no-commapair-binary-rule-type &
+ [ SYNSEM.LOC.ANC.SELF.LIST.FIRST.--NOM-PRED.--CONTENT-HOST.--PROPOSITION +,
+   NON-HEAD-DTR.SYNSEM comp-synsem &
+    [ LOC.CAT.HEAD [ CFORM dass-cf, EXTRA + ], PHRASE + ] ].
+
+h-extra-question-type := h-extra-nominal-type & no-commapair-binary-rule-type &
+ [ SYNSEM.LOC.ANC.SELF.LIST.FIRST.--NOM-PRED.--CONTENT-HOST.--QUESTION +,
+   NON-HEAD-DTR.SYNSEM int-clause-synsem &
+    [ LOC.CAT.HEAD.EXTRA +, PHRASE +, --DIRECT-CP - ] ].
+
+;;; The infinitive opens an INFPUNCT dependency. Discharge it with
+;;; the very same pairing constraint as an adjacent argument.
+h-extra-infinitive-type := h-extra-nominal-type &
+ basic-no-commapair-binary-rule-type & argument-comma-pair &
+ [ SYNSEM.LOC.ANC.SELF.LIST.FIRST.--NOM-PRED.--CONTENT-HOST.--INFINITIVE +,
+   NON-HEAD-DTR.SYNSEM complete-comp-inf-verb-synsem &
+    [ LOC.CAT.HEAD.--CLUSTER-ZU -, --DIRECT-CP -, PUNCT.--LEFT_SISTER_RPUNCT.--BARE-ZU - ] ].
 
 inher-anc-binary :=  cle-binary-rule &
 		    [synsem.loc.anc anc-inher-unbound & 
@@ -1515,18 +1532,56 @@ subject-standard := degree-standard-attachment &
 ;;; The implicit situation of comparison is modified by the adverb.
 ;;; No case is assigned to a temporal or spatial point of reference.
 comparative-setting-head := dummy-head.
-comparative-setting-phrase := contiguous-mw-rule & collect-constr-2-liszt &
+comparative-basis-phrase := contiguous-mw-rule & collect-constr-2-liszt &
  [ SYNSEM [ LEX -, PHRASE +, LEX-COMPLETE +, NONLOC contains-no-slash,
             LOC [ CAT.HEAD comparative-setting-head,
                   CONT.HOOK [ INDEX #s, LTOP #l, XARG #degree ] ] ],
-   C-CONT [ RELS <! [ PRED "comparison_event_rel", ARG0 #s & event & [ E no_tam ], LBL #l ],
+   C-CONT [ RELS <! [ PRED "comparison_event_rel", ARG0 #s & event & [ E no_tam ] ],
                     [ PRED _als_p_sel_rel, ARG0 event & [ E no_tam ],
                       ARG1 #degree, ARG2 #s, LBL #l ] !>, HCONS <! !> ],
    ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD als-property-head & [ --PROPERTY-FORM als-property-pform ] ],
-          [ SYNSEM intersect-adv-synsem &
-             [ LEX +, PHRASE -,
-               LOC [ --MOD-CUE.--COMPARISON-CONTEXT +,
-                     CONT [ KEY #adverb & [ LBL #l, ARG1 #s ], RELS <! #adverb !> ] ] ] ] > ].
+          [ SYNSEM.NONLOC contains-no-slash ] > ].
+
+comparative-context-phrase := comparative-basis-phrase &
+ [ C-CONT.RELS.LIST.FIRST [ LBL #l, ARG0 #s ],
+   SYNSEM.LOC.CONT.HOOK.LTOP #l,
+   ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY [ LBL #l, ARG1 #s ] ].
+
+;;; In "als erwartet" the implicit standard falls in the scope
+;;; of a propositional attitude. Keep it distinct from the actual
+;;; event. Only a participle with one unsatisfied declarative slot
+;;; and an unexpressed external argument can supply this reading.
+comparative-attitude-phrase := comparative-basis-phrase &
+ [ SYNSEM.LOC.CONT.HOOK.LTOP #matrix,
+   C-CONT.RELS.LIST.FIRST.LBL #body,
+   ARGS.REST.FIRST perfective-non-fin-lrule &
+     [ SYNSEM coherent-complement-ppp-verb-synsem &
+        [ LOC [ CAT [ HEAD [ AUXF haben-auxf, SUBJ < ref-comp-noun-synsem > ],
+                      VCOMP <>, SUBCAT <! comp-synsem &
+                       [ LOC [ CAT.HEAD.CFORM dass-cf, CONT.HOOK.LTOP #body ] ] !> ],
+                CONT [ KEY [ LBL #matrix, ARG2 #body ],
+                       HOOK.INDEX.--STATE.--DEGREE-BASELINE + ] ] ] ] ].
+
+comparative-setting-phrase := comparative-context-phrase &
+ [ ARGS.REST.FIRST.SYNSEM intersect-adv-synsem &
+    [ LEX +, PHRASE -, LOC [ --MOD-CUE.--COMPARISON-CONTEXT +,
+                             CONT [ KEY #adverb, RELS <! #adverb !> ] ] ] ].
+
+;;; A saturated adjunct PP restricts the implicit comparison event.
+;;; The preposition licenses its own complement and governs its case.
+comparative-frame-phrase := comparative-context-phrase &
+ [ ARGS.REST.FIRST.SYNSEM complete-verb-mod-pp-synsem &
+    [ LEX -, PHRASE +, NONLOC contains-no-slash,
+      LOC [ CAT.HEAD.MOD.LOC.CAT.HEAD verb-head, CONT.KEY.--FRAME-SETTING + ] ] ].
+
+;;; GG also projects bare path lengths as PP-like modifiers. Require
+;;; a preposition with an overt complement, or a calendar period with
+;;; its own overt determiner. A bare amount is no comparison setting.
+comparative-pp-phrase := comparative-frame-phrase &
+ [ ARGS.REST.FIRST h-comp-rule-type ].
+comparative-period-phrase := comparative-frame-phrase &
+ [ ARGS.REST.FIRST time-v-mod-rule &
+    [ ARGS.FIRST det-n1-head-rule-type ] ].
 
 comparative-attachment := degree-standard-attachment &
  [ HEAD-DTR [ MORPH.LIST.FIRST.HEAD amorph-head & [ CPR comp-uninfl ],
@@ -3401,7 +3456,7 @@ nominative-apposition-rule-type := basic-apposition-rule-type &
 enge-apposition-rule-type :=
  [ SYNSEM.LOC.--NOM-CUE.--LABELLED +,
    ARGS < [ SYNSEM.LOC [ --NOM-CUE.--LABELLED -, UNIAGR.PNG.PN #n ] ],
-          [ SYNSEM.LOC.--NOM-CUE.--CLASSIFIER-PN #n ] > ] &
+          [ SYNSEM [ --APPOS-NE +, LOC.--NOM-CUE.--CLASSIFIER-PN #n ] ] > ] &
 			    cas-agree-apposition-rule-type &
 			    appos-nodash-mrs-rule-type &
 			    no-commapair-binary-rule-type &
@@ -3418,26 +3473,38 @@ enge-apposition-rule-type :=
 ;;; Unquoted nominal labels, e.g. zum Thema Bildung. The topic noun
 ;;; retains its determiner slot and case. The label is cited in its
 ;;; unmarked nominative and cannot itself select arguments here.
-nominal-topic-rule := self-less-rule-type & inher-anc-binary &
+nominal-label-rule := self-less-rule-type & inher-anc-binary &
  inher-nonloc2 & head-first-rule & head-constr-2-rule &
  inher-left-sister-pnctpr-binary-rule-type & no-commapair-binary-rule-type &
  [ SYNSEM noun-synsem & [ LEX -, PHRASE +, LOC [ CAT #cat, UNIAGR #agr,
          --NOM-CUE.--LABELLED +, ADJUNCTION #adj ] ],
-   C-CONT [ RELS <! [ PRED "topic_label_rel", LBL #l, ARG0 event & [ E no_tam ],
+   C-CONT [ RELS <! [ LBL #l, ARG0 event & [ E no_tam ],
                        ARG1 #host, ARG2 #topic ],
                     [ PRED "udef_q_rel", ARG0 #topic, RSTR #r ] !>,
             HCONS <! qeq & [ HARG #r, LARG #title ] !> ],
    ARGS < [ SYNSEM count-nbar-synsem &
              [ LEX +, PHRASE -, LEX-COMPLETE +,
                LOC [ CAT #cat & [ SUBCAT <! !> ], UNIAGR #agr & c-s-g, ADJUNCTION #adj,
-                     CONT [ KEY std_nom_non_carg_rel & [ --TOPIC-LABEL + ],
+                     CONT [ KEY std_nom_non_carg_rel,
                             HOOK [ LTOP #l, INDEX #host ] ] ] ],
             SIGNPUNCT.RPUNCT no_punct_min ],
           [ KEY-ARG +, SYNSEM noun-synsem &
-              [ LEX +, PHRASE -, LEX-COMPLETE +, NONLOC contains-no-slash,
+              [ LEX-COMPLETE +, NONLOC contains-no-slash,
                 LOC [ CAT [ SUBCAT <! !>, SPR < det-synsem > ], UNIAGR n-n-g,
-                      CONT [ KEY std_nom_non_carg_rel,
-                             HOOK [ LTOP #title, INDEX #topic ] ] ] ] ] > ].
+                      CONT.HOOK [ LTOP #title, INDEX #topic ] ] ] ] > ].
+
+nominal-topic-rule := nominal-label-rule &
+ [ C-CONT.RELS.LIST.FIRST.PRED "topic_label_rel",
+   ARGS < [ SYNSEM.LOC.CONT.KEY.--TOPIC-LABEL + ],
+          [ SYNSEM [ LEX +, PHRASE -, LOC.CONT.KEY std_nom_non_carg_rel ] ] > ].
+
+;;; das Unternehmen Siemens AG, der Konzern Deutsche Bahn
+;;; Only a registered business name in its citation form or a
+;;; company with a legal form can saturate this naming slot.
+company-label-rule := nominal-label-rule &
+ [ C-CONT.RELS.LIST.FIRST.PRED "appos_rel",
+   ARGS.FIRST.SYNSEM.LOC [ --NOM-CUE.--LABELLED -,
+                           CONT.KEY.--TITLE-HOST corporate-citation ] ].
 
 ;;; A serial designation is a label, not a possessive. The second
 ;;; daughter is the two-part numbered expression in citation form.
@@ -4306,7 +4373,9 @@ pos-es :=
 
 
 
-left-dislocation-rule :=
+;;; The dislocated nominal already provides its own anchor. The
+;;; resumptive construction does not introduce another nominal EP.
+left-dislocation-rule := self-less-rule-type &
 			headed-binary-rule &
 			head-constr-2-rule &
 			inher-nonloc2 &
@@ -4365,7 +4434,7 @@ left-dislocation-rule :=
 				].
 
 
-rc-left-dislocation-rule :=
+rc-left-dislocation-rule := self-less-rule-type &
   inher-anc-binary &
   bin-headed-inher-rule-type & [
   synsem complete-ref-comp-noun-synsem & [
@@ -4865,9 +4934,11 @@ company-form-rule := self-less-rule-type & inher-anc-binary & inher-nonloc2 &
                       ARG1 #org, ARG2 #name ],
                     [ PRED "udef_q_rel", ARG0 #name, RSTR #r ] !>,
             HCONS <! qeq & [ HARG #r, LARG #title ] !> ],
-   ARGS < [ SYNSEM proper-noun-synsem &
-              [ LEX +, PHRASE -, LEX-COMPLETE +, --FREE-NAME +,
-                LOC [ UNIAGR nda-n-g, CONT [ KEY named_ep, HOOK [ LTOP #title, INDEX #name ] ] ] ] ],
+   ;;; A personal name may itself be composed. Its syntax is
+   ;;; that of a bare name, but RELS need not be a singleton.
+   ARGS < [ SYNSEM proper-noun-fak-det-synsem-syn &
+              [ LEX-COMPLETE +, --FREE-NAME +, NONLOC contains-no-slash,
+                LOC [ CAT [ SPR < [ --TITLE-ONLY - ] >, SUBCAT <! !> ], UNIAGR nda-s-g, CONT [ KEY named_ep, HOOK [ LTOP #title, INDEX #name ] ] ] ] ],
           [ KEY-ARG +, SYNSEM noun-synsem &
               [ LEX +, PHRASE -, LEX-COMPLETE +,
                 LOC [ CAT #cat & [ SPR < det-synsem & [ LOC.CAT.HEAD.DEF + ] >, SUBCAT <! !> ],

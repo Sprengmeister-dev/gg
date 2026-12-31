@@ -7,6 +7,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from scripts import combining_forms
 
 POSITIVE = {
+    'Der Strom- sowie Wasserverbrauch steigt.': ('strom', 'wasser', 'verbrauch'),
+    'Die Forschungs- sowie Schulgruppen kommen.': ('forschung', 'schule', 'gruppe'),
+    'Der Garten- und Landschaftsbau wächst.': ('garten', 'landschaft', 'bau'),
+    'Die Wand- und Bodenplatten sind groß.': ('wand', 'boden', 'platte'),
+    'Die Zell- und Gentherapie hilft.': ('zelle', 'gen-n', 'therapie'),
+    'Die Advents- und Weihnachtszeit beginnt.': ('advent', 'weihnachten', 'zeit'),
+    'Die Tages- und Nachtzeit ist wichtig.': ('tag', 'Nacht', 'zeit'),
+    'Der Forschungs- und Erkenntnisstand ist gut.': ('forschung', 'erkenntnis', 'stand'),
+    'Er sieht einen speziellen Lebens- und Arbeitsraum.': ('leben', 'arbeit', 'raum'),
+    'Der Lager- und Arbeitsraum ist groß.': ('lager', 'arbeit', 'raum'),
+    'Die Bedienungs- und Wartungskosten steigen.': ('bedienung', 'Wartung', 'kosten'),
     'Das Finanz- und Wirtschaftsministerium arbeitet.': ('finanzen', 'wirtschaft', 'ministerium'),
     'Die Finanz- und Wirtschaftsminister kommen.': ('finanzen', 'wirtschaft', 'minister'),
     'Der Finanz- und Wirtschaftsminister kommt.': ('finanzen', 'wirtschaft', 'minister'),
@@ -46,6 +57,12 @@ POSITIVE = {
     'Er isst den Apfel- und Kirschkuchen.': ('apfel', 'kirsche', 'kuchen'),
 }
 INVALID = [
+    'Er sieht einem Lebens- und Arbeitsraum.',
+    'Der Lager- und Arbeitsraum sind groß.',
+    'Der Strom- sowie Wasserverbrauch steigen.', 'Der Strom- sowie wasserverbrauch steigt.',
+    'Der Strom- aber Wasserverbrauch steigt.', 'Der Strom- sowie Verbrauch steigt.',
+    'Die Zelle- und Gentherapie hilft.', 'Die Zell- und Gentherapie helfen.',
+    'Die Bedienung- und Wartungskosten steigen.', 'Die Advent- und Weihnachtszeit beginnt.',
     'Er kennt die Maske- und Testpflicht.', 'Die Masken- und testpflicht endet.',
     'Das Kohle- und Gasverbrauch ist hoch.', 'Der Geruch- und Geschmacksverlust ist groß.',
     'Das Strom- und Wasserverbrauch steigt.', 'Der Strom- oder Wasserverbrauch steigen.',
@@ -62,8 +79,8 @@ SENTENCES = [*POSITIVE, *INVALID, *CONTROL]
 
 def linked(row, text):
     left, right, head = POSITIVE[text]
-    conj = 'oder' if ' oder ' in text else 'und'
-    indexes = dict(re.findall(r'"_([^" ]+)_n_rel"<[^>]*> LBL: h\d+ ARG0: (x\d+)', row))
+    conj = re.search(r'- (und|oder|sowie) ', text)[1]
+    indexes = dict(re.findall(r'"_([^" ]+)_n(?:-n)?_rel"<[^>]*> LBL: h\d+ ARG0: (x\d+)', row))
     if not {left, right, head} <= indexes.keys():
         return False
     coord = re.search(fr'"_{conj}_coord_rel"<[^>]*> LBL: h\d+ ARG0: (x\d+) '

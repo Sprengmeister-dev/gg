@@ -1075,7 +1075,7 @@ zorn-emotion-n := abstract-common-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; Independent nominal senses. Preserve clausal and infinitival selectors.
-annahme-n-independent := count-noun-le &
+annahme-n-independent := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Annahme" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_annahme_n_rel",
@@ -1083,7 +1083,7 @@ annahme-n-independent := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ansicht-n-independent := evidence-count-le &
+ansicht-n-independent := nc-p-evidence-le &
  [ MORPH.LIST.FIRST.STEM < "Ansicht" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_ansicht_n_rel",
@@ -1091,7 +1091,7 @@ ansicht-n-independent := evidence-count-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-anstrengung-n-independent := count-noun-le &
+anstrengung-n-independent := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Anstrengung" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_anstrengung_n_rel",
@@ -1163,7 +1163,7 @@ einsichtnahme-n-independent := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-erwartung-n-independent := count-noun-le &
+erwartung-n-independent := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Erwartung" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_erwartung_n_rel",
@@ -1186,7 +1186,7 @@ geiselnahme-n-independent := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-gelegenheit-n-independent := count-noun-le &
+gelegenheit-n-independent := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Gelegenheit" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_gelegenheit_n_rel",
@@ -1242,7 +1242,7 @@ nachteil-n-independent := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-notwendigkeit-n-independent := propositional-count-le &
+notwendigkeit-n-independent := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Notwendigkeit" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_notwendigkeit_n_rel",
@@ -1250,7 +1250,7 @@ notwendigkeit-n-independent := propositional-count-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-option-n-independent := count-noun-le &
+option-n-independent := nc-i-count-le &
  [ MORPH.LIST.FIRST.STEM < "Option" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_option_n_rel",
@@ -1274,7 +1274,7 @@ vermerk-nn-scomp-independent := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-voraussetzung-n-independent := count-noun-le &
+voraussetzung-n-independent := nc-p-count-le &
  [ MORPH.LIST.FIRST.STEM < "Voraussetzung" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
                     KEYREL "_voraussetzung_n_rel",
@@ -3862,7 +3862,7 @@ auf-vorschlag-pnc := pnc-request-le &
  [ SYNSEM.LKEYS.--COMPKEY "_vorschlag_n_rel" ].
 
 ;;; A proposal can occur without a sentential complement.
-vorschlag-nominal := propositional-count-le &
+vorschlag-nominal := nc-pi-count-le &
  [ MORPH.LIST.FIRST.STEM < "Vorschlag" >,
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYSORT communicat_sit,
                   KEYREL "_vorschlag_n_rel", MCLASS nclass-1_+u_+e ],
@@ -8345,6 +8345,8 @@ zeit-zu-content := inf-count-noun-le &
                   KEYSORT time, MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
+sein-question-description := inf-description-le & [ SYNSEM question-description-subj ].
+sein-proposition-description := inf-description-le & [ SYNSEM proposition-description-subj ].
 sein-project-subject := inf-description-le & [ SYNSEM inf-description-subj ].
 sein-project-correlate := inf-description-le & [ SYNSEM inf-description-corr ].
 
@@ -10036,3 +10038,437 @@ ergreifen-partei-support := support-theme-le &
  [ MORPH.LIST.FIRST.STEM < "ergreif" >,
    SYNSEM.LKEYS [ --COMPKEY "_partei_n_rel", KEYREL "_ergreifen_v_partei_rel",
                   MCLASS vclass-irr ] ].
+
+;;; Nominal complements. Preserve the stem, inflection and nominal predicate.
+
+abstimmung-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Abstimmung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_abstimmung_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+angebot-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Angebot" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_angebot_n_rel",
+                  KEYSORT communicat_result_poly, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ankuendigung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ankündigung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_ankündigung_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anlass-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anlass" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_anlass_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_+u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anreiz-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anreiz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_anreiz_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anspruch-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anspruch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_anspruch_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anstrengung-n-independent-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anstrengung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_anstrengung_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+antrag-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Antrag" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_antrag_n_rel",
+                  KEYSORT communicat_info_poly, MCLASS nclass-1_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anzeichen-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Anzeichen" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_anzeichen_n_rel",
+                  KEYSORT anything, MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+appell-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Appell" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_appell_n_rel",
+                  KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+auffassung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Auffassung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_auffassung_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aufforderung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Aufforderung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_aufforderung_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+auflage-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Auflage" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_auflage_n_rel",
+                  KEYSORT abstr_object_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aufruf-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Aufruf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_aufruf_n_rel",
+                  KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+auftrag-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Auftrag" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_auftrag_n_rel",
+                  KEYSORT information_poly, MCLASS nclass-1_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aussicht-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Aussicht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_aussicht_n_rel",
+                  KEYSORT abstract, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bedingung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bedingung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_bedingung_n_rel",
+                  KEYSORT abstract, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+begruendung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Begründung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_begründung_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bereitschaft-n3-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bereitschaft" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_bereitschaft_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bericht-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bericht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_bericht_n_rel",
+                  KEYSORT information_poly, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+beschluss-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Beschluss" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_beschluss_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-1_+u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bewusstsein-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bewusstsein" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_bewusstsein_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+debatte-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Debatte" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_debatte_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+diskussion-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Diskussion" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_diskussion_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+einsicht-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Einsicht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_einsicht_n_rel",
+                  KEYSORT ment_act_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+empfehlung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Empfehlung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_empfehlung_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+entscheidung-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Entscheidung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_entscheidung_n_rel",
+                  KEYSORT situation, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+erkenntnis-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Erkenntnis" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_erkenntnis_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-7_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+forderung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Forderung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_forderung_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+furcht-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Furcht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-f, KEYREL "_furcht_n_rel",
+                  KEYSORT abstract, MCLASS nclass-7_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+furcht-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Furcht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-f, KEYREL "_furcht_n_rel",
+                  KEYSORT abstract, MCLASS nclass-7_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gedanke-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gedanke" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_gedanke_n_rel",
+                  KEYSORT info_content, MCLASS nclass-3 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+genehmigung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Genehmigung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_genehmigung_n_rel",
+                  KEYSORT info_content, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gewissheit-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gewissheit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_gewissheit_n_rel",
+                  KEYSORT property, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hinweis-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hinweis" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_hinweis_n_rel",
+                  KEYSORT info_content, MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+indiz-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Indiz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_indiz_n_rel",
+                  KEYSORT abstract, MCLASS nclass-3 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+information-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Information" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_information_n_rel",
+                  KEYSORT info_content, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kontroversen-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kontroverse" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_kontroverse_n_rel",
+                  KEYSORT anything, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+macht-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Macht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_macht_n_rel",
+                  KEYSORT abstract, MCLASS nclass-7_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+meldung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Meldung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_meldung_n_rel",
+                  KEYSORT communicat_infoc_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+mitteilung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mitteilung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_mitteilung_n_rel",
+                  KEYSORT information_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+muehe-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mühe" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_mühe_n_rel",
+                  KEYSORT abstract, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nachweis-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Nachweis" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_nachweis_n_rel",
+                  KEYSORT anything, MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+prognose-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Prognose" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_prognose_n_rel",
+                  KEYSORT communicat_result_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+rat-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Rat" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_rat_n_rel",
+                  KEYSORT institution, MCLASS nclass-1_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+risiko-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Risiko" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_risiko_n_rel",
+                  KEYSORT abstract, MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+sorge-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Sorge" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_sorge_n_rel",
+                  KEYSORT anything, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+sorge-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Sorge" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_sorge_n_rel",
+                  KEYSORT anything, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+spekulation-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Spekulation" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_spekulation_n_rel",
+                  KEYSORT ment_act_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+spekulation-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Spekulation" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_spekulation_n_rel",
+                  KEYSORT ment_act_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unfaehigkeit-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Unfähigkeit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_unfähigkeit_n_rel",
+                  KEYSORT property, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ungewissheit-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ungewissheit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_ungewissheit_n_rel",
+                  KEYSORT property, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unsicherheit-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Unsicherheit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_unsicherheit_n_rel",
+                  KEYSORT property, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verbot-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Verbot" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_verbot_n_rel",
+                  KEYSORT situation, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verdacht-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Verdacht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m, KEYREL "_verdacht_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verdacht-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Verdacht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m, KEYREL "_verdacht_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vereinbarung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vereinbarung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_vereinbarung_n_rel",
+                  KEYSORT anything, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verpflichtung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Verpflichtung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_verpflichtung_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+versuchung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Versuchung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_versuchung_n_rel",
+                  KEYSORT ment_act_poly, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorhaben-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vorhaben" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_vorhaben_n_rel",
+                  KEYSORT anything, MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorwurf-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vorwurf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_vorwurf_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-1_+u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wahrscheinlichkeit-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wahrscheinlichkeit" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_wahrscheinlichkeit_n_rel",
+                  KEYSORT property, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+warnung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Warnung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_warnung_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+weigerung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Weigerung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_weigerung_n_rel",
+                  KEYSORT action_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wille-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wille" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_wille_n_rel",
+                  KEYSORT property, MCLASS nclass-3-ns ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zusage-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zusage" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_zusage_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zusage-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zusage" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_zusage_n_rel",
+                  KEYSORT communicat_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zweck-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zweck" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_zweck_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zweifel-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Zweifel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_zweifel_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ueberlegung-n-selected-i := inf-count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Überlegung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_überlegung_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ueberlegung-n-selected-q := int-clause-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Überlegung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_überlegung_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ueberzeugung-n-selected-p := scomp-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Überzeugung" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_überzeugung_n_rel",
+                  KEYSORT mental_sit, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].

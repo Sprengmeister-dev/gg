@@ -50,6 +50,9 @@ duration-nbar := measure-n1-head-rule-type &
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+   ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED #pred ] &
+ ;;; A name with its own overt article cannot be a tight naming adjunct.
+ [ SYNSEM.--APPOS-NE - ] &
  [ SYNSEM.LOC.--NOM-CUE.--SET-DOMAIN + ] &
  ;;; SPEC shares the head and content, but not local modification.
  [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--GEN-ATTR #attr,
@@ -278,7 +281,10 @@ np-to-det := np-to-det-rule-type & [ ARGS.FIRST.SYNSEM.--FREE-NAME + ].
 ;;; an elided nominal and an adjacent free abstract argument.
 ;;; Only a Wechselpreposition projects GROUND-COMP to the PP edge.
 ;;; Its use as an adjunct keeps that edge until the next dependent.
+;;; A finite specificational subject on the right takes the postfield
+;;; route. Extraction is independent of local subject attachment.
 h-subj :=
+ [ NON-HEAD-DTR.SYNSEM.--SPECIFICATION - ] &
  [ SYNSEM.LOC.--MOD-CUE.--NUMBER-END #numend,
    HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--NUMBER-END #boundary,
    NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE [ --NUMBER-END #numend, --DURATION-START #boundary ] ] &
@@ -295,6 +301,9 @@ h-ucomp := h-uc-rule-type & [head-dtr.synsem.loc.coord bool,
 
 comparative-standard := comparative-standard-rule-type.
 als-setting := comparative-setting-phrase.
+als-setting-pp := comparative-pp-phrase.
+als-setting-period := comparative-period-phrase.
+als-setting-participle := comparative-attitude-phrase.
 comparative-setting := comparative-setting-rule-type.
 more-setting := more-setting-rule-type.
 less-setting := less-setting-rule-type.

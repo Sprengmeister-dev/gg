@@ -8,6 +8,61 @@ vollständige ACE-Ableitung mit einem der drei Satzstartsymbole und
 strikter Interpunktion. Die automatische Dependenzanalyse dient nur der
 Diagnose. Sie liefert der Grammatik keine Kanten und keine Treffer.
 
+## Arbeitsweise für das 50-Prozent-Ziel
+
+Das Ziel sind mindestens 2.500 vollständige Satzanalysen auf diesen
+5.000 Eingaben. Die größten syntaktischen Fehlerklassen werden gemeinsam
+bearbeitet. Für jede Klasse formulieren wir zuerst eine linguistisch
+begründete Bedingung, erwartete Rollen und minimale Gegenbeispiele.
+Verwandte Änderungen kommen gemeinsam in ein Grammatikabbild.
+
+1. Zuerst laufen die betroffenen Konstruktionen und ihre Nachbarklassen.
+   Die Tests prüfen sowohl die erwünschten Ableitungen und Rollen als
+   auch unzulässige Kasus-, Kongruenz-, Valenz- und Interpunktionsvarianten.
+2. Gezielte Nachläufe auf bisherigen Fehlern und passenden früheren
+   Treffern dienen der Diagnose. Ihre Trefferquote ist keine Korpusmessung.
+   Wir prüfen, ob neue Ableitungen die beabsichtigte Konstruktion nutzen.
+3. Für die Bilanz folgt ein vollständiger Lauf mit unveränderter Auswahl,
+   strikter Interpunktion, den drei Satzstartsymbolen, vier Prozessen,
+   14 Sekunden und je 900 MiB. Wir vergleichen gleiche Satz-IDs, trennen
+   neue Treffer, Verluste und Abbrüche und untersuchen die Verluste.
+   Ein Nachlauf ersetzt keinen Abbruch in der Bilanz.
+
+Eine Beschleunigung der Kompilierung muss die Regelfilter erhalten.
+Bei Änderungen ihrer Berechnung werden die Tabellen gegen die
+Ausgangsfassung geprüft. Ein früheres Grammatikabbild bleibt während
+der Kontrollmessung unverändert.
+
+### Speicher bei den Entwicklungsläufen
+
+Die Worker teilen sich ein Grammatikabbild auf der Platte. Jeder
+ACE-Prozess hat zusätzlich seinen eigenen Satzspeicher. Das Limit von
+900 MiB gilt je Prozess für die Suche. Es begrenzt weder den gesamten
+Arbeitsspeicher des Rechners noch die Summe über alle Worker. Bei
+Speicherdruck reduzieren wir zuerst die Parallelität und kompilieren
+nur ein neues Abbild zur Zeit. Für ältere lokale Versuchsabbilder genügt
+ein verlustfrei komprimiertes Archiv.
+
+Die Auftragswarteschlange enthält höchstens 32 Sätze pro Worker.
+Die Ausgabe bleibt in der Reihenfolge des Korpus. In einer isolierten
+Messung mit Python 3.9, vier Threads und 50.000 synthetischen Aufträgen
+sank der Spitzenwert der von `tracemalloc` erfassten Python-Allokationen
+von 103,65 auf 0,30 MiB. ACE war an diesem Test unbeteiligt.
+Beim Einlesen eines Entwicklungsausschnitts bleiben außerdem nur die
+kleinsten N Sortierschlüssel mit ihren Zeilen im Speicher. Der gesamte
+Datenstrom wird validiert. Bei N = 5.000 sank der gemessene Spitzenwert
+dieses Schritts von 37,33 auf 3,27 MiB. Die beiden vollständigen
+Partitionen sowie die Präfixe mit 1, 5.000 und 50.000 Zeilen stimmten
+bei der Kontrolle in Text, IDs und Reihenfolge mit dem bisherigen
+Verfahren überein.
+
+`scripts/news_coverage.py --report-memory` ergänzt die Konsolenausgabe
+um die Zahl der Zeilen mit ACE-Speicherangabe, deren Mittel und Maximum
+in KiB sowie die Zahl der Eingaben mit Speicherwarnung, Zeitwarnung
+und beiden Warnungen. Fehlende Speicherangaben gehen nicht mit null in
+den Mittelwert ein. Die Zähler betreffen den Satzspeicher von ACE.
+Die JSONL-Datei und die Trefferdefinition bleiben gleich.
+
 ## Was die Häufigkeiten aussagen
 
 Im Arbeitsstand nach den ersten Korrekturen an Nominalreihen und
@@ -2874,3 +2929,271 @@ meldete ACE 137 Speicherabbrüche beim Entpacken und sieben
 Zeitüberschreitungen. Bei 40 Kontrollaufrufen mit einer Lesart
 sank die Summe der Speicherangaben lediglich von 1.997.276 auf
 1.997.142 KiB. Die Änderung wurde daher verworfen.
+
+### Was ein Nomen als Inhalt zulässt
+
+In „Die Frage, ob er kommt, bleibt“ bildet der Fragesatz mit dem Nomen
+eine Konstituente. In „Die Frage bleibt, ob er kommt“ trennt das finite
+Verb beide Teile. Der Kontrast mit „Die Hoffnung bleibt, dass er kommt“
+und „Der Wunsch bleibt, das Buch zu lesen“ motiviert drei unabhängige
+Selektionsmerkmale für Aussagen, Fragen und Infinitive. So kann ein
+Nomen mehrere Formen zulassen, ohne dass die Grammatik für jede Form
+eine neue Lesart des alleinstehenden Nomens anlegt. Die Unterscheidung
+von Satzattribut und Satzglied folgt den
+[IDS-Beispielen zu Attributsätzen](https://grammis.ids-mannheim.de/systematische-grammatik/1114).
+Die lexikalische Reichweite ist eine überprüfbare Hypothese dieser GG.
+
+* Bei direkter Nachbarschaft selektiert ein valenzhaltiges Nomen seinen
+  Satz über SUBCAT. Die 72 ergänzten Rahmen verteilen sich auf 37
+  Infinitivgruppen, 25 Aussagen und zehn indirekte Fragen. Die
+  Flexionsklasse bleibt die des jeweiligen Nomens.
+* Im Nachfeld nutzt die Grammatik die bereits für Relativsätze
+  vorhandene nichtlokale Abhängigkeit. Die Trennung von Speicherung
+  und Bindung orientiert sich an
+  [Keller 1995](https://aclanthology.org/E95-1045/). Das Nomen muss noch
+  zugänglich sein. Seine Relation trägt das passende positive Merkmal.
+  Die Relation `nominal_content_rel` teilt ihr Label mit dem Nomen,
+  ARG1 mit dessen Referenten und ARG2 mit dem Label des nachgetragenen
+  Inhalts. Für Infinitive wird dieselbe Kommapaarung wie bei einem
+  lokalen Argument abgearbeitet. Eine beliebige Pause reicht nicht aus.
+* „Die Frage ist, ob er kommt“ spezifiziert den Inhalt bereits über die
+  Kopula. Die Analyse orientiert sich am vorhandenen GG-Muster für
+  „Der Plan ist, das Haus zu verkaufen“. Sie lässt auch den Satz im
+  Vorfeld zu. Zur Unterscheidung von Spezifikation und Gleichsetzung
+  siehe [Specification, equation, and agreement in copular sentences](https://www.cambridge.org/core/journals/canadian-journal-of-linguistics-revue-canadienne-de-linguistique/article/abs/specification-equation-and-agreement-in-copular-sentences/823F348685E61CB298952A9749802F66).
+  Die grammatische Zuordnung als Satzsubjekt ist eine Entscheidung in
+  dieser Implementierung. Sie ist auf singularische Beschreibungen
+  begrenzt.
+
+Die [Auszählung](../scripts/nominal_clause_evidence.py) der vier
+Trainingsdateien der [UD German HDT](https://github.com/UniversalDependencies/UD_German-HDT/tree/r2.17)
+ergibt 2.660 unmittelbar von Nomen abhängige xcomp-Kanten mit *zu*,
+1.054 ccomp-Kanten mit *dass* und 189 mit *ob*. Das sind Kanten vor
+Deduplizierung. Andere UD-Relationen erscheinen im Bericht getrennt.
+Daraus folgt weder ein bestimmter Kontrolltyp noch die Zulässigkeit
+einer Extraposition. Die Zuordnung erfolgte von Hand. Die Grammatik
+benötigt zur Laufzeit keine Dependenzanalyse.
+
+Die [Kontrollen](../tests/nominal_clauses.py) folgen den Referenten
+und Satzlabels. Bei „Die Bereitschaft, das Buch zu lesen, ist wichtig“
+muss das Buch allein das Objekt von *lesen* sein. Die bereits mögliche
+Lesart als asyndetische Aufzählung ist kein Beleg für diesen Anschluss.
+Sie bleibt als konkurrierende Analyse erhalten, weil auch echte
+Aufzählungen im Vorfeld einer Infinitivgruppe vorkommen können.
+
+### Die implizite Vergleichssituation
+
+„Er läuft schneller als vor einem Jahr“ vergleicht zwei Situationen.
+Die bestehende Analyse von „schneller als gestern“ lässt sich dafür
+erweitern. Die Präposition regiert den Kasus ihrer Ergänzung. Die
+fertige Angabe modifiziert die durch `comparison_event_rel` eingeführte
+Situation. Bei „schneller als erwartet“ steht deren Label stattdessen
+im Skopus von *erwarten*. Wer diese Erwartung hatte, bleibt offen.
+Der Ansatz ist eine kompakte semantische Rekonstruktion. Er leitet
+keinen vollständigen getilgten Satz ab. Zur theoretischen Alternative
+mit syntaktischer Ellipse siehe
+[Lechner 2001, Reduced and Phrasal Comparatives](https://amor.cms.hu-berlin.de/~h2816i3x/Lehre/2004_HS_Graduierung/Lechner_2001_Comparatives.pdf).
+
+Die rechte Phrase verlangt weiterhin einen realisierten Komparativ
+oder eine vergleichende Mengenangabe. Der reduzierte verbale Standard
+verlangt ein Partizip mit offenem propositionalem Argument und eine
+Lesart, die eine Erwartung, Schätzung oder Zielvorstellung ausdrückt.
+Allein der semantische Typ eines mentalen Vorgangs würde zum Beispiel
+auch „schneller als vergessen“ zulassen. Die
+[Vergleichsproben](../tests/degree_standards.py) prüfen den Skopus,
+die gemeinsame Vergleichsgröße, die Rektion und die Abgrenzung zu
+Rollenangaben und finiten Vergleichssätzen.
+
+### Schnellere Entwicklungsdurchläufe
+
+[news_contrasts.py](../scripts/news_contrasts.py) verwendet die unveränderte
+Reihenfolge der 5.000 Entwicklungssätze und prüft die Satz-IDs und den
+Startsymbolmodus des vollständigen Referenzlaufs. Je Kontext wählt es
+getrennt frühere Treffer, Nullanalysen und Wortlücken. Eine Zeile kann
+mehrere Suchbedingungen erfüllen und wird dann einmal analysiert. Die
+Suchbedingungen sind Hinweise auf mögliche Konstruktionen. Über die
+tatsächliche Struktur entscheidet die Inspektion der Ableitung. Frühere
+Ressourcenabbrüche bleiben der vollständigen Messung vorbehalten.
+
+```sh
+python3 scripts/news_contrasts.py "$archive" "$image" "$reference" "$report" \
+    names shared comparison content --ace "$ace" --per-status 20
+```
+
+Beim Grammatikbau können vier ACE-Prozesse die Kompatibilität von Regeln
+parallel prüfen. In einem Vergleich mit demselben Quellstand stimmten
+alle 92.172.960 Zellen der zehn Regeltabellen für 3.036 Regeln überein.
+Die von ACE vor dem Schreiben des Abbilds gemeldete Zeit fiel von 208
+auf 72 Sekunden. Die Systemlast war unterschiedlich. Der Vergleich
+belegt die Gleichheit der Tabellen für diesen Stand. Er erlaubt keine
+allgemeine Aussage über den Beschleunigungsfaktor oder die Parsezeit.
+Auf die Wiederverwendung gespeicherter Filter bei geänderten Typen
+verzichten wir, weil eine Typänderung die Vereinbarkeit zweier im
+Wortlaut unveränderter Regeln betreffen kann.
+
+Für die Konstruktionstests fasst [focused.py](../tests/focused.py)
+die einschlägigen Module der Regression zusammen. Überschneidungen
+zwischen den Gruppen werden nur einmal ausgeführt. Beispielsweise prüft
+der folgende Aufruf auch die Wechselwirkungen zwischen Zeitangaben
+und nachgestellten Inhaltssätzen.
+
+```sh
+python3 tests/focused.py "$image" time content comparison shared names \
+    --ace "$ace" --workers 2
+```
+
+### Der Bezug von Namen und Rechtsformen
+
+Die Unterscheidung zwischen [Eigennamen](https://grammis.ids-mannheim.de/systematische-grammatik/2243)
+und der [Apposition](https://grammis.ids-mannheim.de/systematische-grammatik/1676)
+motiviert drei getrennte Beiträge. In *dem Unternehmen Peter Müller AG*
+trägt *Unternehmen* den Dativ und bestimmt den Artikel. Die an den Namen
+angeschlossene Rechtsform *AG* ist selbst feminin. Die beiden Wörter
+*Peter Müller* gehören gemeinsam zum Namen. Die
+[Regression](../tests/company_labels.py) prüft beide Appositionsrelationen
+und den Bezug des Vornamens auf den Familiennamen in der MRS.
+Eine bereits benannte Firma darf dabei keinen weiteren Namen aufnehmen.
+Die enge Benennung sieht keinen zweiten frei ergänzten Artikel vor.
+
+Bei *dem Konzern Deutsche Bahn* steht die Bezeichnung in ihrer
+Nennform, während bei *der Deutschen Bahn* das Adjektiv flektiert.
+Die Konstruktion mit einem Gattungsnamen ist auf elf klassifizierende
+Substantive und auf Firmennamen mit Rechtsform oder entsprechendem
+Lexikoneintrag beschränkt. Für *Deutsches Rotes Kreuz* und
+*Vereinigte Arabische Emirate* erzeugt [institution_names.py](../scripts/institution_names.py)
+beide Adjektivformen mit derselben Endung. Maßgeblich für die
+Schreibung ist die [Regelung zu mehrteiligen Namen](https://grammis.ids-mannheim.de/rechtschreibung/6195).
+[fixed_names.py](../scripts/fixed_names.py) prüft bei 39 festen
+Namen mindestens drei verschiedene Belegzeilen im Nachrichtenjahrgang
+2022. Artikel, Genus, Numerus und Bedeutungsklasse sind redaktionelle
+Zuordnungen. Eine Häufigkeit allein liefert keine dieser Angaben.
+
+### Koordination unter einem gemeinsamen Kompositionskopf
+
+Die [Regelung zum Ergänzungsstrich](https://grammis.ids-mannheim.de/rechtschreibung/6213)
+motiviert die Verbindung getrennter Wortbestandteile. Die GG verwendet
+für *Strom- sowie Wasserverbrauch* dieselbe Konstruktion wie für *und*
+und *oder*. Die Konjunktion steuert ihre eigene Relation bei. Das
+flektierte Grundwort steuert Kasus und Numerus. Die gebundenen Formen
+erhalten keine zusätzliche selbständige Verwendung. *Zell-* und
+*Bedienungs-* verweisen auf *Zelle* und *Bedienung*. Die im Lexikon
+vorhandene Lesart von *Stand* als Familienname soll bei *Forschungs-
+und Erkenntnisstand* keinen zweiten Kompositionskopf liefern.
+
+### Zwischenmessung vor den Namens- und Ankerkorrekturen
+
+Im 5.000er-Lauf vom 31. Dezember mit nominalen Inhaltssätzen und
+Vergleichsangaben stieg die Zahl der Ableitungen von 2.245 auf 2.249
+(44,98 Prozent). 2.167 Zeilen hatten keine Ableitung, 425 eine Wortlücke
+und 159 einen Abbruch. Die Dauer betrug 21 Minuten und 29 Sekunden.
+Während des Laufs wurde auch kompiliert. Sechs frühere Treffer liefen an
+Ressourcengrenzen. Beim einzelnen Nachlauf gelangen 17093, 26047 und
+1095. Bei 96303, 46480 und 88513 meldete ACE ein Speicherlimit. Diese
+Nachläufe ändern die Messung nicht.
+
+Alle zehn hinzugekommenen Treffer waren zuvor Nullanalysen. Zwei davon
+enthielten eine fehlerhafte Bindung. In der jeweiligen ersten Ableitung
+stand ein *wie*-Satz als Frageinhalt eines nominalen Referenten, den
+keine nominale Relation einführte. Der Prozentwert beschreibt deshalb
+nur die Existenz einer Ableitung im Zwischenstand. Er ist weder eine
+Präzisionsmessung noch der Wert des korrigierten Abbilds.
+
+### Ein Inhaltssatz braucht ein tatsächlich eingeführtes Bezugswort
+
+Die Minimalkontraste *Er schläft 2023, ob er kommt* und *Die Frage
+bleibt 2023 offen, ob er kommt* isolieren den Mechanismus. Nur im zweiten
+Fall gibt es ein Nomen, das einen Frageinhalt zulässt. Beim Übergang
+zur Zeitangabe hatte die GG das Ende der Liste möglicher Bezugswörter
+offengelassen. Jede der drei Positionen der Bindungsregeln konnte
+dadurch einen neuen, semantisch ungebundenen Referenten erhalten.
+
+Zehn Regeln für Kalender-, Uhrzeit- und Maßangaben übernehmen jetzt
+die vorhandenen Anker mit ihren Listengrenzen. Bei der Linksversetzung
+bringt die nominale Tochter ihren eigenen Anker mit. Der resumptive
+Ausdruck führt keinen zusätzlichen ein. Im [Kontrasttest](../tests/nominal_clauses.py)
+verlangen wir die Identität von nominalem Index, Label und Bezug auf
+den Inhalt. Die [Kompositionsprobe](../tests/shared_compounds.py)
+kontrolliert zusätzlich die Verknüpfung beider Erstglieder mit dem
+Grundwort. Bei den zehn zuvor neuen Korpustreffer-Zeilen gelangen nach
+diesen und den Namensänderungen noch acht Analysen. Von den beiden
+fraglichen Fällen blieb einer ohne Analyse, der andere erreichte beim
+Entpacken die Speichergrenze. Die vollständige Satzanalyse für diese
+beiden Verwendungen von *wie* bleibt offen.
+
+### Messung nach den Namens- und Ankerkorrekturen
+
+Im vollständigen Lauf am 31. Dezember wurden 2.254 von 5.000
+Entwicklungssätzen analysiert (45,08 Prozent). 2.163 Zeilen ergaben
+keine Analyse, 425 eine lexikalische Lücke und 158 einen
+Ressourcenabbruch. Bis 50 Prozent fehlen 246 weitere Treffer.
+Der Lauf verwendete noch die bisherige ACE-Version mit verzögertem
+Aufbau aktiver Kanten, vier Workern, 14 Sekunden und 900 MiB.
+
+| Vergleichsstand | dort erfolgreich | neu erfolgreich | jetzt ohne Analyse | jetzt am Limit |
+|---|---:|---:|---:|---:|
+| GG `ea9f579` | 2.245 | 18 | 4 | 5 |
+| Zwischenstand vor den Namens- und Ankerkorrekturen | 2.249 | 11 | 4 | 2 |
+
+Die früheren Treffer verdienen eine Prüfung der Ableitungen. Bei
+ID 47734 erschien *Novum* als Name in einer engen Apposition zu
+*Wildgehege*. Bei 14293 ergänzte die frühere Analyse die unvollständige
+Ortsreihe um den Klammerzusatz und behandelte *alle* als Singular.
+Bei 19527 ließ sich die problematische Lesart auf *die Hilfsorganisation
+SOS Méditerranée* reduzieren. Die frühere Ableitung verwendete *SOS*
+als possessiven Determinierer mit `poss_rel`. Die korrekte mehrteilige
+Bezeichnung bleibt eine Lücke. Bei 26047 scheiterte die Kombination
+einer Koordination zitierter Ausdrücke mit *Lebens- und Arbeitsraum*
+auch im separaten Lauf mit 45 Sekunden.
+
+Eine getrennte Diagnose mit der speichersparenden ACE-Fassung,
+demselben Grammatikabbild und einem Worker lieferte für drei der fünf
+gegenüber `ea9f579` neu abgebrochenen Sätze wieder eine Analyse
+(96303, 97430, 88513). 17093 erreichte das Zeitlimit, 46480 das
+Speicherlimit. Bei 45 Sekunden gelang auch 17093. Diese Beobachtungen
+gehen nicht in die 2.254 Treffer ein. Ein eigener vollständiger Lauf
+ist für die Bilanz der optimierten Laufzeitumgebung erforderlich.
+
+### Gemeinsames Grundwort bei Raumnomina
+
+Bei 26047 genügte die Reduktion auf *Er sieht einen Lebens- und
+Arbeitsraum*. Die drei koordinierten Zitate waren dafür unerheblich.
+Die Beschränkung auf `non_carg_rel` schloss neben Eigennamen auch die
+für *Raum* verwendete Relation `enum_nom_rel` aus. Wie bei der
+gewöhnlichen Komposition verlangt die Regel jetzt `compound-head-rel`
+zusammen mit `reg-nom-rel`. Damit sind die beiden zulässigen Typen
+abgedeckt, die Relation `named_ep` bleibt ausgeschlossen.
+Die 180 Tests für geteilte Grundwörter, Kompositionsgrenzen und
+Nachrichtenkomposita enthalten auch Kasus- und Kongruenzkontraste.
+Im Einzellauf ergab 26047 nach 10,06 Sekunden eine Satzanalyse mit
+beiden Erstgliedern und einem gemeinsamen Grundwort.
+
+### Vollständiger Entwicklungslauf mit der Speicheroptimierung
+
+Am 31. Dezember von 23:09 bis 23:28 liefen dieselben 5.000 Eingaben in
+derselben Reihenfolge mit vier Workern, Satzwurzeln, strikter Interpunktion,
+14 Sekunden und 900 MiB je Suchphase. Die einzige Grammatikänderung
+seit dem vorigen Lauf betraf das gemeinsame Grundwort. Der Lauf
+ergab **2.271 vollständige Analysen (45,42 Prozent)**. Es fehlen 229
+weitere Treffer bis zum Ziel.
+
+| Vorher | jetzt analysiert | ohne Analyse | lexikalische Lücke | Abbruch |
+|---|---:|---:|---:|---:|
+| analysiert | 2.254 | 0 | 0 | 0 |
+| ohne Analyse | 1 | 2.162 | 0 | 0 |
+| lexikalische Lücke | 0 | 0 | 425 | 0 |
+| Abbruch | 16 | 16 | 0 | 126 |
+
+Der einzige Übergang von einer abgeschlossenen erfolglosen Suche
+zu einer Analyse ist ID 26047. Die Abbrüche sanken von 158 auf 126
+(−20,3 Prozent). Von den verbleibenden 126 meldeten 113 ein
+Speicherlimit und 13 ein Zeitlimit. Bei 4.575 Speicherangaben betrug
+das Mittel 134.138 KiB, der Höchstwert 924.144 KiB. ACE kontrolliert
+das Limit an bestimmten Stellen der Suche. Bis zur nächsten Kontrolle
+kann der Satzspeicher den eingestellten Wert etwas überschreiten.
+Die Auslastung des Rechners kann insbesondere die Zeitabbrüche verändern.
+
+Gegenüber GG `ea9f579` gab es 30 neue und vier verlorene Treffer.
+Die drei beschriebenen fragwürdigen Ableitungen (47734, 14293, 19527)
+bleiben ohne Analyse, ID 46480 erreicht weiter das Ressourcenlimit.
+Gezählt werden Eingaben mit mindestens einer Ableitung. Ob die Analyse
+linguistisch zutrifft, geht aus der Trefferquote allein nicht hervor.

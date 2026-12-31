@@ -130,6 +130,7 @@
 :include "news-attributes.tdl".
 :include "compound-properties.tdl".
 :include "institution-names.tdl".
+:include "fixed-names.tdl".
 :include "family-names.tdl".
 :include "corroborated-names.tdl".
 :include "name-homographs.tdl".

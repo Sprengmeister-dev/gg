@@ -6,7 +6,7 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 # Additional combining forms for the coordination construction only.
 EXTRA = dict(erdbeer='erdbeere', kirsch='kirsche', öl='öl', gas='gas', sach='sache', konsum='konsum',
-             alkohol='alkohol', abend='Abend', präsidentschafts='Präsidentschaft',
+             alkohol='alkohol', abend='Abend', nacht='Nacht', präsidentschafts='Präsidentschaft',
              senioren='senior', rettungs='rettung', design='design', hobby='hobby')
 
 
@@ -34,7 +34,7 @@ def inventory():
     predicates = {base: set() for base in COMPLEX}
     lexicon = (ROOT / 'lexicon.tdl').read_text(encoding='utf8')
     entries = set(re.findall(
-        r'(?m)^\S+ := (?:[\w-]*noun-le|evidence-(?:content|count)-le|topic-classifier-le) &\n \[ MORPH.LIST.FIRST.STEM < "([A-Za-zÄÖÜäöüß][a-zäöüß]+)" >,\n'
+        r'(?m)^\S+ := (?:[\w-]*noun-le|holiday-le|evidence-(?:content|count)-le|topic-classifier-le|nc-[piq]+-(?:count|abstract|evidence|mass|process|title|nonindividual-noun-base)-le) &\n \[ (?:SYNSEM.LOC.ADJUNCTION unmodified,\n   )?MORPH.LIST.FIRST.STEM < "([A-Za-zÄÖÜäöüß][a-zäöüß]+)" >,\n'
         r'(?: [^\n]+\n){0,3}? +KEYREL "(_[^"]+_n_rel)"', lexicon))
     for stem, pred in entries:
         if stem.lower() in predicates:
@@ -67,7 +67,7 @@ shared_compound_tmr := token_mapping_rule &
 [ +CONTEXT < [ +FORM ^(PART)-$, +TRAIT native_trait,
                +CLASS alphanumeric & [ +CASE capitalized+lower ],
                +ID #i1, +FROM #f1, +TO #t1, +CARG #l ],
-             [ +FORM ^(?:und|oder)$, +CLASS alphabetic & [ +CASE non_capitalized+lower ] ],
+             [ +FORM ^(?:und|oder|sowie)$, +CLASS alphabetic & [ +CASE non_capitalized+lower ] ],
              [ +FORM ^(PART)([[:lower:]]{3,}[[:punct:]]*)$, +TRAIT native_trait,
                +CLASS #c & alphabetic & [ +CASE capitalized+ordinary ],
                +ID #i, +FROM #f, +TO #t, +CARG #r, +PRED #p ] >,

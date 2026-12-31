@@ -87,7 +87,7 @@ def check(rows):
 def inventory(parse, ace, image):
     for source in {r['source'] for r in ENTRIES}:
         text = (ROOT / (source + '.tdl')).read_text(encoding='utf8')
-        actual = re.findall(r'(?m)^\S+ := abstract-common-noun-le &\n'
+        actual = re.findall(r'(?m)^\S+ := (?:abstract-common-noun|nc-[piq]+-abstract)-le &\n'
                             r'(?:(?!\n\n)[\s\S])*?KEYREL "([^"]+)"', text)
         expected = [r['predicate'] for r in ENTRIES if r['source'] == source]
         if sorted(actual) != sorted(expected):

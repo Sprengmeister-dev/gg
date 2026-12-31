@@ -58,7 +58,8 @@ secondary-state := *avm* &
     [ --PATH-OK bool, --FREE-DISTANCE bool, --TRAVERSED bool, --RESULT-PATH bool, --PATH-THEME *top*, --PRESENTED-VALUE bool, --STATE-HOLDER individual,
       --STATE-REQ bool,
       --STATE-OK bool,
-      --COP-REQ bool, --COP-OK bool, --COGNITIVE-ADJ bool, --THEME-STATE bool, --ASSERTED-CONTENT bool ].
+      --COP-REQ bool, --COP-OK bool, --COGNITIVE-ADJ bool, --THEME-STATE bool, --ASSERTED-CONTENT bool,
+      --DEGREE-BASELINE bool ].
 
 ;;; A sport result identifies one state of the event. Only score
 ;;; modifiers record the source of this state.
@@ -416,10 +417,24 @@ std-day-rel := non_carg_rel & day_rel.
 ;;; without the punctuation of an independent reporting construction.
 citation-selection := *avm*.
 no-citation := citation-selection.
+corporate-citation := citation-selection.
 nominal-citation := citation-selection.
 name-citation := nominal-citation.
 work-citation := nominal-citation.
-non_carg_rel := compound-head-rel & [ --EVIDENCE-NOUN bool, --SPECIFIES-PLAN bool, --TOPIC-LABEL bool, --TITLE-HOST citation-selection, --CONTENT-HOST bool ].
+;;; Nominal complements are independently licensed. The anchor
+;;; carries the same head predicate that was introduced inside the NP.
+noun-continuations := *avm* &
+ [ --PROPOSITION bool, --INFINITIVE bool, --QUESTION bool ].
+nc-none := noun-continuations & [ --PROPOSITION -, --INFINITIVE -, --QUESTION - ].
+nc-p := noun-continuations & [ --PROPOSITION +, --INFINITIVE -, --QUESTION - ].
+nc-i := noun-continuations & [ --PROPOSITION -, --INFINITIVE +, --QUESTION - ].
+nc-q := noun-continuations & [ --PROPOSITION -, --INFINITIVE -, --QUESTION + ].
+nc-pi := noun-continuations & [ --PROPOSITION +, --INFINITIVE +, --QUESTION - ].
+nc-pq := noun-continuations & [ --PROPOSITION +, --INFINITIVE -, --QUESTION + ].
+nc-iq := noun-continuations & [ --PROPOSITION -, --INFINITIVE +, --QUESTION + ].
+nc-piq := noun-continuations & [ --PROPOSITION +, --INFINITIVE +, --QUESTION + ].
+
+non_carg_rel := compound-head-rel & [ --EVIDENCE-NOUN bool, --SPECIFIES-PLAN bool, --TOPIC-LABEL bool, --TITLE-HOST citation-selection, --CONTENT-HOST noun-continuations ].
 ; & *carg-type* & [carg bool].
 
 named_day_rel := day_rel & carg-type &

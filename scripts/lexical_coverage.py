@@ -4,7 +4,9 @@ Each gap is the first reported by ACE in a sentence. The JSONL output
 contains sentence IDs instead of redistributing the corpus.
 """
 import argparse
+from collections import deque
 from concurrent.futures import ThreadPoolExecutor
+from itertools import islice
 import json
 import os
 from pathlib import Path
@@ -13,12 +15,32 @@ import re
 import subprocess
 from threading import local
 
+MEMORY_WARNING = re.compile('too much RAM|RAM limit|memory limit|exhausted|out of memory', re.I)
+TIME_WARNING = re.compile('taking too long|out of time', re.I)
+
 
 def corpus(path):
     for block in path.read_text(encoding="utf8").strip().split("\n\n"):
         metadata = dict(line[2:].split(" = ",1) for line in block.splitlines()
                         if line.startswith("# ") and " = " in line)
         yield metadata["sent_id"], metadata["text"]
+
+
+def ordered_results(pool, parse, jobs, window):
+    """Keep enough work behind a slow sentence without queueing the corpus."""
+    if window < 1:
+        raise ValueError('Expected a positive submission window')
+    jobs = iter(jobs)
+    pending = deque(pool.submit(parse, job) for job in islice(jobs, window))
+    try:
+        while pending:
+            yield pending.popleft().result()
+            for job in jobs:
+                pending.append(pool.submit(parse, job))
+                break
+    finally:
+        for future in pending:
+            future.cancel()
 
 
 def measure(args, jobs, observe=None, *, forest=False, roots=None):
@@ -61,7 +83,7 @@ def measure(args, jobs, observe=None, *, forest=False, roots=None):
             return dict(id=key, status="lex", position=int(missing[1]), form=missing[2])
         if "NOTE: 1 readings" in status:
             return dict(id=key,status="ok")
-        if re.search("taking too long|RAM limit|memory limit|exhausted|out of memory", status, re.I):
+        if TIME_WARNING.search(status) or MEMORY_WARNING.search(status):
             return dict(id=key,status="limit")
         if "NOTE: 0 readings" not in status:
             raise RuntimeError(f"Unclassified result at {key}: {status[-300:]}")
@@ -69,7 +91,7 @@ def measure(args, jobs, observe=None, *, forest=False, roots=None):
 
     try:
         with ThreadPoolExecutor(args.workers) as pool:
-            yield from pool.map(parse, jobs)
+            yield from ordered_results(pool, parse, jobs, 32 * args.workers)
     finally:
         for process in processes:
             process.stdin.close()

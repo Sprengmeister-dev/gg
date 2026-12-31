@@ -14,11 +14,11 @@ FRAMES = {
 }
 FORMS = {}
 for block in (ROOT/'institution-names.tdl').read_text(encoding='utf8').split('\n\n')[1:]:
-    first, last = re.search(r'STEM < "(.*?)", "(.*?)" >', block).groups()
-    last = last.replace('", "', '')
+    tokens = re.search(r'STEM < "(.*?)" >', block)[1].split('", "')
+    surface = ' '.join(tokens).replace('- ', '-')
     case = re.search(r'KEYAGR (.*?),', block)[1]
     name = re.search(r'KEYTAG "([^"]+)"', block)[1]
-    FORMS[FRAMES[case].format(first+' '+last)] = name
+    FORMS[FRAMES[case].format(surface)] = name
 EXTRA = {
     'Er hilft dem Deutschen Bundestag.': 'Deutscher Bundestag',
     'Er arbeitet bei der Deutschen Bank.': 'Deutsche Bank',

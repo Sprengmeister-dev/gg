@@ -10,6 +10,8 @@
 h-rel-extraposed := h-extra-rel-type.
 
 h-content-extraposed := h-extra-content-type.
+h-question-extraposed := h-extra-question-type.
+h-infinitive-extraposed := h-extra-infinitive-type.
 
 
 bind-anc-1 :=

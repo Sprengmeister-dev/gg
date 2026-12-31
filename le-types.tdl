@@ -757,17 +757,25 @@ basic-proper-noun-det-le := proper-noun-det-lex &
 			    [synsem [ lkeys.keytag #reln,
 				      loc.cont.key.carg #reln ]].
 
-proper-noun-det-le := basic-proper-noun-det-le &
+proper-noun-det-le := article-name-base-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE ordinary_native_trait ].
+article-name-base-le := basic-proper-noun-det-le &
 		      [poss-aff -].
 
 ;;; Weak adjectival inflection is licensed by an overt definite
 ;;; specifier. Case and number are supplied by the full name paradigm.
-declined-proper-name-le := proper-noun-det-le &
+declined-proper-name-le := inflected-designation-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE ordinary_native_trait ].
+declined-company-le := inflected-designation-le & registered-company-le.
+registered-company-le := article-name-base-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE company_native_trait ].
+inflected-designation-le := article-name-base-le &
  [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.CAT.HEAD.DEF +,
    TOKENS.+LIST *native-trait-list* &
      < [ +CLASS.+CASE capitalized+lower ], [ +CLASS.+CASE capitalized+lower ], ... > ].
 
 proper-noun-det-form-le :=  basic-proper-noun-det-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE ordinary_native_trait ] &
 			    dotted_sign &
 			    [ poss-aff +,
 			      SYNSEM.LKEYS.MCLASS pclass ].
@@ -2032,7 +2040,17 @@ impersonal-aci-verb-le :=
 					      _drop #drop]]> ]. 
 
 
-np-scomp-nerg-verb-le :=
+;;; A propositional attitude only supplies a comparison standard
+;;; if its lexical reading expresses a projection, estimate or goal.
+;;; A factive memory or perception does not imply an expected degree.
+ordinary-proposition-lex := stem-or-lex-sign &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--DEGREE-BASELINE - ].
+baseline-proposition-lex := stem-or-lex-sign &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--DEGREE-BASELINE + ].
+
+np-scomp-nerg-verb-le := np-scomp-nerg-verb-base & ordinary-proposition-lex.
+baseline-np-scomp-nerg-verb-le := np-scomp-nerg-verb-base & baseline-proposition-lex.
+np-scomp-nerg-verb-base :=
 			np-scomp-nerg-verb-lex & 			
 			verb-reg-subj-lex &
 			reg-comp-lex &
@@ -2048,7 +2066,9 @@ np-scomp-nerg-verb-le :=
 				].
 
 
-np-scomp-nerg-particle-verb-le :=
+np-scomp-nerg-particle-verb-le := np-scomp-nerg-particle-verb-base & ordinary-proposition-lex.
+baseline-np-scomp-nerg-particle-verb-le := np-scomp-nerg-particle-verb-base & baseline-proposition-lex.
+np-scomp-nerg-particle-verb-base :=
 				 np-scomp-nerg-particle-verb-lex & 			
 				 verb-reg-subj-lex &
 				 reg-prefixverb-lex &
@@ -2176,7 +2196,9 @@ scomp-np-erg-particle-verb-le  :=
 report-content-host := verb-reg-subj-lex & selected-content-host.
 selected-content-host := stem-or-lex-sign &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.--DASS-HOST [ --DASS-REQ +, --DASS-ADJ modified ] ].
-np-scomp-v2-nerg-verb-le :=
+np-scomp-v2-nerg-verb-le := np-scomp-v2-nerg-verb-base & ordinary-proposition-lex.
+baseline-np-scomp-v2-nerg-verb-le := np-scomp-v2-nerg-verb-base & baseline-proposition-lex.
+np-scomp-v2-nerg-verb-base :=
  [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--THEME-STATE - ] &
 				    np-scomp-v2-nerg-verb-lex & 
 				    report-content-host &
@@ -2239,7 +2261,9 @@ das-heisst_heisst-form := word &
      
 		    
 
-np-scomp-v2-nerg-particle-verb-le :=
+np-scomp-v2-nerg-particle-verb-le := np-scomp-v2-nerg-particle-verb-base & ordinary-proposition-lex.
+baseline-np-scomp-v2-nerg-particle-verb-le := np-scomp-v2-nerg-particle-verb-base & baseline-proposition-lex.
+np-scomp-v2-nerg-particle-verb-base :=
 				    np-scomp-v2-nerg-particle-verb-lex & 
 				    report-content-host &
 				    reg-prefixverb-lex &
@@ -3351,7 +3375,7 @@ regular-count-base := common-count-base & non-carg-noun-lex.
 ;;; object independently of local complementation inside N-bar.
 propositional-count-le := content-count-base & [ SYNSEM.LOC.CONT.KEY.--EVIDENCE-NOUN - ].
 content-count-base := common-count-base &
- [ SYNSEM [ LOC [ CONT.KEY [ --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST + ],
+ [ SYNSEM [ LOC [ CONT.KEY [ --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST nc-p ],
                   CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
             LKEYS.--SUBJOPT #free ] ].
 ;;; A publication can be moved, but its index is not a path.
@@ -3362,8 +3386,15 @@ work-title-host-noun-le := citation-host-noun-le &
  [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST work-citation ].
 named-artifact-noun-le := citation-host-noun-le &
  [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST name-citation ].
-citation-host-noun-le := common-count-base &
- [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST nominal-citation, --CONTENT-HOST - ], CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
+citation-host-noun-le := citation-noun-base & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-none ].
+citation-noun-base := common-count-base &
+ [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST nominal-citation ], CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
+            LKEYS.--SUBJOPT #free ] ].
+
+company-classifier-noun-le := common-count-base &
+ [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL -,
+                             --TITLE-HOST corporate-citation, --CONTENT-HOST nc-none ],
+                  CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
             LKEYS.--SUBJOPT #free ] ].
 
 topic-classifier-le := topic-base-le &
@@ -3371,7 +3402,7 @@ topic-classifier-le := topic-base-le &
 citation-topic-le := topic-base-le &
  [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST work-citation ].
 topic-base-le := common-count-base &
- [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL +, --CONTENT-HOST - ],
+ [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL +, --CONTENT-HOST nc-none ],
                   CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
             LKEYS.--SUBJOPT #free ] ].
 
@@ -3583,10 +3614,12 @@ mass-noun-le := [ SYNSEM.LOC [ CONT.HOOK.INDEX.MASS-NOUN +, --NOM-CUE.--UNCOUNTE
 
 ;;; Bare abstract nouns, relational nouns and ordinary count nouns
 ;;; cannot acquire a course reading by unifying an open semantic sort.
-non-carg-noun-lex := common-nominal-key &
+non-carg-noun-lex := open-nominal-lex & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-none ].
+open-nominal-lex := nominal-key-base &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ].
-common-nominal-key := stem-or-lex-sign &
-                     [ SYNSEM.LOC.CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST - ] ] &
+common-nominal-key := nominal-key-base & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-none ].
+nominal-key-base := stem-or-lex-sign &
+                     [ SYNSEM.LOC.CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST no-citation ] ] &
 		     [synsem.loc.cont.key non_carg_rel].
 
 generic-mass-noun-le :=  
@@ -6739,9 +6772,10 @@ abstract-common-noun-le := nonindividual-noun-base &
 ;;; A selected PNC requires DROP-DET -, and the ordinary empty article
 ;;; requires DROP-DET +. Neither requires a duplicate lexical sign.
 pnc-alternating-noun-le := nonindividual-noun-base.
-nonindividual-noun-base := form-noun-flex &
+nonindividual-noun-base := open-nonindividual-noun-base & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-none ].
+open-nonindividual-noun-base := form-noun-flex &
  [ SYNSEM.LOC.--NOM-CUE.--ABSTRACT-START - ] & lexical-sign & nocomma-sign &
- nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+ nom-reg-key-lex & reg-noun-morph-le & open-nominal-lex &
  [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG + ] &
  [ SYNSEM abstract-common-synsem &
    [ NONLOC undef-nonlocs_min, QUE <! !>,
@@ -7072,8 +7106,9 @@ question-raising-le := non-aux-verb-lex & verb-reg-subj-noinh-lex &
 ;;; requirement of count-noun-le. Retain the lexical D requirement,
 ;;; original agreement, inflection and semantic predicate.
 quantity-alternating-synsem := nominal-classifier-synsem & abstract-common-synsem.
-quantity-alternating-noun-le := form-noun-flex & lexical-sign & nocomma-sign &
- nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+quantity-alternating-noun-le := open-quantity-alternating-noun-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-none ].
+open-quantity-alternating-noun-le := form-noun-flex & lexical-sign & nocomma-sign &
+ nom-reg-key-lex & reg-noun-morph-le & open-nominal-lex &
  [ SYNSEM quantity-alternating-synsem &
    [ LKEYS.--SUBJOPT #free, NONLOC undef-nonlocs_min, QUE <! !>,
      LOC [ CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free,
@@ -7376,7 +7411,7 @@ loss-control-pform := pform.
 ingestion-intransitive-le := ingester-lex & intrans-nerg-verb-le.
 ingestion-transitive-le := ingester-lex & actor-transitive-le.
 belief-source-le := belief-holder-lex & np-scomp-v2-np-verb-le.
-belief-content-le := belief-holder-lex & np-scomp-v2-nerg-verb-le.
+belief-content-le := belief-holder-lex & baseline-np-scomp-v2-nerg-verb-le.
 
 ;;; Experiencer and subject of a personal state passive coincide.
 ;;; Select a verbal participle with a promoted patient, retaining its
@@ -7768,14 +7803,15 @@ dative-inf-correlate-synsem := dative-inf-correlate & no-particle-verb-synsem.
 ;;; An action can specify the content of a purpose, task or proposal.
 ;;; The identifying predicate has nominative case. No index sharing
 ;;; between the nominal description and an actor is licensed here.
-project-noun-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST - ].
-project-content-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST + ].
+inf-project-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+project-noun-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-none ].
+project-content-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pi ].
 project-base-le := common-count-base &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--REMITTABLE - ] &
  [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN +, --TITLE-HOST no-citation,
                              --TOPIC-LABEL - ],
                   CAT.SPR.FIRST.LOC.CAT.--BARE-ARG - ] ] ].
-project-role-le := project-noun-le &
+project-role-le := inf-project-le &
  [ SYNSEM.LOC.CAT.HEAD [ CAS #case,
      --ROLE [ --ROLE-CASE #case, --ROLE-ONLY +, --ROLE-SG sg, --ROLE-PL pl,
               --ROLE-MOD #bare, --ROLE-BARE #bare ] ] ].
@@ -7803,6 +7839,23 @@ inf-description-corr := inf-description-copula &
                         CONT [ KEY std_nom_non_carg_rel & [ --SPECIFIES-PLAN + ],
                                HOOK.INDEX #x ] ] ] !> ],
          CONT.KEY [ ARG1 #x, ARG2 #h ] ] ].
+;;; Specificational sein. Match the proposition or question to
+;;; the content type of the nominative description. The clause
+;;; saturates the same semantic position as in a plan description.
+finite-description-subj := inf-description-copula &
+ [ LOC [ CAT [ SUBJ < content-clause-synsem &
+                    [ --SPECIFICATION +, LOC [ CAT.DROP -, CONT.HOOK.LTOP #h ], PHRASE + ] >,
+               SUBCAT <! saturated-ref-comp-noun-synsem &
+                [ LOC [ CAT [ HEAD.CAS lex-nom, OPT - ], UNIAGR n-s-g & [ CAS lex-nom ],
+                        CONT [ KEY std_nom_non_carg_rel, HOOK.INDEX #x ] ] ] !> ],
+         CONT.KEY [ ARG1 #x, ARG2 #h ] ] ].
+question-description-subj := finite-description-subj &
+ [ LOC.CAT [ SUBJ < int-clause-synsem >,
+             SUBCAT.LIST.FIRST.LOC.CONT.KEY.--CONTENT-HOST.--QUESTION + ] ].
+proposition-description-subj := finite-description-subj &
+ [ LOC.CAT [ SUBJ < comp-synsem & [ LOC.CAT.HEAD.CFORM dass-cf ] >,
+             SUBCAT.LIST.FIRST.LOC.CONT.KEY.--CONTENT-HOST.--PROPOSITION + ] ].
+
 inf-description-le := subcat-closed-verb-lex & reg-keyrel-lex &
  [ MORPH.LIST.FIRST.STEM < "sei" >,
    SYNSEM.LKEYS [ KEYREL "_sein_v_content-sein_rel", MCLASS vclass-irr ],
@@ -7839,9 +7892,10 @@ reason-focus-le := clause-focus-le &
 
 ;;; A judgment, indication or norm can identify the standard of a
 ;;; statement. Postposed "nach" selects this reading of the noun.
-evidence-noun-lex := stem-or-lex-sign &
+evidence-noun-lex := evidence-key-base & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-none ].
+evidence-key-base := stem-or-lex-sign &
  [ SYNSEM.LOC.CONT.KEY non_carg_rel & [ --EVIDENCE-NOUN +, --SPECIFIES-PLAN -,
-      --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST - ] ].
+      --TOPIC-LABEL -, --TITLE-HOST no-citation ] ].
 evidence-count-le := common-count-base & evidence-noun-lex &
  [ SYNSEM [ LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free, LKEYS.--SUBJOPT #free ] ].
 evidence-content-le := content-count-base & [ SYNSEM.LOC.CONT.KEY.--EVIDENCE-NOUN + ].
@@ -8138,3 +8192,38 @@ support-theme-base := subcat-closed-verb-lex & verb-reg-subj-lex & reg-comp-lex 
 support-theme-le := support-theme-base & [ SYNSEM simple-support-theme-synsem ].
 support-theme-particle-le := support-theme-base & reg-prefixverb-lex &
  [ SYNSEM particle-support-theme-synsem ].
+
+;;; Refinements for delayed complements. Keep article selection, mass
+;;; interpretation, titles, evidence and predicative uses independent.
+extendible-count-le := common-count-base & nominal-key-base &
+ [ SYNSEM [ LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free, LKEYS.--SUBJOPT #free ] ].
+extendible-abstract-le := open-nonindividual-noun-base & [ SYNSEM.LKEYS.--SUBJOPT + ].
+extendible-evidence-le := common-count-base & evidence-key-base &
+ [ SYNSEM [ LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free, LKEYS.--SUBJOPT #free ] ].
+extendible-mass-le := reg-noun-morph-le & std-mass-noun-lex & nom-reg-key-lex & open-nominal-lex &
+ [ SYNSEM.LOC [ CONT.HOOK.INDEX.MASS-NOUN +, --NOM-CUE.--UNCOUNTED + ] ].
+extendible-process-le := extendible-count-le & [ SYNSEM.LOC.ADJUNCTION unmodified ].
+extendible-title-le := citation-noun-base & [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST work-citation ].
+nc-i-abstract-le := extendible-abstract-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+nc-p-abstract-le := extendible-abstract-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-p ].
+nc-pi-abstract-le := extendible-abstract-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pi ].
+nc-q-abstract-le := extendible-abstract-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-q ].
+nc-i-count-le := extendible-count-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+nc-iq-count-le := extendible-count-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-iq ].
+nc-p-count-le := extendible-count-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-p ].
+nc-pi-count-le := extendible-count-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pi ].
+nc-pq-count-le := extendible-count-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pq ].
+nc-q-count-le := extendible-count-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-q ].
+nc-i-evidence-le := extendible-evidence-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+nc-p-evidence-le := extendible-evidence-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-p ].
+nc-i-mass-le := extendible-mass-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+nc-pi-mass-le := extendible-mass-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pi ].
+nc-i-process-le := extendible-process-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+nc-p-process-le := extendible-process-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-p ].
+nc-q-title-le := extendible-title-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-q ].
+nc-pi-nonindividual-noun-base-le := open-nonindividual-noun-base & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pi ].
+nc-i-quantity-alternating-noun-le := open-quantity-alternating-noun-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+nc-p-quantity-alternating-noun-le := open-quantity-alternating-noun-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-p ].
+nc-pi-quantity-alternating-noun-le := open-quantity-alternating-noun-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pi ].
+nc-i-project-base-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
+nc-piq-project-base-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-piq ].

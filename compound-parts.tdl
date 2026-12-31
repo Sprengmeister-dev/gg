@@ -52,6 +52,8 @@ bound-acker := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "acker-" >, SYNSEM.LKEYS.KEYREL "_acker_n_rel" ].
 bound-adels := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "adels-" >, SYNSEM.LKEYS.KEYREL "_adel_n_rel" ].
+bound-advents := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "advents-" >, SYNSEM.LKEYS.KEYREL "_advent_n_rel" ].
 bound-affen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "affen-" >, SYNSEM.LKEYS.KEYREL "_affe_n_rel" ].
 bound-aggressions := bound-part-le &
@@ -348,6 +350,8 @@ bound-becken := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "becken-" >, SYNSEM.LKEYS.KEYREL "_becken_n_rel" ].
 bound-bedarfs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bedarfs-" >, SYNSEM.LKEYS.KEYREL "_bedarf_n_rel" ].
+bound-bedienungs := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "bedienungs-" >, SYNSEM.LKEYS.KEYREL "_bedienung_n_rel" ].
 bound-bedrohungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bedrohungs-" >, SYNSEM.LKEYS.KEYREL "_bedrohung_n_rel" ].
 bound-befehls := bound-part-le &
@@ -510,6 +514,8 @@ bound-blüten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "blüten-" >, SYNSEM.LKEYS.KEYREL "_blüte_n_rel" ].
 bound-bock := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bock-" >, SYNSEM.LKEYS.KEYREL "_bock_n_rel" ].
+bound-boden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "boden-" >, SYNSEM.LKEYS.KEYREL "_boden_n_rel" ].
 bound-bogen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "bogen-" >, SYNSEM.LKEYS.KEYREL "_bogen_n_rel" ].
 bound-bomben := bound-part-le &
@@ -840,6 +846,8 @@ bound-entwässerungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "entwässerungs-" >, SYNSEM.LKEYS.KEYREL "_entwässerung_n_rel" ].
 bound-entzündungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "entzündungs-" >, SYNSEM.LKEYS.KEYREL "_entzündung_n_rel" ].
+bound-erd := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erd-" >, SYNSEM.LKEYS.KEYREL "_erde_n_rel" ].
 bound-erdbeer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erdbeer-" >, SYNSEM.LKEYS.KEYREL "_erdbeere_n_rel" ].
 bound-erdgas := bound-part-le &
@@ -860,6 +868,8 @@ bound-erholungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erholungs-" >, SYNSEM.LKEYS.KEYREL "_erholung_n_rel" ].
 bound-erinnerungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erinnerungs-" >, SYNSEM.LKEYS.KEYREL "_erinnerung_n_rel" ].
+bound-erkenntnis := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "erkenntnis-" >, SYNSEM.LKEYS.KEYREL "_erkenntnis_n_rel" ].
 bound-erkennungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "erkennungs-" >, SYNSEM.LKEYS.KEYREL "_erkennung_n_rel" ].
 bound-erklärungs := bound-part-le &
@@ -1066,6 +1076,8 @@ bound-flüssigkeits := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "flüssigkeits-" >, SYNSEM.LKEYS.KEYREL "_flüssigkeit_n_rel" ].
 bound-folge := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "folge-" >, SYNSEM.LKEYS.KEYREL "_folge_n_rel" ].
+bound-folter := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "folter-" >, SYNSEM.LKEYS.KEYREL "_folter_n_rel" ].
 bound-football := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "football-" >, SYNSEM.LKEYS.KEYREL "_football_n_rel" ].
 bound-forderungs := bound-part-le &
@@ -1210,6 +1222,8 @@ bound-gemeinschafts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gemeinschafts-" >, SYNSEM.LKEYS.KEYREL "_gemeinschaft_n_rel" ].
 bound-gemüse := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gemüse-" >, SYNSEM.LKEYS.KEYREL "_gemuese_n_rel" ].
+bound-gen := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "gen-" >, SYNSEM.LKEYS.KEYREL "_gen-n_n_rel" ].
 bound-gender := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "gender-" >, SYNSEM.LKEYS.KEYREL "_gender_n_rel" ].
 bound-genehmigungs := bound-part-le &
@@ -1952,6 +1966,8 @@ bound-last := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "last-" >, SYNSEM.LKEYS.KEYREL "_last_n_rel" ].
 bound-lasten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "lasten-" >, SYNSEM.LKEYS.KEYREL "_last_n_rel" ].
+bound-latein := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "latein-" >, SYNSEM.LKEYS.KEYREL "_latein_n_rel" ].
 bound-laternen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "laternen-" >, SYNSEM.LKEYS.KEYREL "_laterne_n_rel" ].
 bound-laub := bound-part-le &
@@ -2098,6 +2114,8 @@ bound-maschinenbau := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "maschinenbau-" >, SYNSEM.LKEYS.KEYREL "_maschinenbau_n_rel" ].
 bound-masken := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "masken-" >, SYNSEM.LKEYS.KEYREL "_maske_n_rel" ].
+bound-massaker := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "massaker-" >, SYNSEM.LKEYS.KEYREL "_massaker_n_rel" ].
 bound-massen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "massen-" >, SYNSEM.LKEYS.KEYREL "_masse_n_rel" ].
 bound-mast := bound-part-le &
@@ -2214,6 +2232,8 @@ bound-monats := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "monats-" >, SYNSEM.LKEYS.KEYREL "_monat_n_rel" ].
 bound-mond := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "mond-" >, SYNSEM.LKEYS.KEYREL "_mond_n_rel" ].
+bound-montage := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "montage-" >, SYNSEM.LKEYS.KEYREL "_montage_n_rel" ].
 bound-moor := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "moor-" >, SYNSEM.LKEYS.KEYREL "_moor_n_rel" ].
 bound-moral := bound-part-le &
@@ -2272,6 +2292,8 @@ bound-nachlass := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "nachlass-" >, SYNSEM.LKEYS.KEYREL "_nachlass_n_rel" ].
 bound-nachrichten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "nachrichten-" >, SYNSEM.LKEYS.KEYREL "_nachricht_n_rel" ].
+bound-nacht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nacht-" >, SYNSEM.LKEYS.KEYREL "_Nacht_n_rel" ].
 bound-nachwuchs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "nachwuchs-" >, SYNSEM.LKEYS.KEYREL "_nachwuchs_n_rel" ].
 bound-nacken := bound-part-le &
@@ -2822,6 +2844,8 @@ bound-schifffahrts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schifffahrts-" >, SYNSEM.LKEYS.KEYREL "_schifffahrt_n_rel" ].
 bound-schiffs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schiffs-" >, SYNSEM.LKEYS.KEYREL "_schiff_n_rel" ].
+bound-schild := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schild-" >, SYNSEM.LKEYS.KEYREL "_schild_n_rel" ].
 bound-schilddrüsen := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schilddrüsen-" >, SYNSEM.LKEYS.KEYREL "_schilddrüse_n_rel" ].
 bound-schilf := bound-part-le &
@@ -3828,6 +3852,8 @@ bound-zeitschriften := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zeitschriften-" >, SYNSEM.LKEYS.KEYREL "_zeitschrift_n_rel" ].
 bound-zeitungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zeitungs-" >, SYNSEM.LKEYS.KEYREL "_zeitung_n_rel" ].
+bound-zell := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "zell-" >, SYNSEM.LKEYS.KEYREL "_zelle_n_rel" ].
 bound-zelt := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "zelt-" >, SYNSEM.LKEYS.KEYREL "_zelt_n_rel" ].
 bound-zement := bound-part-le &
