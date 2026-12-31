@@ -3956,3 +3956,135 @@ bound-überwachungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "überwachungs-" >, SYNSEM.LKEYS.KEYREL "_überwachung_n_rel" ].
 bound-überzeugungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "überzeugungs-" >, SYNSEM.LKEYS.KEYREL "_überzeugung_n_rel" ].
+bound-dokumentar-film := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dokumentar-" >, SYNSEM [ LKEYS.KEYREL "_dokumentation_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_film_n_rel" ] ].
+bound-dünge-mittel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dünge-" >, SYNSEM [ LKEYS.KEYREL "_düngung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_mittel_n_rel" ] ].
+bound-dünge-verfahren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dünge-" >, SYNSEM [ LKEYS.KEYREL "_düngung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_verfahren_n_rel" ] ].
+bound-dünge-technik := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "dünge-" >, SYNSEM [ LKEYS.KEYREL "_düngung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_technik_n_rel" ] ].
+bound-elektro-auto := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elektro-" >, SYNSEM [ LKEYS.KEYREL "_elektrizität_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_auto_n_rel" ] ].
+bound-elektro-fahrzeug := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elektro-" >, SYNSEM [ LKEYS.KEYREL "_elektrizität_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_fahrzeug_n_rel" ] ].
+bound-elektro-motor := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elektro-" >, SYNSEM [ LKEYS.KEYREL "_elektrizität_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_motor_n_rel" ] ].
+bound-elektro-bahn := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elektro-" >, SYNSEM [ LKEYS.KEYREL "_elektrizität_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_bahn_n_rel" ] ].
+bound-elektro-technik := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elektro-" >, SYNSEM [ LKEYS.KEYREL "_elektrizität_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_technik_n_rel" ] ].
+bound-elektro-industrie := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "elektro-" >, SYNSEM [ LKEYS.KEYREL "_elektrizität_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_industrie_n_rel" ] ].
+bound-fern-verkehr := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "fern-" >, SYNSEM [ LKEYS.KEYREL "_ferne_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_verkehr_n_rel" ] ].
+bound-graupel-schauer-w7191a93e83 := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "graupel-" >, SYNSEM [ LKEYS.KEYREL "_graupel_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_schauer-w7191a93e83_n_rel" ] ].
+bound-hybrid-auto := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hybrid-" >, SYNSEM [ LKEYS.KEYREL "_hybrid-w0980774c1e_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_auto_n_rel" ] ].
+bound-hybrid-fahrzeug := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hybrid-" >, SYNSEM [ LKEYS.KEYREL "_hybrid-w0980774c1e_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_fahrzeug_n_rel" ] ].
+bound-hybrid-motor := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hybrid-" >, SYNSEM [ LKEYS.KEYREL "_hybrid-w0980774c1e_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_motor_n_rel" ] ].
+bound-hör-behinderung := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hör-" >, SYNSEM [ LKEYS.KEYREL "_gehör_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_behinderung_n_rel" ] ].
+bound-hör-schaden := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hör-" >, SYNSEM [ LKEYS.KEYREL "_gehör_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_schaden_n_rel" ] ].
+bound-hör-leistung := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hör-" >, SYNSEM [ LKEYS.KEYREL "_gehör_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_leistung_n_rel" ] ].
+bound-hör-test := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "hör-" >, SYNSEM [ LKEYS.KEYREL "_gehör_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_test_n_rel" ] ].
+bound-lande-bahn := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lande-" >, SYNSEM [ LKEYS.KEYREL "_Landung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_bahn_n_rel" ] ].
+bound-lande-platz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lande-" >, SYNSEM [ LKEYS.KEYREL "_Landung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_platz_n_rel" ] ].
+bound-lande-zeit := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lande-" >, SYNSEM [ LKEYS.KEYREL "_Landung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_zeit_n_rel" ] ].
+bound-lande-verbot := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "lande-" >, SYNSEM [ LKEYS.KEYREL "_Landung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_verbot_n_rel" ] ].
+bound-melde-pflicht := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "melde-" >, SYNSEM [ LKEYS.KEYREL "_meldung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_pflicht_n_rel" ] ].
+bound-melde-stelle := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "melde-" >, SYNSEM [ LKEYS.KEYREL "_meldung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_stelle_n_rel" ] ].
+bound-melde-verfahren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "melde-" >, SYNSEM [ LKEYS.KEYREL "_meldung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_verfahren_n_rel" ] ].
+bound-melde-frist := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "melde-" >, SYNSEM [ LKEYS.KEYREL "_meldung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_frist_n_rel" ] ].
+bound-melde-gesetz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "melde-" >, SYNSEM [ LKEYS.KEYREL "_meldung_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_gesetz_n_rel" ] ].
+bound-nah-verkehr := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "nah-" >, SYNSEM [ LKEYS.KEYREL "_nähe_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_verkehr_n_rel" ] ].
+bound-pflanzenschutz-mittel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pflanzenschutz-" >, SYNSEM [ LKEYS.KEYREL "_pflanzenschutz_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_mittel_n_rel" ] ].
+bound-pflanzenschutz-gesetz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pflanzenschutz-" >, SYNSEM [ LKEYS.KEYREL "_pflanzenschutz_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_gesetz_n_rel" ] ].
+bound-pflanzenschutz-verfahren := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "pflanzenschutz-" >, SYNSEM [ LKEYS.KEYREL "_pflanzenschutz_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_verfahren_n_rel" ] ].
+bound-regional-verkehr := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "regional-" >, SYNSEM [ LKEYS.KEYREL "_region_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_verkehr_n_rel" ] ].
+bound-regional-bahn := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "regional-" >, SYNSEM [ LKEYS.KEYREL "_region_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_bahn_n_rel" ] ].
+bound-regional-zug := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "regional-" >, SYNSEM [ LKEYS.KEYREL "_region_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_zug_n_rel" ] ].
+bound-roller-fahrer := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "roller-" >, SYNSEM [ LKEYS.KEYREL "_roller-w3649890bab_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_fahrer_n_rel" ] ].
+bound-wohn-haus := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_haus_n_rel" ] ].
+bound-wohn-gebäude := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_gebäude_n_rel" ] ].
+bound-wohn-raum := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_raum_n_rel" ] ].
+bound-wohn-fläche := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_fläche_n_rel" ] ].
+bound-wohn-anlage := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_anlage_n_rel" ] ].
+bound-wohn-gebiet := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_gebiet_n_rel" ] ].
+bound-wohn-ort := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_ort_n_rel" ] ].
+bound-wohn-platz := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wohn-" >, SYNSEM [ LKEYS.KEYREL "_wohnen_n_rel",
+   LOC.CAT.HEAD.--BOUND-BASE "_platz_n_rel" ] ].

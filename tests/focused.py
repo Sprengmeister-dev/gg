@@ -9,6 +9,16 @@ from pathlib import Path
 import regression as gg
 
 GROUPS = {
+    'numbers': (gg.digit_agreement, gg.clock_hours, gg.measure_content, gg.calendar_frames,
+                gg.number_allomorphy),
+    'distances': (gg.spatial_distance, gg.temporal_distance, gg.traversed_distance),
+    'genitive': (gg.genitive_projection, gg.proper_names, gg.genitive_numbers,
+                 gg.partitives, gg.quantity_scope, gg.quantity_bounds, gg.infinitive_arguments),
+    'prepositions': (gg.relational_prepositions, gg.questions, gg.bare_pairs),
+    'people': (gg.name_pairs, gg.news_combinations, gg.titled_people, gg.news_persons,
+               gg.family_names, gg.corroborated_places, gg.proper_names),
+    'articles': (gg.plural_articles, gg.shared_articles, gg.nominal_alternatives),
+    'homographs': (gg.appellative_names, gg.reviewed_nouns),
     'names': (gg.company_labels, gg.postnominal, gg.declined_names,
               gg.news_organizations, gg.proper_names, gg.nominal_heads,
               gg.age_supplements, gg.work_titles),

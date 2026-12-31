@@ -840,3 +840,19 @@ singular_duration_lang_lfr := lexical_filtering_rule &
    +INPUT < [ SYNSEM [ LOC [ CAT.HEAD.PRD -, CONT.KEY.PRED "_lang_a_rel" ] ],
               TOKENS.+LIST < [ +FORM ^lang[.!?]?$ ] > ] >,
    +OUTPUT < >, +POSITION "C1<C2, C2<C3, I1@C3" ].
+
+;;; A fully specified digit entry has the same span and cardinal
+;;; function as its fallback. Preserve independent date and label arcs.
+native_digit_before_fallback_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM cardinal-number-synsem,
+                 TOKENS.+LIST < [ +TRAIT native_trait, +FORM ^[0-9]+$ ] > ] >,
+   +INPUT < [ SYNSEM cardinal-number-synsem,
+              TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS card_ne, +FORM ^[0-9]+$ ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].
+
+unit_before_plural_digit_lfr := lexical_filtering_rule &
+ [ +CONTEXT < [ SYNSEM cardinal-number-synsem & [ LKEYS.KEYAGR c-s-g ],
+                 TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS card_ne, +CARG "1" ] > ] >,
+   +INPUT < [ SYNSEM cardinal-number-synsem & [ LKEYS.KEYAGR c-p-g ],
+              TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS card_ne, +CARG "1" ] > ] >,
+   +OUTPUT < >, +POSITION "I1@C1, C1@I1" ].

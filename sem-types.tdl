@@ -184,7 +184,8 @@ ausgenommen_rel :=  prep-mod-rel & [pred "_ausgenommen_p_rel"].
 
 ausser_rel :=  prep-mod-rel & [pred "_außer_p_rel"].
 
-ausserhalb_rel :=  prep-mod-rel & [pred "_außerhalb_p_rel"].
+spatial-offset-rel := prep-mod-rel.
+ausserhalb_rel := spatial-offset-rel & [pred "_außerhalb_p_rel"].
 
 
 bei_rel :=  locative-prd-rel & [pred "_bei_p_rel"].
@@ -243,7 +244,7 @@ laut_prep_rel :=  prep-mod-rel & [pred "_laut_p_rel"].
 
 mangels_rel :=  prep-mod-rel & [pred "_mangels_p_rel"].
 
-noerdlich_rel :=  prep-mod-rel & [pred "_nördlich_p_rel"].
+noerdlich_rel := spatial-offset-rel & [pred "_nördlich_p_rel"].
 
 mit_rel :=  prep-mod-rel & [pred "_mit_p_rel"].
 
@@ -255,7 +256,7 @@ naechst_sprep_rel :=  prep-mod-rel & [pred "_nächst_p_rel"].
 
 neben_rel :=  locative-prd-rel & [pred "_neben_p_rel"].
 
-oestlich_rel :=  prep-mod-rel & [pred "_östlich_p_rel"].
+oestlich_rel := spatial-offset-rel & [pred "_östlich_p_rel"].
 
 ohne_rel :=  prep-mod-rel & [pred "_ohne_p_rel"].
 
@@ -273,7 +274,7 @@ seitens_rel :=  prep-mod-rel & [pred "_seitens_p_rel"].
 
 statt_rel :=  prep-mod-rel & [pred "_statt_p_rel"].
 
-suedlich_rel := prep-mod-rel & [pred "_südlich_p_rel"].
+suedlich_rel := spatial-offset-rel & [pred "_südlich_p_rel"].
 
 trotz_rel :=  prep-mod-rel & [pred "_trotz_p_rel"].
 
@@ -303,7 +304,7 @@ waehrend_prep_rel :=  prep-mod-rel & [pred "_während_p_rel"].
 
 wegen_rel :=  prep-mod-rel & [pred "_wegen_p_rel"].
 
-westlich_rel :=  prep-mod-rel & [pred "_westlich_p_rel"].
+westlich_rel := spatial-offset-rel & [pred "_westlich_p_rel"].
 
 wider_rel :=  prep-mod-rel & [pred "_wider_p_rel"].
 
@@ -340,9 +341,9 @@ von_bis_rel := two-prep-mod-rel & [pred "_von-bis_p_rel"].
 nebst_rel := prep-mod-rel & [ PRED "_nebst_p_rel" ].
 inmitten_rel := prep-mod-rel & [ PRED "_inmitten_p_rel" ].
 
-oberhalb_rel := prep-mod-rel & [ PRED "_oberhalb_p_rel" ].
+oberhalb_rel := spatial-offset-rel & [ PRED "_oberhalb_p_rel" ].
 
-unterhalb_rel := prep-mod-rel & [ PRED "_unterhalb_p_rel" ].
+unterhalb_rel := spatial-offset-rel & [ PRED "_unterhalb_p_rel" ].
 
 aufseiten_rel := prep-mod-rel & [ PRED "_aufseiten_p_rel" ].
 
@@ -352,3 +353,9 @@ vonseiten_rel := prep-mod-rel & [ PRED "_vonseiten_p_rel" ].
 cent-coin-rel := lexical-currency-rel & [ PRED "_cent_n_rel" ].
 pfennig-coin-rel := lexical-currency-rel & [ PRED "_pfennig_n_rel" ].
 penny-coin-rel := lexical-currency-rel & [ PRED "_penny_n_rel" ].
+
+;;; Causal, instrumental and proximity relations.
+dank_rel := prep-mod-rel & [ PRED "_dank_p_rel" ].
+mithilfe_rel := prep-mod-rel & [ PRED "_mithilfe_p_rel" ].
+unweit_rel := prep-mod-rel & [ PRED "_unweit_p_rel" ].
+nahe_rel := prep-mod-rel & [ PRED "_nahe_p_rel" ].

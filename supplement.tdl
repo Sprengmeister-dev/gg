@@ -10472,3 +10472,104 @@ ueberzeugung-n-selected-p := scomp-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_überzeugung_n_rel",
                   KEYSORT mental_sit, MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
+
+und-plural-article := plural-additive-le &
+ [ MORPH.LIST.FIRST.STEM < "und" >,
+   SYNSEM.LKEYS [ KEYREL "_und_coord_rel", KEYSORT anything, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+oder-plural-article := plural-alternative-le &
+ [ MORPH.LIST.FIRST.STEM < "oder" >,
+   SYNSEM.LKEYS [ KEYREL "_oder_coord_rel", KEYSORT anything, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+sowie-plural-article := plural-additive-le &
+ [ MORPH.LIST.FIRST.STEM < "sowie" >,
+   SYNSEM.LKEYS [ KEYREL "_sowie_coord_rel", KEYSORT anything, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Direct NP and selected von complements of relational prepositions.
+
+dank-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "dank" >,
+   SYNSEM.LKEYS [ --COMPAGR gd-n-g, KEYREL dank_rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+mithilfe-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "mithilfe" >,
+   SYNSEM.LKEYS [ --COMPAGR g-n-g, KEYREL mithilfe_rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unweit-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "unweit" >,
+   SYNSEM.LKEYS [ --COMPAGR gd-n-g, KEYREL unweit_rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+nahe-appr-mod := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "nahe" >,
+   SYNSEM.LKEYS [ --COMPAGR gd-n-g, KEYREL nahe_rel,
+                   KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ausserhalb-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "außerhalb" >,
+   SYNSEM.LKEYS [ KEYREL ausserhalb_rel, KEYSORT any-adj ] ].
+
+oberhalb-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "oberhalb" >,
+   SYNSEM.LKEYS [ KEYREL oberhalb_rel, KEYSORT any-adj ] ].
+
+unterhalb-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "unterhalb" >,
+   SYNSEM.LKEYS [ KEYREL unterhalb_rel, KEYSORT any-adj ] ].
+
+unweit-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "unweit" >,
+   SYNSEM.LKEYS [ KEYREL unweit_rel, KEYSORT any-adj ] ].
+
+noerdlich-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "nördlich" >,
+   SYNSEM.LKEYS [ KEYREL noerdlich_rel, KEYSORT any-adj ] ].
+
+suedlich-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "südlich" >,
+   SYNSEM.LKEYS [ KEYREL suedlich_rel, KEYSORT any-adj ] ].
+
+oestlich-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "östlich" >,
+   SYNSEM.LKEYS [ KEYREL oestlich_rel, KEYSORT any-adj ] ].
+
+westlich-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "westlich" >,
+   SYNSEM.LKEYS [ KEYREL westlich_rel, KEYSORT any-adj ] ].
+
+jenseits-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "jenseits" >,
+   SYNSEM.LKEYS [ KEYREL jenseits_rel, KEYSORT any-adj ] ].
+
+abseits-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "abseits" >,
+   SYNSEM.LKEYS [ KEYREL abseits_prep_rel, KEYSORT any-adj ] ].
+
+mithilfe-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "mithilfe" >,
+   SYNSEM.LKEYS [ KEYREL mithilfe_rel, KEYSORT any-adj ] ].
+
+anhand-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "anhand" >,
+   SYNSEM.LKEYS [ KEYREL anhand_rel, KEYSORT any-adj ] ].
+
+aufgrund-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "aufgrund" >,
+   SYNSEM.LKEYS [ KEYREL aufgrund_rel, KEYSORT any-adj ] ].
+
+anstelle-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "anstelle" >,
+   SYNSEM.LKEYS [ KEYREL anstelle_rel, KEYSORT any-adj ] ].
+
+zugunsten-von-ground := von-ground-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "zugunsten" >,
+   SYNSEM.LKEYS [ KEYREL zugunsten_rel, KEYSORT any-adj ] ].

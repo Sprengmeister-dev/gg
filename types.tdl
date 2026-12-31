@@ -308,6 +308,7 @@ dx_ord_lrule :=
 |#
 
 nx_final_infl_lrule :=
+                      [ SYNSEM.--ARTICLE-TAIL - ] &
 		      infl_lrule &
 		      lexical-sign &
 		      [lr [u #u & - ],

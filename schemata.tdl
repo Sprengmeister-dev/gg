@@ -50,6 +50,7 @@ duration-nbar := measure-n1-head-rule-type &
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+ [ SYNSEM.LOC.--NOM-CUE.--ARTICLE-PRED #pred,
    ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED #pred ] &
  ;;; A name with its own overt article cannot be a tight naming adjunct.
  [ SYNSEM.--APPOS-NE - ] &
@@ -69,6 +70,7 @@ det-nbar := det-n1-head-rule-type &
  [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
 
 empty-noun-modifier-rule :=
+ [ SYNSEM.--ARTICLE-TAIL + ] &
  [ SYNSEM.LOC.CAT.HEAD.--SHORT-STANDARD + ] &
  [ SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #case,
    ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--ATTR-SPELLING #case ] &
@@ -189,6 +191,17 @@ support-abstand := support-object-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_abstand_n_rel" ].
 support-bezug := support-object-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bezug_n_rel" ].
+
+;;; A written cardinal can quantify a singular count noun directly.
+;;; Keep the ordinary strong declension, and do not quantify again if
+;;; the noun already licenses a zero determiner (e.g. currency units).
+digit-one-sg := singular-determination-rule &
+ [ SYNSEM.--MEASURE-BOUND +,
+   ARGS.FIRST general-h-isect-rule-type &
+      [ SYNSEM [ LPER +, --MEASURE-BOUND +,
+                 LOC [ --MOD-CUE [ --ATTR-PRED card_rel, --CARD-FORM "1" ],
+                       UNIAGR.CAS.MORPH-CASE.--GEN-MOD unmodified,
+                       CAT.SPR.FIRST.LOC.CAT.DROP-DET - ] ] ] ].
 
 empty-det-sg :=
  [ SYNSEM.--MEASURE-GEN #gen,
@@ -471,6 +484,9 @@ vcomp-h-4 := vc-head-rule &
 ;;; An immediately preceding closing dash excludes another opening
 ;;; dash. An intervening ordinary adjunct supplies a fresh right edge.
 h-isect :=
+ ;;; A following PP neither supplies nor removes prenominal marking.
+ [ SYNSEM.LOC.--MOD-CUE [ --BARE-CARD-GEN #mark, --CARD-FORM #form, --ATTR-PRED #pred ],
+   HEAD-DTR.SYNSEM.LOC.--MOD-CUE [ --BARE-CARD-GEN #mark, --CARD-FORM #form, --ATTR-PRED #pred ] ] &
  [ RESTR-COLL.--DASH-OUT #out, HEAD-DTR.RESTR-COLL.--DASH-OUT #boundary,
    NON-HEAD-DTR.RESTR-COLL [ --DASH-IN #boundary, --DASH-OUT #out ] ] &
  [ SYNSEM.--LENGTH-EDGE #extent, NON-HEAD-DTR.SYNSEM.--LENGTH-EDGE #extent ] &
@@ -504,6 +520,7 @@ h-isect :=
 ;;; Only a lexical place derivative contributes the label cue. It is
 ;;; not shared by coordinated HEADs (deutsche und Schweizer Firmen).
 isect-h := isect-h-rule &
+    [ SYNSEM.--ARTICLE-TAIL + ] &
     ;;; In the right bracket keep a length with its immediately
     ;;; following dimension, as in drei Meter weit springen.
     [ SYNSEM.LOC.--MOD-CUE.--DIMENSION-START #start,
@@ -532,6 +549,8 @@ isect-h := isect-h-rule &
     [ NON-HEAD-DTR [ SYNSEM.LOC.--MOD-CUE.--AMOUNT-EDGE #comma, SIGNPUNCT.RPUNCT.--OVERT-COMMA #comma ] ] &
     ;;; Predicates belong to semantics. Coindexing them on the HEAD would
     ;;; incorrectly force coordinated adjectives to have the same predicate.
+    [ SYNSEM.LOC.--MOD-CUE.--CARD-FORM #form,
+      NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--CARD-FORM #form ] &
     [ SYNSEM.LOC.--MOD-CUE [ --ATTR-PRED #pred, --ATTR-LEXICAL #lex ],
       NON-HEAD-DTR.SYNSEM.LOC [ CONT.KEY.PRED #pred, CAT.HEAD.--STATE-ADJ #lex ] ] &
     [ HEAD-DTR.SYNSEM.--QUANTITY-EDGE #q, NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--QUANTITY-ADV #q ] &
@@ -1116,6 +1135,14 @@ coordinated-antecedent-relative := coordinated-relative-rule.
 
 shared-article-pair := shared-article-pair-rule.
 
+plural-article-attributive := plural-article-pair-rule &
+ [ ARGS.REST.FIRST [ SYNSEM.LOC.CAT.HEAD.COORDFORM.--RIGHT-PLURAL
+        [ --ARTICLE-TAIL +, LOC.CONT.KEY non_abstr_nom_rel ] ] ].
+
+plural-article-substantive := plural-article-pair-rule &
+ [ ARGS.REST.FIRST [ SYNSEM.LOC.CAT.HEAD.COORDFORM.--RIGHT-PLURAL
+        [ --ARTICLE-TAIL +, LOC [ ADJ-ORTH capitalized, CONT.KEY abstr_nom_rel ] ] ] ].
+
 ;;; Earlier/later select the comparative stem. Deictic adverbs and
 ;;; pronominal prepositions supply their own reference point.
 distance-later := temporal-distance-rule &
@@ -1133,6 +1160,8 @@ distance-anterior := temporal-distance-rule &
  [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vor_p_rel" ].
 distance-posterior := temporal-distance-rule &
  [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_nach_p_rel" ].
+
+spatial-offset := spatial-distance-rule.
 
 distance-before-pp := temporal-pp-distance-rule &
  [ ARGS.REST.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vor_p_loc_rel" ].

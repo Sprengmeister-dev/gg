@@ -104,7 +104,9 @@ dict-final-noun-rule := nx_final_infl_lrule &
  [ --NN-SITE #site, ARGS.FIRST.--NN-SITE #site ].
 
 ;;; Bound forms have no reference or free-standing nominal projection.
-bound-part-head := dummy-head.
+;;; Restricted combining forms select the shared lexical predicate,
+;;; independently of which conjunct supplies the pronounced head.
+bound-part-head := dummy-head & [ --BOUND-BASE *top* ].
 bound-part-le := punct-dummy &
  [ SYNSEM [ LOC.CAT.HEAD bound-part-head, LKEYS.MCLASS pclass ],
    TOKENS.+LIST < [ +CLASS bound_modifier, +TRAIT bound_part_trait ] > ].
@@ -129,19 +131,19 @@ shared-compound-rule := grammar-rule &
                     LAST #rend ],
             HCONS [ LIST #hin & < #qc, qeq & [ HARG #lr, LARG #lh ],
                                   qeq & [ HARG #rr, LARG #rh ] . #hend >, LAST #hend ] ],
-   ARGS < bound-part-le & [ SYNSEM.LKEYS.KEYREL #left,
+   ARGS < bound-part-le & [ SYNSEM [ LKEYS.KEYREL #left, LOC.CAT.HEAD.--BOUND-BASE #base ],
                             TOKENS.+LIST.FIRST.+CLASS suspended_modifier ],
           nom-non_advers-coord-conj-le &
             [ TOKENS.+LIST < [ +CLASS alphabetic & [ +CASE non_capitalized+lower ] ] >,
               SYNSEM.LOC.CONT [ RELS <! #coord & [ ARG0 #group, L-INDEX #x, R-INDEX #y ], #q !>,
                                 HCONS <! #qc !> ] ],
-          bound-part-le & [ SYNSEM.LKEYS.KEYREL #right,
+          bound-part-le & [ SYNSEM [ LKEYS.KEYREL #right, LOC.CAT.HEAD.--BOUND-BASE #base ],
                             TOKENS.+LIST.FIRST.+CLASS attached_modifier ],
           [ KEY-ARG +, SIGNPUNCT #p,
             SYNSEM inflected-noun-synsem &
              [ LEX +, PHRASE -, LEX-COMPLETE +, LKEYS #keys,
                LOC [ CAT #cat, UNIAGR #agr, ANC #anc, ADJUNCTION #adj,
-                     CONT [ MODCONT #mc, KEY #key & reg-nom-rel & compound-head-rel & [ LBL #lbl ],
+                     CONT [ MODCONT #mc, KEY #key & reg-nom-rel & compound-head-rel & [ PRED #base, LBL #lbl ],
                             HOOK #hook & [ INDEX #head ],
                             RELS [ LIST #rels, LAST #in ], HCONS [ LIST #hcs, LAST #hin ] ] ] ] ] > ].
 

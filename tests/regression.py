@@ -13,6 +13,9 @@ import mixed_coordination
 import nominal_alternatives
 import news_morphology
 import news_compounds
+import relational_prepositions
+import genitive_projection
+import name_pairs
 import news_combinations
 import news_organizations
 import company_labels
@@ -29,6 +32,8 @@ import news_typography
 import nominal_labels
 import news_persons
 import shared_articles
+import plural_articles
+import appellative_names
 import relative_calendar
 import attributive_pp
 import value_frames
@@ -54,6 +59,8 @@ import serial_labels
 import selected_correlates
 import motion_particles
 import traversed_distance
+import digit_agreement
+import spatial_distance
 import temporal_distance
 import corroborated_places
 import particle_frames
@@ -287,7 +294,7 @@ def main():
     errors.extend(coverage_constructions.check(parse(args.ace, args.image, coverage_constructions.SENTENCES, trees=True)))
     errors.extend(paradigm_audit.check())
     errors.extend(verb_scores.check(parse(args.ace, args.image, verb_scores.SENTENCES, trees=True)))
-    errors.extend(shared_compounds.check(parse(args.ace, args.image, shared_compounds.SENTENCES, trees=True)))
+    errors.extend(shared_compounds.run(parse, args.ace, args.image))
     errors.extend(quantity_bounds.check(parse(args.ace, args.image, quantity_bounds.SENTENCES, trees=True)))
     errors.extend(question_arguments.check(parse(args.ace, args.image, question_arguments.SENTENCES, trees=True)))
     errors.extend(scalar_nouns.check(parse(args.ace, args.image, scalar_nouns.SENTENCES, trees=True)))
@@ -303,6 +310,9 @@ def main():
     errors.extend(selected_phrases.run(parse, args.ace, args.image))
     errors.extend(geographic_extent.run(parse, args.ace, args.image))
     errors.extend(reviewed_nouns.run(parse, args.ace, args.image))
+    errors.extend(relational_prepositions.run(parse, args.ace, args.image))
+    errors.extend(genitive_projection.run(parse, args.ace, args.image))
+    errors.extend(name_pairs.run(parse, args.ace, args.image))
     errors.extend(news_combinations.run(parse, args.ace, args.image))
     errors.extend(fronted_sources.run(parse, args.ace, args.image))
     errors.extend(modal_infinitives.run(parse, args.ace, args.image))
@@ -339,9 +349,13 @@ def main():
     errors.extend(predicate_boundaries.run(parse, args.ace, args.image))
     errors.extend(motion_particles.run(parse, args.ace, args.image))
     errors.extend(traversed_distance.run(parse, args.ace, args.image))
+    errors.extend(digit_agreement.run(parse, args.ace, args.image))
+    errors.extend(spatial_distance.run(parse, args.ace, args.image))
     errors.extend(temporal_distance.run(parse, args.ace, args.image))
     errors.extend(relative_calendar.run(parse, args.ace, args.image))
     errors.extend(shared_articles.run(parse, args.ace, args.image))
+    errors.extend(appellative_names.run(parse, args.ace, args.image))
+    errors.extend(plural_articles.run(parse, args.ace, args.image))
     errors.extend(news_persons.run(parse, args.ace, args.image))
     errors.extend(subtitles.run(parse, args.ace, args.image))
     errors.extend(quoted_messages.run(parse, args.ace, args.image))
@@ -438,6 +452,9 @@ def main():
     print(f"Passed {len(geographic_extent.SENTENCES)} geographic extent and predicate cases.")
     print(f"Passed {len(news_nominals.SENTENCES)} bare noun sense and agreement cases.")
     print(f"Passed {len(reviewed_nouns.SENTENCES)} gender, plural and noun paradigm cases.")
+    print(f"Passed {len(relational_prepositions.SENTENCES)} direct and von complements.")
+    print(f"Passed {len(genitive_projection.SENTENCES)} genitive attachment cases.")
+    print(f"Passed {len(name_pairs.SENTENCES)} bound and registered name pairs.")
     print(f"Passed {len(news_combinations.SENTENCES)} homographic name and measure cases.")
     print(f"Passed {len(fronted_sources.SENTENCES)} attribution cases.")
     print(f"Passed {len(modal_infinitives.SENTENCES)} modal infinitive cases.")
@@ -474,9 +491,13 @@ def main():
     print(f"Passed {len(predicate_boundaries.SENTENCES)} predicate and title boundaries.")
     print(f"Passed {len(motion_particles.SENTENCES)} directional particle contrasts.")
     print(f"Passed {len(traversed_distance.SENTENCES)} path and distance contrasts.")
+    print(f"Passed {len(digit_agreement.SENTENCES)} digit agreement cases.")
+    print(f"Passed {len(spatial_distance.SENTENCES)} spatial offsets.")
     print(f"Passed {len(temporal_distance.SENTENCES)} temporal distances.")
     print(f"Passed {len(relative_calendar.SENTENCES)} relative calendar expressions.")
     print(f"Passed {len(shared_articles.SENTENCES)} shared article constructions.")
+    print(f"Passed {len(appellative_names.SENTENCES)} appellative names.")
+    print(f"Passed {len(plural_articles.SENTENCES)} plural articles.")
     print(f"Passed {len(news_persons.SENTENCES)} bound personal names cases.")
     print(f"Passed {len(subtitles.SENTENCES)} subtitles cases.")
     print(f"Passed {len(quoted_messages.SENTENCES)} quoted messages cases.")

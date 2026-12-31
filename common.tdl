@@ -61,6 +61,7 @@
 :include "tmr/registered-names".
 :include "tmr/us-given-names".
 :include "tmr/news-given-names".
+:include "tmr/reviewed-given".
 :include "tmr/ne1".
 :include "tmr/split".
 :include "tmr/ne2".
@@ -134,6 +135,7 @@
 :include "family-names.tdl".
 :include "corroborated-names.tdl".
 :include "name-homographs.tdl".
+:include "appellatives.tdl".
 :include "multiword-places.tdl".
 :include "occupation-titles.tdl".
 :include "focus-particles.tdl".

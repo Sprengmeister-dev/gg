@@ -9,8 +9,6 @@ homograph-given-grant := bound-given-component-le &
  [ MORPH.LIST.FIRST.STEM < "Grant" >, SYNSEM.LKEYS.KEYTAG "Grant" ].
 homograph-given-han := bound-given-component-le &
  [ MORPH.LIST.FIRST.STEM < "Han" >, SYNSEM.LKEYS.KEYTAG "Han" ].
-homograph-given-ina := bound-given-component-le &
- [ MORPH.LIST.FIRST.STEM < "Ina" >, SYNSEM.LKEYS.KEYTAG "Ina" ].
 homograph-given-jude := bound-given-component-le &
  [ MORPH.LIST.FIRST.STEM < "Jude" >, SYNSEM.LKEYS.KEYTAG "Jude" ].
 homograph-given-kasper := bound-given-component-le &
@@ -51,8 +49,12 @@ homograph-given-tiger := bound-given-component-le &
  [ MORPH.LIST.FIRST.STEM < "Tiger" >, SYNSEM.LKEYS.KEYTAG "Tiger" ].
 homograph-family-acker := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Acker" >, SYNSEM.LKEYS.KEYTAG "Acker" ].
+homograph-family-adelt := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Adelt" >, SYNSEM.LKEYS.KEYTAG "Adelt" ].
 homograph-family-adler := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Adler" >, SYNSEM.LKEYS.KEYTAG "Adler" ].
+homograph-family-ahmadi := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Ahmadi" >, SYNSEM.LKEYS.KEYTAG "Ahmadi" ].
 homograph-family-albanese := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Albanese" >, SYNSEM.LKEYS.KEYTAG "Albanese" ].
 homograph-family-allen := bound-family-component-le &
@@ -61,82 +63,150 @@ homograph-family-anders := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Anders" >, SYNSEM.LKEYS.KEYTAG "Anders" ].
 homograph-family-anfang := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Anfang" >, SYNSEM.LKEYS.KEYTAG "Anfang" ].
-homograph-family-baas := bound-family-component-le &
+homograph-family-anhalt := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Anhalt" >, SYNSEM.LKEYS.KEYTAG "Anhalt" ].
+homograph-family-asen := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Asen" >, SYNSEM.LKEYS.KEYTAG "Asen" ].
+homograph-family-auster := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Auster" >, SYNSEM.LKEYS.KEYTAG "Auster" ].
+homograph-family-baas := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Baas" >, SYNSEM.LKEYS.KEYTAG "Baas" ].
 homograph-family-backhaus := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Backhaus" >, SYNSEM.LKEYS.KEYTAG "Backhaus" ].
 homograph-family-bade := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bade" >, SYNSEM.LKEYS.KEYTAG "Bade" ].
-homograph-family-bader := bound-family-component-le &
+homograph-family-bader := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bader" >, SYNSEM.LKEYS.KEYTAG "Bader" ].
 homograph-family-ball := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Ball" >, SYNSEM.LKEYS.KEYTAG "Ball" ].
+homograph-family-bandura := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bandura" >, SYNSEM.LKEYS.KEYTAG "Bandura" ].
 homograph-family-barke := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Barke" >, SYNSEM.LKEYS.KEYTAG "Barke" ].
 homograph-family-basler := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Basler" >, SYNSEM.LKEYS.KEYTAG "Basler" ].
 homograph-family-bass := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bass" >, SYNSEM.LKEYS.KEYTAG "Bass" ].
-homograph-family-baumgärtner := bound-family-component-le &
+homograph-family-batz := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Batz" >, SYNSEM.LKEYS.KEYTAG "Batz" ].
+homograph-family-baude := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Baude" >, SYNSEM.LKEYS.KEYTAG "Baude" ].
+homograph-family-baumgärtner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Baumgärtner" >, SYNSEM.LKEYS.KEYTAG "Baumgärtner" ].
+homograph-family-bellini := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bellini" >, SYNSEM.LKEYS.KEYTAG "Bellini" ].
+homograph-family-bereuter := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bereuter" >, SYNSEM.LKEYS.KEYTAG "Bereuter" ].
+homograph-family-berghaus := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Berghaus" >, SYNSEM.LKEYS.KEYTAG "Berghaus" ].
+homograph-family-berghof := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Berghof" >, SYNSEM.LKEYS.KEYTAG "Berghof" ].
+homograph-family-bergmüller := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bergmüller" >, SYNSEM.LKEYS.KEYTAG "Bergmüller" ].
 homograph-family-bettel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bettel" >, SYNSEM.LKEYS.KEYTAG "Bettel" ].
-homograph-family-bierbaum := bound-family-component-le &
+homograph-family-biber := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Biber" >, SYNSEM.LKEYS.KEYTAG "Biber" ].
+homograph-family-bierbaum := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bierbaum" >, SYNSEM.LKEYS.KEYTAG "Bierbaum" ].
+homograph-family-bindig := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bindig" >, SYNSEM.LKEYS.KEYTAG "Bindig" ].
+homograph-family-birnbaum := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Birnbaum" >, SYNSEM.LKEYS.KEYTAG "Birnbaum" ].
 homograph-family-bischof := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bischof" >, SYNSEM.LKEYS.KEYTAG "Bischof" ].
+homograph-family-bissel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bissel" >, SYNSEM.LKEYS.KEYTAG "Bissel" ].
+homograph-family-bisset := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bisset" >, SYNSEM.LKEYS.KEYTAG "Bisset" ].
 homograph-family-bitter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bitter" >, SYNSEM.LKEYS.KEYTAG "Bitter" ].
+homograph-family-bland := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bland" >, SYNSEM.LKEYS.KEYTAG "Bland" ].
 homograph-family-blanke := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Blanke" >, SYNSEM.LKEYS.KEYTAG "Blanke" ].
-homograph-family-blinken := bound-family-component-le &
+homograph-family-blaß := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Blaß" >, SYNSEM.LKEYS.KEYTAG "Blaß" ].
+homograph-family-bleicher := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bleicher" >, SYNSEM.LKEYS.KEYTAG "Bleicher" ].
+homograph-family-blinken := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Blinken" >, SYNSEM.LKEYS.KEYTAG "Blinken" ].
 homograph-family-bock := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bock" >, SYNSEM.LKEYS.KEYTAG "Bock" ].
 homograph-family-bohlen := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bohlen" >, SYNSEM.LKEYS.KEYTAG "Bohlen" ].
-homograph-family-borg := bound-family-component-le &
+homograph-family-bohr := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bohr" >, SYNSEM.LKEYS.KEYTAG "Bohr" ].
+homograph-family-bohrer := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bohrer" >, SYNSEM.LKEYS.KEYTAG "Bohrer" ].
+homograph-family-borg := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Borg" >, SYNSEM.LKEYS.KEYTAG "Borg" ].
+homograph-family-bors := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bors" >, SYNSEM.LKEYS.KEYTAG "Bors" ].
 homograph-family-boss := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Boss" >, SYNSEM.LKEYS.KEYTAG "Boss" ].
 homograph-family-bosse := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bosse" >, SYNSEM.LKEYS.KEYTAG "Bosse" ].
-homograph-family-brack := bound-family-component-le &
+homograph-family-bourgeois := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Bourgeois" >, SYNSEM.LKEYS.KEYTAG "Bourgeois" ].
+homograph-family-brack := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Brack" >, SYNSEM.LKEYS.KEYTAG "Brack" ].
 homograph-family-bremer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bremer" >, SYNSEM.LKEYS.KEYTAG "Bremer" ].
-homograph-family-brink := bound-family-component-le &
+homograph-family-briggs := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Briggs" >, SYNSEM.LKEYS.KEYTAG "Briggs" ].
+homograph-family-brink := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Brink" >, SYNSEM.LKEYS.KEYTAG "Brink" ].
 homograph-family-bruch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bruch" >, SYNSEM.LKEYS.KEYTAG "Bruch" ].
 homograph-family-bruder := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bruder" >, SYNSEM.LKEYS.KEYTAG "Bruder" ].
+homograph-family-brunnengräber := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Brunnengräber" >, SYNSEM.LKEYS.KEYTAG "Brunnengräber" ].
 homograph-family-buch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Buch" >, SYNSEM.LKEYS.KEYTAG "Buch" ].
 homograph-family-buchbinder := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Buchbinder" >, SYNSEM.LKEYS.KEYTAG "Buchbinder" ].
-homograph-family-buchmann := bound-family-component-le &
+homograph-family-buchmann := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Buchmann" >, SYNSEM.LKEYS.KEYTAG "Buchmann" ].
+homograph-family-buchmüller := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Buchmüller" >, SYNSEM.LKEYS.KEYTAG "Buchmüller" ].
+homograph-family-buchwald := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Buchwald" >, SYNSEM.LKEYS.KEYTAG "Buchwald" ].
+homograph-family-buff := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Buff" >, SYNSEM.LKEYS.KEYTAG "Buff" ].
+homograph-family-burgmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Burgmann" >, SYNSEM.LKEYS.KEYTAG "Burgmann" ].
 homograph-family-buschor := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Buschor" >, SYNSEM.LKEYS.KEYTAG "Buschor" ].
 homograph-family-busse := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Busse" >, SYNSEM.LKEYS.KEYTAG "Busse" ].
 homograph-family-butscher := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Butscher" >, SYNSEM.LKEYS.KEYTAG "Butscher" ].
+homograph-family-butt := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Butt" >, SYNSEM.LKEYS.KEYTAG "Butt" ].
 homograph-family-büffel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Büffel" >, SYNSEM.LKEYS.KEYTAG "Büffel" ].
 homograph-family-bündchen := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Bündchen" >, SYNSEM.LKEYS.KEYTAG "Bündchen" ].
+homograph-family-casanova := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Casanova" >, SYNSEM.LKEYS.KEYTAG "Casanova" ].
+homograph-family-chan := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Chan" >, SYNSEM.LKEYS.KEYTAG "Chan" ].
 homograph-family-christen := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Christen" >, SYNSEM.LKEYS.KEYTAG "Christen" ].
 homograph-family-cross := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Cross" >, SYNSEM.LKEYS.KEYTAG "Cross" ].
-homograph-family-curry := bound-family-component-le &
+homograph-family-curry := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Curry" >, SYNSEM.LKEYS.KEYTAG "Curry" ].
 homograph-family-damm := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Damm" >, SYNSEM.LKEYS.KEYTAG "Damm" ].
-homograph-family-degen := bound-family-component-le &
+homograph-family-daube := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Daube" >, SYNSEM.LKEYS.KEYTAG "Daube" ].
+homograph-family-degen := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Degen" >, SYNSEM.LKEYS.KEYTAG "Degen" ].
+homograph-family-dehn := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Dehn" >, SYNSEM.LKEYS.KEYTAG "Dehn" ].
 homograph-family-denk := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Denk" >, SYNSEM.LKEYS.KEYTAG "Denk" ].
 homograph-family-depp := bound-family-component-le &
@@ -147,189 +217,343 @@ homograph-family-diener := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Diener" >, SYNSEM.LKEYS.KEYTAG "Diener" ].
 homograph-family-diesel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Diesel" >, SYNSEM.LKEYS.KEYTAG "Diesel" ].
+homograph-family-dinges := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Dinges" >, SYNSEM.LKEYS.KEYTAG "Dinges" ].
+homograph-family-divis := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Divis" >, SYNSEM.LKEYS.KEYTAG "Divis" ].
+homograph-family-dohle := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Dohle" >, SYNSEM.LKEYS.KEYTAG "Dohle" ].
 homograph-family-doppelbauer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Doppelbauer" >, SYNSEM.LKEYS.KEYTAG "Doppelbauer" ].
+homograph-family-dorer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Dorer" >, SYNSEM.LKEYS.KEYTAG "Dorer" ].
 homograph-family-dorn := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Dorn" >, SYNSEM.LKEYS.KEYTAG "Dorn" ].
+homograph-family-dornbach := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Dornbach" >, SYNSEM.LKEYS.KEYTAG "Dornbach" ].
+homograph-family-drache := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Drache" >, SYNSEM.LKEYS.KEYTAG "Drache" ].
 homograph-family-dreier := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Dreier" >, SYNSEM.LKEYS.KEYTAG "Dreier" ].
-homograph-family-driver := bound-family-component-le &
+homograph-family-driver := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Driver" >, SYNSEM.LKEYS.KEYTAG "Driver" ].
-homograph-family-dröge := bound-family-component-le &
+homograph-family-dröge := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Dröge" >, SYNSEM.LKEYS.KEYTAG "Dröge" ].
-homograph-family-dunst := bound-family-component-le &
+homograph-family-dunst := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Dunst" >, SYNSEM.LKEYS.KEYTAG "Dunst" ].
-homograph-family-ecker := bound-family-component-le &
+homograph-family-dörfler := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Dörfler" >, SYNSEM.LKEYS.KEYTAG "Dörfler" ].
+homograph-family-eber := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Eber" >, SYNSEM.LKEYS.KEYTAG "Eber" ].
+homograph-family-ecker := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Ecker" >, SYNSEM.LKEYS.KEYTAG "Ecker" ].
+homograph-family-eckes := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Eckes" >, SYNSEM.LKEYS.KEYTAG "Eckes" ].
+homograph-family-edelmann := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Edelmann" >, SYNSEM.LKEYS.KEYTAG "Edelmann" ].
 homograph-family-eden := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Eden" >, SYNSEM.LKEYS.KEYTAG "Eden" ].
-homograph-family-ehret := bound-family-component-le &
+homograph-family-ehret := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Ehret" >, SYNSEM.LKEYS.KEYTAG "Ehret" ].
 homograph-family-ehrlich := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Ehrlich" >, SYNSEM.LKEYS.KEYTAG "Ehrlich" ].
 homograph-family-eigner := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Eigner" >, SYNSEM.LKEYS.KEYTAG "Eigner" ].
+homograph-family-eisen := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Eisen" >, SYNSEM.LKEYS.KEYTAG "Eisen" ].
 homograph-family-eisenkopf := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Eisenkopf" >, SYNSEM.LKEYS.KEYTAG "Eisenkopf" ].
-homograph-family-eisenmann := bound-family-component-le &
+homograph-family-eisenmann := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Eisenmann" >, SYNSEM.LKEYS.KEYTAG "Eisenmann" ].
-homograph-family-eisenreich := bound-family-component-le &
+homograph-family-eisenreich := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Eisenreich" >, SYNSEM.LKEYS.KEYTAG "Eisenreich" ].
+homograph-family-eismann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Eismann" >, SYNSEM.LKEYS.KEYTAG "Eismann" ].
+homograph-family-elfenbein := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Elfenbein" >, SYNSEM.LKEYS.KEYTAG "Elfenbein" ].
+homograph-family-emmerling := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Emmerling" >, SYNSEM.LKEYS.KEYTAG "Emmerling" ].
 homograph-family-ende := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Ende" >, SYNSEM.LKEYS.KEYTAG "Ende" ].
 homograph-family-engel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Engel" >, SYNSEM.LKEYS.KEYTAG "Engel" ].
-homograph-family-engels := bound-family-component-le &
+homograph-family-engels := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Engels" >, SYNSEM.LKEYS.KEYTAG "Engels" ].
+homograph-family-entenmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Entenmann" >, SYNSEM.LKEYS.KEYTAG "Entenmann" ].
 homograph-family-erben := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Erben" >, SYNSEM.LKEYS.KEYTAG "Erben" ].
-homograph-family-esser := bound-family-component-le &
+homograph-family-esser := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Esser" >, SYNSEM.LKEYS.KEYTAG "Esser" ].
+homograph-family-essers := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Essers" >, SYNSEM.LKEYS.KEYTAG "Essers" ].
+homograph-family-falkner := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Falkner" >, SYNSEM.LKEYS.KEYTAG "Falkner" ].
+homograph-family-falter := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Falter" >, SYNSEM.LKEYS.KEYTAG "Falter" ].
+homograph-family-feiler := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Feiler" >, SYNSEM.LKEYS.KEYTAG "Feiler" ].
 homograph-family-feld := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Feld" >, SYNSEM.LKEYS.KEYTAG "Feld" ].
-homograph-family-fitschen := bound-family-component-le &
+homograph-family-feldhaus := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Feldhaus" >, SYNSEM.LKEYS.KEYTAG "Feldhaus" ].
+homograph-family-fels := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Fels" >, SYNSEM.LKEYS.KEYTAG "Fels" ].
+homograph-family-fingerhut := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Fingerhut" >, SYNSEM.LKEYS.KEYTAG "Fingerhut" ].
+homograph-family-fitschen := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Fitschen" >, SYNSEM.LKEYS.KEYTAG "Fitschen" ].
+homograph-family-fleck := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Fleck" >, SYNSEM.LKEYS.KEYTAG "Fleck" ].
+homograph-family-fleischhacker := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Fleischhacker" >, SYNSEM.LKEYS.KEYTAG "Fleischhacker" ].
+homograph-family-florin := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Florin" >, SYNSEM.LKEYS.KEYTAG "Florin" ].
+homograph-family-flöge := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Flöge" >, SYNSEM.LKEYS.KEYTAG "Flöge" ].
+homograph-family-fossen := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Fossen" >, SYNSEM.LKEYS.KEYTAG "Fossen" ].
+homograph-family-franc := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Franc" >, SYNSEM.LKEYS.KEYTAG "Franc" ].
 homograph-family-freiberger := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Freiberger" >, SYNSEM.LKEYS.KEYTAG "Freiberger" ].
-homograph-family-freigang := bound-family-component-le &
+homograph-family-freigang := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Freigang" >, SYNSEM.LKEYS.KEYTAG "Freigang" ].
 homograph-family-freund := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Freund" >, SYNSEM.LKEYS.KEYTAG "Freund" ].
+homograph-family-friede := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Friede" >, SYNSEM.LKEYS.KEYTAG "Friede" ].
 homograph-family-frisch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Frisch" >, SYNSEM.LKEYS.KEYTAG "Frisch" ].
 homograph-family-frost := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Frost" >, SYNSEM.LKEYS.KEYTAG "Frost" ].
 homograph-family-frühstück := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Frühstück" >, SYNSEM.LKEYS.KEYTAG "Frühstück" ].
-homograph-family-fuchs := bound-family-component-le &
+homograph-family-fuchs := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Fuchs" >, SYNSEM.LKEYS.KEYTAG "Fuchs" ].
-homograph-family-fuhrmann := bound-family-component-le &
+homograph-family-fuhrmann := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Fuhrmann" >, SYNSEM.LKEYS.KEYTAG "Fuhrmann" ].
 homograph-family-funk := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Funk" >, SYNSEM.LKEYS.KEYTAG "Funk" ].
 homograph-family-funke := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Funke" >, SYNSEM.LKEYS.KEYTAG "Funke" ].
-homograph-family-fährmann := bound-family-component-le &
+homograph-family-fährmann := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Fährmann" >, SYNSEM.LKEYS.KEYTAG "Fährmann" ].
 homograph-family-fürst := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Fürst" >, SYNSEM.LKEYS.KEYTAG "Fürst" ].
+homograph-family-galan := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Galan" >, SYNSEM.LKEYS.KEYTAG "Galan" ].
 homograph-family-ganserer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Ganserer" >, SYNSEM.LKEYS.KEYTAG "Ganserer" ].
 homograph-family-gassen := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Gassen" >, SYNSEM.LKEYS.KEYTAG "Gassen" ].
-homograph-family-geier := bound-family-component-le &
+homograph-family-gaus := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gaus" >, SYNSEM.LKEYS.KEYTAG "Gaus" ].
+homograph-family-geck := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Geck" >, SYNSEM.LKEYS.KEYTAG "Geck" ].
+homograph-family-gehl := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gehl" >, SYNSEM.LKEYS.KEYTAG "Gehl" ].
+homograph-family-gehle := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gehle" >, SYNSEM.LKEYS.KEYTAG "Gehle" ].
+homograph-family-geier := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Geier" >, SYNSEM.LKEYS.KEYTAG "Geier" ].
-homograph-family-geisel := bound-family-component-le &
+homograph-family-geisel := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Geisel" >, SYNSEM.LKEYS.KEYTAG "Geisel" ].
+homograph-family-geiser := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Geiser" >, SYNSEM.LKEYS.KEYTAG "Geiser" ].
 homograph-family-geist := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Geist" >, SYNSEM.LKEYS.KEYTAG "Geist" ].
-homograph-family-germer := bound-family-component-le &
+homograph-family-germer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Germer" >, SYNSEM.LKEYS.KEYTAG "Germer" ].
+homograph-family-gerstenberg := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gerstenberg" >, SYNSEM.LKEYS.KEYTAG "Gerstenberg" ].
+homograph-family-gerstl := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gerstl" >, SYNSEM.LKEYS.KEYTAG "Gerstl" ].
 homograph-family-geselle := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Geselle" >, SYNSEM.LKEYS.KEYTAG "Geselle" ].
+homograph-family-gibbons := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gibbons" >, SYNSEM.LKEYS.KEYTAG "Gibbons" ].
+homograph-family-gimpel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gimpel" >, SYNSEM.LKEYS.KEYTAG "Gimpel" ].
 homograph-family-glas := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Glas" >, SYNSEM.LKEYS.KEYTAG "Glas" ].
-homograph-family-glöckner := bound-family-component-le &
+homograph-family-glock := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Glock" >, SYNSEM.LKEYS.KEYTAG "Glock" ].
+homograph-family-glöckner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Glöckner" >, SYNSEM.LKEYS.KEYTAG "Glöckner" ].
 homograph-family-glück := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Glück" >, SYNSEM.LKEYS.KEYTAG "Glück" ].
+homograph-family-gockel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gockel" >, SYNSEM.LKEYS.KEYTAG "Gockel" ].
 homograph-family-gold := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Gold" >, SYNSEM.LKEYS.KEYTAG "Gold" ].
 homograph-family-grant := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Grant" >, SYNSEM.LKEYS.KEYTAG "Grant" ].
+homograph-family-graul := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Graul" >, SYNSEM.LKEYS.KEYTAG "Graul" ].
+homograph-family-greuel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Greuel" >, SYNSEM.LKEYS.KEYTAG "Greuel" ].
+homograph-family-gries := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gries" >, SYNSEM.LKEYS.KEYTAG "Gries" ].
+homograph-family-grieser := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Grieser" >, SYNSEM.LKEYS.KEYTAG "Grieser" ].
 homograph-family-grill := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Grill" >, SYNSEM.LKEYS.KEYTAG "Grill" ].
+homograph-family-grimshaw := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Grimshaw" >, SYNSEM.LKEYS.KEYTAG "Grimshaw" ].
 homograph-family-griss := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Griss" >, SYNSEM.LKEYS.KEYTAG "Griss" ].
 homograph-family-groll := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Groll" >, SYNSEM.LKEYS.KEYTAG "Groll" ].
 homograph-family-gross := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Gross" >, SYNSEM.LKEYS.KEYTAG "Gross" ].
-homograph-family-grosz := bound-family-component-le &
+homograph-family-grosz := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Grosz" >, SYNSEM.LKEYS.KEYTAG "Grosz" ].
 homograph-family-groß := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Groß" >, SYNSEM.LKEYS.KEYTAG "Groß" ].
-homograph-family-grupp := bound-family-component-le &
+homograph-family-grupp := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Grupp" >, SYNSEM.LKEYS.KEYTAG "Grupp" ].
+homograph-family-grübel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Grübel" >, SYNSEM.LKEYS.KEYTAG "Grübel" ].
 homograph-family-grün := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Grün" >, SYNSEM.LKEYS.KEYTAG "Grün" ].
 homograph-family-grüner := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Grüner" >, SYNSEM.LKEYS.KEYTAG "Grüner" ].
+homograph-family-gummer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Gummer" >, SYNSEM.LKEYS.KEYTAG "Gummer" ].
 homograph-family-gärtner := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Gärtner" >, SYNSEM.LKEYS.KEYTAG "Gärtner" ].
-homograph-family-göpel := bound-family-component-le &
+homograph-family-göpel := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Göpel" >, SYNSEM.LKEYS.KEYTAG "Göpel" ].
-homograph-family-haber := bound-family-component-le &
+homograph-family-haber := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Haber" >, SYNSEM.LKEYS.KEYTAG "Haber" ].
-homograph-family-haberer := bound-family-component-le &
+homograph-family-haberer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Haberer" >, SYNSEM.LKEYS.KEYTAG "Haberer" ].
 homograph-family-hack := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hack" >, SYNSEM.LKEYS.KEYTAG "Hack" ].
+homograph-family-hackel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hackel" >, SYNSEM.LKEYS.KEYTAG "Hackel" ].
 homograph-family-hacker := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hacker" >, SYNSEM.LKEYS.KEYTAG "Hacker" ].
 homograph-family-hader := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hader" >, SYNSEM.LKEYS.KEYTAG "Hader" ].
 homograph-family-hafer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hafer" >, SYNSEM.LKEYS.KEYTAG "Hafer" ].
-homograph-family-hafner := bound-family-component-le &
+homograph-family-hafner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hafner" >, SYNSEM.LKEYS.KEYTAG "Hafner" ].
-homograph-family-hain := bound-family-component-le &
+homograph-family-hahne := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hahne" >, SYNSEM.LKEYS.KEYTAG "Hahne" ].
+homograph-family-hain := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hain" >, SYNSEM.LKEYS.KEYTAG "Hain" ].
+homograph-family-hammerschlag := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hammerschlag" >, SYNSEM.LKEYS.KEYTAG "Hammerschlag" ].
 homograph-family-hanger := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hanger" >, SYNSEM.LKEYS.KEYTAG "Hanger" ].
 homograph-family-harder := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Harder" >, SYNSEM.LKEYS.KEYTAG "Harder" ].
 homograph-family-harter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Harter" >, SYNSEM.LKEYS.KEYTAG "Harter" ].
-homograph-family-hauer := bound-family-component-le &
+homograph-family-hasenberg := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hasenberg" >, SYNSEM.LKEYS.KEYTAG "Hasenberg" ].
+homograph-family-hauer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hauer" >, SYNSEM.LKEYS.KEYTAG "Hauer" ].
-homograph-family-hecht := bound-family-component-le &
+homograph-family-hauswald := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hauswald" >, SYNSEM.LKEYS.KEYTAG "Hauswald" ].
+homograph-family-hecht := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hecht" >, SYNSEM.LKEYS.KEYTAG "Hecht" ].
-homograph-family-hecker := bound-family-component-le &
+homograph-family-hecker := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hecker" >, SYNSEM.LKEYS.KEYTAG "Hecker" ].
 homograph-family-heil := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Heil" >, SYNSEM.LKEYS.KEYTAG "Heil" ].
+homograph-family-heiler := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Heiler" >, SYNSEM.LKEYS.KEYTAG "Heiler" ].
 homograph-family-heim := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Heim" >, SYNSEM.LKEYS.KEYTAG "Heim" ].
-homograph-family-heinze := bound-family-component-le &
+homograph-family-heimer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Heimer" >, SYNSEM.LKEYS.KEYTAG "Heimer" ].
+homograph-family-heinze := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Heinze" >, SYNSEM.LKEYS.KEYTAG "Heinze" ].
-homograph-family-heiser := bound-family-component-le &
+homograph-family-heiser := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Heiser" >, SYNSEM.LKEYS.KEYTAG "Heiser" ].
+homograph-family-heister := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Heister" >, SYNSEM.LKEYS.KEYTAG "Heister" ].
 homograph-family-heiß := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Heiß" >, SYNSEM.LKEYS.KEYTAG "Heiß" ].
 homograph-family-hell := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hell" >, SYNSEM.LKEYS.KEYTAG "Hell" ].
 homograph-family-helm := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Helm" >, SYNSEM.LKEYS.KEYTAG "Helm" ].
-homograph-family-hemmer := bound-family-component-le &
+homograph-family-helmes := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Helmes" >, SYNSEM.LKEYS.KEYTAG "Helmes" ].
+homograph-family-hemmer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hemmer" >, SYNSEM.LKEYS.KEYTAG "Hemmer" ].
 homograph-family-hengst := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hengst" >, SYNSEM.LKEYS.KEYTAG "Hengst" ].
-homograph-family-henke := bound-family-component-le &
+homograph-family-henke := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Henke" >, SYNSEM.LKEYS.KEYTAG "Henke" ].
+homograph-family-hennen := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hennen" >, SYNSEM.LKEYS.KEYTAG "Hennen" ].
+homograph-family-herden := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Herden" >, SYNSEM.LKEYS.KEYTAG "Herden" ].
 homograph-family-hering := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hering" >, SYNSEM.LKEYS.KEYTAG "Hering" ].
 homograph-family-herz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Herz" >, SYNSEM.LKEYS.KEYTAG "Herz" ].
 homograph-family-heuer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Heuer" >, SYNSEM.LKEYS.KEYTAG "Heuer" ].
+homograph-family-himmelsbach := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Himmelsbach" >, SYNSEM.LKEYS.KEYTAG "Himmelsbach" ].
+homograph-family-hingst := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hingst" >, SYNSEM.LKEYS.KEYTAG "Hingst" ].
+homograph-family-hinke := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hinke" >, SYNSEM.LKEYS.KEYTAG "Hinke" ].
 homograph-family-hintermann := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hintermann" >, SYNSEM.LKEYS.KEYTAG "Hintermann" ].
+homograph-family-hippe := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hippe" >, SYNSEM.LKEYS.KEYTAG "Hippe" ].
+homograph-family-hirt := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hirt" >, SYNSEM.LKEYS.KEYTAG "Hirt" ].
 homograph-family-hirte := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hirte" >, SYNSEM.LKEYS.KEYTAG "Hirte" ].
 homograph-family-hoch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hoch" >, SYNSEM.LKEYS.KEYTAG "Hoch" ].
+homograph-family-hock := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hock" >, SYNSEM.LKEYS.KEYTAG "Hock" ].
+homograph-family-holden := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Holden" >, SYNSEM.LKEYS.KEYTAG "Holden" ].
 homograph-family-holz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Holz" >, SYNSEM.LKEYS.KEYTAG "Holz" ].
-homograph-family-hummer := bound-family-component-le &
+homograph-family-holze := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Holze" >, SYNSEM.LKEYS.KEYTAG "Holze" ].
+homograph-family-hornberger := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hornberger" >, SYNSEM.LKEYS.KEYTAG "Hornberger" ].
+homograph-family-horne := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Horne" >, SYNSEM.LKEYS.KEYTAG "Horne" ].
+homograph-family-hornschuh := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hornschuh" >, SYNSEM.LKEYS.KEYTAG "Hornschuh" ].
+homograph-family-huhn := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Huhn" >, SYNSEM.LKEYS.KEYTAG "Huhn" ].
+homograph-family-hummer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hummer" >, SYNSEM.LKEYS.KEYTAG "Hummer" ].
-homograph-family-hurst := bound-family-component-le &
+homograph-family-hungerecker := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hungerecker" >, SYNSEM.LKEYS.KEYTAG "Hungerecker" ].
+homograph-family-hupfer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hupfer" >, SYNSEM.LKEYS.KEYTAG "Hupfer" ].
+homograph-family-hurst := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Hurst" >, SYNSEM.LKEYS.KEYTAG "Hurst" ].
 homograph-family-häuser := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Häuser" >, SYNSEM.LKEYS.KEYTAG "Häuser" ].
-homograph-family-häusler := bound-family-component-le &
+homograph-family-häusler := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Häusler" >, SYNSEM.LKEYS.KEYTAG "Häusler" ].
-homograph-family-jakobi := bound-family-component-le &
+homograph-family-hölzer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hölzer" >, SYNSEM.LKEYS.KEYTAG "Hölzer" ].
+homograph-family-hübel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hübel" >, SYNSEM.LKEYS.KEYTAG "Hübel" ].
+homograph-family-hüfner := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Hüfner" >, SYNSEM.LKEYS.KEYTAG "Hüfner" ].
+homograph-family-ingram := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Ingram" >, SYNSEM.LKEYS.KEYTAG "Ingram" ].
+homograph-family-jakobi := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Jakobi" >, SYNSEM.LKEYS.KEYTAG "Jakobi" ].
 homograph-family-jobs := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Jobs" >, SYNSEM.LKEYS.KEYTAG "Jobs" ].
@@ -339,13 +563,21 @@ homograph-family-just := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Just" >, SYNSEM.LKEYS.KEYTAG "Just" ].
 homograph-family-jünger := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Jünger" >, SYNSEM.LKEYS.KEYTAG "Jünger" ].
+homograph-family-kammel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kammel" >, SYNSEM.LKEYS.KEYTAG "Kammel" ].
 homograph-family-kanga := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kanga" >, SYNSEM.LKEYS.KEYTAG "Kanga" ].
 homograph-family-kantor := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kantor" >, SYNSEM.LKEYS.KEYTAG "Kantor" ].
-homograph-family-kaplan := bound-family-component-le &
+homograph-family-kaplan := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kaplan" >, SYNSEM.LKEYS.KEYTAG "Kaplan" ].
-homograph-family-karner := bound-family-component-le &
+homograph-family-kara := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kara" >, SYNSEM.LKEYS.KEYTAG "Kara" ].
+homograph-family-karas := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Karas" >, SYNSEM.LKEYS.KEYTAG "Karas" ].
+homograph-family-karg := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Karg" >, SYNSEM.LKEYS.KEYTAG "Karg" ].
+homograph-family-karner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Karner" >, SYNSEM.LKEYS.KEYTAG "Karner" ].
 homograph-family-kasper := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kasper" >, SYNSEM.LKEYS.KEYTAG "Kasper" ].
@@ -355,52 +587,94 @@ homograph-family-kater := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kater" >, SYNSEM.LKEYS.KEYTAG "Kater" ].
 homograph-family-kellner := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kellner" >, SYNSEM.LKEYS.KEYTAG "Kellner" ].
-homograph-family-kerber := bound-family-component-le &
+homograph-family-kerber := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kerber" >, SYNSEM.LKEYS.KEYTAG "Kerber" ].
+homograph-family-kernstock := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kernstock" >, SYNSEM.LKEYS.KEYTAG "Kernstock" ].
+homograph-family-kessel := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kessel" >, SYNSEM.LKEYS.KEYTAG "Kessel" ].
+homograph-family-keusch := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Keusch" >, SYNSEM.LKEYS.KEYTAG "Keusch" ].
 homograph-family-kind := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kind" >, SYNSEM.LKEYS.KEYTAG "Kind" ].
-homograph-family-klammer := bound-family-component-le &
+homograph-family-kirschbaum := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kirschbaum" >, SYNSEM.LKEYS.KEYTAG "Kirschbaum" ].
+homograph-family-klammer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Klammer" >, SYNSEM.LKEYS.KEYTAG "Klammer" ].
+homograph-family-klapp := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Klapp" >, SYNSEM.LKEYS.KEYTAG "Klapp" ].
 homograph-family-klar := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Klar" >, SYNSEM.LKEYS.KEYTAG "Klar" ].
-homograph-family-kleber := bound-family-component-le &
+homograph-family-klaß := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Klaß" >, SYNSEM.LKEYS.KEYTAG "Klaß" ].
+homograph-family-kleber := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kleber" >, SYNSEM.LKEYS.KEYTAG "Kleber" ].
 homograph-family-kleine := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kleine" >, SYNSEM.LKEYS.KEYTAG "Kleine" ].
+homograph-family-klepper := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Klepper" >, SYNSEM.LKEYS.KEYTAG "Klepper" ].
 homograph-family-kling := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kling" >, SYNSEM.LKEYS.KEYTAG "Kling" ].
-homograph-family-klos := bound-family-component-le &
+homograph-family-klinge := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Klinge" >, SYNSEM.LKEYS.KEYTAG "Klinge" ].
+homograph-family-klinke := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Klinke" >, SYNSEM.LKEYS.KEYTAG "Klinke" ].
+homograph-family-klopf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Klopf" >, SYNSEM.LKEYS.KEYTAG "Klopf" ].
+homograph-family-klos := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Klos" >, SYNSEM.LKEYS.KEYTAG "Klos" ].
 homograph-family-klotz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Klotz" >, SYNSEM.LKEYS.KEYTAG "Klotz" ].
-homograph-family-kloß := bound-family-component-le &
+homograph-family-kloß := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kloß" >, SYNSEM.LKEYS.KEYTAG "Kloß" ].
 homograph-family-klug := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Klug" >, SYNSEM.LKEYS.KEYTAG "Klug" ].
 homograph-family-kluge := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kluge" >, SYNSEM.LKEYS.KEYTAG "Kluge" ].
+homograph-family-knobel := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Knobel" >, SYNSEM.LKEYS.KEYTAG "Knobel" ].
 homograph-family-knopf := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Knopf" >, SYNSEM.LKEYS.KEYTAG "Knopf" ].
 homograph-family-kobel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kobel" >, SYNSEM.LKEYS.KEYTAG "Kobel" ].
-homograph-family-kober := bound-family-component-le &
+homograph-family-kober := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kober" >, SYNSEM.LKEYS.KEYTAG "Kober" ].
+homograph-family-kollar := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kollar" >, SYNSEM.LKEYS.KEYTAG "Kollar" ].
 homograph-family-kopf := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kopf" >, SYNSEM.LKEYS.KEYTAG "Kopf" ].
+homograph-family-kosak := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kosak" >, SYNSEM.LKEYS.KEYTAG "Kosak" ].
+homograph-family-kotter := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kotter" >, SYNSEM.LKEYS.KEYTAG "Kotter" ].
 homograph-family-kotz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kotz" >, SYNSEM.LKEYS.KEYTAG "Kotz" ].
 homograph-family-kracht := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kracht" >, SYNSEM.LKEYS.KEYTAG "Kracht" ].
-homograph-family-kral := bound-family-component-le &
+homograph-family-kral := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kral" >, SYNSEM.LKEYS.KEYTAG "Kral" ].
+homograph-family-krampe := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Krampe" >, SYNSEM.LKEYS.KEYTAG "Krampe" ].
 homograph-family-kranz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kranz" >, SYNSEM.LKEYS.KEYTAG "Kranz" ].
+homograph-family-krauter := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Krauter" >, SYNSEM.LKEYS.KEYTAG "Krauter" ].
 homograph-family-kreis := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kreis" >, SYNSEM.LKEYS.KEYTAG "Kreis" ].
+homograph-family-kresse := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kresse" >, SYNSEM.LKEYS.KEYTAG "Kresse" ].
 homograph-family-krieger := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Krieger" >, SYNSEM.LKEYS.KEYTAG "Krieger" ].
-homograph-family-krug := bound-family-component-le &
+homograph-family-krill := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Krill" >, SYNSEM.LKEYS.KEYTAG "Krill" ].
+homograph-family-kropf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kropf" >, SYNSEM.LKEYS.KEYTAG "Kropf" ].
+homograph-family-kross := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kross" >, SYNSEM.LKEYS.KEYTAG "Kross" ].
+homograph-family-krug := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Krug" >, SYNSEM.LKEYS.KEYTAG "Krug" ].
+homograph-family-krügel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Krügel" >, SYNSEM.LKEYS.KEYTAG "Krügel" ].
 homograph-family-kuban := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kuban" >, SYNSEM.LKEYS.KEYTAG "Kuban" ].
 homograph-family-kufen := bound-family-component-le &
@@ -409,33 +683,67 @@ homograph-family-kuhle := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kuhle" >, SYNSEM.LKEYS.KEYTAG "Kuhle" ].
 homograph-family-kummer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kummer" >, SYNSEM.LKEYS.KEYTAG "Kummer" ].
+homograph-family-kunstmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kunstmann" >, SYNSEM.LKEYS.KEYTAG "Kunstmann" ].
+homograph-family-kurschat := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kurschat" >, SYNSEM.LKEYS.KEYTAG "Kurschat" ].
 homograph-family-kurz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kurz" >, SYNSEM.LKEYS.KEYTAG "Kurz" ].
+homograph-family-kutter := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kutter" >, SYNSEM.LKEYS.KEYTAG "Kutter" ].
+homograph-family-kämpf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kämpf" >, SYNSEM.LKEYS.KEYTAG "Kämpf" ].
+homograph-family-käser := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Käser" >, SYNSEM.LKEYS.KEYTAG "Käser" ].
+homograph-family-köpf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Köpf" >, SYNSEM.LKEYS.KEYTAG "Köpf" ].
 homograph-family-kühl := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Kühl" >, SYNSEM.LKEYS.KEYTAG "Kühl" ].
+homograph-family-kündig := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kündig" >, SYNSEM.LKEYS.KEYTAG "Kündig" ].
+homograph-family-kürten := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kürten" >, SYNSEM.LKEYS.KEYTAG "Kürten" ].
 homograph-family-küster := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Küster" >, SYNSEM.LKEYS.KEYTAG "Küster" ].
+homograph-family-lach := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Lach" >, SYNSEM.LKEYS.KEYTAG "Lach" ].
 homograph-family-lagerfeld := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Lagerfeld" >, SYNSEM.LKEYS.KEYTAG "Lagerfeld" ].
-homograph-family-landgraf := bound-family-component-le &
+homograph-family-lais := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Lais" >, SYNSEM.LKEYS.KEYTAG "Lais" ].
+homograph-family-landgraf := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Landgraf" >, SYNSEM.LKEYS.KEYTAG "Landgraf" ].
+homograph-family-landmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Landmann" >, SYNSEM.LKEYS.KEYTAG "Landmann" ].
+homograph-family-langbein := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Langbein" >, SYNSEM.LKEYS.KEYTAG "Langbein" ].
 homograph-family-langer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Langer" >, SYNSEM.LKEYS.KEYTAG "Langer" ].
-homograph-family-lauer := bound-family-component-le &
+homograph-family-lasch := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Lasch" >, SYNSEM.LKEYS.KEYTAG "Lasch" ].
+homograph-family-laue := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Laue" >, SYNSEM.LKEYS.KEYTAG "Laue" ].
+homograph-family-lauer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Lauer" >, SYNSEM.LKEYS.KEYTAG "Lauer" ].
 homograph-family-lauter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Lauter" >, SYNSEM.LKEYS.KEYTAG "Lauter" ].
 homograph-family-legat := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Legat" >, SYNSEM.LKEYS.KEYTAG "Legat" ].
-homograph-family-leitgeb := bound-family-component-le &
+homograph-family-leier := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Leier" >, SYNSEM.LKEYS.KEYTAG "Leier" ].
+homograph-family-leitgeb := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Leitgeb" >, SYNSEM.LKEYS.KEYTAG "Leitgeb" ].
 homograph-family-lenk := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Lenk" >, SYNSEM.LKEYS.KEYTAG "Lenk" ].
+homograph-family-lenze := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Lenze" >, SYNSEM.LKEYS.KEYTAG "Lenze" ].
 homograph-family-licht := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Licht" >, SYNSEM.LKEYS.KEYTAG "Licht" ].
 homograph-family-lichter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Lichter" >, SYNSEM.LKEYS.KEYTAG "Lichter" ].
-homograph-family-linder := bound-family-component-le &
+homograph-family-lind := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Lind" >, SYNSEM.LKEYS.KEYTAG "Lind" ].
+homograph-family-linder := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Linder" >, SYNSEM.LKEYS.KEYTAG "Linder" ].
 homograph-family-link := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Link" >, SYNSEM.LKEYS.KEYTAG "Link" ].
@@ -443,39 +751,57 @@ homograph-family-linke := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Linke" >, SYNSEM.LKEYS.KEYTAG "Linke" ].
 homograph-family-loch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Loch" >, SYNSEM.LKEYS.KEYTAG "Loch" ].
-homograph-family-locher := bound-family-component-le &
+homograph-family-locher := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Locher" >, SYNSEM.LKEYS.KEYTAG "Locher" ].
+homograph-family-lode := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Lode" >, SYNSEM.LKEYS.KEYTAG "Lode" ].
 homograph-family-luft := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Luft" >, SYNSEM.LKEYS.KEYTAG "Luft" ].
+homograph-family-lösch := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Lösch" >, SYNSEM.LKEYS.KEYTAG "Lösch" ].
+homograph-family-löwe := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Löwe" >, SYNSEM.LKEYS.KEYTAG "Löwe" ].
 homograph-family-lücke := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Lücke" >, SYNSEM.LKEYS.KEYTAG "Lücke" ].
 homograph-family-mager := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Mager" >, SYNSEM.LKEYS.KEYTAG "Mager" ].
 homograph-family-magnet := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Magnet" >, SYNSEM.LKEYS.KEYTAG "Magnet" ].
+homograph-family-mahl := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Mahl" >, SYNSEM.LKEYS.KEYTAG "Mahl" ].
+homograph-family-maibaum := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Maibaum" >, SYNSEM.LKEYS.KEYTAG "Maibaum" ].
 homograph-family-mais := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Mais" >, SYNSEM.LKEYS.KEYTAG "Mais" ].
 homograph-family-males := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Males" >, SYNSEM.LKEYS.KEYTAG "Males" ].
+homograph-family-malm := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Malm" >, SYNSEM.LKEYS.KEYTAG "Malm" ].
+homograph-family-mandel := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Mandel" >, SYNSEM.LKEYS.KEYTAG "Mandel" ].
 homograph-family-mann := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Mann" >, SYNSEM.LKEYS.KEYTAG "Mann" ].
-homograph-family-manns := bound-family-component-le &
+homograph-family-manns := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Manns" >, SYNSEM.LKEYS.KEYTAG "Manns" ].
-homograph-family-marin := bound-family-component-le &
+homograph-family-marin := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Marin" >, SYNSEM.LKEYS.KEYTAG "Marin" ].
 homograph-family-marsch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Marsch" >, SYNSEM.LKEYS.KEYTAG "Marsch" ].
-homograph-family-marschall := bound-family-component-le &
+homograph-family-marschall := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Marschall" >, SYNSEM.LKEYS.KEYTAG "Marschall" ].
 homograph-family-masala := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Masala" >, SYNSEM.LKEYS.KEYTAG "Masala" ].
 homograph-family-maske := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Maske" >, SYNSEM.LKEYS.KEYTAG "Maske" ].
+homograph-family-massenberg := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Massenberg" >, SYNSEM.LKEYS.KEYTAG "Massenberg" ].
+homograph-family-mast := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Mast" >, SYNSEM.LKEYS.KEYTAG "Mast" ].
 homograph-family-matt := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Matt" >, SYNSEM.LKEYS.KEYTAG "Matt" ].
 homograph-family-matter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Matter" >, SYNSEM.LKEYS.KEYTAG "Matter" ].
-homograph-family-mattes := bound-family-component-le &
+homograph-family-mattes := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Mattes" >, SYNSEM.LKEYS.KEYTAG "Mattes" ].
 homograph-family-mauer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Mauer" >, SYNSEM.LKEYS.KEYTAG "Mauer" ].
@@ -483,24 +809,42 @@ homograph-family-maurer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Maurer" >, SYNSEM.LKEYS.KEYTAG "Maurer" ].
 homograph-family-maus := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Maus" >, SYNSEM.LKEYS.KEYTAG "Maus" ].
-homograph-family-meissner := bound-family-component-le &
+homograph-family-meder := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Meder" >, SYNSEM.LKEYS.KEYTAG "Meder" ].
+homograph-family-mehlhorn := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Mehlhorn" >, SYNSEM.LKEYS.KEYTAG "Mehlhorn" ].
+homograph-family-meissner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Meissner" >, SYNSEM.LKEYS.KEYTAG "Meissner" ].
 homograph-family-meister := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Meister" >, SYNSEM.LKEYS.KEYTAG "Meister" ].
 homograph-family-meißner := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Meißner" >, SYNSEM.LKEYS.KEYTAG "Meißner" ].
+homograph-family-mergel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Mergel" >, SYNSEM.LKEYS.KEYTAG "Mergel" ].
 homograph-family-merlan := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Merlan" >, SYNSEM.LKEYS.KEYTAG "Merlan" ].
-homograph-family-messi := bound-family-component-le &
+homograph-family-messi := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Messi" >, SYNSEM.LKEYS.KEYTAG "Messi" ].
 homograph-family-milde := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Milde" >, SYNSEM.LKEYS.KEYTAG "Milde" ].
-homograph-family-mohn := bound-family-component-le &
+homograph-family-misch := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Misch" >, SYNSEM.LKEYS.KEYTAG "Misch" ].
+homograph-family-mittelstädt := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Mittelstädt" >, SYNSEM.LKEYS.KEYTAG "Mittelstädt" ].
+homograph-family-mohn := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Mohn" >, SYNSEM.LKEYS.KEYTAG "Mohn" ].
+homograph-family-mondschein := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Mondschein" >, SYNSEM.LKEYS.KEYTAG "Mondschein" ].
+homograph-family-moor := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Moor" >, SYNSEM.LKEYS.KEYTAG "Moor" ].
 homograph-family-moors := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Moors" >, SYNSEM.LKEYS.KEYTAG "Moors" ].
+homograph-family-morscher := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Morscher" >, SYNSEM.LKEYS.KEYTAG "Morscher" ].
 homograph-family-moskwa := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Moskwa" >, SYNSEM.LKEYS.KEYTAG "Moskwa" ].
+homograph-family-nachtigall := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Nachtigall" >, SYNSEM.LKEYS.KEYTAG "Nachtigall" ].
 homograph-family-nagel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Nagel" >, SYNSEM.LKEYS.KEYTAG "Nagel" ].
 homograph-family-nebel := bound-family-component-le &
@@ -511,146 +855,262 @@ homograph-family-nepp := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Nepp" >, SYNSEM.LKEYS.KEYTAG "Nepp" ].
 homograph-family-neuer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Neuer" >, SYNSEM.LKEYS.KEYTAG "Neuer" ].
-homograph-family-neuner := bound-family-component-le &
+homograph-family-neuner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Neuner" >, SYNSEM.LKEYS.KEYTAG "Neuner" ].
-homograph-family-niederberger := bound-family-component-le &
+homograph-family-niederberger := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Niederberger" >, SYNSEM.LKEYS.KEYTAG "Niederberger" ].
-homograph-family-nies := bound-family-component-le &
+homograph-family-niederer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Niederer" >, SYNSEM.LKEYS.KEYTAG "Niederer" ].
+homograph-family-nies := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Nies" >, SYNSEM.LKEYS.KEYTAG "Nies" ].
-homograph-family-nordmann := bound-family-component-le &
+homograph-family-nissen := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Nissen" >, SYNSEM.LKEYS.KEYTAG "Nissen" ].
+homograph-family-noble := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Noble" >, SYNSEM.LKEYS.KEYTAG "Noble" ].
+homograph-family-nordmann := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Nordmann" >, SYNSEM.LKEYS.KEYTAG "Nordmann" ].
+homograph-family-obrist := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Obrist" >, SYNSEM.LKEYS.KEYTAG "Obrist" ].
 homograph-family-obst := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Obst" >, SYNSEM.LKEYS.KEYTAG "Obst" ].
-homograph-family-page := bound-family-component-le &
+homograph-family-page := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Page" >, SYNSEM.LKEYS.KEYTAG "Page" ].
 homograph-family-patch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Patch" >, SYNSEM.LKEYS.KEYTAG "Patch" ].
-homograph-family-patz := bound-family-component-le &
+homograph-family-patz := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Patz" >, SYNSEM.LKEYS.KEYTAG "Patz" ].
 homograph-family-pegel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pegel" >, SYNSEM.LKEYS.KEYTAG "Pegel" ].
+homograph-family-pein := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Pein" >, SYNSEM.LKEYS.KEYTAG "Pein" ].
+homograph-family-pelletier := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Pelletier" >, SYNSEM.LKEYS.KEYTAG "Pelletier" ].
 homograph-family-pence := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pence" >, SYNSEM.LKEYS.KEYTAG "Pence" ].
 homograph-family-penn := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Penn" >, SYNSEM.LKEYS.KEYTAG "Penn" ].
-homograph-family-penner := bound-family-component-le &
+homograph-family-penner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Penner" >, SYNSEM.LKEYS.KEYTAG "Penner" ].
 homograph-family-pfeffer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pfeffer" >, SYNSEM.LKEYS.KEYTAG "Pfeffer" ].
 homograph-family-pfeil := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pfeil" >, SYNSEM.LKEYS.KEYTAG "Pfeil" ].
+homograph-family-pfennig := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Pfennig" >, SYNSEM.LKEYS.KEYTAG "Pfennig" ].
 homograph-family-pflaume := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pflaume" >, SYNSEM.LKEYS.KEYTAG "Pflaume" ].
 homograph-family-pinto := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pinto" >, SYNSEM.LKEYS.KEYTAG "Pinto" ].
-homograph-family-plank := bound-family-component-le &
+homograph-family-plank := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Plank" >, SYNSEM.LKEYS.KEYTAG "Plank" ].
 homograph-family-platter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Platter" >, SYNSEM.LKEYS.KEYTAG "Platter" ].
 homograph-family-platz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Platz" >, SYNSEM.LKEYS.KEYTAG "Platz" ].
+homograph-family-plumpe := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Plumpe" >, SYNSEM.LKEYS.KEYTAG "Plumpe" ].
 homograph-family-polster := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Polster" >, SYNSEM.LKEYS.KEYTAG "Polster" ].
-homograph-family-polt := bound-family-component-le &
+homograph-family-polt := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Polt" >, SYNSEM.LKEYS.KEYTAG "Polt" ].
 homograph-family-polter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Polter" >, SYNSEM.LKEYS.KEYTAG "Polter" ].
-homograph-family-porter := bound-family-component-le &
+homograph-family-pope := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Pope" >, SYNSEM.LKEYS.KEYTAG "Pope" ].
+homograph-family-porter := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Porter" >, SYNSEM.LKEYS.KEYTAG "Porter" ].
 homograph-family-pott := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pott" >, SYNSEM.LKEYS.KEYTAG "Pott" ].
+homograph-family-potts := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Potts" >, SYNSEM.LKEYS.KEYTAG "Potts" ].
 homograph-family-preis := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Preis" >, SYNSEM.LKEYS.KEYTAG "Preis" ].
-homograph-family-pröll := bound-family-component-le &
+homograph-family-prior := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Prior" >, SYNSEM.LKEYS.KEYTAG "Prior" ].
+homograph-family-proll := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Proll" >, SYNSEM.LKEYS.KEYTAG "Proll" ].
+homograph-family-pröll := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Pröll" >, SYNSEM.LKEYS.KEYTAG "Pröll" ].
 homograph-family-putz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Putz" >, SYNSEM.LKEYS.KEYTAG "Putz" ].
+homograph-family-radmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Radmann" >, SYNSEM.LKEYS.KEYTAG "Radmann" ].
+homograph-family-rados := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rados" >, SYNSEM.LKEYS.KEYTAG "Rados" ].
+homograph-family-raff := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Raff" >, SYNSEM.LKEYS.KEYTAG "Raff" ].
+homograph-family-rahm := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rahm" >, SYNSEM.LKEYS.KEYTAG "Rahm" ].
 homograph-family-rahmen := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rahmen" >, SYNSEM.LKEYS.KEYTAG "Rahmen" ].
+homograph-family-ramm := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Ramm" >, SYNSEM.LKEYS.KEYTAG "Ramm" ].
+homograph-family-raschle := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Raschle" >, SYNSEM.LKEYS.KEYTAG "Raschle" ].
+homograph-family-rauh := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rauh" >, SYNSEM.LKEYS.KEYTAG "Rauh" ].
 homograph-family-raum := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Raum" >, SYNSEM.LKEYS.KEYTAG "Raum" ].
 homograph-family-rausch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rausch" >, SYNSEM.LKEYS.KEYTAG "Rausch" ].
-homograph-family-reese := bound-family-component-le &
+homograph-family-rech := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rech" >, SYNSEM.LKEYS.KEYTAG "Rech" ].
+homograph-family-reese := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Reese" >, SYNSEM.LKEYS.KEYTAG "Reese" ].
-homograph-family-reichert := bound-family-component-le &
+homograph-family-reichert := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Reichert" >, SYNSEM.LKEYS.KEYTAG "Reichert" ].
 homograph-family-reif := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Reif" >, SYNSEM.LKEYS.KEYTAG "Reif" ].
-homograph-family-reim := bound-family-component-le &
+homograph-family-reim := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Reim" >, SYNSEM.LKEYS.KEYTAG "Reim" ].
-homograph-family-riemer := bound-family-component-le &
+homograph-family-riemer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Riemer" >, SYNSEM.LKEYS.KEYTAG "Riemer" ].
 homograph-family-ring := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Ring" >, SYNSEM.LKEYS.KEYTAG "Ring" ].
+homograph-family-rippe := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rippe" >, SYNSEM.LKEYS.KEYTAG "Rippe" ].
 homograph-family-robben := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Robben" >, SYNSEM.LKEYS.KEYTAG "Robben" ].
+homograph-family-rodel := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rodel" >, SYNSEM.LKEYS.KEYTAG "Rodel" ].
+homograph-family-rogner := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rogner" >, SYNSEM.LKEYS.KEYTAG "Rogner" ].
+homograph-family-roher := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Roher" >, SYNSEM.LKEYS.KEYTAG "Roher" ].
 homograph-family-rohr := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rohr" >, SYNSEM.LKEYS.KEYTAG "Rohr" ].
-homograph-family-rose := bound-family-component-le &
+homograph-family-rose := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rose" >, SYNSEM.LKEYS.KEYTAG "Rose" ].
 homograph-family-rosen := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rosen" >, SYNSEM.LKEYS.KEYTAG "Rosen" ].
+homograph-family-rosenbaum := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rosenbaum" >, SYNSEM.LKEYS.KEYTAG "Rosenbaum" ].
+homograph-family-rosenbusch := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rosenbusch" >, SYNSEM.LKEYS.KEYTAG "Rosenbusch" ].
+homograph-family-rosenlöcher := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rosenlöcher" >, SYNSEM.LKEYS.KEYTAG "Rosenlöcher" ].
 homograph-family-rott := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rott" >, SYNSEM.LKEYS.KEYTAG "Rott" ].
+homograph-family-ruch := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Ruch" >, SYNSEM.LKEYS.KEYTAG "Ruch" ].
 homograph-family-rummel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rummel" >, SYNSEM.LKEYS.KEYTAG "Rummel" ].
 homograph-family-rumpf := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rumpf" >, SYNSEM.LKEYS.KEYTAG "Rumpf" ].
 homograph-family-rune := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rune" >, SYNSEM.LKEYS.KEYTAG "Rune" ].
-homograph-family-rösti := bound-family-component-le &
+homograph-family-rusch := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rusch" >, SYNSEM.LKEYS.KEYTAG "Rusch" ].
+homograph-family-rödel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Rödel" >, SYNSEM.LKEYS.KEYTAG "Rödel" ].
+homograph-family-röhrig := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Röhrig" >, SYNSEM.LKEYS.KEYTAG "Röhrig" ].
+homograph-family-rösti := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Rösti" >, SYNSEM.LKEYS.KEYTAG "Rösti" ].
 homograph-family-sack := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sack" >, SYNSEM.LKEYS.KEYTAG "Sack" ].
 homograph-family-saget := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Saget" >, SYNSEM.LKEYS.KEYTAG "Saget" ].
-homograph-family-sasse := bound-family-component-le &
+homograph-family-sandmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Sandmann" >, SYNSEM.LKEYS.KEYTAG "Sandmann" ].
+homograph-family-sandoval := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Sandoval" >, SYNSEM.LKEYS.KEYTAG "Sandoval" ].
+homograph-family-sasse := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sasse" >, SYNSEM.LKEYS.KEYTAG "Sasse" ].
 homograph-family-sauer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sauer" >, SYNSEM.LKEYS.KEYTAG "Sauer" ].
+homograph-family-schacher := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schacher" >, SYNSEM.LKEYS.KEYTAG "Schacher" ].
 homograph-family-schacht := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schacht" >, SYNSEM.LKEYS.KEYTAG "Schacht" ].
+homograph-family-schader := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schader" >, SYNSEM.LKEYS.KEYTAG "Schader" ].
+homograph-family-schalk := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schalk" >, SYNSEM.LKEYS.KEYTAG "Schalk" ].
+homograph-family-schall := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schall" >, SYNSEM.LKEYS.KEYTAG "Schall" ].
 homograph-family-scharf := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Scharf" >, SYNSEM.LKEYS.KEYTAG "Scharf" ].
 homograph-family-schatz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schatz" >, SYNSEM.LKEYS.KEYTAG "Schatz" ].
+homograph-family-schatzmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schatzmann" >, SYNSEM.LKEYS.KEYTAG "Schatzmann" ].
 homograph-family-schauer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schauer" >, SYNSEM.LKEYS.KEYTAG "Schauer" ].
-homograph-family-schauerte := bound-family-component-le &
+homograph-family-schauerte := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schauerte" >, SYNSEM.LKEYS.KEYTAG "Schauerte" ].
-homograph-family-scheuer := bound-family-component-le &
+homograph-family-scheffel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Scheffel" >, SYNSEM.LKEYS.KEYTAG "Scheffel" ].
+homograph-family-schelle := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schelle" >, SYNSEM.LKEYS.KEYTAG "Schelle" ].
+homograph-family-schemel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schemel" >, SYNSEM.LKEYS.KEYTAG "Schemel" ].
+homograph-family-schepp := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schepp" >, SYNSEM.LKEYS.KEYTAG "Schepp" ].
+homograph-family-scheuer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Scheuer" >, SYNSEM.LKEYS.KEYTAG "Scheuer" ].
-homograph-family-schiefer := bound-family-component-le &
+homograph-family-schiefer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schiefer" >, SYNSEM.LKEYS.KEYTAG "Schiefer" ].
-homograph-family-schiele := bound-family-component-le &
+homograph-family-schiele := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schiele" >, SYNSEM.LKEYS.KEYTAG "Schiele" ].
-homograph-family-schiffer := bound-family-component-le &
+homograph-family-schierer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schierer" >, SYNSEM.LKEYS.KEYTAG "Schierer" ].
+homograph-family-schiffer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schiffer" >, SYNSEM.LKEYS.KEYTAG "Schiffer" ].
-homograph-family-schiffmann := bound-family-component-le &
+homograph-family-schiffmann := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schiffmann" >, SYNSEM.LKEYS.KEYTAG "Schiffmann" ].
 homograph-family-schimmel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schimmel" >, SYNSEM.LKEYS.KEYTAG "Schimmel" ].
+homograph-family-schimpf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schimpf" >, SYNSEM.LKEYS.KEYTAG "Schimpf" ].
 homograph-family-schlager := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schlager" >, SYNSEM.LKEYS.KEYTAG "Schlager" ].
-homograph-family-schmelzer := bound-family-component-le &
+homograph-family-schlenz := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schlenz" >, SYNSEM.LKEYS.KEYTAG "Schlenz" ].
+homograph-family-schlumpf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schlumpf" >, SYNSEM.LKEYS.KEYTAG "Schlumpf" ].
+homograph-family-schlögel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schlögel" >, SYNSEM.LKEYS.KEYTAG "Schlögel" ].
+homograph-family-schmalz := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schmalz" >, SYNSEM.LKEYS.KEYTAG "Schmalz" ].
+homograph-family-schmelzer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schmelzer" >, SYNSEM.LKEYS.KEYTAG "Schmelzer" ].
 homograph-family-schnabel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schnabel" >, SYNSEM.LKEYS.KEYTAG "Schnabel" ].
+homograph-family-schneck := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schneck" >, SYNSEM.LKEYS.KEYTAG "Schneck" ].
 homograph-family-schneemann := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schneemann" >, SYNSEM.LKEYS.KEYTAG "Schneemann" ].
+homograph-family-schneeweiß := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schneeweiß" >, SYNSEM.LKEYS.KEYTAG "Schneeweiß" ].
 homograph-family-schnell := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schnell" >, SYNSEM.LKEYS.KEYTAG "Schnell" ].
-homograph-family-schnitzer := bound-family-component-le &
+homograph-family-schnitzer := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schnitzer" >, SYNSEM.LKEYS.KEYTAG "Schnitzer" ].
-homograph-family-schreier := bound-family-component-le &
+homograph-family-schreier := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schreier" >, SYNSEM.LKEYS.KEYTAG "Schreier" ].
+homograph-family-schrot := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schrot" >, SYNSEM.LKEYS.KEYTAG "Schrot" ].
+homograph-family-schrott := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schrott" >, SYNSEM.LKEYS.KEYTAG "Schrott" ].
 homograph-family-schuh := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schuh" >, SYNSEM.LKEYS.KEYTAG "Schuh" ].
 homograph-family-schult := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schult" >, SYNSEM.LKEYS.KEYTAG "Schult" ].
-homograph-family-schultheiß := bound-family-component-le &
+homograph-family-schultheis := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schultheis" >, SYNSEM.LKEYS.KEYTAG "Schultheis" ].
+homograph-family-schultheiß := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schultheiß" >, SYNSEM.LKEYS.KEYTAG "Schultheiß" ].
+homograph-family-schupp := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schupp" >, SYNSEM.LKEYS.KEYTAG "Schupp" ].
+homograph-family-schur := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schur" >, SYNSEM.LKEYS.KEYTAG "Schur" ].
+homograph-family-schurz := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schurz" >, SYNSEM.LKEYS.KEYTAG "Schurz" ].
+homograph-family-schwan := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schwan" >, SYNSEM.LKEYS.KEYTAG "Schwan" ].
+homograph-family-schwanke := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schwanke" >, SYNSEM.LKEYS.KEYTAG "Schwanke" ].
 homograph-family-schwarze := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schwarze" >, SYNSEM.LKEYS.KEYTAG "Schwarze" ].
 homograph-family-schwarzer := bound-family-component-le &
@@ -659,113 +1119,195 @@ homograph-family-schwarzwald := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schwarzwald" >, SYNSEM.LKEYS.KEYTAG "Schwarzwald" ].
 homograph-family-schwenk := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schwenk" >, SYNSEM.LKEYS.KEYTAG "Schwenk" ].
+homograph-family-schwenker := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schwenker" >, SYNSEM.LKEYS.KEYTAG "Schwenker" ].
+homograph-family-schärf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schärf" >, SYNSEM.LKEYS.KEYTAG "Schärf" ].
+homograph-family-schöberl := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Schöberl" >, SYNSEM.LKEYS.KEYTAG "Schöberl" ].
 homograph-family-schön := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schön" >, SYNSEM.LKEYS.KEYTAG "Schön" ].
-homograph-family-schöpf := bound-family-component-le &
+homograph-family-schöpf := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schöpf" >, SYNSEM.LKEYS.KEYTAG "Schöpf" ].
 homograph-family-schüssel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schüssel" >, SYNSEM.LKEYS.KEYTAG "Schüssel" ].
-homograph-family-schütt := bound-family-component-le &
+homograph-family-schütt := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schütt" >, SYNSEM.LKEYS.KEYTAG "Schütt" ].
-homograph-family-schütte := bound-family-component-le &
+homograph-family-schütte := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schütte" >, SYNSEM.LKEYS.KEYTAG "Schütte" ].
 homograph-family-schütze := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Schütze" >, SYNSEM.LKEYS.KEYTAG "Schütze" ].
-homograph-family-seemann := bound-family-component-le &
+homograph-family-seemann := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Seemann" >, SYNSEM.LKEYS.KEYTAG "Seemann" ].
-homograph-family-seiler := bound-family-component-le &
+homograph-family-seiger := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Seiger" >, SYNSEM.LKEYS.KEYTAG "Seiger" ].
+homograph-family-seiler := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Seiler" >, SYNSEM.LKEYS.KEYTAG "Seiler" ].
-homograph-family-seliger := bound-family-component-le &
+homograph-family-seilern := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Seilern" >, SYNSEM.LKEYS.KEYTAG "Seilern" ].
+homograph-family-seliger := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Seliger" >, SYNSEM.LKEYS.KEYTAG "Seliger" ].
+homograph-family-senne := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Senne" >, SYNSEM.LKEYS.KEYTAG "Senne" ].
+homograph-family-setzer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Setzer" >, SYNSEM.LKEYS.KEYTAG "Setzer" ].
 homograph-family-sieg := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sieg" >, SYNSEM.LKEYS.KEYTAG "Sieg" ].
 homograph-family-silberbach := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Silberbach" >, SYNSEM.LKEYS.KEYTAG "Silberbach" ].
-homograph-family-sommerfeld := bound-family-component-le &
+homograph-family-sommerfeld := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sommerfeld" >, SYNSEM.LKEYS.KEYTAG "Sommerfeld" ].
-homograph-family-sorg := bound-family-component-le &
+homograph-family-sorg := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sorg" >, SYNSEM.LKEYS.KEYTAG "Sorg" ].
 homograph-family-sorge := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sorge" >, SYNSEM.LKEYS.KEYTAG "Sorge" ].
-homograph-family-specht := bound-family-component-le &
+homograph-family-span := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Span" >, SYNSEM.LKEYS.KEYTAG "Span" ].
+homograph-family-spann := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Spann" >, SYNSEM.LKEYS.KEYTAG "Spann" ].
+homograph-family-specht := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Specht" >, SYNSEM.LKEYS.KEYTAG "Specht" ].
 homograph-family-speer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Speer" >, SYNSEM.LKEYS.KEYTAG "Speer" ].
+homograph-family-sperr := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Sperr" >, SYNSEM.LKEYS.KEYTAG "Sperr" ].
 homograph-family-spiegel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Spiegel" >, SYNSEM.LKEYS.KEYTAG "Spiegel" ].
 homograph-family-spieler := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Spieler" >, SYNSEM.LKEYS.KEYTAG "Spieler" ].
 homograph-family-spieß := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Spieß" >, SYNSEM.LKEYS.KEYTAG "Spieß" ].
-homograph-family-spinner := bound-family-component-le &
+homograph-family-spille := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Spille" >, SYNSEM.LKEYS.KEYTAG "Spille" ].
+homograph-family-spinner := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Spinner" >, SYNSEM.LKEYS.KEYTAG "Spinner" ].
 homograph-family-spitz := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Spitz" >, SYNSEM.LKEYS.KEYTAG "Spitz" ].
+homograph-family-spitzer := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Spitzer" >, SYNSEM.LKEYS.KEYTAG "Spitzer" ].
+homograph-family-stabe := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stabe" >, SYNSEM.LKEYS.KEYTAG "Stabe" ].
+homograph-family-stadtfeld := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stadtfeld" >, SYNSEM.LKEYS.KEYTAG "Stadtfeld" ].
 homograph-family-stahl := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stahl" >, SYNSEM.LKEYS.KEYTAG "Stahl" ].
+homograph-family-stampfer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stampfer" >, SYNSEM.LKEYS.KEYTAG "Stampfer" ].
 homograph-family-stange := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stange" >, SYNSEM.LKEYS.KEYTAG "Stange" ].
 homograph-family-starke := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Starke" >, SYNSEM.LKEYS.KEYTAG "Starke" ].
 homograph-family-staub := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Staub" >, SYNSEM.LKEYS.KEYTAG "Staub" ].
-homograph-family-stauch := bound-family-component-le &
+homograph-family-stauch := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stauch" >, SYNSEM.LKEYS.KEYTAG "Stauch" ].
-homograph-family-stecher := bound-family-component-le &
+homograph-family-stecher := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stecher" >, SYNSEM.LKEYS.KEYTAG "Stecher" ].
-homograph-family-stehle := bound-family-component-le &
+homograph-family-steck := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Steck" >, SYNSEM.LKEYS.KEYTAG "Steck" ].
+homograph-family-stecker := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stecker" >, SYNSEM.LKEYS.KEYTAG "Stecker" ].
+homograph-family-stehle := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stehle" >, SYNSEM.LKEYS.KEYTAG "Stehle" ].
-homograph-family-steiger := bound-family-component-le &
+homograph-family-steiger := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Steiger" >, SYNSEM.LKEYS.KEYTAG "Steiger" ].
+homograph-family-steinbacher := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Steinbacher" >, SYNSEM.LKEYS.KEYTAG "Steinbacher" ].
 homograph-family-steinhart := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Steinhart" >, SYNSEM.LKEYS.KEYTAG "Steinhart" ].
+homograph-family-steinhäuser := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Steinhäuser" >, SYNSEM.LKEYS.KEYTAG "Steinhäuser" ].
+homograph-family-steller := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Steller" >, SYNSEM.LKEYS.KEYTAG "Steller" ].
 homograph-family-sterling := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Sterling" >, SYNSEM.LKEYS.KEYTAG "Sterling" ].
-homograph-family-stoch := bound-family-component-le &
+homograph-family-stieglitz := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stieglitz" >, SYNSEM.LKEYS.KEYTAG "Stieglitz" ].
+homograph-family-stiehl := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stiehl" >, SYNSEM.LKEYS.KEYTAG "Stiehl" ].
+homograph-family-stoch := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stoch" >, SYNSEM.LKEYS.KEYTAG "Stoch" ].
 homograph-family-stock := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stock" >, SYNSEM.LKEYS.KEYTAG "Stock" ].
+homograph-family-stoffel := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stoffel" >, SYNSEM.LKEYS.KEYTAG "Stoffel" ].
+homograph-family-stoffels := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stoffels" >, SYNSEM.LKEYS.KEYTAG "Stoffels" ].
+homograph-family-stokes := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stokes" >, SYNSEM.LKEYS.KEYTAG "Stokes" ].
 homograph-family-storch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Storch" >, SYNSEM.LKEYS.KEYTAG "Storch" ].
-homograph-family-stracke := bound-family-component-le &
+homograph-family-stracke := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stracke" >, SYNSEM.LKEYS.KEYTAG "Stracke" ].
-homograph-family-streich := bound-family-component-le &
+homograph-family-strass := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Strass" >, SYNSEM.LKEYS.KEYTAG "Strass" ].
+homograph-family-streich := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Streich" >, SYNSEM.LKEYS.KEYTAG "Streich" ].
 homograph-family-streit := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Streit" >, SYNSEM.LKEYS.KEYTAG "Streit" ].
 homograph-family-streng := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Streng" >, SYNSEM.LKEYS.KEYTAG "Streng" ].
-homograph-family-strunk := bound-family-component-le &
+homograph-family-striegel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Striegel" >, SYNSEM.LKEYS.KEYTAG "Striegel" ].
+homograph-family-stroh := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stroh" >, SYNSEM.LKEYS.KEYTAG "Stroh" ].
+homograph-family-strohbach := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Strohbach" >, SYNSEM.LKEYS.KEYTAG "Strohbach" ].
+homograph-family-strunk := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Strunk" >, SYNSEM.LKEYS.KEYTAG "Strunk" ].
-homograph-family-stutz := bound-family-component-le &
+homograph-family-stuhlträger := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stuhlträger" >, SYNSEM.LKEYS.KEYTAG "Stuhlträger" ].
+homograph-family-stutz := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stutz" >, SYNSEM.LKEYS.KEYTAG "Stutz" ].
 homograph-family-styles := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Styles" >, SYNSEM.LKEYS.KEYTAG "Styles" ].
-homograph-family-stöber := bound-family-component-le &
+homograph-family-stöber := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stöber" >, SYNSEM.LKEYS.KEYTAG "Stöber" ].
-homograph-family-stütz := bound-family-component-le &
+homograph-family-stöckel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Stöckel" >, SYNSEM.LKEYS.KEYTAG "Stöckel" ].
+homograph-family-stütz := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Stütz" >, SYNSEM.LKEYS.KEYTAG "Stütz" ].
 homograph-family-summer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Summer" >, SYNSEM.LKEYS.KEYTAG "Summer" ].
+homograph-family-tabor := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Tabor" >, SYNSEM.LKEYS.KEYTAG "Tabor" ].
+homograph-family-tandler := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Tandler" >, SYNSEM.LKEYS.KEYTAG "Tandler" ].
 homograph-family-teigen := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Teigen" >, SYNSEM.LKEYS.KEYTAG "Teigen" ].
 homograph-family-teufel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Teufel" >, SYNSEM.LKEYS.KEYTAG "Teufel" ].
+homograph-family-theiß := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Theiß" >, SYNSEM.LKEYS.KEYTAG "Theiß" ].
+homograph-family-thon := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Thon" >, SYNSEM.LKEYS.KEYTAG "Thon" ].
 homograph-family-tonne := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Tonne" >, SYNSEM.LKEYS.KEYTAG "Tonne" ].
+homograph-family-traber := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Traber" >, SYNSEM.LKEYS.KEYTAG "Traber" ].
 homograph-family-trost := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Trost" >, SYNSEM.LKEYS.KEYTAG "Trost" ].
 homograph-family-truppe := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Truppe" >, SYNSEM.LKEYS.KEYTAG "Truppe" ].
 homograph-family-träger := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Träger" >, SYNSEM.LKEYS.KEYTAG "Träger" ].
-homograph-family-vesper := bound-family-component-le &
+homograph-family-tröster := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Tröster" >, SYNSEM.LKEYS.KEYTAG "Tröster" ].
+homograph-family-täuber := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Täuber" >, SYNSEM.LKEYS.KEYTAG "Täuber" ].
+homograph-family-türkmen := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Türkmen" >, SYNSEM.LKEYS.KEYTAG "Türkmen" ].
+homograph-family-türmer := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Türmer" >, SYNSEM.LKEYS.KEYTAG "Türmer" ].
+homograph-family-vesper := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Vesper" >, SYNSEM.LKEYS.KEYTAG "Vesper" ].
-homograph-family-vettel := bound-family-component-le &
+homograph-family-vettel := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Vettel" >, SYNSEM.LKEYS.KEYTAG "Vettel" ].
+homograph-family-vitale := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Vitale" >, SYNSEM.LKEYS.KEYTAG "Vitale" ].
 homograph-family-vogel := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Vogel" >, SYNSEM.LKEYS.KEYTAG "Vogel" ].
-homograph-family-völler := bound-family-component-le &
+homograph-family-völler := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Völler" >, SYNSEM.LKEYS.KEYTAG "Völler" ].
 homograph-family-wahl := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wahl" >, SYNSEM.LKEYS.KEYTAG "Wahl" ].
@@ -773,19 +1315,29 @@ homograph-family-wahlberg := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wahlberg" >, SYNSEM.LKEYS.KEYTAG "Wahlberg" ].
 homograph-family-wahlmann := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wahlmann" >, SYNSEM.LKEYS.KEYTAG "Wahlmann" ].
-homograph-family-walker := bound-family-component-le &
+homograph-family-waldvogel := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Waldvogel" >, SYNSEM.LKEYS.KEYTAG "Waldvogel" ].
+homograph-family-walker := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Walker" >, SYNSEM.LKEYS.KEYTAG "Walker" ].
-homograph-family-wanderwitz := bound-family-component-le &
+homograph-family-wanderwitz := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wanderwitz" >, SYNSEM.LKEYS.KEYTAG "Wanderwitz" ].
 homograph-family-warner := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Warner" >, SYNSEM.LKEYS.KEYTAG "Warner" ].
+homograph-family-wasserfallen := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Wasserfallen" >, SYNSEM.LKEYS.KEYTAG "Wasserfallen" ].
+homograph-family-wassermann := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Wassermann" >, SYNSEM.LKEYS.KEYTAG "Wassermann" ].
+homograph-family-weck := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Weck" >, SYNSEM.LKEYS.KEYTAG "Weck" ].
 homograph-family-wecker := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wecker" >, SYNSEM.LKEYS.KEYTAG "Wecker" ].
-homograph-family-weger := bound-family-component-le &
+homograph-family-weger := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weger" >, SYNSEM.LKEYS.KEYTAG "Weger" ].
-homograph-family-weibel := bound-family-component-le &
+homograph-family-wehrmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Wehrmann" >, SYNSEM.LKEYS.KEYTAG "Wehrmann" ].
+homograph-family-weibel := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weibel" >, SYNSEM.LKEYS.KEYTAG "Weibel" ].
-homograph-family-weigand := bound-family-component-le &
+homograph-family-weigand := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weigand" >, SYNSEM.LKEYS.KEYTAG "Weigand" ].
 homograph-family-weil := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weil" >, SYNSEM.LKEYS.KEYTAG "Weil" ].
@@ -793,13 +1345,15 @@ homograph-family-weiler := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weiler" >, SYNSEM.LKEYS.KEYTAG "Weiler" ].
 homograph-family-weinberg := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weinberg" >, SYNSEM.LKEYS.KEYTAG "Weinberg" ].
+homograph-family-weinmann := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Weinmann" >, SYNSEM.LKEYS.KEYTAG "Weinmann" ].
 homograph-family-weise := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weise" >, SYNSEM.LKEYS.KEYTAG "Weise" ].
-homograph-family-weiser := bound-family-component-le &
+homograph-family-weiser := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weiser" >, SYNSEM.LKEYS.KEYTAG "Weiser" ].
 homograph-family-weiß := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Weiß" >, SYNSEM.LKEYS.KEYTAG "Weiß" ].
-homograph-family-welke := bound-family-component-le &
+homograph-family-welke := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Welke" >, SYNSEM.LKEYS.KEYTAG "Welke" ].
 homograph-family-wende := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wende" >, SYNSEM.LKEYS.KEYTAG "Wende" ].
@@ -811,39 +1365,61 @@ homograph-family-wiede := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wiede" >, SYNSEM.LKEYS.KEYTAG "Wiede" ].
 homograph-family-wiese := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wiese" >, SYNSEM.LKEYS.KEYTAG "Wiese" ].
+homograph-family-wiest := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Wiest" >, SYNSEM.LKEYS.KEYTAG "Wiest" ].
 homograph-family-wilder := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wilder" >, SYNSEM.LKEYS.KEYTAG "Wilder" ].
 homograph-family-wind := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wind" >, SYNSEM.LKEYS.KEYTAG "Wind" ].
-homograph-family-witzel := bound-family-component-le &
+homograph-family-windisch := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Windisch" >, SYNSEM.LKEYS.KEYTAG "Windisch" ].
+homograph-family-wingert := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Wingert" >, SYNSEM.LKEYS.KEYTAG "Wingert" ].
+homograph-family-witzel := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Witzel" >, SYNSEM.LKEYS.KEYTAG "Witzel" ].
-homograph-family-wohlfahrt := bound-family-component-le &
+homograph-family-wohlfahrt := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wohlfahrt" >, SYNSEM.LKEYS.KEYTAG "Wohlfahrt" ].
-homograph-family-wolfe := bound-family-component-le &
+homograph-family-wolfe := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wolfe" >, SYNSEM.LKEYS.KEYTAG "Wolfe" ].
 homograph-family-wunsch := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wunsch" >, SYNSEM.LKEYS.KEYTAG "Wunsch" ].
-homograph-family-wurm := bound-family-component-le &
+homograph-family-wurm := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wurm" >, SYNSEM.LKEYS.KEYTAG "Wurm" ].
 homograph-family-wurst := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wurst" >, SYNSEM.LKEYS.KEYTAG "Wurst" ].
-homograph-family-wurz := bound-family-component-le &
+homograph-family-wurz := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wurz" >, SYNSEM.LKEYS.KEYTAG "Wurz" ].
 homograph-family-wächter := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Wächter" >, SYNSEM.LKEYS.KEYTAG "Wächter" ].
+homograph-family-wöhler := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Wöhler" >, SYNSEM.LKEYS.KEYTAG "Wöhler" ].
 homograph-family-zahn := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zahn" >, SYNSEM.LKEYS.KEYTAG "Zahn" ].
+homograph-family-zapf := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Zapf" >, SYNSEM.LKEYS.KEYTAG "Zapf" ].
+homograph-family-zelter := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Zelter" >, SYNSEM.LKEYS.KEYTAG "Zelter" ].
+homograph-family-zens := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Zens" >, SYNSEM.LKEYS.KEYTAG "Zens" ].
 homograph-family-zentner := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zentner" >, SYNSEM.LKEYS.KEYTAG "Zentner" ].
+homograph-family-zier := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Zier" >, SYNSEM.LKEYS.KEYTAG "Zier" ].
 homograph-family-zimmer := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zimmer" >, SYNSEM.LKEYS.KEYTAG "Zimmer" ].
-homograph-family-zink := bound-family-component-le &
+homograph-family-zink := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zink" >, SYNSEM.LKEYS.KEYTAG "Zink" ].
-homograph-family-zobel := bound-family-component-le &
+homograph-family-zobel := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zobel" >, SYNSEM.LKEYS.KEYTAG "Zobel" ].
-homograph-family-zuber := bound-family-component-le &
+homograph-family-zuber := supported-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zuber" >, SYNSEM.LKEYS.KEYTAG "Zuber" ].
 homograph-family-zucker := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zucker" >, SYNSEM.LKEYS.KEYTAG "Zucker" ].
+homograph-family-zurek := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Zurek" >, SYNSEM.LKEYS.KEYTAG "Zurek" ].
+homograph-family-zwanziger := supported-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Zwanziger" >, SYNSEM.LKEYS.KEYTAG "Zwanziger" ].
 homograph-family-zweig := bound-family-component-le &
  [ MORPH.LIST.FIRST.STEM < "Zweig" >, SYNSEM.LKEYS.KEYTAG "Zweig" ].
+homograph-family-zöllner := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Zöllner" >, SYNSEM.LKEYS.KEYTAG "Zöllner" ].

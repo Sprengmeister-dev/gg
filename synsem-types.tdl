@@ -86,7 +86,7 @@ modifier-cue := *avm* &
  [ --DIRECT-HOST bool, --ANAPHOR-DASS *top* ] &
  [ --PLACE-IN place-sequence, --PLACE-OUT place-sequence,
    --SETTING-HOST ontology, --RELATIVE-DAY bool, --BOUNDARY-LEXEME bool, --SETTING-AXIS bool, --GROUND-REL relation ] &
- [ --PLACE-EXTENT bool, --CALENDAR-START bool, --CALENDAR-DAY dom-range, --DATE-TAIL *top*, --NUMBER-END bool, --DURATION-START bool, --ELL-END bool, --GROUND-COMP bool, --GROUND-END bool, --BARE-CARD-GEN adjunction, --UNIT-COUNT bool, --DIMENSION-START bool, --COMPARE-EDGE bool, --ATTR-PRED *top*, --COMPARISON-CONTEXT bool, --STANDARD-END bool, --AFTER-STANDARD bool, --ATTR-LEXICAL bool, --AMOUNT-EDGE bool,
+ [ --PLACE-EXTENT bool, --CALENDAR-START bool, --CALENDAR-DAY dom-range, --DATE-TAIL *top*, --NUMBER-END bool, --DURATION-START bool, --ELL-END bool, --GROUND-COMP bool, --GROUND-END bool, --BARE-CARD-GEN adjunction, --UNIT-COUNT bool, --DIMENSION-START bool, --COMPARE-EDGE bool, --ATTR-PRED *top*, --CARD-FORM *top*, --COMPARISON-CONTEXT bool, --STANDARD-END bool, --AFTER-STANDARD bool, --ATTR-LEXICAL bool, --AMOUNT-EDGE bool,
    --PLACE-DERIVED bool, --LABEL-ATTRIBUTE bool, --LABEL-CLASS *top*, --LABEL-BASE bool, --DISTRIBUTED bool ].
 
 ;;; Only nominal constructions need gender and modification evidence
@@ -94,6 +94,7 @@ modifier-cue := *avm* &
 ;;; Free bare states and topics can be arguments. They are not
 ;;; ordinary spatial grounds in the alternating P constructions.
 nominal-cue := *avm* &
+ [ --ARTICLE-PRED *top* ] &
  [ --WEAK-OBJECT bool, --SERIAL-GEN bool ] &
  [ --OPEN-RATE bool, --CLASSIFIER-PN pn, --CAN-COUNT bool, --RATE-PN pn, --LABELLED bool ] &
  [ --ADDRESS-FORM *top*, --TITLE-CASE *top*, --BARE-DAY bool, --DAY-NUM pn, --TIME-COUNT pn, --QUANT-TIME pn, --BARE-ELL bool, --BARE-SPELLING *top*, --ABSTRACT-START bool, --STATE-IN bool, --DANGER-IN bool, --TOPIC-OVER bool ] &
@@ -235,7 +236,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
-          [ --LENGTH-EDGE bool, --LOAD-EDGE bool, --MEASURE-BOUND bool, --MEASURE-GEN bool, --COUNT-END bool, --SCALE-START bool, --OVERT-COUNT bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --SPECIFICATION bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --RAISED-AP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
+          [ --ARTICLE-TAIL bool, --LENGTH-EDGE bool, --LOAD-EDGE bool, --MEASURE-BOUND bool, --MEASURE-GEN bool, --COUNT-END bool, --SCALE-START bool, --OVERT-COUNT bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --SPECIFICATION bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --RAISED-AP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,

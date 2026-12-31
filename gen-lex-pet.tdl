@@ -306,6 +306,13 @@ generic_plur := proper-noun-form-le &
 		    +CLASS plur_ne ] >].
 
 
+;;; Numeral agreement is lexical. The value one can arrive on the
+;;; ordinary digit path even where no native word token survives.
+generic_unit_number := cardinal-number-le &
+ [ MORPH.LIST.FIRST.STEM < "_generic_card_" >,
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS card_ne, +CARG "1" ] >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYAGR2 p-s-g, KEYSORT zahl_region, KEYTAG "1" ] ].
+
 generic_number := cardinal-number-le &
  [ MORPH.LIST.FIRST.STEM < "_generic_card_" >,
    TOKENS.+LIST < [ +TRAIT generic_trait,

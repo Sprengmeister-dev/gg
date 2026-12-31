@@ -3197,3 +3197,249 @@ Die drei beschriebenen fragwürdigen Ableitungen (47734, 14293, 19527)
 bleiben ohne Analyse, ID 46480 erreicht weiter das Ressourcenlimit.
 Gezählt werden Eingaben mit mindestens einer Ableitung. Ob die Analyse
 linguistisch zutrifft, geht aus der Trefferquote allein nicht hervor.
+
+### Gemeinsamer Pluralartikel bei sichtbarer schwacher Flexion
+
+In „Die Lehrer und jungen Frauen kommen“ zeigt *jungen* die schwache
+Flexion. Ohne Artikel wäre *junge Frauen* zu erwarten. Die Flexionswahl
+ist eine Eigenschaft der Wortgruppe. Vgl. IDS,
+[Wortgruppenflexion](https://grammis.ids-mannheim.de/kontrastive-grammatik/3501)
+und [Flexion der Adjektive](https://grammis.ids-mannheim.de/progr%40mm/4067).
+Auch ein [substantiviertes Adjektiv oder Partizip](https://grammis.ids-mannheim.de/rechtschreibung/6194)
+kann diese Abhängigkeit sichtbar machen, etwa in „die Lehrer und Studierenden“.
+
+Unsere Analyse beschränkt die Ergänzung des zweiten Artikels auf *und*,
+*oder* und *sowie*. Links muss eine definite Pluralphrase mit Artikel
+vorliegen. Rechts verlangt der noch offene Spezifikator eine mit dem
+definiten Artikel verträgliche schwache Flexion. Die Konjunkte teilen
+den Kasus, behalten aber getrennte Referenten. Die rechte Gruppe muss ein
+Attribut oder eine grossgeschriebene Substantivierung enthalten.
+Bei „die Frauen und Kinder“ genügt die bisherige Koordination.
+Possessiva und längere Reihen bleiben ausserhalb dieser Erweiterung.
+
+Die MRS erhält rechts einen definiten Quantor mit eigener Restriktion und
+qeq-Bindung. Der linke Quantor bleibt erhalten. In „Die Fragen der Lehrer
+und Studierenden fehlen“ kann *Studierenden* mit *Lehrer* oder mit
+*Fragen der Lehrer* koordiniert sein. Der Test prüft den jeweiligen
+linken Referenten und verlangt, dass die Genitivanbindung verfügbar bleibt.
+
+### Ergänzungsstrich und Lesart des Grundworts
+
+Die [amtliche Regel zum Ergänzungsstrich](https://grammis.ids-mannheim.de/rechtschreibung/6213)
+beschreibt die Schreibung bei eingesparten Wortteilen. Welche Kombinationen
+das Lexikon zulässt, ist eine zusätzliche Entscheidung der GG.
+Für 14 weitere Erstglieder verzeichnet `scripts/combining_forms.py` insgesamt
+44 Zuordnungen zu Grundwortprädikaten. Beide Erstglieder müssen mit der
+gewählten Lesart des gemeinsamen Grundworts vereinbar sein. Das ermöglicht
+etwa „Elektro- und Hybridautos“, „Start- und Landebahnen“ und „Fern-
+und Regionalverkehr“. Die neuen Einträge lizenzieren weder frei stehende
+Präfixe noch eine beliebige Neuverbindung wie „Hör- und Landebahnen“.
+Die Auswahl ist unvollständig. „In- und Ausland“ bleibt offen.
+
+### Gattungsnamen neben Eigennamen
+
+Bei 59 Schreibungen mit bisherigen Eigennameneinträgen wurde je eine
+zählbare Lesart mit Genus und semantischer Klasse ergänzt. Das Paradigma
+stammt aus denselben Wörterbuchdaten wie die übrigen geprüften Substantive.
+Bei *Hammer* gehört der Plural *Hämmer* zur Werkzeuglesart. Vgl. IDS zur
+[Numerusflexion](https://grammis.ids-mannheim.de/progr%40mm/4065).
+Die Entscheidung über die Lesart ist redaktionell. Als zusätzliche
+Evidenz verlangt der Generator in den Nachrichten von 2022 mindestens
+zwei Zeilen mit abweichender Pluralform oder passendem *ein* bzw. *kein*.
+Diese Indizien allein könnten auch bei homographen Formen auftreten.
+Die Negativtests prüfen daher das neue Prädikat gezielt und lassen
+unabhängige Eigennamenlesarten zu.
+
+Für diese drei Änderungen liefen sieben Testgruppen mit insgesamt
+693 Eingaben fehlerfrei durch. Die 1.735 Eingaben zu den bestehenden
+Substantivparadigmen bestanden ebenfalls. Bei „Die Spiel- und
+Dokumentarfilme beginnt“ unterscheidet der Test explizit zwischen einer
+möglichen Relativsatzanalyse als Fragment und der unzulässigen
+vollständigen Satzaussage mit inkongruentem Verb.
+
+### Messung nach Pluralartikel, gemeinsamen Grundwörtern und Gattungsnamen
+
+Die erste Teilfassung ohne die anschliessenden Änderungen an Familiennamen,
+Präpositionen und Genitiven erreichte auf denselben 5.000 Entwicklungssätzen
+**2.272 Treffer (45,44 Prozent)**. Es blieben 2.167 erfolglose Suchen,
+425 lexikalische Lücken und 136 Abbrüche, davon 102 wegen des Speicherlimits
+und 34 wegen des Zeitlimits. Die Vergleichswerte sind 2.271, 2.178, 425 und
+126. Wie zuvor galten Satzwurzeln, strikte Interpunktion, vier Worker,
+14 Sekunden und 900 MiB. Parallel laufende Entwicklungsarbeiten können
+insbesondere das Zeitlimit beeinflussen.
+
+Fünf Eingaben wechselten von einer erfolglosen Suche zu einer Analyse
+(29849, 40204, 48335, 18241, 5403). Vier frühere Treffer erreichten ein
+Limit. Bei einzeln wiederholter Suche unter denselben Schranken erhielten
+66728 und 61548 wieder eine Analyse. 6212 erreichte das Zeitlimit, 86399
+das Speicherlimit. Mit 35 Sekunden und 1.150 MiB in einem einzelnen
+Prozess wurden auch 6212 und 86399 erkannt. Wiederholungen ändern die
+gemeldete Quote nicht.
+
+### Evidenz für beide Teile eines Personennamens
+
+Die Nominalgruppe mit einem Titel und die Zusammensetzung des Namens
+sind verschiedene Konstruktionen. Vgl. IDS zu den
+[vorangestellten Appositionen](https://grammis.ids-mannheim.de/terminologie/28)
+und zur [Flexion erweiterter Nominalphrasen](https://grammis.ids-mannheim.de/kontrastive-grammatik/3643).
+Die Diagnose „Peter Gaetz“, „Matt Müller“, „Matt Gaetz“ trennt die beiden
+Namenspositionen. In der alten Grammatik waren die ersten beiden
+Verbindungen möglich. Beim dritten Beispiel blockierte der Wörterbucheintrag
+für *matt* die Kombination eines unabhängig belegten Vornamens mit einer
+möglichen Familiennamensform. Die gewöhnliche Adjektivlesart bleibt
+bei Kleinschreibung verfügbar.
+
+Die [Erzeugung der Namensbestandteile](../scripts/name_homographs.py)
+verwendet die bereits geprüften Vornamenverzeichnisse und den
+[Wikidata-Bestand](https://names.toolforge.org/) für Familiennamen.
+Ein lexikalischer Personenname, dessen Stichwort bisher in Gross- oder
+Kleinbuchstaben gespeichert war, kann jetzt ebenfalls die Vornamenposition
+besetzen. *Ina* benötigt damit keinen zusätzlichen gebundenen Eintrag mehr.
+23 geprüfte homographe Vornamen dürfen bei unmittelbar folgendem
+Namenskandidaten die vorhandene Regel für registrierte Vornamen benutzen.
+Ein gewöhnliches Substantiv wie *Tisch* liefert dafür keinen Nachnamen.
+
+Rechts sind 289 weitere ausschliesslich gebundene Familiennamen verfügbar.
+Die [Tabelle](../scripts/bound_families.tsv) unterscheidet zwei
+Evidenzstufen. In beiden müssen mindestens zwei verschiedene Vornamen
+und mindestens zwei verschiedene Zeilen von 2022 belegt sein.
+Bei der stärkeren Stufe muss in mindestens einem Drittel der Zeilen mit
+dieser grossgeschriebenen Form ein registrierter Vorname davorstehen.
+Diese Schwelle ist eine konservative Arbeitshypothese der GG. Sie ist
+keine linguistische Konstante. Die Anteilsbedingung gilt auch für die
+neu eingestuften Formen aus dem bisherigen Bestand.
+Nur diese stärkere Gruppe darf mit einem bloss im Verzeichnis belegten
+Vornamen kombiniert werden. Damit funktionieren „Sanna Marin“ und
+„Katja Mast“, während „Jodie Buch“ keine Namenslesart erhält.
+Keiner der neuen gebundenen Bestandteile kann allein eine NP bilden.
+
+Die Konjunkte in „Matt Gaetz und Sanna Marin schlafen“ bezeichnen
+jeweils eine Person. Die Tests kontrollieren für Subjekt, Akkusativ-
+und Dativobjekt den Bezug des Verbs auf den Familiennamen und die
+Verknüpfung mit dem Vornamen. Auf 57 ausgewählten Meldungen mit
+benachbarten grossgeschriebenen Formen wurde ein zusätzlicher Satz
+gegenüber der letzten veröffentlichten Fassung analysiert (ID 71369).
+Kein bisheriger Treffer entfiel. Die Auswahl bildet keine eigene
+Schätzung der Gesamtabdeckung.
+
+### Relationale Präpositionen und die Wahl des Bezugspunkts
+
+Das [Wörterbuch der Präpositionen zu *dank*](https://grammis.ids-mannheim.de/praepositionen/299316)
+belegt Genitiv und Dativ mit einer Präferenz für den Genitiv im Plural.
+Auch für [*nahe*](https://grammis.ids-mannheim.de/praepositionen/299665) und
+[*unweit*](https://grammis.ids-mannheim.de/praepositionen/299691) sind beide
+Kasus belegt. Der Dativ nach *unweit* ist selten. Die GG lässt die beiden
+Kasus über einen gemeinsamen Typ zu. Sie gewichtet ihre Häufigkeiten
+bisher nicht. Bei [*mithilfe*](https://grammis.ids-mannheim.de/praepositionen/299713)
+ist die direkte Ergänzung eine Genitiv-NP.
+
+Ein zweiter Valenztyp erfasst die Verbindung mit *von*, etwa bei
+[*nördlich*](https://grammis.ids-mannheim.de/praepositionen/299669),
+[*innerhalb*](https://grammis.ids-mannheim.de/praepositionen/299651)
+und [*ausserhalb*](https://grammis.ids-mannheim.de/praepositionen/299621).
+Die alte Analyse von *innerhalb* akzeptierte hier beliebige modifizierende
+PPs, sogar „Innerhalb mit dem Mann schläft er“. Die neue Analyse verlangt
+eine gesättigte Ergänzung mit der Präpositionsform `von-pform`.
+Der innere Kopf regiert den Dativ. „Vom Dorf“ und „von dem Dorf“ liefern
+denselben Bezugspunkt. In „das Haus nördlich vom Dorf“ verbindet die
+Relation das Haus mit dem Dorf. In „Nördlich vom Dorf schläft er“ ändert
+die lexikalische Regel das Modifikationsziel zum Schlafereignis. Die
+Valenz, der Bezugspunkt und das Prädikat bleiben erhalten.
+Die [Regressionstests](../tests/relational_prepositions.py) prüfen beide
+Argumente, den Kasus und den Ausschluss beliebiger Ersatzpräpositionen.
+
+### Was ein Genitivattribut nicht leisten kann
+
+Die [Kasusflexion der Nominalphrase](https://grammis.ids-mannheim.de/kontrastive-grammatik/3612)
+und die [Markierung komplexer Eigennamen](https://grammis.ids-mannheim.de/fragen/18)
+betreffen unterschiedliche Stellen in der Konstruktion. Daraus leiten wir
+zwei Beschränkungen für die GG ab.
+
+* In einer Genitivverbindung stammt `POSS-AFF` der Gesamtgruppe vom
+  Kopf. Der nachgestellte Genitiv darf aus „Peter“ kein „Peters“ machen.
+  Der bisherige Ausweg über „Peter der Stadt Buch“ entfällt.
+* Wortinterne Komposition liefert keine Flexionsendung eines
+  Genitivattributs. Bei der artikellosen Pluralanalyse von
+  „Schmidt-Müller“ konnte die binäre Komposition bisher eine scheinbar
+  erweiterte Gruppe bilden. Für die Genitivregel gilt sie zunächst als
+  unmodifiziert. Ein tatsächlich flektiertes Attribut kann die Markierung
+  weiterhin liefern.
+
+Die [Gegenproben](../tests/genitive_projection.py) umfassen gestaffelte
+Genitive, Namen mit und ohne Artikel, flektierte Zahlwörter, substantivierte
+Partizipien und mehrteilige Nachnamen. Die Analyse von ID 77933 hatte
+*Stadtzum* als Eigenname angesetzt und dann durch Genitivanbindung eine
+fehlende Possessivmarkierung umgangen. Diese Eingabe bleibt nach der
+Korrektur ohne Analyse. Es gibt keine lexikalische Sperre für die Zeichenfolge.
+
+### Distanzangaben an räumlichen Präpositionen
+
+In „zwei Kilometer südlich vom Dorf“ misst die Länge den räumlichen
+Abstand. Eine Reisedauer oder eine vom Verb geforderte Wegstrecke sind
+dafür entbehrlich. Aus der Unterscheidung von Richtung, Bezugspunkt
+und Mass in [Winter, *Measure Phrase Modification in Vector Space
+Semantics*](https://semantics.uchicago.edu/kennedy/classes/nu/471/F03/winter.pdf#page=5)
+übernehmen wir die Trennung der semantischen Argumente. Welche deutschen
+Präpositionen diesen Zusatz zulassen, ist eine eigene lexikalische
+Hypothese der GG.
+
+Die Regel `spatial-offset` kombiniert eine quantifizierte Länge im
+Akkusativ mit der schon gesättigten PP. Die vier Himmelsrichtungen,
+*oberhalb*, *unterhalb* und *ausserhalb* liefern eine geeignete Skala.
+*Nahe* und *unweit* bezeichnen bereits Nähe. Die Konstruktion lässt
+sie ebenso wenig zu wie temporales *innerhalb*. `measure_rel` verbindet
+den Index der räumlichen Relation mit dem Index des Massausdrucks.
+Die PP behält ihr Bezugsobjekt und kann ein Nomen oder ein Ereignis
+lokalisieren. Die [Tests](../tests/spatial_distance.py) prüfen beide
+Anbindungen. In „Zwei Tage südlich des Dorfes schläft er“ kann die
+Dauer unabhängig das Schlafen messen. Sie darf keine Länge liefern.
+
+In einer gezielt ausgewählten Gruppe von 48 Nachrichten mit den
+untersuchten Präpositionen lieferte die erweiterte Rektion vor Ergänzung
+der Distanzregel acht zusätzliche Analysen auf Satzebene. ID 14989
+erreichte auch bei isolierter Wiederholung das Speicherlimit.
+Diese Auswahl erlaubt keine Hochrechnung. Bei 71518 steht neben der
+passenden Adjektivanalyse von „Möglich“ eine Namensanalyse. Bei 77966
+genügte zunächst eine Anbindung an „Kilometer“ für einen Treffer.
+Erst die Distanzregel liefert die beabsichtigte Struktur für „Rund
+20 Kilometer südlich von Eilat beginnt das Staatsgebiet von Saudi-Arabien“.
+Auch hier bleiben konkurrierende Anbindungen bestehen.
+
+### Ziffern als Anzahlangaben
+
+Der bisherige generische Kardinaleintrag erzwang auch bei „1“ Plural.
+So konnte die GG „1 Kinder schlafen“ analysieren, liess aber „1 Kind
+schläft“ aus. Der Eintrag für den Zahlenwert eins verlangt nun Singular.
+Die lexikalische Filterung entfernt die konkurrierende Pluralanalyse
+nur für dieselbe Zahl auf derselben Tokenstrecke. Ein vorhandener
+spezifischer Zifferneintrag hat Vorrang vor seiner generischen Dublette.
+Uhrzeit, Tageszahl und Nummer eines Zimmers bleiben unabhängig davon.
+
+An einem gewöhnlichen Zählnomen sättigt `digit-one-sg` den offenen
+Artikelplatz. Der Zahlenausdruck liefert bereits `card_rel` mit dem
+Nomen als Argument. Der zusätzliche Quantor bindet dessen Index.
+Die Analyse nutzt die starke Adjektivflexion („mit 1 kleinem Kind“).
+Die Einschränkung auf eine vorangestellte Kardinalzahl in Ziffernschreibung
+trennt „1 Kind“ von „eins Kind“. Ein nachgestelltes Attribut darf diese
+Eigenschaft weitergeben. Es kann sie ebenso wenig erzeugen wie eine
+fehlende Genitivendung. Die [Kontrastproben](../tests/digit_agreement.py)
+enthalten auch „11“, „21“, „1,5“ und „1 000“. Die Generalisierung betrifft
+die vollständige Zahl und beruht nicht auf ihrer ersten oder letzten Ziffer.
+
+### Prüfstand vor der erneuten Messung
+
+Nach der Änderung an den Ziffern bestanden 1.837 Eingaben in 24
+Testsuiten auf demselben Grammatikabbild. Der Aufruf von
+[`tests/focused.py`](../tests/focused.py) umfasst die Gruppen
+`numbers distances prepositions genitive articles shared`. Dazu gehört
+die zuvor auffällige Namensverbindung „Peter Schmidt-Müller“.
+Im Explorer besitzen 3.042 aktive Regeln je eine spezifische Erklärung
+auf Deutsch und Englisch.
+
+Unter den 2.167 erfolglosen Suchläufen der Zwischenmessung finden sich
+248 IDs, bei denen in einer früheren [Austauschprobe](../scripts/news_interventions.py)
+der Ersatz einer Nominalprojektion geholfen hatte. 138 der 248 betrafen
+eine PP. Die ursprünglichen Projektionen stammen aus automatischen
+Dependenzanalysen. Der Austausch kann mehrere Probleme gleichzeitig
+beseitigt haben und ist ein Hinweis zur Priorisierung. Keine der
+veränderten Eingaben geht in die Abdeckung ein.

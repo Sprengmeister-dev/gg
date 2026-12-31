@@ -334,6 +334,14 @@ indef-prep-noun-to-verb-mod-lrule :=
      ARGS < [ SYNSEM indef-noun-mod-preposition-synsem &
                 [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ] ] > ].
 
+;;; Change only the attachment site. The selected von complement
+;;; supplies the same reference point in both uses.
+von-ground-to-event-lrule := event-pp-modifier-rule &
+ [ SYNSEM adj-or-verb-mod-prep-synsem &
+     [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ],
+   ARGS < [ SYNSEM von-ground-synsem &
+              [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ] ] > ].
+
 full-prep-noun-to-verb-mod-lrule :=
    [ SYNSEM.LOC.--MOD-CUE.--GROUND-COMP #end,
      ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--GROUND-COMP #end ] &

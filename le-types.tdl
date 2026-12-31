@@ -133,6 +133,7 @@ numeric-ordinal-number-le :=
 unknown-ordinal-number-le := constant-ordinal-number-le.
 
 cardinal-number-le := cardinal-number-stem-lex &
+ [ TOKENS.+LIST.FIRST.+FORM #form, SYNSEM.LOC.--MOD-CUE.--CARD-FORM #form ] &
 		      reg-keyrel-keytag-lex &
 		      [lr [lr_inflected -],
 		       morph <! [head cardinal & [uniagr #agr]] !>,
@@ -7292,7 +7293,9 @@ bound-name-component-le := dummy-form & nocomma-sign &
 bound-given-component-le := bound-name-component-le &
  [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE corroborated_given_trait ].
 bound-family-component-le := bound-name-component-le &
- [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE bound_family_trait ].
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE lexical_given_only_trait ].
+supported-family-component-le := bound-name-component-le &
+ [ SYNSEM.LOC.CONT.KEY.--NAME-SOURCE supported_family_trait ].
 
 ;;; Nominal standards agree in case with the anchor, independently
 ;;; of the two referents' gender and number. A nominative standard can
@@ -7693,6 +7696,31 @@ shared-article-link-le := non_advers-coord-lex & reg-keyrel-keysort-lex &
             CONT [ KEY shared-article-link-rel, MODCONT.HOOK.INDEX #mi ] ] ] ].
 shared-additive-le := nominal-coord-content & shared-article-link-le.
 shared-alternative-le := nominal-alternative-content & shared-article-link-le.
+
+;;; Coordination with one overt definite plural article. The second
+;;; conjunct has its own weak SPR slot. Only the case is shared.
+plural-article-form := non_advers-coord & [ --RIGHT-PLURAL synsem ].
+plural-article-link-le := non_advers-coord-lex & reg-keyrel-keysort-lex &
+ [ SYNSEM coord-conjunction-synsem-sem &
+    [ LKEYS.KEYFORM #form & plural-article-form & [ --RIGHT-PLURAL #right ],
+      LOC [ COORD #form,
+            CAT [ HEAD coord-head &
+                  [ COORDFORM #form, SPEC saturated-ref-comp-noun-synsem &
+                    [ ELLIPSE -, QUE <! !>, NONLOC #nl & contains-no-slash,
+                      LOC [ COORD -, UNIAGR c-p-g, CAT.HEAD.CAS #case,
+                            --NOM-CUE.--ARTICLE-PRED "_def_q_rel" ] ] ],
+                  SUBCAT <! #right & ref-comp-noun-synsem &
+                    [ LEX -, QUE <! !>, NONLOC #nl,
+                      LOC [ COORD -, UNIAGR c-p-g,
+                            CAT [ HEAD [ CAS #case, --SPEC-SELECTION ordinary-spec-selection ],
+                                  SUBCAT <! !>, INFLECTED +,
+                                  SPR < det-synsem & [ LOC.CAT.HEAD
+                                    [ DEF +, INFL [ UNIAGR #agr, DEF-AGR #agr, NP-DECL weak ] ] ] > ],
+                            CONT [ MODCONT.HOOK.INDEX #mi, KEY non_carg_rel ] ] ] !>,
+                  VCOMP <> ],
+            CONT [ KEY shared-article-link-rel, MODCONT.HOOK.INDEX #mi ] ] ] ].
+plural-additive-le := nominal-coord-content & plural-article-link-le.
+plural-alternative-le := nominal-alternative-content & plural-article-link-le.
 
 ;;; The subject of the upper predicate has no thematic role.
 ;;; The infinitive supplies its own implicit human argument.
@@ -8227,3 +8255,14 @@ nc-p-quantity-alternating-noun-le := open-quantity-alternating-noun-le & [ SYNSE
 nc-pi-quantity-alternating-noun-le := open-quantity-alternating-noun-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-pi ].
 nc-i-project-base-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-i ].
 nc-piq-project-base-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST nc-piq ].
+
+;;; The von-PP is a selected complement. Its nominal referent fills
+;;; ARG2, just like the direct genitive. Its own case remains dative.
+von-ground-synsem := noun-mod-prep-synsem & preposition-mod-synsem-sem &
+     [ LKEYS [ KEYREL #rel, KEYSORT #sort, MCLASS pclass ],
+       LOC [ CAT.SUBCAT <! comp-pp-synsem &
+               [ NONLOC contains-no-slash, LOC.CAT [ OPT -, HEAD.PFORM von-pform ] ] !>,
+             CONT.KEY #rel & [ PSORT #sort, ARG0.PSORT #sort ] ] ].
+
+von-ground-prep-le := px-p-prfx-arche-form & prep-sign &
+ [ SYNSEM von-ground-synsem, TOKENS.+LIST *native-trait-list* ].

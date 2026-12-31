@@ -18,8 +18,12 @@ def assign(text, names):
         if not re.search(r' := (?:proper-noun-name|single-person-name)-le &', block):
             continue
         tag = re.search(r'KEYTAG "([^"]+)"', block)
-        if (tag and tag[1] in names and 'KEYSORT human,' in block
+        if (tag and (tag[1] in names or tag[1].title() in names) and 'KEYSORT human,' in block
                 and re.search(r'KEYAGR c-[ns]-', block) and f'STEM < "{tag[1]}" >' in block):
+            # Legacy input includes upper- and lower-case dictionary
+            # keys. Preserve mixed-case spellings such as MacKenzie.
+            if tag[1].isupper() or tag[1].islower():
+                block = block.replace(f'"{tag[1]}"', f'"{tag[1].title()}"')
             entries[i] = block.replace(' := proper-noun-name-le &', ' := single-person-name-le &')
             count += 1
         elif ' := single-person-name-le &' in block:

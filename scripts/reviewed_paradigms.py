@@ -5,7 +5,8 @@ import csv
 from pathlib import Path
 import re
 
-from wiktionary import BLOCKED, GENDERS, ROOT, SHA, entries, noun_forms
+from appellatives import SENSES, evidence, lexemes
+from wiktionary import homograph_sources, BLOCKED, GENDERS, ROOT, SHA, entries, noun_forms
 
 TABLE = ROOT / 'scripts/reviewed_paradigms.tsv'
 FORMS = ROOT / 'reviewed-nouns.tab'
@@ -31,9 +32,11 @@ def paradigms(data, decisions):
         number, forms = noun_forms(word, forms)
         if not number:
             continue
-        # Homographs have distinct inflections. This entry denotes a
-        # celebrity, not an eye condition or a bird.
+        # Select the celebrity sense of Star.
         if word == 'Star' and ('stars', 'nx-dict-c-p', 'star') not in forms:
+            continue
+        # Select the tool sense of Hammer.
+        if word == 'Hammer' and ('hämmer', 'nx-dict-nga-p', 'hammer') not in forms:
             continue
         # The historical variant is not the modern fortress paradigm.
         if word == 'Burg':
@@ -93,15 +96,27 @@ def apply(text, found, decisions):
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--write', action='store_true')
+    p.add_argument('--news', type=Path, help='Verify against the 2022 archive')
     args = p.parse_args()
     reviewed = selected()
-    found = paradigms(entries(), reviewed)
+    if reviewed.keys() & SENSES.keys():
+        p.error('Duplicate decision across tables')
+    found = paradigms(entries(), {**reviewed, **SENSES})
+    extra = ROOT / 'appellatives.tdl'
+    contents = ''.join(lexemes(found, homograph_sources()))
+    if args.news:
+        from news_family_names import training, verify, NEWS
+        verify(args.news, NEWS)
+        counts = evidence(training(args.news), found)
+        if any(counts[w] < 2 for w in SENSES):
+            p.error(str({w: counts[w] for w in SENSES if counts[w] < 2}))
     lexicon = ROOT / 'lexicon.tdl'
     result = apply(lexicon.read_text(encoding='utf8'), found, reviewed)
     table = render(found)
     if args.write:
         lexicon.write_text(result, encoding='utf8')
+        extra.write_text(contents, encoding='utf8')
         FORMS.write_text(table, encoding='utf8')
-    if result != lexicon.read_text(encoding='utf8') or table != FORMS.read_text(encoding='utf8'):
+    if contents != extra.read_text(encoding="utf8") or result != lexicon.read_text(encoding='utf8') or table != FORMS.read_text(encoding='utf8'):
         p.error('Review differences before regenerating with --write')
     print(len(found), 'reviewed paradigms')

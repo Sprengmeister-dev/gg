@@ -1,0 +1,355 @@
+;;; Generated from scripts/appellatives.py by reviewed_paradigms.py.
+
+common-aquarium-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "aquarium" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                 KEYREL "_aquarium_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-armbrust-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "armbrust" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_armbrust_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-bach-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "bach" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_bach_n_rel", KEYSORT nongeo_location, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-bagger-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "bagger" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_bagger_n_rel", KEYSORT vehicle, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-baumart-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "baumart" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_baumart_n_rel", KEYSORT abstract, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-becher-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "becher" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_becher_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-birke-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "birke" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_birke_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-bläser-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "bläser" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_bläser_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-boulevard-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "boulevard" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_boulevard_n_rel", KEYSORT nongeo_location, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-bäcker-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "bäcker" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_bäcker_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-crash-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "crash" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_crash_n_rel", KEYSORT situation, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-derby-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "derby" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                 KEYREL "_derby_n_rel", KEYSORT situation, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-doku-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "doku" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_doku_n_rel", KEYSORT abstract, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-dynamo-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "dynamo" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_dynamo_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-eid-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "eid" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_eid_n_rel", KEYSORT abstract, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-falke-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "falke" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_falke_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-faust-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "faust" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_faust_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-forst-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "forst" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_forst_n_rel", KEYSORT nongeo_location, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-fuchs-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "fuchs" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_fuchs_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-hammer-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "hammer" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_hammer_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-hirsch-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "hirsch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_hirsch_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-hostel-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "hostel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                 KEYREL "_hostel_n_rel", KEYSORT nongeo_location, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-kanton-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "kanton" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_kanton_n_rel", KEYSORT geo_location, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-keil-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "keil" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_keil_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-keim-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "keim" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_keim_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-krone-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "krone" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_krone_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-kurier-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "kurier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_kurier_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-lady-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "lady" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_lady_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-landeskriminalamt-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "landeskriminalamt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                 KEYREL "_landeskriminalamt_n_rel", KEYSORT institution, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-leine-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "leine" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_leine_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-leuchte-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "leuchte" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_leuchte_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-linde-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "linde" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_linde_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-macher-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "macher" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_macher_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-marder-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "marder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_marder_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-marge-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "marge" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_marge_n_rel", KEYSORT abstract, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-meise-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "meise" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_meise_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-monument-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "monument" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                 KEYREL "_monument_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-muschel-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "muschel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_muschel_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-müller-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "müller" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_müller_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-nonne-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "nonne" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_nonne_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-novum-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "novum" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                 KEYREL "_novum_n_rel", KEYSORT abstract, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-pinguin-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "pinguin" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_pinguin_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-population-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "population" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_population_n_rel", KEYSORT abstract, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-protagonist-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "protagonist" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_protagonist_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-puma-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "puma" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_puma_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-raiffeisenbank-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "raiffeisenbank" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_raiffeisenbank_n_rel", KEYSORT institution, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-scheich-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "scheich" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_scheich_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-schneider-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "schneider" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_schneider_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-siegel-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "siegel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n,
+                 KEYREL "_siegel_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-sprint-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "sprint" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_sprint_n_rel", KEYSORT situation, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-steinmetz-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "steinmetz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_steinmetz_n_rel", KEYSORT human, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-stier-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "stier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_stier_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-strauch-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "strauch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_strauch_n_rel", KEYSORT thing, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-tornado-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "tornado" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_tornado_n_rel", KEYSORT situation, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-trumpf-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "trumpf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_trumpf_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-tümpel-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "tümpel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_tümpel_n_rel", KEYSORT nongeo_location, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-van-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "van" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_van_n_rel", KEYSORT vehicle, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-volksrepublik-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "volksrepublik" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f,
+                 KEYREL "_volksrepublik_n_rel", KEYSORT geo_location, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].
+
+common-wels-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "wels" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m,
+                 KEYREL "_wels_n_rel", KEYSORT animal, MCLASS nclass-dict ],
+   TOKENS.+LIST *native-trait-list* ].

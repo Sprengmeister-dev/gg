@@ -100,6 +100,17 @@ given-bound-family := bound-personal-name-rule &
             [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj, CONT.KEY.--NAME-SOURCE lexical_given_trait ] ],
           [ SYNSEM.LOC [ CAT.HEAD name-component-head, CONT.KEY.--NAME-SOURCE bound_family_trait ] ] > ].
 
+;;; A register-only given name needs independent evidence for the
+;;; family interpretation when a common word blocks the generic arc.
+registered-bound-family := bound-personal-name-rule &
+ [ SYNSEM.LOC [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj ],
+   ARGS < [ KEY-ARG +, SYNSEM proper-noun-synsem &
+             [ LEX +, PHRASE -, LOC [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj,
+                   CONT.KEY.--NAME-SOURCE registered_given_trait ] ],
+            TOKENS.+LIST < [ +CLASS supported_given_ne ] > ],
+          [ SYNSEM.LOC [ CAT.HEAD name-component-head,
+                         CONT.KEY.--NAME-SOURCE supported_family_trait ] ] > ].
+
 n-setting := adnominal-setting-rule.
 n-interval := adnominal-interval-rule.
 

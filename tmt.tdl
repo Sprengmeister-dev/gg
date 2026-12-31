@@ -65,6 +65,8 @@ club_native_trait := preferred_name_trait.
 company_native_trait := preferred_name_trait.
 lexical_given_trait := preferred_name_trait.
 bound_family_trait := token_trait.
+lexical_given_only_trait := bound_family_trait.
+supported_family_trait := bound_family_trait.
 
 lic_generic_trait := generic_trait. 
 nlic_generic_trait := generic_trait. 
@@ -138,6 +140,7 @@ proper_ne := personal_candidate_ne.
 bound_given_ne := named_entity.
 initial_given_ne := personal_candidate_ne & bound_given_ne.
 supported_given_ne := named_entity.
+reviewed_given_ne := supported_given_ne & [ +BOUND-GIVEN + ].
 registered_given_ne := supported_given_ne & bound_given_ne.
 news_given_ne := personal_candidate_ne & supported_given_ne & [ +BOUND-GIVEN + ].
 registered_given_trait := prospective_given_trait.

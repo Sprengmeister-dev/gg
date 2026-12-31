@@ -6753,11 +6753,11 @@ achermann-ne := proper-noun-le &
                     KEYTAG "Achermann" ],
    TOKENS.+LIST *native-trait-list* ].
 
-achilles-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ACHILLES" >,
+achilles-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Achilles" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "ACHILLES" ],
+                    KEYTAG "Achilles" ],
    TOKENS.+LIST *native-trait-list* ].
 
 achim-ne := single-person-name-le &
@@ -11346,11 +11346,11 @@ alegria-ne := proper-noun-name-le &
                     KEYTAG "Alegria" ],
    TOKENS.+LIST *native-trait-list* ].
 
-aleksander-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "aleksander" >,
+aleksander-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Aleksander" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "aleksander" ],
+                    KEYTAG "Aleksander" ],
    TOKENS.+LIST *native-trait-list* ].
 
 alemannia-ne := proper-noun-name-le &
@@ -15075,11 +15075,11 @@ ammann-ne := proper-noun-name-le &
                     KEYTAG "Ammann" ],
    TOKENS.+LIST *native-trait-list* ].
 
-ammon-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ammon" >,
+ammon-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ammon" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "ammon" ],
+                    KEYTAG "Ammon" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ammoniak-n := mass-noun-le &
@@ -41833,11 +41833,11 @@ außeruniversitär-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-ava-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "AVA" >,
+ava-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ava" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "AVA" ],
+                    KEYTAG "Ava" ],
    TOKENS.+LIST *native-trait-list* ].
 
 avancieren-f := intrans-erg-verb-le &
@@ -42467,11 +42467,11 @@ backblech-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-backe-nd := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "backe" >,
+backe-nd := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Backe" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "backe" ],
+                    KEYTAG "Backe" ],
    TOKENS.+LIST *native-trait-list* ].
 
 backen-v13 := trans-nerg-str-verb-le &
@@ -44827,11 +44827,11 @@ baracke-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-barak-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "barak" >,
+barak-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Barak" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "barak" ],
+                    KEYTAG "Barak" ],
    TOKENS.+LIST *native-trait-list* ].
 
 baratta-ne := proper-noun-le &
@@ -45266,11 +45266,11 @@ barrel-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-barrett-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "barrett" >,
+barrett-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Barrett" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "barrett" ],
+                    KEYTAG "Barrett" ],
    TOKENS.+LIST *native-trait-list* ].
 
 barrier-ne := proper-noun-le &
@@ -53788,11 +53788,11 @@ belko-ne := proper-noun-name-le &
                     KEYTAG "belko" ],
    TOKENS.+LIST *native-trait-list* ].
 
-bell-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "bell" >,
+bell-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Bell" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "bell" ],
+                    KEYTAG "Bell" ],
    TOKENS.+LIST *native-trait-list* ].
 
 bella-ne := single-person-name-le &
@@ -56464,11 +56464,11 @@ bert-ne := single-person-name-le &
                     KEYTAG "Bert" ],
    TOKENS.+LIST *native-trait-list* ].
 
-berta-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "berta" >,
+berta-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Berta" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "berta" ],
+                    KEYTAG "Berta" ],
    TOKENS.+LIST *native-trait-list* ].
 
 bertelsmann-ne := proper-noun-name-le &
@@ -72069,11 +72069,11 @@ brennen-v-2093 := intrans-nerg-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-brenner-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "brenner" >,
+brenner-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Brenner" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "brenner" ],
+                    KEYTAG "Brenner" ],
    TOKENS.+LIST *native-trait-list* ].
 
 brennholz-n := count-noun-le &
@@ -79441,11 +79441,11 @@ casino-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-caspar-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "caspar" >,
+caspar-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Caspar" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "caspar" ],
+                    KEYTAG "Caspar" ],
    TOKENS.+LIST *native-trait-list* ].
 
 cassavetes-ne := proper-noun-le &
@@ -82684,18 +82684,18 @@ classe-ne := proper-noun-le &
                     KEYTAG "Classe" ],
    TOKENS.+LIST *native-trait-list* ].
 
-claude-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "claude" >,
+claude-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Claude" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "claude" ],
+                    KEYTAG "Claude" ],
    TOKENS.+LIST *native-trait-list* ].
 
-claudia-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "CLAUDIA" >,
+claudia-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Claudia" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "CLAUDIA" ],
+                    KEYTAG "Claudia" ],
    TOKENS.+LIST *native-trait-list* ].
 
 claudio-ne := single-person-name-le &
@@ -82719,11 +82719,11 @@ claus-ne := single-person-name-le &
                     KEYTAG "Claus" ],
    TOKENS.+LIST *native-trait-list* ].
 
-clay-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "clay" >,
+clay-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Clay" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "clay" ],
+                    KEYTAG "Clay" ],
    TOKENS.+LIST *native-trait-list* ].
 
 clayton-ne := proper-noun-le &
@@ -82745,11 +82745,11 @@ clemens-ne := single-person-name-le &
                     KEYTAG "Clemens" ],
    TOKENS.+LIST *native-trait-list* ].
 
-clement-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "clement" >,
+clement-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Clement" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "clement" ],
+                    KEYTAG "Clement" ],
    TOKENS.+LIST *native-trait-list* ].
 
 clementinen-kinderkrankenhaus-n := count-noun-le &
@@ -83850,11 +83850,11 @@ constant-ne := proper-noun-le &
                     KEYTAG "Constant" ],
    TOKENS.+LIST *native-trait-list* ].
 
-constantin-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "constantin" >,
+constantin-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Constantin" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "constantin" ],
+                    KEYTAG "Constantin" ],
    TOKENS.+LIST *native-trait-list* ].
 
 constantine-ne := single-person-name-le &
@@ -84320,11 +84320,11 @@ corneille-ne := proper-noun-le &
                     KEYTAG "Corneille" ],
    TOKENS.+LIST *native-trait-list* ].
 
-cornelia-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "CORNELIA" >,
+cornelia-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Cornelia" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "CORNELIA" ],
+                    KEYTAG "Cornelia" ],
    TOKENS.+LIST *native-trait-list* ].
 
 cornelius-ne := single-person-name-le &
@@ -84654,11 +84654,11 @@ crack-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-craig-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "craig" >,
+craig-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Craig" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "craig" ],
+                    KEYTAG "Craig" ],
    TOKENS.+LIST *native-trait-list* ].
 
 crailsheim-ne := proper-noun-le &
@@ -86168,11 +86168,11 @@ danebenhauen-t-v := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-dani-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "dani" >,
+dani-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dani" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "dani" ],
+                    KEYTAG "Dani" ],
    TOKENS.+LIST *native-trait-list* ].
 
 daniel-ne := single-person-name-le &
@@ -86380,11 +86380,11 @@ dannenberg-ne := proper-noun-name-le &
                     KEYTAG "Dannenberg" ],
    TOKENS.+LIST *native-trait-list* ].
 
-danny-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "danny" >,
+danny-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Danny" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "danny" ],
+                    KEYTAG "Danny" ],
    TOKENS.+LIST *native-trait-list* ].
 
 danyard-ne := proper-noun-le &
@@ -86801,11 +86801,11 @@ darunter-adv := intersect-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-darwin-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "darwin" >,
+darwin-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Darwin" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "darwin" ],
+                    KEYTAG "Darwin" ],
    TOKENS.+LIST *native-trait-list* ].
 
 das-np-neu-sg-na := unflex-d-pron-le &
@@ -89834,11 +89834,11 @@ deng-ne := proper-noun-le &
                     KEYTAG "Deng" ],
    TOKENS.+LIST *native-trait-list* ].
 
-denis-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "denis" >,
+denis-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Denis" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "denis" ],
+                    KEYTAG "Denis" ],
    TOKENS.+LIST *native-trait-list* ].
 
 denisweg-n := count-noun-le &
@@ -90139,11 +90139,11 @@ dennerlein-ne := proper-noun-name-le &
                     KEYTAG "Dennerlein" ],
    TOKENS.+LIST *native-trait-list* ].
 
-dennie-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "dennie" >,
+dennie-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dennie" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "dennie" ],
+                    KEYTAG "Dennie" ],
    TOKENS.+LIST *native-trait-list* ].
 
 dennis-ne := proper-noun-le &
@@ -91154,11 +91154,11 @@ dethleffsen-ne := proper-noun-le &
                     KEYTAG "Dethleffsen" ],
    TOKENS.+LIST *native-trait-list* ].
 
-detlef-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "DETLEF" >,
+detlef-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Detlef" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "DETLEF" ],
+                    KEYTAG "Detlef" ],
    TOKENS.+LIST *native-trait-list* ].
 
 detlev-ne := proper-noun-le &
@@ -91709,11 +91709,11 @@ dewinter-ne := proper-noun-le &
                     KEYTAG "Dewinter" ],
    TOKENS.+LIST *native-trait-list* ].
 
-dewitt-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "dewitt" >,
+dewitt-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dewitt" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "dewitt" ],
+                    KEYTAG "Dewitt" ],
    TOKENS.+LIST *native-trait-list* ].
 
 dez-dot-nn := month-noun-le &
@@ -92790,11 +92790,11 @@ diederichs-ne := proper-noun-le &
                     KEYTAG "Diederichs" ],
    TOKENS.+LIST *native-trait-list* ].
 
-diego-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "diego" >,
+diego-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Diego" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "diego" ],
+                    KEYTAG "Diego" ],
    TOKENS.+LIST *native-trait-list* ].
 
 diehl-ne := proper-noun-name-le &
@@ -96311,11 +96311,11 @@ don-ne := single-person-name-le &
                     KEYTAG "Don" ],
    TOKENS.+LIST *native-trait-list* ].
 
-donald-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "donald" >,
+donald-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Donald" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "donald" ],
+                    KEYTAG "Donald" ],
    TOKENS.+LIST *native-trait-list* ].
 
 donaldo-ne := proper-noun-name-le &
@@ -97054,11 +97054,11 @@ dorothea-ne := single-person-name-le &
                     KEYTAG "Dorothea" ],
    TOKENS.+LIST *native-trait-list* ].
 
-dorothee-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "DOROTHEE" >,
+dorothee-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dorothee" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "DOROTHEE" ],
+                    KEYTAG "Dorothee" ],
    TOKENS.+LIST *native-trait-list* ].
 
 dorothy-ne := single-person-name-le &
@@ -103624,11 +103624,11 @@ edelweiss-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-eder-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "eder" >,
+eder-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Eder" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "eder" ],
+                    KEYTAG "Eder" ],
    TOKENS.+LIST *native-trait-list* ].
 
 edgar-ne := single-person-name-le &
@@ -103659,11 +103659,11 @@ edinburgh-nn := proper-noun-le &
                     KEYTAG "edinburgh" ],
    TOKENS.+LIST *native-trait-list* ].
 
-edith-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "EDITH" >,
+edith-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Edith" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "EDITH" ],
+                    KEYTAG "Edith" ],
    TOKENS.+LIST *native-trait-list* ].
 
 editieren-trans := trans-nerg-str-verb-le &
@@ -103735,11 +103735,11 @@ edler-ne := proper-noun-name-le &
                     KEYTAG "Edler" ],
    TOKENS.+LIST *native-trait-list* ].
 
-edmond-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "edmond" >,
+edmond-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Edmond" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "edmond" ],
+                    KEYTAG "Edmond" ],
    TOKENS.+LIST *native-trait-list* ].
 
 edmonton-ne := proper-noun-name-le &
@@ -104001,11 +104001,11 @@ effizienzsteigerung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-efim-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "EFIM" >,
+efim-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Efim" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "EFIM" ],
+                    KEYTAG "Efim" ],
    TOKENS.+LIST *native-trait-list* ].
 
 efrain-ne := proper-noun-le &
@@ -113826,11 +113826,11 @@ elizabeth-ne := proper-noun-le &
                     KEYTAG "Elizabeth" ],
    TOKENS.+LIST *native-trait-list* ].
 
-elke-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ELKE" >,
+elke-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Elke" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "ELKE" ],
+                    KEYTAG "Elke" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ella-ne := proper-noun-le &
@@ -114191,11 +114191,11 @@ elvira-ne := single-person-name-le &
                     KEYTAG "Elvira" ],
    TOKENS.+LIST *native-trait-list* ].
 
-elvis-nn := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "elvis" >,
+elvis-nn := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Elvis" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "elvis" ],
+                    KEYTAG "Elvis" ],
    TOKENS.+LIST *native-trait-list* ].
 
 elvis_presley-nn := proper-noun-name-le &
@@ -114466,11 +114466,11 @@ emeritierung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-emerson-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "emerson" >,
+emerson-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Emerson" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "emerson" ],
+                    KEYTAG "Emerson" ],
    TOKENS.+LIST *native-trait-list* ].
 
 emig-ne := proper-noun-name-le &
@@ -119576,11 +119576,11 @@ epheser-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-ephraim-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ephraim" >,
+ephraim-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ephraim" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "ephraim" ],
+                    KEYTAG "Ephraim" ],
    TOKENS.+LIST *native-trait-list* ].
 
 epidemie-n := count-noun-le &
@@ -128489,11 +128489,11 @@ euers-pron := poss-pers-pron-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-eugen-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "EUGEN" >,
+eugen-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Eugen" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "EUGEN" ],
+                    KEYTAG "Eugen" ],
    TOKENS.+LIST *native-trait-list* ].
 
 eugenik-n := mass-noun-le &
@@ -129552,11 +129552,11 @@ evtl-scop-adv := scopal-adv-abbrev-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-ewald-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ewald" >,
+ewald-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ewald" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "ewald" ],
+                    KEYTAG "Ewald" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ewe-ne := proper-noun-le &
@@ -148326,11 +148326,11 @@ franco-ne := single-person-name-le &
                     KEYTAG "Franco" ],
    TOKENS.+LIST *native-trait-list* ].
 
-francois-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "francois" >,
+francois-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Francois" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "francois" ],
+                    KEYTAG "Francois" ],
    TOKENS.+LIST *native-trait-list* ].
 
 franjo-ne := proper-noun-le &
@@ -150863,11 +150863,11 @@ fried-ne := proper-noun-le &
                     KEYTAG "Fried" ],
    TOKENS.+LIST *native-trait-list* ].
 
-frieda-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "frieda" >,
+frieda-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Frieda" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "frieda" ],
+                    KEYTAG "Frieda" ],
    TOKENS.+LIST *native-trait-list* ].
 
 friedberg-ne := proper-noun-name-le &
@@ -155606,11 +155606,11 @@ gabriela-ne := single-person-name-le &
                     KEYTAG "Gabriela" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gabriele-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "GABRIELE" >,
+gabriele-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gabriele" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "GABRIELE" ],
+                    KEYTAG "Gabriele" ],
    TOKENS.+LIST *native-trait-list* ].
 
 gabriels-ne := proper-noun-le &
@@ -155950,11 +155950,11 @@ galbraith-ne := proper-noun-le &
                     KEYTAG "Galbraith" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gale-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "gale" >,
+gale-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gale" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "gale" ],
+                    KEYTAG "Gale" ],
    TOKENS.+LIST *native-trait-list* ].
 
 galenika-ne := proper-noun-le &
@@ -156758,11 +156758,11 @@ gardistin-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-gardner-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "GARDNER" >,
+gardner-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gardner" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "GARDNER" ],
+                    KEYTAG "Gardner" ],
    TOKENS.+LIST *native-trait-list* ].
 
 garfield-ne := single-person-name-le &
@@ -164810,11 +164810,11 @@ gerard-ne := proper-noun-le &
                     KEYTAG "Gerard" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gerardo-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "gerardo" >,
+gerardo-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gerardo" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "gerardo" ],
+                    KEYTAG "Gerardo" ],
    TOKENS.+LIST *native-trait-list* ].
 
 geraten-in-v-3907 := np-pp-erg-verb-le &
@@ -165429,18 +165429,18 @@ gernsheim-ne := proper-noun-name-le &
                     KEYTAG "Gernsheim" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gero-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "gero" >,
+gero-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gero" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "gero" ],
+                    KEYTAG "Gero" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gerold-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "gerold" >,
+gerold-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gerold" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "gerold" ],
+                    KEYTAG "Gerold" ],
    TOKENS.+LIST *native-trait-list* ].
 
 gerrit-ne := single-person-name-le &
@@ -180147,11 +180147,11 @@ gryff-ne := proper-noun-le &
                     KEYTAG "Gryff" ],
    TOKENS.+LIST *native-trait-list* ].
 
-grzegorz-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "grzegorz" >,
+grzegorz-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Grzegorz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "grzegorz" ],
+                    KEYTAG "Grzegorz" ],
    TOKENS.+LIST *native-trait-list* ].
 
 grzimek-ne := proper-noun-name-le &
@@ -180444,11 +180444,11 @@ guderian-ne := proper-noun-name-le &
                     KEYTAG "GUDERIAN" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gudrun-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "gudrun" >,
+gudrun-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gudrun" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "gudrun" ],
+                    KEYTAG "Gudrun" ],
    TOKENS.+LIST *native-trait-list* ].
 
 guelle-n := mass-noun-le &
@@ -182820,11 +182820,11 @@ haibach-ne := proper-noun-name-le &
                     KEYTAG "HAIBACH" ],
    TOKENS.+LIST *native-trait-list* ].
 
-haiden-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "haiden" >,
+haiden-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Haiden" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "haiden" ],
+                    KEYTAG "Haiden" ],
    TOKENS.+LIST *native-trait-list* ].
 
 haider-ne := single-person-name-le &
@@ -185858,11 +185858,11 @@ hannoversch-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-hanns-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "HANNS" >,
+hanns-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Hanns" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "HANNS" ],
+                    KEYTAG "Hanns" ],
    TOKENS.+LIST *native-trait-list* ].
 
 hannstein-ne := proper-noun-name-le &
@@ -186214,11 +186214,11 @@ haqq-ne := proper-noun-name-le &
                     KEYTAG "Haqq" ],
    TOKENS.+LIST *native-trait-list* ].
 
-harald-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "HARALD" >,
+harald-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Harald" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "HARALD" ],
+                    KEYTAG "Harald" ],
    TOKENS.+LIST *native-trait-list* ].
 
 harare-ne := proper-noun-name-le &
@@ -186400,11 +186400,11 @@ hariri-ne := proper-noun-le &
                     KEYTAG "Hariri" ],
    TOKENS.+LIST *native-trait-list* ].
 
-harlem-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "harlem" >,
+harlem-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Harlem" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "harlem" ],
+                    KEYTAG "Harlem" ],
    TOKENS.+LIST *native-trait-list* ].
 
 harley-ne := single-person-name-le &
@@ -186627,11 +186627,11 @@ harris-ne := single-person-name-le &
                     KEYTAG "Harris" ],
    TOKENS.+LIST *native-trait-list* ].
 
-harrison-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "harrison" >,
+harrison-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Harrison" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "harrison" ],
+                    KEYTAG "Harrison" ],
    TOKENS.+LIST *native-trait-list* ].
 
 harrsion-ne := proper-noun-le &
@@ -189671,11 +189671,11 @@ heckwolf-ne := proper-noun-name-le &
                     KEYTAG "Heckwolf" ],
    TOKENS.+LIST *native-trait-list* ].
 
-hector-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "hector" >,
+hector-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Hector" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "hector" ],
+                    KEYTAG "Hector" ],
    TOKENS.+LIST *native-trait-list* ].
 
 heddernheim-ne := proper-noun-name-le &
@@ -190799,11 +190799,11 @@ heimtueckisch-adv := intersect-adv-le &
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-hein-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "hein" >,
+hein-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Hein" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "hein" ],
+                    KEYTAG "Hein" ],
    TOKENS.+LIST *native-trait-list* ].
 
 heinemann-ne := proper-noun-le &
@@ -193146,11 +193146,11 @@ herholen-i-apzr := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-heribert-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "heribert" >,
+heribert-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Heribert" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "heribert" ],
+                    KEYTAG "Heribert" ],
    TOKENS.+LIST *native-trait-list* ].
 
 hering-n := count-noun-le &
@@ -195951,11 +195951,11 @@ hilton_waikoloa_village-n := proper-noun-det-le &
                     KEYTAG "hilton_waikoloa_village" ],
    TOKENS.+LIST *native-trait-list* ].
 
-hiltrud-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "HILTRUD" >,
+hiltrud-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Hiltrud" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "HILTRUD" ],
+                    KEYTAG "Hiltrud" ],
    TOKENS.+LIST *native-trait-list* ].
 
 hilversum-ne := proper-noun-name-le &
@@ -200595,11 +200595,11 @@ holen-vvfin := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-holger-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "HOLGER" >,
+holger-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Holger" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "HOLGER" ],
+                    KEYTAG "Holger" ],
    TOKENS.+LIST *native-trait-list* ].
 
 holiday-n := count-noun-le &
@@ -205066,11 +205066,11 @@ iglus-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ignacio-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ignacio" >,
+ignacio-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ignacio" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "ignacio" ],
+                    KEYTAG "Ignacio" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ignalina-ne := proper-noun-le &
@@ -206530,11 +206530,11 @@ in-prd := setting-pred-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-ina-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "INA" >,
+ina-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ina" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "INA" ],
+                    KEYTAG "Ina" ],
    TOKENS.+LIST *native-trait-list* ].
 
 inaktivieren-v13 := trans-nerg-str-verb-le &
@@ -208820,11 +208820,11 @@ inger-ne := single-person-name-le &
                     KEYTAG "Inger" ],
    TOKENS.+LIST *native-trait-list* ].
 
-ingo-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ingo" >,
+ingo-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ingo" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "ingo" ],
+                    KEYTAG "Ingo" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ingolf-ne := proper-noun-name-le &
@@ -209845,7 +209845,7 @@ innerhalb-appr-mod := mod-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-innerhalb-pp-prep := verb-mod-pp-prep-le &
+innerhalb-pp-prep := von-ground-prep-le &
  [ MORPH.LIST.FIRST.STEM < "innerhalb" >,
    SYNSEM.LKEYS [ KEYREL innerhalb_rel,
                     KEYSORT any-adj,
@@ -213762,11 +213762,11 @@ isabella-ne := single-person-name-le &
                     KEYTAG "Isabella" ],
    TOKENS.+LIST *native-trait-list* ].
 
-isabelle-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "isabelle" >,
+isabelle-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Isabelle" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "isabelle" ],
+                    KEYTAG "Isabelle" ],
    TOKENS.+LIST *native-trait-list* ].
 
 isang-ne := proper-noun-le &
@@ -214438,11 +214438,11 @@ jacinto-ne := proper-noun-le &
                     KEYTAG "Jacinto" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jack-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "jack" >,
+jack-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jack" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "jack" ],
+                    KEYTAG "Jack" ],
    TOKENS.+LIST *native-trait-list* ].
 
 jacke-babel := count-noun-le &
@@ -214793,11 +214793,11 @@ jagland-ne := proper-noun-name-le &
                     KEYTAG "jagland" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jagoda-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "jagoda" >,
+jagoda-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jagoda" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "jagoda" ],
+                    KEYTAG "Jagoda" ],
    TOKENS.+LIST *native-trait-list* ].
 
 jagodina-ne := proper-noun-le &
@@ -215527,11 +215527,11 @@ jakobus-ne := single-person-name-le &
                     KEYTAG "Jakobus" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jakov-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "jakov" >,
+jakov-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jakov" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "jakov" ],
+                    KEYTAG "Jakov" ],
    TOKENS.+LIST *native-trait-list* ].
 
 jal_flug-n := count-noun-le &
@@ -215646,11 +215646,11 @@ jan-ne := single-person-name-le &
                     KEYTAG "Jan" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jana-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "JANA" >,
+jana-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jana" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "JANA" ],
+                    KEYTAG "Jana" ],
    TOKENS.+LIST *native-trait-list* ].
 
 jandarbijew-ne := proper-noun-name-le &
@@ -216674,11 +216674,11 @@ jenseits-prep-prd := prd-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-jensen-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "jensen" >,
+jensen-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jensen" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "jensen" ],
+                    KEYTAG "Jensen" ],
    TOKENS.+LIST *native-trait-list* ].
 
 jentzsch-ne := proper-noun-name-le &
@@ -217011,11 +217011,11 @@ jo-ne := proper-noun-name-le &
                     KEYTAG "Jo" ],
    TOKENS.+LIST *native-trait-list* ].
 
-joachim-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "JOACHIM" >,
+joachim-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Joachim" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "JOACHIM" ],
+                    KEYTAG "Joachim" ],
    TOKENS.+LIST *native-trait-list* ].
 
 joan-ne := single-person-name-le &
@@ -217038,11 +217038,11 @@ joao-lauer-stenson-ne := proper-noun-name-le &
                     KEYTAG "Joao-Lauer-Stenson" ],
    TOKENS.+LIST *native-trait-list* ].
 
-joao-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "joao" >,
+joao-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Joao" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "joao" ],
+                    KEYTAG "Joao" ],
    TOKENS.+LIST *native-trait-list* ].
 
 joaquin-ne := proper-noun-le &
@@ -217588,11 +217588,11 @@ jospin-ne := proper-noun-le &
                     KEYTAG "Jospin" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jost-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "jost" >,
+jost-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jost" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "jost" ],
+                    KEYTAG "Jost" ],
    TOKENS.+LIST *native-trait-list* ].
 
 josua-ne := single-person-name-le &
@@ -222521,11 +222521,11 @@ kardschali-ne := proper-noun-le &
                     KEYTAG "Kardschali" ],
    TOKENS.+LIST *native-trait-list* ].
 
-karel-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "karel" >,
+karel-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Karel" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "karel" ],
+                    KEYTAG "Karel" ],
    TOKENS.+LIST *native-trait-list* ].
 
 karen-ne := single-person-name-le &
@@ -224102,11 +224102,11 @@ kath-isect-prd := adj-prd-abbrev-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-katharina-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "KATHARINA" >,
+katharina-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Katharina" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "KATHARINA" ],
+                    KEYTAG "Katharina" ],
    TOKENS.+LIST *native-trait-list* ].
 
 katharinen-markttag-n := count-noun-le &
@@ -225549,11 +225549,11 @@ kerbmusikanten-n := count-noun-le &
                     MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
-keri-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "keri" >,
+keri-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Keri" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "keri" ],
+                    KEYTAG "Keri" ],
    TOKENS.+LIST *native-trait-list* ].
 
 kerker-n := count-noun-le &
@@ -239501,11 +239501,11 @@ korndoerfer-ne := proper-noun-name-le &
                     KEYTAG "Korndörfer" ],
    TOKENS.+LIST *native-trait-list* ].
 
-kornelia-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "KORNELIA" >,
+kornelia-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Kornelia" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "KORNELIA" ],
+                    KEYTAG "Kornelia" ],
    TOKENS.+LIST *native-trait-list* ].
 
 kornhuber-ne := proper-noun-name-le &
@@ -243742,11 +243742,11 @@ kristensen-ne := proper-noun-name-le &
                     KEYTAG "kristensen" ],
    TOKENS.+LIST *native-trait-list* ].
 
-kristian-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "kristian" >,
+kristian-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Kristian" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "kristian" ],
+                    KEYTAG "Kristian" ],
    TOKENS.+LIST *native-trait-list* ].
 
 kristijan-ne := single-person-name-le &
@@ -247706,11 +247706,11 @@ kursziel-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-kurt-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "KURT" >,
+kurt-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Kurt" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "KURT" ],
+                    KEYTAG "Kurt" ],
    TOKENS.+LIST *native-trait-list* ].
 
 kurtag-n := count-noun-le &
@@ -248847,11 +248847,11 @@ lacherfolg-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-lachlan-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "lachlan" >,
+lachlan-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Lachlan" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "lachlan" ],
+                    KEYTAG "Lachlan" ],
    TOKENS.+LIST *native-trait-list* ].
 
 lachs-n := count-noun-le &
@@ -256234,11 +256234,11 @@ leidtun-i-var := trans-theme-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-leif-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "leif" >,
+leif-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Leif" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "leif" ],
+                    KEYTAG "Leif" ],
    TOKENS.+LIST *native-trait-list* ].
 
 leifheit-ne := proper-noun-le &
@@ -257505,11 +257505,11 @@ leonce-ne := proper-noun-le &
                     KEYTAG "Leonce" ],
    TOKENS.+LIST *native-trait-list* ].
 
-leonhard-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "LEONHARD" >,
+leonhard-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Leonhard" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "LEONHARD" ],
+                    KEYTAG "Leonhard" ],
    TOKENS.+LIST *native-trait-list* ].
 
 leonid-ne := single-person-name-le &
@@ -257532,11 +257532,11 @@ leonti-ne := proper-noun-le &
                     KEYTAG "Leonti" ],
    TOKENS.+LIST *native-trait-list* ].
 
-leopold-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "leopold" >,
+leopold-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Leopold" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "leopold" ],
+                    KEYTAG "Leopold" ],
    TOKENS.+LIST *native-trait-list* ].
 
 lepp-ne := proper-noun-name-le &
@@ -259820,11 +259820,11 @@ lietuvos-ne := proper-noun-le &
                     KEYTAG "Lietuvos" ],
    TOKENS.+LIST *native-trait-list* ].
 
-lieven-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "lieven" >,
+lieven-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Lieven" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "lieven" ],
+                    KEYTAG "Lieven" ],
    TOKENS.+LIST *native-trait-list* ].
 
 lifestyle-n := count-noun-le &
@@ -259925,11 +259925,11 @@ likud-ne := proper-noun-le &
                     KEYTAG "Likud" ],
    TOKENS.+LIST *native-trait-list* ].
 
-lila-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "lila" >,
+lila-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Lila" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "lila" ],
+                    KEYTAG "Lila" ],
    TOKENS.+LIST *native-trait-list* ].
 
 lilien-n := count-noun-le &
@@ -260829,11 +260829,11 @@ liquiditätsproblem-n := count-noun-le &
                     MCLASS nclass-1 ],
    TOKENS.+LIST *native-trait-list* ].
 
-lisa-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "lisa" >,
+lisa-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Lisa" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "lisa" ],
+                    KEYTAG "Lisa" ],
    TOKENS.+LIST *native-trait-list* ].
 
 liselotte-ne := single-person-name-le &
@@ -265658,7 +265658,7 @@ mackensen-ne := proper-noun-le &
                     KEYTAG "Mackensen" ],
    TOKENS.+LIST *native-trait-list* ].
 
-mackenzie-ne := proper-noun-name-le &
+mackenzie-ne := single-person-name-le &
  [ MORPH.LIST.FIRST.STEM < "MacKenzie" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
@@ -271535,11 +271535,11 @@ mattar-ne := proper-noun-name-le &
                     KEYTAG "Mattar" ],
    TOKENS.+LIST *native-trait-list* ].
 
-matteo-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "matteo" >,
+matteo-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Matteo" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "matteo" ],
+                    KEYTAG "Matteo" ],
    TOKENS.+LIST *native-trait-list* ].
 
 matthaes-ne := proper-noun-name-le &
@@ -272037,11 +272037,11 @@ maxwell-ne := single-person-name-le &
                     KEYTAG "Maxwell" ],
    TOKENS.+LIST *native-trait-list* ].
 
-may-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "may" >,
+may-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "May" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "may" ],
+                    KEYTAG "May" ],
    TOKENS.+LIST *native-trait-list* ].
 
 maya-n := single-person-name-le &
@@ -275080,11 +275080,11 @@ menke-ne := single-person-name-le &
                     KEYTAG "Menke" ],
    TOKENS.+LIST *native-trait-list* ].
 
-menno-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "menno" >,
+menno-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Menno" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "menno" ],
+                    KEYTAG "Menno" ],
    TOKENS.+LIST *native-trait-list* ].
 
 menorca-nn := proper-noun-le &
@@ -277889,11 +277889,11 @@ mikat-ne := proper-noun-name-le &
                     KEYTAG "Mikat" ],
    TOKENS.+LIST *native-trait-list* ].
 
-mike-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "MIKE" >,
+mike-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Mike" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "MIKE" ],
+                    KEYTAG "Mike" ],
    TOKENS.+LIST *native-trait-list* ].
 
 mikfeld-ne := proper-noun-le &
@@ -278755,11 +278755,11 @@ millennium-n := count-noun-le &
                     MCLASS nclass-replace-en ],
    TOKENS.+LIST *native-trait-list* ].
 
-miller-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "miller" >,
+miller-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Miller" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "miller" ],
+                    KEYTAG "Miller" ],
    TOKENS.+LIST *native-trait-list* ].
 
 milli-ne := proper-noun-le &
@@ -280208,11 +280208,11 @@ mirjam-ne := single-person-name-le &
                     KEYTAG "Mirjam" ],
    TOKENS.+LIST *native-trait-list* ].
 
-mirko-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "mirko" >,
+mirko-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Mirko" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "mirko" ],
+                    KEYTAG "Mirko" ],
    TOKENS.+LIST *native-trait-list* ].
 
 miroir-ne := proper-noun-le &
@@ -318382,11 +318382,11 @@ phase-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-phil-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "phil" >,
+phil-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Phil" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "phil" ],
+                    KEYTAG "Phil" ],
    TOKENS.+LIST *native-trait-list* ].
 
 philadelphia-nd := proper-noun-le &
@@ -318489,11 +318489,11 @@ philipp-reis-schule-ne := proper-noun-name-le &
                     KEYTAG "Philipp-Reis-Schule" ],
    TOKENS.+LIST *native-trait-list* ].
 
-philippe-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "philippe" >,
+philippe-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Philippe" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "philippe" ],
+                    KEYTAG "Philippe" ],
    TOKENS.+LIST *native-trait-list* ].
 
 philippinen-n := count-noun-le &
@@ -319293,18 +319293,18 @@ pierrot-ne := proper-noun-le &
                     KEYTAG "Pierrot" ],
    TOKENS.+LIST *native-trait-list* ].
 
-pierson-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "pierson" >,
+pierson-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Pierson" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "pierson" ],
+                    KEYTAG "Pierson" ],
    TOKENS.+LIST *native-trait-list* ].
 
-pieter-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "pieter" >,
+pieter-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Pieter" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "pieter" ],
+                    KEYTAG "Pieter" ],
    TOKENS.+LIST *native-trait-list* ].
 
 pietismus-n := abstract-common-noun-le &
@@ -334525,11 +334525,11 @@ rahmlow-ne := proper-noun-name-le &
                     KEYTAG "Rahmlow" ],
    TOKENS.+LIST *native-trait-list* ].
 
-rahn-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "rahn" >,
+rahn-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Rahn" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "rahn" ],
+                    KEYTAG "Rahn" ],
    TOKENS.+LIST *native-trait-list* ].
 
 rahner-ne := proper-noun-name-le &
@@ -334836,11 +334836,11 @@ rand-n := count-noun-le &
                     MCLASS nclass-4_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-randa-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "randa" >,
+randa-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Randa" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "randa" ],
+                    KEYTAG "Randa" ],
    TOKENS.+LIST *native-trait-list* ].
 
 randalieren-v-5512 := intrans-nerg-verb-le &
@@ -342395,11 +342395,11 @@ reinecke-ne := proper-noun-name-le &
                     KEYTAG "Reinecke" ],
    TOKENS.+LIST *native-trait-list* ].
 
-reiner-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "REINER" >,
+reiner-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Reiner" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "REINER" ],
+                    KEYTAG "Reiner" ],
    TOKENS.+LIST *native-trait-list* ].
 
 reinfahren-i-v1 := intrans-nerg-particle-verb-le &
@@ -344918,11 +344918,11 @@ renationalisierung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-renato-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "renato" >,
+renato-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Renato" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "renato" ],
+                    KEYTAG "Renato" ],
    TOKENS.+LIST *native-trait-list* ].
 
 renatour-ne := proper-noun-le &
@@ -344987,11 +344987,11 @@ rendsburg-nd := proper-noun-le &
                     KEYTAG "rendsburg" ],
    TOKENS.+LIST *native-trait-list* ].
 
-rene-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "rene" >,
+rene-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Rene" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "rene" ],
+                    KEYTAG "Rene" ],
    TOKENS.+LIST *native-trait-list* ].
 
 reneberg-ne := proper-noun-name-le &
@@ -349262,11 +349262,11 @@ ritalin-n := mass-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-ritchie-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ritchie" >,
+ritchie-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ritchie" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "ritchie" ],
+                    KEYTAG "Ritchie" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ritschers-ne := proper-noun-name-le &
@@ -354225,11 +354225,11 @@ ruotanen-ne := proper-noun-name-le &
                     KEYTAG "Ruotanen" ],
    TOKENS.+LIST *native-trait-list* ].
 
-rupert-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "rupert" >,
+rupert-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Rupert" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "rupert" ],
+                    KEYTAG "Rupert" ],
    TOKENS.+LIST *native-trait-list* ].
 
 rupf-ne := proper-noun-name-le &
@@ -354517,11 +354517,11 @@ ryan-ne := single-person-name-le &
                     KEYTAG "Ryan" ],
    TOKENS.+LIST *native-trait-list* ].
 
-ryder-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ryder" >,
+ryder-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ryder" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "ryder" ],
+                    KEYTAG "Ryder" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ryschenko-ne := proper-noun-name-le &
@@ -357350,11 +357350,11 @@ sandboden-n := count-noun-le &
                     MCLASS nclass-2_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-sander-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "sander" >,
+sander-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sander" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "sander" ],
+                    KEYTAG "Sander" ],
    TOKENS.+LIST *native-trait-list* ].
 
 sandinsel-n := count-noun-le &
@@ -357475,11 +357475,11 @@ sandy-ne := single-person-name-le &
                     KEYTAG "Sandy" ],
    TOKENS.+LIST *native-trait-list* ].
 
-sanford-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "sanford" >,
+sanford-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sanford" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "sanford" ],
+                    KEYTAG "Sanford" ],
    TOKENS.+LIST *native-trait-list* ].
 
 sanft-adj-att := adj-non-prd-le &
@@ -357997,11 +357997,11 @@ saporoschje-ne := proper-noun-le &
                     KEYTAG "Saporoschje" ],
    TOKENS.+LIST *native-trait-list* ].
 
-sara-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "sara" >,
+sara-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sara" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "sara" ],
+                    KEYTAG "Sara" ],
    TOKENS.+LIST *native-trait-list* ].
 
 sarah-ne := single-person-name-le &
@@ -378665,11 +378665,11 @@ sierra_leone-n := proper-noun-le &
                     KEYTAG "sierra_leone" ],
    TOKENS.+LIST *native-trait-list* ].
 
-sievert-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "sievert" >,
+sievert-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sievert" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "sievert" ],
+                    KEYTAG "Sievert" ],
    TOKENS.+LIST *native-trait-list* ].
 
 sifis-ne := proper-noun-le &
@@ -416463,11 +416463,11 @@ tillich-ne := proper-noun-le &
                     KEYTAG "Tillich" ],
    TOKENS.+LIST *native-trait-list* ].
 
-tillmann-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "tillmann" >,
+tillmann-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Tillmann" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g,
                     KEYSORT human,
-                    KEYTAG "tillmann" ],
+                    KEYTAG "Tillmann" ],
    TOKENS.+LIST *native-trait-list* ].
 
 tilly-ne := single-person-name-le &
@@ -417133,11 +417133,11 @@ tobeschat-ne := proper-noun-name-le &
                     KEYTAG "Tobeschat" ],
    TOKENS.+LIST *native-trait-list* ].
 
-tobi-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "tobi" >,
+tobi-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Tobi" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "tobi" ],
+                    KEYTAG "Tobi" ],
    TOKENS.+LIST *native-trait-list* ].
 
 tobias-ne := single-person-name-le &
@@ -424066,11 +424066,11 @@ tyrolia-ne := proper-noun-le &
                     KEYTAG "Tyrolia" ],
    TOKENS.+LIST *native-trait-list* ].
 
-tyrus-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "TYRUS" >,
+tyrus-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Tyrus" >,
    SYNSEM.LKEYS [ KEYAGR c-n-m,
                     KEYSORT human,
-                    KEYTAG "TYRUS" ],
+                    KEYTAG "Tyrus" ],
    TOKENS.+LIST *native-trait-list* ].
 
 tyson-ne := single-person-name-le &
@@ -427440,11 +427440,11 @@ ulrich-ne := single-person-name-le &
                     KEYTAG "Ulrich" ],
    TOKENS.+LIST *native-trait-list* ].
 
-ulrike-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "ULRIKE" >,
+ulrike-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Ulrike" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f,
                     KEYSORT human,
-                    KEYTAG "ULRIKE" ],
+                    KEYTAG "Ulrike" ],
    TOKENS.+LIST *native-trait-list* ].
 
 ultener-unflex-att := place-er-le &
@@ -448671,11 +448671,11 @@ verelendung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-verena-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "VERENA" >,
+verena-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Verena" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "VERENA" ],
+                    KEYTAG "Verena" ],
    TOKENS.+LIST *native-trait-list* ].
 
 verenden-an-v-7052 := np-pp-erg-verb-le &
@@ -489932,11 +489932,11 @@ xanthippe-ne := single-person-name-le &
                     KEYTAG "Xanthippe" ],
    TOKENS.+LIST *native-trait-list* ].
 
-xaver-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "xaver" >,
+xaver-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Xaver" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
                     KEYSORT human,
-                    KEYTAG "xaver" ],
+                    KEYTAG "Xaver" ],
    TOKENS.+LIST *native-trait-list* ].
 
 xavier-ne := single-person-name-le &
@@ -490166,11 +490166,11 @@ yasina-ne := proper-noun-le &
                     KEYTAG "Yasina" ],
    TOKENS.+LIST *native-trait-list* ].
 
-yasmin-ne := proper-noun-name-le &
- [ MORPH.LIST.FIRST.STEM < "yasmin" >,
+yasmin-ne := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Yasmin" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
-                    KEYTAG "yasmin" ],
+                    KEYTAG "Yasmin" ],
    TOKENS.+LIST *native-trait-list* ].
 
 yassir-ne := proper-noun-le &

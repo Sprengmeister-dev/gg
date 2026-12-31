@@ -770,7 +770,8 @@ noun-genitive-attachment := number-boundary-rule & genitive-nominal-projection &
 
 ;;; A bound name component cannot itself host a possessive NP.
 genitive-nominal-projection :=
-  [ ARGS.FIRST.SYNSEM.--FREE-NAME + ] &
+  ;;; The following genitive cannot mark the head name as possessive.
+  [ POSS-AFF #aff, ARGS.FIRST [ POSS-AFF #aff, SYNSEM.--FREE-NAME + ] ] &
   self-less-rule-type & inher-anc-binary & head-first-rule &
   head-mrs-constr-binary-rule & inher-nonloc2 & no-commapair-binary-rule-type &
   [ SYNSEM noun-synsem &
@@ -3705,6 +3706,9 @@ appos-dash-rule-type2 := paren-onedash-punct-rule-type &
 ;;; license a further join, a comma series or an apposition inside
 ;;; the right member. A name may attach to the resulting noun.
 complex-nn-rule-type := self-less-rule-type &
+   ;;; Internal compounding supplies no external genitive exponent.
+   ;;; An inflected prenominal modifier can still realize one.
+   [ SYNSEM.LOC.--MOD-CUE.--BARE-CARD-GEN unmodified ] &
    [ SIGNPUNCT.RPUNCT #right,
      HEAD-DTR [ SIGNPUNCT.RPUNCT #right,
                 SYNSEM.LOC.--NOM-CUE.--LABELLED - ] ] &
@@ -5011,10 +5015,32 @@ shared-article-pair-rule := coordination-punctuation &
                     quant-rel & [ PRED "_def_q_rel", ARG0 #ri, RSTR #rh ] !>,
             HCONS <! qeq & [ HARG #lh, LARG #lt ], qeq & [ HARG #rh, LARG #rt ] !> ] ].
 
-;;; Differential time measure. An accusative duration measures the
-;;; displacement from a reference time. It does not measure the event
-;;; modified by the whole phrase. Only the head provides MOD.
-temporal-distance-base := head-last-rule & head-constr-2-rule &
+;;; The first definite already scopes over its own referent. Supply
+;;; just the second quantifier. The lexical conjunction binds the group.
+plural-article-pair-rule := coordination-punctuation &
+ [ SYNSEM saturated-ref-comp-noun-synsem &
+    [ LEX -, PHRASE +, --CASE-CUE -, NONLOC #nl, QUE <! !>, V2 #v,
+      LOC [ COORD +, --ROLE-PN #pn, SGF [ LOR <> ],
+            CAT [ HEAD #head, INFLECTED + ],
+            UNIAGR c-p-g & [ PNG.PN #pn, _CAS < #la . #rest > ],
+            CONT [ KEY #key, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ],
+   ARGS < det-n1-head-rule-type &
+          [ SYNSEM #left & [ NONLOC #nl, V2 #v,
+            LOC [ UNIAGR #la, CAT.HEAD #head, CONT.HOOK.XARG #x ] ],
+            SIGNPUNCT.RPUNCT.--OVERT-COMMA - ],
+          [ KEY-ARG +, VF -, SYNSEM saturated-synsem &
+           [ LOC [ CAT.HEAD coord-head &
+                    [ SPEC #left, COORDFORM plural-article-form &
+                         [ --RIGHT-PLURAL.LOC [ CAT.SPR < [ LOC.CONT.KEY #rq ] >,
+                           CONT.HOOK [ INDEX #ri, LTOP #rt ] ] ] ],
+                   UNIAGR._CAS #rest,
+                   CONT [ KEY #key, HOOK [ INDEX #group, LTOP #lbl, XARG #x ] ] ] ] ] >,
+   C-CONT [ RELS <! #rq & quant-rel & [ PRED "_def_q_rel", ARG0 #ri, RSTR #rh ] !>,
+            HCONS <! qeq & [ HARG #rh, LARG #rt ] !> ] ].
+
+;;; A differential measures the offset from a reference point.
+;;; Only the relational head provides MOD and its own complement.
+measured-offset-rule := head-last-rule & head-constr-2-rule &
  [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #start,
    ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DURATION-START #start ] &
  inher-left-sister-pnctpr-binary-rule-type & no-commapair-binary-rule-type &
@@ -5026,16 +5052,27 @@ temporal-distance-base := head-last-rule & head-constr-2-rule &
                       ARG1 #distance, ARG2 #amount ] !>, HCONS <! !> ],
    ARGS < [ SYNSEM complete-ref-comp-noun-synsem &
               [ NONLOC contains-no-slash, QUE <! !>,
-                LOC [ UNIAGR a-n-g, CAT.HEAD.--DURATION-UNIT +,
-                      CONT [ HOOK.INDEX #amount & [ MASS-UNIT + ],
-                             KEY time_rel & [ --UNIT-DIM extent-time ] ] ] ],
+                LOC [ UNIAGR a-n-g,
+                      CONT.HOOK.INDEX #amount & [ MASS-UNIT + ] ] ],
             SIGNPUNCT.RPUNCT no_punct_min ],
           [ KEY-ARG +, SYNSEM modifier-synsem &
              [ LEX-COMPLETE +, V2 #v, NONLOC #nl, QUE #que,
                LOC [ CAT #cat & [ SUBCAT <! !> ], UNIAGR #agr, COORD #coord,
                      ANC #anc, --MOD-CUE.--COMPARISON-CONTEXT #cc,
                      CONT [ HOOK #hook, MODCONT #mc,
-                            KEY #key & [ LBL #lbl, ARG0 #distance & event, ARG1 event ] ] ] ] ] > ].
+                            KEY #key & [ LBL #lbl, ARG0 #distance & event ] ] ] ] ] > ].
+
+temporal-distance-base := measured-offset-rule &
+ [ ARGS < [ SYNSEM.LOC [ CAT.HEAD.--DURATION-UNIT +,
+                          CONT.KEY time_rel & [ --UNIT-DIM extent-time ] ] ],
+          [ SYNSEM.LOC.CONT.KEY.ARG1 event ] > ].
+
+spatial-distance-rule := measured-offset-rule &
+ [ ARGS < [ SYNSEM [ --MEASURE-BOUND +,
+                      LOC [ CAT [ HEAD.--LENGTH-UNIT +, SPR <> ],
+                            CONT.KEY threshold-nom-rel & [ --UNIT-DIM extent-length ] ] ] ],
+          [ SYNSEM [ LEX -, PHRASE +, LOC [ --MOD-CUE.--OFFSET -,
+                        CONT.KEY spatial-offset-rel ] ] ] > ].
 
 temporal-distance-rule := temporal-distance-base &
  [ ARGS.REST.FIRST.SYNSEM [ LEX +, PHRASE - ] ].
