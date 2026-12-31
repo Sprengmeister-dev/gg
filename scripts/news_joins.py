@@ -11,7 +11,7 @@ TARGET = ROOT / 'compound-inflr.tdl'
 LABEL = ';;; Feminine deverbal and abstract s-joins from scripts/news_joins.py.'
 WORD = re.compile(r'(?<!\w)([A-ZÄÖÜ][a-zäöüß]{2,30}?(?:ung|heit|keit|schaft|ität|ion))s'
                   r'([a-zäöüß]{4,32})\b')
-LEX = re.compile(r' := [\w-]*noun-le &\s+\[ MORPH.LIST.FIRST.STEM < "(\w+)" >,'
+LEX = re.compile(r' := (?:[\w-]*noun-le|evidence-(?:content|count)-le|topic-classifier-le) &\s+\[ MORPH.LIST.FIRST.STEM < "(\w+)" >,'
                  r'\s+SYNSEM.LKEYS \[([^]]*?)KEYREL "(_[^"]+_n_rel)"')
 
 

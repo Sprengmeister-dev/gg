@@ -28,7 +28,7 @@ modal-type := *avm* &
 ;;; ref-ind. Only refl_ind rules out an independent patient here.
 individual :=
 	     handle_or_individual &
-	     [ --PERSONAL-NAME bool, --SPATIAL-GOAL bool, --COURSE-END bool, --AN-TARGET bool, --SCALAR-THEME bool, --PHYSICAL-VALUE bool, --BARE-LOAD bool, --DIRECT-PNC bool, --TEMPORAL-POINT bool, --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool, --FREE-ROLE bool ] &
+	     [ --PERSONAL-NAME bool, --DESTINATION bool, --SPATIAL-GOAL bool, --COURSE-END bool, --AN-TARGET bool, --SCALAR-THEME bool, --PHYSICAL-VALUE bool, --BARE-LOAD bool, --DIRECT-PNC bool, --TEMPORAL-POINT bool, --INDEPENDENT-PATIENT bool, --TOPIC-FRAME bool, --FRAME-OK bool, --FREE-ROLE bool ] &
 	     --top-type &
 	     --bnd-type &
 	     sort-type &  [--sind *sort*,
@@ -659,7 +659,7 @@ prep-rel := pred-relation &
 	      ARG1 individual,
 	      ARG2 individual ].            
 
-prep-mod-rel := prep-rel & 
+prep-mod-rel := prep-rel & [ --FRAME-SETTING bool, --ELAB-STAT bool ] &
                 any-adj-psort-type & 
 		[ARG1 individual].
 

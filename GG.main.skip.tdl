@@ -44,7 +44,10 @@ wuerde-hv-vmfin := intrans-nerg-verb-le &
                     KEYSORT mental_sit ],
    TOKENS.+LIST.FIRST.+TRAIT native_trait ].
 
+;;; Possession, including a held result, has no spatial destination.
+;;; Perfect auxiliary haben inherits the lexical event independently.
 haben-t := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG0.--DESTINATION - ] &
  [ SYNSEM.LOC.CONT.KEY [ ARG0.--STATE [ --STATE-HOLDER #obj, --STATE-REQ + ],
                          ARG2 #obj ] ] &
  [ MORPH.LIST.FIRST.STEM < "hab" >,

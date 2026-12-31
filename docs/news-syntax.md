@@ -2615,3 +2615,262 @@ einem eigenen Beispielprädikat. Ein entfernter Nachtrag ist zunächst
 auf ein pluralisches Subjekt im Vorfeld eines gesättigten Aussagesatzes
 beschränkt. Diese Einschränkung gilt für die implementierte Suche
 nach dem Bezug und ist keine allgemeine Regel des Deutschen.
+
+## Satzrahmen, nominale Argumente und Wortbildung
+
+### Ausgangsmessung vom 31. Dezember
+
+Mit dem zuletzt eingecheckten Stand der GG und dem speichersparenden
+ACE ergaben sich 2.224 vollständige Analysen auf den 5.000
+Entwicklungszeilen (44,48 %). Zuvor waren es 2.148 (42,96 %).
+77 Zeilen wurden neu analysiert, eine frühere Analyse erreichte
+das Ressourcenlimit. 71 der neuen Treffer kamen aus der Gruppe
+früherer Abbrüche. In der neuen Messung blieben 139 Abbrüche,
+449 lexikalische Lücken und 2.188 Zeilen ohne vollständige Ableitung.
+Die Bilanz vergleicht zwei Arbeitsstände. Sie isoliert den Effekt
+einer einzelnen Parseroptimierung nicht.
+
+Ein diagnostischer Abgleich der 2.125 früheren Nullanalysen mit den
+Wortarten einer automatischen Dependenzanalyse ergab bei 687 Zeilen
+mindestens eine mögliche Diskrepanz für ein gewöhnliches Nomen.
+Das ist eine Suchhilfe. Ortsnamen, fehlerhaft segmentierte Zitate
+und abweichende Analysen substantivierter Adjektive liefern ebenfalls
+solche Diskrepanzen. Diese 687 Zeilen sind keine Prognose für die
+erreichbare Verbesserung.
+
+### Thema, Umstand, Urheber und Nachtrag
+
+Die amtlichen Regeln zu [Doppelpunkt](https://grammis.ids-mannheim.de/rechtschreibung/6207),
+[Gedankenstrich](https://grammis.ids-mannheim.de/rechtschreibung/6209)
+und [Anführungszeichen](https://grammis.ids-mannheim.de/rechtschreibung/6211)
+sind die orthografische Grundlage. Die Rollenverteilung ist eine
+Analyse der GG. Ein Ereignis als Überschrift wird durch
+`frame_topic_rel` mit dem Ereignis oder der Frage des vollständigen
+Satzes verbunden. Bei einer vorangestellten PP bleibt ihr
+Modifikationsziel erhalten. Ein räumliches Ziel, das zu einem
+Bewegungsverb gehört, kann diese Position nicht allein lizenzieren.
+Die Ortszeile einer Meldung und die Benennung eines Sprechers haben
+eigene Konstruktionen. Bei einem zitierten Fragesatz bleibt die
+Frage erhalten. Der zitierte Satz muss seine erforderlichen Zeichen
+und das schließende Anführungszeichen mitbringen.
+
+Die Typbeschränkung auf ein Ereignis ist eine Näherung. Allgemeine
+semantische Sorten können mit dieser Vorgabe unifizieren. Die
+Beschränkung auf ein bestimmtes nominales Syntagma oder eine
+eigene artikellose Überschriftenkonstruktion verhindert insbesondere,
+dass eine isolierte mehrdeutige Pluralform als Meldungskopf genügt.
+Bei „und zwar“ ist die linke Aussage schon gesättigt. Der Nachtrag
+modifiziert ihr Ereignis. `elaboration_rel` macht die Funktion des
+Nachtrags zusätzlich sichtbar. Eine schließende Einschubgrenze lässt
+am unmittelbar benachbarten rechten Rand keinen weiteren
+öffnenden Gedankenstrich zu.
+
+Bei einer durch „und zwar“ oder durch Gedankenstriche abgesetzten
+Zielangabe muss das Ereignis mit einer dynamischen Deutung vereinbar
+sein. Die GG verwendet dafür das Zustandsmerkmal des modifizierten
+Ereignisses. Bei „Er wirft den Ball, und zwar in den Garten“ bewegt
+sich der Ball. Eine Forderung nach einer Bewegung des Subjekts würde
+diese Möglichkeit verlieren.
+
+Die Unterscheidung zwischen Ort und Ziel übernimmt zusätzlich
+`--DESTINATION`. Die Direktionalpräposition teilt den Wert mit der
+räumlichen Sorte des Bezugsnomens und dem Ereignis. Für ausgesuchte
+Tätigkeiten wie Lesen, Lernen und Arbeiten sowie für die Kopula und
+possessives *haben* ist ein räumliches Ziel ausgeschlossen. Die
+lokale Variante von *in*, Zeitangaben wie „bis in die Nacht“ und das
+Thema bei *über* bleiben unabhängig. Auch beim Perfekt mit *haben*
+entscheidet das Vollverb. Die Beschränkung ist eine Hypothese über
+die Grundlesarten. Kreative Resultativkonstruktionen mit einer
+zusätzlich eingeführten Bewegung erfordern eine eigene Analyse.
+
+Derselbe Test unterscheidet auch nominale und verbale Anbindung.
+Eine Publikation ist als Gegenstand transportierbar. „Er bringt das
+Buch in den Garten“ hat darum eine Zielangabe zum Bringen. In „die
+Reise in die Stadt“ gehört das Ziel zum nominalen Kopf. Die
+Regression prüft die Bindung von `ARG1` in sämtlichen ausgegebenen
+Lesarten dieser Beispiele. Für Bezeichnungen von Sendungen und
+Briefen bleibt ein Ziel am Nomen möglich.
+
+Eine zeitliche Differenz wie „kurz“ bezieht sich in „kurz vor dem
+Spiel“ auf die Präpositionsrelation. Deren erstes Argument bleibt
+das Satzereignis. Die Analyse unterscheidet die zeitliche Differenz
+von der räumlichen Angabe in „direkt vor dem Haus“. Siehe die
+[Kontrollen der Satzrahmen und Zeitangaben](../tests/editorial_frames.py).
+
+### Was ein Verb verlangt
+
+Die [Hamburg Dependency Treebank](https://universaldependencies.org/treebanks/de_hdt/)
+liefert im Trainingsanteil Kandidaten für Valenzmuster. Die
+[Valenzbeschreibung des IDS](https://grammis.ids-mannheim.de/systematische-grammatik/2871)
+motiviert die Trennung von Ergänzungsklassen und deren Realisierung.
+Eine Häufigkeit in der Annotation genügt nicht zur Freigabe eines
+Rahmens. Beispielsweise führt ein einheitlicher Ersatz durch „den
+Mann“ bei einem Dativverb zu einer falschen Fehlerdiagnose.
+
+Die GG unterscheidet einen propositionalen Inhalt, ein nominales
+Objekt und die aus dem Kontext erschließbare dritte Rolle. Bei
+„sie übermittelt den Brief“ bleibt die Empfängerrolle semantisch
+vorhanden. Bei „sie vollzieht die Entscheidung nach“ hat das Verb
+ein strukturelles Akkusativobjekt. Partikel, Hilfsverb und Stamm
+sind gemeinsam festgelegt. Der Eintrag für „umsetzen“ hatte
+versehentlich den Stamm von „fallen“ samt dessen Flexionsklasse.
+Die [Verbtests](../tests/nominal_themes.py) prüfen Verbzweitstellung,
+Verbletztstellung, Perfekt, ausgewählte Passivformen und
+Kasuskontraste. Die [Empfängertests](../tests/recipient_frames.py)
+prüfen zusätzlich die Rollenbindung.
+
+Das [Bedeutungsspektrum von *weisen*](https://www.duden.de/rechtschreibung/weisen)
+motiviert eine Trennung zwischen Orientierung und dem Verweis einer
+Person von einem Ort. Die hier ergänzte Variante mit implizitem
+Adressaten selektiert lokal einen Weg oder eine Orientierung, etwa
+„den richtigen Weg“ oder „die Richtung“. Die Auswahl der nominalen
+Köpfe ist eine konservative Modellentscheidung. Unbeschränkt
+transitives *weisen* würde auch „Er weist den Mann“ ohne Ziel als
+diese Orientierungslesart zulassen. Die Variante mit realisiertem
+Dativ bleibt unabhängig.
+
+Bei „Anzeige erstatten“ und „Einspruch einlegen“ wählt das Verb
+den konkreten nominalen Prädikatswert und einen besonderen
+Akkusativ. Der Nominalausdruck erhält einen eigenen Index und
+Quantor. Die gemeinsame Konstruktion bildet einen Ausschnitt des
+[Übergangs zwischen Funktionsverbgefügen und festen Verbindungen](https://grammis.ids-mannheim.de/systematische-grammatik/1544)
+ab. Über den genauen Grad der Idiomatisierung entscheidet sie nicht.
+Ein Verbaladjektiv mit frei wählbarem Bezugsnomen verlangt beim
+Abbau des internen Arguments gewöhnlichen Kasus. Sonst könnte etwa
+„der getroffene Mann“ aus „Vorsorge treffen“ abgeleitet werden.
+[Kontrastfälle](../tests/support_themes.py) kontrollieren die
+Kombination von Verb und Nomen auch über Distanz.
+
+Bei [*erstatten*](https://www.wissen.de/rechtschreibung/erstatten)
+stehen die Rückzahlung und die förmliche Mitteilung nebeneinander.
+Die GG unterscheidet das erstattete Thema von einem möglichen
+Empfänger. Die enge Verbindung „Bericht erstatten“ nimmt auch
+einen ausdrücklich genannten Empfänger auf. Bei „Peter hat ihr
+Bericht erstattet“ referiert das zweite Argument auf den Bericht
+und das dritte auf die Empfängerin.
+
+Für den regulären Objektrahmen schließt `--REMITTABLE` Menschen,
+Tiere und die vorhandene Klasse der Vorhaben als erstattetes
+Thema aus. Das Merkmal wird über die Konjunkte geteilt. Diese
+Einschränkung ist eine Hypothese zu wörtlichen Lesarten und keine
+vollständige Klassifikation möglicher Erstattungen. Eine unterspezifizierte
+Sorte kann weiter mit dem Objekt unifizieren. Das erhält etwa
+„Sie hat ihn erstattet“ mit Bezug auf einen Betrag. Die Grammatik
+kennt den vorausgehenden Diskurs nicht.
+
+### Wortfamilien und attributive Formen
+
+Das [geprüfte Inventar](../scripts/nominal_families.tsv) enthält
+jetzt 905 Erstgliedformen. Für die 428 Ergänzungen wurden im
+getrennten Nachrichtenjahrgang 2022 mindestens acht verschiedene
+rechte Lemmata und zehn Belege verlangt. Zur Vorauswahl dienten
+auch mindestens zwei im Nomeninventar vorhandene Gesamtbildungen.
+Die [Prüfung](../scripts/nominal_families.py) kontrolliert die
+Zuordnung des Prädikats, die Zahl der rechten Lemmata und die
+Belegzahl. Für die produktive Fuge gelten weiterhin die
+[gesonderten Bedingungen](compounds.md).
+
+Bei einer begrenzten Menge konventionalisierter Erstglieder
+blockieren sich zwei unmittelbar benachbarte Teilformen. Dadurch
+behält „Bildschirmaufnahme“ den Bildschirm als Referenten und
+„Schneefallgebiet“ den Schneefall. Die Bestandteile bleiben in
+anderen Verbindungen produktiv. Die [Grenztests](../tests/compound_boundaries.py)
+prüfen auch jeden Bestandteil separat. Die Entscheidung für eine
+konventionelle Einheit kann bewusst spielerische Zerlegungen
+ausschließen. Sie ist keine allgemeine Regel zur Wahl der längsten
+Zeichenfolge.
+
+Der [Attributbestand](../scripts/news_attributes.txt) wurde aus
+unabhängig belegten Flexionsreihen ausgewählt. Die [Prüfung](../scripts/news_attributes.py)
+verlangt nach Deduplizierung mindestens zwei Endungen, zwei
+verschiedene großgeschriebene Folgewörter und drei Belege.
+Die Großschreibung liefert keine Garantie für die Wortart.
+Die Stämme wurden deshalb zusätzlich sprachlich ausgewählt.
+Die GG setzt die [Adjektivflexion](https://grammis.ids-mannheim.de/progr%40mm/4067)
+ein und unterscheidet die [adjektivische Verwendung des Partizips](https://grammis.ids-mannheim.de/progr%40mm/6762)
+von der verbalen Valenz. Die Ergänzung erteilt keine pauschale
+Lizenz für Steigerung, Kopulagebrauch oder weitere Verbformen.
+Die [Attributtests](../tests/attested_attributes.py) prüfen die
+Bindung an das Nomen und kontrastierende Flexion.
+
+Die [lexikalische Filterung](../lfr.tdl) prüft bei den
+suffixgleichen Wörterbuchköpfen die letzte zusammenhängende
+Buchstabenfolge. Die erfassten Endungen haben höchstens drei
+Buchstaben. Ein längerer Schlussabschnitt weist bei einem solchen
+Kopf auf eine unmarkierte Grenze hin. Der Bindestrich nach „Online“
+kann daher „Online-Archiven“ keine Zerlegung in „Archiv“ und das
+selbständige Nomen „En“ eröffnen. Die
+[Kontraste für nominale Köpfe](../tests/nominal_heads.py) erhalten
+die freien Lexeme „En“ und „Ern“.
+
+Die Reihenfolge ist wichtig. Würde die Konstruktion schon beim
+Ansetzen des Erstglieds scheitern, könnte ACE „Holzern“ als
+unbekannten Namen ausgeben. Erst nach der Konkurrenz mit den
+Namenshypothesen entfernt `dict_suffix_collision_lfr` die unzulässige
+Analyse. Die [Flexionskontrollen](../tests/news_verbs.py) verlangen
+den Umlaut in „mit den Hölzern“. Eine Vorfassung verwendete ein
+unterspezifiziertes boolesches Merkmal im Filter und erfasste so
+auch reguläre Wörterbuchköpfe. Die explizite Prüfung am
+Prädikatsnamen erhält beispielsweise „Panzerkutscher“ und „DVD-Audio“.
+
+Der [Ortstest](../tests/residence.py) trennt Kasus von Homographie.
+Für „über den Laden“ liefert das Wörterbuch auch einen Dativ Plural
+von *Lade*. Diese Deutung ist inhaltlich ungewöhnlich. Der Test
+prüft hier die lokale Präposition, Numerus und nominales Prädikat
+in allen ausgegebenen Analysen. Das Paar „über einem Laden“ und
+„über einen Laden“ testet die Rektion bei *wohnen* im Singular.
+
+### Messung nach den Kontrasttests am 31. Dezember
+
+Unveränderte Entwicklungsauswahl, alle 5.000 Zeilen mit strikter
+Interpunktion und ausschließlich den drei Satzstartsymbolen. Der
+vollständige Lauf mit vier Prozessen, 14 Sekunden und je 900 MiB
+für Chart und Entpacken dauerte 18 Minuten und 46 Sekunden. Die
+lokale ACE-Fassung `ace-lazy` verwendet verzögerte aktive Kanten.
+Der neue Wert von 1.500 für `freezer-megabytes` betrifft nur die
+Erzeugung des Grammatikabbilds. Dieses belegt rund 1.390 MiB.
+
+| Stand | vollständige Ableitung | keine Ableitung | Wortlücke | Ressourcengrenze | Anteil |
+|---|---:|---:|---:|---:|---:|
+| Vergleich vom 27. Dezember | 2.148 | 2.125 | 449 | 278 | 42,96 % |
+| Ausgangslauf am 31. Dezember | 2.224 | 2.188 | 449 | 139 | 44,48 % |
+| Nach den Korrekturen | 2.245 | 2.186 | 425 | 144 | 44,90 % |
+
+Alle 2.148 früheren Treffer waren im letzten Lauf wieder erfolgreich.
+Von den 97 neu analysierten Zeilen stammen 71 aus den Abbrüchen,
+17 aus den Nullanalysen und neun aus den Wortlücken. Der Wechsel
+der Fehlerklasse liefert keine kausale Zuordnung des Gewinns zu einer
+bestimmten Änderung. Von den 24 geschlossenen Wortlücken erreichen
+13 weiterhin keine vollständige Analyse und zwei eine Ressourcengrenze.
+
+Gegenüber dem Ausgangslauf am selben Tag kamen 23 Treffer hinzu.
+Die beiden verlorenen Zeilen 16208 und 76325 erreichten auch beim
+einzelnen Nachlauf die RAM-Grenze beim Entpacken. Die Nachläufe
+verändern keine Zelle der Tabelle. Bis zu 50 Prozent fehlen 255
+Treffer. Auch bei einer hypothetischen Lösung aller 144 Abbrüche
+blieben 111 fehlende Analysen.
+
+Für die Wortartdiagnose wurden in einem gesonderten Zwischenversuch
+412 erfolglose Zeilen mit vermuteten Gattungsnamen ausgewählt, für
+die nur eine Namenshypothese vorlag. In Diagnosekopien traten
+gewöhnliche Nomina in ungefähr passender Flexion an ihre Stelle.
+18 Kopien erhielten eine Analyse, 392 blieben ohne und zwei
+erreichten das Limit. Die Ersatznomina können andere Sorten,
+Valenzen und Kasus haben. Die Häufigkeit zeigt daher weder eine
+obere noch eine untere Grenze des möglichen lexikalischen Gewinns.
+
+In 42 ausgewählten Regressionstestsuiten bestanden 7.910 Fälle.
+Hinzu kamen 1.466 Wortbildungsproben aus 499 Familien. Die
+Semantikanzeige wurde mit 254 Lesarten zu 168 Eingaben geprüft.
+Das misst die getesteten Kontraste. Die Qualität jeder einzelnen
+Nachrichtenanalyse und die Abdeckung auf der zurückgehaltenen
+Prüfhälfte bleiben offen.
+
+Ein gesonderter ACE-Versuch vergrößerte die Liste der
+Entpackungskontexte geometrisch und ordnete Felder der
+Zwischenstrukturen platzsparend an. Von den 144 Abbrüchen im
+Schlusslauf erhielt dabei keiner eine Analyse. In diesem Versuch
+meldete ACE 137 Speicherabbrüche beim Entpacken und sieben
+Zeitüberschreitungen. Bei 40 Kontrollaufrufen mit einer Lesart
+sank die Summe der Speicherangaben lediglich von 1.997.276 auf
+1.997.142 KiB. Die Änderung wurde daher verworfen.

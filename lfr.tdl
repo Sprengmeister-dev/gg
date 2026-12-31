@@ -674,11 +674,15 @@ strict_case_dict_compound_lower_lfr := lower_case_filter &
 ;;; Uninflected dictionary heads homographic with a complete nominal
 ;;; ending need an overt boundary. Otherwise analyses like Lehrer+En
 ;;; and Holz+Ern can defeat agreement and obligatory umlaut.
+;;; Match the final uninterrupted run of letters on the reconstructed
+;;; stem. An outer hyphen must not license an inner suffix as a noun.
+;;; An isolated or hyphen-delimited ending has at most three letters.
+;;; Test the actual predicate after generic-name competition.
 dict_suffix_collision_lfr := lexical_filtering_rule &
- [ +INPUT < [ ORTH.FIRST ^[[:alpha:]]+[[:punct:]]*$,
+ [ +INPUT < [ ORTH.FIRST ^.*[[:alpha:]]{4,}[[:punct:]]*$,
               SYNSEM compound-noun-synsem &
                [ LKEYS.MCLASS nclass-dict,
-                 LOC.CONT [ KEY.PRED ^_(e|en|er|ern|es|s|n|ns)_n_rel$,
+                 LOC.CONT [ KEY.PRED ^_(e|en|er|ern|ens|es|s|n|ns)_n_rel$,
                             RELS.LIST.REST.FIRST.PRED "compound_rel" ] ] ] >,
    +OUTPUT < > ].
 

@@ -70,6 +70,11 @@ import quantity_scope
 import route_labels
 import content_anchors
 import setting_grounds
+import editorial_frames
+import support_themes
+import attested_attributes
+import compound_boundaries
+import nominal_themes
 import setting_intervals
 import inclusion
 import modal_infinitives
@@ -346,6 +351,11 @@ def main():
     errors.extend(rate_phrases.run(parse, args.ace, args.image))
     errors.extend(adjective_compounds.run(parse, args.ace, args.image))
     errors.extend(content_anchors.run(parse, args.ace, args.image))
+    errors.extend(editorial_frames.run(parse, args.ace, args.image))
+    errors.extend(support_themes.run(parse, args.ace, args.image))
+    errors.extend(attested_attributes.run(parse, args.ace, args.image))
+    errors.extend(compound_boundaries.run(parse, args.ace, args.image))
+    errors.extend(nominal_themes.run(parse, args.ace, args.image))
     errors.extend(setting_intervals.run(parse, args.ace, args.image))
     errors.extend(inclusion.run(parse, args.ace, args.image))
     errors.extend(setting_grounds.run(parse, args.ace, args.image))
@@ -474,6 +484,11 @@ def main():
     print(f"Passed {len(rate_phrases.SENTENCES)} rate phrases cases.")
     print(f"Passed {len(adjective_compounds.SENTENCES)} compound properties cases.")
     print(f"Passed {len(content_anchors.SENTENCES)} nominal content cases.")
+    print(f"Passed {len(editorial_frames.SENTENCES)} editorial frames cases.")
+    print(f"Passed {len(support_themes.SENTENCES)} support themes cases.")
+    print(f"Passed {len(attested_attributes.SENTENCES)} attested attributes cases.")
+    print(f"Passed {len(compound_boundaries.SENTENCES)} compound boundaries cases.")
+    print(f"Passed {len(nominal_themes.SENTENCES)} nominal themes cases.")
     print(f"Passed {len(setting_intervals.SENTENCES)} postnominal and day interval cases.")
     print(f"Passed {len(inclusion.SENTENCES)} partitive supplement and example cases.")
     print(f"Passed {len(setting_grounds.SENTENCES)} PP ground and temporal attachment cases.")

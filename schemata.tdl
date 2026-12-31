@@ -459,7 +459,11 @@ vcomp-h-4 := vc-head-rule &
 ;;; measure. A single constituent (zehn Meter weit) has no such edge.
 ;;; A bare calendar modifier cannot strand its own attributive
 ;;; adjective as a separate elliptical ground (am frühen Dienstagmorgen).
+;;; An immediately preceding closing dash excludes another opening
+;;; dash. An intervening ordinary adjunct supplies a fresh right edge.
 h-isect :=
+ [ RESTR-COLL.--DASH-OUT #out, HEAD-DTR.RESTR-COLL.--DASH-OUT #boundary,
+   NON-HEAD-DTR.RESTR-COLL [ --DASH-IN #boundary, --DASH-OUT #out ] ] &
  [ SYNSEM.--LENGTH-EDGE #extent, NON-HEAD-DTR.SYNSEM.--LENGTH-EDGE #extent ] &
  [ SYNSEM.LOC.--MOD-CUE.--STANDARD-END #edge1,
    NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--STANDARD-END #edge1 ] &
@@ -851,6 +855,8 @@ recursive-ev-coord-no_tense :=
 ;;; Untensed modifier lists cannot obtain question status from just
 ;;; one member. The wh-series rule checks each open value locally.
 recursive-ev-coord-none :=
+                            ;;; A dash supplement is not a second comma-list conjunct.
+                            [ ARGS.REST.FIRST.RESTR-COLL.--DASH-ASIDE - ] &
                             [ SYNSEM.QUE <! !> ] &
 			    recursive-ev-coord-punct-rule-type & 
 			    [SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE none],
@@ -1136,3 +1142,37 @@ more-subset-von := comparative-subset-pp &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_mehr_q_qua_rel" ].
 less-subset-von := comparative-subset-pp &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_weniger_q_qua_rel" ].
+
+;;; See support-theme-le for the lexical selectors.
+support-bericht := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bericht_n_rel" ].
+support-anzeige := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_anzeige_n_rel" ].
+support-stellung := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_stellung_n_rel" ].
+support-anklage := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_anklage_n_rel" ].
+support-klage := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_klage_n_rel" ].
+support-bilanz := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bilanz_n_rel" ].
+support-einspruch := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_einspruch_n_rel" ].
+support-widerspruch := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_widerspruch_n_rel" ].
+support-auskunft := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_auskunft_n_rel" ].
+support-antwort := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_antwort_n_rel" ].
+support-bescheid := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_bescheid_n_rel" ].
+support-wort := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_wort_n_rel" ].
+support-schritt := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_schritt_n_rel" ].
+support-ruecksprache := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_rücksprache_n_rel" ].
+support-vorsorge := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_vorsorge_n_rel" ].
+support-partei := support-object-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_partei_n_rel" ].

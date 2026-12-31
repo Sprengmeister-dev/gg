@@ -115,3 +115,16 @@ report-colon := gg-delimiter-le &
 quote-compound-join := gg-delimiter-le &
  [ MORPH.LIST.FIRST.STEM < "_quote_join_" >, SYNSEM.LOC.CAT.HEAD gg-quote-join-head,
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS quoted_join_ne ] > ].
+
+und-zwar-comma := gg-explication-le &
+ [ MORPH.LIST.FIRST.STEM < "und", "zwar" >,
+   SYNSEM.LOC.CAT.HEAD.--LEFT-BORDER comma_punct_min & [ --OVERT-COMMA + ] ].
+und-zwar-dash := gg-explication-le &
+ [ MORPH.LIST.FIRST.STEM < "–", "und", "zwar" >,
+   SYNSEM.LOC.CAT.HEAD.--LEFT-BORDER no_punct_min & [ --OVERT-COMMA - ] ].
+und-zwar-hyphen := gg-explication-le &
+ [ MORPH.LIST.FIRST.STEM < "-", "und", "zwar" >,
+   SYNSEM.LOC.CAT.HEAD.--LEFT-BORDER no_punct_min & [ --OVERT-COMMA - ] ].
+und-zwar-long-dash := gg-explication-le &
+ [ MORPH.LIST.FIRST.STEM < "—", "und", "zwar" >,
+   SYNSEM.LOC.CAT.HEAD.--LEFT-BORDER no_punct_min & [ --OVERT-COMMA - ] ].

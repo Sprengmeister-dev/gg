@@ -901,9 +901,19 @@ mod-postp-le :=
 		       ] .
 ;;; Share the ground type with the event only on directional adjuncts.
 ;;; Leave temporal extent, selected complements and nominal PP hosts open.
-goal-ground-lex := stem-or-lex-sign & [ SYNSEM.LOC.CONT.KEY
+goal-ground-lex := stem-or-lex-sign & [ SYNSEM.LOC.CONT.KEY [ --FRAME-SETTING -, --ELAB-STAT - ] ] &
+                     [ SYNSEM.LOC.CONT.KEY
                      [ ARG1 [ --SPATIAL-GOAL #goal, --COURSE-END #end ],
                        ARG2.SORT [ --DIRECTION-GROUND #goal, --ENDPOINT-GROUND #end ] ] ].
+;;; Only spatial destinations constrain the event. Keep the locative,
+;;; time spans and the subject matter of ueber independent.
+destination-lex := stem-or-lex-sign &
+ [ SYNSEM.LOC.CONT.KEY [ ARG1.--DESTINATION #place, ARG2.SORT.--DIRECTION-GROUND #place ] ].
+site-activity-lex := stem-or-lex-sign &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DESTINATION - ].
+site-intrans-activity-le := intrans-nerg-verb-le & site-activity-lex.
+site-trans-activity-le := actor-transitive-le & site-activity-lex.
+site-pp-activity-le := np-pp-verb-le & site-activity-lex.
 residence-lex := stem-or-lex-sign & [ SYNSEM.LOC.CONT.HOOK.INDEX.--SPATIAL-GOAL - ].
 
 wechsel-prep-le :=
@@ -3344,6 +3354,10 @@ content-count-base := common-count-base &
  [ SYNSEM [ LOC [ CONT.KEY [ --SPECIFIES-PLAN -, --TOPIC-LABEL -, --TITLE-HOST no-citation, --CONTENT-HOST + ],
                   CAT.SPR.FIRST.LOC.CAT.--BARE-ARG #free ],
             LKEYS.--SUBJOPT #free ] ].
+;;; A publication can be moved, but its index is not a path.
+;;; A goal of delivery attaches to the verb, a topic to the work.
+publication-noun-le := work-title-host-noun-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--DESTINATION - ].
 work-title-host-noun-le := citation-host-noun-le &
  [ SYNSEM.LOC.CONT.KEY.--TITLE-HOST work-citation ].
 named-artifact-noun-le := citation-host-noun-le &
@@ -5112,7 +5126,8 @@ cop-sein-fin-le := -pvp-lex &
 		    morph <! [head vx-sup-bare] !> ].
 		  
 
-sein-cop-le :=  
+sein-cop-le :=
+                [ SYNSEM.LOC.CONT.HOOK.INDEX.--DESTINATION - ] &
 		verb-inh-subj-lex &
 		copula-kopula-lex &
 		[synsem.lkeys.mclass vclass-irr].
@@ -7324,10 +7339,13 @@ duration-postposition-rel := prep-mod-rel &
  [ PRED "_lang_p_temp_rel", ARG1 event ].
 
 goal-ground-mod-def-prep-le := mod-def-prep-le & goal-ground-lex.
+destination-mod-def-prep-le := goal-ground-mod-def-prep-le & destination-lex.
 
 goal-ground-spatial-ground-wechsel-prep-le := spatial-ground-wechsel-prep-le & goal-ground-lex.
+destination-spatial-ground-wechsel-prep-le := goal-ground-spatial-ground-wechsel-prep-le & destination-lex.
 
 goal-ground-wechsel-prep-le := wechsel-prep-le & goal-ground-lex.
+destination-wechsel-prep-le := goal-ground-wechsel-prep-le & destination-lex.
 
 residence-intrans-nerg-verb-le := intrans-nerg-verb-le & residence-lex.
 
@@ -7753,6 +7771,7 @@ dative-inf-correlate-synsem := dative-inf-correlate & no-particle-verb-synsem.
 project-noun-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST - ].
 project-content-le := project-base-le & [ SYNSEM.LOC.CONT.KEY.--CONTENT-HOST + ].
 project-base-le := common-count-base &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--REMITTABLE - ] &
  [ SYNSEM [ LOC [ CONT.KEY [ --EVIDENCE-NOUN -, --SPECIFIES-PLAN +, --TITLE-HOST no-citation,
                              --TOPIC-LABEL - ],
                   CAT.SPR.FIRST.LOC.CAT.--BARE-ARG - ] ] ].
@@ -8021,6 +8040,20 @@ implicit-recipient-frame := reg-comp-lex &
    TOKENS.+LIST *native-trait-list* ].
 
 implicit-recipient-le := trans-nerg-str-verb-le & implicit-recipient-frame.
+
+;;; A reimbursement or a formal communication can be rendered to a
+;;; recipient. Project descriptions and animate individuals cannot
+;;; themselves fill the theme role. Leave anaphoric reference open.
+remittance-theme := sign &
+ [ SYNSEM.LOC.CONT.KEY.ARG2.SORT.--REMITTABLE + ].
+remittance-implicit-le := implicit-recipient-le & remittance-theme.
+remittance-recipient-le := transferable-theme-ditrans-nerg-verb-le & remittance-theme.
+;;; Restricted recipient omission with a path or orientation as theme.
+;;; Head selection applies locally before extraction or passivization.
+guidance-theme-le := implicit-recipient-le &
+ [ MORPH.LIST.FIRST.STEM < "weis" >,
+   SYNSEM.LKEYS [ KEYREL "_weisen_v_n-a-d-haben_rel",
+                  KEYSORT action_sit, MCLASS vclass-irr ] ].
 implicit-recipient-particle-le := trans-nerg-str-particle-verb-le & implicit-recipient-frame.
 
 ;;; The causal adverb binds the adjunct position of a verb-final
@@ -8054,3 +8087,54 @@ elliptic-share-bound-le := ordinal-share-bound-le &
  [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT
     [ KEY #n & abstr_nom_rel & [ ARG0 #x, LBL #l ],
       RELS.LIST.REST < #n, ord_relation & [ ARG1 #x, LBL #l ], ... > ] ].
+
+;;; A short or long interval modifies the relation to the reference
+;;; time. Case and the external attachment site remain those of P.
+interval-modifier-le := region-modifier-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC
+      [ --MOD-CUE.--OFFSET -, CONT.KEY.ARG2.SORT temporal ] ].
+after-interval-le := interval-modifier-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.KEY.PRED "_nach_p_rel" ].
+before-interval-le := interval-modifier-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.KEY.PRED "_vor_p_loc_rel" ].
+before-point-le := interval-modifier-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.KEY.PRED "_vor_p_time_rel" ].
+
+;;; A bare, referential object in a light verb construction. The
+;;; nominal predicate is selected on SUBCAT by reg-comp-lex. The
+;;; constructional case is unavailable to ordinary transitive verbs.
+support-theme-synsem := log-subj-nerg-trans-verb-synsem &
+  aux-haben-verb-synsem & trans-verb-synsem-sem &
+  [ LOC [ CAT [ SUBJ < saturated-ref-comp-noun-synsem &
+                        [ LOC.CONT.HOOK.INDEX #actor ] >,
+                SUBCAT <! saturated-ref-comp-noun-synsem &
+                          [ LOC [ UNIAGR a-s-g & [ CAS support-acc ],
+                                  CAT [ HEAD.CAS support-acc, GF gf-obj ],
+                                  CONT.HOOK.INDEX #theme ] ] !> ],
+          CONT.KEY [ ARG1 #actor, ARG2 #theme ] ] ].
+;;; The same selected bare accusative can coexist with a lexical
+;;; dative. Preserve the recipient as ARG3 and the report as ARG2.
+bare-recipient-support-synsem := log-subj-nerg-ditrans-verb-synsem &
+  aux-haben-verb-synsem & no-particle-verb-synsem & ditrans-verb-synsem-sem &
+  [ LOC [ CAT [ SUBJ < saturated-ref-comp-noun-synsem &
+                        [ LOC.CONT.HOOK.INDEX #actor ] >,
+                SUBCAT <! lex-saturated-ref-comp-noun-synsem &
+                          [ LOC [ UNIAGR d-n-g & [ CAS lex-dat ], CAT.HEAD.CAS lex-dat,
+                                  CONT.HOOK.INDEX #recipient ] ],
+                          saturated-ref-comp-noun-synsem &
+                          [ LOC [ UNIAGR a-s-g & [ CAS support-acc ],
+                                  CAT [ HEAD.CAS support-acc, GF gf-obj ],
+                                  CONT.HOOK.INDEX #theme ] ] !> ],
+          CONT.KEY [ ARG1 #actor, ARG2 #theme, ARG3 #recipient ] ] ].
+bare-recipient-support-le := subcat-closed-verb-lex & verb-reg-subj-lex & reg-ocomp-comp-lex &
+  [ SYNSEM bare-recipient-support-synsem &
+      [ LKEYS [ --OCOMPAGR d-n-g, --OCOMPOPT -, --COMPOPT -, --SUBJOPT -, KEYSORT situation ] ],
+    TOKENS.+LIST *native-trait-list* ].
+simple-support-theme-synsem := support-theme-synsem & no-particle-verb-synsem.
+particle-support-theme-synsem := support-theme-synsem & particle-verb-synsem.
+support-theme-base := subcat-closed-verb-lex & verb-reg-subj-lex & reg-comp-lex &
+ [ SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYSORT situation ],
+   TOKENS.+LIST *native-trait-list* ].
+support-theme-le := support-theme-base & [ SYNSEM simple-support-theme-synsem ].
+support-theme-particle-le := support-theme-base & reg-prefixverb-lex &
+ [ SYNSEM particle-support-theme-synsem ].

@@ -57,6 +57,35 @@ def validate(archive, forms):
             raise ValueError(f'Insufficient evidence for {form}')
 
 
+# Lexical blocking applies only to an adjacent pair with an independently
+# licensed, conventional meaning. Do not impose longest-match on arbitrary
+# German compounds. Each pair is checked against the actual grammar.
+LEXICAL_UNITS = (
+    ('bild', 'schirm'), ('schnee', 'fall'), ('kinder', 'garten'),
+    ('flug', 'hafen'), ('kunst', 'stoff'), ('kraft', 'stoff'),
+    ('hand', 'werk'), ('daten', 'bank'), ('lebens', 'mittel'),
+    ('regen', 'bogen'), ('motor', 'rad'), ('spiel', 'waren'),
+)
+
+
+def block_reanalysis(source):
+    marks = defaultdict(list)
+    prefixes = set(re.findall(r'%prefix \(\* (\w+)\)', source))
+    for first, last in LEXICAL_UNITS:
+        if not {first, last, first + last} <= prefixes:
+            raise ValueError(f'Missing lexical unit or constituent {first}+{last}')
+        feature = '--J-' + first.upper()
+        marks[first].append(f'ARGS.FIRST.--NN-EDGE.{feature} +')
+        marks[last].append(f'--NN-EDGE.{feature} -')
+    pattern = (r'(%prefix \(\* (\w+)\)\s+compound-stem-lrule & '
+               r'\[ C-CONT.RELS.LIST.REST.FIRST.PRED "[^"]+" \])'
+               r'(?: & \[ (?:ARGS.FIRST.)?--NN-EDGE[^\]]+\])?\.')
+    def mark(match):
+        paths = marks.get(match[2])
+        return match[1] + (' & [ ' + ', '.join(paths) + ' ]' if paths else '') + '.'
+    return re.sub(pattern, mark, source)
+
+
 def render(source, forms):
     base, boundary, more = source.partition(MARK)
     before, sep, tail = (more if boundary else base).partition(LABEL)
@@ -70,7 +99,7 @@ def render(source, forms):
             raise ValueError(f'Check competing composition form for {stem}')
         out.extend(['', f'nn-{form}_infl_rule :=', f'%prefix (* {form})',
                     f' compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "{pred}" ].'])
-    return '\n'.join(out)+'\n\n'+LABEL+tail
+    return block_reanalysis('\n'.join(out)+'\n\n'+LABEL+tail)
 
 
 if __name__ == '__main__':

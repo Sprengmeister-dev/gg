@@ -315,7 +315,7 @@ stem-or-sign :=
 ;;; The bare-list license has to be visible during chart packing.
 ;;; A packed ordinary coordination cannot discharge an article.
 restr-coll_min := *avm* & [ --QUOTE-CONTENT bool, --TURN-EDGE bool, --D-FREE bool, --OVERT-SUBJECT pn, --DROPPED-SUBJECT pn,
-   --BARE-SERIES bool, --PERSON-NUMBER bool, EMBEDDED-ONLY bool, --DASH-ASIDE bool ].
+   --BARE-SERIES bool, --PERSON-NUMBER bool, EMBEDDED-ONLY bool, --DASH-ASIDE bool, --DASH-IN bool, --DASH-OUT bool ].
 
 restr-coll_min1 := restr-coll_min &
 		   [ got-rpunct-msgpred bool ].
@@ -352,8 +352,24 @@ sign := stem-or-sign.
 orth-type := *avm*  & 
 	     [ORTH orthog].
 
+;;; A boundary is local to the two adjacent combining forms.
+;;; No marker survives a further composition step.
+nn-edge := *avm* &
+ [ --J-BILD bool,
+   --J-SCHNEE bool,
+   --J-KINDER bool,
+   --J-FLUG bool,
+   --J-KUNST bool,
+   --J-KRAFT bool,
+   --J-HAND bool,
+   --J-DATEN bool,
+   --J-LEBENS bool,
+   --J-REGEN bool,
+   --J-MOTOR bool,
+   --J-SPIEL bool ].
+
 stem-or-lex-sign :=
-                   [ --NN-SITE *avm* ] &
+                   [ --NN-SITE *avm*, --NN-EDGE *avm* ] &
 		   stem-or-sign & 
 		   orth-type &
 		   [ORTH #orth,

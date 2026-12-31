@@ -15650,7 +15650,7 @@ an-appr := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-an-appr-dir-mod := goal-ground-wechsel-prep-le &
+an-appr-dir-mod := destination-wechsel-prep-le &
  [ SYNSEM.LOC.CONT.KEY.ARG1.--AN-TARGET + ] &
  [ SYNSEM.LOC.CONT.KEY extent-only-pp-rel ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--BARE-DAY + ] &
@@ -20777,7 +20777,7 @@ anrufweiterleitung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ans-apprart := goal-ground-mod-def-prep-le &
+ans-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY.ARG1.--AN-TARGET + ] &
  [ SYNSEM.LOC.CONT.KEY extent-only-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "ans" >,
@@ -24642,7 +24642,7 @@ arbeit-n := mass-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-arbeiten-an-v-665 := np-pp-verb-le &
+arbeiten-an-v-665 := site-pp-activity-le &
  [ MORPH.LIST.FIRST.STEM < "arbeit" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPFORM an-pform,
@@ -24663,7 +24663,7 @@ arbeiten-n := deverbal-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-arbeiten-var := intrans-nerg-verb-le &
+arbeiten-var := site-intrans-activity-le &
  [ MORPH.LIST.FIRST.STEM < "arbeit" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -30452,7 +30452,7 @@ auf-appr := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-auf-appr-dir-mod := goal-ground-wechsel-prep-le &
+auf-appr-dir-mod := destination-wechsel-prep-le &
  [ SYNSEM.LOC.CONT.KEY extent-only-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "auf" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
@@ -32720,7 +32720,7 @@ aufrufen-zu-i-v-868 := np-pp-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-aufs-apprart := goal-ground-mod-def-prep-le &
+aufs-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY extent-only-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "aufs" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-n,
@@ -64637,7 +64637,7 @@ bilderbogen-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-bilderbuch-n := work-title-host-noun-le &
+bilderbuch-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bilderbuch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -72952,7 +72952,7 @@ broschiert-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-broschuere-n := work-title-host-noun-le &
+broschuere-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Broschüre" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -73852,7 +73852,7 @@ bucaram-ne := proper-noun-le &
                     KEYTAG "Bucaram" ],
    TOKENS.+LIST *native-trait-list* ].
 
-buch-nn := work-title-host-noun-le &
+buch-nn := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Buch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -131661,7 +131661,7 @@ fachbetriebe-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-fachbuch-n := work-title-host-noun-le &
+fachbuch-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fachbuch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -146481,7 +146481,7 @@ forsch-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-forschen-nach-v-3621 := np-pp-verb-le &
+forschen-nach-v-3621 := site-pp-activity-le &
  [ MORPH.LIST.FIRST.STEM < "forsch" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPFORM nach-pform,
@@ -146493,7 +146493,7 @@ forschen-nach-v-3621 := np-pp-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-forschen-v-3622 := intrans-nerg-verb-le &
+forschen-v-3622 := site-intrans-activity-le &
  [ MORPH.LIST.FIRST.STEM < "forsch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -197199,7 +197199,7 @@ hinter-appr := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-hinter-appr-dir-mod := goal-ground-wechsel-prep-le &
+hinter-appr-dir-mod := destination-wechsel-prep-le &
  [ SYNSEM.LOC.CONT.KEY axis-only-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "hinter" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
@@ -197507,7 +197507,7 @@ hintermann-n := count-noun-le &
                     MCLASS nclass-4_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-hintern-apprart := goal-ground-mod-def-prep-le &
+hintern-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY axis-only-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "hintern" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-m,
@@ -197524,7 +197524,7 @@ hintern-apprart-prd := def-prd-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-hinters-apprart := goal-ground-mod-def-prep-le &
+hinters-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY axis-only-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "hinters" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-n,
@@ -206490,7 +206490,7 @@ in-appr := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-in-appr-dir-mod := goal-ground-wechsel-prep-le &
+in-appr-dir-mod := destination-wechsel-prep-le &
  [ SYNSEM.LOC.CONT.KEY extent-axis-pp-rel ] &
  [ SYNSEM.LOC.CONT.KEY [ ARG1.--SPATIAL-GOAL #p, ARG2.--PERSONAL-NAME #p ] ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--BARE-DAY + ] &
@@ -210205,7 +210205,7 @@ inquisitorisch-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-ins-apprart := goal-ground-mod-def-prep-le &
+ins-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY extent-axis-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "ins" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-n,
@@ -226803,7 +226803,7 @@ kinderbibliothek-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kinderbuechern-n := work-title-host-noun-le &
+kinderbuechern-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kinderbuch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -243283,7 +243283,7 @@ krim-ne := proper-noun-le &
                     KEYTAG "Krim" ],
    TOKENS.+LIST *native-trait-list* ].
 
-krimi-n := work-title-host-noun-le &
+krimi-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "krimi" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -243416,7 +243416,7 @@ kriminalpolizei-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kriminalroman-n := work-title-host-noun-le &
+kriminalroman-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kriminalroman" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -257602,7 +257602,7 @@ lernen-subj-c := subject-control-bse-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-lernen-v-4958 := intrans-nerg-verb-le &
+lernen-v-4958 := site-intrans-activity-le &
  [ MORPH.LIST.FIRST.STEM < "lern" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -257611,7 +257611,7 @@ lernen-v-4958 := intrans-nerg-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-lernen-v13 := actor-transitive-le &
+lernen-v13 := site-trans-activity-le &
  [ MORPH.LIST.FIRST.STEM < "lern" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -257925,7 +257925,7 @@ lesen-n := deverbal-noun-le &
                     MCLASS nclass-1_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-lesen-in := np-pp-verb-le &
+lesen-in := site-pp-activity-le &
  [ MORPH.LIST.FIRST.STEM < "les" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPFORM in-pform,
@@ -257937,7 +257937,7 @@ lesen-in := np-pp-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-lesen-v-4962 := intrans-nerg-verb-le &
+lesen-v-4962 := site-intrans-activity-le &
  [ MORPH.LIST.FIRST.STEM < "les" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -257946,7 +257946,7 @@ lesen-v-4962 := intrans-nerg-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-lesen-v13 := actor-transitive-le &
+lesen-v13 := site-trans-activity-le &
  [ MORPH.LIST.FIRST.STEM < "les" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -266097,7 +266097,7 @@ magath-ne := proper-noun-name-le &
                     KEYTAG "Magath" ],
    TOKENS.+LIST *native-trait-list* ].
 
-magazin-n := work-title-host-noun-le &
+magazin-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Magazin" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -294077,7 +294077,7 @@ neben-appr := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-neben-appr-dir-mod := goal-ground-wechsel-prep-le &
+neben-appr-dir-mod := destination-wechsel-prep-le &
  [ SYNSEM.LOC.CONT.KEY adjacent-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "neben" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
@@ -350496,7 +350496,7 @@ roma-ne := proper-noun-le &
                     KEYTAG "Roma" ],
    TOKENS.+LIST *native-trait-list* ].
 
-roman-tsnlp := work-title-host-noun-le &
+roman-tsnlp := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Roman" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
@@ -355192,7 +355192,7 @@ sachbeschaedigung-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-sachbuch-n := work-title-host-noun-le &
+sachbuch-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sachbuch" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-n,
@@ -390957,7 +390957,7 @@ spucken-intr := intrans-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "spuck" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
-                    KEYREL "_schpucken_v_n-haben_rel",
+                    KEYREL "_spucken_v_n-haben_rel",
                     KEYSORT situation,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
@@ -403293,7 +403293,7 @@ studieren-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-studieren-v13-itr := intrans-nerg-verb-le &
+studieren-v13-itr := site-intrans-activity-le &
  [ MORPH.LIST.FIRST.STEM < "studier" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -408088,7 +408088,7 @@ taeuschen-v13 := trans-nerg-str-verb-le &
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
-                    KEYREL "_tauschen_v_n-a-haben_rel",
+                    KEYREL "_täuschen_v_n-a-haben_rel",
                     KEYSORT mental_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
@@ -408515,7 +408515,7 @@ tageszeit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-tageszeitung-n := work-title-host-noun-le &
+tageszeitung-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Tageszeitung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -428953,7 +428953,7 @@ umsetzbar-isect-prd := adj-prd-le &
    TOKENS.+LIST *native-trait-list* ].
 
 umsetzen-i := trans-nerg-str-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "fall" >,
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     --VCOMPFORM um-sp-form,
@@ -428961,7 +428961,7 @@ umsetzen-i := trans-nerg-str-particle-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_um+setzen_v_n-a-haben_rel",
                     KEYSORT ment_move_poly,
-                    MCLASS vclass-irr ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 umsetzen-in-i-v-6839 := np-np-acc-pp-particle-verb-le &
@@ -438493,7 +438493,7 @@ unter-appr := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-unter-appr-dir-mod := goal-ground-spatial-ground-wechsel-prep-le &
+unter-appr-dir-mod := destination-spatial-ground-wechsel-prep-le &
  [ SYNSEM.LOC.CONT.KEY extent-axis-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "unter" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
@@ -439426,7 +439426,7 @@ unterminieren-v := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-untern-apprart := goal-ground-mod-def-prep-le &
+untern-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY extent-axis-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "untern" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-m,
@@ -440094,7 +440094,7 @@ unterrichtszeit-n := time-mass-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-unters-apprart := goal-ground-mod-def-prep-le &
+unters-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY extent-axis-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "unters" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-n,
@@ -465519,7 +465519,7 @@ vor-adv := comp-prep-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-vor-adv-dir-mod := goal-ground-spatial-ground-wechsel-prep-le &
+vor-adv-dir-mod := destination-spatial-ground-wechsel-prep-le &
  [ SYNSEM.LOC.CONT.KEY axis-only-pp-rel ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--TIME-COUNT sg ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--DAY-NUM sg ] &
@@ -468272,7 +468272,7 @@ vorrunde-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-vors-apprart := goal-ground-mod-def-prep-le &
+vors-apprart := destination-mod-def-prep-le &
  [ SYNSEM.LOC.CONT.KEY axis-only-pp-rel ] &
  [ MORPH.LIST.FIRST.STEM < "vors" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-n,
@@ -486493,7 +486493,7 @@ wochenzeitschrift-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-wochenzeitung-n := work-title-host-noun-le &
+wochenzeitung-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wochenzeitung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -492828,7 +492828,7 @@ zeitschrift-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-zeitschrift-n := work-title-host-noun-le &
+zeitschrift-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zeitschrift" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -492944,7 +492944,7 @@ zeitumstellung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-zeitung-n := work-title-host-noun-le &
+zeitung-n := publication-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zeitung" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
@@ -500522,7 +500522,7 @@ zusammensitzen-i-v1 := intrans-nerg-particle-verb-le &
                     --VCOMPFORM zusammen-sp-form,
                     --VCOMPKEY "_zusammen_x_sel_rel",
                     KEYFORM haben-auxf,
-                    KEYREL "_zusammen+setzen_v_n-haben_rel",
+                    KEYREL "_zusammen+sitzen_v_n-haben_rel",
                     KEYSORT situation,
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].

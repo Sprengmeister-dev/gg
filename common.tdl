@@ -127,6 +127,7 @@
 :include "supplement.tdl".
 :include "place-adjectives.tdl".
 :include "property-adjectives.tdl".
+:include "news-attributes.tdl".
 :include "compound-properties.tdl".
 :include "institution-names.tdl".
 :include "family-names.tdl".

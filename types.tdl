@@ -7563,9 +7563,9 @@ nominal-alternative-content := nominal-link-content &
        R-INDEX.PNG 3-n-g & [ --ALT-MEMBER #resolution ] ] ].
 
 nominal-link-rel := conjunction_rel &
- [ ARG0.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
-   L-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
-   R-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ] ].
+ [ ARG0.SORT [ --INGESTER #act, --CLAIM #c, --REMITTABLE #rmt, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
+   L-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --REMITTABLE #rmt, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ],
+   R-INDEX.SORT [ --INGESTER #act, --CLAIM #c, --REMITTABLE #rmt, --OCCURRENCE #o, --ASK [ --ASK-CONTENT #q, --ASK-TARGET #t ] ] ].
 
 ;;; D sharing is licensed by an overt link, not by the noun or by a
 ;;; coincidental match of the number of an independently saturated NP.

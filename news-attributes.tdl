@@ -1,0 +1,1978 @@
+;;; Reviewed attributive uses only. See scripts/news_attributes.py.
+;;; Source for distributional evidence: Leipzig deu_news_2022_1M.
+news-attribute-abflauend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abflauend" >,
+   SYNSEM.LKEYS [ KEYREL "_abflauend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-abgewandert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abgewandert" >,
+   SYNSEM.LKEYS [ KEYREL "_abgewandert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-abklingend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abklingend" >,
+   SYNSEM.LKEYS [ KEYREL "_abklingend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-abschwellend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abschwellend" >,
+   SYNSEM.LKEYS [ KEYREL "_abschwellend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-abstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_abstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-abtretend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "abtretend" >,
+   SYNSEM.LKEYS [ KEYREL "_abtretend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-achtteilig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "achtteilig" >,
+   SYNSEM.LKEYS [ KEYREL "_achtteilig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-aggregiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "aggregiert" >,
+   SYNSEM.LKEYS [ KEYREL "_aggregiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-agrarpolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "agrarpolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_agrarpolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-akkubetrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "akkubetrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_akkubetrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-aktienbasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "aktienbasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_aktienbasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-alarmistisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "alarmistisch" >,
+   SYNSEM.LKEYS [ KEYREL "_alarmistisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-alleinlebend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "alleinlebend" >,
+   SYNSEM.LKEYS [ KEYREL "_alleinlebend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-altersgerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "altersgerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_altersgerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-angeschrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "angeschrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_angeschrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-angewachsen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "angewachsen" >,
+   SYNSEM.LKEYS [ KEYREL "_angewachsen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-anlassbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "anlassbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_anlassbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-anrollend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "anrollend" >,
+   SYNSEM.LKEYS [ KEYREL "_anrollend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-anrührend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "anrührend" >,
+   SYNSEM.LKEYS [ KEYREL "_anrührend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-anschwellend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "anschwellend" >,
+   SYNSEM.LKEYS [ KEYREL "_anschwellend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-antiisraelisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "antiisraelisch" >,
+   SYNSEM.LKEYS [ KEYREL "_antiisraelisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-approbiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "approbiert" >,
+   SYNSEM.LKEYS [ KEYREL "_approbiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-arabischstämmig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "arabischstämmig" >,
+   SYNSEM.LKEYS [ KEYREL "_arabischstämmig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-arbeitsbedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "arbeitsbedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_arbeitsbedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-armutsfest := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "armutsfest" >,
+   SYNSEM.LKEYS [ KEYREL "_armutsfest_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-atmend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "atmend" >,
+   SYNSEM.LKEYS [ KEYREL "_atmend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-aufleuchtend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "aufleuchtend" >,
+   SYNSEM.LKEYS [ KEYREL "_aufleuchtend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-aufmerksamkeitsstark := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "aufmerksamkeitsstark" >,
+   SYNSEM.LKEYS [ KEYREL "_aufmerksamkeitsstark_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-aufragend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "aufragend" >,
+   SYNSEM.LKEYS [ KEYREL "_aufragend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-aufsichtsrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "aufsichtsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_aufsichtsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-aufziehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "aufziehend" >,
+   SYNSEM.LKEYS [ KEYREL "_aufziehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ausgedient := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgedient" >,
+   SYNSEM.LKEYS [ KEYREL "_ausgedient_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ausgefeilt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgefeilt" >,
+   SYNSEM.LKEYS [ KEYREL "_ausgefeilt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ausgeschieden := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgeschieden" >,
+   SYNSEM.LKEYS [ KEYREL "_ausgeschieden_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ausgetrocknet := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ausgetrocknet" >,
+   SYNSEM.LKEYS [ KEYREL "_ausgetrocknet_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-auskuriert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "auskuriert" >,
+   SYNSEM.LKEYS [ KEYREL "_auskuriert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-auskömmlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "auskömmlich" >,
+   SYNSEM.LKEYS [ KEYREL "_auskömmlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ausparkend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ausparkend" >,
+   SYNSEM.LKEYS [ KEYREL "_ausparkend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-autofahrend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "autofahrend" >,
+   SYNSEM.LKEYS [ KEYREL "_autofahrend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-autogerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "autogerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_autogerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-außerbörslich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "außerbörslich" >,
+   SYNSEM.LKEYS [ KEYREL "_außerbörslich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ballführend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ballführend" >,
+   SYNSEM.LKEYS [ KEYREL "_ballführend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bandenmäßig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bandenmäßig" >,
+   SYNSEM.LKEYS [ KEYREL "_bandenmäßig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-basisdemokratisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "basisdemokratisch" >,
+   SYNSEM.LKEYS [ KEYREL "_basisdemokratisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bauausführend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bauausführend" >,
+   SYNSEM.LKEYS [ KEYREL "_bauausführend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-baupolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "baupolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_baupolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-baurechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "baurechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_baurechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bemalt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bemalt" >,
+   SYNSEM.LKEYS [ KEYREL "_bemalt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-berstend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "berstend" >,
+   SYNSEM.LKEYS [ KEYREL "_berstend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-berufsbegleitend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "berufsbegleitend" >,
+   SYNSEM.LKEYS [ KEYREL "_berufsbegleitend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-berufsbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "berufsbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_berufsbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-berufspraktisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "berufspraktisch" >,
+   SYNSEM.LKEYS [ KEYREL "_berufspraktisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bestplatziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bestplatziert" >,
+   SYNSEM.LKEYS [ KEYREL "_bestplatziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bestückbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bestückbar" >,
+   SYNSEM.LKEYS [ KEYREL "_bestückbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-betreibbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "betreibbar" >,
+   SYNSEM.LKEYS [ KEYREL "_betreibbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-biomedizinisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "biomedizinisch" >,
+   SYNSEM.LKEYS [ KEYREL "_biomedizinisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-biopharmazeutisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "biopharmazeutisch" >,
+   SYNSEM.LKEYS [ KEYREL "_biopharmazeutisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-blanchiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "blanchiert" >,
+   SYNSEM.LKEYS [ KEYREL "_blanchiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-blondiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "blondiert" >,
+   SYNSEM.LKEYS [ KEYREL "_blondiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bodengebunden := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bodengebunden" >,
+   SYNSEM.LKEYS [ KEYREL "_bodengebunden_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-branchenführend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "branchenführend" >,
+   SYNSEM.LKEYS [ KEYREL "_branchenführend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-branchenspezifisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "branchenspezifisch" >,
+   SYNSEM.LKEYS [ KEYREL "_branchenspezifisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bruchlos := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bruchlos" >,
+   SYNSEM.LKEYS [ KEYREL "_bruchlos_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bullisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bullisch" >,
+   SYNSEM.LKEYS [ KEYREL "_bullisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-bundesrätlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bundesrätlich" >,
+   SYNSEM.LKEYS [ KEYREL "_bundesrätlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-börsenkotiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "börsenkotiert" >,
+   SYNSEM.LKEYS [ KEYREL "_börsenkotiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-changierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "changierend" >,
+   SYNSEM.LKEYS [ KEYREL "_changierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-charttechnisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "charttechnisch" >,
+   SYNSEM.LKEYS [ KEYREL "_charttechnisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-chinesischstämmig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "chinesischstämmig" >,
+   SYNSEM.LKEYS [ KEYREL "_chinesischstämmig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-choreografiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "choreografiert" >,
+   SYNSEM.LKEYS [ KEYREL "_choreografiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-cloudbasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "cloudbasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_cloudbasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-coronainfiziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "coronainfiziert" >,
+   SYNSEM.LKEYS [ KEYREL "_coronainfiziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-dahinterliegend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dahinterliegend" >,
+   SYNSEM.LKEYS [ KEYREL "_dahinterliegend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-dahinterstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dahinterstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_dahinterstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-danebenliegend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "danebenliegend" >,
+   SYNSEM.LKEYS [ KEYREL "_danebenliegend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-darüberliegend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "darüberliegend" >,
+   SYNSEM.LKEYS [ KEYREL "_darüberliegend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-datenbasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "datenbasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_datenbasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-datengesteuert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "datengesteuert" >,
+   SYNSEM.LKEYS [ KEYREL "_datengesteuert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-datengestützt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "datengestützt" >,
+   SYNSEM.LKEYS [ KEYREL "_datengestützt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-deeskalierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "deeskalierend" >,
+   SYNSEM.LKEYS [ KEYREL "_deeskalierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-defensivstark := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "defensivstark" >,
+   SYNSEM.LKEYS [ KEYREL "_defensivstark_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-demokratiepolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "demokratiepolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_demokratiepolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-denkmalgerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "denkmalgerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_denkmalgerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-dieselbetrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dieselbetrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_dieselbetrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-dimensioniert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dimensioniert" >,
+   SYNSEM.LKEYS [ KEYREL "_dimensioniert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-diplomiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "diplomiert" >,
+   SYNSEM.LKEYS [ KEYREL "_diplomiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-divergierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "divergierend" >,
+   SYNSEM.LKEYS [ KEYREL "_divergierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-domestiziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "domestiziert" >,
+   SYNSEM.LKEYS [ KEYREL "_domestiziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-dribbelstark := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dribbelstark" >,
+   SYNSEM.LKEYS [ KEYREL "_dribbelstark_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-drittplatziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "drittplatziert" >,
+   SYNSEM.LKEYS [ KEYREL "_drittplatziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ehrverletzend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ehrverletzend" >,
+   SYNSEM.LKEYS [ KEYREL "_ehrverletzend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-eigenwirtschaftlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "eigenwirtschaftlich" >,
+   SYNSEM.LKEYS [ KEYREL "_eigenwirtschaftlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-eineinhalbjährig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "eineinhalbjährig" >,
+   SYNSEM.LKEYS [ KEYREL "_eineinhalbjährig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-eingeschlagen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "eingeschlagen" >,
+   SYNSEM.LKEYS [ KEYREL "_eingeschlagen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-eingewachsen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "eingewachsen" >,
+   SYNSEM.LKEYS [ KEYREL "_eingewachsen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-eingraviert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "eingraviert" >,
+   SYNSEM.LKEYS [ KEYREL "_eingraviert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-einklagbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "einklagbar" >,
+   SYNSEM.LKEYS [ KEYREL "_einklagbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-einkommensabhängig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "einkommensabhängig" >,
+   SYNSEM.LKEYS [ KEYREL "_einkommensabhängig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-einleuchtend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "einleuchtend" >,
+   SYNSEM.LKEYS [ KEYREL "_einleuchtend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-einrichtungsbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "einrichtungsbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_einrichtungsbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-einschneidend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "einschneidend" >,
+   SYNSEM.LKEYS [ KEYREL "_einschneidend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-einschätzbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "einschätzbar" >,
+   SYNSEM.LKEYS [ KEYREL "_einschätzbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-einstürzend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "einstürzend" >,
+   SYNSEM.LKEYS [ KEYREL "_einstürzend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-elementarpädagogisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "elementarpädagogisch" >,
+   SYNSEM.LKEYS [ KEYREL "_elementarpädagogisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-emittiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "emittiert" >,
+   SYNSEM.LKEYS [ KEYREL "_emittiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-enganliegend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "enganliegend" >,
+   SYNSEM.LKEYS [ KEYREL "_enganliegend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-entlaufen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "entlaufen" >,
+   SYNSEM.LKEYS [ KEYREL "_entlaufen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-entwürdigend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "entwürdigend" >,
+   SYNSEM.LKEYS [ KEYREL "_entwürdigend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ermittlungstaktisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ermittlungstaktisch" >,
+   SYNSEM.LKEYS [ KEYREL "_ermittlungstaktisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ernährungsbedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ernährungsbedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_ernährungsbedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-erodierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "erodierend" >,
+   SYNSEM.LKEYS [ KEYREL "_erodierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ersatzgeschwächt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ersatzgeschwächt" >,
+   SYNSEM.LKEYS [ KEYREL "_ersatzgeschwächt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-erstgeboren := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "erstgeboren" >,
+   SYNSEM.LKEYS [ KEYREL "_erstgeboren_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-erzählerisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "erzählerisch" >,
+   SYNSEM.LKEYS [ KEYREL "_erzählerisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-europaskeptisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "europaskeptisch" >,
+   SYNSEM.LKEYS [ KEYREL "_europaskeptisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-existenzbedrohend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "existenzbedrohend" >,
+   SYNSEM.LKEYS [ KEYREL "_existenzbedrohend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-existenzgefährdend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "existenzgefährdend" >,
+   SYNSEM.LKEYS [ KEYREL "_existenzgefährdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-exponiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "exponiert" >,
+   SYNSEM.LKEYS [ KEYREL "_exponiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-familienpolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "familienpolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_familienpolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-feierfreudig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "feierfreudig" >,
+   SYNSEM.LKEYS [ KEYREL "_feierfreudig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-feierwütig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "feierwütig" >,
+   SYNSEM.LKEYS [ KEYREL "_feierwütig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-fellig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "fellig" >,
+   SYNSEM.LKEYS [ KEYREL "_fellig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-festangestellt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "festangestellt" >,
+   SYNSEM.LKEYS [ KEYREL "_festangestellt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-finanzverfassungsrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "finanzverfassungsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_finanzverfassungsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-fiskalpolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "fiskalpolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_fiskalpolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-flammend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "flammend" >,
+   SYNSEM.LKEYS [ KEYREL "_flammend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-fleischessend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "fleischessend" >,
+   SYNSEM.LKEYS [ KEYREL "_fleischessend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-fliegerisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "fliegerisch" >,
+   SYNSEM.LKEYS [ KEYREL "_fliegerisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-flirrend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "flirrend" >,
+   SYNSEM.LKEYS [ KEYREL "_flirrend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-fortwirkend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "fortwirkend" >,
+   SYNSEM.LKEYS [ KEYREL "_fortwirkend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-fossilfrei := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "fossilfrei" >,
+   SYNSEM.LKEYS [ KEYREL "_fossilfrei_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-frauenspezifisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "frauenspezifisch" >,
+   SYNSEM.LKEYS [ KEYREL "_frauenspezifisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-freischwebend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "freischwebend" >,
+   SYNSEM.LKEYS [ KEYREL "_freischwebend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-freudvoll := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "freudvoll" >,
+   SYNSEM.LKEYS [ KEYREL "_freudvoll_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-friedensstiftend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "friedensstiftend" >,
+   SYNSEM.LKEYS [ KEYREL "_friedensstiftend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-frühsommerlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "frühsommerlich" >,
+   SYNSEM.LKEYS [ KEYREL "_frühsommerlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-föderiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "föderiert" >,
+   SYNSEM.LKEYS [ KEYREL "_föderiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-fünfstufig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "fünfstufig" >,
+   SYNSEM.LKEYS [ KEYREL "_fünfstufig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gasbetrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gasbetrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_gasbetrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gastgewerblich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gastgewerblich" >,
+   SYNSEM.LKEYS [ KEYREL "_gastgewerblich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geballt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geballt" >,
+   SYNSEM.LKEYS [ KEYREL "_geballt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gebührenfinanziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gebührenfinanziert" >,
+   SYNSEM.LKEYS [ KEYREL "_gebührenfinanziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geeint := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geeint" >,
+   SYNSEM.LKEYS [ KEYREL "_geeint_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gehaltlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gehaltlich" >,
+   SYNSEM.LKEYS [ KEYREL "_gehaltlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gekühlt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gekühlt" >,
+   SYNSEM.LKEYS [ KEYREL "_gekühlt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gelistet := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gelistet" >,
+   SYNSEM.LKEYS [ KEYREL "_gelistet_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-genderkritisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "genderkritisch" >,
+   SYNSEM.LKEYS [ KEYREL "_genderkritisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-generalistisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "generalistisch" >,
+   SYNSEM.LKEYS [ KEYREL "_generalistisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geomagnetisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geomagnetisch" >,
+   SYNSEM.LKEYS [ KEYREL "_geomagnetisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geophysikalisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geophysikalisch" >,
+   SYNSEM.LKEYS [ KEYREL "_geophysikalisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geotechnisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geotechnisch" >,
+   SYNSEM.LKEYS [ KEYREL "_geotechnisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gerichtsverwertbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gerichtsverwertbar" >,
+   SYNSEM.LKEYS [ KEYREL "_gerichtsverwertbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gesamtheitlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gesamtheitlich" >,
+   SYNSEM.LKEYS [ KEYREL "_gesamtheitlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gesamtschweizerisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gesamtschweizerisch" >,
+   SYNSEM.LKEYS [ KEYREL "_gesamtschweizerisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gesamtstaatlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gesamtstaatlich" >,
+   SYNSEM.LKEYS [ KEYREL "_gesamtstaatlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gesamtstädtisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gesamtstädtisch" >,
+   SYNSEM.LKEYS [ KEYREL "_gesamtstädtisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geschichtspolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geschichtspolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_geschichtspolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geschieden := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geschieden" >,
+   SYNSEM.LKEYS [ KEYREL "_geschieden_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-geschäftskritisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "geschäftskritisch" >,
+   SYNSEM.LKEYS [ KEYREL "_geschäftskritisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gesichtswahrend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gesichtswahrend" >,
+   SYNSEM.LKEYS [ KEYREL "_gesichtswahrend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gestreift := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gestreift" >,
+   SYNSEM.LKEYS [ KEYREL "_gestreift_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gesundheitsbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gesundheitsbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_gesundheitsbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-getreten := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "getreten" >,
+   SYNSEM.LKEYS [ KEYREL "_getreten_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gewaltvoll := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gewaltvoll" >,
+   SYNSEM.LKEYS [ KEYREL "_gewaltvoll_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-gleißend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gleißend" >,
+   SYNSEM.LKEYS [ KEYREL "_gleißend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-glimmend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "glimmend" >,
+   SYNSEM.LKEYS [ KEYREL "_glimmend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-globalistisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "globalistisch" >,
+   SYNSEM.LKEYS [ KEYREL "_globalistisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-grenzübergreifend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "grenzübergreifend" >,
+   SYNSEM.LKEYS [ KEYREL "_grenzübergreifend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-großgewachsen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "großgewachsen" >,
+   SYNSEM.LKEYS [ KEYREL "_großgewachsen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-grummelig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "grummelig" >,
+   SYNSEM.LKEYS [ KEYREL "_grummelig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-habsburgisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "habsburgisch" >,
+   SYNSEM.LKEYS [ KEYREL "_habsburgisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-handsigniert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "handsigniert" >,
+   SYNSEM.LKEYS [ KEYREL "_handsigniert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hauswirtschaftlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hauswirtschaftlich" >,
+   SYNSEM.LKEYS [ KEYREL "_hauswirtschaftlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hausärztlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hausärztlich" >,
+   SYNSEM.LKEYS [ KEYREL "_hausärztlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-heilpädagogisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "heilpädagogisch" >,
+   SYNSEM.LKEYS [ KEYREL "_heilpädagogisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-herabfallend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "herabfallend" >,
+   SYNSEM.LKEYS [ KEYREL "_herabfallend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-herabstürzend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "herabstürzend" >,
+   SYNSEM.LKEYS [ KEYREL "_herabstürzend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-heranfahrend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "heranfahrend" >,
+   SYNSEM.LKEYS [ KEYREL "_heranfahrend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-heranstürmend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "heranstürmend" >,
+   SYNSEM.LKEYS [ KEYREL "_heranstürmend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-herausstürmend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "herausstürmend" >,
+   SYNSEM.LKEYS [ KEYREL "_herausstürmend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-herumirrend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "herumirrend" >,
+   SYNSEM.LKEYS [ KEYREL "_herumirrend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-herunterfallend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "herunterfallend" >,
+   SYNSEM.LKEYS [ KEYREL "_herunterfallend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-herunterhängend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "herunterhängend" >,
+   SYNSEM.LKEYS [ KEYREL "_herunterhängend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hintersinnig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hintersinnig" >,
+   SYNSEM.LKEYS [ KEYREL "_hintersinnig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hinzugerufen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hinzugerufen" >,
+   SYNSEM.LKEYS [ KEYREL "_hinzugerufen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-historisierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "historisierend" >,
+   SYNSEM.LKEYS [ KEYREL "_historisierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hitzebedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hitzebedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_hitzebedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochdotiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochdotiert" >,
+   SYNSEM.LKEYS [ KEYREL "_hochdotiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochgelegen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochgelegen" >,
+   SYNSEM.LKEYS [ KEYREL "_hochgelegen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochgewachsen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochgewachsen" >,
+   SYNSEM.LKEYS [ KEYREL "_hochgewachsen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochkonzentriert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochkonzentriert" >,
+   SYNSEM.LKEYS [ KEYREL "_hochkonzentriert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochproblematisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochproblematisch" >,
+   SYNSEM.LKEYS [ KEYREL "_hochproblematisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochschießend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochschießend" >,
+   SYNSEM.LKEYS [ KEYREL "_hochschießend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochsicher := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochsicher" >,
+   SYNSEM.LKEYS [ KEYREL "_hochsicher_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochspannend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochspannend" >,
+   SYNSEM.LKEYS [ KEYREL "_hochspannend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-hochstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "hochstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_hochstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-holzverarbeitend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "holzverarbeitend" >,
+   SYNSEM.LKEYS [ KEYREL "_holzverarbeitend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-höchstdotiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "höchstdotiert" >,
+   SYNSEM.LKEYS [ KEYREL "_höchstdotiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-höherklassig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "höherklassig" >,
+   SYNSEM.LKEYS [ KEYREL "_höherklassig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-höherpreisig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "höherpreisig" >,
+   SYNSEM.LKEYS [ KEYREL "_höherpreisig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-identitätspolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "identitätspolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_identitätspolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-immissionsschutzrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "immissionsschutzrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_immissionsschutzrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-immunisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "immunisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_immunisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-immunsupprimiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "immunsupprimiert" >,
+   SYNSEM.LKEYS [ KEYREL "_immunsupprimiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-impfbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "impfbar" >,
+   SYNSEM.LKEYS [ KEYREL "_impfbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-impfkritisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "impfkritisch" >,
+   SYNSEM.LKEYS [ KEYREL "_impfkritisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-individualisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "individualisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_individualisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-infektionsschutzrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "infektionsschutzrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_infektionsschutzrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-inflationsbedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "inflationsbedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_inflationsbedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-inflationsgeplagt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "inflationsgeplagt" >,
+   SYNSEM.LKEYS [ KEYREL "_inflationsgeplagt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-inseriert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "inseriert" >,
+   SYNSEM.LKEYS [ KEYREL "_inseriert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-interkommunal := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "interkommunal" >,
+   SYNSEM.LKEYS [ KEYREL "_interkommunal_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-internistisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "internistisch" >,
+   SYNSEM.LKEYS [ KEYREL "_internistisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-jahrgangsübergreifend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "jahrgangsübergreifend" >,
+   SYNSEM.LKEYS [ KEYREL "_jahrgangsübergreifend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-jesidisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "jesidisch" >,
+   SYNSEM.LKEYS [ KEYREL "_jesidisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-jubilierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "jubilierend" >,
+   SYNSEM.LKEYS [ KEYREL "_jubilierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-jurassisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "jurassisch" >,
+   SYNSEM.LKEYS [ KEYREL "_jurassisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-katalonisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "katalonisch" >,
+   SYNSEM.LKEYS [ KEYREL "_katalonisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kinderpornografisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kinderpornografisch" >,
+   SYNSEM.LKEYS [ KEYREL "_kinderpornografisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kinderpornographisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kinderpornographisch" >,
+   SYNSEM.LKEYS [ KEYREL "_kinderpornographisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kirchenrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kirchenrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_kirchenrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-klimabedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "klimabedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_klimabedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-klimagerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "klimagerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_klimagerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-klimapolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "klimapolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_klimapolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-klimaschonend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "klimaschonend" >,
+   SYNSEM.LKEYS [ KEYREL "_klimaschonend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-klimaverträglich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "klimaverträglich" >,
+   SYNSEM.LKEYS [ KEYREL "_klimaverträglich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-klimawandelbedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "klimawandelbedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_klimawandelbedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-knallig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "knallig" >,
+   SYNSEM.LKEYS [ KEYREL "_knallig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-koksend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "koksend" >,
+   SYNSEM.LKEYS [ KEYREL "_koksend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kolonisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kolonisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_kolonisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-koloriert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "koloriert" >,
+   SYNSEM.LKEYS [ KEYREL "_koloriert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-komponiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "komponiert" >,
+   SYNSEM.LKEYS [ KEYREL "_komponiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-konnotiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "konnotiert" >,
+   SYNSEM.LKEYS [ KEYREL "_konnotiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kotiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kotiert" >,
+   SYNSEM.LKEYS [ KEYREL "_kotiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-krakelig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "krakelig" >,
+   SYNSEM.LKEYS [ KEYREL "_krakelig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-krankgeschrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "krankgeschrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_krankgeschrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-krankmachend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "krankmachend" >,
+   SYNSEM.LKEYS [ KEYREL "_krankmachend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kreditgebend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kreditgebend" >,
+   SYNSEM.LKEYS [ KEYREL "_kreditgebend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kremlfreundlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kremlfreundlich" >,
+   SYNSEM.LKEYS [ KEYREL "_kremlfreundlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kremlkritisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kremlkritisch" >,
+   SYNSEM.LKEYS [ KEYREL "_kremlkritisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kremlnah := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kremlnah" >,
+   SYNSEM.LKEYS [ KEYREL "_kremlnah_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kriegsgebeutelt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kriegsgebeutelt" >,
+   SYNSEM.LKEYS [ KEYREL "_kriegsgebeutelt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kriminalpolizeilich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kriminalpolizeilich" >,
+   SYNSEM.LKEYS [ KEYREL "_kriminalpolizeilich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-krisenbedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "krisenbedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_krisenbedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-krisengeplagt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "krisengeplagt" >,
+   SYNSEM.LKEYS [ KEYREL "_krisengeplagt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kryptografisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kryptografisch" >,
+   SYNSEM.LKEYS [ KEYREL "_kryptografisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kultig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kultig" >,
+   SYNSEM.LKEYS [ KEYREL "_kultig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-kumuliert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "kumuliert" >,
+   SYNSEM.LKEYS [ KEYREL "_kumuliert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-langlaufend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "langlaufend" >,
+   SYNSEM.LKEYS [ KEYREL "_langlaufend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-lebensmittelrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "lebensmittelrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_lebensmittelrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-lebensweltlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "lebensweltlich" >,
+   SYNSEM.LKEYS [ KEYREL "_lebensweltlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-leerstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "leerstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_leerstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-leidgeplagt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "leidgeplagt" >,
+   SYNSEM.LKEYS [ KEYREL "_leidgeplagt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-leidvoll := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "leidvoll" >,
+   SYNSEM.LKEYS [ KEYREL "_leidvoll_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-leistungsbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "leistungsbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_leistungsbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-leistungsgerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "leistungsgerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_leistungsgerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-leistungsorientiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "leistungsorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_leistungsorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-längstdienend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "längstdienend" >,
+   SYNSEM.LKEYS [ KEYREL "_längstdienend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mallorquinisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mallorquinisch" >,
+   SYNSEM.LKEYS [ KEYREL "_mallorquinisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-marktführend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "marktführend" >,
+   SYNSEM.LKEYS [ KEYREL "_marktführend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-marktgerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "marktgerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_marktgerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-medienpädagogisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "medienpädagogisch" >,
+   SYNSEM.LKEYS [ KEYREL "_medienpädagogisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mehrstimmig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mehrstimmig" >,
+   SYNSEM.LKEYS [ KEYREL "_mehrstimmig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-meistgenannt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "meistgenannt" >,
+   SYNSEM.LKEYS [ KEYREL "_meistgenannt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mennonitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mennonitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_mennonitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-menschenrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "menschenrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_menschenrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-menstruierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "menstruierend" >,
+   SYNSEM.LKEYS [ KEYREL "_menstruierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-metallverarbeitend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "metallverarbeitend" >,
+   SYNSEM.LKEYS [ KEYREL "_metallverarbeitend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-metastasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "metastasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_metastasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-militärtechnisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "militärtechnisch" >,
+   SYNSEM.LKEYS [ KEYREL "_militärtechnisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mineralisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mineralisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_mineralisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mitentscheidend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mitentscheidend" >,
+   SYNSEM.LKEYS [ KEYREL "_mitentscheidend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mitgereist := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mitgereist" >,
+   SYNSEM.LKEYS [ KEYREL "_mitgereist_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mitlaufend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mitlaufend" >,
+   SYNSEM.LKEYS [ KEYREL "_mitlaufend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mitorganisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mitorganisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_mitorganisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mitregierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mitregierend" >,
+   SYNSEM.LKEYS [ KEYREL "_mitregierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-mittelhessisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "mittelhessisch" >,
+   SYNSEM.LKEYS [ KEYREL "_mittelhessisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-männerdominiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "männerdominiert" >,
+   SYNSEM.LKEYS [ KEYREL "_männerdominiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nachwachsend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nachwachsend" >,
+   SYNSEM.LKEYS [ KEYREL "_nachwachsend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nachwirkend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nachwirkend" >,
+   SYNSEM.LKEYS [ KEYREL "_nachwirkend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nahend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nahend" >,
+   SYNSEM.LKEYS [ KEYREL "_nahend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nationalrätlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nationalrätlich" >,
+   SYNSEM.LKEYS [ KEYREL "_nationalrätlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-naturschutzfachlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "naturschutzfachlich" >,
+   SYNSEM.LKEYS [ KEYREL "_naturschutzfachlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-naturschutzrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "naturschutzrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_naturschutzrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-neigbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "neigbar" >,
+   SYNSEM.LKEYS [ KEYREL "_neigbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-neonfarbig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "neonfarbig" >,
+   SYNSEM.LKEYS [ KEYREL "_neonfarbig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-neugeboren := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "neugeboren" >,
+   SYNSEM.LKEYS [ KEYREL "_neugeboren_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-neugestaltet := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "neugestaltet" >,
+   SYNSEM.LKEYS [ KEYREL "_neugestaltet_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-neugewählt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "neugewählt" >,
+   SYNSEM.LKEYS [ KEYREL "_neugewählt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nichtalkoholisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nichtalkoholisch" >,
+   SYNSEM.LKEYS [ KEYREL "_nichtalkoholisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nichtrussisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nichtrussisch" >,
+   SYNSEM.LKEYS [ KEYREL "_nichtrussisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-niedergelassen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "niedergelassen" >,
+   SYNSEM.LKEYS [ KEYREL "_niedergelassen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nordfranzösisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nordfranzösisch" >,
+   SYNSEM.LKEYS [ KEYREL "_nordfranzösisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nordostukrainisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nordostukrainisch" >,
+   SYNSEM.LKEYS [ KEYREL "_nordostukrainisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nutzergeneriert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nutzergeneriert" >,
+   SYNSEM.LKEYS [ KEYREL "_nutzergeneriert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-nächstfolgend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "nächstfolgend" >,
+   SYNSEM.LKEYS [ KEYREL "_nächstfolgend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-obersteirisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "obersteirisch" >,
+   SYNSEM.LKEYS [ KEYREL "_obersteirisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-onkologisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "onkologisch" >,
+   SYNSEM.LKEYS [ KEYREL "_onkologisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ordnungsbehördlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ordnungsbehördlich" >,
+   SYNSEM.LKEYS [ KEYREL "_ordnungsbehördlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ordnungsrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ordnungsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_ordnungsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ortsbildprägend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ortsbildprägend" >,
+   SYNSEM.LKEYS [ KEYREL "_ortsbildprägend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ortsspezifisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ortsspezifisch" >,
+   SYNSEM.LKEYS [ KEYREL "_ortsspezifisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ortsunabhängig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ortsunabhängig" >,
+   SYNSEM.LKEYS [ KEYREL "_ortsunabhängig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ostbelgisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ostbelgisch" >,
+   SYNSEM.LKEYS [ KEYREL "_ostbelgisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ostwestfälisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ostwestfälisch" >,
+   SYNSEM.LKEYS [ KEYREL "_ostwestfälisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-papiergebunden := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "papiergebunden" >,
+   SYNSEM.LKEYS [ KEYREL "_papiergebunden_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-parkiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "parkiert" >,
+   SYNSEM.LKEYS [ KEYREL "_parkiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-peitschend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "peitschend" >,
+   SYNSEM.LKEYS [ KEYREL "_peitschend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-perlend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "perlend" >,
+   SYNSEM.LKEYS [ KEYREL "_perlend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-planvoll := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "planvoll" >,
+   SYNSEM.LKEYS [ KEYREL "_planvoll_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-praxisbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "praxisbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_praxisbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-preisdämpfend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "preisdämpfend" >,
+   SYNSEM.LKEYS [ KEYREL "_preisdämpfend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-prodemokratisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "prodemokratisch" >,
+   SYNSEM.LKEYS [ KEYREL "_prodemokratisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-produktionstechnisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "produktionstechnisch" >,
+   SYNSEM.LKEYS [ KEYREL "_produktionstechnisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-prosperierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "prosperierend" >,
+   SYNSEM.LKEYS [ KEYREL "_prosperierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-proteinbasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "proteinbasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_proteinbasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-queerpolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "queerpolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_queerpolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rabattiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rabattiert" >,
+   SYNSEM.LKEYS [ KEYREL "_rabattiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-radikalisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "radikalisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_radikalisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-radikalislamisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "radikalislamisch" >,
+   SYNSEM.LKEYS [ KEYREL "_radikalislamisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-radiologisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "radiologisch" >,
+   SYNSEM.LKEYS [ KEYREL "_radiologisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rappend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rappend" >,
+   SYNSEM.LKEYS [ KEYREL "_rappend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-raumfüllend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "raumfüllend" >,
+   SYNSEM.LKEYS [ KEYREL "_raumfüllend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-raumgreifend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "raumgreifend" >,
+   SYNSEM.LKEYS [ KEYREL "_raumgreifend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rechtsbürgerlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rechtsbürgerlich" >,
+   SYNSEM.LKEYS [ KEYREL "_rechtsbürgerlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rechtsnationalistisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rechtsnationalistisch" >,
+   SYNSEM.LKEYS [ KEYREL "_rechtsnationalistisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rechtsterroristisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rechtsterroristisch" >,
+   SYNSEM.LKEYS [ KEYREL "_rechtsterroristisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-reetgedeckt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "reetgedeckt" >,
+   SYNSEM.LKEYS [ KEYREL "_reetgedeckt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-regionaltypisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "regionaltypisch" >,
+   SYNSEM.LKEYS [ KEYREL "_regionaltypisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-renditeorientiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "renditeorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_renditeorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ressortübergreifend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ressortübergreifend" >,
+   SYNSEM.LKEYS [ KEYREL "_ressortübergreifend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rettungsdienstlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rettungsdienstlich" >,
+   SYNSEM.LKEYS [ KEYREL "_rettungsdienstlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rivalisierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rivalisierend" >,
+   SYNSEM.LKEYS [ KEYREL "_rivalisierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-robotisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "robotisch" >,
+   SYNSEM.LKEYS [ KEYREL "_robotisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rockerähnlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rockerähnlich" >,
+   SYNSEM.LKEYS [ KEYREL "_rockerähnlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rollierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rollierend" >,
+   SYNSEM.LKEYS [ KEYREL "_rollierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rundenbasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rundenbasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_rundenbasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-rückständig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "rückständig" >,
+   SYNSEM.LKEYS [ KEYREL "_rückständig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sangesfreudig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sangesfreudig" >,
+   SYNSEM.LKEYS [ KEYREL "_sangesfreudig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sauerländisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sauerländisch" >,
+   SYNSEM.LKEYS [ KEYREL "_sauerländisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-schadensträchtig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schadensträchtig" >,
+   SYNSEM.LKEYS [ KEYREL "_schadensträchtig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-schallend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schallend" >,
+   SYNSEM.LKEYS [ KEYREL "_schallend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-schauerartig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schauerartig" >,
+   SYNSEM.LKEYS [ KEYREL "_schauerartig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-schludrig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schludrig" >,
+   SYNSEM.LKEYS [ KEYREL "_schludrig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-schäumend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schäumend" >,
+   SYNSEM.LKEYS [ KEYREL "_schäumend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-seelsorgerlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "seelsorgerlich" >,
+   SYNSEM.LKEYS [ KEYREL "_seelsorgerlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sektiererisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sektiererisch" >,
+   SYNSEM.LKEYS [ KEYREL "_sektiererisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sektorübergreifend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sektorübergreifend" >,
+   SYNSEM.LKEYS [ KEYREL "_sektorübergreifend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-selbstgeschrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "selbstgeschrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_selbstgeschrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-selbstgewählt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "selbstgewählt" >,
+   SYNSEM.LKEYS [ KEYREL "_selbstgewählt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-selbstorganisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "selbstorganisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_selbstorganisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sengend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sengend" >,
+   SYNSEM.LKEYS [ KEYREL "_sengend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sensorisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sensorisch" >,
+   SYNSEM.LKEYS [ KEYREL "_sensorisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sexualisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sexualisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_sexualisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sicherheitspolizeilich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sicherheitspolizeilich" >,
+   SYNSEM.LKEYS [ KEYREL "_sicherheitspolizeilich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-siegbringend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "siegbringend" >,
+   SYNSEM.LKEYS [ KEYREL "_siegbringend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-skalierbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "skalierbar" >,
+   SYNSEM.LKEYS [ KEYREL "_skalierbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-solarbetrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "solarbetrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_solarbetrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-spielbestimmend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "spielbestimmend" >,
+   SYNSEM.LKEYS [ KEYREL "_spielbestimmend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sportpolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sportpolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_sportpolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sprachbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sprachbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_sprachbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sprengstoffkundig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sprengstoffkundig" >,
+   SYNSEM.LKEYS [ KEYREL "_sprengstoffkundig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-staatsanwaltschaftlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "staatsanwaltschaftlich" >,
+   SYNSEM.LKEYS [ KEYREL "_staatsanwaltschaftlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-staatspolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "staatspolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_staatspolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-stadtauswärtig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stadtauswärtig" >,
+   SYNSEM.LKEYS [ KEYREL "_stadtauswärtig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-stadteinwärtig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stadteinwärtig" >,
+   SYNSEM.LKEYS [ KEYREL "_stadteinwärtig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-stadtentwicklungspolitisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stadtentwicklungspolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_stadtentwicklungspolitisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-standortgerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "standortgerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_standortgerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-standortübergreifend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "standortübergreifend" >,
+   SYNSEM.LKEYS [ KEYREL "_standortübergreifend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-sterilisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "sterilisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_sterilisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-steuerfinanziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "steuerfinanziert" >,
+   SYNSEM.LKEYS [ KEYREL "_steuerfinanziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-stilisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stilisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_stilisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-stillstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stillstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_stillstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-stimmlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stimmlich" >,
+   SYNSEM.LKEYS [ KEYREL "_stimmlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-stinkig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "stinkig" >,
+   SYNSEM.LKEYS [ KEYREL "_stinkig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-straßenbegleitend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "straßenbegleitend" >,
+   SYNSEM.LKEYS [ KEYREL "_straßenbegleitend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-streikbedingt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "streikbedingt" >,
+   SYNSEM.LKEYS [ KEYREL "_streikbedingt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-strombasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "strombasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_strombasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-strombetrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "strombetrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_strombetrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ständerätlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ständerätlich" >,
+   SYNSEM.LKEYS [ KEYREL "_ständerätlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-supermassereich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "supermassereich" >,
+   SYNSEM.LKEYS [ KEYREL "_supermassereich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-swingend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "swingend" >,
+   SYNSEM.LKEYS [ KEYREL "_swingend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-systemkritisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "systemkritisch" >,
+   SYNSEM.LKEYS [ KEYREL "_systemkritisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-südoststeirisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "südoststeirisch" >,
+   SYNSEM.LKEYS [ KEYREL "_südoststeirisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-südostukrainisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "südostukrainisch" >,
+   SYNSEM.LKEYS [ KEYREL "_südostukrainisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-südsteirisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "südsteirisch" >,
+   SYNSEM.LKEYS [ KEYREL "_südsteirisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tapsig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tapsig" >,
+   SYNSEM.LKEYS [ KEYREL "_tapsig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tarifgebunden := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tarifgebunden" >,
+   SYNSEM.LKEYS [ KEYREL "_tarifgebunden_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-technologielastig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "technologielastig" >,
+   SYNSEM.LKEYS [ KEYREL "_technologielastig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-telemedizinisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "telemedizinisch" >,
+   SYNSEM.LKEYS [ KEYREL "_telemedizinisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-textbasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "textbasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_textbasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tiefergehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tiefergehend" >,
+   SYNSEM.LKEYS [ KEYREL "_tiefergehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tieferliegend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tieferliegend" >,
+   SYNSEM.LKEYS [ KEYREL "_tieferliegend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tiefliegend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tiefliegend" >,
+   SYNSEM.LKEYS [ KEYREL "_tiefliegend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tiefsitzend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tiefsitzend" >,
+   SYNSEM.LKEYS [ KEYREL "_tiefsitzend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tiefstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tiefstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_tiefstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tiergerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tiergerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_tiergerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tierschutzgerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tierschutzgerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_tierschutzgerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tierärztlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tierärztlich" >,
+   SYNSEM.LKEYS [ KEYREL "_tierärztlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-titelgebend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "titelgebend" >,
+   SYNSEM.LKEYS [ KEYREL "_titelgebend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tonangebend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tonangebend" >,
+   SYNSEM.LKEYS [ KEYREL "_tonangebend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-torgefährlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "torgefährlich" >,
+   SYNSEM.LKEYS [ KEYREL "_torgefährlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-tosend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "tosend" >,
+   SYNSEM.LKEYS [ KEYREL "_tosend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-transplantiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "transplantiert" >,
+   SYNSEM.LKEYS [ KEYREL "_transplantiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-traumatisierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "traumatisierend" >,
+   SYNSEM.LKEYS [ KEYREL "_traumatisierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-turnerisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "turnerisch" >,
+   SYNSEM.LKEYS [ KEYREL "_turnerisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-uckermärkisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "uckermärkisch" >,
+   SYNSEM.LKEYS [ KEYREL "_uckermärkisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ultramafisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ultramafisch" >,
+   SYNSEM.LKEYS [ KEYREL "_ultramafisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-umlagefinanziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umlagefinanziert" >,
+   SYNSEM.LKEYS [ KEYREL "_umlagefinanziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-umlaufend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umlaufend" >,
+   SYNSEM.LKEYS [ KEYREL "_umlaufend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-umstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_umstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-umweltgerecht := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "umweltgerecht" >,
+   SYNSEM.LKEYS [ KEYREL "_umweltgerecht_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unfallanalytisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unfallanalytisch" >,
+   SYNSEM.LKEYS [ KEYREL "_unfallanalytisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unfallverursachend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unfallverursachend" >,
+   SYNSEM.LKEYS [ KEYREL "_unfallverursachend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ungeschrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ungeschrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_ungeschrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-ungesteuert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ungesteuert" >,
+   SYNSEM.LKEYS [ KEYREL "_ungesteuert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unideologisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unideologisch" >,
+   SYNSEM.LKEYS [ KEYREL "_unideologisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unionsrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unionsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_unionsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unqualifiziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unqualifiziert" >,
+   SYNSEM.LKEYS [ KEYREL "_unqualifiziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unsaniert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unsaniert" >,
+   SYNSEM.LKEYS [ KEYREL "_unsaniert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-untenstehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "untenstehend" >,
+   SYNSEM.LKEYS [ KEYREL "_untenstehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unternehmenskritisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unternehmenskritisch" >,
+   SYNSEM.LKEYS [ KEYREL "_unternehmenskritisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unverwüstlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unverwüstlich" >,
+   SYNSEM.LKEYS [ KEYREL "_unverwüstlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unwetterartig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unwetterartig" >,
+   SYNSEM.LKEYS [ KEYREL "_unwetterartig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-unzufriedenstellend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "unzufriedenstellend" >,
+   SYNSEM.LKEYS [ KEYREL "_unzufriedenstellend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-uraufgeführt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "uraufgeführt" >,
+   SYNSEM.LKEYS [ KEYREL "_uraufgeführt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verfahrenstechnisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verfahrenstechnisch" >,
+   SYNSEM.LKEYS [ KEYREL "_verfahrenstechnisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verkehrlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verkehrlich" >,
+   SYNSEM.LKEYS [ KEYREL "_verkehrlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verkehrsberuhigend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verkehrsberuhigend" >,
+   SYNSEM.LKEYS [ KEYREL "_verkehrsberuhigend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verkehrsrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verkehrsrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_verkehrsrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verkorkst := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verkorkst" >,
+   SYNSEM.LKEYS [ KEYREL "_verkorkst_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verlegerisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verlegerisch" >,
+   SYNSEM.LKEYS [ KEYREL "_verlegerisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verletzungsgeplagt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verletzungsgeplagt" >,
+   SYNSEM.LKEYS [ KEYREL "_verletzungsgeplagt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vermietbar := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vermietbar" >,
+   SYNSEM.LKEYS [ KEYREL "_vermietbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verregnet := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verregnet" >,
+   SYNSEM.LKEYS [ KEYREL "_verregnet_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-verunfallt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verunfallt" >,
+   SYNSEM.LKEYS [ KEYREL "_verunfallt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vielzitiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vielzitiert" >,
+   SYNSEM.LKEYS [ KEYREL "_vielzitiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-viergleisig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "viergleisig" >,
+   SYNSEM.LKEYS [ KEYREL "_viergleisig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vierstufig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vierstufig" >,
+   SYNSEM.LKEYS [ KEYREL "_vierstufig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-viertplatziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "viertplatziert" >,
+   SYNSEM.LKEYS [ KEYREL "_viertplatziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vierzügig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vierzügig" >,
+   SYNSEM.LKEYS [ KEYREL "_vierzügig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-volksverhetzend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "volksverhetzend" >,
+   SYNSEM.LKEYS [ KEYREL "_volksverhetzend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vollautomatisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vollautomatisch" >,
+   SYNSEM.LKEYS [ KEYREL "_vollautomatisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vollautomatisiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vollautomatisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_vollautomatisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vollbesetzt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vollbesetzt" >,
+   SYNSEM.LKEYS [ KEYREL "_vollbesetzt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vorbeiziehend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorbeiziehend" >,
+   SYNSEM.LKEYS [ KEYREL "_vorbeiziehend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vorberatend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorberatend" >,
+   SYNSEM.LKEYS [ KEYREL "_vorberatend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vordefiniert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vordefiniert" >,
+   SYNSEM.LKEYS [ KEYREL "_vordefiniert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-voreingestellt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "voreingestellt" >,
+   SYNSEM.LKEYS [ KEYREL "_voreingestellt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vorfrankiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorfrankiert" >,
+   SYNSEM.LKEYS [ KEYREL "_vorfrankiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vorhabenbezogen := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorhabenbezogen" >,
+   SYNSEM.LKEYS [ KEYREL "_vorhabenbezogen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vorinstalliert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorinstalliert" >,
+   SYNSEM.LKEYS [ KEYREL "_vorinstalliert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-vorprogrammiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorprogrammiert" >,
+   SYNSEM.LKEYS [ KEYREL "_vorprogrammiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-waffenrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "waffenrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_waffenrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wahlkämpfend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wahlkämpfend" >,
+   SYNSEM.LKEYS [ KEYREL "_wahlkämpfend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wahltaktisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wahltaktisch" >,
+   SYNSEM.LKEYS [ KEYREL "_wahltaktisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wassergebunden := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wassergebunden" >,
+   SYNSEM.LKEYS [ KEYREL "_wassergebunden_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wasserrechtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wasserrechtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_wasserrechtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wassersparend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wassersparend" >,
+   SYNSEM.LKEYS [ KEYREL "_wassersparend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wasserstoffbetrieben := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wasserstoffbetrieben" >,
+   SYNSEM.LKEYS [ KEYREL "_wasserstoffbetrieben_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-werbetreibend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "werbetreibend" >,
+   SYNSEM.LKEYS [ KEYREL "_werbetreibend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wertebasiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wertebasiert" >,
+   SYNSEM.LKEYS [ KEYREL "_wertebasiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-werteorientiert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "werteorientiert" >,
+   SYNSEM.LKEYS [ KEYREL "_werteorientiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wertschätzend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wertschätzend" >,
+   SYNSEM.LKEYS [ KEYREL "_wertschätzend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-westrussisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "westrussisch" >,
+   SYNSEM.LKEYS [ KEYREL "_westrussisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-westukrainisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "westukrainisch" >,
+   SYNSEM.LKEYS [ KEYREL "_westukrainisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-widerstreitend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "widerstreitend" >,
+   SYNSEM.LKEYS [ KEYREL "_widerstreitend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wohlverdient := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wohlverdient" >,
+   SYNSEM.LKEYS [ KEYREL "_wohlverdient_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wolfsabweisend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wolfsabweisend" >,
+   SYNSEM.LKEYS [ KEYREL "_wolfsabweisend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-wärmend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "wärmend" >,
+   SYNSEM.LKEYS [ KEYREL "_wärmend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zehnsekündig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zehnsekündig" >,
+   SYNSEM.LKEYS [ KEYREL "_zehnsekündig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zeitaufwändig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zeitaufwändig" >,
+   SYNSEM.LKEYS [ KEYREL "_zeitaufwändig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zeitkritisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zeitkritisch" >,
+   SYNSEM.LKEYS [ KEYREL "_zeitkritisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zentralukrainisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zentralukrainisch" >,
+   SYNSEM.LKEYS [ KEYREL "_zentralukrainisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zerstritten := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zerstritten" >,
+   SYNSEM.LKEYS [ KEYREL "_zerstritten_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zielgruppenspezifisch := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zielgruppenspezifisch" >,
+   SYNSEM.LKEYS [ KEYREL "_zielgruppenspezifisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zinsgünstig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zinsgünstig" >,
+   SYNSEM.LKEYS [ KEYREL "_zinsgünstig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zirkulierend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zirkulierend" >,
+   SYNSEM.LKEYS [ KEYREL "_zirkulierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zischend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zischend" >,
+   SYNSEM.LKEYS [ KEYREL "_zischend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zufallsgeneriert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zufallsgeneriert" >,
+   SYNSEM.LKEYS [ KEYREL "_zufallsgeneriert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zukunftsgerichtet := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zukunftsgerichtet" >,
+   SYNSEM.LKEYS [ KEYREL "_zukunftsgerichtet_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zurückgetreten := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zurückgetreten" >,
+   SYNSEM.LKEYS [ KEYREL "_zurückgetreten_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zweieinhalbjährig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zweieinhalbjährig" >,
+   SYNSEM.LKEYS [ KEYREL "_zweieinhalbjährig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zweigruppig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zweigruppig" >,
+   SYNSEM.LKEYS [ KEYREL "_zweigruppig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zweitplatziert := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zweitplatziert" >,
+   SYNSEM.LKEYS [ KEYREL "_zweitplatziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zwölfteilig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zwölfteilig" >,
+   SYNSEM.LKEYS [ KEYREL "_zwölfteilig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-zündend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "zündend" >,
+   SYNSEM.LKEYS [ KEYREL "_zündend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-überhitzt := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überhitzt" >,
+   SYNSEM.LKEYS [ KEYREL "_überhitzt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-überlappend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überlappend" >,
+   SYNSEM.LKEYS [ KEYREL "_überlappend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-überplanmäßig := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überplanmäßig" >,
+   SYNSEM.LKEYS [ KEYREL "_überplanmäßig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-überquellend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überquellend" >,
+   SYNSEM.LKEYS [ KEYREL "_überquellend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-überschießend := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überschießend" >,
+   SYNSEM.LKEYS [ KEYREL "_überschießend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-übervoll := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "übervoll" >,
+   SYNSEM.LKEYS [ KEYREL "_übervoll_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+news-attribute-überörtlich := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "überörtlich" >,
+   SYNSEM.LKEYS [ KEYREL "_überörtlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].

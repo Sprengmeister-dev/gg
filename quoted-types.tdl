@@ -167,12 +167,12 @@ gg-nominal-attribution := binary-sign & collect-constr-1b-liszt &
 ;;; semantic argument remain available to the ordinary attachment rules.
 gg-dash-delimiter := grammar-rule &
  [ LR lr-syntax_min, VF -,
-   RESTR-COLL [ --DASH-ASIDE +, GOT-RPUNCT-MSGPRED -, SPANNING-ONLY - ],
+   RESTR-COLL [ --DASH-ASIDE +, --DASH-IN -, GOT-RPUNCT-MSGPRED -, SPANNING-ONLY - ],
    ARGS < [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD dash-head,
             TOKENS.+LIST < [ +CLASS.+INITIAL - ] > ],
           [ SYNSEM synsem &
              [ NONLOC contains-no-slash,
-               LOC.CAT.HEAD.MOD fin-verb-synsem ],
+               LOC.CAT.HEAD.MOD verb-synsem ],
             RESTR-COLL.--DASH-ASIDE -,
             SIGNPUNCT [ LPUNCT advers_comma_punct_min, PAREN advers_comma_punct_min ] ], ... > ].
 
@@ -190,14 +190,23 @@ gg-dash-cp := gg-dash-delimiter &
            [ LOC #loc & [ CAT.HEAD mod-complementizer-head & [ --FREE-SUBORD + ] ],
              NONLOC #nl, QUE #que, V2 #v, PHRASE +, LEX -, LKEYS #keys ] ].
 
+;;; Inside the verbal bracket the participle can host the adjunct.
+;;; At the right margin retain the independent finite host.
 gg-afterthought := gg-dash-delimiter &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD.MOD fin-verb-synsem ] &
  [ SIGNPUNCT #p, ARGS < sign, sign &
           [ SIGNPUNCT #p & [ RPUNCT clause_punct_min & [ PUNCTACCURACY considerpunct ] ] ] > ].
 
 gg-interposed-adjunct := gg-dash-delimiter & ternary-sign &
+ [ RESTR-COLL.--DASH-OUT + ] &
  [ SIGNPUNCT no_sign_punct,
    ARGS < [ ], [ SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
           [ SYNSEM.LOC.CAT.HEAD dash-head, SIGNPUNCT.RPUNCT dash_punct_min ] > ].
+
+;;; Detached goals need a dynamic host. No motion-sort requirement
+;;; on the agent: an object can be sent or thrown into a place.
+gg-detached-pp := complete-verb-mod-pp-synsem &
+ [ PHRASE +, LEX -, LOC.CONT.KEY [ --ELAB-STAT #stat, ARG1.E.STATIVE #stat ] ].
 
 gg-afterthought-mod := gg-afterthought & gg-dash-adjunct.
 
@@ -217,12 +226,13 @@ gg-person-number-le := dummy-form &
 
 ;;; An attributed turn has an implicit reporting event. It does not
 ;;; supply a missing V2 verb inside the quote. Keep it root-only.
-gg-attributed-turn := grammar-rule & get-rpunct-msgpred-rule-type &
+gg-attributed-turn := gg-turn-base & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop ].
+gg-turn-base := grammar-rule & get-rpunct-msgpred-rule-type &
  [ LR lr-syntax_min, ARGS < sign & [ RESTR-COLL.SPANNING-ONLY -, SIGNPUNCT.PAREN advers_comma_punct_min ],
                             sign & [ RESTR-COLL.SPANNING-ONLY - ] >,
    SYNSEM complete-synsem &
      [ LOC [ CAT.HEAD turn-seq-head, COORD -,
-             CONT.HOOK.INDEX event & [ SF prop ] ],
+             CONT.HOOK.INDEX event & [ SF prop-or-ques ] ],
        LEX -, PHRASE + ],
    RESTR-COLL [ SPANNING-ONLY +, EMBEDDED-ONLY - ] ].
 
@@ -271,7 +281,17 @@ gg-news-dateline := gg-independent-frame &
    C-CONT [ RELS <! [ PRED "dateline_rel", LBL #h, ARG0 event,
                       ARG1 #event, ARG2 #city ] !>, HCONS <! !> ] ].
 
-gg-topic-frame := gg-detached-frame &
+;;; In a title the event noun supplies a topic. The following clause
+;;; retains its own valence, mood and local force. No implicit speaker.
+gg-event-topic := grammar-rule &
+ [ ARGS.FIRST.SYNSEM.LOC [ --NOM-CUE.--SET-DOMAIN +,
+       CONT [ KEY non_carg_rel, HOOK.INDEX.SORT situation ] ] ].
+gg-dash-frame := gg-independent-frame &
+ [ ARGS.REST.FIRST [ SYNSEM.LOC.CAT.HEAD dash-head, SIGNPUNCT.RPUNCT dash_punct_min ] ].
+
+gg-topic-frame := gg-detached-frame & gg-topic-content.
+gg-event-dash := gg-dash-frame & gg-topic-content & gg-event-topic.
+gg-topic-content := grammar-rule &
  [ C-CONT.RELS.LIST.FIRST [ PRED "frame_topic_rel", ARG0 event,
                              LBL #lbl, ARG1 #event, ARG2 #topic ],
    ARGS < [ SYNSEM ref-noun-synsem &
@@ -281,10 +301,13 @@ gg-topic-frame := gg-detached-frame &
 
 ;;; A detached circumstantial frame is an adjunct. Its preposition
 ;;; takes the event of the following complete clause as its argument.
-gg-pp-frame := gg-detached-frame &
+gg-pp-frame := gg-detached-frame & gg-pp-content.
+gg-pp-dash := gg-dash-frame & gg-pp-content.
+gg-pp-content := grammar-rule &
  [ C-CONT [ RELS <! !>, HCONS <! !> ],
    ARGS < [ SYNSEM complete-verb-mod-pp-synsem &
-              [ PHRASE +, LEX -, LOC.CONT [ MODCONT.HOOK #hook,
+              [ PHRASE +, LEX -, LOC.CONT.KEY.--FRAME-SETTING +,
+                LOC.CONT [ MODCONT.HOOK #hook,
                         KEY [ ARG1 #event, LBL #lbl ] ] ] ],
           [], [ SYNSEM.LOC.CONT.HOOK #hook & [ LTOP #lbl, INDEX #event ] ] > ].
 
@@ -584,3 +607,82 @@ gg-inclusion-final := gg-clausal-supplement &
             NON-HEAD-DTR.SYNSEM complete-ref-comp-noun-synsem &
               [ LOC [ UNIAGR n-p-g, CONT.HOOK.INDEX #group ] ] ],
           [ SYNSEM.LOC [ CAT.HEAD gg-inclusion-head & [ --SUBSET-HOST n-p-g ], UNIAGR n-n-g, CONT.HOOK.INDEX #some ] ] > ].
+
+;;; A colon and opening quote form a single token. Select the existing
+;;; balanced report projection with an internal terminal mark. The
+;;; reported clause supplies the force even when it is a question.
+gg-framed-report := gg-turn-base & collect-constr-2-liszt &
+ [ SYNSEM.LOC.CONT.HOOK #hook,
+   SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT clause_punct & [ PUNCTACCURACY strictpunct ],
+               PUNCTPAIR #pp, PAIRED #pd ],
+   ARGS < [ SYNSEM [ NONLOC contains-no-slash, QUE <! !> ],
+            SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT no_punct_min ] ],
+          gg-report-complement &
+            [ KEY-ARG +, SYNSEM.LOC.CONT.HOOK #hook,
+              SIGNPUNCT [ RPUNCT period_punct_min & [ PUNCTACCURACY strictpunct ],
+                          PUNCTPAIR #pp, PAIRED #pd ] ] > ].
+
+gg-event-report := gg-framed-report & gg-event-topic &
+ [ C-CONT.RELS.LIST.FIRST [ PRED "frame_topic_rel", ARG0 event,
+                             LBL #lbl, ARG1 #event, ARG2 #topic ],
+   ARGS < [ SYNSEM ref-noun-synsem &
+             [ LOC [ CAT.HEAD.CAS struc-nom & [ MORPH-CASE nom-val ],
+                     CONT.HOOK.INDEX #topic ] ] ],
+          [ SYNSEM.LOC.CONT.HOOK [ LTOP #lbl, INDEX #event ] ] > ].
+
+gg-pp-report := gg-framed-report &
+ [ C-CONT [ RELS <! !>, HCONS <! !> ],
+   ARGS < [ SYNSEM complete-verb-mod-pp-synsem &
+              [ PHRASE +, LEX -, LOC.CONT.KEY.--FRAME-SETTING +,
+                LOC.CONT [ MODCONT.HOOK #hook,
+                        KEY [ ARG1 #event, LBL #lbl ] ] ] ],
+          [ SYNSEM.LOC.CONT.HOOK #hook & [ LTOP #lbl, INDEX #event ] ] > ].
+
+;;; Only a heading can bind a missing determiner. No change to
+;;; nominal valence in argument positions.
+gg-complete-topic := grammar-rule &
+ [ ARGS.FIRST.SYNSEM complete-ref-noun-synsem,
+   C-CONT [ RELS <! [ ] !>, HCONS <! !> ] ].
+gg-articleless-topic := grammar-rule &
+ [ ARGS.FIRST.SYNSEM bare-pair-member &
+   [ LOC [ UNIAGR c-s-g, CAT.SPR < [ LOC [ CAT.--BARE-ARG -, CONT.KEY #q ] ] >,
+           CONT.HOOK [ INDEX #noun, LTOP #top ] ] ],
+   C-CONT [ RELS <! [ ], #q & udef_rel & [ PRED "udef_q_rel", ARG0 #noun, RSTR #h ] !>,
+            HCONS <! qeq & [ HARG #h, LARG #top ] !> ] ].
+
+;;; A reformulation follows an independent, already saturated clause.
+;;; Its PP or adverb still requires the event as its MOD argument.
+gg-explication-head := dummy-head & [ --LEFT-BORDER basic_punct_mark_min ].
+gg-explication-le := dummy-form &
+ [ MORPH.LIST.FIRST.HEAD.MCLASS pclass, LR.LR_INFLECTED +,
+   SYNSEM [ LKEYS.MCLASS pclass, LEX-COMPLETE +,
+            LOC [ CAT.HEAD gg-explication-head, CONT [ RELS <! !>, HCONS <! !> ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gg-explication := ternary-sign & collect-constr-3-liszt & get-rpunct-msgpred-rule-type &
+ [ LR lr-syntax_min, RESTR-COLL [ SPANNING-ONLY +, EMBEDDED-ONLY - ],
+   SYNSEM complete-synsem & [ V2 v2, LEX -, PHRASE +,
+          LOC [ CAT #cat, COORD #coord, CONT.HOOK #hook ] ],
+   SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT #rp, PAIRED #pd, PUNCTPAIR #pp ],
+   C-CONT [ RELS <! [ PRED "elaboration_rel", LBL #h,
+                       ARG0 event & [ E no_tam ], ARG1 #ev, ARG2 #spec ] !>, HCONS <! !> ],
+   ARGS < [ SYNSEM complete-synsem &
+            [ V2 v2, LEX-COMPLETE +,
+              LOC [ CAT #cat & [ HEAD initial_+_fin-verb-head, SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ],
+                    COORD #coord, CONT.HOOK #hook & [ LTOP #h, INDEX #ev & [ SF prop ] ] ] ],
+            RESTR-COLL [ SPANNING-ONLY -, GOT-RPUNCT-MSGPRED - ],
+            SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT #border ] ],
+          [ SYNSEM.LOC.CAT.HEAD gg-explication-head & [ --LEFT-BORDER #border ], KEY-ARG +,
+            SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
+          [ SYNSEM synsem & [ NONLOC contains-no-slash, QUE <! !> ] &
+              [ LOC [ CAT.HEAD.MOD fin-verb-synsem, CONT [ KEY [ ARG0 #spec, ARG1 #ev, LBL #h ],
+                      MODCONT.HOOK #hook ] ] ],
+            RESTR-COLL.SPANNING-ONLY -,
+            SIGNPUNCT [ RPUNCT #rp & clause_punct_min & [ PUNCTACCURACY strictpunct ],
+                        PAIRED #pd, PUNCTPAIR #pp ] ] > ].
+gg-nominal-topic-frame-type := gg-topic-frame & gg-complete-topic.
+gg-bare-topic-frame-type := gg-topic-frame & gg-articleless-topic.
+gg-event-dash-frame-type := gg-event-dash & gg-complete-topic.
+gg-bare-event-dash-frame-type := gg-event-dash & gg-articleless-topic.
+gg-quoted-event-frame-type := gg-event-report & gg-complete-topic.
+gg-quoted-bare-event-frame-type := gg-event-report & gg-articleless-topic.

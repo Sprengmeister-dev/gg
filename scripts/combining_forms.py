@@ -34,7 +34,7 @@ def inventory():
     predicates = {base: set() for base in COMPLEX}
     lexicon = (ROOT / 'lexicon.tdl').read_text(encoding='utf8')
     entries = set(re.findall(
-        r'(?m)^\S+ := [\w-]*noun-le &\n \[ MORPH.LIST.FIRST.STEM < "([A-Za-zÄÖÜäöüß][a-zäöüß]+)" >,\n'
+        r'(?m)^\S+ := (?:[\w-]*noun-le|evidence-(?:content|count)-le|topic-classifier-le) &\n \[ MORPH.LIST.FIRST.STEM < "([A-Za-zÄÖÜäöüß][a-zäöüß]+)" >,\n'
         r'(?: [^\n]+\n){0,3}? +KEYREL "(_[^"]+_n_rel)"', lexicon))
     for stem, pred in entries:
         if stem.lower() in predicates:

@@ -65,18 +65,18 @@ colon-question := gg-finite-colon &
  [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ] ].
 
 dash-afterthought := gg-afterthought-mod &
- [ SYNSEM complete-verb-mod-pp-synsem & [ PHRASE +, LEX - ] ].
+ [ SYNSEM gg-detached-pp ].
 dash-interposed-adjunct := gg-interposed-adjunct-mod &
- [ SYNSEM complete-verb-mod-pp-synsem & [ PHRASE +, LEX - ] ].
+ [ SYNSEM gg-detached-pp ].
 
 dash-clause-afterthought := gg-afterthought-cp & [ SYNSEM.LOC.CAT.HEAD.EXTRA + ].
 dash-interposed-clause := gg-interposed-adjunct-cp & [ SYNSEM.LOC.CAT.HEAD.EXTRA - ].
 
 dash-adverb-afterthought := gg-afterthought-mod &
- [ SYNSEM intersect-adv-synsem & [ LEX +, PHRASE -, LOC.CAT.SUBCAT <! !> ],
+ [ SYNSEM intersect-adv-synsem & [ PHRASE -, LEX +, LOC.CAT.SUBCAT <! !> ],
    ARGS.REST.FIRST.VF + ].
 dash-interposed-adverb := gg-interposed-adjunct-mod &
- [ SYNSEM intersect-adv-synsem & [ LEX +, PHRASE -, LOC.CAT.SUBCAT <! !> ],
+ [ SYNSEM intersect-adv-synsem & [ PHRASE -, LEX +, LOC.CAT.SUBCAT <! !> ],
    ARGS.REST.FIRST.VF + ].
 
 ;;; A parenthesized value supplements a personal NP. It is neither
@@ -131,17 +131,14 @@ speaker-after-quote := gg-source-last &
 
 news-dateline := gg-news-dateline.
 
-nominal-topic-frame := gg-topic-frame &
- [ ARGS.FIRST.SYNSEM complete-ref-noun-synsem,
-   C-CONT [ RELS <! [ ] !>, HCONS <! !> ] ].
-
-;;; Only a headline can bind this singular's otherwise open article.
-bare-topic-frame := gg-topic-frame &
- [ ARGS.FIRST.SYNSEM bare-pair-member &
-   [ LOC [ UNIAGR c-s-g, CAT.SPR < [ LOC [ CAT.--BARE-ARG -, CONT.KEY #q ] ] >,
-           CONT.HOOK [ INDEX #noun, LTOP #top ] ] ],
-   C-CONT [ RELS <! [ ], #q & udef_rel & [ PRED "udef_q_rel", ARG0 #noun, RSTR #h ] !>,
-            HCONS <! qeq & [ HARG #h, LARG #top ] !> ] ].
+nominal-topic-frame := gg-nominal-topic-frame-type.
+bare-topic-frame := gg-bare-topic-frame-type.
+event-dash-frame := gg-event-dash-frame-type.
+bare-event-dash-frame := gg-bare-event-dash-frame-type.
+circumstantial-dash-frame := gg-pp-dash.
+quoted-event-frame := gg-quoted-event-frame-type.
+quoted-bare-event-frame := gg-quoted-bare-event-frame-type.
+quoted-pp-frame := gg-pp-report.
 
 quoted-compound := gg-quoted-compound.
 
@@ -209,3 +206,16 @@ continuation-cause := gg-continuative-relative &
 inclusion-phrase := gg-inclusion-phrase.
 inclusion-local := gg-inclusion-local.
 inclusion-final := gg-inclusion-final.
+
+explicative-pp := gg-explication &
+ [ ARGS.REST.REST.FIRST.SYNSEM gg-detached-pp ].
+explicative-adverb := gg-explication &
+ [ ARGS.REST.REST.FIRST [ VF +, SYNSEM intersect-adv-synsem & [ PHRASE -, LEX +, LOC.CAT.SUBCAT <! !> ] ] ].
+
+;;; A phrase headed by an adverb can itself carry narrow focus.
+dash-advp-afterthought := gg-afterthought-mod &
+ [ SYNSEM complete-mod-adv-synsem & [ LOC.CONT.MODCONT.--SCOPAL - ],
+   ARGS.REST.FIRST.VF + ].
+dash-interposed-advp := gg-interposed-adjunct-mod &
+ [ SYNSEM complete-mod-adv-synsem & [ LOC.CONT.MODCONT.--SCOPAL - ],
+   ARGS.REST.FIRST.VF + ].

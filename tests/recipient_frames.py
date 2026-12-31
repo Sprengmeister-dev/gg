@@ -19,6 +19,12 @@ FRAMES = [
     ('spendieren', 'spendiert', 'das Bier', ''),
     ('verleihen', 'verleiht', 'das Buch', ''),
     ('verschreiben', 'verschreibt', 'das Medikament', ''),
+    ('erleichtern', 'erleichtert', 'die Aufgabe', ''),
+    ('übermitteln', 'übermittelt', 'den Brief', ''),
+    ('versperren', 'versperrt', 'den Weg', ''),
+    ('weisen', 'weist', 'den Weg', ''),
+    ('schulden', 'schuldet', 'das Geld', ''),
+    ('erstatten', 'erstattet', 'die Kosten', ''),
     ('überreichen', 'überreicht', 'das Buch', ''),
 ]
 EXPECTED = {
@@ -29,7 +35,8 @@ EXPECTED = {
 PARTICIPLES = [
     'mitgebracht', 'ausgeliehen', 'ausgeteilt', 'ausgehändigt', 'dargeboten',
     'durchgegeben', 'zugefaxt', 'zugerufen', 'diktiert', 'kredenzt', 'offeriert',
-    'geschenkt', 'spendiert', 'verliehen', 'verschrieben', 'überreicht',
+    'geschenkt', 'spendiert', 'verliehen', 'verschrieben',
+    'erleichtert', 'übermittelt', 'versperrt', 'gewiesen', 'geschuldet', 'erstattet', 'überreicht',
 ]
 assert len(PARTICIPLES) == len(FRAMES)
 for (name, _, theme, _), part in zip(FRAMES, PARTICIPLES):
@@ -39,9 +46,13 @@ EXPECTED.update({
     'Den Text diktiert Peter.': ('_diktieren_v_n-a-d-haben_rel', False),
     'Das Buch schenkt Peter ihr.': ('_schenken_v_n-a-d-haben_rel', True),
 })
-GOOD = ['Das Buch wird mitgebracht.', 'Der Text wird diktiert.',
+GOOD = ['Sie weist die Richtung.', 'Den Weg weist die Frau.', 'Er weist einen neuen Weg.',
+        'Er hat den Pfad gewiesen.', 'Die Frau weist den Kurs.', 'Er weist den Ausweg.',
+        'Der Weg wird gewiesen.', 'Er weist das Ziel.', 'Sie weist die Marschrichtung.',
+        'Das Buch wird mitgebracht.', 'Der Text wird diktiert.',
         'Ich weiß, dass er das Buch mitbringt.', 'Ich weiß, dass er ihr das Buch mitbringt.']
 BAD = [
+    'Er weist den Mann.', 'Sie weist ein Buch.', 'Das Papier weist gegenwärtig einen.',
     'Er hat ein Bier gespendiert.', 'Er hat ihr ein Bier gespendiert.',
     'Er hat dem Buch mitgebracht.', 'Er hat ihr dem Buch mitgebracht.',
     'Er hat ihr den Buch mitgebracht.', 'Er hat das Buch mitgebringt.',
@@ -60,7 +71,7 @@ def matches(row, name, dative):
     verb = next((ep for ep in eps if ep['name'] == name), None)
     if not verb:
         return False
-    args = {ep['ARG0']: ep['name'] for ep in eps if '_n_' in ep['name'] or ep['name'] == 'named_rel'}
+    args = {ep['ARG0']: ep['name'] for ep in eps if '_n_' in ep['name'] or '_n-' in ep['name'] or ep['name'] == 'named_rel'}
     return (args.get(verb['ARG1']) == 'named_rel'
             and verb['ARG2'] in args and verb['ARG2'] != verb['ARG1']
             and (args.get(verb['ARG3'], '').startswith('_pron_n_') if dative

@@ -224,7 +224,7 @@ lattice-mapping-context-path := +CONTEXT.
 lattice-mapping-position-path := +POSITION.
 
 ;; GG is big.
-freezer-megabytes := 1400.
+freezer-megabytes := 1500.
 
 ; below here are not technically settings, but types that ACE needs to import that PET (owner of english.tdl) doesn't need.
 

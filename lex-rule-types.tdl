@@ -1042,7 +1042,11 @@ participle-lrule := *participle-lrule* &
 		    lrule-adj-non-prd-sign.
 
 
+;;; The promoted participant of a verbal adjective is freely
+;;; referential. Do not erase a support verb's selected nominal
+;;; predicate by translating its special case into an AP subject.
 participle-nerg-lrule :=
+ [ ARGS.FIRST.SYNSEM.LOC.ERG.FIRST.LOC.CAT.HEAD.CAS.CASE-TYPE ordinary-case-sm ] &
 			participle-lrule &
 			[c-cont [RELS <! [PRED parg_d_rel, 
 					  arg0 event & [E no_tam],

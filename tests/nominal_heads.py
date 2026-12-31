@@ -10,6 +10,10 @@ import hyphen_heads
 sys.path.pop()
 
 POS = {
+    'Der En schläft.': '_en_n_rel',
+    'Er arbeitet im Ern.': '_ern_n_rel',
+    'Die En kommen.': '_en_n_rel',
+    'Die Ern sind groß.': '_ern_n_rel',
     'Er kennt den Namen des Service.': '_service_n_rel',
     'Er kennt den Namen des Services.': '_service_n_rel',
     'Er kennt den Namen des Kundenservice.': '_kundenservice_n_rel',
@@ -60,6 +64,9 @@ for block in (ROOT/'supplement.tdl').read_text().split('\n\n'):
 assert len(FREE) == 32
 
 CHAINS = {
+    'Die Online-Projekte sind gut.': ('projekt', 'online'),
+    'Er arbeitet mit den Online-Projekten.': ('projekt', 'online'),
+    'Die Online-Banken arbeiten.': ('bank_finance', 'online'),
     'Der Online-Dienst AOL ist gut.': ('dienst', 'online'),
     'Die Web-Site AppleInsider ist gut.': ('site', 'web'),
     'Das Online-Archiv Berlin ist gut.': ('archiv', 'online'),
@@ -75,7 +82,7 @@ CHAINS = {
 for left in hyphen_heads.PREFIXES:
     CHAINS[f'Das {left}-Projekt ist gut.'] = ('projekt',left.lower())
 
-BAD = ['Er hat Vorgabe.', 'Er hat Gelegenheit.', 'Der Service sind gut.',
+BAD = ['Die Online-Projekten sind gut.', 'Er hat Vorgabe.', 'Er hat Gelegenheit.', 'Der Service sind gut.',
        'Das PC ist gut.', 'Die Netzwerks sind gut.', 'Der Internet-Café ist gut.',
        'Das Internet-Cafés ist gut.', 'Die Internet-Café sind gut.',
        'Die Online-Archiven sind gut.', 'Die online-Archive sind gut.',
