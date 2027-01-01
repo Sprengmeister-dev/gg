@@ -7905,3 +7905,11 @@ nn-übertragungs_infl_rule :=
 nn-überzeugungs_infl_rule :=
 %prefix (* überzeugungs)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_überzeugung_n_rel" ].
+
+nn-hyph-agentur_infl_rule :=
+%prefix (* agentur-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_agentur_n_rel" ].
+
+nn-hyph-volksfest_infl_rule :=
+%prefix (* volksfest-)
+ hyphen-join-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_volksfest_n_rel" ].

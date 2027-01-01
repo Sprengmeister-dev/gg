@@ -7488,7 +7488,7 @@ adaptieren-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_adaptieren_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 adaption-n := count-noun-le &
@@ -10049,7 +10049,7 @@ akkreditierung-n := count-noun-le &
 akku-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Akku" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-n,
+                    KEYAGR c-n-m,
                     KEYREL "_akku_n_rel",
                     KEYSORT thing,
                     MCLASS nclass-5 ],
@@ -47374,7 +47374,7 @@ bautechnik-n := count-noun-le &
 bauteil-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bauteil" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-n,
+                    KEYAGR c-n-mn,
                     KEYREL "_bauteil_n_rel",
                     KEYSORT thing,
                     MCLASS nclass-1_-u ],
@@ -51397,7 +51397,7 @@ beherrschungsvertrag-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 beherzigen-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "beherzigen" >,
+ [ MORPH.LIST.FIRST.STEM < "beherzig" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -91860,7 +91860,7 @@ dezimieren-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_dezimieren_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 dezimierung-n := count-noun-le &
@@ -99532,7 +99532,7 @@ drohen-inf-raising := inf-raising-verb-le &
                     --SUBJOPT -,
                     KEYREL "_drohen_v_h-haben_rel",
                     KEYSORT ment_communicat_poly,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 drohen-inf-tsnlp := np-np-dat-control-verb-le &
@@ -99542,7 +99542,7 @@ drohen-inf-tsnlp := np-np-dat-control-verb-le &
                     --SUBJOPT -,
                     KEYREL "_drohen_v_n-d-h-haben_rel",
                     KEYSORT ment_communicat_poly,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 drohen-mit-v-2314 := np-pp-verb-le &
@@ -100751,7 +100751,7 @@ duesen-v1 := path-intrans-nerg-verb-le &
                     KEYFORM sein-auxf,
                     KEYREL "_düsen_v_n-sein_rel",
                     KEYSORT move_sit,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 duesseldorf-ne := proper-noun-le &
@@ -120564,13 +120564,13 @@ erdrücktwerden-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 erdulden-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "erdulden" >,
+ [ MORPH.LIST.FIRST.STEM < "erduld" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_erdulden_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 erdumspannend-adjd := adj-prd-le &
@@ -160696,7 +160696,7 @@ gehorchen-tr-dat-var := trans-nerg-lex-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_gehorchen_v_n-d-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 gehorsam-n := count-noun-le &
@@ -205467,7 +205467,7 @@ illustrieren-trans := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_illustrieren_v_n-a-haben_rel",
                     KEYSORT action_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ilmenau-ne := proper-noun-le &
@@ -207177,12 +207177,12 @@ indizienkette-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 indizieren-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "indizieren" >,
+ [ MORPH.LIST.FIRST.STEM < "indizier" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_indizieren_v_n-a-haben_rel",
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 indiziert-isect-att := adj-non-prd-le &
@@ -223365,7 +223365,7 @@ kaschieren-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_kaschieren_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 kaschierung-n := count-noun-le &
@@ -224376,7 +224376,7 @@ kaub-ne := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 kauen-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "kauen" >,
+ [ MORPH.LIST.FIRST.STEM < "kau" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -229322,7 +229322,7 @@ klassifizieren-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_klassifizieren_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 klassifizierung-n := count-noun-le &
@@ -235940,7 +235940,7 @@ konfiguration-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 konfigurieren-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "konfigurieren" >,
+ [ MORPH.LIST.FIRST.STEM < "konfigurier" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -239616,7 +239616,7 @@ korrelation-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 korrelieren-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "korrelieren" >,
+ [ MORPH.LIST.FIRST.STEM < "korrelier" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -248890,7 +248890,7 @@ lackas-ne := proper-noun-name-le &
    TOKENS.+LIST *native-trait-list* ].
 
 lackieren-ditr := ditrans-nerg-verb-le &
- [ MORPH.LIST.FIRST.STEM < "lackieren" >,
+ [ MORPH.LIST.FIRST.STEM < "lackier" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --OCOMPAGR d-n-g,
                     --OCOMPOPT -,
@@ -248898,11 +248898,11 @@ lackieren-ditr := ditrans-nerg-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_lackieren_v_n-a-d-haben_rel",
                     KEYSORT situation,
-                    MCLASS vclass-irr ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 lackieren-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "lackieren" >,
+ [ MORPH.LIST.FIRST.STEM < "lackier" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -267318,10 +267318,10 @@ maljers-ne := proper-noun-le &
 
 mall-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mall" >,
-   SYNSEM.LKEYS [ --SUBJOPT +,
-                    KEYAGR c-n-n,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                    KEYAGR c-n-f,
                     KEYREL "_Mall_n_rel",
-                    MCLASS nclass-5 ],
+                    MCLASS nclass-10 ],
    TOKENS.+LIST *native-trait-list* ].
 
 mallorca-ne := proper-noun-le &
@@ -319234,7 +319234,7 @@ piepsen := intrans-nerg-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_piepsen_v_n-haben_rel",
                     KEYSORT anything,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 pierce-ne := single-person-name-le &
@@ -329476,7 +329476,7 @@ prophezeien-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_prophezeien_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 prophezeiung-n := count-noun-le &
@@ -329664,7 +329664,7 @@ prosieben-ne := proper-noun-name-le &
 prospekt-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Prospekt" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-n,
+                    KEYAGR c-n-mn,
                     KEYREL "_prospekt_n_rel",
                     KEYSORT information_poly,
                     MCLASS nclass-1_-u ],
@@ -337825,7 +337825,7 @@ rechtfertigen-v13 := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_rechtfertigen_v_n-a-haben_rel",
                     KEYSORT situation,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 rechtfertigung-n := count-noun-le &
@@ -372621,7 +372621,7 @@ sehnen-nach-v := refl-pp-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_sehnen_v_n-nach-refl-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 sehnlich-adjd := adj-prd-le &
@@ -379302,7 +379302,7 @@ simulieren-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_simulieren_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 simultan-isect := intersect-adv-le &
@@ -405839,7 +405839,7 @@ surfen-f := intrans-nerg-verb-le &
                     KEYFORM sein-auxf,
                     KEYREL "_surfen_v_n-sein_rel",
                     KEYSORT action_sit,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 surfen-nom-n := deverbal-noun-le &
@@ -418904,7 +418904,7 @@ tracht-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 trachten-nach-v-3409 := np-pp-verb-le &
- [ MORPH.LIST.FIRST.STEM < "trachten" >,
+ [ MORPH.LIST.FIRST.STEM < "tracht" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --COMPFORM nach-pform,
                     --COMPOPT -,
@@ -418912,7 +418912,7 @@ trachten-nach-v-3409 := np-pp-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_trachten_v_n-nach-haben_rel",
                     KEYSORT move_sit,
-                    MCLASS vclass-irr ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 trachtenjanker-n := count-noun-le &
@@ -447763,13 +447763,13 @@ verdaubar-isect := intersect-adv-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verdauen-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "verdauen" >,
+ [ MORPH.LIST.FIRST.STEM < "verdau" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_verdauen_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 verdaulich-adjd := adj-prd-le &
@@ -451064,7 +451064,7 @@ verhoehnen-v := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_verhöhnen_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 verhoer-n := count-noun-le &
@@ -451104,7 +451104,7 @@ verhuellen-tr := trans-nerg-str-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verhueten-intr := intrans-nerg-verb-le &
- [ MORPH.LIST.FIRST.STEM < "verhüten" >,
+ [ MORPH.LIST.FIRST.STEM < "verhüt" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_verhüten_v_n-haben_rel",
@@ -451258,7 +451258,7 @@ verjagen-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_verjagen_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 verjuengung-n := count-noun-le &
@@ -452523,7 +452523,7 @@ verkuendigen-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_verkündigen_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 verkuendigung-n := count-noun-le &
@@ -455203,12 +455203,12 @@ versaeumung-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 versagen-f-v1 := intrans-nerg-verb-le &
- [ MORPH.LIST.FIRST.STEM < "versagen" >,
+ [ MORPH.LIST.FIRST.STEM < "versag" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYFORM haben-auxf,
                     KEYREL "_versagen_v_n-haben_rel",
                     KEYSORT situation,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 versagen-i-v := intrans-nerg-verb-le &
@@ -457335,7 +457335,7 @@ verspaetung-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verspeisen-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "verspeisen" >,
+ [ MORPH.LIST.FIRST.STEM < "verspeis" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -457366,7 +457366,7 @@ verspielen-v-6549 := trans-nerg-str-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verspotten-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "verspotten" >,
+ [ MORPH.LIST.FIRST.STEM < "verspott" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -457642,7 +457642,7 @@ verstauen-tr := trans-nerg-str-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_verstauen_v_n-a-haben_rel",
                     KEYSORT mental_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 verstecken-hinter-v-7332 := np-np-acc-pp-verb-le &
@@ -460628,7 +460628,7 @@ verwetten-scomp-np := np-np-scomp-verb-le &
                     KEYFORM haben-auxf,
                     KEYREL "_verwetten_v_n-a-h-haben_rel",
                     KEYSORT communicat_sit,
-                    MCLASS vclass-reg_+g ],
+                    MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
 verwickeln-t-v := trans-nerg-str-verb-le &
@@ -473468,7 +473468,7 @@ warnen-inf-tsnlp := object-control-inf-str-verb-le &
                     --SUBJOPT -,
                     KEYREL "_warnen_v_n-a-h-haben_rel",
                     KEYSORT ment_communicat_poly,
-                    MCLASS vclass-reg_-g ],
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 warnen-tr := trans-nerg-str-verb-le &
@@ -475514,10 +475514,10 @@ wegschnappen-i-v13 := trans-nerg-str-particle-verb-le &
 wegstrecke-n := itinerary-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wegstrecke" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-m,
+                    KEYAGR c-n-f,
                     KEYREL "_wegstrecke_n_rel",
                     KEYSORT abstr_ngloc_poly,
-                    MCLASS nclass-5 ],
+                    MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
 wegweiser-n := count-noun-le &

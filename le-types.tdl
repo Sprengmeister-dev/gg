@@ -577,6 +577,7 @@ grad-det-le := int-grad-det-lex &
 				     rels.list < [pred "udef_q_rel"], [ pred #a2key ], ... >  ]]]. 
 
 q-pron-det-le := q-det-lex.
+kind-question-plural-le := word & det-unflex & [ SYNSEM wh-det-synsem ].
 unflex-q-pron-det-le := unflex-q-det-lex.
 
 q-grad-det-le := q-grad-det-lex &

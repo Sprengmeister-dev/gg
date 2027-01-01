@@ -76,6 +76,7 @@ import shared_extraction
 import rate_phrases
 import interval_government
 import everyday_verbs
+import lexical_contrasts
 import adjective_compounds
 import number_allomorphy
 import quantity_scope
@@ -398,6 +399,7 @@ def main():
     errors.extend(postinitial.run(parse, args.ace, args.image))
     errors.extend(shared_extraction.run(parse, args.ace, args.image))
     errors.extend(everyday_verbs.run(parse, args.ace, args.image))
+    errors.extend(lexical_contrasts.run(parse, args.ace, args.image))
     errors.extend(interval_government.run(parse, args.ace, args.image))
     errors.extend(rate_phrases.run(parse, args.ace, args.image))
     errors.extend(adjective_compounds.run(parse, args.ace, args.image))
@@ -570,6 +572,7 @@ def main():
     print(f"Passed {len(postinitial.SENTENCES)} postinitial connector cases.")
     print(f"Passed {len(shared_extraction.SENTENCES)} shared extraction cases.")
     print(f"Passed {len(everyday_verbs.SENTENCES)} everyday verb cases.")
+    print(f"Passed {len(lexical_contrasts.SENTENCES)} lexical contrasts.")
     print(f"Passed {len(interval_government.SENTENCES)} interval and PP cases.")
     print(f"Passed {len(rate_phrases.SENTENCES)} rate phrases cases.")
     print(f"Passed {len(adjective_compounds.SENTENCES)} compound properties cases.")

@@ -9,7 +9,7 @@ from pathlib import Path
 import regression as gg
 
 GROUPS = {
-    'activity': (gg.everyday_verbs, gg.bare_singular, gg.news_paradigms, gg.calendar_frames,
+    'activity': (gg.everyday_verbs, gg.lexical_contrasts, gg.bare_singular, gg.news_paradigms, gg.calendar_frames,
                  gg.interval_government, gg.coverage_constructions, gg.reviewed_nouns,
                  gg.predicate_roles, gg.titled_people, gg.role_adjuncts, gg.measure_dimensions,
                  gg.plural_articles, gg.day_part, gg.quantity_scope, gg.news_nominals, gg.abstract_nouns, gg.modified_pp),

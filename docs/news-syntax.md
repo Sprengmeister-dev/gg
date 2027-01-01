@@ -4888,3 +4888,117 @@ Kleinschreibung gilt [§ 58 E5](https://grammis.ids-mannheim.de/rechtschreibung/
 Die feste Maßeinheit *Dutzend* bleibt lexikalisch getrennt.
 Bei *in Betrieb gehen* und *außer Betrieb gehen* selektiert das
 Verb die jeweilige Präposition und den lexikalischen Kopf.
+
+### Fragender Artikel und Verbflexion
+
+Die Analyse folgt der Beschreibung des [W-Artikels beim IDS](https://grammis.ids-mannheim.de/systematische-grammatik/376).
+In *Was für einem Kind hilft sie?* regiert *helfen* den Dativ der
+gesamten Nominalphrase. Das innere *für* regiert hier keinen eigenen
+Akkusativ. Im Singular realisiert das letzte Glied die Flexion von
+*ein*. Auch das endungslose *ein* braucht die reguläre Nullflexion,
+damit die Grammatik den Kasus prüft. Die Pluralvariante verlangt einen
+pluralischen Kopf und enthält kein *ein*. Beide Varianten verwenden
+die Fragevariable und den Quantor `wh_q_rel` der GG. Eine explizite
+semantische Unterscheidung von Auswahlfrage und Frage nach einer Art
+steht damit noch aus. Die Einträge betreffen zusammenhängende
+Ausdrücke. Die diskontinuierliche Form *Was hat er für Bücher?*
+braucht eine gesonderte Analyse.
+
+Der Vergleich der Verbeinträge mit den Flexionsangaben des
+Wiktionary-Schnappschusses trennt drei Fehlerquellen. Ein gespeicherter
+Infinitiv an der Stammposition blockierte etwa *beherzigt*. Bei
+*erdulden* verlangt der Stamm *erduld* eine Endung mit Schwa.
+Unabhängig davon benötigen *erduldet* und *gedroht* unterschiedliche
+Partizipklassen. Die Prüfung erfolgt pro Lexikoneintrag, weil ein
+zweiter Valenzrahmen desselben Lemmas eine falsche Form verdecken kann.
+Die Tests in `tests/lexical_contrasts.py` verbinden die Kontrolle der
+Stämme und Partizipklassen mit Satzproben und ungrammatischen Formen.
+
+Die Tätigkeit *surfen* mit *haben* steht neben dem bereits vorhandenen
+Bewegungsverb mit *sein*. Für *gehorchen* mit und ohne Dativ sowie
+*verwetten* mit Einsatz und mit zusätzlichem Inhaltsargument gibt es
+getrennte Stellenpläne. Der intransitive Gebrauch von *zustechen*
+verwendet die vorhandene trennbare Partikel und den starken Stamm.
+
+### Genus und Vorfeld
+
+Die Genusprüfung nutzt Artikel und Kongruenz als Suchhinweis und
+gleicht die Kandidaten mit dem Wörterbuch ab. *Der Kombi* bezeichnet
+einen Wagen, *die Kombi* eine Kombination. Die beiden Lexeme haben
+getrennte Prädikate und Genitivformen. Bei
+[Prospekt](https://www.duden.de/rechtschreibung/Prospekt) und
+[Bauteil](https://www.duden.de/rechtschreibung/Bauteil_Einzelteil)
+teilt sich ein Genusverbund die in beiden Genera gleich lautenden
+Pluralformen. Die Lesarten der [Gebäudeplanung](https://www.duden.de/rechtschreibung/Bauteil_Gebaeudeteil)
+und der Technik sind semantisch noch zusammengefasst.
+[Wegstrecke](https://www.duden.de/rechtschreibung/Wegstrecke) erhält
+die feminine Flexion mit Plural auf *-n*.
+
+Die festen Adverbgruppen *immer wieder* und *kurz darauf* können
+gemeinsam das Vorfeld besetzen. Die geschlossene Liste enthält auch
+räumliche Kontraste wie *gleich daneben*. Die Gruppe erhält jeweils
+ein gemeinsames Prädikat. Freie Modifikation und selbständige PP-
+Analysen bleiben möglich. *Mit dabei* behält die prädikative Funktion
+von *dabei*. Diese Einträge erlauben keine beliebigen Folgen zweier
+Adverbien im Vorfeld.
+
+### Stand Z3 am 1. Januar 2027
+
+Der Entwicklungsstand nach dem Tag GG 1338 erreicht **2.529 von 5.000
+Sätzen (50,58 %)**. Der Tag selbst enthält die jüngsten Änderungen
+an Flexion und Frageartikeln noch nicht. Die Abdeckung misst, ob ACE
+eine Satzanalyse findet. Sie misst weder die Richtigkeit der ersten
+Lesart noch die Abdeckung der unabhängigen Prüfhälfte.
+
+| Ergebnis im vollständigen Lauf | V9 | Z3 |
+|---|---:|---:|
+| Mindestens eine Satzanalyse | 2.459 | 2.529 |
+| Suche ohne Treffer abgeschlossen | 2.109 | 2.043 |
+| Lexikalische Lücke | 332 | 331 |
+| Ressourcengrenze | 100 | 97 |
+| Summe | 5.000 | 5.000 |
+
+Der Vergleich mit `scripts/news_changes.py` prüfte alle IDs in der
+vorgegebenen Reihenfolge und die drei Satzstartsymbole. Die Stichprobe
+enthält 5.000 verschiedene IDs. Die Oberflächen blieben unverändert.
+Die GG lief mit `strictpunct`, sechs Prozessen, 14 Sekunden pro Satz
+und 1.536 MiB für jede der beiden ACE-Speichergrenzen. Die Laufzeit
+betrug 913 Sekunden. 64 Zeit- und 33 Speicherabbrüche bleiben im
+Nenner. Drei lokal gespeicherte Jev-Prognosen lieferten eine durch
+ACE bestätigte Analyse.
+
+65 abgeschlossene Suchen ohne Analyse wurden zu Treffern, sechs
+frühere Abbrüche ebenfalls. Kein früherer Treffer ging in eine
+lexikalische Lücke oder eine abgeschlossene erfolglose Suche über.
+Bei ID 46480 überschritt ACE wie bereits bei W9 die Speichergrenze
+beim Entpacken. Der Einzelversuch reproduzierte den Abbruch und
+änderte die Messung nicht. Vier erfolglose Suchen erreichten nun
+eine Grenze, zwei frühere Abbrüche blieben nach vollständiger Suche
+ohne Treffer. Eine frühere Wortlücke wurde zu einer abgeschlossenen
+Suche ohne Treffer.
+
+**Qualitätskontrolle.** Sechs gezielte Testsuiten mit zusammen 666
+Eingaben bestanden, darunter 97 neue Satzproben. Die Stammkontrolle
+prüft zusätzlich 35 Verbparadigmen. Bei der Sichtung neuer Treffer
+waren drei der bevorzugten Analysen fraglich. ID 14293 verbindet eine
+Klammergruppe mit der Ortsliste. ID 71799 behandelt den Artikel vor
+der Amtsbezeichnung als eigenständiges Pronomen. In ID 20242 wählt
+ACE für eine politische Farbbezeichnung die Namensanalyse und für
+*bewegen* eine fragliche Bedeutungsvariante. Diese Ableitungen
+belegen die intendierte Lesart nicht. Zieht man vorsichtshalber
+diese drei Fälle, die sechs Treffer aus früheren Abbrüchen und die
+drei Jev-Treffer ab, verbleiben 2.517 von 5.000 (50,34 %).
+Das ist eine Sensitivitätsrechnung zur Abdeckung. Eine manuelle
+Validierung aller Lesarten steht aus.
+
+Der vollständige Lauf und die Prüfung lassen sich mit den lokalen
+Ressourcen und dem zum ACE-Build passenden Jev-Cache wiederholen.
+
+```sh
+PYTHONPATH=../ace-fork:scripts python3 scripts/news_coverage.py \
+  "$ARCHIVE" "$IMAGE" "$RESULT" --ace ../ace-fork/build/ace \
+  --development 5000 --workers 6 --timeout 14 --memory 1536 \
+  --sentences --report-memory --timings --jev-cache "$JEV_CACHE" \
+  --ace-jev ../ace-fork/build/ace-jev
+python3 scripts/news_changes.py "$ARCHIVE" "$V9_RESULT" "$RESULT"
+```

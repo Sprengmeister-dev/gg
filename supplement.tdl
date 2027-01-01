@@ -12011,3 +12011,119 @@ rubel-definite-currency := independent-np-noun-le &
                   KEYREL "_rubel_n_currency_system_rel", KEYSORT abstract,
                   MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; Vehicle and combination are separate senses with separate paradigms.
+kombi-car-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kombi" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYSORT vehicle,
+                  KEYREL "_kombi_n_car_rel", MCLASS nclass-5 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The particle combines with the strong stem of stechen.
+zustechen-activity := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stech" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM zu-sp-form,
+                  --VCOMPKEY "_zu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_zu+stechen_v_n-haben_rel", KEYSORT action_sit, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Emotional effect with a contextually supplied experiencer.
+bewegen-emotion-activity := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "beweg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_bewegen_v_impact_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+irr-attribute := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "irr" >,
+   SYNSEM.LKEYS [ KEYREL "_irre_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Kind questions. The noun phrase carries the external case.
+was-fuer-plural := kind-question-plural-le &
+ [ MORPH.LIST.FIRST.STEM < "was", "für" >,
+   SYNSEM.LOC [ UNIAGR c-p-g, CAT.HEAD.SPEC.LOC.UNIAGR c-p-g ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+was-fuer-ein := q-pron-det-le &
+ [ LR.LR_INFLECTED -, MORPH.LIST.FIRST.STEM < "was", "für", "ein" >,
+   SYNSEM [ LKEYS.MCLASS dclass-closed, LOC.CAT.HEAD.SPEC.LOC.UNIAGR c-s-g ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ],
+                  [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+;;; Participation is predicative, with the same locative predicate as dabei.
+mit-dabei-pred := pron-prd-pp-le &
+ [ MORPH.LIST.FIRST.STEM < "mit", "dabei" >,
+   SYNSEM.LKEYS [ KEYREL in_rel, KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+immer-wieder-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "immer", "wieder" >,
+   SYNSEM.LKEYS [ KEYREL "_immer+wieder_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+kurz-darauf-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "kurz", "darauf" >,
+   SYNSEM.LKEYS [ KEYREL "_kurz+darauf_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+kurz-danach-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "kurz", "danach" >,
+   SYNSEM.LKEYS [ KEYREL "_kurz+danach_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+kurz-zuvor-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "kurz", "zuvor" >,
+   SYNSEM.LKEYS [ KEYREL "_kurz+zuvor_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+kurz-davor-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "kurz", "davor" >,
+   SYNSEM.LKEYS [ KEYREL "_kurz+davor_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+gleich-darauf-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "gleich", "darauf" >,
+   SYNSEM.LKEYS [ KEYREL "_gleich+darauf_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+gleich-danach-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "gleich", "danach" >,
+   SYNSEM.LKEYS [ KEYREL "_gleich+danach_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+gleich-daneben-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "gleich", "daneben" >,
+   SYNSEM.LKEYS [ KEYREL "_gleich+daneben_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+gleich-davor-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "gleich", "davor" >,
+   SYNSEM.LKEYS [ KEYREL "_gleich+davor_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+gleich-dahinter-adverbial := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "gleich", "dahinter" >,
+   SYNSEM.LKEYS [ KEYREL "_gleich+dahinter_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+;;; Independent activity, alongside the recipient dative of gehorchen.
+gehorchen-activity := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gehorch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_gehorchen_v_n-haben_rel", KEYSORT mental_sit, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Atelic activity alongside the motion reading with sein.
+surfen-activity := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "surf" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_surfen_v_n-haben_rel", KEYSORT action_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A stake as direct object, without a proposition as complement.
+verwetten-stake := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verwett" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verwetten_v_n-a-haben_rel", KEYSORT action_sit, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].

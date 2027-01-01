@@ -2,6 +2,11 @@
 
 [Aktuelle Untersuchung der syntaktischen Fehlerschwerpunkte](news-syntax.md)
 
+Der [vollständige Lauf nach GG 1338](news-syntax.md#stand-z3-am-1-januar-2027)
+erreichte 50,58 % auf den 5.000 Leipziger Entwicklungssätzen mit
+Satzstartsymbolen. Die Auswertung nennt die Abbrüche und die bei
+der Sichtung aufgefallenen unsicheren Lesarten.
+
 ## Getrennte Messungen
 
 Die bisherige [Fehlerlokalisierung](grammar-localization.md) arbeitet mit
