@@ -1,5 +1,15 @@
 # Changelog
 
+## GG 1339 · 2027-01-01
+
+Correct 35 verb paradigms, nominal gender and inflection. Extend
+verb valence, hyphenated compounds, adverb groups and German
+*was für* questions. The grammar in commit 8c98471 passed 666
+focused regression inputs and parsed 2,529 of 5,000 Leipzig
+development sentences (50.58 %). The [measurement report](docs/news-syntax.md#stand-z3-am-1-januar-2027)
+records resource limits and ambiguous cases. No held-out evaluation
+was performed. Independent changes by Nicolai Kilian.
+
 ## GG 1338 · 2027-01-01
 
 Extend [German news syntax](docs/news-syntax.md), including coordination
