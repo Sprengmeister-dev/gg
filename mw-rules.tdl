@@ -957,6 +957,12 @@ weight-count := counted-content-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY weight-unit-rel ].
 weight-substance := substance-content-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY weight-unit-rel ].
+spoon-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_löffel_n_rel" ].
+tablespoon-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_esslöffel_n_rel" ].
+teaspoon-content := container-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_teelöffel_n_rel" ].
 glass-content := container-content-rule &
  [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_glas-thing_n_rel" ].
 bottle-content := container-content-rule &

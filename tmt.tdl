@@ -212,6 +212,7 @@ paired_adjective_tmt := token_mapping_rule &
                +CARG #c, +TNT null_tnt, +STAG null_tnt,
                +ID #id, +FROM #f, +TO #t ] > ].
 
+bound_adjective := alphanumeric & [ +CASE non_capitalized ].
 numeric_adjective := alphanumeric & [ +CASE non_capitalized ].
 numeric := alphanumeric.
 

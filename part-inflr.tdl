@@ -973,6 +973,12 @@ gut_part_infl_rule :=
 	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form gut-sp-form,
 cont.key.pred "_gut_x_sel_rel"]], ...>]>].
 
+wiedergut_part_infl_rule :=
+%prefix (* wiedergut)
+	particle-lrule &
+	[args <[synsem.loc.cat.vcomp <[loc [cat.head.sp-form wiedergut-sp-form,
+cont.key.pred "_wiedergut_x_sel_rel"]], ...>]>].
+
 mit_part_infl_rule :=
 %prefix (* mit)
 	particle-lrule &

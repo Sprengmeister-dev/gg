@@ -9,6 +9,9 @@ from pathlib import Path
 import regression as gg
 
 GROUPS = {
+    'reviewed': (gg.press_lexemes, gg.reviewed_frames, gg.reviewed_forms, gg.lexical_contrasts, gg.attested_attributes,
+                 gg.company_labels, gg.multiword_places, gg.shared_compounds),
+    'conjuncts': (gg.complete_conjuncts, gg.role_adjuncts, gg.coord_root, gg.coord_series),
     'activity': (gg.everyday_verbs, gg.lexical_contrasts, gg.bare_singular, gg.news_paradigms, gg.calendar_frames,
                  gg.interval_government, gg.coverage_constructions, gg.reviewed_nouns,
                  gg.predicate_roles, gg.titled_people, gg.role_adjuncts, gg.measure_dimensions,

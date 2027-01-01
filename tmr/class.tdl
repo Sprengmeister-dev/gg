@@ -35,7 +35,7 @@ plus_label_title_tmr := token_class_tmt &
   +OUTPUT < [ +CLASS plus_label_title ] > ].
 
 mixed_service_class_tmr := token_class_tmt &
-[ +INPUT < [ +FORM ^WhatsApp[.,;:!?]?$ ] >,
+[ +INPUT < [ +FORM ^(?:WhatsApp|InBev|L'Osteria)[.,;:!?]?$ ] >,
   +OUTPUT < [ +CLASS mixed_service_string ] > ].
 
 ;;; A known abbreviation followed by a possible nominal ending

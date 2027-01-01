@@ -10,9 +10,9 @@ Diagnose. Sie liefert der Grammatik keine Kanten und keine Treffer.
 
 ## Arbeitsweise für das 55-Prozent-Ziel
 
-Das Ziel sind mindestens 2.750 vollständige Satzanalysen auf diesen
-5.000 Eingaben. Die bisherige Zielmarke von 2.500 bleibt ein Zwischenziel. Die größten syntaktischen Fehlerklassen werden gemeinsam
-bearbeitet. Für jede Klasse formulieren wir zuerst eine linguistisch
+Der [Lauf QF2](#stand-qf2-am-1-januar-2027) erreichte das Ziel
+von mindestens 2.750 vollständig analysierten Eingaben. Die größten
+syntaktischen Fehlerklassen werden gemeinsam bearbeitet. Für jede Klasse formulieren wir zuerst eine linguistisch
 begründete Bedingung, erwartete Rollen und minimale Gegenbeispiele.
 Verwandte Änderungen kommen gemeinsam in ein Grammatikabbild.
 
@@ -5052,3 +5052,405 @@ alle 188 vorher erfolgreichen Eingaben mit doppelten Anführungszeichen
 analysierbar. Geprüft ist jeweils die Existenz einer Satzanalyse.
 Die Teilmessung ersetzt weder eine inhaltliche Bewertung jeder Lesart
 noch eine erneute Gesamtmessung mit Jev.
+
+### Satzreihe mit selbstständiger Hilfsverbwahl
+
+In *Nach wenigen Kilometern bleibt der alte Rasenmäher liegen, beide
+werden nach Hause gebracht.* sind beide Teilsätze eigenständig. Die
+[Beschreibung der Satzreihe beim IDS](https://grammis.ids-mannheim.de/sgt/2253)
+begründet die Unterscheidung zwischen diesen Teilsätzen und einer
+Reihung von Verbgruppen mit gemeinsamen Ergänzungen.
+
+GG 1340 erkannte beide Sätze für sich. Im Kontrollpaar *Der Mann
+bleibt liegen, sie werden gesehen.* meldete ACE beim Zusammenbau
+den Konflikt `SYNSEM.LOC.CAT.HEAD.AUX` zwischen Plus und Minus.
+Die alte Regel für die Reihung ohne Konjunktion identifizierte die
+gesamte Kategorie beider Töchter. So musste die Eigenschaft des
+finiten Vollverbs auch auf das Passivhilfsverb zutreffen. Mit *und*
+war die Hilfsverbwahl bei vollständigen Teilsätzen bereits lokal.
+
+Die neue Fassung trennt die beiden Domänen anhand der Verbstellung.
+In `recursive-ev-coord` haben beide Töchter einen finiten Kopf in
+Anfangsstellung, V2 und leere Listen für SUBJ, SUBCAT, VCOMP und UCOMPS.
+Das linke Konjunkt liefert die Kategorie der Gesamtphrase. Das rechte
+behält seine eigene Kategorie und sein externes Argument. Die beiden
+Ereignisindizes und Labels bleiben in `implicit_coord_rel` zugänglich.
+Das Zahlwort *beide* liefert den Referenten für das zweite Argument
+von *bringen*. Seine anaphorische Auflösung ist eine Diskursfrage.
+
+Bei `recursive-dependent-ev-coord` und den nichtfiniten Reihungen
+bleiben vollständige Kategoriegleichheit und geteiltes XARG erhalten.
+Die Bedingungen für nichtlokale Abhängigkeiten, ausgelassene Subjekte,
+Satzzeichen und Diskursgrenzen gelten weiterhin. Die
+[Kontrasttests](../tests/complete_conjuncts.py) prüfen auch vertauschte
+Reihenfolge, Modalverben, Passiv, Perfekt, die beiden Lesarten von
+*nach Hause*, falsche Kongruenz und unvollständige Verbkomplexe.
+
+Für die Gegenprobe wurden aus den festen 5.000 Entwicklungssätzen
+376 Eingaben mit mindestens zwei als finit markierten Verben und einem
+Komma oder Semikolon dazwischen ausgewählt. Rechts folgte im Abstand
+von zwei bis sechs Token ein finites Verb. Eingaben mit bekannter
+Wortlücke und Grenzen unmittelbar vor Konjunktion oder Relativpronomen
+blieben bei dieser Diagnose außen vor. Der Vergleich verwendet Z3 und
+die separat bestätigten Zitatfälle aus GG 1340. Im direkten ACE-Lauf
+blieben 163 frühere Treffer erhalten. Bei den IDs 40623, 17503, 23705
+und 34604 lagen erstmals Analysen mit `recursive-ev-coord` und
+`implicit_coord_rel` vor. ID 65962 war zuvor am Zeitlimit gescheitert
+und zählt deshalb nicht als sicherer Grammatikgewinn. Die Zuordnung
+der Ereignisse und Teilnehmer wurde für den Rasenmäher-Satz in allen
+drei Analysen des lokalen Explorers geprüft. Die Kontrolle prüft keine
+Vollständigkeit der Lesarten für den gesamten Korpus.
+
+### Ortsnamen, Attribute und lexikalische Paradigmen
+
+Bei *Hamburg-Rahlstedt* wird das linke Stück vor dem Bindestrich
+vom Tokenizer getrennt. Die Grammatik verlangt zwei Teile desselben
+orthografischen Wortes und gibt in der MRS den vollständigen Namen
+aus. Wie bei *Dessau-Roßlau* steht die Form im Ortsverzeichnis unter
+den Nebenformen. Die ältere Prüfung fester Namen suchte beim ersten
+Wort nach einer ununterbrochenen Buchstabenfolge.
+
+Die [Erweiterung des Ortsverzeichnisses](../scripts/news_districts.txt)
+verlangt eine manuell geprüfte Gesamtform und Belege in mindestens
+zwei verschiedenen Sätzen des Leipziger Nachrichtenkorpus von 2022.
+Die [Prüfung](../scripts/news_districts.py) sucht zusätzlich in GeoNames
+nach der Gesamtform oder nach einem Ort und einem Ortsteil mit
+übereinstimmenden Verwaltungsschlüsseln. Diese zweite Evidenz trägt
+allein keine Aussage über eine amtliche Bezeichnung. Die geprüfte
+Liste ist geschlossen. Eine beliebige Kombination zweier Ortsnamen
+bleibt ausgeschlossen. Von 77 geprüften Formen ergänzen 69 das Lexikon.
+Die Quellen und Lizenzen der Ortsdaten bleiben die des
+[GeoNames-Generators](../scripts/multiword_places.py).
+
+Die 22 weiteren festen Namen und Bezeichnungen durchlaufen die
+bereits bestehende [Belegprüfung](../scripts/fixed_names.py) an
+mindestens drei verschiedenen Sätzen desselben unabhängigen Jahrgangs.
+Artikelgebrauch, Numerus und semantische Sorte sind gesonderte
+lexikalische Entscheidungen. Für 17 weitere Familiennamen wurde die
+Schreibweise gegen das [Wikidata-Namensregister](https://names.toolforge.org/)
+geprüft. Die Kennungen stehen bei den Einträgen. Die Namen erhalten
+keine Festlegung auf eine bestimmte Person.
+
+Bei den 20 zusätzlichen [Attributstämmen](../scripts/news_attributes.txt)
+verlangt die Prüfung mindestens drei Belege mit mindestens zwei
+verschiedenen Endungen und zwei verschiedenen nominalen Köpfen.
+Die attributive Verwendung liefert keine allgemeine Erlaubnis für
+die prädikative Verwendung. Bei *solide* betrifft das zusätzliche
+Schwa die unflektierte Form. Die Endungen von *solider* und *solidem*
+treten weiterhin an den Stamm *solid*.
+
+Die Wörterbuchprüfung korrigiert das Genus von
+[Eckball](https://www.duden.de/rechtschreibung/Eckball) unter Beibehaltung
+der Kasusformen. [Beobachter](https://www.duden.de/rechtschreibung/Beobachter)
+hat im Dativ Plural die Endung *-n*. Der Plural
+[Werkstätten](https://www.duden.de/deklination/substantive/Werkstatt)
+wird über den bereits vorhandenen Stamm *Werkstätte* gebildet.
+Die Singularbeschränkung des Eintrags *Werkstatt* verhindert den
+regelmäßig gebildeten falschen Plural *Werkstatten*. Dieser Kontrast
+bleibt in Komposita erhalten. *Schi-* und *Ski-* liefern dieselbe
+Relation für das Erstglied. Die neue feminine *Pumpe* und der maskuline
+*Pump* sind getrennte Einträge. Die Partikelverben erhalten eigene
+Valenzrahmen und die zum jeweiligen Verbstamm passende Partizipbildung.
+Bei *reinpassen* war der Infinitiv anstelle des Stamms gespeichert.
+
+Reproduktion der Auswahl und der lexikalischen Quellen mit den
+bisherigen, per Prüfsumme kontrollierten Archiven
+
+```sh
+python3 scripts/news_districts.py "$CITIES500" "$NEWS_2022"
+python3 scripts/multiword_places.py "$CITIES500"
+python3 scripts/fixed_names.py "$NEWS_2022"
+python3 scripts/news_attributes.py "$NEWS_2022"
+python3 scripts/combining_forms.py
+```
+
+Im gezielten Vergleich mit den vorangehenden Entwicklungsständen
+umfasste die Auswahl 119 Sätze mit betroffenen Schreibweisen oder
+Stämmen. 22 frühere Wortlücken und 21 weitere Fehlschläge wurden
+analysierbar. Alle 16 bereits erfolgreichen Sätze der Auswahl blieben
+analysierbar. Für alle 43 neuen Treffer enthielt die erste ausgegebene
+Ableitung mindestens einen geänderten Eintrag oder eine geänderte
+Regel. Dieser Befund belegt die Beteiligung der Änderungen. Er belegt
+weder die Richtigkeit der gesamten Analyse noch die Abdeckung in einer
+vollständigen Neumessung. Die [Regressionen](../tests/reviewed_forms.py)
+prüfen unter anderem Valenz, Kongruenz, Prädikate und Namensreferenzen.
+
+### Getrennte Verbteile und belegte Namensbestandteile
+
+Bei [wiedergutmachen](https://www.duden.de/rechtschreibung/wiedergutmachen)
+bleibt die Akkusativstelle des Verbs in der getrennten und der
+zusammengeschriebenen Form erhalten. Die zwei Wörter *wieder gut*
+besetzen zusammen eine Partikelstelle. Das Partikellexem und die
+Präfixregel prüfen auf denselben Formtyp und dasselbe Selektionsprädikat.
+Damit erhält *sie macht den Schaden wieder gut* auch die Bedeutung des
+Ausgleichens. Bei *das hat sie wieder sehr gut gemacht* sind *wieder*
+und *sehr gut* unabhängig voneinander. Die mehrteilige Partikel
+darf dort nicht entstehen. Die [Proben](../tests/reviewed_forms.py)
+verlangen das gemeinsame Verbprädikat auch beim zu-Infinitiv und Perfekt.
+
+[Das selbständige Verb *ranmüssen*](https://www.duden.de/rechtschreibung/ranmuessen)
+selektiert die bereits vorhandene Partikel *ran* und ein Subjekt.
+Die Lesart *er muss ran* erfordert keinen ausgefallenen Infinitiv.
+Für [segnen](https://www.duden.de/rechtschreibung/segnen) sind die
+transitive Verwendung und die Tätigkeit mit unausgedrücktem Objekt
+getrennt geprüft. Letztere liefert das Partizip in *er kommt segnend*.
+*Altwerden* und *Älterwerden* sind substantivierte Wortgruppen mit
+prädikativem Adjektiv. Die gewöhnliche Konversion eines einzelnen
+Verbstammes würde hier ein Verb *altwerden* voraussetzen. Die beiden
+Nomina haben daher eigene Ereigniseinträge im Neutrum Singular.
+
+Die [Namensliste](../scripts/fixed_names.py) trennt den Nachweis der
+Schreibweise von der syntaktischen Einordnung. Für seltene Formen
+sind die Quellen direkt dort hinterlegt. Ein unabhängig belegter Name
+wie *Škoda Auto* bindet die gesamte Tokenfolge. Die Großschreibung im
+Wortinneren von *InBev* wird bereits bei der Tokenklassifikation
+geprüft. Die Rechtsform in *die Autobahn GmbH* gehört zur festen
+Bezeichnung. Die feminine Kongruenz und der Artikel bleiben erforderlich.
+Der vollständige Generator prüft für die übrigen Formen weiterhin
+mindestens drei verschiedene Kontexte in den Nachrichten von 2022.
+
+Personennamen kombinieren ihre Bestandteile über die bestehenden Regeln
+der [engen Apposition](https://grammis.ids-mannheim.de/kontrastive-grammatik/3631).
+Bei *Basse*, *Kimber*, *Tag* und *Braune* erhält nur ein belegter
+Vorname Zugang zur neuen Familiennamenlesart. Damit behält z. B.
+*Tag* außerhalb dieser Konstruktion seine bisherige nominale Analyse.
+Die Quellen der Einzelbestandteile stehen bei den [Lexemen](../supplement.tdl).
+Titel wie *Grundschulleiter* und *Debütantin* verlangen weiterhin einen
+Personennamen. Sie können auch als Kopf einer zusammengesetzten
+Rollenbezeichnung auftreten.
+
+Die gezielte Nachprüfung von 77 Entwicklungssätzen mit den betroffenen
+Formen ergab 19 neue Treffer nach syntaktischer Ablehnung und zwölf
+nach fehlender Wortabdeckung. Alle 31 zeigten in der ersten Ableitung
+mindestens einen neuen Lexikoneintrag. Die 17 bisherigen Treffer
+blieben erhalten. Ein weiterer Treffer nach früherem Zeitlimit zeigte
+keinen neuen Eintrag. Umgekehrt erreichte ein bisher abgelehnter Satz
+das Limit. Dieser Vergleich mit direktem ACE dient der Diagnose.
+Er ersetzt keinen vollständigen Durchlauf mit Jev.
+
+### Hilfsverb, Rollen und Ergänzungen
+
+Die [Valenzproben](../tests/reviewed_frames.py) prüfen bei zwei
+nominalen Objekten deren Kasus und die zugehörigen MRS-Argumente in
+derselben Ableitung. Bei *jemandem etwas entziehen* bezeichnet ARG2
+das Entzogene und ARG3 die betroffene Person. Der ältere reflexive
+Eintrag *sich jemandem entziehen* bleibt verfügbar. Bei *jemandem
+die Tür aufhalten* und *sich ein Haus aufbauen* ist der Dativ ein
+Nutznießer. Die neue Variante setzt jeweils beide Objekte voraus.
+Die transitive Variante ohne Dativ wird weiterhin unabhängig gewählt.
+Bei *verbauen* unterscheidet die GG entsprechend den Einbau eines
+Teils vom Versperren eines Zugangs.
+
+Bei [verunglücken](https://www.duden.de/rechtschreibung/verungluecken)
+gilt das Perfekt mit *sein*. Der vorherige Eintrag verlangte *haben*.
+Das Subjekt bezeichnet den Betroffenen des Zustandswechsels.
+Bei [kippen](https://www.duden.de/rechtschreibung/kippen_umfallen)
+stehen das intransitive Veränderungsereignis (*die Stimmung ist
+gekippt*) und die transitive Verursachung (*sie hat das Wasser
+gekippt*) nebeneinander. In beiden Fällen genügt das Partizip allein
+nicht, um neben einer nominalen Gleichsetzung eine zusätzliche
+Zustandsbeschreibung einzuführen. Das beschränkt die sekundäre
+Prädikation und erhält die Verwendung des Partizips im Perfekt und
+im Passiv. Beim [reflexiven vergehen](https://www.duden.de/rechtschreibung/vergehen)
+wird die Hilfsverbwahl unmittelbar auf CAT.AUXF festgelegt. Dort
+fordert die reflexive Lesart *haben*, während die Zeit mit *sein* vergeht.
+
+[Münden](https://www.duden.de/rechtschreibung/muenden) kann die
+Einmündung als Ort oder als Ziel darstellen. Die beiden Einträge
+selektieren *in* mit Dativ beziehungsweise Akkusativ. Beide lassen
+die belegten Hilfsverben *sein* und *haben* zu. *Aussehen* mit
+[nach und Dativ](https://grammis.ids-mannheim.de/verbs/view/400338)
+erhält einen persönlichen und einen unpersönlichen Rahmen. Für
+[unterstützen](https://grammis.ids-mannheim.de/verbs/view/400994/2)
+und [anregen](https://www.duden.de/rechtschreibung/anregen) sind
+*bei* bzw. *zu* auch bei unausgedrücktem Betroffenen lizenziert.
+In dieser Verwendung ist die jeweilige PP obligatorisch. Die
+[Kommunikation](https://www.duden.de/rechtschreibung/kommunizieren)
+kann als Tätigkeit ohne Nennung eines Partners beschrieben werden.
+
+### Bindestrich und Steigerung von Adjektiven
+
+Die [amtlichen Regeln zum Bindestrich](https://grammis.ids-mannheim.de/rechtschreibung/6158)
+und zur [Großschreibung](https://grammis.ids-mannheim.de/rechtschreibung/6193)
+betreffen die Schreibung der inneren Bestandteile. Sie entscheiden
+nicht über die Flexion der ganzen Wortgruppe. Die vier Muster für
+*-basiert*, *-geführt*, *-geeignet* und *-kritisch* lassen jeweils
+eine begrenzte Menge von Basen mit passender Interpretation zu.
+Eine Technologie kann eine Basis sein, eine Partei eine Regierung
+führen. Die Mengen werden nicht frei miteinander kombiniert.
+Die [Tokenregeln](../tmr/ne1.tdl) erhalten die vollständige Basis
+im Prädikat. Das Flexionssuffix bleibt für die Adjektivmorphologie
+sichtbar. *Ein KI-basiertes System* und *das KI-basierte System*
+haben dasselbe Prädikat, aber verschiedene Flexion. Das prädikative
+Adjektiv hat keine Endung. Die Einzelteile erhalten in dieser
+Analyse keine eigenen semantischen Argumente.
+
+Für die [Steigerung](https://grammis.ids-mannheim.de/kontrastive-grammatik/3667)
+unterscheidet der Generator zwei Paradigmen mit unverändertem Stamm.
+Die neue Klasse setzt für einen Stamm auf d, t, s, ß, x oder z die
+beiden eindeutigen Wörterbuchangaben *Stamm + er* und *am + Stamm +
+esten* voraus. Das bloße Stammende genügt nicht. Der getrennte
+Superlativstamm auf *-est* erhält anschließend die Flexionsendung.
+Die reguläre Klasse auf *-st* schließt diesen Weg aus. Für die
+überprüften älteren Einträge auf *-ell* wurde die unspezifische
+Klasse anhand desselben Paradigmenvergleichs präzisiert.
+
+Die [Reihenprüfung](../tests/degree_paradigms.py) prüft pro Stamm
+eine attributive Komparativform, die korrekte Superlativform und
+die abweichende Form. Ein homographes Wort zählt dabei nur mit
+dem passenden Prädikat. Ausführung mit
+`python3 tests/degree_paradigms.py IMAGE --ace ACE`.
+
+Die Reihenprüfung erfasste 747 Stämme mit *-est* und 18 mit *-st*.
+Alle 2.295 Formen erfüllten die jeweilige Erwartung. Die Abschlussprobe
+für die Änderungen an Verbvalenz und Adjektiven umfasste 169
+Entwicklungssätze. Sie enthielt neben Beispielen für die geänderten
+Stämme alle in den Vorprüfungen beobachteten Wechsel von Erfolg zu
+Misserfolg oder umgekehrt. Von 83 bisherigen Treffern blieben 83
+erhalten. Hinzu kamen 15 vorher syntaktisch abgelehnte Sätze und zwei
+mit früheren Wortlücken. Ein weiterer Treffer war zuvor am Zeitlimit
+gescheitert und ist deshalb kein belastbarer Beleg für den Effekt der
+Grammatikänderung. Auch diese Kontrolle mit direktem ACE ist eine
+gezielte Teilmessung.
+
+### Maßangaben, Flexionsvarianten und Bezeichnungen im Nachrichtentext
+
+In der [Maßkonstruktion](https://grammis.ids-mannheim.de/fragen/29)
+*zwei Esslöffel Maisstärke* hat die Einheit Plural, der abgemessene
+Stoff Singular. Die GG verwendet für *Löffel*, *Esslöffel* und
+*Teelöffel* denselben Typ wie für *Glas*. Die Nomen behalten ihre
+gewöhnliche Verwendung als Gegenstände. Bei einer Zählung lizenziert
+die Regel für Behältermengen eine inhaltliche Verknüpfung mit einem
+Stoff. *Maisstärke* bezeichnet einen solchen Stoff. Das gilt weder für
+beliebige Nomen nach einem Zahlwort noch für beliebige zählbare Inhalte.
+Die [Regressionen](../tests/measure_content.py) prüfen die Rollen
+der Inhaltsrelation, die Nomenflexion und Gegenbeispiele mit *Bücher*.
+
+Der [Duden zu Tumor](https://www.duden.de/rechtschreibung/Tumor)
+verzeichnet neben *Tumoren* auch *Tumore* als umgangssprachlichen
+Plural. Ein zusätzlicher Vollformeintrag mit `nga-p-m` führt dasselbe
+Prädikat und ist auf Nominativ, Genitiv und Akkusativ im Plural
+beschränkt. Das bisherige Paradigma liefert weiterhin *den Tumoren*.
+Bei *Enge*, *Düsternis* und *Bürokratieabbau* ist eine nichtzählende
+Lesart möglich, etwa in *Enge und Schmutz*. Die Einträge nutzen dafür
+die bereits vorhandene Alternation zwischen zählender und nichtzählender
+Verwendung. *CEO* erhält wie *Chef* eine prädikative Rollenlesart.
+
+Die Schreibung vollständiger Bezeichnungen ist durch Lexikoneinträge
+abgesichert. Die Quellen bei den einzelnen Namen dienen als unabhängige
+Schreibungsbelege. Die syntaktischen Merkmale wie Genus, Artikel und
+semantische Klasse gehören zur Analyse in GG. Ortsnamen mit Bindestrich
+verlangen für die Teile desselben orthografischen Worts denselben
+Anfangsoffset. *Wander* kann als Familienname nur hinter einem
+lizenzierten Vornamen stehen. Artikelgebrauch und Numerus der
+Institutionen werden getrennt behandelt, etwa in *BILD berichtet* und
+*NEOS gewinnen*. Die [Namensproben](../tests/press_lexemes.py)
+verlangen den Namensreferenten in der MRS. Eine denkbare, durch einen
+anderen Eintrag lizenzierte Lesart wird getrennt geprüft.
+
+Bei *pro-* und *anti-* mit Bindestrich wählt die Tokenregel einen
+beschränkten Bestand an Beziehungsadjektiven aus. Der Wortanfang
+bleibt im Prädikat erhalten. Die sichtbare Endung muss zur
+Nominalphrase passen. Die lexikalisierten Fachkomposita in diesem
+Paket haben jeweils ein Gesamtprädikat. Sie sind kein Beleg für
+eine allgemeine Produktivität ihrer Bestandteile.
+
+Das letzte Teilpaket wurde an 60 betroffenen Eingaben geprüft.
+41 zuvor erfolglose Suchen und drei frühere Wortlücken ergaben
+Treffer. Drei zuvor erfolgreiche Eingaben blieben erfolgreich.
+Diese Auswahl war gezielt auf die erwarteten Effekte ausgerichtet.
+Sie ist keine Schätzung der Erfolgsrate für neue Nachrichten.
+
+## Stand QF2 am 1. Januar 2027
+
+Der Entwicklungsstand QF2 für GG 1341 erreicht **2.768 von 5.000 Sätzen
+(55,36 %)**. Gegenüber GG 1339 sind das 239 zusätzliche Treffer
+und **4,78 Prozentpunkte**. Die Zielmarke von 2.750 ist um 18 Sätze
+überschritten. Das Ergebnis bezieht sich auf den Arbeitsstand QF2
+mit den oben beschriebenen Änderungen einschließlich der Satzgrenzen
+in direkter Rede.
+
+| Ergebnis | GG 1339 (Z3) | QF2 |
+| --- | ---: | ---: |
+| Vollständige Satzanalyse | 2.529 | 2.768 |
+| Abgeschlossene Suche ohne Analyse | 2.043 | 1.852 |
+| Lexikalische Lücke | 331 | 281 |
+| Zeitlimit | 64 | 66 |
+| Speicherlimit | 33 | 33 |
+| Gesamt | 5.000 | 5.000 |
+
+Von den 243 neuen Treffern waren zuvor 201 nach vollständiger Suche
+ohne Analyse geblieben, 40 an der Wortabdeckung gescheitert und zwei
+an Ressourcenlimits. Weitere zehn Eingaben überwanden die lexikalische
+Lücke, ohne eine vollständige Satzanalyse zu erreichen. Von 2.529
+bisherigen Treffern blieben 2.525 erhalten. Vier überschritten die
+Zeitgrenze. Kein bisheriger Treffer ging in eine lexikalische Lücke
+oder eine erfolglos abgeschlossene Suche über.
+
+### Messverfahren
+
+Die [Messung](../scripts/news_coverage.py) prüfte das unveränderte
+100K-Archiv der Leipziger Nachrichten 2023 anhand seiner SHA-256-Prüfsumme.
+Die Zuordnung aller 5.000 IDs zu den Originaltexten stimmt mit den
+Diagnosedaten überein. Der [Vergleich](../scripts/news_changes.py)
+prüfte für Z3 und QF2 die vollständige, geordnete Folge der festen
+Entwicklungs-IDs und den Satzmodus. Die drei Startsymbole waren
+`utterance-v-scnd`, `utterance-turn-seq` und `utterance-coord`.
+`strictpunct` und die Großschreibungsprüfung blieben aktiv. Alle
+Eingaben einschließlich der 99 Ressourcenabbrüche zählen.
+
+Die Messung mit sechs Prozessen dauerte 943 Sekunden. Für jede Eingabe
+galten 14 Sekunden und die beiden getrennten ACE-Grenzen von jeweils
+1.536 MiB für Chart und Entpacken. In beiden Läufen lieferte derselbe
+lokale Jev-Bestand für dieselben drei IDs eine von ACE bestätigte
+Analyse. Die folgenden Befehle setzen ein mit dem lokalen ACE-Fork
+erzeugtes Abbild und die vorhandenen lokalen Jev-Prognosen voraus.
+
+```sh
+export PYTHONPATH=../ace-fork:scripts
+python3 scripts/news_coverage.py "$NEWS_2023" "$IMAGE" "$OUTPUT" \
+  --ace "$ACE" --development 5000 --workers 6 --timeout 14 --memory 1536 \
+  --sentences --report-memory --timings --jev-cache "$JEV_CACHE" --ace-jev "$ACE_JEV"
+python3 scripts/news_changes.py "$NEWS_2023" "$Z3" "$OUTPUT"
+```
+
+### Nachprüfung der geänderten Treffer
+
+Für alle 247 Wechsel zwischen Treffer und Nichttreffer wurde die direkte
+ACE-Suche mit Ausgabe des ersten Ableitungsbaums geprüft. Dabei bestanden
+dieselben Obergrenzen und dieselben drei Startsymbole. Die Prüfungen
+laufen getrennt von der Messung. Sie ersetzen keine Zeile des Hauptlaufs.
+
+| Vorheriger Status | Satzübergreifendes Zitat | Satzreihe | Weitere Lexikon- oder Regeländerung | Ohne Zuordnung |
+| --- | ---: | ---: | ---: | ---: |
+| Suche ohne Treffer | 100 | 12 | 89 | 0 |
+| Lexikalische Lücke | 3 | 2 | 35 | 0 |
+| Ressourcenlimit | 0 | 0 | 0 | 2 |
+| Gesamt | 103 | 14 | 124 | 2 |
+
+Für diese Übersicht zählt ein Satz mit mehreren Merkmalen nur einmal.
+Die Zuordnung prüft zuerst die neuen Regeln für Zitatgrenzen und dann
+`recursive-ev-coord`. Bei den übrigen Fällen sucht sie in der Ableitung
+nach geänderten Einträgen und Regeln. Die Rangfolge beschreibt
+Ableitungen, keine isolierten Kausalbeiträge. So kann ein Zitat zugleich
+einen neu erfassten Eigennamen enthalten. Die beiden früheren Abbrüche
+(IDs 16469 und 46480) werden keiner grammatischen Änderung zugeschrieben.
+
+In der ersten Nachprüfung lieferten 242 der 243 neuen Treffer und
+zwei der vier im Hauptlauf verlorenen Treffer eine Ableitung. Die
+verbleibenden drei Eingaben wurden jeweils alleine mit denselben
+Grenzen geprüft. ID 16469 benötigte dabei 7,41 Sekunden, ID 11375
+11,09 Sekunden und ID 36757 9,20 Sekunden einschließlich Prozessstart.
+Damit war für alle vier Verluste (11375, 36757, 52482 und 30461)
+eine Satzanalyse nachweisbar. Sie bleiben im Hauptlauf vier
+Zeitüberschreitungen.
+
+Am Abbild QF2 bestanden 4.817 gezielte Testeingaben, darunter
+Negativkontrollen zu Kongruenz, Kasus, Satzgrenzen, Fragmenten,
+Großschreibung und Maßangaben. Die Abdeckung zählt Eingaben mit
+mindestens einer vollständigen Ableitung. Sie sagt weder, dass jede
+Lesart korrekt ist, noch dass sämtliche bisherigen Lesarten erhalten
+sind. Die Kontrasttests können Übergenerierung außerhalb der geprüften
+Klassen nicht ausschließen. Die Stichprobe diente der Entwicklung.
+Der Wert ist daher keine unabhängige Schätzung für unbekannte Texte
+oder für TIGER.

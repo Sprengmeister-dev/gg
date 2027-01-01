@@ -6380,15 +6380,15 @@ vor-ort-prd := specific-setting-le &
 
 ;;; Occupational initialism. Like FC, the masculine permits an
 ;;; unmarked genitive, the feminine singular is invariant.
-ceo-m-n := count-noun-le &
+ceo-m-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "CEO" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_ceo_n_rel",
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_ceo_n_rel",
                   KEYSORT human, MCLASS nclass-variable-genitive ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
-ceo-f-n := count-noun-le &
+ceo-f-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "CEO" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-f, KEYREL "_ceo_n_rel",
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-f, KEYREL "_ceo_n_rel",
                   KEYSORT human, MCLASS nclass-full-form ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
@@ -12127,3 +12127,820 @@ verwetten-stake := trans-nerg-str-verb-le &
    SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
                   KEYREL "_verwetten_v_n-a-haben_rel", KEYSORT action_sit, MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; Lexical additions for equipment, activities and result states.
+;;; The device Pumpe is distinct from the masculine noun Pump.
+pumpe-device := device-base-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Pumpe" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_pumpe_n_rel",
+                  KEYSORT instrument, MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wuchtgewicht-n := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wuchtgewicht" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_wuchtgewicht_n_rel",
+                  KEYSORT thing, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+europreis-n := count-noun-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--SCALAR-THEME +,
+   MORPH.LIST.FIRST.STEM < "Europreis" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_europreis_n_rel",
+                  KEYSORT abstract, MCLASS nclass-1_-u_+e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+boxen-activity := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "box" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_boxen_v_n-haben_rel",
+                  KEYSORT action_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+reinmachen-tr := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "mach" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, --VCOMPFORM rein-sp-form,
+                  --VCOMPKEY "_rein_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_rein+machen_v_n-a-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+neugestalten-tr := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "gestalt" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, --VCOMPFORM neu-sp-form,
+                  --VCOMPKEY "_neu_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_neu+gestalten_v_n-a-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hinarbeiten-auf := np-pp-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "arbeit" >,
+   SYNSEM.LKEYS [ --COMPAGR a-n-g, --COMPFORM auf-pform,
+                  --COMPOPT -, --SUBJOPT -, --VCOMPFORM hin-sp-form,
+                  --VCOMPKEY "_hin_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_hin+arbeiten_v_n-auf-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Solide has an optional final schwa in the uninflected uses.
+;;; Its inflected forms already come from the stem solid.
+
+solide-pred-reviewed := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "solide" >,
+   SYNSEM.LKEYS [ KEYREL "_solid_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+solide-mod-reviewed := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "solide" >,
+   SYNSEM.LKEYS [ KEYREL "_solid_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+schockierend-pred-reviewed := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schockierend" >,
+   SYNSEM.LKEYS [ KEYREL "_schockierend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+antimarxistisch-pred-reviewed := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "antimarxistisch" >,
+   SYNSEM.LKEYS [ KEYREL "_antimarxistisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+antimarxistisch-attr-reviewed := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "antimarxistisch" >,
+   SYNSEM.LKEYS [ KEYREL "_antimarxistisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+angeheitert-pred-reviewed := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "angeheitert" >,
+   SYNSEM.LKEYS [ KEYREL "_angeheitert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+angeheitert-attr-reviewed := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "angeheitert" >,
+   SYNSEM.LKEYS [ KEYREL "_angeheitert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+halbschattig-pred-reviewed := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "halbschattig" >,
+   SYNSEM.LKEYS [ KEYREL "_halbschattig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+halbschattig-attr-reviewed := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "halbschattig" >,
+   SYNSEM.LKEYS [ KEYREL "_halbschattig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Conventional descriptive uses. Inflected forms still require a head.
+boxend-attr-reviewed := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "boxend" >,
+   SYNSEM.LKEYS [ KEYREL "_boxend_a_rel", KEYSORT human, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gordisch-attr-reviewed := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "gordisch" >,
+   SYNSEM.LKEYS [ KEYREL "_gordisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+zutiefst-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "zutiefst" >,
+   SYNSEM.LKEYS [ KEYREL "_zutiefst_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Manually reviewed surnames from Wikidata (CC0, names.toolforge.org).
+;;; The registry licenses the spelling only. No personal data in the MRS.
+
+;;; https://www.wikidata.org/wiki/Q72102840
+family-androsch-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Androsch" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Androsch" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q16865547
+family-chew-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Chew" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Chew" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q37316243
+family-clear-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Clear" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Clear" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q37483638
+family-dalal-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dalal" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Dalal" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q86594872
+family-dramé-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dramé" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Dramé" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q67659127
+family-eckerlin-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Eckerlin" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Eckerlin" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q30095469
+family-faki-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Faki" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Faki" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q15725864
+family-gardiner-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Gardiner" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Gardiner" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q106078662
+family-glattauer-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Glattauer" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Glattauer" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q1638721
+family-hurst-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Hurst" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Hurst" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q11733216
+family-kaczor-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Kaczor" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Kaczor" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q37236382
+family-maschal-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Maschal" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Maschal" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q37498189
+family-tarrio-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Tarrio" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Tarrio" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q37321537
+family-thumann-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Thumann" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Thumann" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q87183800
+family-wawra-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Wawra" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Wawra" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q37448764
+family-wollitz-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Wollitz" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Wollitz" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q64027261
+family-yunupingu-reviewed := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Yunupingu" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Yunupingu" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; Separable verbs. The split realization of wiedergut- has two
+;;; orthographic tokens but selects just one particle position.
+wiedergut-sp_-vc := prefix-le &
+ [ MORPH.LIST.FIRST.STEM < "wieder", "gut" >,
+   SYNSEM.LKEYS [ KEYFORM wiedergut-sp-form, KEYREL "_wiedergut_x_sel_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ],
+                  [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+wiedergutmachen-tr := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "mach" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, --VCOMPFORM wiedergut-sp-form,
+                  --VCOMPKEY "_wiedergut_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_wiedergut+machen_v_n-a-haben_rel",
+                  KEYSORT action_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ranmuessen-i := intrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "müss" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --VCOMPFORM ran-sp-form,
+                  --VCOMPKEY "_ran_x_sel_rel", KEYFORM haben-auxf,
+                  KEYREL "_ran+müssen_v_n-haben_rel", KEYSORT situation,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+segnen-tr := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "segn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_segnen_v_n-a-haben_rel", KEYSORT action_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+segnen-activity := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "segn" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_segnen_v_n-haben_rel",
+                  KEYSORT action_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Compound nominalization of the syntactic group alt werden.
+altwerden-event := deverbal-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Altwerden" >,
+   SYNSEM.LKEYS [ --SUBJOPT +, ALTKEYREL "_altwerden_n_rel", KEYAGR c-s-n,
+                  KEYSORT situation, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aelterwerden-event := deverbal-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Älterwerden" >,
+   SYNSEM.LKEYS [ --SUBJOPT +, ALTKEYREL "_älterwerden_n_rel", KEYAGR c-s-n,
+                  KEYSORT situation, MCLASS nclass-1_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Personal names. Homographs with productive ordinary readings
+;;; require an independently licensed given name. Wikidata via
+;;; names.toolforge.org (CC0), or spelling directly attested below.
+
+;;; https://www.laz.wien/burschen/trainerinnen/
+family-blazanovic-attested := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Blazanovic" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Blazanovic" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://oberfuchshuber.de/about-me/
+family-oberfuchshuber-attested := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Oberfuchshuber" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Oberfuchshuber" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://noe.kdeoe.at/fachgruppen/polizei/
+family-gruemeyer-attested := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Grümeyer" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Grümeyer" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.tagesschau.de/ausland/asien/sinwar-portraet-100.html
+family-sinwar-attested := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sinwar" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Sinwar" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.deutschlandfunk.de/galant-60-prozent-aller-hamas-kaempfer-eliminiert-100.html
+given-joaw-attested := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Joaw" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYSORT human, KEYTAG "Joaw" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q37234201
+family-galant-attested := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Galant" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Galant" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q16290442
+family-kimber-component := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Kimber" >, SYNSEM.LKEYS.KEYTAG "Kimber" ].
+
+;;; https://www.wikidata.org/wiki/Q37260730
+family-basse-component := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Basse" >, SYNSEM.LKEYS.KEYTAG "Basse" ].
+
+;;; https://www.wikidata.org/wiki/Q16860371
+family-braune-component := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Braune" >, SYNSEM.LKEYS.KEYTAG "Braune" ].
+
+;;; https://www.wikidata.org/wiki/Q37448985
+family-tag-component := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Tag" >, SYNSEM.LKEYS.KEYTAG "Tag" ].
+
+;;; https://www.wikidata.org/wiki/Q6633271
+family-rota-attested := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Rota" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Rota" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q3941619
+given-rossella-attested := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Rossella" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT human, KEYTAG "Rossella" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; https://www.wikidata.org/wiki/Q27452576
+given-vassili-attested := single-person-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Vassili" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYSORT human, KEYTAG "Vassili" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; Alternations in independently attested valence frames. Shared
+;;; inflection does not identify the roles of distinct lexical senses.
+
+entziehen-deprivation := ditrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "entzieh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -,
+                  KEYREL "_entziehen_v_n-a-d-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aufhalten-benefactive := ditrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "halt" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -,
+                  --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+halten_v_n-a-d-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aufbauen-benefactive := ditrans-nerg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --OCOMPAGR d-n-g, --OCOMPOPT -,
+                  --VCOMPFORM auf-sp-form, --VCOMPKEY "_auf_x_sel_rel",
+                  KEYREL "_auf+bauen_v_n-a-d-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verbauen-install := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "verbau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, KEYFORM haben-auxf,
+                  KEYREL "_verbauen_v_n-a-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vergehen-refl-an := refl-pp-verb-le &
+ [ SYNSEM.LOC.CAT.AUXF haben-auxf ] &
+ [ MORPH.LIST.FIRST.STEM < "vergeh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --COMPAGR d-n-g, --OCOMPAGR a-n-g, --COMPFORM an-pform,
+                  KEYREL "_vergehen_v_n-an-refl-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kippen-change := intrans-erg-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE [ --STATE-OK -, --COP-OK - ] ] &
+ [ MORPH.LIST.FIRST.STEM < "kipp" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_kippen_v_n-sein_rel", KEYSORT situation,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+kommunizieren-activity := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "kommunizier" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf,
+                  KEYREL "_kommunizieren_v_n-haben_rel", KEYSORT communicat_sit,
+                  MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+muenden-in-location := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "münd" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --COMPAGR d-n-g, --COMPFORM in-pform, KEYFORM auxf,
+                  KEYREL "_münden_v_n-in_rel", KEYSORT position_sit,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aussehen-nach := np-pp-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "seh" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --COMPAGR d-n-g, --COMPFORM nach-pform, KEYFORM haben-auxf,
+                  --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                  KEYREL "_aus+sehen_v_n-nach-haben_rel", KEYSORT mental_sit,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+aussehen-nach-impersonal := expl-pp-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "seh" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --COMPAGR d-n-g, --COMPFORM nach-pform, KEYFORM haben-auxf,
+                  --VCOMPFORM aus-sp-form, --VCOMPKEY "_aus_x_sel_rel",
+                  KEYREL "_aus+sehen_v_nach-expl-haben_rel", KEYSORT situation,
+                  MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+unterstuetzen-bei := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "unterstütz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --COMPAGR d-n-g, --COMPFORM bei-pform, KEYFORM haben-auxf,
+                  KEYREL "_unterstützen_v_n-bei-haben_rel", KEYSORT action_sit,
+                  MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+anregen-zu := np-pp-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "reg" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, --COMPOPT -, --COMPAGR d-n-g, --COMPFORM zu-pform, KEYFORM haben-auxf,
+                  --VCOMPFORM an-sp-form, --VCOMPKEY "_an_x_sel_rel",
+                  KEYREL "_an+regen_v_n-zu-haben_rel", KEYSORT mental_sit,
+                  MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Properties in predicative, attributive and event-modifying use.
+
+resilient-adj-prd-press := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "resilient" >,
+   SYNSEM.LKEYS [ KEYREL "_resilient_a_rel", KEYSORT anything, MCLASS aclass-est-comp ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorentscheidend-adj-prd-press := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorentscheidend" >,
+   SYNSEM.LKEYS [ KEYREL "_vorentscheidend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorentscheidend-adj-non-prd-press := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vorentscheidend" >,
+   SYNSEM.LKEYS [ KEYREL "_vorentscheidend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+vorentscheidend-intersect-adv-press := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "vorentscheidend" >,
+   SYNSEM.LKEYS [ KEYREL "_vorentscheidend_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ambientartig-adj-prd-press := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ambientartig" >,
+   SYNSEM.LKEYS [ KEYREL "_ambientartig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+ambientartig-adj-non-prd-press := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ambientartig" >,
+   SYNSEM.LKEYS [ KEYREL "_ambientartig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bodenvernichtend-adj-prd-press := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bodenvernichtend" >,
+   SYNSEM.LKEYS [ KEYREL "_bodenvernichtend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+bodenvernichtend-adj-non-prd-press := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bodenvernichtend" >,
+   SYNSEM.LKEYS [ KEYREL "_bodenvernichtend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+hyphen-adj-non-prd := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bindestrichadjektiv" >,
+   SYNSEM.LKEYS [ KEYREL #pred, KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +PRED #pred, +CLASS bound_adjective ] > ].
+
+hyphen-adj-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "bindestrichadjektiv" >,
+   SYNSEM.LKEYS [ KEYREL #pred, KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +PRED #pred, +CLASS bound_adjective ] > ].
+
+;;; Conventional designations. Inflection and article requirements
+;;; belong to the individual name. Hyphen pieces share a token onset.
+
+;;; https://www.help-ev.de/ueber-help/
+designation-help := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Help" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Help" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.voxespana.es/espana/que-es-vox
+designation-vox := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Vox" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Vox" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://de.wikipedia.org/wiki/Luftschacht
+designation-luftschacht := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Luftschacht" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Luftschacht" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.orcaiberica.org/en
+designation-gt-atlantic-orca := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "GT", "Atlantic", "Orca" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "GT Atlantic Orca" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+upper ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.wildes-holz.de/
+designation-wildes-holz := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wildes", "Holz" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Wildes Holz" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://vpf.vn/team/hoang-anh-gia-lai/
+designation-hoàng-anh-gia-lai := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hoàng", "Anh", "Gia", "Lai" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Hoàng Anh Gia Lai" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.sihf.ch/de/game-center/club/teams/103138
+designation-fribourg-gottéron := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Fribourg-", "Gottéron" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "Fribourg-Gottéron" ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.bild.de/?edition=starter
+designation-bild := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "BILD" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "BILD" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+upper ] > ].
+
+;;; https://www.blackforest-panthers.com/
+designation-panthers-schwenningen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Panthers", "Schwenningen" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g, KEYSORT institution, KEYTAG "Panthers Schwenningen" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.zentralratderjuden.de/der-zentralrat/institutionen/jsud/
+designation-jüdische-studierendenunion-deutschland := proper-noun-det-le &
+ [ MORPH.LIST.FIRST.STEM < "Jüdische", "Studierendenunion", "Deutschland" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "Jüdische Studierendenunion Deutschland" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.dsn.gv.at/
+designation-direktion-staatsschutz-und-nachrichtendienst := proper-noun-det-le &
+ [ MORPH.LIST.FIRST.STEM < "Direktion", "Staatsschutz", "und", "Nachrichtendienst" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "Direktion Staatsschutz und Nachrichtendienst" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE non_capitalized+lower ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://fls.sysu.edu.cn/ger/
+designation-sun-yat-sen-universität := proper-noun-det-le &
+ [ MORPH.LIST.FIRST.STEM < "Sun", "Yat-", "sen", "Universität" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT institution, KEYTAG "Sun Yat-sen Universität" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start1, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start1, +TRAIT native_trait, +CLASS.+CASE non_capitalized+lower ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://creations.mattel.com/de-de/products/uno-42003
+designation-uno := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Uno" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT abstract, KEYTAG "Uno" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.itnews.com.au/news/this-brain-implant-helps-people-with-neurological-disorders-use-their-phone-601101
+designation-synchron-switch := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Synchron", "Switch" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT abstract, KEYTAG "Synchron Switch" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://plus.rtl.de/genial-daneben-p_4598
+designation-genial-daneben := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Genial", "daneben" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT abstract, KEYTAG "Genial daneben" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE non_capitalized+lower ] > ].
+
+;;; https://www.bundespatentgericht.de/SharedDocs/Entscheidungen/DE/2024/28044-18_18102024.pdf?__blob=publicationFile&v=2#page=14
+designation-gran-turismo-injektion := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gran", "Turismo", "Injektion" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT abstract, KEYTAG "Gran Turismo Injektion" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.katholisch.de/lexikon/1206-lichtmess
+designation-mariä-lichtmess := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mariä", "Lichtmess" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT time, KEYTAG "Mariä Lichtmess" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.duden.de/sprachwissen/sprachratgeber/Die-Herkunft-von-Hase
+designation-meister-lampe := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Meister", "Lampe" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYSORT human, KEYTAG "Meister Lampe" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.versmold.de/de-wAssets/docs/rathaus-online/Satzungen/Hauptsatzung.pdf#page=1
+designation-versmold-loxten := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Versmold-", "Loxten" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Versmold-Loxten" ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.niederoesterreich.gv.at/noe/Bad_Fischau-Brunn.html
+designation-bad-fischau-brunn := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bad", "Fischau-", "Brunn" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bad Fischau-Brunn" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start1, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start1, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://en.wikipedia.org/wiki/Bercy
+designation-paris-bercy := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Paris-", "Bercy" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Paris-Bercy" ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.wathlinger-bote.de/data/wabo/2017/wathb_12_2017.pdf#page=8
+designation-rostalski := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Rostalski" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Rostalski" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://apnews.com/article/8e233ce7a9ec0b21e9e3cb94a60a901f
+designation-feijóo := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Feijóo" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Feijóo" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://people.equilar.com/bio/person/josh-wander--partners/28979742
+family-wander-component := bound-family-component-le &
+ [ MORPH.LIST.FIRST.STEM < "Wander" >, SYNSEM.LKEYS.KEYTAG "Wander" ].
+
+;;; Named entities with an internal nominal classifier and external article.
+
+;;; https://www.nass-arnsberg.de/?lang=de
+designation-freizeitbad-nass := proper-noun-det-le &
+ [ MORPH.LIST.FIRST.STEM < "Freizeitbad", "Nass" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT nongeo_location, KEYTAG "Freizeitbad Nass" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; https://www.seen.de/auensee-granschuetz/strandbad-auensee/
+designation-strandbad-auensee := proper-noun-det-le &
+ [ MORPH.LIST.FIRST.STEM < "Strandbad", "Auensee" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT nongeo_location, KEYTAG "Strandbad Auensee" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+;;; Alternate nonsingular forms. Tumoren continues to supply the dative.
+;;; https://www.duden.de/rechtschreibung/Tumor
+
+press-tumore := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Tumore" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR nga-p-m, KEYREL "_tumor_n_rel",
+                  KEYSORT object, MCLASS nclass-full-form ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-schleuder := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schleuder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_schleuder_n_rel",
+                  KEYSORT thing, MCLASS nclass-9 ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-blu-ray := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Blu-", "ray" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_blu-ray_n_rel",
+                  KEYSORT thing, MCLASS nclass-10 ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE non_capitalized+lower ] > ].
+
+press-drum-machine := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Drum-", "Machine" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_drum-machine_n_rel",
+                  KEYSORT thing, MCLASS nclass-10 ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-kurzzeit-parker := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kurzzeit-", "Parker" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_kurzzeit-parker_n_rel",
+                  KEYSORT human, MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-co-ausstoß := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "CO-", "Ausstoß" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m, KEYREL "_co-ausstoß_n_rel",
+                  KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized+upper ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-dfb-campus := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "DFB-", "Campus" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m, KEYREL "_dfb-campus_n_rel",
+                  KEYSORT nongeo_location, MCLASS nclass-invariant-sg ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized+upper ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-tüv-verband := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "TÜV-", "Verband" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m, KEYREL "_tüv-verband_n_rel",
+                  KEYSORT institution, MCLASS nclass-1_-u ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized+upper ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-spiegel-recherche := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "SPIEGEL-", "Recherche" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_spiegel-recherche_n_rel",
+                  KEYSORT situation, MCLASS nclass-9 ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized+upper ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-moldau-unterstützerkonferenz := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Moldau-", "Unterstützerkonferenz" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_moldau-unterstützerkonferenz_n_rel",
+                  KEYSORT situation, MCLASS nclass-9 ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+press-litigation-pr := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Litigation-", "PR" >,
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-s-f, KEYREL "_litigation-pr_n_rel",
+                  KEYSORT abstract, MCLASS nclass-full-form ],
+   TOKENS.+LIST < [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized ],
+                   [ +FROM #start0, +TRAIT native_trait, +CLASS.+CASE capitalized+upper ] > ].
+
+;;; A human title still requires independent evidence for its name.
+
+press-title-sozialist := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Sozialist" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYREL "_sozialist_n_rel",
+                  KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+press-title-sozialistin := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Sozialistin" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_sozialistin_n_rel",
+                  KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+press-title-wackelkandidat := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wackelkandidat" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYREL "_wackelkandidat_n_rel",
+                  KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+press-title-wackelkandidatin := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wackelkandidatin" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_wackelkandidatin_n_rel",
+                  KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+league-rheinlandligist := league-title-le &
+ [ MORPH.LIST.FIRST.STEM < "Rheinlandligist" >,
+   SYNSEM.LKEYS.KEYREL "_rheinlandligist_n_rel" ].
+
+modbar-adj-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "modbar" >,
+   SYNSEM.LKEYS [ KEYREL "_modbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+modbar-adj-non-prd := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "modbar" >,
+   SYNSEM.LKEYS [ KEYREL "_modbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verklinkert-adj-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verklinkert" >,
+   SYNSEM.LKEYS [ KEYREL "_verklinkert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+verklinkert-adj-non-prd := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "verklinkert" >,
+   SYNSEM.LKEYS [ KEYREL "_verklinkert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+
+;;; Productive spelling contrast inside established names and labels.
+designation-losteria := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "L'Osteria" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT institution, KEYTAG "L'Osteria" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS mixed_service_string ] > ].
+
+designation-neos-bare := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "NEOS" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g, KEYSORT institution, KEYTAG "NEOS" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+upper ] > ].

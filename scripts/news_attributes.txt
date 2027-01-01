@@ -18,6 +18,7 @@ anlassbezogen
 anrollend
 anrührend
 anschwellend
+ansprechend
 antiisraelisch
 approbiert
 arabischstämmig
@@ -33,6 +34,7 @@ ausgedient
 ausgefeilt
 ausgeschieden
 ausgetrocknet
+ausgewachsen
 auskuriert
 auskömmlich
 ausparkend
@@ -53,6 +55,7 @@ berufspraktisch
 bestplatziert
 bestückbar
 betreibbar
+bewährt
 biomedizinisch
 biopharmazeutisch
 blanchiert
@@ -107,6 +110,7 @@ enganliegend
 entlaufen
 entwürdigend
 ermittlungstaktisch
+ernannt
 ernährungsbedingt
 erodierend
 ersatzgeschwächt
@@ -169,6 +173,7 @@ grenzübergreifend
 großgewachsen
 grummelig
 habsburgisch
+halblink
 handsigniert
 hauswirtschaftlich
 hausärztlich
@@ -230,7 +235,9 @@ koksend
 kolonisiert
 koloriert
 komponiert
+konkurrierend
 konnotiert
+koscher
 kotiert
 krakelig
 krankgeschrieben
@@ -275,6 +282,7 @@ mitlaufend
 mitorganisiert
 mitregierend
 mittelhessisch
+motivierend
 männerdominiert
 nachwachsend
 nachwirkend
@@ -307,6 +315,7 @@ papiergebunden
 parkiert
 peitschend
 perlend
+pflegend
 planvoll
 praxisbezogen
 preisdämpfend
@@ -342,6 +351,7 @@ schadensträchtig
 schallend
 schauerartig
 schludrig
+schockierend
 schäumend
 seelsorgerlich
 sektiererisch
@@ -379,6 +389,7 @@ strombasiert
 strombetrieben
 ständerätlich
 supermassereich
+superschnell
 swingend
 systemkritisch
 südoststeirisch
@@ -420,11 +431,17 @@ unqualifiziert
 unsaniert
 untenstehend
 unternehmenskritisch
+unverschlossen
 unverwüstlich
 unwetterartig
 unzufriedenstellend
 uraufgeführt
+verbaut
+verbündet
+vereinigt
+vereint
 verfahrenstechnisch
+verirrt
 verkehrlich
 verkehrsberuhigend
 verkehrsrechtlich
@@ -434,6 +451,7 @@ verletzungsgeplagt
 vermietbar
 verregnet
 verunfallt
+verworren
 vielzitiert
 viergleisig
 vierstufig
@@ -443,10 +461,12 @@ volksverhetzend
 vollautomatisch
 vollautomatisiert
 vollbesetzt
+volltrunken
 vorbeiziehend
 vorberatend
 vordefiniert
 voreingestellt
+vorfahrtsberechtigt
 vorfrankiert
 vorhabenbezogen
 vorinstalliert

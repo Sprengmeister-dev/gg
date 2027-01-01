@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1340. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1341. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -78,6 +78,9 @@ import rate_phrases
 import interval_government
 import everyday_verbs
 import lexical_contrasts
+import reviewed_forms
+import reviewed_frames
+import press_lexemes
 import adjective_compounds
 import number_allomorphy
 import quantity_scope
@@ -402,6 +405,9 @@ def main():
     errors.extend(shared_extraction.run(parse, args.ace, args.image))
     errors.extend(everyday_verbs.run(parse, args.ace, args.image))
     errors.extend(lexical_contrasts.run(parse, args.ace, args.image))
+    errors.extend(press_lexemes.run(parse, args.ace, args.image))
+    errors.extend(reviewed_frames.run(parse, args.ace, args.image))
+    errors.extend(reviewed_forms.run(parse, args.ace, args.image))
     errors.extend(interval_government.run(parse, args.ace, args.image))
     errors.extend(rate_phrases.run(parse, args.ace, args.image))
     errors.extend(adjective_compounds.run(parse, args.ace, args.image))
@@ -576,6 +582,9 @@ def main():
     print(f"Passed {len(shared_extraction.SENTENCES)} shared extraction cases.")
     print(f"Passed {len(everyday_verbs.SENTENCES)} everyday verb cases.")
     print(f"Passed {len(lexical_contrasts.SENTENCES)} lexical contrasts.")
+    print(f"Passed {len(press_lexemes.SENTENCES)} press lexemes.")
+    print(f"Passed {len(reviewed_frames.SENTENCES)} reviewed valence and adjective cases.")
+    print(f"Passed {len(reviewed_forms.SENTENCES)} reviewed forms.")
     print(f"Passed {len(interval_government.SENTENCES)} interval and PP cases.")
     print(f"Passed {len(rate_phrases.SENTENCES)} rate phrases cases.")
     print(f"Passed {len(adjective_compounds.SENTENCES)} compound properties cases.")

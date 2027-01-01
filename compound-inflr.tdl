@@ -2,6 +2,18 @@
 ;;; Licensed combining forms of left constituents. The suffix (head)
 ;;; is supplied by GG at parse time. See docs/compounds.md.
 
+nn-keramik_infl_rule :=
+%prefix (* keramik)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_keramik_n_rel" ].
+
+nn-ski_infl_rule :=
+%prefix (* ski)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ski_n_rel" ].
+
+nn-schi_infl_rule :=
+%prefix (* schi)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ski_n_rel" ].
+
 nn-abfahrts_infl_rule :=
 %prefix (* abfahrts)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_abfahrt_n_rel" ].

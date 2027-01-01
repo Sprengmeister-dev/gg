@@ -229,6 +229,10 @@ def adjective(w,tags,forms,examples):
     cls = "aclass-st" if comp == {w+"er"} and sup == {"am "+w+"sten"} else "aclass_-u_-s"
     if comp == {w+"er"} and sup and "am "+w+"sten" in sup:
         cls = "aclass-st"
+    # Productive epenthetic -e- only with both independently supplied
+    # degree forms. Keep competing and stem-changing paradigms separate.
+    if w.endswith(tuple("dtsßxz")) and comp == {w+"er"} and sup == {"am "+w+"esten"}:
+        cls = "aclass-est-comp"
     if w.endswith(("arm", "stark", "schwach")):
         stem = w[::-1].replace("a", "ä", 1)[::-1]
         if comp == {stem+"er"} and sup == {"am "+stem+"sten"}:
@@ -389,6 +393,7 @@ def summarize():
 
 # Reviewed ingredient readings. Keep the crop and plant senses separate.
 SPICE_SUBSTANCES = {
+    ("Maisstärke", "_maisstärke_n_rel"),
     ("Curcuma", "_curcuma-w2d80a2cf00_n_rel"),
     ("Kreuzkümmel", "_kreuzkümmel-w005e5eafc9_n_rel"),
     ("Paprikapulver", "_paprikapulver_n_rel"),
@@ -589,6 +594,10 @@ def generate(ace, image, covered=None):
         is_noun = pos == "noun" or (pos=="abbrev" and "noun" in labels)
         gender = [GENDERS[t] for t in labels if t in GENDERS]
         if is_noun:
+            # Reviewed head gender. The source paradigm (Eckbälle,
+            # Eckbällen) is correct, the imported gender tag is not.
+            if w == "Eckball":
+                gender = ["m"]
             # GG's gender unions express free variation without multiplying
             # plural readings. Never merge conflicting inflection tables.
             if len(gender)>1 and not any(set(t).intersection(GENDERS) for _,t,_ in forms):
@@ -803,6 +812,9 @@ def generate(ace, image, covered=None):
                         "KEYSORT anything", "KEYSORT time") for key in keys]
                 if (w, pred) in abstracts and typ in ("count-noun-le", "dict-singular-noun-le"):
                     entry_type = "abstract-common-noun-le"
+                    keys = [key.replace("--SUBJOPT -", "--SUBJOPT +") for key in keys]
+                if w == "Düsternis" and pred == "_düsternis-wa1d0e33caa_n_rel" and typ == "count-noun-le":
+                    entry_type = "quantity-alternating-noun-le"
                     keys = [key.replace("--SUBJOPT -", "--SUBJOPT +") for key in keys]
                 if (w, pred) in SPICE_SUBSTANCES and typ == "count-noun-le":
                     entry_type = "mass-noun-le"

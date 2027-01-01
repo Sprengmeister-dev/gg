@@ -140,6 +140,8 @@ Spitzenkandidat Spitzenkandidatin Unternehmenschef Unternehmenschefin
 # lexical classes, not a conversion of human nouns into titles. The
 # combining rule still requires an independently licensed person's name.
 PRESS_ROLES = """
+Grundschulleiter Grundschulleiterin Schulleiter Schulleiterin
+Dschungelcamper Dschungelcamperin Debütant Debütantin Star
 Keeper Keeperin Torjäger Torjägerin Torschütze Torschützin
 Teamkollege Teamkollegin Kollege Kollegin Amtskollege Amtskollegin
 Parteikollege Parteikollegin Fraktionskollege Fraktionskollegin

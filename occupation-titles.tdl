@@ -1537,6 +1537,18 @@ occupation-comedian := title-noun-le &
                    KEYSORT human, MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
+occupation-debuetant := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Debütant" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYREL "_debütant_n_rel",
+                   KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+occupation-debuetantin := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Debütantin" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_debütantin_n_rel",
+                   KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
 occupation-defensivspieler := title-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Defensivspieler" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYREL "_defensivspieler_n_rel",
@@ -1678,6 +1690,18 @@ occupation-drehbuchautor := title-noun-le &
 occupation-drehbuchautorin := title-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Drehbuchautorin" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_drehbuchautorin_n_rel",
+                   KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+occupation-dschungelcamper := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Dschungelcamper" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYREL "_dschungelcamper_n_rel",
+                   KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+occupation-dschungelcamperin := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Dschungelcamperin" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_dschungelcamperin_n_rel",
                    KEYSORT human, MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -2926,6 +2950,18 @@ occupation-grabungsleiter := title-noun-le &
 occupation-grabungsleiterin := title-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Grabungsleiterin" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_grabungsleiterin_n_rel",
+                   KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+occupation-grundschulleiter := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Grundschulleiter" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYREL "_grundschulleiter_n_rel",
+                   KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+occupation-grundschulleiterin := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Grundschulleiterin" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_grundschulleiterin_n_rel",
                    KEYSORT human, MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -7900,6 +7936,12 @@ occupation-standortleiter := title-noun-le &
 occupation-standortleiterin := title-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Standortleiterin" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_standortleiterin_n_rel",
+                   KEYSORT human, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+occupation-star := title-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Star" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYREL "_star_n_rel",
                    KEYSORT human, MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 

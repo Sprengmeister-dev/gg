@@ -1,5 +1,14 @@
 # Changelog
 
+## GG 1341 · 2027-01-01
+
+Allow independent verb complexes in clauses joined by a comma or
+semicolon. Expand adjective comparison, verb frames, nominal
+inflection, compounds, names and measures. The [QF2 development
+build](docs/news-syntax.md#stand-qf2-am-1-januar-2027) covered
+2,768 of 5,000 Leipzig development sentences (55.36%).
+Independent changes by Nicolai Kilian.
+
 ## GG 1340 · 2027-01-01
 
 Allow a complete sentence to begin or end a longer quotation. Keep

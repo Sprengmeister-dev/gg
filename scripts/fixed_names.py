@@ -14,11 +14,33 @@ else:
     from news_family_names import NEWS, ROOT, training, verify
 
 TARGET = ROOT / 'fixed-names.tdl'
+# Where the general news sample is sparse, a published name from the
+# organisation or a public register supplies direct spelling evidence.
+SOURCES = {
+    'Viva con Agua': 'https://vivaconagua.org/impressum',
+    'Tishman Speyer': 'https://www.tishmanspeyer.com/global-offices',
+    'Bethesda Game Studios': 'https://bethesda.net/en-US/news/a-note-from-bethesda-game-studios',
+    'Great Wall Motor': 'https://www.gwm-global.com/aboutGWM/',
+    'Škoda Auto': 'https://cdn.skoda-storyboard.com/2026/03/Skoda_Auto-Annual_Report-2025_EN_e4de3be2.pdf',
+    'AB InBev': 'https://www.ab-inbev.de/unternehmen',
+    'RX Global': 'https://rxglobal.com/',
+    'Special Olympics Deutschland': 'https://specialolympics.de/ueber-uns/organisation',
+    'HSG Hunsrück': 'https://www.hsg-hunsrueck.de/',
+    'RW Überacker': 'https://www.fussball.de/verein/sv-rot-weiss-ueberacker-bayern/-/id/00ES8GNHLS00000DVV0AG08LVUPGND5I',
+    'Loch Ness': 'https://www.visitscotland.com/things-to-do/nature-outdoors/lochs/ness',
+    'Schwanden': 'https://www.glarus-sued.ch/portraet/doerfer/schwanden.html/3763',
+    'Gemini': 'https://gemini.google.com/',
+    'Fortuna': 'https://datencenter.dfb.de/vereine/duesseldorfer-turn-und-sportverein-fortuna-1895-e-v',
+}
 # The determiner belongs to the noun phrase, not the stored spelling.
 # Bare forms have no internal article. Retain the article requirement
 # of a foreign name such as die Wall Street also after a preposition.
 NAMES = {
     ('bare', 'c-s-n', 'institution'): (
+        'Viva con Agua', 'Tishman Speyer', 'Bethesda Game Studios', 'Great Wall Motor',
+        'Škoda Auto', 'AB InBev', 'RX Global', 'Special Olympics Deutschland',
+        'RW Überacker', 'Fortuna',
+        'Extinction Rebellion', 'SOS Méditerranée', 'Lufthansa Cargo', 'Barrick Gold', 'Team Kärnten', 'Legia Warschau', 'EWE',
         'Activision', 'Blizzard', 'Boeing', 'Ducati', 'Evonik', 'Foxconn',
         'Kia', 'Klarna', 'Mozilla', 'Nestlé', 'Prada', 'Reuters', 'Rewe',
         'Richemont', 'Signa', 'Suzuki', 'Tchibo', 'Tesla', 'Ubisoft', 'Xiaomi',
@@ -33,8 +55,12 @@ NAMES = {
         'Black Lives Matter', 'Zeit Online'),
     ('bare', 'c-p-g', 'institution'): ('Ärzte ohne Grenzen', 'Reporter ohne Grenzen'),
     ('bare', 'c-s-n', 'situation'): ('Rock am Ring', 'Rock im Park'),
-    ('bare', 'c-s-n', 'geo_location'): ('Costa Rica', 'Le Mans'),
-    ('bare', 'c-s-n', 'abstract'): ('Apple TV+',
+    ('bare', 'c-s-n', 'geo_location'): (
+        'Schwanden', 'Loch Ness', 'Harth Pöllnitz', 'Bad Godesberg',
+        'Costa Rica', 'Le Mans'),
+    ('bare', 'c-s-n', 'abstract'): (
+        'Gemini', 'Gran Turismo', 'Echo Show', 'Top Gun',
+        'Apple TV+',
         'Disney Plus', 'Disney+', 'RTL+', 'WhatsApp', 'Discord', 'Instagram',
         'Pinterest', 'Telegram', 'Tiktok', 'Twitch', 'Elden Ring', 'Breaking Bad', 'Google Maps',
         'Social Media', 'Open Source', 'Big Data', 'Google Play', 'Google Chrome',
@@ -42,6 +68,7 @@ NAMES = {
         'The Last of Us', 'House of the Dragon', 'Game of Thrones', 'Star Wars', 'Star Trek'),
     ('firm', 'c-s-f', 'institution'): ('Credit Suisse', 'DZ Bank', 'Ford Motor Company'),
     ('article', 'c-s-f', 'institution'): (
+        'Autobahn GmbH', 'HSG Hunsrück', 'Royal Mail', 'HSG Wetzlar', 'FH Campus Wien', 'SPORT BILD', 'BILD',
         'Stiftung Warentest', 'Federal Reserve', 'IG Metall', 'Daily Mail',
         'New York Times', 'Financial Times', 'Washington Post', 'Welt am Sonntag',
         'Berliner Zeitung', 'Berliner Morgenpost', 'Bank of England', 'Bank of Japan',
@@ -50,6 +77,7 @@ NAMES = {
         'National Hockey League'),
     ('article', 'c-s-f', 'geo_location'): ('Wall Street', 'Downing Street', 'Bundesrepublik Deutschland'),
     ('article', 'c-s-f', 'situation'): (
+        'Serie A', 'Major League Soccer',
         'Champions League', 'Europa League', 'Conference League', 'Nations League',
         'Premier League', 'Super League', 'UEFA Champions League', 'UEFA Europa League',
         'Champions Hockey League', 'Euro League', 'Tour de France', 'Tour de Suisse', 'Copa América'),
@@ -62,7 +90,9 @@ NAMES = {
     ('article', 'c-s-n', 'geo_location'): ('Silicon Valley', 'World Trade Center'),
     ('article', 'c-p-g', 'situation'): (
         'Australian Open', 'US Open', 'French Open', 'Special Olympics', 'German Open'),
-    ('article', 'c-p-g', 'institution'): ('Wiener Linien', 'Rolling Stones',
+    ('article', 'c-p-g', 'institution'): (
+        'NEOS', 'Brooklyn Nets', 'Krefeld Pinguine',
+        'Wiener Linien', 'Rolling Stones',
         'New England Patriots', 'Green Bay Packers', 'Chicago Bears', 'Los Angeles Rams',
         'Kansas City Chiefs', 'New York Rangers'),
 }
@@ -78,7 +108,7 @@ def evidence(texts):
         for name in group:
             names.setdefault(name.split()[0], []).append(
                 (name, re.compile(re.escape(name) + r'(?![+\w-])')))
-    onset = re.compile(r'(?<![\w-])[A-ZÄÖÜ][^\W\d_]*[+]?')
+    onset = re.compile(r'(?<![\w-])[^\W\d_][^\W\d_]*[+]?')
     seen = set()
     counts = Counter()
     for text in texts:
@@ -91,7 +121,7 @@ def evidence(texts):
 
 
 def spelling(token):
-    if token == 'WhatsApp':
+    if token in ('WhatsApp', 'InBev', 'GmbH'):
         return 'capitalized+irregular'
     if token.islower():
         return 'non_capitalized+lower'
@@ -106,7 +136,7 @@ def trait(token):
     case = spelling(token)
     if token.endswith('+'):
         slot = '+CLASS plus_label_upper' if token.isupper() else '+CLASS plus_label_title'
-    elif token == 'WhatsApp':
+    elif token in ('WhatsApp', 'InBev'):
         slot = '+CLASS mixed_service_string'
     else:
         slot = '+CLASS.+CASE ' + case
@@ -139,7 +169,7 @@ if __name__ == '__main__':
     args = parser.parse_args()
     verify(args.archive, NEWS)
     observations = evidence(training(args.archive))
-    missing = [s for group in NAMES.values() for s in group if observations[s] < 3]
+    missing = [s for group in NAMES.values() for s in group if observations[s] < 3 and s not in SOURCES]
     if missing:
         parser.error('Check training attestations for '+', '.join(missing))
     updated = '\n'.join(render())+'\n'
@@ -147,4 +177,4 @@ if __name__ == '__main__':
         TARGET.write_text(updated, encoding='utf8')
     elif TARGET.read_text(encoding='utf8') != updated:
         parser.error('Regenerate with --write')
-    print(len(observations), 'independently attested designations')
+    print(sum(map(len, NAMES.values())), 'reviewed designations including', len(SOURCES), 'documented names')

@@ -10767,14 +10767,14 @@ aktuell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "aktuell" >,
    SYNSEM.LKEYS [ KEYREL "_aktuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 aktuell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "aktuell" >,
    SYNSEM.LKEYS [ KEYREL "_aktuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 aktuelles-n := count-noun-le &
@@ -54736,10 +54736,10 @@ beobachten-v13 := actor-nonresult-le &
 beobachter-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Beobachter" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-s-m,
+                    KEYAGR c-n-m,
                     KEYREL "_beobachter_n_rel",
                     KEYSORT human,
-                    MCLASS nclass-3 ],
+                    MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
 beobachtergruppe-n := count-noun-le &
@@ -67850,14 +67850,14 @@ essenziell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "essenziell" >,
    SYNSEM.LKEYS [ KEYREL "_essenziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 essenziell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "essenziell" >,
    SYNSEM.LKEYS [ KEYREL "_essenziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 
@@ -75104,9 +75104,9 @@ buerokratie-n := quantity-alternating-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-buerokratieabbau-n := count-noun-le &
+buerokratieabbau-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bürokratieabbau" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_bürokratieabbau_n_rel",
                     KEYSORT move_act_poly,
@@ -84278,7 +84278,7 @@ cordoba-ne := proper-noun-le &
                     KEYTAG "Cordoba" ],
    TOKENS.+LIST *native-trait-list* ].
 
-cordula-ne := proper-noun-name-le &
+cordula-ne := single-person-name-le &
  [ MORPH.LIST.FIRST.STEM < "Cordula" >,
    SYNSEM.LKEYS [ KEYAGR c-n-f,
                     KEYSORT human,
@@ -116166,9 +116166,9 @@ engbersen-ne := proper-noun-le &
                     KEYTAG "Engbersen" ],
    TOKENS.+LIST *native-trait-list* ].
 
-enge-n := count-noun-le &
+enge-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Enge" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_enge_n_rel",
                     KEYSORT anything,
@@ -127763,8 +127763,8 @@ esslinger-unflex-att := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Esslinger" >,
    SYNSEM.LKEYS.KEYREL "_Esslinger_a_rel" ].
 
-essloeffel-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Esslöffel" >,
+essloeffel-n := physical-mass-unit-le &
+ [ SYNSEM.--MEASURE-BOUND -, MORPH.LIST.FIRST.STEM < "Esslöffel" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_esslöffel_n_rel",
@@ -130429,14 +130429,14 @@ experimentell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "experimentell" >,
    SYNSEM.LKEYS [ KEYREL "_experimentell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 experimentell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "experimentell" >,
    SYNSEM.LKEYS [ KEYREL "_experimentell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 experimentieren-mit-v-3362 := np-pp-verb-le &
@@ -191482,7 +191482,7 @@ hell-adjd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "hell" >,
    SYNSEM.LKEYS [ KEYREL "_hell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 hell-adv := intersect-adv-le &
@@ -191495,7 +191495,7 @@ hell-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "hell" >,
    SYNSEM.LKEYS [ KEYREL "_hell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 hella-ne := single-person-name-le &
@@ -207139,14 +207139,14 @@ individuell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "individuell" >,
    SYNSEM.LKEYS [ KEYREL "_individuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 individuell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "individuell" >,
    SYNSEM.LKEYS [ KEYREL "_individuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 individuum-n := count-noun-le &
@@ -210147,14 +210147,14 @@ inoffiziell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "inoffiziell" >,
    SYNSEM.LKEYS [ KEYREL "_inoffiziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 inoffiziell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "inoffiziell" >,
    SYNSEM.LKEYS [ KEYREL "_inoffiziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 input-n := count-noun-le &
@@ -211187,14 +211187,14 @@ intellektuell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "intellektuell" >,
    SYNSEM.LKEYS [ KEYREL "_intellektuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 intellektuell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "intellektuell" >,
    SYNSEM.LKEYS [ KEYREL "_intellektuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 intellektuellenzirkel-n := count-noun-le &
@@ -227926,6 +227926,7 @@ kioto-n := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 kippen-v := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--COP-OK - ] &
  [ MORPH.LIST.FIRST.STEM < "kipp" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -238106,7 +238107,7 @@ konventionell-adjd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "konventionell" >,
    SYNSEM.LKEYS [ KEYREL "_konventionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 konventionell-adv := intersect-adv-le &
@@ -238119,7 +238120,7 @@ konventionell-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "konventionell" >,
    SYNSEM.LKEYS [ KEYREL "_konventionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 konvergenz-n := count-noun-le &
@@ -245471,7 +245472,7 @@ kulturell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "kulturell" >,
    SYNSEM.LKEYS [ KEYREL "__a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 kulturfoerderung-n := count-noun-le &
@@ -261665,8 +261666,8 @@ loeb-ne := proper-noun-name-le &
                     KEYTAG "Löb" ],
    TOKENS.+LIST *native-trait-list* ].
 
-loeffel-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Löffel" >,
+loeffel-n := physical-mass-unit-le &
+ [ SYNSEM.--MEASURE-BOUND -, MORPH.LIST.FIRST.STEM < "Löffel" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_löffel_n_rel",
@@ -286905,8 +286906,8 @@ muenden-in-v-5227 := np-pp-verb-le &
                     --COMPFORM in-pform,
                     --COMPOPT -,
                     --SUBJOPT -,
-                    KEYFORM haben-auxf,
-                    KEYREL "_münden_v_n-in-haben_rel",
+                    KEYFORM auxf,
+                    KEYREL "_münden_v_n-in_rel",
                     KEYSORT position_sit,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
@@ -304911,14 +304912,14 @@ offiziell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "offiziell" >,
    SYNSEM.LKEYS [ KEYREL "_offiziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 offiziell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "offiziell" >,
    SYNSEM.LKEYS [ KEYREL "_offiziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 offizier-n := count-noun-le &
@@ -326552,7 +326553,7 @@ prinzipiell-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "prinzipiell" >,
    SYNSEM.LKEYS [ KEYREL "_prinzipiell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 prinzipiell-scopal := scopal-adv-le &
@@ -328358,7 +328359,7 @@ professionell-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "professionell" >,
    SYNSEM.LKEYS [ KEYREL "_professionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 professionell-isect := intersect-adv-le &
@@ -328371,7 +328372,7 @@ professionell-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "professionell" >,
    SYNSEM.LKEYS [ KEYREL "_professionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 professor-n := role-noun-le &
@@ -330086,14 +330087,14 @@ provinziell-adjd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "provinziell" >,
    SYNSEM.LKEYS [ KEYREL "_provinziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 provinziell-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "provinziell" >,
    SYNSEM.LKEYS [ KEYREL "_provinziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 provinzminister-n := count-noun-le &
@@ -342681,13 +342682,13 @@ reinpacken-i-v13 := trans-nerg-str-particle-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 reinpassen-i-vvfin := intrans-nerg-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "passen" >,
+ [ MORPH.LIST.FIRST.STEM < "pass" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     --VCOMPFORM rein-sp-form,
                     --VCOMPKEY "_rein_x_sel_rel",
                     KEYFORM haben-auxf,
                     KEYREL "_rein+passen_v_n-haben_rel",
-                    KEYSORT mental_sit,
+                    KEYSORT situation,
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -365383,14 +365384,14 @@ schnell-adjd-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "schnell" >,
    SYNSEM.LKEYS [ KEYREL "_schnell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 schnell-adjd-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "schnell" >,
    SYNSEM.LKEYS [ KEYREL "_schnell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 schnellbahnstrecke-n := count-noun-le &
@@ -376491,14 +376492,14 @@ sexuell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "sexuell" >,
    SYNSEM.LKEYS [ KEYREL "_sexuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 sexuell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "sexuell" >,
    SYNSEM.LKEYS [ KEYREL "_sexuell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 seychellen-n := proper-noun-det-le &
@@ -387944,14 +387945,14 @@ speziell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "speziell" >,
    SYNSEM.LKEYS [ KEYREL "_speziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 speziell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "speziell" >,
    SYNSEM.LKEYS [ KEYREL "_speziell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 spezies-n := count-noun-le &
@@ -411219,8 +411220,8 @@ teeflasche-n := count-noun-le &
                     KEYSORT anything ],
    TOKENS.+LIST *native-trait-list* ].
 
-teeloeffel-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Teelöffel" >,
+teeloeffel-n := physical-mass-unit-le &
+ [ SYNSEM.--MEASURE-BOUND -, MORPH.LIST.FIRST.STEM < "Teelöffel" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-m,
                     KEYREL "_teelöffel_n_rel",
@@ -419027,14 +419028,14 @@ traditionell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "traditionell" >,
    SYNSEM.LKEYS [ KEYREL "_traditionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 traditionell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "traditionell" >,
    SYNSEM.LKEYS [ KEYREL "_traditionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 traditionsbetrieb-n := count-noun-le &
@@ -436717,14 +436718,14 @@ unkonventionell-isect-att := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "unkonventionell" >,
    SYNSEM.LKEYS [ KEYREL "_unkonventionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 unkonventionell-isect-prd := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "unkonventionell" >,
    SYNSEM.LKEYS [ KEYREL "_unkonventionell_a_rel",
                     KEYSORT anything,
-                    MCLASS aclass_-u ],
+                    MCLASS aclass-st-comp ],
    TOKENS.+LIST *native-trait-list* ].
 
 unkonzentriert-isect := intersect-adv-le &
@@ -459521,11 +459522,10 @@ veruebeln-ditr := ditrans-nerg-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-verungluecken-f-v1 := intrans-nerg-verb-le &
+verungluecken-f-v1 := intrans-erg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "verunglück" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYFORM haben-auxf,
-                    KEYREL "_verunglücken_v_n-haben_rel",
+                    KEYREL "_verunglücken_v_n-sein_rel",
                     KEYSORT situation,
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
@@ -479390,7 +479390,7 @@ werkstaette-n := count-noun-le &
 werkstatt-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Werkstatt" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-f,
+                    KEYAGR c-s-f,
                     KEYREL "_werkstatt_n_rel",
                     KEYSORT ilcp_human_poly,
                     MCLASS nclass-9 ],

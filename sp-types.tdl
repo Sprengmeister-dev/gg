@@ -84,6 +84,7 @@ voll-sp-form := sp-form_+.
 zurecht-sp-form := sp-form_+.
 entlang-sp-form := sp-form_+.
 gut-sp-form := sp-form_+.
+wiedergut-sp-form := sp-form_+.
 leicht-sp-form := sp-form_+.
 nieder-sp-form := sp-form_+.
 offen-sp-form := sp-form_+.

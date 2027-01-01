@@ -14,6 +14,8 @@ PLACES = ['Ribnitz-Damgarten', 'Efringen-Kirchen', 'Bernkastel-Kues', 'Höhr-Gre
           'Bad Vilbel', 'Bad Oeynhausen', 'Bad Homburg', 'Bad Reichenhall',
           'Bad Kissingen', 'Bad Essen', 'Frankfurt am Main', 'Sankt Gallen',
           'Neustadt an der Weinstraße', 'Weil am Rhein', 'São Paulo', 'San Luis Potosí']
+PLACES.extend(('Dessau-Roßlau', 'Hamburg-Rahlstedt', 'Berlin-Mitte',
+               'Graz-Jakomini', 'Lübeck-Travemünde'))
 GOOD = {f'Er lebt in {name}.': (name, '_in_p_loc_rel', 'ARG2') for name in PLACES}
 GOOD.update({
     'New Yorks Straßen sind lang.': ('New York', 'poss_rel', 'ARG2'),
@@ -30,7 +32,9 @@ KEEP = ['Er kennt Frau Schutzbach.', 'Er lebt in mir.', 'Er lebt in ihr.',
         'Er ist in Peter verliebt.', 'Er sieht den Schneeberg.', 'Er kennt das Spielfeld.', 'Er kennt drei Schattendörfer.',
         'Er lebt im Bad.', 'Er kennt das Bad.', 'Er wohnt in der Schweiz.',
         'Er lebt in Wien.', 'Er fliegt nach New York.', 'New York ist schön.']
-OTHER = ['Er lebt in Ribnitz- Damgarten.', 'Er lebt in Ribnitz-damgarten.', 'Er lebt in ribnitz-Damgarten.',
+OTHER = ['Er lebt in Hamburg- Rahlstedt.', 'Er lebt in Hamburg-rahlstedt.',
+         'Er lebt in Berlin-Rahlstedt.', 'Er lebt in Dessau-Mitte.',
+         'Er lebt in Ribnitz- Damgarten.', 'Er lebt in Ribnitz-damgarten.', 'Er lebt in ribnitz-Damgarten.',
          'Er lebt in Ribnitz Damgarten.', 'Er lebt in Ribnitz, Damgarten.',
          'Er lebt in New, York.', 'Er lebt in San Berlin.', 'Er lebt in Las München.']
 SENTENCES = [*GOOD, *BAD, *KEEP, *OTHER]

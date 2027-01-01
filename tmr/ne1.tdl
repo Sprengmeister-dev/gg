@@ -36,6 +36,39 @@ numeric_compound_adjective_tmr := one_one_tmt &
               +TRAIT native_trait, +PRED "_${I1:+FORM:1}-${I1:+FORM:2}_a_rel",
               +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
 
+;;; Relational hyphen adjectives. Preserve the complete base in PRED.
+;;; The first member is restricted by the valence of the second.
+;;; Relational pro- and anti- with an overt hyphen.
+political_alignment_adjective_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^((?:pro|anti)-(?:palästinensisch|israelisch|amerikanisch|russisch|ukrainisch|europäisch|westlich|iranisch|chinesisch|türkisch|arabisch))((?:e[nsmr]?)?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "bindestrichadjektiv${I1:+FORM:2}", +CLASS bound_adjective,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}_a_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+bound_basis_adjective_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^((?:KI|IT|API|GPT|LLM|DNA|RNA|mRNA|DNA-Chip|Web|Cloud|Daten|Software|Video|Text|Internet|Blockchain|Computer|Sensor|Wasserstoff|Solar|Funk)-basiert)((?:e[nsmr]?)?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "bindestrichadjektiv${I1:+FORM:2}", +CLASS bound_adjective,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}_a_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+bound_leadership_adjective_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^((?:SPD|CDU|CSU|FDP|FPÖ|ÖVP|SPÖ|AfD|US|UN|EU|NATO)-geführt)((?:e[nsmr]?)?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "bindestrichadjektiv${I1:+FORM:2}", +CLASS bound_adjective,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}_a_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+bound_compatibility_adjective_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^((?:Spülmaschinen|Mikrowellen|Backofen|Outdoor|Alltags|Kinder|Familien|Anfänger|Winter|Sommer|Reise|Büro|Schul|Sport|Allergiker)-geeignet)((?:e[nsmr]?)?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "bindestrichadjektiv${I1:+FORM:2}", +CLASS bound_adjective,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}_a_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+bound_stance_adjective_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^((?:EU|US|USA|NATO|Bayern|China|Russland|Israel|Putin|Trump|Regierungs|System|Kapitalismus|Klima|Globalisierungs|Medien)-kritisch)((?:e[nsmr]?)?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "bindestrichadjektiv${I1:+FORM:2}", +CLASS bound_adjective,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}_a_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
 ;;; A substantivized age has adjectival declension.
 age_noun_tmr := one_one_tmt &
 [ +INPUT < [ +FORM ^([1-9][0-9]*)-Jährig(e[nsmr]?)$, +CLASS non_ne, +CARG #v ] >,

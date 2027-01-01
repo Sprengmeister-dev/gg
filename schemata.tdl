@@ -919,14 +919,14 @@ binary-coord :=
 
 ;;; A comma-linked subject continuation agrees with a preceding
 ;;; subject topic. Object gaps and overt changes of subject are free.
-recursive-ev-coord :=
- [ ARGS < [ RESTR-COLL.--TURN-EDGE #t ], [ RESTR-COLL.--TURN-EDGE #t ] > ] &
- [ ARGS < [ RESTR-COLL.--OVERT-SUBJECT #pn ], [ RESTR-COLL.--DROPPED-SUBJECT #pn ] > ] &
- [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--COLON-END - ] &
-		     recursive-ev-coord-punct-rule-type & 
-		     [SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE finite], 
-		      ARGS <[SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE finite]],
-			    [SYNSEM.LOC.CONT.HOOK.INDEX [E.TENSE finite]]>].
+recursive-ev-coord := finite-event-series &
+ [ SYNSEM.V2 v2,
+   ARGS < [ SYNSEM.LOC.CAT [ HEAD initial_+_fin-verb-head,
+                              SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ] ],
+          [ SYNSEM.LOC.CAT [ HEAD initial_+_fin-verb-head,
+                              SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ] ] > ].
+
+recursive-dependent-ev-coord := dependent-finite-series.
 
 recursive-ev-coord-no_tense :=
 			    recursive-ev-coord-punct-rule-type & 

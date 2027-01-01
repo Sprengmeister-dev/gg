@@ -1,7 +1,7 @@
 """Independent, exact spelling evidence for reviewed multiword designations."""
 import unittest
 
-from fixed_names import evidence, render, TARGET, spelling
+from fixed_names import NAMES, SOURCES, evidence, render, TARGET, spelling
 
 
 class FixedNames(unittest.TestCase):
@@ -23,6 +23,14 @@ class FixedNames(unittest.TestCase):
                 'WhatsApp', 'Whatsapp', 'Tesla und Boeing', 'Disney Plus und Disney+']
         self.assertEqual(evidence(rows), {'Boeing': 1, 'Tesla': 1, 'Apple TV+': 1,
                                           'WhatsApp': 2, 'Disney Plus': 1, 'Disney+': 1})
+
+    def test_documented_forms(self):
+        names = {n for group in NAMES.values() for n in group}
+        self.assertLessEqual(SOURCES.keys(), names)
+        self.assertTrue(all(x.startswith('https://') for x in SOURCES.values()))
+        self.assertEqual(evidence(['Bei Škoda Auto und AB InBev.', 'Er sieht AB Inbev.',
+                                   'Škoda Auto-Zulieferer', 'Die Autobahn GmbH.']),
+                         {'Škoda Auto': 1, 'AB InBev': 1, 'Autobahn GmbH': 1})
 
     def test_generated_source(self):
         self.assertEqual(TARGET.read_text(encoding='utf8'), '\n'.join(render())+'\n')

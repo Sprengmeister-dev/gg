@@ -1720,6 +1720,8 @@ bound-kauf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kauf-" >, SYNSEM.LKEYS.KEYREL "_kauf_n_rel" ].
 bound-kegel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kegel-" >, SYNSEM.LKEYS.KEYREL "_kegel_n_rel" ].
+bound-keramik := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "keramik-" >, SYNSEM.LKEYS.KEYREL "_keramik_n_rel" ].
 bound-kern := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "kern-" >, SYNSEM.LKEYS.KEYREL "_kern_n_rel" ].
 bound-kernkraft := bound-part-le &
@@ -2856,6 +2858,8 @@ bound-scheiben := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "scheiben-" >, SYNSEM.LKEYS.KEYREL "_scheibe_n_rel" ].
 bound-scheidungs := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "scheidungs-" >, SYNSEM.LKEYS.KEYREL "_scheidung_n_rel" ].
+bound-schi := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "schi-" >, SYNSEM.LKEYS.KEYREL "_ski_n_rel" ].
 bound-schicht := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "schicht-" >, SYNSEM.LKEYS.KEYREL "_schicht_n_rel" ].
 bound-schicksals := bound-part-le &

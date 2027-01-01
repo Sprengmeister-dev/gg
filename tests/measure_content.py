@@ -2,6 +2,10 @@
 from questions import linked
 
 MEASURES = {
+    'Er hat zwei Esslöffel Maisstärke.': ('esslöffel', 'maisstärke'),
+    'Er hat zwei Teelöffel Zucker.': ('teelöffel', 'zucker'),
+    'Er hat drei Löffel Zucker.': ('löffel', 'zucker'),
+    'Er hat einen Esslöffel Maisstärke.': ('esslöffel', 'maisstärke'),
     'Er hat ein Paar Schuhe.': ('paar', 'schuh'),
     'Er kauft zwei Paar Schuhe.': ('paar', 'schuh'),
     'Er kauft ein Paar rote Schuhe.': ('paar', 'schuh'),
@@ -46,6 +50,7 @@ INVALID = [
     'Er hat zwei Gläser Hoffnung.', 'Er hat zwei Liter Freiheit.',
     'Er hat ein Kilo Freiheit.', 'Er kauft ein Kilo Jugendhaft.',
     'Er zahlt drei, Millionen Bücher.', 'Er zahlt drei, Tausend Euro.',
+    'Er hat zwei Esslöffel Bücher.', 'Er hat drei Teelöffel Bücher.',
     'Er hat ein Buch Wasser.', 'Er hat ein Glas Bücher.', 'Er hat 20 Grad Kartoffeln.',
     'Er kauft zwei Flasche Wein.', 'Er hat ein Paar Wasser.', 'Er hat ein Paar Schuh.',
     'Er kauft ein Paar roten Schuhe.', 'Er hat 20 Kilo den Kartoffeln.',

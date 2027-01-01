@@ -2713,7 +2713,7 @@ temp-coordination-rule-type :=
 
 ; [nk] saturated-synsem vom zweiten Argument gelöscht, wg. "Er schlief, schlief und schlief." 
 
-recursive-ev-coord-rule-type := temp-coordination-rule-type &
+event-series-rule-type := temp-coordination-rule-type &
 				[ 
   synsem [ loc [ cat #cat,
 		 cont [hook [xarg #xarg, 
@@ -2752,8 +2752,8 @@ recursive-ev-coord-rule-type := temp-coordination-rule-type &
 	  ],
          [
            synsem [ 
-                  loc [ cat #cat,
-			cont [hook [xarg #xarg,
+                  loc [
+			cont [hook [
 				    index #rind,
 				    ltop #rh]],
                         adjunction #adj,
@@ -2767,9 +2767,29 @@ recursive-ev-coord-rule-type := temp-coordination-rule-type &
         >
   ].
 
+;;; Unsaturated predicates and modifiers must agree in category
+;;; and external argument. Independent clauses need only expose the
+;;; same finite clause interface, as in coord-comp-fin-v2.
+recursive-ev-coord-rule-type := event-series-rule-type &
+ [ SYNSEM.LOC [ CAT #cat, CONT.HOOK.XARG #x ],
+   ARGS.REST.FIRST.SYNSEM.LOC [ CAT #cat, CONT.HOOK.XARG #x ] ].
+
+event-series-punctuation := attach-left-comma-or-semicol-rule-type &
+ [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--COORD-SEP + ].
+
 recursive-ev-coord-punct-rule-type := recursive-ev-coord-rule-type &
-                                      [ ARGS.FIRST.SIGNPUNCT.RPUNCT.--COORD-SEP + ] &
-				      attach-left-comma-or-semicol-rule-type.
+ event-series-punctuation.
+
+finite-event-series := event-series-rule-type & event-series-punctuation &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.E.TENSE finite,
+   ARGS < [ SYNSEM.LOC.CONT.HOOK.INDEX.E.TENSE finite,
+            RESTR-COLL [ --TURN-EDGE #t, --OVERT-SUBJECT #pn ],
+            SIGNPUNCT.RPUNCT.--COLON-END - ],
+          [ SYNSEM.LOC.CONT.HOOK.INDEX.E.TENSE finite,
+            RESTR-COLL [ --TURN-EDGE #t, --DROPPED-SUBJECT #pn ] ] > ].
+
+dependent-finite-series := finite-event-series &
+ recursive-ev-coord-punct-rule-type & [ SYNSEM.V2 non_v2 ].
 
 recursive-nom-coord-rule-type :=
   temp-coordination-rule-type & [ 

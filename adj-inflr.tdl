@@ -158,6 +158,13 @@ ax-super_infl_rule :=
 				      ] >
 				      ].
 
+ax-super-est_infl_rule :=
+%suffix (t test) (d dest) (s sest) (ß ßest) (x xest) (z zest)
+  adj-super-inflr &
+  [ NEEDS-AFFIX +,
+    ARGS < [ LR.U -, MORPH <! [ HEAD amorph-head &
+                  [ CPR super, MCLASS aclass-est-comp ] ] !> ] > ].
+
 ax-super-alternant_infl_rule :=
 %suffix (!c !cest) (!i!c !i!cest) (cht chtest) (ckt cktest) (scht schtest) (kret kretest) (gut best) (größ größt)
 			 adj-super-inflr & 
