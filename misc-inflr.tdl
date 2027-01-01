@@ -116,7 +116,7 @@ dx-def-es_infl_rule :=
   ].
 
 dx-def-er_infl_rule :=
-%suffix (all aller) (d-det der) (dies dieser) (einig einiger) (etlich etlicher) (irgendwelch irgendwelcher) (jed jeder) (jeglich jeglicher) (jen jener) (letzt letzter) (vorig voriger) (kommend kommender) (vergangen vergangener) (manch mancher) (mehrer mehrerer) (hundert hunderter) (tausend tausender) (nächst nächster) (viel vieler) (welch welcher) (wieviel wievieler)
+%suffix (all aller) (d-det der) (dies dieser) (einig einiger) (etlich etlicher) (irgendwelch irgendwelcher) (jed jeder) (jeglich jeglicher) (jen jener) (letzt letzter) (vorig voriger) (kommend kommender) (vergangen vergangener) (manch mancher) (mehrer mehrerer) (dutzend dutzender) (hundert hunderter) (tausend tausender) (nächst nächster) (viel vieler) (welch welcher) (wieviel wievieler)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-er ] !>
          ] > 
@@ -130,14 +130,14 @@ DX-DEF-EM_infl_rule :=
   ].
 
 dx-def-e_infl_rule :=
-%suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (vorig vorige) (kommend kommende) (vergangen vergangene) (manch manche) (mehrer mehrere) (hundert hunderte) (tausend tausende) (nächst nächste) (viel viele) (welch welche) (wieviel wieviele)
+%suffix (all alle) (d-det die) (dies diese) (einig einige) (etlich etliche) (irgendwelch irgendwelche) (jed jede) (jeglich jegliche) (jen jene) (letzt letzte) (vorig vorige) (kommend kommende) (vergangen vergangene) (manch manche) (mehrer mehrere) (dutzend dutzende) (hundert hunderte) (tausend tausende) (nächst nächste) (viel viele) (welch welche) (wieviel wieviele)
   dx_infl_lrule & [SYNSEM.--CASE-CUE -, needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-e ] !>
          ] > 
   ].
 
 dx-def-en_infl_rule :=
-%suffix (all allen) (d-det den) (d-jenig denjenigen) (d-selb denselben) (dies diesen) (einig einigen) (etlich etlichen) (irgendwelch irgendwelchen) (jed jeden) (jeglich jeglichen) (jen jenen) (letzt letzten) (vorig vorigen) (kommend kommenden) (vergangen vergangenen) (manch manchen) (mehrer mehreren) (hundert hunderten) (tausend tausenden) (nächst nächsten) (viel vielen) (welch welchen) (wieviel wievielen)
+%suffix (all allen) (d-det den) (d-jenig denjenigen) (d-selb denselben) (dies diesen) (einig einigen) (etlich etlichen) (irgendwelch irgendwelchen) (jed jeden) (jeglich jeglichen) (jen jenen) (letzt letzten) (vorig vorigen) (kommend kommenden) (vergangen vergangenen) (manch manchen) (mehrer mehreren) (dutzend dutzenden) (hundert hunderten) (tausend tausenden) (nächst nächsten) (viel vielen) (welch welchen) (wieviel wievielen)
   dx_infl_lrule & [needs-affix +,
   ARGS < [ MORPH <! [ head dx-def-en ] !>
          ] > 

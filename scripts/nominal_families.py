@@ -79,6 +79,12 @@ def block_reanalysis(source):
         feature = '--J-' + first.upper()
         marks[first].append(f'ARGS.FIRST.--NN-EDGE.{feature} +')
         marks[last].append(f'--NN-EDGE.{feature} -')
+    # The stored unit Datenbank also blocks rebracketing as
+    # Daten + Banken + X, where Banken denotes financial institutions.
+    marks['banken'].append('--NN-EDGE.--J-DATEN -')
+    # The corresponding institutional nouns select Banken, never Bänke.
+    for first in ('investitions', 'volks'):
+        marks[first].append('ARGS.FIRST.--NN-EDGE.--J-BENCH +')
     pattern = (r'(%prefix \(\* (\w+)\)\s+compound-stem-lrule & '
                r'\[ C-CONT.RELS.LIST.REST.FIRST.PRED "[^"]+" \])'
                r'(?: & \[ (?:ARGS.FIRST.)?--NN-EDGE[^\]]+\])?\.')

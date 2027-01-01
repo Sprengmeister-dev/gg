@@ -38,6 +38,11 @@ NOUNS = {
     'Sie braucht Ruhe.': 'ruhe',
 }
 ROLES = {
+    'Er ist passionierter Radfahrer.': 'radfahrer',
+    'Sie ist Architektin.': 'architektin',
+    'Er ist ehemaliger Bürgermeister.': 'bürgermeister',
+    'Er ist Musiker.': 'musiker',
+    'Sie ist langjährige Mitarbeiterin.': 'mitarbeiterin',
     'Er ist Kunde.': 'kunde',
     'Er ist langjähriger Kunde.': 'kunde',
     'Er ist langjähriger Lehrer.': 'lehrer',
@@ -82,6 +87,9 @@ OTHER = {
     'Sie hilft dem Kunden.': '_kunde_n_rel',
 }
 NEGATIVE = [
+    'Er ist guter Radfahrer.', 'Er sieht passionierten Radfahrer.',
+    'Architektin schläft.', 'Er hilft langjähriger Mitarbeiterin.',
+    'Er kennt erfahrenen Musiker.',
     'Er ist guter Lehrer.', 'Er ist guter Kunde.', 'Sie ist gute Lehrerin.',
     'Er ist guter Arzt.', 'Er ist guter.', 'Er ist besserer.',
     'Er sieht guten Lehrer.', 'Kunde schläft.', 'Er sieht Kunde.', 'Er sieht Kundin.', 'Die Frau sieht Mitglied.',

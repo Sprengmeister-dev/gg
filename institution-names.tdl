@@ -83,10 +83,12 @@ org-deutschen-bundesbank-gd-s-f := declined-proper-name-le &
 
 org-deutsche-presse-agentur-na-s-f := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutsche", "Presse-", "Agentur" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
    SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Deutsche Presse-Agentur" ] ].
 
 org-deutschen-presse-agentur-gd-s-f := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutschen", "Presse-", "Agentur" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
    SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Deutsche Presse-Agentur" ] ].
 
 org-europ-ische-kommission-na-s-f := declined-proper-name-le &
@@ -433,6 +435,238 @@ org-neuen-nationalgalerie-gd-s-f := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Neuen", "Nationalgalerie" >,
    SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Neue Nationalgalerie" ] ].
 
+org-fr-nkische-schweiz-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Fränkische", "Schweiz" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Fränkische Schweiz" ] ].
+
+org-fr-nkischen-schweiz-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Fränkischen", "Schweiz" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Fränkische Schweiz" ] ].
+
+org-s-chsische-schweiz-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sächsische", "Schweiz" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Sächsische Schweiz" ] ].
+
+org-s-chsischen-schweiz-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sächsischen", "Schweiz" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Sächsische Schweiz" ] ].
+
+org-holsteinische-schweiz-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Holsteinische", "Schweiz" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Holsteinische Schweiz" ] ].
+
+org-holsteinischen-schweiz-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Holsteinischen", "Schweiz" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Holsteinische Schweiz" ] ].
+
+org-bucklige-welt-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Bucklige", "Welt" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Bucklige Welt" ] ].
+
+org-buckligen-welt-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Buckligen", "Welt" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Bucklige Welt" ] ].
+
+org-dritte-welt-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dritte", "Welt" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Dritte Welt" ] ].
+
+org-dritten-welt-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dritten", "Welt" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Dritte Welt" ] ].
+
+org-hamburgische-b-rgerschaft-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Hamburgische", "Bürgerschaft" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Hamburgische Bürgerschaft" ] ].
+
+org-hamburgischen-b-rgerschaft-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Hamburgischen", "Bürgerschaft" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Hamburgische Bürgerschaft" ] ].
+
+org-eidgen-ssische-technische-hochschule-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Eidgenössische", "Technische", "Hochschule" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Eidgenössische Technische Hochschule" ] ].
+
+org-eidgen-ssischen-technischen-hochschule-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Eidgenössischen", "Technischen", "Hochschule" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Eidgenössische Technische Hochschule" ] ].
+
+org-evangelische-kirchengemeinde-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Evangelische", "Kirchengemeinde" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Evangelische Kirchengemeinde" ] ].
+
+org-evangelischen-kirchengemeinde-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Evangelischen", "Kirchengemeinde" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Evangelische Kirchengemeinde" ] ].
+
+org-j-dische-studierendenunion-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jüdische", "Studierendenunion" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Jüdische Studierendenunion" ] ].
+
+org-j-dischen-studierendenunion-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Jüdischen", "Studierendenunion" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Jüdische Studierendenunion" ] ].
+
+org-untere-wasserbeh-rde-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Untere", "Wasserbehörde" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Untere Wasserbehörde" ] ].
+
+org-unteren-wasserbeh-rde-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Unteren", "Wasserbehörde" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Untere Wasserbehörde" ] ].
+
+org-obere-wasserbeh-rde-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Obere", "Wasserbehörde" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Obere Wasserbehörde" ] ].
+
+org-oberen-wasserbeh-rde-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Oberen", "Wasserbehörde" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Obere Wasserbehörde" ] ].
+
+org-interkulturelle-woche-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Interkulturelle", "Woche" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT situation, KEYTAG "Interkulturelle Woche" ] ].
+
+org-interkulturellen-woche-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Interkulturellen", "Woche" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT situation, KEYTAG "Interkulturelle Woche" ] ].
+
+org-aktuelle-stunde-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Aktuelle", "Stunde" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT situation, KEYTAG "Aktuelle Stunde" ] ].
+
+org-aktuellen-stunde-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Aktuellen", "Stunde" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT situation, KEYTAG "Aktuelle Stunde" ] ].
+
+org-bayerische-vereinsbank-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Bayerische", "Vereinsbank" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Bayerische Vereinsbank" ] ].
+
+org-bayerischen-vereinsbank-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Bayerischen", "Vereinsbank" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Bayerische Vereinsbank" ] ].
+
+org-technische-universit-t-m-nchen-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Technische", "Universität", "München" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Technische Universität München" ] ].
+
+org-technischen-universit-t-m-nchen-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Technischen", "Universität", "München" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Technische Universität München" ] ].
+
+org-freie-universit-t-berlin-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Freie", "Universität", "Berlin" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Freie Universität Berlin" ] ].
+
+org-freien-universit-t-berlin-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Freien", "Universität", "Berlin" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Freie Universität Berlin" ] ].
+
+org-technische-universit-t-berlin-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Technische", "Universität", "Berlin" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Technische Universität Berlin" ] ].
+
+org-technischen-universit-t-berlin-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Technischen", "Universität", "Berlin" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Technische Universität Berlin" ] ].
+
+org-technische-universit-t-dresden-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Technische", "Universität", "Dresden" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT institution, KEYTAG "Technische Universität Dresden" ] ].
+
+org-technischen-universit-t-dresden-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Technischen", "Universität", "Dresden" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT institution, KEYTAG "Technische Universität Dresden" ] ].
+
+org-islamische-republik-iran-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Islamische", "Republik", "Iran" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Islamische Republik Iran" ] ].
+
+org-islamischen-republik-iran-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Islamischen", "Republik", "Iran" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Islamische Republik Iran" ] ].
+
+org-islamische-republik-pakistan-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Islamische", "Republik", "Pakistan" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Islamische Republik Pakistan" ] ].
+
+org-islamischen-republik-pakistan-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Islamischen", "Republik", "Pakistan" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Islamische Republik Pakistan" ] ].
+
+org-demokratische-republik-kongo-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Demokratische", "Republik", "Kongo" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Demokratische Republik Kongo" ] ].
+
+org-demokratischen-republik-kongo-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Demokratischen", "Republik", "Kongo" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Demokratische Republik Kongo" ] ].
+
+org-arabische-republik--gypten-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Arabische", "Republik", "Ägypten" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Arabische Republik Ägypten" ] ].
+
+org-arabischen-republik--gypten-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Arabischen", "Republik", "Ägypten" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Arabische Republik Ägypten" ] ].
+
+org-arabische-republik-syrien-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Arabische", "Republik", "Syrien" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Arabische Republik Syrien" ] ].
+
+org-arabischen-republik-syrien-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Arabischen", "Republik", "Syrien" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Arabische Republik Syrien" ] ].
+
+org-sozialistische-republik-vietnam-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sozialistische", "Republik", "Vietnam" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Sozialistische Republik Vietnam" ] ].
+
+org-sozialistischen-republik-vietnam-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Sozialistischen", "Republik", "Vietnam" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Sozialistische Republik Vietnam" ] ].
+
+org-vereinigte-republik-tansania-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Vereinigte", "Republik", "Tansania" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Vereinigte Republik Tansania" ] ].
+
+org-vereinigten-republik-tansania-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Vereinigten", "Republik", "Tansania" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Vereinigte Republik Tansania" ] ].
+
+org-dominikanische-republik-na-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dominikanische", "Republik" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-f, KEYSORT geo_location, KEYTAG "Dominikanische Republik" ] ].
+
+org-dominikanischen-republik-gd-s-f := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Dominikanischen", "Republik" >,
+   SYNSEM.LKEYS [ KEYAGR gd-s-f, KEYSORT geo_location, KEYTAG "Dominikanische Republik" ] ].
+
 org-deutsche-bundestag-n-s-m := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutsche", "Bundestag" >,
    SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Deutscher Bundestag" ] ].
@@ -607,18 +841,22 @@ org-fernen-ostens-g-s-m := declined-proper-name-le &
 
 org-deutsche-fussball-bund-n-s-m := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutsche", "Fußball-", "Bund" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
    SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Deutscher Fußball-Bund" ] ].
 
 org-deutschen-fussball-bund-da-s-m := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutschen", "Fußball-", "Bund" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
    SYNSEM.LKEYS [ KEYAGR da-s-m, KEYSORT institution, KEYTAG "Deutscher Fußball-Bund" ] ].
 
 org-deutschen-fussball-bundes-g-s-m := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutschen", "Fußball-", "Bundes" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
    SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Deutscher Fußball-Bund" ] ].
 
 org-deutschen-fussball-bunds-g-s-m := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutschen", "Fußball-", "Bunds" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
    SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Deutscher Fußball-Bund" ] ].
 
 org-deutsche-bauernverband-n-s-m := declined-proper-name-le &
@@ -776,6 +1014,86 @@ org-nationalen-sicherheitsrats-g-s-m := declined-proper-name-le &
 org-nationalen-sicherheitsrates-g-s-m := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Nationalen", "Sicherheitsrates" >,
    SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Nationaler Sicherheitsrat" ] ].
+
+org-milit-rische-abschirmdienst-n-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Militärische", "Abschirmdienst" >,
+   SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Militärischer Abschirmdienst" ] ].
+
+org-milit-rischen-abschirmdienst-da-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Militärischen", "Abschirmdienst" >,
+   SYNSEM.LKEYS [ KEYAGR da-s-m, KEYSORT institution, KEYTAG "Militärischer Abschirmdienst" ] ].
+
+org-milit-rischen-abschirmdienstes-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Militärischen", "Abschirmdienstes" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Militärischer Abschirmdienst" ] ].
+
+org-milit-rischen-abschirmdiensts-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Militärischen", "Abschirmdiensts" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Militärischer Abschirmdienst" ] ].
+
+org-deutsche-anwaltverein-n-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutsche", "Anwaltverein" >,
+   SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Deutscher Anwaltverein" ] ].
+
+org-deutschen-anwaltverein-da-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Anwaltverein" >,
+   SYNSEM.LKEYS [ KEYAGR da-s-m, KEYSORT institution, KEYTAG "Deutscher Anwaltverein" ] ].
+
+org-deutschen-anwaltvereins-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Anwaltvereins" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Deutscher Anwaltverein" ] ].
+
+org-deutsche-zukunftspreis-n-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutsche", "Zukunftspreis" >,
+   SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Deutscher Zukunftspreis" ] ].
+
+org-deutschen-zukunftspreis-da-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Zukunftspreis" >,
+   SYNSEM.LKEYS [ KEYAGR da-s-m, KEYSORT institution, KEYTAG "Deutscher Zukunftspreis" ] ].
+
+org-deutschen-zukunftspreises-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Zukunftspreises" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Deutscher Zukunftspreis" ] ].
+
+org--sterreichische-kynologenverband-n-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Österreichische", "Kynologenverband" >,
+   SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Österreichischer Kynologenverband" ] ].
+
+org--sterreichischen-kynologenverband-da-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Österreichischen", "Kynologenverband" >,
+   SYNSEM.LKEYS [ KEYAGR da-s-m, KEYSORT institution, KEYTAG "Österreichischer Kynologenverband" ] ].
+
+org--sterreichischen-kynologenverbandes-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Österreichischen", "Kynologenverbandes" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Österreichischer Kynologenverband" ] ].
+
+org--sterreichischen-kynologenverbands-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Österreichischen", "Kynologenverbands" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Österreichischer Kynologenverband" ] ].
+
+org-deutsche-alpenverein-n-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutsche", "Alpenverein" >,
+   SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Deutscher Alpenverein" ] ].
+
+org-deutschen-alpenverein-da-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Alpenverein" >,
+   SYNSEM.LKEYS [ KEYAGR da-s-m, KEYSORT institution, KEYTAG "Deutscher Alpenverein" ] ].
+
+org-deutschen-alpenvereins-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Alpenvereins" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Deutscher Alpenverein" ] ].
+
+org--sterreichische-alpenverein-n-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Österreichische", "Alpenverein" >,
+   SYNSEM.LKEYS [ KEYAGR n-s-m, KEYSORT institution, KEYTAG "Österreichischer Alpenverein" ] ].
+
+org--sterreichischen-alpenverein-da-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Österreichischen", "Alpenverein" >,
+   SYNSEM.LKEYS [ KEYAGR da-s-m, KEYSORT institution, KEYTAG "Österreichischer Alpenverein" ] ].
+
+org--sterreichischen-alpenvereins-g-s-m := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Österreichischen", "Alpenvereins" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-m, KEYSORT institution, KEYTAG "Österreichischer Alpenverein" ] ].
 
 org-kalte-krieg-n-s-m := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Kalte", "Krieg" >,
@@ -1027,6 +1345,76 @@ org-deutschen-roten-kreuzes-g-s-n := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Deutschen", "Roten", "Kreuzes" >,
    TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
    SYNSEM.LKEYS [ KEYAGR g-s-n, KEYSORT institution, KEYTAG "Deutsches Rotes Kreuz" ] ].
+
+org-internationale-olympische-komitee-na-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Internationale", "Olympische", "Komitee" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-n, KEYSORT institution, KEYTAG "Internationales Olympisches Komitee" ] ].
+
+org-internationalen-olympischen-komitee-d-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Internationalen", "Olympischen", "Komitee" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR d-s-n, KEYSORT institution, KEYTAG "Internationales Olympisches Komitee" ] ].
+
+org-internationalen-olympischen-komitees-g-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Internationalen", "Olympischen", "Komitees" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR g-s-n, KEYSORT institution, KEYTAG "Internationales Olympisches Komitee" ] ].
+
+org-nationale-olympische-komitee-na-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Nationale", "Olympische", "Komitee" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR na-s-n, KEYSORT institution, KEYTAG "Nationales Olympisches Komitee" ] ].
+
+org-nationalen-olympischen-komitee-d-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Nationalen", "Olympischen", "Komitee" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR d-s-n, KEYSORT institution, KEYTAG "Nationales Olympisches Komitee" ] ].
+
+org-nationalen-olympischen-komitees-g-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Nationalen", "Olympischen", "Komitees" >,
+   TOKENS.+LIST < [ ], [ ], [ +CLASS.+CASE capitalized+lower ] >,
+   SYNSEM.LKEYS [ KEYAGR g-s-n, KEYSORT institution, KEYTAG "Nationales Olympisches Komitee" ] ].
+
+org-naturhistorische-museum-na-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Naturhistorische", "Museum" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-n, KEYSORT institution, KEYTAG "Naturhistorisches Museum" ] ].
+
+org-naturhistorischen-museum-d-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Naturhistorischen", "Museum" >,
+   SYNSEM.LKEYS [ KEYAGR d-s-n, KEYSORT institution, KEYTAG "Naturhistorisches Museum" ] ].
+
+org-naturhistorischen-museums-g-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Naturhistorischen", "Museums" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-n, KEYSORT institution, KEYTAG "Naturhistorisches Museum" ] ].
+
+org-deutsche-schulbarometer-na-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutsche", "Schulbarometer" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-n, KEYSORT info_content, KEYTAG "Deutsches Schulbarometer" ] ].
+
+org-deutschen-schulbarometer-d-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Schulbarometer" >,
+   SYNSEM.LKEYS [ KEYAGR d-s-n, KEYSORT info_content, KEYTAG "Deutsches Schulbarometer" ] ].
+
+org-deutschen-schulbarometers-g-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Deutschen", "Schulbarometers" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-n, KEYSORT info_content, KEYTAG "Deutsches Schulbarometer" ] ].
+
+org-ober-sterreichische-volksblatt-na-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Oberösterreichische", "Volksblatt" >,
+   SYNSEM.LKEYS [ KEYAGR na-s-n, KEYSORT info_content, KEYTAG "Oberösterreichisches Volksblatt" ] ].
+
+org-ober-sterreichischen-volksblatt-d-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Oberösterreichischen", "Volksblatt" >,
+   SYNSEM.LKEYS [ KEYAGR d-s-n, KEYSORT info_content, KEYTAG "Oberösterreichisches Volksblatt" ] ].
+
+org-ober-sterreichischen-volksblatts-g-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Oberösterreichischen", "Volksblatts" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-n, KEYSORT info_content, KEYTAG "Oberösterreichisches Volksblatt" ] ].
+
+org-ober-sterreichischen-volksblattes-g-s-n := declined-proper-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Oberösterreichischen", "Volksblattes" >,
+   SYNSEM.LKEYS [ KEYAGR g-s-n, KEYSORT info_content, KEYTAG "Oberösterreichisches Volksblatt" ] ].
 
 org-asowsche-meer-na-s-n := declined-proper-name-le &
  [ MORPH.LIST.FIRST.STEM < "Asowsche", "Meer" >,

@@ -17661,6 +17661,8 @@ _bügelfalte_n_rel	Bügelfalte	senkrecht eingearbeiteter, länglicher Knick in d
 _bügelfrei_a_rel	bügelfrei	aus einem Gewebe hergestellt, das nicht oder nur wenig knittert, so dass ein Bügeln nicht nötig ist
 _bügelhorn_n_rel	Bügelhorn	Blechblasinstrument mit weiter und konischer Mensur (meist nur im Plural als Bezeichnung für die gesamte Instrumentenfamilie gebraucht)
 _bügelladen_n_rel	Bügelladen	mit einem gepolsterten Stoffüberzug versehene flache Unterlage, die zum Bügeln von Wäsche und Kleidung dient und in der Regel auf einem höhenverstellbaren sowie zusammenklappbaren Gestell befestigt ist
+_bügeln_v_n-a-haben_rel	bügeln	glätten von (hauptsächlich) Stoffen mit einem Bügeleisen oder einem sonstigen heißen, flachen Gegenstand
+_bügeln_v_n-haben_rel	bügeln	glätten von (hauptsächlich) Stoffen mit einem Bügeleisen oder einem sonstigen heißen, flachen Gegenstand
 _bügelsäge_n_rel	Bügelsäge	Säge, die aus einem Sägeblatt, das in einen runden oder ovalen Stahlbügel eingespannt ist, besteht
 _bügelverschluss_n_rel	Bügelverschluss	Verschluss,der Flaschen und andere Gefäße nach dem Kniehebelprinzip verschließt
 _bügelwäsche_n_rel	Bügelwäsche	Gesamtheit der Kleidungsstücke und sonstigen Textilien, die kürzlich gebügelt wurden oder gebügelt werden sollen
@@ -23585,6 +23587,8 @@ _durststrecke-w561bc2db02_n_rel	Durststrecke	eine Strecke, die durch ein Gebiet 
 _durststrecke-w7e5bcdc4ed_n_rel	Durststrecke	eine Zeitspanne, in der jemand Einschränkungen und Entbehrungen auf sich nehmen muss
 _durstzentrum_n_rel	Durstzentrum	ein neuronales Zentrum im Zwischenhirn
 _durumweizen_n_rel	Durumweizen	Weizen mit kurzer Ähre und kleinen, harten Körnern
+_duschen-w8fdc70cbd7_v_n-a-haben_rel	duschen	sich oder jemanden anders mithilfe einer Brause meist zu Reinigungszwecken mit Wasser berieseln
+_duschen-w8fdc70cbd7_v_n-haben_rel	duschen	sich oder jemanden anders mithilfe einer Brause meist zu Reinigungszwecken mit Wasser berieseln
 _duschgel_n_rel	Duschgel	zähflüssige Substanz, die verwendet wird, um die Reinigungswirkung des Duschens zu verstärken
 _duschkabine_n_rel	Duschkabine	kleiner, abgeschlossener Raum mit einer Dusche
 _duschkappe_n_rel	Duschkappe	enge Kopfbedeckung, die beim Duschen getragen wird
@@ -24681,6 +24685,7 @@ _ein+brechen-we12c00803e_v_n-sein_rel	einbrechen	kaputtgehen und nach unten oder
 _ein+brechen-wef756c0d03_v_n-sein_rel	einbrechen	von der Leistung her stark abbauen
 _ein+brocken-w54cc0be628_v_n-a-haben_rel	einbrocken	etwas in unregelmäßige Stücke zerteilen, zerbrechen, zerreißen und in etwas (eine Flüssigkeit) hineingeben
 _ein+buchten-wd093df04ae_v_n-a-haben_rel	einbuchten	etwas nach innen formen/drücken, so dass eine Delle/Einbuchtung entsteht
+_ein+cremen_v_n-a-haben_rel	eincremen	mit Creme einreiben
 _ein+dampfen-w049c07c87d_v_n-a-haben_rel	eindampfen	Flüssigkeit aus einem Stoff durch Erwärmen verdunsten lassen
 _ein+deutschen-w3e9691a92e_v_n-a-haben_rel	eindeutschen	in deutschen Besitz bringen
 _ein+dosen_v_n-a-haben_rel	eindosen	etwas in Konservendosen füllen. um es haltbar zu machen
@@ -38359,6 +38364,10 @@ _gonorrhoe_n_rel	Gonorrhoe	ansteckende Geschlechtskrankheit mit eitrigem Ausflus
 _gonozöl_n_rel	Gonozöl	Alternative Schreibweise von Gonocöl
 _goodie_n_rel	Goodie	etwas nettes Kleines/Erfreuliches, das bei einem Kauf/einer Verhandlung gratis mit dazugegeben wird
 _goody_n_rel	Goody	etwas nettes Kleines/Erfreuliches, das bei einem Kauf/einer Verhandlung gratis mit dazugegeben wird
+_googeln-w13401127dd_v_n-a-haben_rel	googeln	mit irgendeiner Suchmaschine im Internet suchen, recherchieren
+_googeln-w13401127dd_v_n-haben_rel	googeln	mit irgendeiner Suchmaschine im Internet suchen, recherchieren
+_googeln-wf0459d5dcb_v_n-a-haben_rel	googeln	mit der Suchmaschine Google im Internet suchen, recherchieren
+_googeln-wf0459d5dcb_v_n-haben_rel	googeln	mit der Suchmaschine Google im Internet suchen, recherchieren
 _googolplex_n_rel	Googolplex	die Zahl 10¹⁰¹⁰⁰ (10ᴳᵒᵒᵍᵒˡ), was einer 1 mit einem Googol Nullen entspricht
 _gorgo_n_rel	Gorgo	geflügelte weibliche Schreckgestalt aus der griechischen Mythologie
 _gorgonzola_n_rel	Gorgonzola	ein italienischer Käse aus Kuhmilch und Edelpilzkultur hergestellt
@@ -56709,6 +56718,8 @@ _kälteverträglichkeit_n_rel	Kälteverträglichkeit	Fähigkeit, Kälte zu ertra
 _kältewelle_n_rel	Kältewelle	Periode von unverhältnismäßig kalten Tagen
 _kältewüste_n_rel	Kältewüste	Gebiet mit fast vegetationsfreier Landschaft über Permafrostboden an den Polen und in bestimmten Hochgebirgen
 _kämmbar_a_rel	kämmbar	die Haare mithilfe eines Kammes ordnen und glätten lassend
+_kämmen-w18b5a48b21_v_n-a-haben_rel	kämmen	Fasern oder Tierhaare in eine bestimmte Richtung bürsten und dabei auch unerwünschte Verunreinigungen entfernen
+_kämmen-w8e8cb6cd9f_v_n-a-haben_rel	kämmen	mithilfe eines Kammes die Haare richten
 _kämmerchen_n_rel	Kämmerchen	kleine Kammer
 _kämmerei_n_rel	Kämmerei	Die Finanzverwaltung bei Stadtverwaltungen oder großen Grundbesitzen
 _kämmerin_n_rel	Kämmerin	Leiterin einer kommunalen Finanzverwaltung
@@ -64208,6 +64219,7 @@ _miasma-w9cafed30e5_n_rel	Miasma	Krankheit auslösender Stoff in der Luft oder d
 _miasmatisch_a_rel	miasmatisch	auf ein Miasma bezogen, nach Art eines Miasmas
 _miau_n_rel	Miau	ein Laut, den eine Katze von sich gibt
 _miauen_n_rel	Miauen	Lautäußerung einer Katze
+_miauen_v_n-haben_rel	miauen	den Katzenlaut „miau“ von sich geben
 _michaeli_n_rel	Michaeli	Festtag des Erzengels Michael am 29. September
 _michaeliskirche_n_rel	Michaeliskirche	dem Erzengel Michael geweihtes Gotteshaus
 _michaelskapelle_n_rel	Michaelskapelle	Gotteshaus zu Ehren des Erzengels Michael, das für Gottesdienste genutzt wird
@@ -68035,6 +68047,8 @@ _nasalkonsonant_n_rel	Nasalkonsonant	Konsonant, bei dem der Luftstrom bei geschl
 _nasallaut_n_rel	Nasallaut	nasaler Konsonant oder Vokal, bei dem der Luftstrom ganz oder teilweise über den Nasenraum entweicht
 _nasalstrich_n_rel	Nasalstrich	in mittelalterlichen Handschriften und Drucken verwendeter Überstrich, der einen folgenden Nasal anzeigt
 _nasalvokal_n_rel	Nasalvokal	Vokal, bei dem der Luftstrom durch die Nase austritt
+_naschen-w062be2d1af_v_n-a-haben_rel	naschen	essen oder kosten (besonders Süßigkeiten)
+_naschen-w062be2d1af_v_n-haben_rel	naschen	essen oder kosten (besonders Süßigkeiten)
 _naschhaft_a_rel	naschhaft	gern oder viel naschend
 _naschkatze_n_rel	Naschkatze	Person, die gerne Süßigkeiten isst
 _naschsüchtig_a_rel	naschsüchtig	sehr gerne und viel naschend
@@ -75745,6 +75759,8 @@ _planke_n_rel	Planke	starkes, schweres Brett
 _plankton_n_rel	Plankton	Gesamtheit der frei im Wasser treibenden und schwebenden Organismen
 _planlosigkeit_n_rel	Planlosigkeit	Einstellung/Haltung, keinen Plan zu haben
 _planparie_n_rel	Planparie	österreichisch: Sammlung von Plänen, zum Beispiel eines Bauvorhabens
+_planschen-w197aa0c6ed_v_n-haben_rel	planschen	mit Wasser herumspritzen
+_planschen-w55ba85afc9_v_n-haben_rel	planschen	im Wasser herumtollen (gewöhnlich im Nichtschwimmerbereich)
 _plansilvester_n_rel	Plansilvester	Zeitpunkt des Erreichens eines vorgegebenen Volkswirtschaftsplans
 _planspiegel_n_rel	Planspiegel	planer, ebener Spiegel
 _plansprache_n_rel	Plansprache	konstruierte Sprache, die u. a. dazu konzipiert wird oder wurde, dem Wunsch nach relativ leicht erlernbarer internationaler oder ggf. weltweiter Kommunikation und Verständigung nachzukommen (s. Welthilfssprache)
@@ -76009,6 +76025,7 @@ _platzwartin_n_rel	Platzwartin	weibliche Person, die für Pflege und Aufsicht ü
 _plauderei_n_rel	Plauderei	ungezwungene Unterhaltung
 _plauderer-w4aea04a094_n_rel	Plauderer	jemand, der häufig etwas ausplaudert, Geheimnisse verrät
 _plauderer-wecc4f3a22f_n_rel	Plauderer	jemand, der sich ungezwungen, angenehm unterhalten kann
+_plaudern-w3b7b52c85a_v_n-haben_rel	plaudern	sich ungezwungen unterhalten
 _plauderstoff_n_rel	Plauderstoff	etwas, worüber geplaudert wird
 _plauderstunde_n_rel	Plauderstunde	Zeit/Stunde, in der geplaudert wird
 _plauderstündchen_n_rel	Plauderstündchen	kürzere Zeitspanne, in der geplaudert wird
@@ -78693,6 +78710,8 @@ _puste-w6ee88c6eb6_n_rel	Puste	Atem
 _puste-wd56ef5c5c7_n_rel	Puste	Fähigkeit von Lunge, Herz und Kreislauf, dem Körper Sauerstoff zu liefern
 _pusteblume_n_rel	Pusteblume	abgeblühter Löwenzahn (regional auch: Butterblume, Hundeblume, Hundslattich, Kettenblume, Kuhblume, Saublume), dessen charakteristischer Samenstand aus kugelförmig angeordneten Samen besteht, die leicht weggepustet oder durch Wind leicht davongeweht werden können
 _pustel_n_rel	Pustel	(mit Eiter gefülltes) Bläschen auf der Haut
+_pusten-w76e9a4920b_v_n-haben_rel	pusten	durch plötzliches heftiges Ausatmen einen starken Luftstrom erzeugen
+_pusten-wc3127d274d_v_n-haben_rel	pusten	heftig atmen, weil man erschöpft ist, in ein Alkoholmessgerät blasen
 _puszta_n_rel	Puszta	eine für das pannonische Becken typische Graslandschaft
 _put-option_n_rel	Put-Option	Verkaufsoption, die dem Käufer das Recht gibt, innerhalb eines festgelegten Zeitraums oder zu einem festgelegten Zeitpunkt einen bestimmten Bezugswert (Underlying) zum vereinbarten Preis (Strike-Preis) zu verkaufen
 _put_n_rel	Put	Verkaufsoption
@@ -87887,6 +87906,8 @@ _schnurrbarthärchen_n_rel	Schnurrbarthärchen	kleines Haar des Schnurrbarts
 _schnurrbärtchen_n_rel	Schnurrbärtchen	kleiner Schnurrbart
 _schnurre-wf5a2b713ab_n_rel	Schnurre	unterhaltsame Erzählung
 _schnurre-wfd590c6a54_n_rel	Schnurre	Mund, Maul
+_schnurren-w7c33843789_v_n-haben_rel	schnurren	ein gleichmäßiges, ratterndes, klapperndes, summendes Geräusch von sich geben
+_schnurren-wae44348b85_v_n-haben_rel	schnurren	einen charakteristischen, rasselnden Laut von sich geben, der Wohlbehagen oder Stress signalisiert
 _schnurren_n_rel	Schnurren	schnurrendes Geräusch
 _schnurrpfeife-w08d002c3d4_n_rel	Schnurrpfeife	ein schnarrendes oder schnurrendes Blech
 _schnurrpfeife-w8b15a68709_n_rel	Schnurrpfeife	unbrauchbarer, nutzloser, wertloser Gegenstand/Hausrat
@@ -88363,6 +88384,9 @@ _schrottteil_n_rel	Schrottteil	Bruchstück von Metallabfall
 _schrotttransport_n_rel	Schrotttransport	der Transport von Schrott
 _schrottwichteln_n_rel	Schrottwichteln	meist während der Adventszeit oder kurz nach Weihnachten stattfindende Veranstaltung, bei der für den Geber als wertlos empfundene Gegenstände untereinander verschenkt oder verlost werden
 _schrubbbesen_n_rel	Schrubbbesen	Reinigungsgerät, bestehend aus einer Bürste mit einem längeren Stiel, das wie ein Besen zu handhaben ist
+_schrubben-w142c98313e_v_n-a-haben_rel	schrubben	Holz grob durch Hobeln oder Schleifen abschleifen
+_schrubben-w7b4ac2b0c9_v_n-a-haben_rel	schrubben	mit Wasser, Reinigungsmittel und einer Bürste mit (Schrubber) oder ohne Stiel reinigen; säubern
+_schrubben-w7b4ac2b0c9_v_n-haben_rel	schrubben	mit Wasser, Reinigungsmittel und einer Bürste mit (Schrubber) oder ohne Stiel reinigen; säubern
 _schrubber_n_rel	Schrubber	besenartiges Reinigungsgerät mit harten Borsten (eine Art Bürste mit Besenstiel)
 _schrulle-w6aace96c26_n_rel	Schrulle	eine ungewöhnliche Angewohnheit, ein seltsames Hobby, eine fixe Idee
 _schrulle-wb2fccc0474_n_rel	Schrulle	ältere, eigensinnige Frau mit einer abseits der Norm liegenden Persönlichkeit und Charaktereigenschaften, die im Allgemeinen als seltsam oder verwirrt bis leicht verrückt angesehen werden
@@ -88577,6 +88601,8 @@ _schulwartin_n_rel	Schulwartin	„Hausmeisterin“ einer österreichischen Schul
 _schulwegspiel_n_rel	Schulwegspiel	Spiel, das von Kindern auf dem Weg zur Schule betrieben wird beziehungsweise den Schulweg zum Lern- und Spielgegenstand hat
 _schulze_n_rel	Schulze	in früheren Jahrhunderten Vorsteher eines Dorfes, der die Abgaben für den Grundherrn einforderte
 _schum-gemeinde_n_rel	SchUM-Gemeinde	eine der mittelrheinischen jüdischen Gemeinden (darunter Mainz, Speyer, Worms)
+_schummeln-w64d42b0b06_v_n-haben_rel	schummeln	im Spiel (ein wenig, ohne schwerwiegende Konsequenzen) unehrlich sein beziehungsweise betrügen
+_schummeln-wced434012f_v_n-haben_rel	schummeln	bei einer Schularbeit oder einem Test mit unerlaubten Mitteln nachhelfen, um eine bessere Note zu erzielen (zum Beispiel mithilfe eines Schummelzettels)
 _schummelsoftware_n_rel	Schummelsoftware	technische Vorrichtung, mit der (besonders bei Fahrzeugmotoren) etwas manipuliert werden kann
 _schummelzettel_n_rel	Schummelzettel	kleines, verborgen mitgeführtes Stück Papier, worauf Notizen und dergleichen geschrieben sind, die es leichter machen sollen, bei einem Test oder einer Schularbeit durchzukommen.
 _schummerlicht_n_rel	Schummerlicht	nur schwacher Lichtschein
@@ -91592,6 +91618,7 @@ _simsalabim-wc51e30dd43_n_rel	Simsalabim	Formel, die beim Zaubern gesprochen wir
 _simsartig_a_rel	simsartig	einem Sims ähnelnd, an einen Sims erinnernd
 _simse-wcf7d67dc80_n_rel	Simse	ein Riedgras, eine grasartige Pflanze der Gattung Scirpus
 _simse-wfa9a16090a_n_rel	Simse	Binse
+_simsen-w09c027f33a_v_n-haben_rel	simsen	eine SMS – zumeist mit einem Mobiltelefon beziehungsweise mit einem Computer über Internet an ein Mobiltelefon – schicken
 _simsen_n_rel	Simsen	Handlung, eine Nachricht mit Hilfe von SMS zu versenden
 _simulant_n_rel	Simulant	(männliche^☆) Person, die etwas, meist eine Krankheit, vortäuscht
 _simulantin_n_rel	Simulantin	Frau, die etwas, meist eine Krankheit, vortäuscht
@@ -95871,6 +95898,8 @@ _straßenrondell_n_rel	Straßenrondell	rundgeführter Verlauf einer Straße
 _straßenräuberin_n_rel	Straßenräuberin	weibliche Person, die ihre Raubüberfälle auf offener Straße begeht
 _straßenverkehrs-zulassungs-ordnung_n_rel	Straßenverkehrs-Zulassungs-Ordnung	von der Regierung erlassene Verordnung, in der alle Vorschriften zur Zulassung von Fahrzeugen und Personen im Straßenverkehr zusammengefasst und geregelt sind
 _straßenwischer_n_rel	Straßenwischer	derjenige, der die Straßen einer Gemeinde oder einer Stadt sauber hält und kehrt
+_streamen_v_n-a-haben_rel	streamen	kontinuierlich Daten (aus dem Internet/einem Netz) an einen Rechner/ein mobiles Endgerät übertragen und sie dort zum Anschauen/Anhören wiedergeben, ohne sie darüber hinaus auch dauerhaft zu speichern
+_streamen_v_n-haben_rel	streamen	kontinuierlich Daten (aus dem Internet/einem Netz) an einen Rechner/ein mobiles Endgerät übertragen und sie dort zum Anschauen/Anhören wiedergeben, ohne sie darüber hinaus auch dauerhaft zu speichern
 _streamer_n_rel	Streamer	Gerät zur Datensicherung bei Computern, meist in größeren Rechnern (sogenannten Servern) eingebaut, um die Daten der Festplatte auf ein Magnetband zu schreiben
 _streaming-w825719491a_n_rel	Streaming	Technik des Übertragens, Bereitstellens, Empfangens und Abspielens von Audio- und Videodaten über das Internet, ohne dass diese Daten auf einem lokalen Speichermedium (Festplatte oder Ähnliches) gespeichert werden
 _streaming-w864ef15904_n_rel	Streaming	Datenübertragung durch Streaming
@@ -102442,6 +102471,7 @@ _twist-w18146d1148_n_rel	Twist	Tanzstil, der in den 1960ern populär war und zu 
 _twist-w674b7630d6_n_rel	Twist	unerwartete Wendung in der Handlung eines Buches oder Films
 _twist-we6c08aae7b_n_rel	Twist	lose gedrehtes, aus mehreren Fäden bestehendes Garn zum Stopfen und Sticken
 _twist-wfa2f90e73b_n_rel	Twist	Verdrehung eines Segels beim Segeln
+_twittern_v_n-haben_rel	twittern	über die Internetplattform Twitter Kurznachrichten versenden
 _two-spirit_n_rel	Two-Spirit	indigene Person (meist männlichen Geschlechts) Nordamerikas, die das vor allem soziale Verhalten des/eines anderen Geschlechts annimmt
 _tycoon_n_rel	Tycoon	Inhaber eines Unternehmens mit großem Einfluss auf die Wirtschaft
 _tympanon-w0569aa0a27_n_rel	Tympanon	häufig geschmücktes Bogenfeld mittelalterlicher Kirchen
@@ -110490,6 +110520,8 @@ _wiegemesser-wfeffd86d0b_n_rel	Wiegemesser	bogenförmiges und gezähntes Stahlme
 _wiegenartig_a_rel	wiegenartig	einer Wiege ähnelnd, an eine Wiege erinnernd
 _wiegenfest_n_rel	Wiegenfest	Geburtstag, der Tag, an dem eine Person geboren wird
 _wiegenlied_n_rel	Wiegenlied	Lied, das einem Kind (in der Wiege) vorgesungen wird, damit es einschläft
+_wiehern-w66c733bf31_v_n-haben_rel	wiehern	äußern, rufen (eines Pferdes)
+_wiehern-w8ffd5e189c_v_n-haben_rel	wiehern	laut, hoch lachen
 _wiehern_n_rel	Wiehern	wieherndes Geräusch, von einem Pferd stammender Ruf
 _wiek-w0bc8b445ed_n_rel	Wiek	im frühen Mittelalter (zwischen dem 7. und 9. Jahrhundert) befestigter Ort (am Wasser) für Kaufleute mit nur teils fester Anwohnerschaft, an dem Handel/Fernhandel betrieben und Güter umgeschlagen wurden
 _wiek-we2763bb478_n_rel	Wiek	(kleinere, flachere) Bucht (innerhalb eines Boddens, einer Lagune an der Ostseeküste)
@@ -114617,6 +114649,7 @@ _zwischenwelt_n_rel	Zwischenwelt	vollständig: sprachliche Zwischenwelt; Hypothe
 _zwischenzeugnis_n_rel	Zwischenzeugnis	Zeugnis, das nach dem ersten Halbjahr des Schuljahres ausgestellt wird
 _zwist_n_rel	Zwist	andauernde Streitigkeit, Zerwürfnis
 _zwistigkeit_n_rel	Zwistigkeit	anhaltende Auseinandersetzung zwischen Personen oder Institutionen wegen Differenzen
+_zwitschern-w7e0eab6fd9_v_n-haben_rel	zwitschern	(etwas durch) eine Reihe aufeinanderfolgender hoher Töne von sich geben
 _zwitschern_n_rel	Zwitschern	zwitscherndes Geräusch, zwitschernde Laute
 _zwittertum_n_rel	Zwittertum	Bezeichnung für das Vorkommen von doppelgeschlechtlichen Individuen, also Individuen mit männlicher und weiblicher Geschlechtsausprägung bei einer Art
 _zwitterwesen-w9a1b0c3b5a_n_rel	Zwitterwesen	Eigenschaft, (geschlechtlich oder anderweit) gemischt zu sein

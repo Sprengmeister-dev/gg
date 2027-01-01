@@ -86,6 +86,13 @@ def verify(source, items):
     return sorted(pending)
 
 
+# These predicate senses describe a disposition, classification or
+# evaluation. License a selected predicate without deriving a free
+# depictive. Independently reviewed event modifiers live in supplement.tdl.
+SELECTED = frozenset("bombig einspurig enthaltsam frenetisch glamourös jagdbar mondän "
+                     "rekursiv schauerlich sinnhaft undurchlässig".split())
+
+
 def generate(items):
     yield ';;; English Wiktionary contributors via Kaikki/Wiktextract, CC BY-SA 4.0'
     yield ';;; https://creativecommons.org/licenses/by-sa/4.0/ adapted to GG types and morphology'
@@ -95,6 +102,8 @@ def generate(items):
         yield ';;; https://en.wiktionary.org/wiki/' + quote(lemma) + '#German'
         for form in use:
             typ = 'adj-non-prd-le' if form == 'A' else 'adj-prd-le'
+            if form == 'P' and lemma in SELECTED:
+                typ = 'selected-property-le'
             yield f'property-{lemma}-{form.lower()} := {typ} &'
             yield f' [ MORPH.LIST.FIRST.STEM < "{lemma}" >,'
             yield f'   SYNSEM.LKEYS [ KEYREL "_{lemma}_a_rel", KEYSORT anything, MCLASS {cls} ],'

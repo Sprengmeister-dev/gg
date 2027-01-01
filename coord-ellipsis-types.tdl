@@ -15,29 +15,30 @@ cc-v2-order := cc-order.
 cc-vlast-gap := cc-order.
 cc-vlast-share := cc-order.
 
-cc-frame := *avm* &
+cc-parallel := *avm* &
  [ --ORDER cc-order ] &
  [ --PAIRING coordform ] &
  [ --SUBJ-L complete-ref-comp-noun-synsem &
-     [ QUE <! !>, LOC [ UNIAGR n-n-g & [ CAS struc-nom ], CAT.HEAD.TOP + ],
-       LOC.CONT.HOOK.INDEX #s ],
+     [ QUE <! !>, LOC [ UNIAGR n-n-g & [ CAS struc-nom ], CAT.HEAD.TOP + ] ],
    --SUBJ-R complete-ref-comp-noun-synsem &
-     [ QUE <! !>, LOC [ UNIAGR n-n-g & [ CAS struc-nom ], CAT.HEAD.TOP + ],
-       LOC.CONT.HOOK.INDEX #t ],
+     [ QUE <! !>, LOC [ UNIAGR n-n-g & [ CAS struc-nom ], CAT.HEAD.TOP + ] ],
+   --VERB-L event-rel & [ ARG0 #e1 & event & [ E tensed, SF prop-or-ques ], LBL #l1 ],
+   --VERB-R event-rel & [ ARG0 event & [ E tensed, SF prop-or-ques ] ],
+   --TARGET [ ARG0 #e2, LBL #l2 ],
+   --CONNECTIVE conjunction_rel &
+     [ L-INDEX #e1, R-INDEX #e2, L-HNDL #l1, R-HNDL #l2,
+       ARG0 event & [ E.TENSE finite ] ] ].
+
+cc-frame := cc-parallel &
+ [ --SUBJ-L.LOC.CONT.HOOK.INDEX #s, --SUBJ-R.LOC.CONT.HOOK.INDEX #t,
    --OBJ-L complete-ref-comp-noun-synsem &
      [ QUE <! !>, LOC [ UNIAGR da-n-g, --SUBJECT-ONLY -,
                        CONT.HOOK.INDEX #o ] ],
    --OBJ-R complete-ref-comp-noun-synsem &
      [ QUE <! !>, LOC [ UNIAGR da-n-g, --SUBJECT-ONLY -,
                        CONT.HOOK.INDEX #p ] ],
-   --VERB-L event-rel & [ ARG0 #e1 & event & [ E tensed, SF prop-or-ques, --PSV non-apsv ],
-                           ARG1 #s, ARG2 #o, LBL #l1 ],
-   --VERB-R event-rel & [ ARG0 event & [ E tensed, SF prop-or-ques, --PSV non-apsv ],
-                           ARG1 #t, ARG2 #p ],
-   --TARGET [ ARG0 #e2, LBL #l2 ],
-   --CONNECTIVE conjunction_rel &
-     [ L-INDEX #e1, R-INDEX #e2, L-HNDL #l1, R-HNDL #l2,
-       ARG0 event & [ E.TENSE finite ] ] ].
+   --VERB-L [ ARG0.--PSV non-apsv, ARG1 #s, ARG2 #o ],
+   --VERB-R [ ARG0.--PSV non-apsv, ARG1 #t, ARG2 #p ] ].
 
 ;;; Keep agreement local to each predication. Sharing the binder
 ;;; slots of two independently selected objects would spuriously
@@ -58,7 +59,7 @@ cc-perfect := cc-same-verb &
 
 cc-gap-perfect := cc-recovered & cc-perfect.
 
-cc-head := head & [ --PARALLEL cc-frame ].
+cc-head := head & [ --PARALLEL cc-parallel ].
 cc-start := cc-head.
 cc-overt := cc-head.
 cc-pair := cc-head.
@@ -958,3 +959,160 @@ wh-boundary-rule := unheaded-binary-rule & collect-2-liszt &
             SYNSEM [ LEX +, LPER #l, LOC [ CAT.HEAD prep-head,
                CONT.KEY #rel & wh-boundary-rel & [ ARG0 #q, LBL #h, ARG1 #e & event, ARG2 #t ] ] ] ],
           [ KEY-ARG +, SYNSEM [ RPER #r, LOC [ CAT.HEAD wh-time-head, CONT.HOOK.INDEX #t ] ] ] > ].
+
+;;; Copular gapping aligns the two subjects and the functions of
+;;; the predicates. Each side selects its own syntactic realization.
+;;; The AP supplies its own EP. A predicative nominative requires
+;;; the identity relation contributed by sein.
+cc-property-row := cc-head.
+cc-property-pair := cc-head.
+cc-property-end := cc-end.
+cc-predications := cc-frame &
+ [ --LEFT-PROPERTY synsem, --RIGHT-PROPERTY synsem,
+   --VERB-L.ARG0 [ E #tam, SF prop ],
+   --VERB-R #r & [ ARG0 [ E #tam, SF prop ] ], --TARGET #r ].
+
+cc-second-predicate := non-head-dtr-sign &
+ [ SYNSEM.LOC.CAT.HEAD cc-property-row &
+    [ --PARALLEL cc-predications & [ --RIGHT-PROPERTY #p ] ],
+   NON-HEAD-DTR [ SYNSEM #p ] ].
+
+cc-second-property := cc-second-predicate &
+ [ SYNSEM.LOC.CAT.HEAD.--PARALLEL
+    [ --SUBJ-R.LOC #s & [ CONT.HOOK.INDEX #x ],
+      --VERB-R [ LBL #l, ARG0 #e ],
+      --RIGHT-PROPERTY adj-prd-synsem &
+       [ LEX-COMPLETE +, NONLOC contains-no-slash, QUE <! !>,
+         LOC [ CAT [ HEAD prd-adj-head & [ SUBJ < ref-comp-noun-synsem > ],
+                     SUBCAT <! !> ] ] ] &
+       [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC #s,
+               CONT [ KEY.ARG1 #x, HOOK [ LTOP #l, INDEX #e ] ] ] ] ] ].
+
+;;; Reuse the lexical valence of identity sein. Identification is
+;;; local to one conjunct. Do not project an extra empty word.
+cc-right-identity := cc-predications &
+ [ --SUBJ-R.LOC #s, --RIGHT-PROPERTY complete-ref-comp-noun-synsem &
+      [ NONLOC contains-no-slash, QUE <! !>,
+        LOC [ --NOM-CUE.--CONTRASTABLE +, ADJ-ORTH capitalized, UNIAGR n-n-g & [ CAS lex-nom ],
+              CAT.HEAD.CAS lex-nom ] ] & [ LOC #p ],
+   --VERB-R #v & cop-id-rel & [ PRED "_sein_v_id-sein_rel" ],
+   --IDENTITY-COPULA copula-id-lex-synsem &
+     [ LOC [ CAT [ SUBJ.FIRST.LOC #s, SUBCAT.LIST.FIRST.LOC #p ],
+             CONT.KEY #v ] ] ].
+
+cc-second-identity := cc-second-predicate &
+ [ SYNSEM.LOC.CAT.HEAD.--PARALLEL cc-right-identity ].
+
+cc-predicate-marked := cc-extend-right & cc-second-predicate &
+ [ NON-HEAD-DTR #p, ARGS < [ SYNSEM.LOC.CAT.HEAD cc-start ], #p > ].
+cc-predicate-comma := cc-delimited & cc-second-predicate &
+ [ NON-HEAD-DTR #p, ARGS < [ SYNSEM #subj ], #p >,
+   SYNSEM.PUNCT.--LEFT_SISTER_RPUNCT [ --OVERT-COMMA +, --COLON-END -, --SEMICOLON-END - ],
+   SYNSEM.LOC.CAT.HEAD.--PARALLEL.--SUBJ-R #subj ].
+
+cc-both-predicates := cc-extend-left &
+ [ SYNSEM.LOC.CAT.HEAD cc-property-pair & [ --PARALLEL.--LEFT-PROPERTY #p ],
+   ARGS < [ SYNSEM #p ], [ SYNSEM.LOC.CAT.HEAD cc-property-row ] > ].
+cc-both-properties := cc-both-predicates &
+ [ SYNSEM.LOC.CAT.HEAD.--PARALLEL
+    [ --SUBJ-L.LOC #s & [ CONT.HOOK.INDEX #x ],
+      --VERB-L [ LBL #l, ARG0 #e ],
+      --LEFT-PROPERTY adj-prd-synsem &
+       [ LEX-COMPLETE +, NONLOC contains-no-slash, QUE <! !>,
+         LOC [ CAT [ HEAD prd-adj-head & [ SUBJ < ref-comp-noun-synsem > ],
+                     SUBCAT <! !> ] ] ] &
+       [ LOC [ CAT.HEAD.SUBJ.FIRST.LOC #s,
+               CONT [ KEY.ARG1 #x, HOOK [ LTOP #l, INDEX #e ] ] ] ] ] ].
+cc-first-identity := cc-both-predicates &
+ [ SYNSEM.LOC.CAT.HEAD.--PARALLEL.--LEFT-PROPERTY complete-ref-comp-noun-synsem &
+      [ NONLOC contains-no-slash, QUE <! !>,
+        LOC [ --NOM-CUE.--CONTRASTABLE +, ADJ-ORTH capitalized, UNIAGR n-n-g & [ CAS lex-nom ],
+              CAT.HEAD.CAS lex-nom ] ] ].
+cc-finite-copula := cc-extend-left &
+ [ SYNSEM.LOC.CAT.HEAD cc-property-end &
+       [ --PARALLEL [ --SUBJ-L.LOC #s, --LEFT-PROPERTY #p, --VERB-L.ARG0 #e ] ],
+   ARGS < v1-fin-lrule-rb &
+          [ SYNSEM [ NONLOC contains-no-slash,
+                     LOC [ CAT [ HEAD.AUX +, SUBCAT.LIST.FIRST.LOC.CAT.HEAD.V1.CAT
+                           [ SUBJ < ref-comp-noun-synsem & [ LOC #s ] >,
+                             SUBCAT <! !>, VCOMP < #p > ] ],
+                           CONT [ RELS <! !>, HOOK.INDEX #e ] ] ] ],
+          [ SYNSEM.LOC.CAT.HEAD cc-property-pair ] > ].
+cc-finite-identity := cc-extend-left &
+ [ SYNSEM.LOC.CAT.HEAD cc-property-end &
+    [ --PARALLEL [ --SUBJ-L.LOC #s, --LEFT-PROPERTY.LOC #p, --VERB-L #v ] ],
+   ARGS < cc-finite &
+           [ SYNSEM.LOC [ CAT [ SUBJ < [ LOC #s ] >, SUBCAT.LIST.FIRST.LOC #p ],
+                          CONT.RELS <! #v & cop-id-rel & [ PRED "_sein_v_id-sein_rel" ] !> ] ],
+          [ SYNSEM.LOC.CAT.HEAD cc-property-pair ] > ].
+cc-property-clause := cc-finish &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD cc-property-end &
+    [ --PARALLEL.--RIGHT-PROPERTY adj-prd-synsem &
+       [ LEX-COMPLETE +, NONLOC contains-no-slash, QUE <! !>,
+         LOC [ CAT [ HEAD prd-adj-head & [ SUBJ < ref-comp-noun-synsem > ],
+                     SUBCAT <! !> ] ] ] ],
+   C-CONT.RELS #topics, --TOPICS #topics ].
+cc-identity-clause := cc-finish &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD cc-property-end &
+    [ --PARALLEL cc-right-identity & [ --VERB-R #v ] ],
+   C-CONT.RELS.LIST < #v . #rest >, --TOPICS.LIST #rest ].
+cc-property-marked := cc-predicate-marked & cc-second-property.
+cc-identity-marked := cc-predicate-marked & cc-second-identity.
+cc-property-comma := cc-predicate-comma & cc-second-property.
+cc-identity-comma := cc-predicate-comma & cc-second-identity.
+
+;;; In a personal werden-passive, two overt participles contribute
+;;; separate events and agent variables. Agreement is checked on
+;;; the overt finite auxiliary. Each subject is the affected argument
+;;; of its own participle, not the first argument of an active verb.
+cc-passives := cc-parallel &
+ [ --SUBJ-L.LOC.CONT.HOOK.INDEX #x, --SUBJ-R.LOC.CONT.HOOK.INDEX #y,
+   --VERB-L [ ARG0 [ E #tam & [ STATIVE - ], --PSV apsv, SF prop ], ARG2 #x ],
+   --VERB-R #r & [ ARG0 [ E #tam, --PSV apsv, SF prop ], ARG2 #y ],
+   --TARGET #r ].
+
+cc-passive-row := cc-head.
+cc-passive-pair := cc-head.
+cc-passive-end := cc-end.
+cc-passive-step := non-head-dtr-sign &
+ [ NON-HEAD-DTR [ SYNSEM [ NONLOC contains-no-slash, QUE <! !>, V2 non_v2,
+    LOC [ CAT [ HEAD passive-verb-head &
+                   [ AUX -, VFORM ppp-sm, _VFORM ppp-sm,
+                     SUBJ < saturated-ref-comp-noun-synsem > ],
+                VCOMP <>, UCOMPS <>, SUBCAT <! !> ],
+          CONT [ KEY [ LBL #l, ARG0 #e ], HOOK [ LTOP #l, INDEX #e ] ] ] ] ] ].
+
+cc-second-passive := cc-passive-step &
+ [ SYNSEM.LOC.CAT.HEAD cc-passive-row &
+    [ --PARALLEL cc-passives & [ --SUBJ-R.LOC #s, --VERB-R #v ] ],
+   NON-HEAD-DTR
+       [ SYNSEM.LOC [ CAT.HEAD.SUBJ.FIRST.LOC #s, CONT.KEY #v ] ] ].
+cc-passive-marked := cc-extend-right & cc-second-passive &
+ [ NON-HEAD-DTR #p, ARGS < [ SYNSEM.LOC.CAT.HEAD cc-start ], #p > ].
+cc-passive-comma := cc-delimited & cc-second-passive &
+ [ NON-HEAD-DTR #p, ARGS < [ SYNSEM #subj ], #p >,
+   SYNSEM.PUNCT.--LEFT_SISTER_RPUNCT [ --OVERT-COMMA +, --COLON-END -, --SEMICOLON-END - ],
+   SYNSEM.LOC.CAT.HEAD.--PARALLEL.--SUBJ-R #subj ].
+cc-both-passives := cc-extend-left & cc-passive-step &
+ [ SYNSEM.LOC.CAT.HEAD cc-passive-pair &
+       [ --PARALLEL [ --SUBJ-L.LOC #s, --VERB-L #v ] ],
+   NON-HEAD-DTR #p & [ SYNSEM.LOC [ CAT.HEAD.SUBJ.FIRST.LOC #s, CONT.KEY #v ] ],
+   ARGS < #p,
+          [ SYNSEM.LOC.CAT.HEAD cc-passive-row ] > ].
+cc-passive-aux := cc-extend-left &
+ [ SYNSEM.LOC.CAT.HEAD cc-passive-end &
+       [ --PARALLEL [ --SUBJ-L.LOC #s, --VERB-L.ARG0 #e ] ],
+   ARGS < v1-fin-lrule-rb &
+       [ SYNSEM [ NONLOC contains-no-slash,
+          LOC [ CAT [ HEAD [ AUX +, PASSIVE psv+ ],
+                      SUBCAT.LIST.FIRST.LOC.CAT.HEAD.V1.CAT
+                        [ SUBJ < ref-comp-noun-synsem & [ LOC #s ] >, SUBCAT <! !>,
+                          VCOMP < passive-verb-synsem > ] ],
+                CONT [ RELS <! !>, HOOK.INDEX #e ] ] ] ],
+          [ SYNSEM.LOC.CAT.HEAD cc-passive-pair ] > ].
+cc-passive-clause := cc-initial &
+ [ ARGS < [ SYNSEM #s ],
+          [ SYNSEM.LOC.CAT.HEAD cc-passive-end &
+            [ --PARALLEL [ --PAIRING normal-coord, --SUBJ-L #s,
+                            --VERB-L.ARG2 #x, --VERB-R.ARG2 #y ] ] ] >,
+   C-CONT.RELS #topics, --TOPICS #topics & <! [ ARG2 #x ], [ ARG2 #y ] !> ].

@@ -9,8 +9,13 @@
 
 ;;; Million and Milliarde are nouns in isolation. Preserve the stems
 ;;; for complex number morphology, but not as standalone cardinals.
+;;; An uninflected cardinal preserves any genitive exponent inside
+;;; the nominal (100 alter Bücher). It cannot supply one on its own.
+;;; The determiner construction and the -er rule license their own forms.
 card_infl_rule :=
-                 [ SYNSEM.LOC.CAT.HEAD.--CARD-GEN #gen, ARGS.FIRST.MORPH.LIST.FIRST.HEAD.--ZERO-GEN #gen ] &
+                 [ SYNSEM.LOC.CAT.HEAD [ --CARD-GEN #gen,
+                                         MOD.LOC.--NOM-CUE.--GEN-ATTR #gen ],
+                   ARGS.FIRST.MORPH.LIST.FIRST.HEAD.--ZERO-GEN #gen ] &
                  [ SYNSEM [ --MEASURE-BOUND +, --COUNT-END -,
                             LOC.CAT.HEAD.MOD.LOC.CAT.HEAD.--BARE-SCALE + ] ] & card-infl-lrule.
 

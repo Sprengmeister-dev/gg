@@ -15,6 +15,9 @@
 ;;; A selected result is a property of the raised object. Retain
 ;;; the same predicative lexical entry for ordinary predication.
 adj-prd-le := gradable-prd-le & [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ].
+;;; A lexical property selected by a copula or a selecting verb.
+;;; No free, simultaneous participant state follows from that use.
+selected-property-le := adj-prd-le & [ SYNSEM.LOC.CAT.HEAD.--DEPICTIVE - ].
 gradable-prd-le := basic-property-adj-le & [ SYNSEM.LOC.CONT.KEY.--TEMPERATURE - ] &
   [ SYNSEM.LOC.CONT.KEY.--MOTION-RESULT - ].
 motion-result-adj-le := [ SYNSEM.LOC.CONT.KEY.--EXTENT-DIM no-extent ] &
@@ -293,6 +296,16 @@ adj-scomp-v2-prd-le := adj-scomp-v2-prd-sign-lex &
 				     CONT [ KEY #k &[ ARG2 #auxhand ],
 					    rels <! #k !>] ] ]].
 
+;;; Evaluations take a propositional subject, expressed by a finite
+;;; dass clause or a marked V2 report. No interrogative, imperative or
+;;; bare comma V2 is licensed by this alternation.
+evaluation-subject-le := simple-subj-adj-prd-lex &
+ handle-subj-adj-prd-lex & reg-adj-morph-le & reg-keyrel-lex & nonv-reg-subj-lex &
+ [ SYNSEM [ LKEYS.--SUBJFORM dass-v2-cf,
+            LOC.CAT [ HEAD.SUBJ < v2-comp-or-comp-synsem &
+                  [ LOC [ CAT.HEAD.CFORM dass-v2-cf, --MOD-CUE.--DIRECT-HOST + ] ] >,
+                      SUBCAT <! !> ] ] ].
+
 adj-scomp-subj-prd-le := adj-scomp-subj-prd-sign-lex &
 			 reg-adj-morph-le & 
 			 reg-keyrel-lex &
@@ -323,6 +336,7 @@ common-intersect-adv-le :=
 ;; A fronted temporal predicate supplies no local manner host.
 local-intersect-adv-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT - ] & common-local-intersect-le.
 common-local-intersect-le := common-intersect-adv-le &
+   [ SYNSEM.LOC.CAT.HEAD.--AFTER-V2 - ] &
    [ SYNSEM [ LKEYS.MCLASS.--POST-CLASS #post,
               LOC [ CAT.HEAD.--POST-TIME #post,
                     --LOCAL-HOST - ] ] ].
@@ -330,7 +344,8 @@ common-local-intersect-le := common-intersect-adv-le &
 ;;; Bare manner and frequency adverbs preserve the current value.
 ;;; A degree modifier may still license the larger phrase (so fest).
 context-intersect-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT + ] & local-adv-base-le.
-intersect-adv-le := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT - ] & local-adv-base-le.
+unmarked-intersect-base := [ SYNSEM.LOC.--MOD-CUE.--COMPARISON-CONTEXT - ] & local-adv-base-le.
+intersect-adv-le := unmarked-intersect-base.
 local-adv-base-le := common-local-intersect-le &
    [ SYNSEM [ --DASS-CUE #cue, LOC [ --MOD-CUE.--FRONT-RESULT #cue, CAT.HEAD.MOD.--DASS-CUE #cue ] ] ].
 
@@ -415,9 +430,15 @@ basic-scopal-adv-le := scopal-adv-lex &
 		       [ synsem.loc.cat.head.top bool ].
 
 scopal-adv-le := basic-scopal-adv-le.
-;;; Members retain their ordinary adverbial use. A sibling of the
-;;; unmarked class, selected by the postinitial construction only.
+;;; The exterior position can be selected independently of the
+;;; postinitial slot. The two possibilities overlap lexically.
+detachable-scope-le := basic-scopal-adv-le.
+detachable-medial-le := detachable-scope-le & postinitial-adv-le.
+detachable-link-le := unmarked-intersect-base.
+
 postinitial-adv-le := basic-scopal-adv-le.
+medial-only-adv-le := postinitial-adv-le.
+preface-only-scope-le := detachable-scope-le.
 
 scopal-adv-abbrev-le := basic-scopal-adv-le &
 			dotted_sign.
@@ -1344,6 +1365,12 @@ transitive-motion-activity-le := motion-activity-lex & trans-nerg-str-verb-le.
 contact-transitive-le := trans-nerg-str-verb-le &
     [ SYNSEM.LOC.CONT [ HOOK.INDEX.--STATE.--STATE-OK #state,
                         KEY.ARG2.SORT.--CONTACT-RESULT #state ] ].
+
+;;; Grooming and surface treatment select a physical patient. The
+;;; participle can describe a simultaneous condition during an event,
+;;; but supplies no independent condition on nominal identification.
+surface-treatment-le := trans-nerg-str-verb-le &
+ [ SYNSEM.LOC.CONT [ KEY.ARG2.SORT ngloc_object_poly, HOOK.INDEX.--STATE.--COP-OK - ] ].
 
 ;;; This sense supplies no result state of its object on its own.
 activity-object-le := nonresult-transitive-le &
@@ -3800,6 +3827,7 @@ unk-time-mod-noun-ty-le :=
 				       ]].
 
 cardyear-noun-ty-le :=
+ [ SYNSEM.LOC.--NOM-CUE.--CAN-COUNT - ] &
  [ SYNSEM.LOC.CAT.HEAD.--SHORT-STANDARD + ] &
  [ SYNSEM.LOC.CONT.HOOK.INDEX.--TEMPORAL-POINT + ] &
 		      form-noun-flex &
@@ -4103,7 +4131,7 @@ basic-mod-and-vlast-clause-le :=
 			  reg-keyrel-lex.
 
 
-mod-and-v2-clause-le := [ SYNSEM.LOC.CAT.HEAD.--FREE-SUBORD - ] &
+mod-and-v2-clause-le := [ SYNSEM.LOC.CAT.HEAD [ --FREE-SUBORD -, --ENDS-V2 + ] ] &
 		       subordination-v2-and-sign-lex &
 		       reg-keyrel-lex.
 
@@ -6413,7 +6441,16 @@ reg-morph-le := stem-or-lex-sign &
 
 
 
-reg-noun-morph-le :=
+;;; Nominal compounds share the right head's CAT. The ordinary
+;;; mass construction remains available independently of the
+;;; dedicated time, currency, length and portion senses.
+reg-noun-morph-le := noun-morph-base-le &
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--BOUND-MEASURE - ].
+bound-measure-morph-le := noun-morph-base-le &
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--BOUND-MEASURE + ].
+noun-morph-base-le :=
+                    [ SYNSEM.LOC.--MOD-CUE.--ATTR-CARD - ] &
+                    [ SYNSEM.LOC.--NOM-CUE.--NN-JOINS <> ] &
                     [ --NN-SITE #site, SYNSEM.LOC.CONT.HOOK #site ] &
 		    reg-morph-le &
 		    [synsem.lkeys.mclass nclass & [u #u],
@@ -6878,6 +6915,7 @@ in-hoehe-von-rel := prep-mod-rel & [ PRED "_in+höhe+von_p_rel" ].
 ;;; The deprivation-of-liberty reading is measured in time. It has
 ;;; no independent null determiner and does not denote a building.
 duration-content-synsem := intr-det-ref-comp-noun-synsem-syn &
+ [ LOC.CAT.HEAD.--SPEC-SELECTION.--BOUND-MEASURE + ] &
  [ LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION time ].
 
 ;;; A margin measured in points is a separate scale. Time, liquid
@@ -6894,7 +6932,7 @@ score-margin-le := form-noun-flex & lexical-sign & nocomma-sign &
 duration-content-stem-synsem := duration-content-synsem & common-noun-synsem-sem.
 duration-content-compound-synsem := duration-content-synsem & compound-noun-synsem.
 duration-content-le := form-noun-flex & lexical-sign & nocomma-sign &
- nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+ nom-reg-key-lex & bound-measure-morph-le & non-carg-noun-lex &
  [ SYNSEM duration-content-stem-synsem &
    [ LKEYS [ --SUBJOPT -, KEYSORT time_sit_poly ], NONLOC undef-nonlocs_min, QUE <! !>,
      LOC [ CAT.HEAD.--SPEC-SELECTION measure-spec-selection & [ --DIMENSION time ],
@@ -7096,6 +7134,12 @@ one-bound-le := dim-grad-np-le &
                                    RELS.LIST.FIRST [ PRED "_ein_q_rel", ARG0 #i ] ] ] ] ],
                 CONT [ HOOK.XARG #i & ref-ind, KEY [ ARG1 #i, LBL #h ] ] ] ].
 
+;;; The singular article contributes the value one. The temporal unit
+;;; supplies the scale, including with an intervening fraction adjective.
+approx-interval-le := one-bound-le &
+ [ SYNSEM.LOC [ --MOD-CUE.--APPROX-INTERVAL +,
+                CAT.HEAD.MOD.LOC.CONT.KEY time_rel & [ --UNIT-DIM extent-time ] ] ].
+
 ;;; A route heading can be a genitive description or a destination
 ;;; label. Bare common labels must denote places and be singular.
 direction-mod-rel := prep-mod-rel & [ PRED "_richtung_p_dir_rel" ].
@@ -7288,6 +7332,11 @@ physical-mass-unit-le := count-noun-mass-unit-le &
  [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--CONTENT-SORT food_subst_poly ].
 
 ;;; A genitive referring to a type of offence names the grounds.
+risk-cause-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "wegen" >,
+   SYNSEM [ LOC.CAT.SUBCAT.LIST.FIRST.LOC [ ADJUNCTION unmodified, UNIAGR g-s-f ],
+            LKEYS [ KEYREL wegen_rel, --COMPAGR g-s-f ] ] ].
+
 offence-cause-le := pnc-le &
  [ MORPH.LIST.FIRST.STEM < "wegen" >,
    SYNSEM.LKEYS [ KEYREL wegen_rel, --COMPAGR g-s-g ] ].
@@ -7584,6 +7633,7 @@ definite-fraction-bound-le := fraction-approx-le &
 ;;; A distributive can scope over a complex numeral, including a
 ;;; threshold. It is not a second threshold selecting an empty noun.
 distributed-cardinal-le := scopal-adv-le &
+ [ SYNSEM.LOC.CAT.HEAD [ --CARD-GEN #gen, MOD.LOC.CAT.HEAD.--CARD-GEN #gen ] ] &
  [ SYNSEM [ --MEASURE-BOUND #bound,
             LOC [ --MOD-CUE.--DISTRIBUTED +,
                   CAT.HEAD.MOD cardinal-number-synsem-syn &
@@ -7691,6 +7741,26 @@ rate-denominator-le := mod-indef-prep-le &
             LOC [ CONT.KEY nonregional-pp-rel,
                   CAT.SUBCAT.LIST.FIRST.LOC [ --NOM-CUE.--CAN-COUNT +,
                                              CONT.KEY non_abstr_nom_rel ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A denominator introduced by je or pro can itself be a counted NP.
+;;; Its cardinal is internal to the NP. Ordinary distributive je
+;;; modifies a number and does not introduce a denominator.
+counted-denominator-le := mod-prep-le &
+ [ SYNSEM [ LKEYS [ --COMPAGR da-p-g, KEYSORT any-adj, MCLASS pclass ],
+            LOC [ CONT.KEY nonregional-pp-rel,
+                  CAT [ HEAD.VERBMODPOSS -,
+                        SUBCAT.LIST.FIRST [ --MEASURE-BOUND +, LPER +,
+                          LOC [ --MOD-CUE [ --ATTR-CARD +, --DISTRIBUTED - ],
+                                --NOM-CUE.--SET-DOMAIN -,
+                                CONT.KEY non_abstr_nom_rel ] ] ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Units with a regular count plural in -s may additionally leave
+;;; number unexpressed when quantified by a cardinal (e.g. 16 Bit).
+invariant-counted-unit-le := count-noun-le &
+ [ SYNSEM [ LKEYS [ --SUBJOPT -, KEYAGR c-p-g, MCLASS nclass-invariant-pl ],
+            LOC.CAT.SPR.FIRST.LOC.--MOD-CUE.--ATTR-CARD + ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; In complex prepositions the medial noun is still capitalized.
@@ -7926,8 +7996,11 @@ finite-description-subj := inf-description-copula &
 question-description-subj := finite-description-subj &
  [ LOC.CAT [ SUBJ < int-clause-synsem >,
              SUBCAT.LIST.FIRST.LOC.CONT.KEY.--CONTENT-HOST.--QUESTION + ] ].
+;;; A selected propositional subject may also be a colon report.
+;;; Unintroduced comma V2 (selected-v2-projection) is not a subject.
 proposition-description-subj := finite-description-subj &
- [ LOC.CAT [ SUBJ < comp-synsem & [ LOC.CAT.HEAD.CFORM dass-cf ] >,
+ [ LOC.CAT [ SUBJ < v2-comp-or-comp-synsem &
+               [ LOC [ CAT.HEAD.CFORM dass-v2-cf, --MOD-CUE.--DIRECT-HOST + ] ] >,
              SUBCAT.LIST.FIRST.LOC.CONT.KEY.--CONTENT-HOST.--PROPOSITION + ] ].
 
 inf-description-le := subcat-closed-verb-lex & reg-keyrel-lex &
@@ -8397,15 +8470,24 @@ portion-scale := ontology.
 loose-quantity-scale := ontology.
 ;;; A compound adds EPs without changing the head selection.
 measured-referent-synsem := intr-det-ref-comp-noun-synsem-syn &
+ [ LOC.CAT.HEAD.--SPEC-SELECTION.--BOUND-MEASURE + ] &
  [ LOC.CAT.HEAD.--SPEC-SELECTION measure-spec-selection ].
 measured-referent-stem-synsem := measured-referent-synsem & common-noun-synsem-sem.
 measured-referent-compound-synsem := measured-referent-synsem & compound-noun-synsem.
-measured-referent-le := form-noun-flex & lexical-sign & nocomma-sign &
- nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+bound-content-le := form-noun-flex & lexical-sign & nocomma-sign &
+ nom-reg-key-lex & bound-measure-morph-le & non-carg-noun-lex &
  [ SYNSEM measured-referent-stem-synsem &
-   [ LKEYS [ --SUBJOPT -, KEYSORT abstract ], NONLOC undef-nonlocs_min, QUE <! !>,
+   [ LKEYS.--SUBJOPT -, NONLOC undef-nonlocs_min, QUE <! !>,
      LOC.CONT [ KEY std_nom_rel, HOOK.INDEX [ MASS-UNIT -, --DIRECT-PNC - ] ] ],
    TOKENS.+LIST *native-trait-list* ].
+;;; Length may quantify a dimension (Höhe) or a continuous material
+;;; (Stoff). The latter does not acquire an abstract sort or license
+;;; the same unit with every mass noun.
+length-material-le := bound-content-le &
+ [ SYNSEM [ LKEYS.KEYSORT substance,
+            LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION length-scale ] ].
+measured-referent-le := bound-content-le &
+ [ SYNSEM.LKEYS.KEYSORT abstract ].
 monetary-content-le := measured-referent-le &
  [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION cash-scale ].
 spatial-content-le := measured-referent-le &

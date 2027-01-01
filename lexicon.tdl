@@ -1874,7 +1874,7 @@ aber-itj := interjection-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-aber_adv := postinitial-adv-le &
+aber_adv := medial-only-adv-le &
  [ MORPH.LIST.FIRST.STEM < "aber" >,
    SYNSEM.LKEYS [ KEYREL "_aber_a_rel",
                     MCLASS pclass ],
@@ -5867,9 +5867,9 @@ abteilung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-abteilungsleiter-n := count-noun-le &
+abteilungsleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Abteilungsleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_abteilungsleiter_n_rel",
                     KEYSORT human,
@@ -10675,9 +10675,9 @@ aktivist-n := count-noun-le &
                     MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
-aktivistin-n := count-noun-le &
+aktivistin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Aktivistin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_aktivistin_n_rel",
                     KEYSORT human,
@@ -12150,7 +12150,7 @@ allerbest-isect-prd := adj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-allerdings-scopal := postinitial-adv-le &
+allerdings-scopal := detachable-medial-le &
  [ MORPH.LIST.FIRST.STEM < "allerdings" >,
    SYNSEM.LKEYS [ KEYREL "_allerdings_a_rel",
                     MCLASS pclass ],
@@ -13361,7 +13361,7 @@ also-itj := interjection-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-also_scopal := scopal-adv-le &
+also_scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "also" >,
    SYNSEM.LKEYS [ KEYREL "_also_a_rel",
                     MCLASS pclass ],
@@ -15868,9 +15868,9 @@ analysis-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-analyst-n := count-noun-le &
+analyst-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Analyst" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_analyst_n_rel",
                     KEYSORT human,
@@ -16413,7 +16413,7 @@ anderen-non-prd := adj-non-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-andererseits-scopal := scopal-adv-le &
+andererseits-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "andererseits" >,
    SYNSEM.LKEYS [ KEYREL "_andererseits_a_rel",
                     MCLASS pclass ],
@@ -25781,9 +25781,9 @@ arbeitsminister-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-arbeitsministerin-n := count-noun-le &
+arbeitsministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Arbeitsministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_arbeitsministerin_n_rel",
                     KEYSORT human,
@@ -26648,9 +26648,9 @@ architekt-dot-n := count-noun-form-le &
                     MCLASS n-form-class ],
    TOKENS.+LIST *native-trait-list* ].
 
-architekt-n := count-noun-le &
+architekt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Architekt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_architekt_n_rel",
                     KEYSORT human,
@@ -26666,9 +26666,9 @@ architektenentwurf-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-architektin-n := count-noun-le &
+architektin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Architektin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_architektin_n_rel",
                     KEYSORT human,
@@ -27380,9 +27380,9 @@ armeeangehöriger-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-armeechef-n := count-noun-le &
+armeechef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Armeechef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_armeechef_n_rel",
                     KEYSORT human,
@@ -33020,9 +33020,9 @@ aufsichtsrat-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-aufsichtsratschef-n := count-noun-le &
+aufsichtsratschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Aufsichtsratschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_aufsichtsratschef_n_rel",
                     KEYSORT human,
@@ -38838,7 +38838,7 @@ ausserachtlassung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ausserdem-scopal := scopal-adv-le &
+ausserdem-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "außerdem" >,
    SYNSEM.LKEYS [ KEYREL "_außerdem_a_rel",
                     MCLASS pclass ],
@@ -41213,9 +41213,9 @@ autopsie-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-autor-n := count-noun-le &
+autor-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Autor" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_autor_n_rel",
                     KEYSORT human,
@@ -42913,14 +42913,6 @@ baendigen-tr := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-baenke-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Bänke" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-g,
-                    KEYREL "_bänke_n_rel",
-                    KEYSORT anything ],
-   TOKENS.+LIST *native-trait-list* ].
-
 baer-babel := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bär" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
@@ -44284,13 +44276,14 @@ banja-ne := proper-noun-le &
                     KEYTAG "Banja" ],
    TOKENS.+LIST *native-trait-list* ].
 
-bank-n := company-classifier-noun-le &
+bank-n := count-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bank" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_bank_n_rel",
-                    KEYSORT inst_loc_coll_poly,
+                    KEYSORT object,
                     MCLASS nclass-7_+u ],
+   --NN-EDGE [ --J-DATEN -, --J-BENCH - ],
    TOKENS.+LIST *native-trait-list* ].
 
 bank-sarasin-tochter-n := count-noun-le &
@@ -44302,13 +44295,14 @@ bank-sarasin-tochter-n := count-noun-le &
                     MCLASS nclass-8_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-bank_finance-n := count-noun-le &
+bank_finance-n := company-classifier-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bank" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_bank_finance_n_rel",
                     KEYSORT inst_loc_coll_poly,
                     MCLASS nclass-9 ],
+   --NN-EDGE.--J-DATEN -,
    TOKENS.+LIST *native-trait-list* ].
 
 bankableger-n := count-noun-le &
@@ -45864,9 +45858,9 @@ bassajew-ne := proper-noun-le &
                     KEYTAG "Bassajew" ],
    TOKENS.+LIST *native-trait-list* ].
 
-bassist-n := count-noun-le &
+bassist-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bassist" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bassist_n_rel",
                     KEYSORT human,
@@ -46497,9 +46491,9 @@ bauernpartei-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bauernpraesident-n := count-noun-le &
+bauernpraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bauernpräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bauernpräsident_n_rel",
                     KEYSORT human,
@@ -46842,9 +46836,9 @@ bauleistung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bauleiter-n := count-noun-le &
+bauleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bauleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bauleiter_n_rel",
                     KEYSORT human,
@@ -47417,9 +47411,9 @@ bauunternehmen-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-bauunternehmer-n := count-noun-le &
+bauunternehmer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bauunternehmer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bauunternehmer_n_rel",
                     KEYSORT human,
@@ -52676,10 +52670,9 @@ bekaempfung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bekannt-adj-s := adj-scomp-subj-prd-le &
+bekannt-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "bekannt" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_bekannt_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_bekannt_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -54898,18 +54891,18 @@ beraten-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-irr-no-ge ],
    TOKENS.+LIST *native-trait-list* ].
 
-berater-tsnlp := count-noun-le &
+berater-tsnlp := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Berater" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_berater_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-beraterin-n := count-noun-le &
+beraterin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Beraterin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_beraterin_n_rel",
                     KEYSORT human,
@@ -55927,9 +55920,9 @@ bergsteigen-n := deverbal-noun-le &
                     MCLASS nclass-1_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-bergsteiger-n := count-noun-le &
+bergsteiger-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bergsteiger" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bergsteiger_n_rel",
                     KEYSORT human,
@@ -60772,18 +60765,18 @@ betreuen-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-betreuer-n := count-noun-le &
+betreuer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Betreuer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_betreuer_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-betreuerin-n := count-noun-le &
+betreuerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Betreuerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_betreuerin_n_rel",
                     KEYSORT human,
@@ -61137,9 +61130,9 @@ betriebskrankenkasse-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-betriebsleiter-n := count-noun-le &
+betriebsleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Betriebsleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_betriebsleiter_n_rel",
                     KEYSORT human,
@@ -63453,9 +63446,9 @@ bezirksvertretung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bezirksvorsteher-n := count-noun-le &
+bezirksvorsteher-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bezirksvorsteher" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bezirksvorsteher_n_rel",
                     KEYSORT human,
@@ -65102,9 +65095,9 @@ bildungsminister-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bildungsministerin-n := count-noun-le &
+bildungsministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bildungsministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_bildungsministerin_n_rel",
                     KEYSORT human,
@@ -65668,8 +65661,9 @@ bingen-n := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 binnen-appr-mod := mod-prep-le &
- [ MORPH.LIST.FIRST.STEM < "binnen" >,
-   SYNSEM.LKEYS [ --COMPAGR g-n-g,
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.SORT time,
+   MORPH.LIST.FIRST.STEM < "binnen" >,
+   SYNSEM.LKEYS [ --COMPAGR gd-n-g,
                     KEYREL binnen_rel,
                     KEYSORT any-adj,
                     MCLASS pclass ],
@@ -65900,9 +65894,9 @@ bioinformatik-n := count-noun-le &
                     MCLASS nclass-7_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-biologe-n := count-noun-le &
+biologe-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Biologe" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_biologe_n_rel",
                     KEYSORT human,
@@ -75729,9 +75723,9 @@ bundesbildungsminister-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-bundesbildungsministerin-n := count-noun-le &
+bundesbildungsministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bundesbildungsministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_bundesbildungsministerin_n_rel",
                     KEYSORT human,
@@ -75912,9 +75906,9 @@ bundesgerichtshof-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-bundesgeschaeftsfuehrer-n := count-noun-le &
+bundesgeschaeftsfuehrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bundesgeschäftsführer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bundesgeschäftsführer_n_rel",
                     KEYSORT human,
@@ -76018,9 +76012,9 @@ bundesheer-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-bundesinnenminister-n := count-noun-le &
+bundesinnenminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bundesinnenminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bundesinnenminister_n_rel",
                     KEYSORT human,
@@ -76045,9 +76039,9 @@ bundesinstitut-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-bundesjustizministerin-n := count-noun-le &
+bundesjustizministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bundesjustizministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_bundesjustizministerin_n_rel",
                     KEYSORT human,
@@ -76196,18 +76190,18 @@ bundesluftwaffe-ne := proper-noun-le &
                     KEYTAG "Bundesluftwaffe" ],
    TOKENS.+LIST *native-trait-list* ].
 
-bundesminister-n := count-noun-le &
+bundesminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bundesminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bundesminister_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-bundesministerin-n := count-noun-le &
+bundesministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bundesministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_bundesministerin_n_rel",
                     KEYSORT human,
@@ -76820,9 +76814,9 @@ bundeswettbewerb-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-bundeswirtschaftsminister-n := count-noun-le &
+bundeswirtschaftsminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bundeswirtschaftsminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_bundeswirtschaftsminister_n_rel",
                     KEYSORT human,
@@ -80897,9 +80891,9 @@ chefposten-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-chefredakteur-n := count-noun-le &
+chefredakteur-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Chefredakteur" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_chefredakteur_n_rel",
                     KEYSORT human,
@@ -80960,9 +80954,9 @@ chefverhandler-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-chefvolkswirt-n := count-noun-le &
+chefvolkswirt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Chefvolkswirt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_chefvolkswirt_n_rel",
                     KEYSORT human,
@@ -81892,9 +81886,9 @@ chorgesang-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-chorleiter-n := count-noun-le &
+chorleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Chorleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_chorleiter_n_rel",
                     KEYSORT human,
@@ -85650,7 +85644,7 @@ daher-sp_-vc := prefix-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-daher_aprep-pav := intersect-adv-le &
+daher_aprep-pav := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "daher" >,
    SYNSEM.LKEYS [ KEYREL "_daher_a_rel",
                     MCLASS pclass ],
@@ -87073,7 +87067,7 @@ datenbank-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_datenbank_n_rel",
                     KEYSORT thing,
-                    MCLASS nclass-7_+u ],
+                    MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
 datenbankhersteller-n := count-noun-le &
@@ -90155,7 +90149,7 @@ dennis-ne := proper-noun-le &
                     KEYTAG "Dennis" ],
    TOKENS.+LIST *native-trait-list* ].
 
-dennoch-scopal := scopal-adv-le &
+dennoch-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "dennoch" >,
    SYNSEM.LKEYS [ KEYREL "_dennoch_a_rel",
                     MCLASS pclass ],
@@ -90660,7 +90654,7 @@ desgleichen-isect := intersect-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-deshalb-pav := intersect-adv-le &
+deshalb-pav := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "deshalb" >,
    SYNSEM.LKEYS [ KEYREL "_deshalb_a_rel",
                     MCLASS pclass ],
@@ -91262,10 +91256,9 @@ deutlich-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-deutlich-s := adj-scomp-subj-prd-le &
+deutlich-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "deutlich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_deutlich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_deutlich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -92160,9 +92153,9 @@ diagramm-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-diakon-n := count-noun-le &
+diakon-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Diakon" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_diakon_n_rel",
                     KEYSORT human,
@@ -94308,9 +94301,9 @@ diplomarbeit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-diplomat-n := count-noun-le &
+diplomat-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Diplomat" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_diplomat_n_rel",
                     KEYSORT human,
@@ -115073,10 +115066,9 @@ empirismus-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-empoerend-adj-s := adj-scomp-subj-prd-le &
+empoerend-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "empörend" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_empörend_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_empörend_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -117017,7 +117009,7 @@ entfuehrung-n := count-noun-le &
 
 entgegen-prep-comp := comp-prep-le &
  [ MORPH.LIST.FIRST.STEM < "entgegen" >,
-   SYNSEM.LKEYS [ KEYAGR g-n-g,
+   SYNSEM.LKEYS [ KEYAGR d-n-g,
                     KEYFORM entgegen-pform,
                     KEYREL _entgegen_p_sel_rel,
                     MCLASS pclass ],
@@ -117025,7 +117017,7 @@ entgegen-prep-comp := comp-prep-le &
 
 entgegen-prep-mod := mod-prep-le &
  [ MORPH.LIST.FIRST.STEM < "entgegen" >,
-   SYNSEM.LKEYS [ --COMPAGR g-n-g,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL entgegen_rel,
                     KEYSORT any-adj,
                     MCLASS pclass ],
@@ -117033,7 +117025,7 @@ entgegen-prep-mod := mod-prep-le &
 
 entgegen-prep-prd := prd-prep-le &
  [ MORPH.LIST.FIRST.STEM < "entgegen" >,
-   SYNSEM.LKEYS [ --COMPAGR g-n-g,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     --SUBJAGR *top*,
                     KEYREL entgegen_rel,
                     KEYSORT any-adj,
@@ -119025,9 +119017,9 @@ entwicklungschance-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-entwicklungschef-n := count-noun-le &
+entwicklungschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Entwicklungschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_entwicklungschef_n_rel",
                     KEYSORT human,
@@ -125586,7 +125578,7 @@ erstellung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-erstens-sa := intersect-adv-le &
+erstens-sa := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "erstens" >,
    SYNSEM.LKEYS [ KEYREL "_erstens_a_rel",
                     MCLASS pclass ],
@@ -127055,18 +127047,18 @@ erziehen-t-v := trans-nerg-str-verb-le &
                     MCLASS vclass-irr-no-ge ],
    TOKENS.+LIST *native-trait-list* ].
 
-erzieher-n := count-noun-le &
+erzieher-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Erzieher" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_erzieher_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-erzieherin-n := count-noun-le &
+erzieherin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Erzieherin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_erzieherin_n_rel",
                     KEYSORT human,
@@ -127380,6 +127372,7 @@ es-expl-nom := es-expl-sign &
    TOKENS.+LIST *native-trait-list* ].
 
 es-nom-pis := pers-pron-le &
+ [ SYNSEM.LOC.--NOM-CUE.--CONTRASTABLE - ] &
  [ SYNSEM.--CASE-CUE - ] &
  [ MORPH.LIST.FIRST.STEM < "es" >,
    SYNSEM.LKEYS [ KEYAGR n-s-n,
@@ -132681,9 +132674,9 @@ fahren-v-3421 := travel-activity-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-fahrer-n := count-noun-le &
+fahrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fahrer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_fahrer_n_rel",
                     KEYSORT human,
@@ -133313,7 +133306,7 @@ fairy-ne := proper-noun-le &
                     KEYTAG "Fairy" ],
    TOKENS.+LIST *native-trait-list* ].
 
-fakt-n := count-noun-le &
+fakt-n := propositional-count-le &
  [ MORPH.LIST.FIRST.STEM < "Fakt" >,
    SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
@@ -139623,9 +139616,9 @@ feuerwehrwagen-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-feuerwerk-n := count-noun-le &
+feuerwerk-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Feuerwerk" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_feuerwerk_n_rel",
                     KEYSORT situation,
@@ -140054,9 +140047,9 @@ filialleiter-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-filialleiterin-n := count-noun-le &
+filialleiterin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Filialleiterin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_filialleiterin_n_rel",
                     KEYSORT human,
@@ -140621,9 +140614,9 @@ finanzchaos-n := count-noun-le &
                     MCLASS nclass-7_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-finanzchef-n := count-noun-le &
+finanzchef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Finanzchef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_finanzchef_n_rel",
                     KEYSORT human,
@@ -140655,9 +140648,9 @@ finanzdilemma-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-finanzdirektor-n := count-noun-le &
+finanzdirektor-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Finanzdirektor" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_finanzdirektor_n_rel",
                     KEYSORT human,
@@ -140689,9 +140682,9 @@ finanzergebnis-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-finanzexperte-n := count-noun-le &
+finanzexperte-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Finanzexperte" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_finanzexperte_n_rel",
                     KEYSORT human,
@@ -141085,9 +141078,9 @@ finanzmarktforschung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-finanzminister-n := count-noun-le &
+finanzminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Finanzminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_finanzminister_n_rel",
                     KEYSORT human,
@@ -141297,9 +141290,9 @@ finanzsenator-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-finanzsenatorin-n := count-noun-le &
+finanzsenatorin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Finanzsenatorin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_finanzsenatorin_n_rel",
                     KEYSORT human,
@@ -141828,9 +141821,9 @@ firmenbuch-n := count-noun-le &
                     MCLASS nclass-4_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-firmenchef-n := count-noun-le &
+firmenchef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Firmenchef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_firmenchef_n_rel",
                     KEYSORT human,
@@ -141900,9 +141893,9 @@ firmengewinn-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-firmengruender-n := count-noun-le &
+firmengruender-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Firmengründer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_firmengründer_n_rel",
                     KEYSORT human,
@@ -145609,10 +145602,9 @@ folgenlos-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-folgerichtig-adj-s := adj-scomp-subj-prd-le &
+folgerichtig-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "folgerichtig" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_folgerichtig_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_folgerichtig_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -145682,7 +145674,7 @@ folgezeit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-folglich-scopal := scopal-adv-le &
+folglich-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "folglich" >,
    SYNSEM.LKEYS [ KEYREL "_folglich_a_rel",
                     MCLASS pclass ],
@@ -146506,9 +146498,9 @@ forschen-v-3622 := site-intrans-activity-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-forscher-n := count-noun-le &
+forscher-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Forscher" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_forscher_n_rel",
                     KEYSORT human,
@@ -147435,9 +147427,9 @@ fotogalerie-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-fotograf-n := count-noun-le &
+fotograf-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fotograf" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_fotograf_n_rel",
                     KEYSORT human,
@@ -147472,9 +147464,9 @@ fotografieren-v := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-fotografin-n := count-noun-le &
+fotografin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fotografin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_fotografin_n_rel",
                     KEYSORT human,
@@ -148148,9 +148140,9 @@ fraktion-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-fraktionschef-n := count-noun-le &
+fraktionschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fraktionschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_fraktionschef_n_rel",
                     KEYSORT human,
@@ -149603,7 +149595,7 @@ freilegung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-freilich-scopal := postinitial-adv-le &
+freilich-scopal := detachable-medial-le &
  [ MORPH.LIST.FIRST.STEM < "freilich" >,
    SYNSEM.LKEYS [ KEYREL "_freilich_a_rel",
                     MCLASS pclass ],
@@ -163144,9 +163136,9 @@ genehmigungsverfahren-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-general-babel := count-noun-le &
+general-babel := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "General" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_general_n_rel",
                     KEYSORT human,
@@ -163188,9 +163180,9 @@ generaldirektionsposten-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-generaldirektor-n := count-noun-le &
+generaldirektor-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Generaldirektor" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_generaldirektor_n_rel",
                     KEYSORT human,
@@ -163206,9 +163198,9 @@ generaldirektor-stellvertreter-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-generaldirektorin-n := count-noun-le &
+generaldirektorin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Generaldirektorin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_generaldirektorin_n_rel",
                     KEYSORT human,
@@ -163231,9 +163223,9 @@ generalinspekteur-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-generalintendant-n := count-noun-le &
+generalintendant-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Generalintendant" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_generalintendant_n_rel",
                     KEYSORT human,
@@ -163257,9 +163249,9 @@ generalleutnant-n := count-noun-le &
                     MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
-generalmajor-n := count-noun-le &
+generalmajor-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Generalmajor" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_generalmajor_n_rel",
                     KEYSORT human,
@@ -163283,9 +163275,9 @@ generalprobe-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-generalsekretaer-n := count-noun-le &
+generalsekretaer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Generalsekretär" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_generalsekretär_n_rel",
                     KEYSORT human,
@@ -163301,9 +163293,9 @@ generalsekretaer-stellvertreter-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-generalsekretaerin-n := count-noun-le &
+generalsekretaerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Generalsekretärin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_generalsekretärin_n_rel",
                     KEYSORT human,
@@ -163344,9 +163336,9 @@ generalstabsbesprechung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-generalstabschef-n := count-noun-le &
+generalstabschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Generalstabschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_generalstabschef_n_rel",
                     KEYSORT human,
@@ -166624,18 +166616,18 @@ geschaeftsfuehrend-isect-prd := adj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-geschaeftsfuehrer-n := count-noun-le &
+geschaeftsfuehrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Geschäftsführer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_geschäftsführer_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-geschaeftsfuehrerin-n := count-noun-le &
+geschaeftsfuehrerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Geschäftsführerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_geschäftsführerin_n_rel",
                     KEYSORT human,
@@ -166722,9 +166714,9 @@ geschaeftsleben-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-geschaeftsleiter-n := count-noun-le &
+geschaeftsleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Geschäftsleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_geschäftsleiter_n_rel",
                     KEYSORT human,
@@ -172028,9 +172020,9 @@ gitarre-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-gitarrist-n := count-noun-le &
+gitarrist-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gitarrist" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_gitarrist_n_rel",
                     KEYSORT human,
@@ -175100,9 +175092,9 @@ gourmet-tempel-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-gouverneur-n := count-noun-le &
+gouverneur-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gouverneur" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_gouverneur_n_rel",
                     KEYSORT human,
@@ -178583,9 +178575,9 @@ gruenden-f := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-gruender-n := count-noun-le &
+gruender-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gründer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_gründer_n_rel",
                     KEYSORT human,
@@ -181001,10 +180993,9 @@ gustl-ne := single-person-name-le &
                     KEYTAG "Gustl" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gut-adj-s := adj-scomp-subj-prd-le &
+gut-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "gut" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_gut_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_gut_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -185560,9 +185551,9 @@ handwerksordnung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-handwerkspraesident-n := count-noun-le &
+handwerkspraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Handwerkspräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_handwerkspräsident_n_rel",
                     KEYSORT human,
@@ -187601,9 +187592,9 @@ hauptgeldgeber-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-hauptgeschaeftsfuehrer-n := count-noun-le &
+hauptgeschaeftsfuehrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hauptgeschäftsführer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_hauptgeschäftsführer_n_rel",
                     KEYSORT human,
@@ -187736,9 +187727,9 @@ hauptlieferant-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-hauptmann-babel := count-noun-le &
+hauptmann-babel := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hauptmann" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_hauptmann_n_rel",
                     KEYSORT human,
@@ -188371,9 +188362,9 @@ hausarrest-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-hausarzt-n := count-noun-le &
+hausarzt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hausarzt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_hausarzt_n_rel",
                     KEYSORT human,
@@ -196820,7 +196811,7 @@ hingebungsvoll-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-hingegen-scopal := postinitial-adv-le &
+hingegen-scopal := medial-only-adv-le &
  [ MORPH.LIST.FIRST.STEM < "hingegen" >,
    SYNSEM.LKEYS [ KEYREL "_hingegen_a_rel",
                     MCLASS pclass ],
@@ -198228,9 +198219,9 @@ historiker-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-historikerin-n := count-noun-le &
+historikerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Historikerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_historikerin_n_rel",
                     KEYSORT human,
@@ -203796,7 +203787,7 @@ hypothekenbank-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_hypothekenbank_n_rel",
                     KEYSORT institution,
-                    MCLASS nclass-7_+u ],
+                    MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
 hypothekengeschäft-n := count-noun-le &
@@ -203859,7 +203850,7 @@ hypovereinsbank-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_hypovereinsbank_n_rel",
                     KEYSORT inst_loc_coll_poly,
-                    MCLASS nclass-7_+u ],
+                    MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
 hysterie-n := count-noun-le &
@@ -205460,9 +205451,9 @@ illustration-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-illustrator-n := count-noun-le &
+illustrator-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Illustrator" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_illustrator_n_rel",
                     KEYSORT human,
@@ -205780,7 +205771,7 @@ immerfort-adv := intersect-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-immerhin-isect := intersect-adv-le &
+immerhin-isect := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "immerhin" >,
    SYNSEM.LKEYS [ KEYREL "_immerhin_a_rel",
                     MCLASS pclass ],
@@ -206741,7 +206732,7 @@ indernazjonal-v-4497 := trans-nerg-str-verb-le &
                     KEYSORT anything ],
    TOKENS.+LIST *native-trait-list* ].
 
-indes-scopal := postinitial-adv-le &
+indes-scopal := detachable-medial-le &
  [ MORPH.LIST.FIRST.STEM < "indes" >,
    SYNSEM.LKEYS [ KEYREL "_indes_a_rel",
                     MCLASS pclass ],
@@ -209573,9 +209564,9 @@ innenleben-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-innenminister-n := count-noun-le &
+innenminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Innenminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_innenminister_n_rel",
                     KEYSORT human,
@@ -210551,7 +210542,7 @@ insignie-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-insofern-scopal := scopal-adv-le &
+insofern-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "insofern" >,
    SYNSEM.LKEYS [ KEYREL "_insofern_a_rel",
                     MCLASS pclass ],
@@ -210592,9 +210583,9 @@ insolvenzverfahren-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-insolvenzverwalter-n := count-noun-le &
+insolvenzverwalter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Insolvenzverwalter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_insolvenzverwalter_n_rel",
                     KEYSORT human,
@@ -212571,7 +212562,7 @@ investitionsbank-n := count-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT -,
                     KEYAGR c-n-f,
                     KEYREL "_investitionsbank_n_rel",
-                    MCLASS nclass-7_+u ],
+                    MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
 investitionsbedarf-n := count-noun-le &
@@ -216356,7 +216347,7 @@ jeddah-n := proper-noun-le &
                     KEYTAG "jeddah" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jedenfalls-adv := intersect-adv-le &
+jedenfalls-adv := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "jedenfalls" >,
    SYNSEM.LKEYS [ KEYREL "_jedenfalls_a_rel",
                     MCLASS pclass ],
@@ -216417,7 +216408,7 @@ jediot-ne := proper-noun-le &
                     KEYTAG "Jediot" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jedoch-scopal := postinitial-adv-le &
+jedoch-scopal := detachable-medial-le &
  [ MORPH.LIST.FIRST.STEM < "jedoch" >,
    SYNSEM.LKEYS [ KEYREL "_jedoch_a_rel",
                     MCLASS pclass ],
@@ -219082,9 +219073,9 @@ jurij-ne := proper-noun-le &
                     KEYTAG "Jurij" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jurist-n := count-noun-le &
+jurist-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Jurist" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_jurist_n_rel",
                     KEYSORT human,
@@ -219099,9 +219090,9 @@ juristenaufsatz-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-juristin-n := count-noun-le &
+juristin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Juristin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_juristin_n_rel",
                     KEYSORT human,
@@ -219136,9 +219127,9 @@ jurkeit-ne := proper-noun-name-le &
                     KEYTAG "jurkeit" ],
    TOKENS.+LIST *native-trait-list* ].
 
-juror-n := count-noun-le &
+juror-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Juror" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_juror_n_rel",
                     KEYSORT human,
@@ -219248,18 +219239,18 @@ justizkreis-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-justizminister-n := count-noun-le &
+justizminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Justizminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_justizminister_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-justizministerin-n := count-noun-le &
+justizministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Justizministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_justizministerin_n_rel",
                     KEYSORT human,
@@ -220884,9 +220875,9 @@ kameralistisch-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-kameramann-n := count-noun-le &
+kameramann-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kameramann" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kameramann_n_rel",
                     KEYSORT human,
@@ -221450,9 +221441,9 @@ kandare-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kandidat-n := count-noun-le &
+kandidat-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kandidat" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kandidat_n_rel",
                     KEYSORT human,
@@ -221468,9 +221459,9 @@ kandidatenvorschlaege-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-kandidatin-n := count-noun-le &
+kandidatin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kandidatin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_kandidatin_n_rel",
                     KEYSORT human,
@@ -221881,9 +221872,9 @@ kapieren-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-kapitaen-n := count-noun-le &
+kapitaen-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kapitän" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kapitän_n_rel",
                     KEYSORT human,
@@ -223905,10 +223896,9 @@ katar-ne := proper-noun-le &
                     KEYTAG "Katar" ],
    TOKENS.+LIST *native-trait-list* ].
 
-katastrophal-adj-s := adj-scomp-subj-prd-le &
+katastrophal-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "katastrophal" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_katastrophal_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_katastrophal_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -229025,10 +229015,9 @@ klappmesser-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-klar-adj-s := adj-scomp-subj-prd-le &
+klar-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "klar" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_klar_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_klar_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -229283,9 +229272,9 @@ klassenkämpferisch-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-klassenlehrer-n := count-noun-le &
+klassenlehrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Klassenlehrer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_klassenlehrer_n_rel",
                     KEYSORT human,
@@ -234459,9 +234448,9 @@ kommissionspapier-n := count-noun-le &
                     KEYSORT anything ],
    TOKENS.+LIST *native-trait-list* ].
 
-kommissionspraesident-n := count-noun-le &
+kommissionspraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kommissionspräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kommissionspräsident_n_rel",
                     KEYSORT human,
@@ -235492,9 +235481,9 @@ komponentenbasis-n := count-noun-le &
                     MCLASS nclass-7_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-komponist-n := count-noun-le &
+komponist-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Komponist" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_komponist_n_rel",
                     KEYSORT human,
@@ -237291,9 +237280,9 @@ konstruktivismus-n := mass-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-konsul-n := count-noun-le &
+konsul-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Konsul" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_konsul_n_rel",
                     KEYSORT human,
@@ -242956,9 +242945,9 @@ kriegsfolge-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kriegsfuehrung-n := count-noun-le &
+kriegsfuehrung-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kriegsführung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_kriegsführung_n_rel",
                     KEYSORT situation,
@@ -243337,9 +243326,9 @@ kriminalgeschichte-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kriminalhauptkommissar-n := count-noun-le &
+kriminalhauptkommissar-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kriminalhauptkommissar" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kriminalhauptkommissar_n_rel",
                     KEYSORT human,
@@ -243808,9 +243797,9 @@ kritik-nn-scomp := scomp-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kritiker-n := count-noun-le &
+kritiker-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kritiker" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kritiker_n_rel",
                     KEYSORT human,
@@ -244850,9 +244839,9 @@ kuenheim-ne := proper-noun-le &
                     KEYTAG "Kuenheim" ],
    TOKENS.+LIST *native-trait-list* ].
 
-kuenstler-n := count-noun-le &
+kuenstler-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Künstler" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_künstler_n_rel",
                     KEYSORT human,
@@ -245959,18 +245948,18 @@ kultusgemeinde-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kultusminister-n := count-noun-le &
+kultusminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kultusminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kultusminister_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-kultusministerin-n := count-noun-le &
+kultusministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kultusministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_kultusministerin_n_rel",
                     KEYSORT human,
@@ -247025,9 +247014,9 @@ kurarzt-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-kurator-n := count-noun-le &
+kurator-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kurator" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_kurator_n_rel",
                     KEYSORT human,
@@ -250370,9 +250359,9 @@ landesbischof-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-landeschef-n := count-noun-le &
+landeschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Landeschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_landeschef_n_rel",
                     KEYSORT human,
@@ -250497,9 +250486,9 @@ landesgruppe-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-landeshauptmann-n := count-noun-le &
+landeshauptmann-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Landeshauptmann" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_landeshauptmann_n_rel",
                     KEYSORT human,
@@ -251247,9 +251236,9 @@ landprogramm-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-landrat-n := count-noun-le &
+landrat-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Landrat" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_landrat_n_rel",
                     KEYSORT human,
@@ -251461,9 +251450,9 @@ landtagsfraktion-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-landtagspraesident-n := count-noun-le &
+landtagspraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Landtagspräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_landtagspräsident_n_rel",
                     KEYSORT human,
@@ -251521,9 +251510,9 @@ landwehr-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-landwirt-n := count-noun-le &
+landwirt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Landwirt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_landwirt_n_rel",
                     KEYSORT human,
@@ -256956,9 +256945,9 @@ leitend-isect-att := adj-non-prd-le &
                     MCLASS aclass_-u_-c ],
    TOKENS.+LIST *native-trait-list* ].
 
-leiter-mensch-n := count-noun-le &
+leiter-mensch-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Leiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_leiter_n_rel",
                     KEYSORT human,
@@ -256982,9 +256971,9 @@ leiterbahn-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-leiterin-n := count-noun-le &
+leiterin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Leiterin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_leiterin_n_rel",
                     KEYSORT human,
@@ -266318,9 +266307,9 @@ magistratsdirektion-stadtbaudirektion-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-magistratsdirektor-n := count-noun-le &
+magistratsdirektor-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Magistratsdirektor" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_magistratsdirektor_n_rel",
                     KEYSORT human,
@@ -267214,9 +267203,9 @@ malenkow-ne := proper-noun-name-le &
                     KEYTAG "Malenkow" ],
    TOKENS.+LIST *native-trait-list* ].
 
-maler-babel := count-noun-le &
+maler-babel := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Maler" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_maler_n_rel",
                     KEYSORT human,
@@ -267248,9 +267237,9 @@ malerhandwerk-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-malerin-n := count-noun-le &
+malerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Malerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_malerin_n_rel",
                     KEYSORT human,
@@ -267676,9 +267665,9 @@ manager-krankheit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-manager-n := count-noun-le &
+manager-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Manager" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_manager_n_rel",
                     KEYSORT human,
@@ -269300,9 +269289,9 @@ marketingbereich-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-marketingchef-n := count-noun-le &
+marketingchef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Marketingchef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_marketingchef_n_rel",
                     KEYSORT human,
@@ -272814,9 +272803,9 @@ medienunternehmen-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-medienunternehmer-n := count-noun-le &
+medienunternehmer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Medienunternehmer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_medienunternehmer_n_rel",
                     KEYSORT human,
@@ -273028,9 +273017,9 @@ medizin-n := abstract-common-noun-le &
                     MCLASS nclass-7_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-mediziner-n := count-noun-le &
+mediziner-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mediziner" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_mediziner_n_rel",
                     KEYSORT human,
@@ -279903,9 +279892,9 @@ ministeriumssprecherin-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ministerpraesident-n := count-noun-le &
+ministerpraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ministerpräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_ministerpräsident_n_rel",
                     KEYSORT human,
@@ -279939,9 +279928,9 @@ ministerpraesidentenkonferenz-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ministerpraesidentin-n := count-noun-le &
+ministerpraesidentin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ministerpräsidentin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_ministerpräsidentin_n_rel",
                     KEYSORT human,
@@ -280710,9 +280699,9 @@ mitarbeiten-i-v1 := intrans-nerg-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-mitarbeiter-n := count-noun-le &
+mitarbeiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mitarbeiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_mitarbeiter_n_rel",
                     KEYSORT human,
@@ -280728,9 +280717,9 @@ mitarbeiterbesprechung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-mitarbeiterin-n := count-noun-le &
+mitarbeiterin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mitarbeiterin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_mitarbeiterin_n_rel",
                     KEYSORT human,
@@ -280773,9 +280762,9 @@ mitautor-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-mitbegruender-n := count-noun-le &
+mitbegruender-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mitbegründer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_mitbegründer_n_rel",
                     KEYSORT human,
@@ -283562,9 +283551,9 @@ moderatoren-ausbildung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-moderatorin-n := count-noun-le &
+moderatorin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Moderatorin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_moderatorin_n_rel",
                     KEYSORT human,
@@ -283909,10 +283898,9 @@ moeglich-adj-inf := adj-inf-subj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-moeglich-adj-s := adj-scomp-subj-prd-le &
+moeglich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "möglich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_möglich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_möglich_a_rel",
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -288042,9 +288030,9 @@ musikdarbietung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-musiker-n := count-noun-le &
+musiker-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Musiker" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_musiker_n_rel",
                     KEYSORT human,
@@ -293225,9 +293213,9 @@ nationalstrasse-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-nationaltrainer-n := count-noun-le &
+nationaltrainer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Nationaltrainer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_nationaltrainer_n_rel",
                     KEYSORT human,
@@ -293393,9 +293381,9 @@ naturell-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-naturforscher-n := count-noun-le &
+naturforscher-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Naturforscher" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_naturforscher_n_rel",
                     KEYSORT human,
@@ -299048,9 +299036,9 @@ nobelpreiskategorie-n := count-noun-le &
                     KEYSORT abstract ],
    TOKENS.+LIST *native-trait-list* ].
 
-nobelpreistraeger-n := count-noun-le &
+nobelpreistraeger-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "nobelpreisträger" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_nobelpreisträger_n_rel",
                     KEYSORT human,
@@ -301238,10 +301226,9 @@ notwendig := modal-evaluation-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-notwendig-adj-s := adj-scomp-subj-prd-le &
+notwendig-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "notwendig" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_notwendig_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_notwendig_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -302440,9 +302427,9 @@ ober-seemen-ne := proper-noun-name-le &
                     KEYTAG "Ober-Seemen" ],
    TOKENS.+LIST *native-trait-list* ].
 
-oberarzt-n := count-noun-le &
+oberarzt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Oberarzt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_oberarzt_n_rel",
                     KEYSORT human,
@@ -303170,9 +303157,9 @@ oberstdorf-ne := proper-noun-le &
                     KEYTAG "Oberstdorf" ],
    TOKENS.+LIST *native-trait-list* ].
 
-oberstleutnant-n := count-noun-le &
+oberstleutnant-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Oberstleutnant" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_oberstleutnant_n_rel",
                     KEYSORT human,
@@ -303407,9 +303394,9 @@ obligatorisch-prd := adj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-obmann-n := count-noun-le &
+obmann-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Obmann" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_obmann_n_rel",
                     KEYSORT human,
@@ -304151,9 +304138,9 @@ oekologisch-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-oekonom-n := count-noun-le &
+oekonom-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ökonom" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_ökonom_n_rel",
                     KEYSORT human,
@@ -304786,10 +304773,9 @@ offenlegung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-offensichtlich-adj-s := adj-scomp-subj-prd-le &
+offensichtlich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "offensichtlich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_offensichtlich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_offensichtlich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -305089,7 +305075,7 @@ ohnedies-adv := intersect-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-ohnehin-scopal := scopal-adv-le &
+ohnehin-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "ohnehin" >,
    SYNSEM.LKEYS [ KEYREL "_ohnehin_a_rel",
                     MCLASS pclass ],
@@ -307282,9 +307268,9 @@ organisationstalent-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-organisator-n := count-noun-le &
+organisator-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Organisator" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_organisator_n_rel",
                     KEYSORT human,
@@ -310177,9 +310163,9 @@ palaestinenserin-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-palaestinenserpraesident-n := count-noun-le &
+palaestinenserpraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Palästinenserpräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_palästinenserpräsident_n_rel",
                     KEYSORT human,
@@ -312346,9 +312332,9 @@ parteibindung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-parteichef-n := count-noun-le &
+parteichef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Parteichef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_parteichef_n_rel",
                     KEYSORT human,
@@ -315930,9 +315916,9 @@ personalbestand-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-personalchef-n := count-noun-le &
+personalchef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Personalchef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_personalchef_n_rel",
                     KEYSORT human,
@@ -317056,18 +317042,18 @@ pfarrer-kollegen-n := count-noun-le &
                     MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
-pfarrer-n := count-noun-le &
+pfarrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Pfarrer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_pfarrer_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-pfarrerin-n := count-noun-le &
+pfarrerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Pfarrerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_pfarrerin_n_rel",
                     KEYSORT human,
@@ -317164,7 +317150,7 @@ pfd-dot-n := count-noun-form-le &
 pfeffer-n := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Pfeffer" >,
    SYNSEM.LKEYS [ KEYAGR c-s-m,
-                    KEYREL "_salz_n_rel",
+                    KEYREL "_pfeffer_n_rel",
                     KEYSORT substance,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
@@ -318639,9 +318625,9 @@ philomele-ne := proper-noun-name-le &
                     KEYTAG "Philomele" ],
    TOKENS.+LIST *native-trait-list* ].
 
-philosoph-n := count-noun-le &
+philosoph-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Philosoph" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_philosoph_n_rel",
                     KEYSORT human,
@@ -318928,9 +318914,9 @@ physikalisch-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-physiker-n := count-noun-le &
+physiker-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Physiker" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_physiker_n_rel",
                     KEYSORT human,
@@ -318981,9 +318967,9 @@ physiologisch-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-physiotherapeut-n := count-noun-le &
+physiotherapeut-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Physiotherapeut" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_physiotherapeut_n_rel",
                     KEYSORT human,
@@ -321943,9 +321929,9 @@ politikbereich-n := count-noun-le &
                     MCLASS nclass-1 ],
    TOKENS.+LIST *native-trait-list* ].
 
-politiker-n := count-noun-le &
+politiker-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Politiker" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_politiker_n_rel",
                     KEYSORT human,
@@ -321960,9 +321946,9 @@ politikergeneration-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-politikerin-n := count-noun-le &
+politikerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Politikerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_politikerin_n_rel",
                     KEYSORT human,
@@ -322034,9 +322020,9 @@ politikwissenschaft-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-politikwissenschaftler-n := count-noun-le &
+politikwissenschaftler-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Politikwissenschaftler" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_politikwissenschaftler_n_rel",
                     KEYSORT human,
@@ -322098,9 +322084,9 @@ politker-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-politologe-n := count-noun-le &
+politologe-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Politologe" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_politologe_n_rel",
                     KEYSORT human,
@@ -322224,9 +322210,9 @@ polizeiblockade-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-polizeichef-n := count-noun-le &
+polizeichef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Polizeichef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_polizeichef_n_rel",
                     KEYSORT human,
@@ -325750,9 +325736,9 @@ prellung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-premier-n := count-noun-le &
+premier-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Premier" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_premier_n_rel",
                     KEYSORT human,
@@ -325776,9 +325762,9 @@ premierenverschiebung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-premierminister-n := count-noun-le &
+premierminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Premierminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_premierminister_n_rel",
                     KEYSORT human,
@@ -326514,9 +326500,9 @@ printunternehmen-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-prinz-n := count-noun-le &
+prinz-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Prinz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_prinz_n_rel",
                     KEYSORT human,
@@ -326544,9 +326530,9 @@ prinzenhof-ne := proper-noun-name-le &
                     KEYTAG "prinzenhof" ],
    TOKENS.+LIST *native-trait-list* ].
 
-prinzessin-n := count-noun-le &
+prinzessin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Prinzessin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_prinzessin_n_rel",
                     KEYSORT human,
@@ -329030,9 +329016,9 @@ projektleiter-sitzung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-projektleiterin-n := count-noun-le &
+projektleiterin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Projektleiterin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_projektleiterin_n_rel",
                     KEYSORT human,
@@ -329157,9 +329143,9 @@ proklamieren-t-v := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-prokurist-n := count-noun-le &
+prokurist-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Prokurist" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_prokurist_n_rel",
                     KEYSORT human,
@@ -333834,9 +333820,9 @@ radfahren-babel-separat := intrans-nerg-particle-separat-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-radfahrer-n := count-noun-le &
+radfahrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Radfahrer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_radfahrer_n_rel",
                     KEYSORT human,
@@ -337985,18 +337971,18 @@ rechtsanspruch-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-rechtsanwaeltin-n := count-noun-le &
+rechtsanwaeltin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Rechtsanwältin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_rechtsanwältin_n_rel",
                     KEYSORT human,
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-rechtsanwalt-n := count-noun-le &
+rechtsanwalt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Rechtsanwalt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_rechtsanwalt_n_rel",
                     KEYSORT human,
@@ -340610,9 +340596,9 @@ regierungsbündnis-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-regierungschef-n := count-noun-le &
+regierungschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Regierungschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_regierungschef_n_rel",
                     KEYSORT human,
@@ -340888,9 +340874,9 @@ regierungsposten-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-regierungspraesident-n := count-noun-le &
+regierungspraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Regierungspräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_regierungspräsident_n_rel",
                     KEYSORT human,
@@ -344351,9 +344337,9 @@ rektorentagung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-rektorin-n := count-noun-le &
+rektorin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Rektorin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_rektorin_n_rel",
                     KEYSORT human,
@@ -345588,9 +345574,9 @@ reporter-n := count-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-reporterin-n := count-noun-le &
+reporterin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Reporterin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_reporterin_n_rel",
                     KEYSORT human,
@@ -348095,10 +348081,9 @@ richtgröße-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-richtig-adj-s := adj-scomp-subj-prd-le &
+richtig-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "richtig" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_richtig_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_richtig_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -359071,10 +359056,9 @@ schade := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-schade-adj-s := adj-scomp-subj-prd-le &
+schade-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "schade" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_schade_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_schade_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -360382,9 +360366,9 @@ schauspielensemble-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-schauspieler-n := count-noun-le &
+schauspieler-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schauspieler" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_schauspieler_n_rel",
                     KEYSORT human,
@@ -366974,9 +366958,9 @@ schriftform-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-schriftfuehrer-n := count-noun-le &
+schriftfuehrer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schriftführer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_schriftführer_n_rel",
                     KEYSORT human,
@@ -367056,9 +367040,9 @@ schriftsprache-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-schriftsteller-n := count-noun-le &
+schriftsteller-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schriftsteller" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_schriftsteller_n_rel",
                     KEYSORT human,
@@ -368267,9 +368251,9 @@ schulleben-n := abstract-common-noun-le &
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-schulleiter-n := count-noun-le &
+schulleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schulleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_schulleiter_n_rel",
                     KEYSORT human,
@@ -373268,9 +373252,9 @@ sektionschef-n := count-noun-le &
                     MCLASS nclass-only-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-sektionsleiter-n := count-noun-le &
+sektionsleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sektionsleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_sektionsleiter_n_rel",
                     KEYSORT human,
@@ -378848,10 +378832,9 @@ signieren-v-6041 := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-signifikant-adj-s := adj-scomp-subj-prd-le &
+signifikant-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "signifikant" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_signifikant_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_signifikant_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -382476,7 +382459,7 @@ somborn-ne := proper-noun-name-le &
                     KEYTAG "Somborn" ],
    TOKENS.+LIST *native-trait-list* ].
 
-somit-adv := intersect-adv-le &
+somit-adv := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "somit" >,
    SYNSEM.LKEYS [ KEYREL "_somit_a_rel",
                     MCLASS pclass ],
@@ -385037,9 +385020,9 @@ sozialmedizinisch-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-sozialminister-n := count-noun-le &
+sozialminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sozialminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_sozialminister_n_rel",
                     KEYSORT human,
@@ -385630,9 +385613,9 @@ soziokultur-n := mass-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-soziologe-n := count-noun-le &
+soziologe-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Soziologe" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_soziologe_n_rel",
                     KEYSORT human,
@@ -388319,9 +388302,9 @@ spielenachmittag-n := count-noun-le &
                     KEYSORT anything ],
    TOKENS.+LIST *native-trait-list* ].
 
-spieler-babel := count-noun-le &
+spieler-babel := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Spieler" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_spieler_n_rel",
                     KEYSORT human,
@@ -388550,9 +388533,9 @@ spielkarte-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-spielleiter-n := count-noun-le &
+spielleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Spielleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_spielleiter_n_rel",
                     KEYSORT human,
@@ -390502,18 +390485,18 @@ sprechen_fuer-gegen-var := np-pp-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-sprecher-n := count-noun-le &
+sprecher-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sprecher" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_sprecher_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-sprecherin-n := count-noun-le &
+sprecherin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sprecherin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_sprecherin_n_rel",
                     KEYSORT human,
@@ -392197,18 +392180,18 @@ staatsschutz-n := count-noun-le &
                     MCLASS nclass-1_-u_+e ],
    TOKENS.+LIST *native-trait-list* ].
 
-staatssekretaer-n := count-noun-le &
+staatssekretaer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Staatssekretär" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_staatssekretär_n_rel",
                     KEYSORT human,
                     MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-staatssekretaerin-n := count-noun-le &
+staatssekretaerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Staatssekretärin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_staatssekretärin_n_rel",
                     KEYSORT human,
@@ -395278,9 +395261,9 @@ statistik-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-statistiker-n := count-noun-le &
+statistiker-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Statistiker" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_statistiker_n_rel",
                     KEYSORT human,
@@ -395357,7 +395340,7 @@ statt-sp_-vc := prefix-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-stattdessen-adv := intersect-adv-le &
+stattdessen-adv := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "stattdessen" >,
    SYNSEM.LKEYS [ KEYREL "_stattdessen_a_rel",
                     MCLASS pclass ],
@@ -396732,9 +396715,9 @@ stellvertretend-isect-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-stellvertreter-n := count-noun-le &
+stellvertreter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stellvertreter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_stellvertreter_n_rel",
                     KEYSORT human,
@@ -400712,9 +400695,9 @@ strassenbahnstation-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-strassenbau-n := count-noun-le &
+strassenbau-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Straßenbau" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_strassenbau_n_rel",
                     KEYSORT action_sit,
@@ -410894,9 +410877,9 @@ teambesprechung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-teamchef-n := count-noun-le &
+teamchef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Teamchef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_teamchef_n_rel",
                     KEYSORT human,
@@ -410959,9 +410942,9 @@ technik-vorstand-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-technikchefin-n := count-noun-le &
+technikchefin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Technikchefin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_technikchefin_n_rel",
                     KEYSORT human,
@@ -416048,9 +416031,9 @@ tier-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-tieraerztin-n := count-noun-le &
+tieraerztin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Tierärztin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_tierärztin_n_rel",
                     KEYSORT human,
@@ -420532,10 +420515,9 @@ traunstein-nd := proper-noun-le &
                     KEYTAG "traunstein" ],
    TOKENS.+LIST *native-trait-list* ].
 
-traurig-adj-s := adj-scomp-subj-prd-le &
+traurig-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "traurig" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_traurig_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_traurig_a_rel",
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -422358,7 +422340,7 @@ trotzalledem-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-trotzdem-pav := intersect-adv-le &
+trotzdem-pav := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "trotzdem" >,
    SYNSEM.LKEYS [ KEYREL "_trotzdem_a_rel",
                     MCLASS pclass ],
@@ -426977,7 +426959,7 @@ uebrigbleiben-i-v1-tr := trans-erg-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-uebrigens-scopal := scopal-adv-le &
+uebrigens-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "übrigens" >,
    SYNSEM.LKEYS [ KEYREL "_übrigens_a_rel",
                     MCLASS pclass ],
@@ -429822,9 +429804,9 @@ umweltmanagement-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-umweltminister-n := count-noun-le &
+umweltminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "umweltminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_umweltminister_n_rel",
                     KEYSORT human,
@@ -431717,10 +431699,9 @@ unbegreiflich-adj-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unbegreiflich-adj-s := adj-scomp-subj-prd-le &
+unbegreiflich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "unbegreiflich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_unbegreiflich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_unbegreiflich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -433715,10 +433696,9 @@ unersetzlich-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unertraeglich-adj-s := adj-scomp-subj-prd-le &
+unertraeglich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "unerträglich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_unerträglich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_unerträglich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -437212,10 +437192,9 @@ unnatuerlich-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unnoetig-adj-s := adj-scomp-subj-prd-le &
+unnoetig-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "unnötig" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_unnötig_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_unnötig_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -438424,10 +438403,9 @@ unstreitig-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unstrittig-adj-s := adj-scomp-subj-prd-le &
+unstrittig-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "unstrittig" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_unstrittig_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_unstrittig_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -439767,9 +439745,9 @@ unternehmensspitze-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-unternehmenssprecher-n := count-noun-le &
+unternehmenssprecher-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Unternehmenssprecher" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_unternehmenssprecher_n_rel",
                     KEYSORT human,
@@ -439886,9 +439864,9 @@ unternehmer-familie-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-unternehmer-n := count-noun-le &
+unternehmer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Unternehmer" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_unternehmer_n_rel",
                     KEYSORT human,
@@ -442395,10 +442373,9 @@ unwahrheit-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-unwahrscheinlich-adj-s := adj-scomp-subj-prd-le &
+unwahrscheinlich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "unwahrscheinlich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_unwahrscheinlich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_unwahrscheinlich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -446282,9 +446259,9 @@ veranstalten-var := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-veranstalter-n := count-noun-le &
+veranstalter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Veranstalter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_veranstalter_n_rel",
                     KEYSORT human,
@@ -450545,9 +450522,9 @@ verhalten-isect-prd := adj-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-verhalten-n := count-noun-le &
+verhalten-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "verhalten" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_verhalten_n_rel",
                     MCLASS nclass-dict ],
@@ -451865,9 +451842,9 @@ verkehrsmarkt-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-verkehrsminister-n := count-noun-le &
+verkehrsminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verkehrsminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_verkehrsminister_n_rel",
                     KEYSORT human,
@@ -453059,9 +453036,9 @@ verlegenheit-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-verleger-n := count-noun-le &
+verleger-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verleger" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_verleger_n_rel",
                     KEYSORT human,
@@ -457548,10 +457525,9 @@ verstaendigung-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-verstaendlich-adj-s := adj-scomp-subj-prd-le &
+verstaendlich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "verständlich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_verständlich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_verständlich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -458322,9 +458298,9 @@ verteidigungsidentität-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-verteidigungsminister-n := count-noun-le &
+verteidigungsminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verteidigungsminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_verteidigungsminister_n_rel",
                     KEYSORT human,
@@ -459409,9 +459385,9 @@ vertriebsabteilung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-vertriebschef-n := count-noun-le &
+vertriebschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vertriebschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_vertriebschef_n_rel",
                     KEYSORT human,
@@ -459426,9 +459402,9 @@ vertriebskanal-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-vertriebsleiter-n := count-noun-le &
+vertriebsleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vertriebsleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_vertriebsleiter_n_rel",
                     KEYSORT human,
@@ -459873,9 +459849,9 @@ verwaltungsbetrieb-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-verwaltungschef-n := count-noun-le &
+verwaltungschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verwaltungschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_verwaltungschef_n_rel",
                     KEYSORT human,
@@ -462324,7 +462300,7 @@ vielmals-adv := pre-grad-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-vielmehr-scopal := scopal-adv-le &
+vielmehr-scopal := preface-only-scope-le &
  [ MORPH.LIST.FIRST.STEM < "vielmehr" >,
    SYNSEM.LKEYS [ KEYREL "_vielmehr_a_rel",
                     MCLASS pclass ],
@@ -463817,18 +463793,18 @@ vizemeisterin-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-vizepraesident-n := count-noun-le &
+vizepraesident-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vizepräsident" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_vizepräsident_n_rel",
                     KEYSORT human,
                     MCLASS nclass-6 ],
    TOKENS.+LIST *native-trait-list* ].
 
-vizepraesidentin-n := count-noun-le &
+vizepraesidentin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vizepräsidentin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-g,
                     KEYREL "_vizepräsidentin_n_rel",
                     KEYSORT human,
@@ -464307,7 +464283,7 @@ volksbank-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_volksbank_n_rel",
                     KEYSORT institution,
-                    MCLASS nclass-7_+u ],
+                    MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
 volksbefragung-n := count-noun-le &
@@ -464724,9 +464700,9 @@ volkswerft-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-volkswirt-n := count-noun-le &
+volkswirt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Volkswirt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_volkswirt_n_rel",
                     KEYSORT human,
@@ -465534,6 +465510,7 @@ vor-adv := comp-prep-le &
    TOKENS.+LIST *native-trait-list* ].
 
 vor-adv-dir-mod := destination-spatial-ground-wechsel-prep-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--MOD-CUE.--APPROX-INTERVAL - ] &
  [ SYNSEM.LOC.CONT.KEY axis-only-pp-rel ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--TIME-COUNT sg ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--DAY-NUM sg ] &
@@ -468740,9 +468717,9 @@ vorstandsbeschluß-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorstandschef-n := count-noun-le &
+vorstandschef-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vorstandschef" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_vorstandschef_n_rel",
                     KEYSORT human,
@@ -468827,9 +468804,9 @@ vorstandsmandat-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorstandsmitglied-n := count-noun-le &
+vorstandsmitglied-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vorstandsmitglied" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_vorstandsmitglied_n_rel",
                     KEYSORT human,
@@ -468890,9 +468867,9 @@ vorstandssitzung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-vorstandssprecher-n := count-noun-le &
+vorstandssprecher-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Vorstandssprecher" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_vorstandssprecher_n_rel",
                     KEYSORT human,
@@ -471665,9 +471642,9 @@ wahlkreiskandidat-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-wahlleiter-n := count-noun-le &
+wahlleiter-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wahlleiter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_wahlleiter_n_rel",
                     KEYSORT human,
@@ -472187,10 +472164,9 @@ wahrsagerin-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-wahrscheinlich-adj-s := adj-scomp-subj-prd-le &
+wahrscheinlich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "wahrscheinlich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_wahrscheinlich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_wahrscheinlich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -479988,10 +479964,9 @@ wesensmerkmal-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-wesentlich-adj-s := adj-scomp-subj-prd-le &
+wesentlich-adj-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "wesentlich" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_wesentlich_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_wesentlich_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -481488,10 +481463,9 @@ wichtig-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-wichtig-s := adj-scomp-subj-prd-le &
+wichtig-s := evaluation-subject-le &
  [ MORPH.LIST.FIRST.STEM < "wichtig" >,
-   SYNSEM.LKEYS [ --SUBJFORM dass-cf,
-                    KEYREL "_wichtig_a_rel",
+   SYNSEM.LKEYS [ KEYREL "_wichtig_a_rel",
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -484921,9 +484895,9 @@ wirtschaftsmagazin-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-wirtschaftsminister-n := count-noun-le &
+wirtschaftsminister-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wirtschaftsminister" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_wirtschaftsminister_n_rel",
                     KEYSORT human,
@@ -485178,9 +485152,9 @@ wirtschaftssprecher-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-wirtschaftsstaatssekretaer-n := count-noun-le &
+wirtschaftsstaatssekretaer-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wirtschaftsstaatssekretär" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_wirtschaftsstaatssekretär_n_rel",
                     KEYSORT human,
@@ -485604,9 +485578,9 @@ wissenschaft-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-wissenschaftler-n := count-noun-le &
+wissenschaftler-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wissenschaftler" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_wissenschaftler_n_rel",
                     KEYSORT human,
@@ -485701,9 +485675,9 @@ wissenschaftsminister-n := count-noun-le &
                     KEYSORT human ],
    TOKENS.+LIST *native-trait-list* ].
 
-wissenschaftsministerin-n := count-noun-le &
+wissenschaftsministerin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wissenschaftsministerin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_wissenschaftsministerin_n_rel",
                     KEYSORT human,
@@ -491205,9 +491179,9 @@ zahnaerztlich-isect-prd := adj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-zahnarzt-n := count-noun-le &
+zahnarzt-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zahnarzt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_zahnarzt_n_rel",
                     KEYSORT human,
@@ -493571,16 +493545,7 @@ zentralbank-n := count-noun-le &
                     KEYAGR c-n-f,
                     KEYREL "_zentralbank_n_rel",
                     KEYSORT institution,
-                    MCLASS nclass-7_+u ],
-   TOKENS.+LIST *native-trait-list* ].
-
-zentralbanken-n := count-noun-le &
- [ MORPH.LIST.FIRST.STEM < "Zentralbank" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
-                    KEYAGR c-n-f,
-                    KEYREL "_zentralbank_n_rel",
-                    KEYSORT anything,
-                    MCLASS nclass-7_+u ],
+                    MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
 zentralbankensystem-n := count-noun-le &
@@ -496785,7 +496750,7 @@ zudeckeln-i := trans-nerg-str-particle-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-zudem-isect := intersect-adv-le &
+zudem-isect := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "zudem" >,
    SYNSEM.LKEYS [ KEYREL "_zudem_a_rel",
                     MCLASS pclass ],
@@ -503196,7 +503161,7 @@ zweiteilung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-zweitens-isect := intersect-adv-le &
+zweitens-isect := detachable-link-le &
  [ MORPH.LIST.FIRST.STEM < "zweitens" >,
    SYNSEM.LKEYS [ KEYREL "_zweitens_a_rel",
                     MCLASS pclass ],

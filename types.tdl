@@ -638,7 +638,8 @@ role-selection := *avm* &
    --ROLE-MOD bool, --ROLE-BARE bool, --ROLE-SG pn, --ROLE-PL pn ].
 ;;; Distinguish ordinary determination from measurement of a substance
 ;;; or eventuality. Only selected senses constrain the unit dimension.
-nominal-spec-selection := *avm* & [ --DIMENSION ontology, --CONTENT-SORT ontology ].
+nominal-spec-selection := *avm* &
+ [ --DIMENSION ontology, --CONTENT-SORT ontology, --BOUND-MEASURE bool ].
 ordinary-spec-selection := nominal-spec-selection.
 ;;; The same article realization must be possible independently on
 ;;; both nouns. Its two singular indices must never be equated.
@@ -3899,6 +3900,9 @@ copula-kopula-lex :=
 		 ] 
 	   ].
 
+;;; The shared subject and XARG identify the property bearer. A
+;;; conjoined AP exposes the connective as KEY. The two adjectives
+;;; each have an ARG1 for this individual.
 werden-kopula-lex :=
    [ SYNSEM.LOC [ CONT.HOOK.INDEX.--STATE.--PRESENTED-VALUE #q,
                   CAT.VCOMP.FIRST.LOC.CONT.HOOK.INDEX.--STATE.--PRESENTED-VALUE #q ] ] &
@@ -3920,8 +3924,7 @@ werden-kopula-lex :=
 							   ltop #handle,
 							   INDEX event & [e [tense no_tense,
 									     mood no_mood,
-									     perfective -]]], 
-						     key [arg1 #id ]] ],
+									     perfective -]]] ] ],
 					phrase - ] 
 				      >
 			     ],

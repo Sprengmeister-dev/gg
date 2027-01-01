@@ -108,7 +108,11 @@ def check(rows):
         yield 'Regenerate occupation-titles.tdl'
     for text, readings in zip(SENTENCES, rows):
         if text in BAD:
-            if readings:
+            # A lexicalized expression may not be reanalysed as a person.
+            if text == 'Social Media schläft.':
+                if not readings or any('fixed-social-media' not in r for r in readings):
+                    yield f'{text} Expected only the stored name.'
+            elif readings:
                 yield f'{text} Unlicensed title or name.'
             continue
         if not readings:

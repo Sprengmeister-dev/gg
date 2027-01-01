@@ -7,6 +7,15 @@ Sprachsteuerung Werbeeinblendung Gesichtserkennung Akkuladung Datenübertragung
 Suchfunktion Bilderkennung Klimaanlage""".split()
 # Predicates in order from the whole-word head to the leftmost modifier.
 CHAINS = {
+    'Die Bankenstadt ist groß.': ('stadt', 'bank_finance'),
+    'Die Bankenstädte sind groß.': ('stadt', 'bank_finance'),
+    'Die Ultraschalldiagnostik ist teuer.': ('diagnostik', 'ultraschall'),
+    'Die Ultraschallmessung ist teuer.': ('messung', 'ultraschall'),
+    'Die Schulwegesicherung ist wichtig.': ('sicherung', 'weg-n', 'schule'),
+    'Die Wegeplanung ist wichtig.': ('planung', 'weg-n'),
+    'Die Semmelfüllung ist gut.': ('Füllung', 'semmel'),
+    'Die Torbeteiligungen fehlen.': ('beteiligung', 'tor'),
+    'Die Torbilanz ist gut.': ('bilanz', 'tor'),
     'Der Radkranz fehlt.': ('kranz', 'rad'),
     'Die Radkränze fehlen.': ('kranz', 'rad'),
     'Er repariert den Radkranz.': ('kranz', 'rad'),

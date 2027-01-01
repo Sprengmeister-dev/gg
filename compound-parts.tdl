@@ -2994,6 +2994,8 @@ bound-semester := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "semester-" >, SYNSEM.LKEYS.KEYREL "_semester_n_rel" ].
 bound-seminar := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "seminar-" >, SYNSEM.LKEYS.KEYREL "_seminar_n_rel" ].
+bound-semmel := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "semmel-" >, SYNSEM.LKEYS.KEYREL "_semmel_n_rel" ].
 bound-senats := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "senats-" >, SYNSEM.LKEYS.KEYREL "_senat_n_rel" ].
 bound-sendungs := bound-part-le &
@@ -3372,6 +3374,8 @@ bound-tomaten := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tomaten-" >, SYNSEM.LKEYS.KEYREL "_Tomate_n_rel" ].
 bound-ton := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ton-" >, SYNSEM.LKEYS.KEYREL "_ton_n_rel" ].
+bound-tor := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "tor-" >, SYNSEM.LKEYS.KEYREL "_tor_n_rel" ].
 bound-torf := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "torf-" >, SYNSEM.LKEYS.KEYREL "_torf_n_rel" ].
 bound-torwart := bound-part-le &
@@ -3458,6 +3462,8 @@ bound-tür := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "tür-" >, SYNSEM.LKEYS.KEYREL "_tür_n_rel" ].
 bound-ufer := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "ufer-" >, SYNSEM.LKEYS.KEYREL "_ufer_n_rel" ].
+bound-ultraschall := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "ultraschall-" >, SYNSEM.LKEYS.KEYREL "_ultraschall_n_rel" ].
 bound-umbau := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "umbau-" >, SYNSEM.LKEYS.KEYREL "_umbau_n_rel" ].
 bound-umlauf := bound-part-le &
@@ -3744,6 +3750,8 @@ bound-wasserwerk := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wasserwerk-" >, SYNSEM.LKEYS.KEYREL "_wasserwerk_n_rel" ].
 bound-wechsel := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "wechsel-" >, SYNSEM.LKEYS.KEYREL "_wechsel_n_rel" ].
+bound-wege := bound-part-le &
+ [ MORPH.LIST.FIRST.STEM < "wege-" >, SYNSEM.LKEYS.KEYREL "_weg-n_n_rel" ].
 bound-weihnachts := bound-part-le &
  [ MORPH.LIST.FIRST.STEM < "weihnachts-" >, SYNSEM.LKEYS.KEYREL "_weihnachten_n_rel" ].
 bound-weihnachtsbaum := bound-part-le &

@@ -197,7 +197,7 @@ strict_case_address_tmr := one_one_token_case_tmt &
 
 ;;; Approximate quantities permit both spellings (Amtliches Regelwerk §58).
 strict_case_quantity_tmr := one_one_token_case_tmt &
-[ +INPUT < [ +FORM ^(Hundert|Tausend|Zehntausend|Hunderttausend)e[nr]?$, +CLASS.+INITIAL -, +CARG non_string ] >,
+[ +INPUT < [ +FORM ^(Dutzend|Hundert|Tausend|Zehntausend|Hunderttausend)e[nr]?$, +CLASS.+INITIAL -, +CARG non_string ] >,
   +OUTPUT < [ +CLASS.+CASE capitalized+quantity, +CARG anti_string ] > ].
 
 strict_case_medial_tmr := one_one_token_case_tmt &

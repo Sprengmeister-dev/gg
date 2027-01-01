@@ -20,6 +20,13 @@ for block in (ROOT/'institution-names.tdl').read_text(encoding='utf8').split('\n
     name = re.search(r'KEYTAG "([^"]+)"', block)[1]
     FORMS[FRAMES[case].format(surface)] = name
 EXTRA = {
+    'Dieses Update betrifft die Islamische Republik Iran.': 'Islamische Republik Iran',
+    'Sie lebt in der Demokratischen Republik Kongo.': 'Demokratische Republik Kongo',
+    'Er hilft der Freien Universität Berlin.': 'Freie Universität Berlin',
+    'Sie arbeitet an der Eidgenössischen Technischen Hochschule.':
+        'Eidgenössische Technische Hochschule',
+    'Das Internationale Olympische Komitee tagt.': 'Internationales Olympisches Komitee',
+    'Er kennt den Militärischen Abschirmdienst.': 'Militärischer Abschirmdienst',
     'Er hilft dem Deutschen Bundestag.': 'Deutscher Bundestag',
     'Er arbeitet bei der Deutschen Bank.': 'Deutsche Bank',
     'Die Deutsche Bank wächst.': 'Deutsche Bank',
@@ -32,7 +39,23 @@ CONTROLS = [
     'Er sieht das weiße Haus.', 'Er ist Deutscher.', 'Er ist deutsch.',
     'Er liest die deutsche Zeitung.', 'Die Staatsgemäldesammlungen fehlen.',
 ]
+ORIGINS = {f'Er wohnt in der {place} Straße.': place.lower()
+           for place in ('Saarner', 'Flatschacher', 'Alfterer', 'Bremgarter',
+                         'Halderner', 'Rüggeberger')}
 NEG = [
+    'Sie lebt in der Islamische Republik Iran.',
+    'Er besucht die Islamischen Republik Iran.',
+    'Er besucht das Islamische Republik Iran.',
+    'Er besucht die Islamische Republik Berlin.',
+    'Er besucht die Islamische Republik iran.',
+    'Er besucht die Islamische republik Iran.',
+    'Er besucht die Islamische Republik, Iran.',
+    'Er hilft der Freie Universität Berlin.',
+    'Die Eidgenössischen Technische Hochschule wächst.',
+    'Das Internationale Olympischen Komitee wächst.',
+    'Das Internationale Olympische komitee wächst.',
+    'Er wohnt in der saarner Straße.', 'Er wohnt in der Flatschacheren Straße.',
+    'Er wohnt in die Saarner Straße.', 'Er wohnt in der Flatschacher straße.',
     'Er arbeitet bei der Deutsche Bank.', 'Er arbeitet bei die Deutsche Bank.',
     'Das Deutsche Bank wächst.', 'Die Deutschen Bank wächst.',
     'Die Deutsche Banken wachsen.', 'Die Deutsche bank wächst.',
@@ -44,7 +67,7 @@ NEG = [
     'Die Bank des Deutsches Bundestages wächst.', 'Er sieht den Deutschen Mann.',
     'Er sieht das Weiße Auto.', 'Er sieht die Roten Schuhe.', 'Der Weiße Mann schläft.',
 ]
-SENTENCES = list(FORMS) + list(EXTRA) + CONTROLS + NEG
+SENTENCES = list(FORMS) + list(EXTRA) + list(ORIGINS) + CONTROLS + NEG
 
 
 def check(rows):
@@ -54,6 +77,9 @@ def check(rows):
                 yield f'{text} Unexpected name or agreement.'
         elif not readings:
             yield f'{text} No analysis.'
+        elif text in ORIGINS:
+            if not any(f'_{ORIGINS[text]}_a_rel' in r for r in readings):
+                yield f'{text} Missing geographic modifier.'
         elif text in CONTROLS:
             if any(' org-' in r for r in readings):
                 yield f'{text} Ordinary adjective promoted to a fixed name.'

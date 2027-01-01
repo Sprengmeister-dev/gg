@@ -1331,16 +1331,16 @@ Mittelfeld, MRS-Verknüpfung und negative Kontrollen.
 
 ### Adjektive und Vornamen aus unabhängigen Quellen
 
-Die [Adjektivauswahl](../scripts/property_adjectives.tsv) umfasst 1.465
+Die [Adjektivauswahl](../scripts/property_adjectives.tsv) umfasst 1.845
 Lemmata. Der [Generator](../scripts/property_adjectives.py) prüft pro
 Lemma alle 48 Felder der starken, schwachen und gemischten Flexion
 gegen die deutschen Einträge des englischen Wiktionary über
-[Kaikki](https://kaikki.org/dictionary/German/). Für 147 Lemmata ist
-auch eine prädikative Verwendung vorgesehen, für 310 die regelmäßige
-Steigerung mit *-st-*. Die Ausgabe enthält 1.612 Lexeme mit Quellenlink
+[Kaikki](https://kaikki.org/dictionary/German/). Für 448 Lemmata ist
+auch eine prädikative Verwendung vorgesehen, für 415 die regelmäßige
+Steigerung mit *-st-*. Die Ausgabe enthält 2.047 Lexeme mit Quellenlink
 pro Lemma. Der strenge Paradigmenabgleich ist keine Prüfung aller
 Verwendungsweisen. Fehlende Freigaben können zu Untergenerierung führen.
-Alle 1.922 syntaktischen [Proben](../tests/lexical_properties.py)
+Alle 2.545 syntaktischen [Proben](../tests/lexical_properties.py)
 lieferten das erwartete Prädikat. Sie prüfen keine Weltkenntnis.
 
 Ein früherer Stand mit 1.463 Lemmata schloss bei 161 der 6.064 zuvor

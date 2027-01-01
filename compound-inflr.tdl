@@ -122,6 +122,26 @@ nn-bank_infl_rule :=
 %prefix (* bank)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bank_n_rel" ] & [ --NN-EDGE.--J-DATEN - ].
 
+nn-banken_infl_rule :=
+%prefix (* banken)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_bank_finance_n_rel" ] & [ --NN-EDGE.--J-DATEN - ].
+
+nn-semmel_infl_rule :=
+%prefix (* semmel)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_semmel_n_rel" ].
+
+nn-tor_infl_rule :=
+%prefix (* tor)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_tor_n_rel" ].
+
+nn-ultraschall_infl_rule :=
+%prefix (* ultraschall)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_ultraschall_n_rel" ].
+
+nn-wege_infl_rule :=
+%prefix (* wege)
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_weg-n_n_rel" ].
+
 nn-basis_infl_rule :=
 %prefix (* basis)
  compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_basis_n_rel" ].
@@ -780,7 +800,7 @@ nn-internet_infl_rule :=
 
 nn-investitions_infl_rule :=
 %prefix (* investitions)
- compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_investition_n_rel" ].
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_investition_n_rel" ] & [ ARGS.FIRST.--NN-EDGE.--J-BENCH + ].
 
 nn-investment_infl_rule :=
 %prefix (* investment)
@@ -1804,7 +1824,7 @@ nn-vogel_infl_rule :=
 
 nn-volks_infl_rule :=
 %prefix (* volks)
- compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_volk_n_rel" ].
+ compound-stem-lrule & [ C-CONT.RELS.LIST.REST.FIRST.PRED "_volk_n_rel" ] & [ ARGS.FIRST.--NN-EDGE.--J-BENCH + ].
 
 nn-vorstands_infl_rule :=
 %prefix (* vorstands)

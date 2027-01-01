@@ -273,6 +273,11 @@ property-albinotisch-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "albinotisch" >,
    SYNSEM.LKEYS [ KEYREL "_albinotisch_a_rel", KEYSORT anything, MCLASS aclass-st ],
    TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/alkoholisiert#German
+property-alkoholisiert-p := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "alkoholisiert" >,
+   SYNSEM.LKEYS [ KEYREL "_alkoholisiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/allerdurchlauchtig#German
 property-allerdurchlauchtig-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "allerdurchlauchtig" >,
@@ -1329,6 +1334,11 @@ property-bolivarisch-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "bolivarisch" >,
    SYNSEM.LKEYS [ KEYREL "_bolivarisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/bombig#German
+property-bombig-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "bombig" >,
+   SYNSEM.LKEYS [ KEYREL "_bombig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/bordeigen#German
 property-bordeigen-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "bordeigen" >,
@@ -1846,6 +1856,11 @@ property-dunkelblau-p := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "dunkelblau" >,
    SYNSEM.LKEYS [ KEYREL "_dunkelblau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/dunkelgrau#German
+property-dunkelgrau-p := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "dunkelgrau" >,
+   SYNSEM.LKEYS [ KEYREL "_dunkelgrau_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/durchdacht#German
 property-durchdacht-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "durchdacht" >,
@@ -2006,6 +2021,11 @@ property-einschüchternd-a := adj-non-prd-le &
 property-einschüchternd-p := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "einschüchternd" >,
    SYNSEM.LKEYS [ KEYREL "_einschüchternd_a_rel", KEYSORT anything, MCLASS aclass-st ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/einspurig#German
+property-einspurig-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "einspurig" >,
+   SYNSEM.LKEYS [ KEYREL "_einspurig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/einsturzgef%C3%A4hrdet#German
 property-einsturzgefährdet-p := adj-prd-le &
@@ -2215,6 +2235,11 @@ property-entflammbar-a := adj-non-prd-le &
 property-entflammbar-p := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "entflammbar" >,
    SYNSEM.LKEYS [ KEYREL "_entflammbar_a_rel", KEYSORT anything, MCLASS aclass-st ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/enthaltsam#German
+property-enthaltsam-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "enthaltsam" >,
+   SYNSEM.LKEYS [ KEYREL "_enthaltsam_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/enthemmt#German
 property-enthemmt-a := adj-non-prd-le &
@@ -2692,6 +2717,11 @@ property-freilebend-a := adj-non-prd-le &
 property-freiwerdend-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "freiwerdend" >,
    SYNSEM.LKEYS [ KEYREL "_freiwerdend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/frenetisch#German
+property-frenetisch-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "frenetisch" >,
+   SYNSEM.LKEYS [ KEYREL "_frenetisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/frivol#German
 property-frivol-p := adj-prd-le &
@@ -3227,6 +3257,11 @@ property-gierig-p := adj-prd-le &
 property-gießbar-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "gießbar" >,
    SYNSEM.LKEYS [ KEYREL "_gießbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/glamour%C3%B6s#German
+property-glamourös-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "glamourös" >,
+   SYNSEM.LKEYS [ KEYREL "_glamourös_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/glanzlos#German
 property-glanzlos-a := adj-non-prd-le &
@@ -4050,6 +4085,10 @@ property-isoelektronisch-a := adj-non-prd-le &
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/jagdbar#German
 property-jagdbar-a := adj-non-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "jagdbar" >,
+   SYNSEM.LKEYS [ KEYREL "_jagdbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+property-jagdbar-p := selected-property-le &
  [ MORPH.LIST.FIRST.STEM < "jagdbar" >,
    SYNSEM.LKEYS [ KEYREL "_jagdbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
@@ -5202,6 +5241,11 @@ property-molybdänreich-a := adj-non-prd-le &
 property-molybdänreich-p := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "molybdänreich" >,
    SYNSEM.LKEYS [ KEYREL "_molybdänreich_a_rel", KEYSORT anything, MCLASS aclass-st ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/mond%C3%A4n#German
+property-mondän-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "mondän" >,
+   SYNSEM.LKEYS [ KEYREL "_mondän_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/monotypisch#German
 property-monotypisch-a := adj-non-prd-le &
@@ -6531,6 +6575,11 @@ property-reizend-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "reizend" >,
    SYNSEM.LKEYS [ KEYREL "_reizend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/rekursiv#German
+property-rekursiv-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "rekursiv" >,
+   SYNSEM.LKEYS [ KEYREL "_rekursiv_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/relativistisch#German
 property-relativistisch-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "relativistisch" >,
@@ -6778,6 +6827,11 @@ property-schandbar-a := adj-non-prd-le &
 property-scharfsichtig-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "scharfsichtig" >,
    SYNSEM.LKEYS [ KEYREL "_scharfsichtig_a_rel", KEYSORT anything, MCLASS aclass-st ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/schauerlich#German
+property-schauerlich-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "schauerlich" >,
+   SYNSEM.LKEYS [ KEYREL "_schauerlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/scheckig#German
 property-scheckig-a := adj-non-prd-le &
@@ -7502,6 +7556,11 @@ property-silikatreich-p := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "silikatreich" >,
    SYNSEM.LKEYS [ KEYREL "_silikatreich_a_rel", KEYSORT anything, MCLASS aclass-st ],
    TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/sinnhaft#German
+property-sinnhaft-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "sinnhaft" >,
+   SYNSEM.LKEYS [ KEYREL "_sinnhaft_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/sinnstiftend#German
 property-sinnstiftend-p := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "sinnstiftend" >,
@@ -7687,6 +7746,11 @@ property-staatähnlich-a := adj-non-prd-le &
 property-stadteigen-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "stadteigen" >,
    SYNSEM.LKEYS [ KEYREL "_stadteigen_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/startklar#German
+property-startklar-p := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "startklar" >,
+   SYNSEM.LKEYS [ KEYREL "_startklar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/stechend#German
 property-stechend-a := adj-non-prd-le &
@@ -8310,10 +8374,20 @@ property-unbotmäßig-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "unbotmäßig" >,
    SYNSEM.LKEYS [ KEYREL "_unbotmäßig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/undurchl%C3%A4ssig#German
+property-undurchlässig-p := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "undurchlässig" >,
+   SYNSEM.LKEYS [ KEYREL "_undurchlässig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/undurchsuchbar#German
 property-undurchsuchbar-a := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "undurchsuchbar" >,
    SYNSEM.LKEYS [ KEYREL "_undurchsuchbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/uneinig#German
+property-uneinig-p := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "uneinig" >,
+   SYNSEM.LKEYS [ KEYREL "_uneinig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/uneinsichtig#German
 property-uneinsichtig-p := adj-prd-le &
@@ -8398,6 +8472,11 @@ property-ungerührt-p := adj-prd-le &
 property-ungesühnt-p := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "ungesühnt" >,
    SYNSEM.LKEYS [ KEYREL "_ungesühnt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+;;; https://en.wiktionary.org/wiki/ungl%C3%A4ubig#German
+property-ungläubig-p := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "ungläubig" >,
+   SYNSEM.LKEYS [ KEYREL "_ungläubig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 ;;; https://en.wiktionary.org/wiki/ungn%C3%A4dig#German
 property-ungnädig-p := adj-prd-le &

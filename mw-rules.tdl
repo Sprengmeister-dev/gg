@@ -846,7 +846,18 @@ day-n-mod :=
 
 distance-v-mod := traversed-distance-rule.
 
+;;; Distributive accusative of recurrence with a day-part noun.
+;;; Time of day is not a scalar unit of elapsed time.
+recurring-day-part :=
+ [ ARGS.FIRST.SYNSEM.LOC.CONT
+    [ KEY day-part-rel & [ ARG0 #i ],
+      RELS.LIST.FIRST [ PRED "_jed_q_rel", ARG0 #i ] ],
+   SYNSEM.LOC.CONT.KEY.PRED "unspec_temp_rel" ] &
+ extent-v-mod-rule.
+
 time-v-mod :=
+ [ SYNSEM.LOC.--MOD-CUE.--APPROX-INTERVAL #approx,
+   ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--APPROX-INTERVAL #approx ] &
  [ SYNSEM.LOC.--MOD-CUE.--DURATION-START #start,
    ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DURATION-START #start ] &
 	     time-v-mod-rule.

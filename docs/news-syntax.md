@@ -3477,6 +3477,7 @@ verwendet den gewöhnlichen ACE-Aufruf ohne diese Vorauswahl.
 | Rollenformen, Namen, Leerzeichen und Adjektivpaare (M2) | 2.405 | 2.152 | 333 | 110 | 48,10 % |
 | Abstrakta, Komposita und Satzgrenzen (P1) | 2.407 | 2.138 | 332 | 123 | 48,14 % |
 | Rollen und Funktionsverbgefüge, vor Kongruenzkorrektur (R3) | 2.384 | 2.167 | 332 | 117 | 47,68 % |
+| Kongruenz, Maßangaben und Pluralartikel (S7) | 2.423 | 2.121 | 332 | 124 | 48,46 % |
 
 Von 38 zusätzlich erfassten IDs hatten zuvor 24 ein Ressourcenlimit
 erreicht und 14 keine Ableitung. Drei frühere Treffer liefen ins Zeitlimit.
@@ -4432,3 +4433,458 @@ der sichtbare Artikel `ordinary-spec-selection`. Die besonderen
 Maßlesarten verlangen `measure-spec-selection`. Die Regel bezieht
 sich auf die Selektion des Nomens und gilt auch nach adjektivischer
 Modifikation, etwa in *hohe Steuern*.
+
+S7 benötigte 1.180 Sekunden für die 5.000 unveränderten Eingaben mit
+denselben drei lokal gespeicherten Jev-Prognosen wie R3. Alle drei führten
+zu einer ACE-Analyse. Es gab 101 Zeit- und 23 Speicherabbrüche. Im
+Vergleich zu P1 wechselten zwölf Eingaben von *zero* zu *ok*, zwölf von
+*limit* zu *ok* und acht von *ok* zu *limit*. Kein früherer Treffer
+wechselte zu *zero* oder *lex*. Neun Wechsel von *zero* zu *limit* und
+vier in Gegenrichtung ergänzen die Bilanz. Von den 16 zusätzlichen
+Treffern beruhen also vier netto auf Wechseln an den Ressourcengrenzen.
+Die Entwicklungsmessung prüft das Vorliegen mindestens einer Analyse.
+Sie bewertet weder die bevorzugte Lesart noch die Präzision aller Lesarten.
+
+### Einleitungen vor dem Doppelpunkt und Kopula-Ellipsen (U4)
+
+Das [amtliche Regelwerk, § 75 E1 bis E3](https://grammis.ids-mannheim.de/rechtschreibung/6207)
+beschreibt die inhaltliche Verbindung bei geringer syntaktischer Integration.
+Zur Stellung vor dem Vorfeld siehe die [Beschreibung des linken Außenfelds
+beim IDS](https://grammis.ids-mannheim.de/systematische-grammatik/925).
+Im getrennten Leipziger Nachrichtenjahrgang 2022 (1 Million Einträge)
+beginnen 235 Zeilen mit *Und:*, 208 mit *Aber:*, 195 mit *Denn:*,
+134 mit *Übrigens:*, 108 mit *Immerhin:* und 53 mit *Wichtig:*,
+jeweils gefolgt von einem Leerzeichen und einem Großbuchstaben.
+Die entsprechenden Zahlen für *Klar ist:* und *Fakt ist:* sind 59 und 46.
+Das sind orthografische Suchtreffer. Welche Anbindung zulässig ist,
+entscheidet die Kombination aus Valenz, Satztyp und Zeichensetzung.
+
+Die [neuen Regeln](../quoted-rules.tdl) unterscheiden vier Fälle.
+
+* Ein satzinitialer Konjunktor wie *aber* behält seine lexikalische
+  Relation. Deren rechter Index und rechter Handle gehören zum folgenden
+  gesättigten V2-Satz. Schon die Konstruktion mit Doppelpunkt legt fest,
+  welche Variante der Konjunktorprojektion genutzt wird. Eine zweite
+  Ableitung allein durch die alternative Projektion entfällt.
+* Für Adverbien ist die Außenposition lexikalisch lizenziert. In der
+  vorhandenen GG-Semantik teilt *trotzdem* die Ereignisvariable der
+  Aussage. Bei *übrigens* verbindet eine qeq-Bedingung das Skopusargument
+  mit dem Satz. Die Möglichkeit einer Stellung nach dem ersten Satzglied
+  wird unabhängig davon festgelegt.
+* Ein evaluatives Adjektiv kann einen Sachverhalt zum Subjekt haben.
+  In *Wichtig: Peter schläft.* bindet es das Label der Aussage als ARG1.
+  In *Wichtig ist: Peter schläft.* bleibt die Kopula syntaktisch vorhanden.
+  Die [Lexikoneinträge](../le-types.tdl) lassen daneben die Fassung mit
+  *dass* zu. Ein bloßes Komma lizenziert hier keinen V2-Subjektsatz.
+* Bei *Mein Eindruck ist: Peter schläft.* verlangt die Kopula ein
+  Nomen mit propositionalem Inhalt. Das verhindert, dass *der Mann*
+  oder das interrogative *die Frage* dieselbe Konstruktion auslösen.
+  Die vorhandene Frageanalyse bleibt für *Die Frage ist: Schläft Peter?*
+  verfügbar.
+
+Für die Koordination ist die Unterscheidung zwischen Gapping und
+Subjektlücken wichtig (vgl. [Höhle, Subjektlücken in Koordinationen](https://www.ling.uni-potsdam.de/~thiersch/Hoehle83.pdf)).
+In *Peter war klug, Maria schön* sind beide Subjekte sichtbar.
+Die [GG-Modellierung](../coord-ellipsis-types.tdl) verknüpft die zwei
+vorhandenen Adjektivprädikationen über ihre Indizes und Labels. Beide
+erhalten die Tempus- und Modusmerkmale der ausgesprochenen Kopula.
+Die Subjekte bleiben unabhängig. In *Die Kinder sind klug, der Mann schön*
+bestimmen nur *die Kinder* die sichtbare Verbform. Der erste Teil muss
+eine semantisch transparente Kopula mit adjektivischem Komplement enthalten.
+Ein Vollverb wie in *Peter schläft, Maria müde* genügt nicht.
+Die Variante ohne Konjunktion verlangt ein tatsächlich geschriebenes Komma.
+Das ist hier eine enge Abgrenzung des Regeltyps. Semikolon, Doppelpunkt,
+nominale und lokale Prädikate erfordern eine gesonderte Analyse.
+
+Die [55 Tests zu Einleitungen](../tests/detached_prefaces.py) und
+[28 Tests zur Kopula](../tests/copular_gapping.py) prüfen auch Argumente,
+Skopus, Tempus, Kongruenz und konkurrierende Regelpfade. Bestehende
+Namens- und Nominalanalysen können etwa bei *Klein: Peter schläft.*
+oder *Peter ist klug Maria schön.* weiterhin greifen. Dort prüfen die
+Tests, dass die neuen Regeln keine solche Lesart erzeugen.
+
+Eine gezielte Suche unter 271 bisherigen Problemfällen mit frühem
+Doppelpunkt oder möglicher Kopula-Reihung ergab in U3 sieben Treffer,
+254 erfolglose Suchen und zehn Abbrüche. Die sieben unveränderten
+Eingaben (IDs 886, 7792, 22641, 22834, 39059, 69559 und 94613)
+wurden mit 14 Sekunden, 1.536 MiB und Satzwurzeln erneut geprüft.
+S7 fand für keine davon eine Ableitung, U4 für alle sieben.
+Die Auswahl nach dem ersten Erfolg erlaubt keine Hochrechnung.
+
+### Verwendungen von Adjektiven und gemeinsame Prädikation
+
+Die [IDS-Darstellung zur adverbialen Verwendung von Adjektiven](https://grammis.ids-mannheim.de/progr%40mm/1575)
+trennt die Wortart von der syntaktischen Funktion. Für die GG ist
+entscheidend, welches Argument das Adjektiv in der jeweiligen Funktion
+nimmt. In *Der Mann ist enthaltsam* trägt der Mann die Eigenschaft.
+In *Er lebt enthaltsam* kann das Adjektiv die Lebensweise beschreiben
+und bekommt dann den Ereignisindex von *leben* als ARG1.
+
+Eine Suchprobe in 2.107 eigens veränderten Eingaben untersuchte die
+Rolle einzelner Modifikatoren ohne abhängige Wörter. Die Auswahl
+beschränkte sich auf frühere Fehlschläge mit finitem Verb und höchstens
+22 annotierten Tokens. Ein initiales Adverb wurde durch *heute* ersetzt,
+sonst wurde ein einzelnes Element entfernt. 96 Proben zu 89 Originalen
+hatten eine Analyse. Dabei können grammatische Fehler im Ausgangssatz
+verschwinden, etwa bei einer falschen Adjektivendung. Diese Proben
+gehen nicht in die Abdeckung ein.
+
+Für 16 zusätzliche prädikative Lesarten bestätigte der
+[Paradigmenabgleich](../scripts/property_adjectives.py) die unflektierte
+Form und alle 48 Flexionsfelder. Acht weitere prädikative Lesarten
+stehen als eigenständige Entscheidungen im [Supplement](../supplement.tdl).
+Für diese acht lag kein vollständiger Paradigmenbeleg nach den strengen
+Kriterien des Generators vor. Im separaten Jahrgang 2022 finden sich
+beispielsweise 22 Folgen *klimaneutral sein* und 19 *klimaneutral werden*.
+
+Die Auswahl der 21 adverbialen Lesarten erfolgte getrennt. Zu den
+Hinweisen gehören etwa *gebührend gefeiert* (18), *ärztlich behandelt*
+(11), *aufwendig saniert* (9), *frenetisch gefeiert* (8) und *einspurig
+geführt* (3). Diese Nachbarschaften sind Indizien für mögliche Lesarten.
+Die Auswahl bleibt eine lexikografische Entscheidung. Ein frei
+hinzutretendes Adjektiv kann unabhängig davon einen Beteiligten
+beschreiben, etwa in *Er kam schwerverletzt an*. Für die ausgewählten
+Bewertungen und klassifizierenden Lesarten begrenzt
+`selected-property-le` diese zusätzliche Ableitung. Die [Adjektivtests](../tests/adjective_functions.py) prüfen die
+semantischen Argumente und die Flexion.
+
+Bei *Das Wetter wird warm und sonnig* teilen beide Adjektive das
+Subjekt der Kopula. Die oberste Relation der AP ist die Konjunktion.
+Ihr ein Subjektargument ARG1 abzuverlangen, verhinderte die Ableitung.
+Die Identität entsteht jetzt über die geteilte Subjektliste und XARG.
+Das Skopusargument von *werden* verweist über qeq auf die Konjunktion.
+*Sehr* oder *bombig* kann die erste Eigenschaft allein oder die ganze
+Koordination verstärken. Beide Skopusvarianten bleiben erhalten.
+
+Nach einem rechts angeschlossenen V2-Satz mit *denn*, *doch* oder
+V2-*weil* darf ein unmittelbar folgendes einfaches Adverb oder
+sekundäres Prädikat nicht über diesen Satz hinweg an den ersten Satz
+anschließen. Die [Kontrollen](../tests/coordinated_properties.py)
+prüfen unter anderem, dass in *Wir lachen, denn das Wetter wird bombig
+warm und sonnig* beide Eigenschaften dem Wetter zukommen. Auch
+*Er kommt müde, denn er hat wenig geschlafen* bleibt möglich.
+
+### Stammgrenzen im Präsensplural
+
+Bei regulären Verben sind die erste und dritte Person Plural im
+Präsens und der Infinitiv in den hier betrachteten Formen gleichlautend.
+Zur Verteilung von *-en* und *-n* vgl. die [Konjugationsübersicht](https://deutsch.info/grammar/verbs?hl=de).
+Der letzte Teil des Stamms allein erlaubt keine sichere Vorhersage.
+*Feier-n* und *verschleier-n* kontrastieren mit *leer-en* und *beschwer-en*.
+Die [Ausnahmetabelle](../vx-infinitive.tab) enthält die neun schon
+beim Infinitiv benötigten Stammgrenzen nun auch für die Pluralregel.
+Jede der beiden Regeln behält ihre eigenen syntaktischen und
+morphologischen Merkmale. Die [36 Proben](../tests/plural_stems.py)
+gleichen beide Tabellenbereiche ab, prüfen die finite Ableitung und
+kontrollieren auch falsche Formen wie *wir feieren*. Das intransitive
+*lächeln* und das Massennomen *Jubel* schließen zwei unabhängig davon
+gefundene lexikalische Lücken.
+
+### Bindestrichkomposita und Selektion durch das rechte Nomen
+
+Das Minimalpaar *der Online-Dienst* und *drei Jahre Online-Dienst*
+trennt die gewöhnliche zählbare Lesart von einer Tätigkeit, deren Dauer
+man angeben kann. Im ACE-Protokoll für *Der Online-Dienst AOL ist gut.*
+entfernte `preserve_stored_hyphen_head_lfr` eine der beiden lexikalischen
+Kanten. Bei umgekehrter Reihenfolge blieb jeweils die andere übrig.
+Die ursprüngliche Heuristik sollte zwischen *Netzwerk* und einer
+zusätzlichen Zerlegung in *Netz* und *Werk* unterscheiden. Sie verglich
+die vermeintliche Länge einer offenen Differenzliste semantischer
+Relationen. Bei der Unifikation konnte der Filter den Listenrest
+verlängern. Auch die bloße Umstellung der Schreibweise auf eine
+Differenzliste änderte das beobachtete Filterverhalten nicht.
+
+Die [Wortbildungsregel](../compound-types.tdl) führt eine geschlossene
+Liste `--NN-JOINS` der tatsächlich angebauten nominalen Erstglieder.
+Ein Stamm startet mit der leeren Liste, jeder Schritt stellt das
+Prädikat des neuen Erstglieds voran. Der [Filter](../lfr.tdl) vergleicht
+genau eine mit genau zwei Anfügungen und verlangt dasselbe äußerste
+Erstglied sowie kompatible Kongruenz. So bleiben bei *Online-Dienst*
+beide lexikalischen Lesarten für die Syntax verfügbar. Bei
+*Peer-to-Peer-Netzwerke* wird der gespeicherte Kopf *Netzwerk*
+bevorzugt. Die neue Liste gehört zu den lokalen morphologischen
+Hinweisen und fügt der MRS keine Relation hinzu.
+
+Die [Maßkonstruktionen](../le-types.tdl) verlangen für die speziellen
+Dauer-, Geld-, Längen- und Portionslesarten eine entsprechende Selektion
+am Kopf. Das Merkmal `--BOUND-MEASURE` gehört zur Spezifikatorselektion
+und bleibt bei der Wortbildung erhalten. Ein erster Versuch nur am
+Ergebnis der lexikalischen Kompositionsregel ließ noch einen zweiten
+Weg über `complex-nn` bei *Kunden-Dienst* offen. Die Bedingung steht
+daher an der gemeinsamen Schnittstelle für einfache und komplexe Köpfe.
+In *500 Euro Betriebsrente* kann die betreffende Lesart von *Rente*
+die Geldeinheit lizenzieren. *Online-Buch* liefert keine solche
+Grundlage. Die Stoffmessung in *zwei Liter Wasser* bleibt unabhängig.
+
+Die [Maßtests](../tests/measure_dimensions.py) prüfen diese
+Unterscheidung auch anhand der Lexikoneinträge in den Ableitungen.
+Die [Kopftests](../tests/nominal_heads.py) verlangen die richtigen
+semantischen Relationen für die Wortteile.
+
+Die Kontrolle mit *fünf Meter roten Stoff* zeigte eine Lücke der
+verschärften Selektion. Ein Längenmaß kann sowohl eine abstrakte
+Dimension wie *Höhe* als auch eine Menge kontinuierlichen Materials
+angeben. `length-material-le` teilt die Längenskala mit der ersten
+Lesart und behält die semantische Sorte `substance`. Acht lexikalische
+Köpfe erhalten diese Verwendung als Meterware. Die Lesart setzt ein
+passendes Maß voraus. Die Stofflesart von *Wein* genügt dafür nicht.
+
+Die Kasusprobe benutzt *Er hat fünf Meter roten Stoff* gegenüber
+*\*Er hat fünf Meter roter Stoff*. Bei *Sie* im Vorfeld wäre auch
+ein Akkusativobjekt denkbar. Tatsächlich verknüpft ACE in diesem
+Gegenversuch *Stoff* mit ARG1 und *sie* mit ARG2 von *haben*.
+Die unplausible Rollenverteilung ist kein Beleg für falsche Flexion.
+
+### Gezielter Vergleich der Entwicklungsversion V9 mit S7
+
+Die Teilmenge umfasst 41 unveränderte Eingaben mit den untersuchten
+Adjektiven und Adverbien, neun mit den überprüften Stammformen oder
+Lexemen und die sieben bereits ausgewählten Fälle zur Interpunktion
+und Kopula. Bei identischen Satzwurzeln und Ressourcengrenzen erhielten
+14, eine beziehungsweise sieben zuvor erfolglose Eingaben eine Analyse.
+Alle sechs früheren Treffer blieben erhalten. Die 22 zusätzlichen
+Treffer in dieser gezielten Auswahl von 57 Eingaben erlauben keine
+Aussage über die Nettoänderung im gesamten Entwicklungskorpus.
+
+Mit demselben V9-Abbild bestanden 46 Testgruppen mit 7.682 Eingaben.
+Die zunächst mehrdeutige Kasusprobe in der 47. Gruppe wurde wie oben
+beschrieben präzisiert. Der separate Wiederholungslauf dieser Gruppe
+bestand alle 75 Eingaben. Damit wurden insgesamt 7.757 Eingaben in
+den ausgewählten Testgruppen geprüft. Hinzu kommen 2.545 erfolgreiche
+lexikalische Proben und die zweisprachigen Prüfungen des Glossars und
+der 3.087 aktiven Regelbeschreibungen.
+
+### Vollvergleich V9 mit S7
+
+V9 erreichte bei 5.000 unveränderten Leipziger Entwicklungssätzen
+2.459 Treffer (49,18 %), 2.109 abgeschlossene Suchen ohne Treffer,
+332 lexikalische Lücken und 100 Abbrüche (72 Zeit, 28 Speicher).
+Der Lauf dauerte 964 Sekunden mit sechs Prozessen, 14 Sekunden und
+1.536 MiB pro Suche, Satzwurzeln und drei lokal gespeicherten
+Jev-Prognosen. Alle drei führten zu einer ACE-Ableitung. Parallel
+liefen zeitweise andere Entwicklungsarbeiten. Die Laufzeit ist daher
+kein isolierter Geschwindigkeitsvergleich.
+
+Von den 36 zusätzlichen Treffern gegenüber S7 entfallen netto 13 auf
+Ressourcengrenzen. 16 frühere Abbrüche erhielten eine Analyse, drei
+Treffer brachen ab. Weitere 13 wechselten von Abbruch zu erfolgloser
+Suche und zwei in Gegenrichtung. 24 abgeschlossene Suchen ohne Treffer
+wurden erfolgreich. Bei der einzigen Änderung von Erfolg zu
+erfolgloser Suche (58960) verband S7 `generic_year` mit *Bit* über
+`duration-subject`. Die Zahl 512 bezeichnet hier eine Datenmenge.
+Die frühere Analyse lieferte den falschen semantischen Bezug.
+
+### Mehrgliedrige Benennungen und Ortsattribute
+
+Die [amtlichen Regeln §§ 60 und 61](https://grammis.ids-mannheim.de/rechtschreibung/6195)
+trennen die Großschreibung innerhalb von Eigennamen von Ableitungen
+auf *-er*. Die [unflektierte Herkunftsangabe](https://grammis.ids-mannheim.de/progr%40mm/6760)
+in *an der Flatschacher Straße* kann auch ein anderes Bezugsnomen
+modifizieren. Die [Ortsliste](../scripts/place_adjectives.py) liefert
+dafür einzelne Ableitungen. Dagegen teilen sich die beiden flektierten
+Attribute in *dem Internationalen Olympischen Komitee* Kasus und
+schwache Deklination mit der nominalen Projektion.
+
+Der [Generator](../scripts/institution_names.py) bündelt die Formen
+einer konventionellen Bezeichnung unter einem semantischen Namen.
+Neu sind Paradigmen mit einer unveränderten nachgestellten Bezeichnung.
+Zu *die Islamische Republik Iran* gehört *der Islamischen Republik Iran*.
+Beim betreffenden Namen wird nur das Adjektiv flektiert. Die zulässigen
+Kombinationen sind lexikalisch erfasst, unter anderem nach dem
+[Staatenverzeichnis des Auswärtigen Amts](https://www.auswaertiges-amt.de/resource/blob/199312/b34fbd2b59a83642cd38b6d5ac6027f9/staatennamen-data.pdf).
+Die [Tests](../tests/declined_names.py) prüfen für jede erzeugte Form
+den semantischen Namen und testen zusätzlich falsche Binnenflexion,
+Schreibung und nicht lizenzierte Kombinationen.
+
+### Kopula und Passiv bei ausgelassenem finitem Verb
+
+Die Analyse knüpft an die Unterscheidung von Koordinationsellipsen
+bei [Höhle](https://www.ling.uni-potsdam.de/~thiersch/Hoehle83.pdf)
+an. Die folgende konkrete Modellierung ist eine Hypothese dieses
+Forks. Die Parallelität betrifft die grammatische Funktion der
+[Prädikative](https://grammis.ids-mannheim.de/vggf/2281). In *Der Streit
+war heftig, der Anlass ein Schornstein* ist das erste eine Adjektivphrase
+und das zweite eine Nominalphrase im Nominativ. Die zweite Prädikation
+übernimmt Tempus und Modus. Eine Adjektivphrase liefert ihre eigene
+Relation. Beim nominalen Prädikativ führt die Konstruktion die fehlende
+Identitätsrelation ein. Die reguläre Valenz von `copula-id-lex-synsem`
+prüft beide Nominalgruppen. Die unbetonte Proform *es* reicht allein
+als kontrastierendes Prädikatsnomen in der Ellipse nicht aus.
+
+Beim persönlichen Vorgangspassiv liefern beide Partizipien bereits
+eine Relation. In *Das Buch wurde gestern gelesen und der Film heute
+verkauft* ist das Buch der gelesene Gegenstand, der Film der verkaufte.
+Dafür teilt die Konstruktion nur die temporalen und modalen Merkmale.
+Beide Ereignisse, ihre impliziten Handelnden und die Patienten bleiben
+getrennt. Die ausgedrückte finite Form kongruiert mit dem ersten
+Subjekt. Jedes Partizip verlangt sein eigenes Nominativsubjekt und eine
+gesättigte Komplementliste. Die [Passivproben](../tests/passive_gapping.py)
+und [Kopulaproben](../tests/copular_gapping.py) kontrollieren unter
+anderem die Argumente in der MRS. Die eigenständige Ableitung von
+*Das Buch wurde gelesen der Film verkauft* mit `werd-kopula-np` und
+sekundärer Prädikation war bereits in V9 vorhanden. Die Passivregel
+darf sie ohne Trennzeichen nicht zusätzlich lizenzieren.
+
+### Zahlwörter und Bezugsgrößen
+
+Die Präpositionen [je](https://grammis.ids-mannheim.de/praepositionen/299650)
+und [pro](https://grammis.ids-mannheim.de/praepositionen/299676)
+können eine gezählte Bezugsgröße einführen. In *drei Euro je zwei Kinder*
+verbindet die Präposition die Euro mit der Kindergruppe. Ein Akkusativ
+oder Dativ ist möglich. Die zusätzliche Valenz verlangt eine explizite
+Kardinalzahl und eine artikellose Pluralgruppe. Ob die Zahl in Ziffern
+oder als Wort erscheint, spielt dabei keine Rolle. Das distributive
+*je* in *Sie bezahlen je drei Euro* hat dagegen Skopus über die Zahl.
+Ein bereits distributiv modifizierter Ausdruck darf nicht als zweite
+Bezugsgröße direkt hinter *je* auftreten.
+
+Für [Bit](https://www.duden.de/rechtschreibung/Bit_Einheit) tritt
+neben den regulären Plural *Bits* die unveränderte Einheitenform mit
+Zahlwort. Die Forderung nach einer Zahl gilt auch unter dem Artikel
+(*die 512 Bit*). Die reguläre Pluralform ist unabhängig davon verfügbar.
+Vgl. auch die [IDS-Darstellung zum Plural von Maßeinheiten](https://grammis.ids-mannheim.de/fragen/14).
+
+Die [Genitivregel](https://www.duden.de/sprachwissen/sprachratgeber/Die-Genitivregel)
+verlangt bei den hier betrachteten Genitivattributen eine sichtbare
+Kasusmarkierung. Das bloße Pluralnomen liefert dafür keinen Exponenten.
+Die reguläre Kardinalflexion übernimmt `--GEN-ATTR` vom
+modifizierten Nominal. Nur bei der Anfügung der Zahl gelangt der Wert
+über `--CARD-GEN` auf `--BARE-CARD-GEN` der resultierenden Projektion. Dadurch bleibt
+*der Preis fünf alter Bücher* möglich. *Der Preis fünf Bücher* fehlt die
+Markierung. Ein Artikel oder die besondere Flexion von *zweier* und
+*dreier* hat einen eigenen Lizenzierungsweg. Die distributive Partikel
+erbt die Markierung der Kardinalzahl. Bei *der Preis je zwei Computer*
+bleibt die Lesart als Präpositionalphrase verfügbar. Die
+[Genitivproben](../tests/genitive_projection.py) und die
+[Proben für Bezugsgrößen](../tests/rate_phrases.py) unterscheiden diese
+Strukturen auch dann, wenn der Gesamtsatz analysierbar ist.
+
+In der Entwicklungsprobe 58960 brach das vollständige Auspacken vor
+dieser Änderung bei 1.422 Ableitungen an der Speichergrenze von
+1.536 MiB ab. Danach endete derselbe Aufruf regulär nach 264
+Ableitungen, darunter keine mit `n-mod-gen-np`. Die übrige
+Mehrdeutigkeit umfasst mehrere lexikalische Analysen von *Sekunden*,
+*weitere* und *abgegriffenen*, konkurrierende Anschlüsse von *an Daten*
+und Ellipsen. Die Zahl der Ableitungen ist keine Zählung plausibler
+Bedeutungen.
+
+Der Geltungsbereich ist wichtig. In Entwicklungsfassung W9 war
+`--BARE-CARD-GEN` bereits am lexikalischen Nomen festgelegt.
+Das schloss in Satz 32892 *die Zahl der Männer und Frauen* aus.
+Der zweite Teil teilt den Artikel mit dem ersten. Er muss den Genitiv
+nicht nochmals sichtbar ausdrücken. Die korrigierte Analyse lässt den
+Wert für das bloße Zweitglied offen. Ein Bindestrich in einem
+Doppelnamen ist weiterhin kein Genitivzeichen. Bindestrichkomposita
+können auch für eine anschließende Zahl keine Flexion bereitstellen.
+
+### Umlaut und Bedeutung bei Substantiven
+
+Die GG trennt die lexikalische Entscheidung für den Umlaut von der
+lautlichen Entsprechung am Stamm und der Numerus- und Kasusendung.
+Vgl. [IDS, Vokalwechsel und Affigierung](https://grammis.ids-mannheim.de/systematische-grammatik/2783).
+Beim Abgleich der vorhandenen Klassen mit dem deutschen Wörterbuch
+fehlten unter anderem *Gräben*, *Schnäbel*, *Frösche* und *Kälber*.
+Die Ergänzungen an `nx-umlaut_infl_rule` setzen weiterhin `U +`
+voraus. Damit erhalten auch komplexe Stämme wie *Rehkalb* die
+Alternation. Das Pluralzeichen und das Dativsuffix bestimmen jeweils
+die bestehenden Regeln. Die [Proben](../tests/umlaut_plurals.py)
+kontrollieren die Produkte in zwei Kasus und die homonyme
+Ortslesart von *Gräben*. Unbekannte Großschreibungen können unter
+einem Artikel weiterhin eine von der Substantivflexion unabhängige
+Namensanalyse erhalten. Bei den Gegenproben mit Zahlwort ist diese
+Ausweichanalyse ausgeschlossen.
+
+Bei *Bank* ist die Wahl des Plurals an das Lexem gebunden
+([IDS zu Homonymie und Pluralvarianten](https://grammis.ids-mannheim.de/fragen/16)).
+Für Geldinstitute und Sammelstellen ist es *Banken*, für Sitzmöbel
+und Arbeitstische *Bänke*. Die zusammengesetzten Lexeme erben die
+entsprechende Klasse. In *Bankenstadt* trägt das Erstglied das
+Prädikat des Geldinstituts. *Datenbank* ist bereits als Wort mit
+eigener Bedeutung vorhanden. Die Grenze nach *Daten* bleibt deshalb
+auch beim pluralischen Kopf für eine neue Zerlegung gesperrt.
+
+### Doppelorte und Genitivkontrolle
+
+Bei Ortsnamen mit Bindestrich verlangt die GG einen vollständigen
+Eintrag aus dem Ortsverzeichnis. Zwei unabhängig mögliche Ortsnamen
+lassen sich hier nicht frei kombinieren. Die beiden Teile tragen
+nach der Tokenaufteilung denselben Startoffset. Diese Identität
+verhindert ein zusätzliches Leerzeichen nach dem Bindestrich.
+Der rechte Rand darf Satzzeichen einschließen. Im Entwicklungslauf
+X5 bestanden alle 1.602 Einträge die Inventarprüfung.
+
+W9 erreichte 2.458 von 5.000 Sätzen (49,16 %), mit 2.091 abgeschlossenen
+Suchen ohne Treffer, 332 lexikalischen Ausfällen und 119 Abbrüchen.
+Während dieses Laufs liefen auch Grammatikbauten. Unter den Abbrüchen
+waren 96 Zeit- und 23 Speichergrenzen. Gegenüber V9 wechselten 17
+erfolglose Suchen zu Treffern, vier Treffer gingen bei abgeschlossener
+Suche verloren. X5 gewann in der Nachprüfung alle vier zurück und
+erhielt die 17 neuen Treffer. Solche Nachprüfungen ersetzen keinen
+Gesamtlauf.
+
+### Rektion, Zeitintervalle und Ursachen
+
+Für [binnen](https://grammis.ids-mannheim.de/praepositionen/299627)
+sind Dativ und Genitiv möglich. Die temporale Lesart verlangt einen
+zeitlichen Index. Bei [entgegen](https://grammis.ids-mannheim.de/praepositionen/299320)
+ist der Dativ regulär, die zusätzliche Genitivvariante ist an den
+Plural gebunden. Die Verbpartikel behält ihren eigenen Eintrag.
+
+In *vor knapp einem halben Jahr* liefert der flektierte unbestimmte
+Artikel die Einheit eins. Das Skalenadverb bezieht sich auf die
+Zeitgröße der NP. Die äußere Präposition regiert weiterhin deren
+Kasus. Der Zusatzweg verlangt einen Zeitmaßkopf, eine gesättigte NP
+und genau eine Approximation. Weder *knapp einem Mann* noch *knapp
+dem Jahr* erfüllen die Bedingungen. Die Richtungsergänzung von *vor*
+und die Ausklammerung einer bloßen approximierten Zeitdauer werden
+auf diesem Weg ausgeschlossen. Sonst kann die Partikel in *vorkommen*
+eine falsch flektierte PP verdecken. Das ist eine konservative
+Beschränkung der neuen Analyse im unmarkierten Nachfeld. Prosodisch
+abgesetzte Nachträge brauchen eine eigene Untersuchung.
+
+Bei *wegen Einsturzgefahr* ist der Kopf bereits als Lexem gespeichert.
+Die Konstruktion selektiert die belegten Gefahr-Prädikate im Singular,
+ohne den Artikelausfall auf beliebige Personen oder Gegenstände
+auszudehnen. Der Test gleicht die Selektion mit dem Lexikon ab.
+*Bis zuletzt* und *tags darauf* sind feste Zeitangaben.
+
+### Tätigkeiten, Rollen und Tageszeiten
+
+Das [Valenzwörterbuch des IDS](https://grammis.ids-mannheim.de/verbvalenz/400461)
+unterscheidet das Waschen eines Gegenstands oder einer Person
+von [der eigenen Körperpflege](https://grammis.ids-mannheim.de/verbs/view/400462/1).
+Die GG leitet die Verwendung mit gebundenem Objekt aus dem transitiven
+Rahmen ab. Für *ich dusche* steht daneben ein intransitiver Rahmen
+ohne zusätzliches Patientenargument. Das Lexikon unterscheidet die
+beiden Rahmen durch ihre Stelligkeit. Die zweite, unpersönliche
+Wörterbuchbedeutung für starken Regen gehört zu keinem dieser Rahmen.
+
+Die geprüften Lesarten in `scripts/wiktionary.py` beziehen sich auf
+den dort angegebenen Wörterbuchstand. Die Zuordnung bleibt an
+Lemma und Lesart gebunden. Bei *duschen, bügeln, schrubben* und
+*kämmen* kann der betroffene Gegenstand auch eine Fläche sein.
+Die gemeinsame Sortenbeschränkung erfasst Menschen, Dinge und
+räumliche Gegenstände wie einen Boden. Reine Zeitangaben scheiden aus.
+
+*Jeden Morgen*, *jeden Abend* und *jede Nacht* sind
+[Temporaladverbialia](https://grammis.ids-mannheim.de/systematische-grammatik/1318).
+Der distributive Quantor bindet den Index der Tageszeit. Der
+Akkusativ gehört hier zum Adverbial. Bei *sie duscht jeden Morgen
+das Kind* ist nur *das Kind* das Objekt. Die Familien für messbare
+Dauer und wiederkehrende Tageszeiten bleiben getrennt.
+
+Die Klassifikation der Tätigkeits- und Berufsbezeichnungen verwendet
+die Personenlesart des Lexikons und die unabhängig geprüfte Liste
+der Berufs- und Funktionsbezeichnungen. Für die geprüften Einträge
+gilt die bestehende Beschränkung des artikellosen Rollenprädikats.
+Sie erlaubt *er ist passionierter Radfahrer*. Ein gewöhnliches
+Akkusativobjekt wie *er sieht einen passionierten Radfahrer*
+behält seinen Artikel. Eine Bewertung wie *ein guter Radfahrer*
+folgt der bisherigen Regel für klassifizierende und bewertende Attribute.
+
+Die Flexion von *dutzende*, *dutzender* und *dutzenden* folgt
+dem Paradigma der unbestimmten Mengenangaben. Für die Groß- und
+Kleinschreibung gilt [§ 58 E5](https://grammis.ids-mannheim.de/rechtschreibung/D).
+Die feste Maßeinheit *Dutzend* bleibt lexikalisch getrennt.
+Bei *in Betrieb gehen* und *außer Betrieb gehen* selektiert das
+Verb die jeweilige Präposition und den lexikalischen Kopf.

@@ -1,5 +1,19 @@
 """Alternations within paradigms, lexical ambiguity and PP government."""
 EXPECTED = {
+    'Er braucht Nothilfe.': ('_nothilfe_n_rel',),
+    'Er nimmt Safran.': ('_safran-wd408666405_n_rel',),
+    'Er braucht Pfeffer.': ('_pfeffer_n_rel',),
+    'Er braucht Salz.': ('_salz_n_rel',),
+    'Er nimmt Kreuzkümmel.': ('_kreuzkümmel-w005e5eafc9_n_rel',),
+    'Sie kauft Paprikapulver.': ('_paprikapulver_n_rel',),
+    'Er kritisiert schlechtes Verhalten.': ('_verhalten_n_rel',),
+    'Er fehlt wegen unsportlichen Verhaltens.': ('_verhalten_n_rel',),
+    'Er verzichtet auf Feuerwerk.': ('_feuerwerk_n_rel',),
+    'Er kritisiert moderne Kriegsführung.': ('_kriegsführung_n_rel',),
+    'Das Geld fehlt für Straßenbau.': ('_strassenbau_n_rel',),
+    'Ein digitaler Euro ist teuer.': ('_euro_n_currency_system_rel',),
+    'Der Dollar ist stark.': ('_dollar_n_currency_system_rel',),
+    'Er geht über dutzende Meter.': ('_dutzende_q_rel',),
     'Das Team spielt gut.': ('_team_n_rel', 'NUM: sg'),
     'Die Teams spielen gut.': ('_team_n_rel', 'NUM: pl'),
     'Er hilft dem Team.': ('_team_n_rel',),
@@ -57,7 +71,7 @@ for base, comp, sup in [
     for pattern in ['Er ist am {}en.', 'Der {}e Mann schläft.']:
         EXPECTED[pattern.format(sup)] = (pred, 'super_rel')
 
-for base in ['hundert', 'tausend', 'zehntausend', 'hunderttausend']:
+for base in ['dutzend', 'hundert', 'tausend', 'zehntausend', 'hunderttausend']:
     quantity, nominal = f'_{base}e_q_rel', f'_{base}e_n_rel'
     EXPECTED[f'{base.title()}e Kinder spielen.'] = (quantity, '_kind_n_rel')
     EXPECTED[f'{base.title()}e von Kindern spielen.'] = (nominal, '_von_p_rel')
@@ -82,6 +96,8 @@ REJECT = [
     'Der starkste Mann schläft.', 'Er ist arger.', 'Die untere Tür sind offen.',
     'Er wohnt oberhalb den Mann.', 'Vonseiten den Mann kommt Hilfe.',
     'Er spricht mit allem Mann.', 'Er hilft allm.', 'Er hat allem.',
+    'Er fehlt wegen unsportlichem Verhaltens.', 'Er braucht medizinischen Nothilfe.',
+    'Ein digitale Euro ist teuer.', 'Er sieht dutzende Mann.', 'Er hilft dutzende Kindern.',
     'Hunderte Kinder spielt.', 'Hunderten Kinder spielen.', 'Hunderte Kind spielt.',
     'Hunderte kleinen Kinder spielen.', 'Er hilft hunderte Kinder.',
     'Sie sieht hunderten Kinder.', 'Die Lehreren schlafen.',

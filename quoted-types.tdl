@@ -491,7 +491,10 @@ gg-subtitled-title := ternary-sign & collect-constr-3-liszt &
           [ SYNSEM gg-citation-np & [ LOC.CONT.HOOK.INDEX #sub ],
             SIGNPUNCT.RPUNCT no_punct_min ] > ].
 
-gg-finite-colon := gg-finite-report & gg-colon-complement.
+;;; A colon clause in subject position is extraposed. The ordinary
+;;; h-subj alternative would duplicate the same clause attachment.
+gg-finite-colon := gg-finite-report & gg-colon-complement &
+ [ SYNSEM.--SPECIFICATION + ].
 gg-finite-quoted := gg-finite-report & gg-report-complement.
 gg-directive-colon := gg-directive & gg-colon-complement.
 gg-directive-quoted := gg-directive & gg-report-complement.
@@ -714,3 +717,54 @@ gg-event-dash-frame-type := gg-event-dash & gg-complete-topic.
 gg-bare-event-dash-frame-type := gg-event-dash & gg-articleless-topic.
 gg-quoted-event-frame-type := gg-event-report & gg-complete-topic.
 gg-quoted-bare-event-frame-type := gg-event-report & gg-articleless-topic.
+
+;;; An initial sentence connector may be set off by a colon. Restrict
+;;; its right valence to an overt, independently saturated V2 clause.
+;;; The lexical entry still supplies the connective and its arguments.
+gg-detached-connector := binary-rule & sign &
+ [ SYNSEM #syn, LR lr-syntax_min & [ LR_INFLECTED + ],
+   SIGNPUNCT #punct, MORPH <! #word, #colon !>,
+   ARGS < lexical-sign &
+            [ KEY-ARG +, MORPH <! #word !>, SIGNPUNCT #punct,
+              TOKENS.+LIST < [ +CLASS.+INITIAL + ] >,
+              SYNSEM #syn & [ LEX +, PHRASE -, LEX-COMPLETE +,
+                  LOC.CAT [ HEAD coord-head & [ COORDFORM normal-coord, SPEC.V2 non_v2 ],
+                            SUBCAT <! complete-synsem &
+                               [ V2 v2, PHRASE +, NONLOC contains-no-slash,
+                                 LOC.CAT.HEAD initial_+_fin-verb-head ] !> ] ] ],
+          gg-delimiter-le & [ MORPH <! #colon !>, SYNSEM.LOC.CAT.HEAD gg-colon-head ] > ].
+
+;;; An independent evaluation has a propositional argument. The left
+;;; adjective contributes its own EP. Its handle takes the assertion
+;;; introduced by the colon, with no copular EP and no implicit speaker.
+gg-detached-evaluation := gg-attributed-turn & collect-2-liszt &
+ [ SYNSEM.LOC.CONT [ HOOK [ LTOP #top, INDEX #e ], KEY #key ],
+   SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT clause_punct & [ PUNCTACCURACY #acc ],
+               PUNCTPAIR #pp, PAIRED #pd ],
+   ARGS < [ SYNSEM adj-prd-synsem &
+              [ LEX-COMPLETE +, NONLOC contains-no-slash, QUE <! !>,
+                LOC [ CAT [ HEAD.SUBJ < v2-comp-synsem &
+                             [ LOC.CAT.HEAD.CFORM v2-cf ] >, SUBCAT <! !> ],
+                      CONT [ HOOK [ INDEX #e & event, LTOP #top ],
+                             KEY #key & [ ARG1 #message ] ] ] ],
+            SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT no_punct_min ] ],
+          gg-finite-colon & [ KEY-ARG +,
+              SYNSEM complete-v2-comp-synsem &
+                 [ LOC.CONT.HOOK [ LTOP #message, INDEX.SF prop ] ],
+              SIGNPUNCT [ RPUNCT period_punct_min & [ PUNCTACCURACY #acc ],
+                          PUNCTPAIR #pp, PAIRED #pd ] ] > ].
+
+;;; A detached connective adverb introduces an independently complete
+;;; assertion. Keep the distinction between a scopal modifier and an
+;;; intersective event modifier, including the former's lexical qeq.
+gg-adverbial-preface := gg-attributed-turn & collect-2-liszt &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX #event,
+   SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT clause_punct & [ PUNCTACCURACY #acc ],
+               PUNCTPAIR #pp, PAIRED #pd ],
+   ARGS < [ SYNSEM [ LEX +, PHRASE -, LEX-COMPLETE +, NONLOC contains-no-slash,
+                     LOC.CAT.SUBCAT <! !> ],
+            SIGNPUNCT [ LPUNCT #lp, PAREN #par, RPUNCT no_punct_min ] ],
+          gg-finite-colon & [ KEY-ARG +,
+              SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX #event & [ SF prop ] ],
+              SIGNPUNCT [ RPUNCT period_punct_min & [ PUNCTACCURACY #acc ],
+                          PUNCTPAIR #pp, PAIRED #pd ] ] > ].

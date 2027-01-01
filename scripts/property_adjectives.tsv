@@ -51,6 +51,7 @@ aggressionslustig	A	pos
 ahornblättrig	A	pos
 aktivistisch	A	pos
 albinotisch	A	st
+alkoholisiert	P	pos
 allerdurchlauchtig	A	pos
 allgewaltig	A	st
 allgütig	A	pos
@@ -243,6 +244,7 @@ blutwenig	A	pos
 blödsinnig	AP	st
 bodenständig	P	st
 bolivarisch	A	pos
+bombig	P	pos
 bordeigen	A	pos
 branchenübergreifend	A	pos
 brandaktuell	P	pos
@@ -340,6 +342,7 @@ dreißigtägig	A	pos
 dreißigwöchig	A	pos
 drittrangig	A	pos
 dunkelblau	P	pos
+dunkelgrau	P	pos
 durchdacht	AP	pos
 durchdringend	A	pos
 durchflusszytophotometrisch	A	pos
@@ -369,6 +372,7 @@ einleitend	A	pos
 einnehmend	A	pos
 einschläfernd	A	pos
 einschüchternd	AP	st
+einspurig	P	pos
 einsturzgefährdet	P	pos
 einstämmig	A	pos
 einunddreißigeckig	A	pos
@@ -410,6 +414,7 @@ entenartig	A	st
 enterisch	A	pos
 enterohepatisch	A	pos
 entflammbar	AP	st
+enthaltsam	P	pos
 enthemmt	AP	pos
 entmutigend	A	pos
 entropisch	A	pos
@@ -495,6 +500,7 @@ freiburgisch	A	st
 freikirchlich	A	pos
 freilebend	A	pos
 freiwerdend	A	pos
+frenetisch	P	pos
 frivol	P	st
 frohsinnig	A	st
 fruchtig	P	st
@@ -594,6 +600,7 @@ gewittrig	A	pos
 gewölbt	A	pos
 gierig	P	st
 gießbar	A	pos
+glamourös	P	pos
 glanzlos	AP	pos
 glaublich	AP	st
 gleichberechtigt	P	pos
@@ -742,7 +749,7 @@ irreführend	AP	st
 irrwitzig	P	pos
 isabellfarbig	A	pos
 isoelektronisch	A	pos
-jagdbar	A	pos
+jagdbar	AP	pos
 jekaterinisch	A	pos
 jodidhaltig	AP	pos
 judäochristlich	A	pos
@@ -957,6 +964,7 @@ molekulardynamisch	A	pos
 molekularpathologisch	A	pos
 molybdathaltig	AP	st
 molybdänreich	AP	st
+mondän	P	pos
 monotypisch	A	pos
 mordwinisch	A	pos
 morganatisch	A	pos
@@ -1209,6 +1217,7 @@ reichenbergisch	A	pos
 reichseigen	A	pos
 reinquadratisch	A	pos
 reizend	A	pos
+rekursiv	P	pos
 relativistisch	A	pos
 reproduktionstoxisch	A	pos
 resorbierbar	A	pos
@@ -1253,6 +1262,7 @@ saugefährlich	A	pos
 schadenfreudig	A	pos
 schandbar	A	st
 scharfsichtig	A	st
+schauerlich	P	pos
 scheckig	A	st
 scheinzufällig	A	pos
 schiffbar	A	st
@@ -1384,6 +1394,7 @@ silicathaltig	AP	pos
 silicatisch	A	pos
 silikatisch	A	st
 silikatreich	AP	st
+sinnhaft	P	pos
 sinnstiftend	P	pos
 skandalträchtig	A	st
 skandalös	P	pos
@@ -1418,6 +1429,7 @@ staatsrechtlich	A	pos
 staatstragend	P	pos
 staatähnlich	A	st
 stadteigen	A	pos
+startklar	P	pos
 stechend	A	pos
 stemmbar	AP	st
 stereochemisch	A	pos
@@ -1532,7 +1544,9 @@ unbesiegt	P	pos
 unbeträchtlich	A	pos
 unbewohnbar	P	pos
 unbotmäßig	A	pos
+undurchlässig	P	pos
 undurchsuchbar	A	pos
+uneinig	P	pos
 uneinsichtig	P	pos
 unelastisch	A	st
 unentscheidbar	A	st
@@ -1549,6 +1563,7 @@ ungehörig	A	st
 ungeimpft	P	pos
 ungerührt	P	pos
 ungesühnt	P	pos
+ungläubig	P	pos
 ungnädig	P	st
 unhintergehbar	A	st
 unironisch	A	st

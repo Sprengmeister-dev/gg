@@ -221,3 +221,16 @@ dash-advp-afterthought := gg-afterthought-mod &
 dash-interposed-advp := gg-interposed-adjunct-mod &
  [ SYNSEM complete-mod-adv-synsem & [ LOC.CONT.MODCONT.--SCOPAL - ],
    ARGS.REST.FIRST.VF + ].
+
+detached-connector := gg-detached-connector.
+detached-evaluation := gg-detached-evaluation.
+
+scopal-preface := gg-adverbial-preface &
+ [ SYNSEM.LOC.CONT.HOOK.LTOP #outer,
+   ARGS < detachable-scope-le & [ SYNSEM.LOC.CONT.HOOK [ LTOP #outer, XARG #inner ] ],
+          [ SYNSEM.LOC.CONT.HOOK.LTOP #inner ] > ].
+linking-preface := gg-adverbial-preface &
+ [ SYNSEM.LOC.CONT.HOOK #hook,
+   ARGS < detachable-link-le &
+             [ SYNSEM.LOC.CONT.KEY [ LBL #label, ARG1 #event ] ],
+          [ SYNSEM.LOC.CONT.HOOK #hook & [ LTOP #label, INDEX #event ] ] > ].

@@ -1,5 +1,16 @@
 # Changelog
 
+## GG 1338 · 2027-01-01
+
+Extend [German news syntax](docs/news-syntax.md), including coordination
+and ellipsis, nominal projections, time and measure expressions,
+regional names, compounds and inflection. Add reviewed activity verbs,
+role nouns, PP selection and regression cases. Preserve the strict
+punctuation and sentence-only coverage protocol. The focused regression
+run passed 6,709 inputs across 17 suites. Corpus figures describe
+development snapshots. No full release or held-out measurement was made.
+Independent changes by Nicolai Kilian.
+
 ## GG 1337 · 2026-12-27
 
 Extend lexical coverage, verb frames, nominal and prepositional phrases,

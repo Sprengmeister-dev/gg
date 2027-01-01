@@ -50,6 +50,10 @@ duration-nbar := measure-n1-head-rule-type &
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+ [ ARGS.REST.FIRST.SYNSEM.LOC [ ADJUNCTION #mod,
+        CAT.SPR.FIRST.LOC.--NOM-CUE.--CURRENCY-MOD #mod ] ] &
+ [ ARGS.REST.FIRST.SYNSEM.LOC [ --MOD-CUE.--ATTR-CARD #count,
+                               CAT.SPR.FIRST.LOC.--MOD-CUE.--ATTR-CARD #count ] ] &
  [ SYNSEM.LOC.--NOM-CUE.--LABELLED #labelled,
    ARGS.REST.FIRST.SYNSEM.LOC.--NOM-CUE.--LABELLED #labelled ] &
  [ SYNSEM.LOC.--NOM-CUE.--ARTICLE-PRED #pred,
@@ -72,6 +76,8 @@ det-nbar := det-n1-head-rule-type &
  [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
 
 empty-noun-modifier-rule :=
+ ;;; An age threshold selects an overt nominalized age expression.
+ [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.MOD.LOC.--NOM-CUE.--NUMERIC-AGE - ] &
  [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--PART-INSERT - ] &
  [ SYNSEM.--ARTICLE-TAIL + ] &
  [ SYNSEM.LOC.CAT.HEAD.--SHORT-STANDARD + ] &
@@ -244,6 +250,11 @@ bare-nachfragedruck := bare-load-rule &
 ;;; The silent plural determiner fills the same slot as an article.
 ;;; A bound content sense still requires a measure, even in the plural.
 empty-det-pl :=
+ [ SYNSEM.LOC.--MOD-CUE.--DISTRIBUTED #dist,
+   ARGS.FIRST.SYNSEM.LOC.--MOD-CUE.--DISTRIBUTED #dist ] &
+ [ SYNSEM.LOC.--MOD-CUE.--ATTR-CARD #count,
+   ARGS.FIRST.SYNSEM.LOC [ --MOD-CUE.--ATTR-CARD #count,
+                            CAT.SPR.FIRST.LOC.--MOD-CUE.--ATTR-CARD #count ] ] &
  [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION ordinary-spec-selection ] &
  [ SYNSEM.LOC.--NOM-CUE.--GOAL-MOD #goal,
    ARGS.FIRST.SYNSEM.LOC [ ADJUNCTION #mod,
@@ -499,9 +510,18 @@ vcomp-h-4 := vc-head-rule &
 ;;; An immediately preceding closing dash excludes another opening
 ;;; dash. An intervening ordinary adjunct supplies a fresh right edge.
 h-isect :=
+ ;;; A right-attached, independent V2 clause closes the matrix
+ ;;; middle field to an immediately following bare property or adverb.
+ [ SYNSEM.--V2-TAIL #right, HEAD-DTR.SYNSEM.--V2-TAIL #left,
+   NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD [ --ENDS-V2 #right, --AFTER-V2 #left ] ] &
  ;;; A following PP neither supplies nor removes prenominal marking.
  [ SYNSEM.LOC.--MOD-CUE.--ATTR-CARD #card,
    HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--ATTR-CARD #card ] &
+ ;;; A postmodifier cannot realize genitive for a prenominal numeral.
+ ;;; Keep the nominal base separate from the requirement of the
+ ;;; cardinal. A bare second conjunct can share the first article.
+ [ SYNSEM.LOC.--NOM-CUE.--GEN-ATTR #basegen,
+   HEAD-DTR.SYNSEM.LOC.--NOM-CUE.--GEN-ATTR #basegen ] &
  [ SYNSEM.LOC.--MOD-CUE [ --BARE-CARD-GEN #mark, --CARD-FORM #form, --ATTR-PRED #pred ],
    HEAD-DTR.SYNSEM.LOC.--MOD-CUE [ --BARE-CARD-GEN #mark, --CARD-FORM #form, --ATTR-PRED #pred ] ] &
  [ RESTR-COLL.--DASH-OUT #out, HEAD-DTR.RESTR-COLL.--DASH-OUT #boundary,
@@ -537,6 +557,10 @@ h-isect :=
 ;;; Only a lexical place derivative contributes the label cue. It is
 ;;; not shared by coordinated HEADs (deutsche und Schweizer Firmen).
 isect-h := isect-h-rule &
+    [ SYNSEM.LOC.--MOD-CUE.--APPROX-INTERVAL #interval,
+      NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--APPROX-INTERVAL #interval ] &
+    [ SYNSEM.LOC.--MOD-CUE.--DISTRIBUTED #dist,
+      NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DISTRIBUTED #dist ] &
     [ NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--PART-INSERT - ] &
     [ SYNSEM.--ARTICLE-TAIL + ] &
     ;;; In the right bracket keep a length with its immediately
@@ -589,7 +613,10 @@ scop-h := scop-h-rule &
  [ SYNSEM.--MEASURE-BOUND #measure, NON-HEAD-DTR.SYNSEM.--MEASURE-BOUND #measure ] &
  [ HEAD-DTR.SYNSEM.--LOAD-EDGE #edge, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #edge ].
 
+;;; A bare approximated one-unit duration has no independent licence
+;;; for unmarked extraposition. A containing PP has its own edge.
 h-extra-isect := h-extra-isect-rule &
+ [ NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--APPROX-INTERVAL - ] &
  [ HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--NUMBER-END #boundary,
    NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DURATION-START #boundary ] &
  [ HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--COMPARE-EDGE #prev,
@@ -1162,7 +1189,10 @@ coordinated-antecedent-relative := coordinated-relative-rule.
 
 shared-article-pair := shared-article-pair-rule.
 
+;;; A weak adjective without an overt first nominal head is already
+;;; covered by ordinary coordinated attributive modifiers.
 plural-article-attributive := plural-article-pair-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY non_abstr_nom_rel ] &
  [ ARGS.REST.FIRST [ SYNSEM.LOC.CAT.HEAD.COORDFORM.--RIGHT-PLURAL
         [ --ARTICLE-TAIL +, LOC.CONT.KEY non_abstr_nom_rel ] ] ].
 

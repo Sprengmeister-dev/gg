@@ -17,7 +17,24 @@ GOOD = ['Peters Buch ist alt.', 'Die Häuser Peters sind schön.',
         'Er ist einer der Männer.', 'Er kennt zwei der Männer.', 'Die Hälfte aller Kinder kommt.']
 GOOD.extend(f'Der Besuch {det} Kinder ist wichtig.' for det in
             ('kleiner', 'der', 'vieler', 'aller', 'dreier', 'zweier'))
-SENTENCES = [*FAMILIES, *BAD, *GOOD]
+# An uninflected numeral is transparent to case marking on another word.
+GOOD.extend(['Der Kauf je zweier Computer ist teuer.', 'Der Kauf 512 alter Computer ist teuer.',
+             'Der Preis der 512 Bit ist hoch.', 'Der Preis fünf alter Bücher ist hoch.',
+             'Der Vater vier kleiner Kinder schläft.', 'Die Mutter 15 kleiner Kinder schläft.',
+             'Die Mutter der 15 Kinder schläft.', 'Er kennt die Mutter von vier Kindern.'])
+# Je can head a rate PP here. Exclude only the false genitive parse.
+RATES = ['Der Preis je zwei Computer ist hoch.', 'Der Preis je 512 Computer ist hoch.']
+BAD.extend(['Der Kauf 512 Computer ist teuer.', 'Der Preis fünf Bücher ist hoch.',
+            'Der Vater vier Kinder schläft.', 'Die Mutter 15 Kinder schläft.',
+            'Drei Sekunden 512 Bit sind erforderlich.'])
+SHARED = ['Die Zahl der Männer und Frauen ist groß.', 'Die Zahl der Kinder und Frauen ist groß.',
+          'Die Zahl der Männer, Frauen und Kinder ist groß.',
+          'Die Zahl der Männer und der Frauen ist groß.',
+          'Die Zahl der beiden Jungen und Mädchen ist groß.',
+          'Die Zahl der fünf Männer und sechs Frauen ist groß.']
+BAD.extend(['Die Zahl Männer und Frauen ist groß.', 'Die Zahl fünf Männer und Frauen ist groß.',
+            'Die Zahl Männer und der Frauen ist groß.'])
+SENTENCES = [*FAMILIES, *BAD, *GOOD, *RATES, *SHARED]
 
 
 def run(parse, ace, image):
@@ -31,5 +48,11 @@ def run(parse, ace, image):
                 yield f'{text} Genitive without a visible exponent.'
         elif not rs:
             yield f'{text} Lost valid control.'
+        elif text in SHARED and not any(' n-mod-gen-np ' in r and
+                                         (' coord ' in r or ' plural-article-attributive ' in r)
+                                         for r in rs):
+            yield f'{text} Missing coordinated genitive.'
+        elif text in RATES and any('je-counted-denominator ' not in r or 'n-mod-gen-np ' in r for r in rs):
+            yield f'{text} Distributed numeral misidentified as a genitive.'
         elif text.startswith(('Peters ', 'Die Häuser Peters')) and not any('poss_rel' in r for r in rs):
             yield f'{text} Missing possessor.'

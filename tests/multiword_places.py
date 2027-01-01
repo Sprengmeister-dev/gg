@@ -7,7 +7,8 @@ from proper_names import named_arguments
 from questions import linked
 
 
-PLACES = ['Schutzbach', 'Eisenstadt', 'Schattendorf', 'Schneeberg', 'Bergheim', 'Spielfeld', 'Goldau',
+PLACES = ['Ribnitz-Damgarten', 'Efringen-Kirchen', 'Bernkastel-Kues', 'Höhr-Grenzhausen',
+          'Schutzbach', 'Eisenstadt', 'Schattendorf', 'Schneeberg', 'Bergheim', 'Spielfeld', 'Goldau',
           'New York', 'New York City', 'New Jersey', 'New Orleans', 'Los Angeles',
           'San Francisco', 'Las Vegas', 'Abu Dhabi', 'Bad Nauheim', 'Bad Tölz',
           'Bad Vilbel', 'Bad Oeynhausen', 'Bad Homburg', 'Bad Reichenhall',
@@ -29,7 +30,9 @@ KEEP = ['Er kennt Frau Schutzbach.', 'Er lebt in mir.', 'Er lebt in ihr.',
         'Er ist in Peter verliebt.', 'Er sieht den Schneeberg.', 'Er kennt das Spielfeld.', 'Er kennt drei Schattendörfer.',
         'Er lebt im Bad.', 'Er kennt das Bad.', 'Er wohnt in der Schweiz.',
         'Er lebt in Wien.', 'Er fliegt nach New York.', 'New York ist schön.']
-OTHER = ['Er lebt in New, York.', 'Er lebt in San Berlin.', 'Er lebt in Las München.']
+OTHER = ['Er lebt in Ribnitz- Damgarten.', 'Er lebt in Ribnitz-damgarten.', 'Er lebt in ribnitz-Damgarten.',
+         'Er lebt in Ribnitz Damgarten.', 'Er lebt in Ribnitz, Damgarten.',
+         'Er lebt in New, York.', 'Er lebt in San Berlin.', 'Er lebt in Las München.']
 SENTENCES = [*GOOD, *BAD, *KEEP, *OTHER]
 
 

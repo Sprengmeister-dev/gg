@@ -39,7 +39,13 @@ headed-join-lrule := lexical-sign & spell-lrule & basic-punct-lrule & constr-typ
                         RELS [ LIST #rels, LAST #in ],
                         HCONS [ LIST #hcs, LAST #hin ] ] ] ] ] > ].
 
+;;; The lexical filter compares closed lists of combining forms.
+;;; Read the outermost form directly, without extending an open
+;;; semantic difference list to hypothesize another constituent.
 nominal-join-lrule := headed-join-lrule &
+  [ SYNSEM.LOC.--NOM-CUE.--NN-JOINS < #pred . #inner >,
+    ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--NN-JOINS #inner,
+    C-CONT.RELS.LIST.REST.FIRST.PRED #pred ] &
   [ --NN-SITE hook_min & [ LTOP #left, INDEX #y ],
     ARGS.FIRST.--NN-SITE [ LTOP #lbl, INDEX #x ],
     C-CONT [ RELS [ LIST #in & < [ PRED "compound_rel", LBL #lbl,

@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1337. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1338. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -74,6 +74,8 @@ import road_references
 import postinitial
 import shared_extraction
 import rate_phrases
+import interval_government
+import everyday_verbs
 import adjective_compounds
 import number_allomorphy
 import quantity_scope
@@ -164,6 +166,13 @@ import lexical_expansion
 import lexical_residual
 import numeric_words
 import verb_stems
+import coordinated_properties
+import plural_stems
+import umlaut_plurals
+import adjective_functions
+import copular_gapping
+import passive_gapping
+import detached_prefaces
 import measure_dimensions
 import support_frames
 import role_adjuncts
@@ -388,6 +397,8 @@ def main():
     errors.extend(road_references.run(parse, args.ace, args.image))
     errors.extend(postinitial.run(parse, args.ace, args.image))
     errors.extend(shared_extraction.run(parse, args.ace, args.image))
+    errors.extend(everyday_verbs.run(parse, args.ace, args.image))
+    errors.extend(interval_government.run(parse, args.ace, args.image))
     errors.extend(rate_phrases.run(parse, args.ace, args.image))
     errors.extend(adjective_compounds.run(parse, args.ace, args.image))
     errors.extend(content_anchors.run(parse, args.ace, args.image))
@@ -454,6 +465,13 @@ def main():
     errors.extend(role_adjuncts.run(parse, args.ace, args.image))
     errors.extend(support_frames.run(parse, args.ace, args.image))
     errors.extend(measure_dimensions.run(parse, args.ace, args.image))
+    errors.extend(detached_prefaces.run(parse, args.ace, args.image))
+    errors.extend(passive_gapping.run(parse, args.ace, args.image))
+    errors.extend(copular_gapping.run(parse, args.ace, args.image))
+    errors.extend(adjective_functions.run(parse, args.ace, args.image))
+    errors.extend(umlaut_plurals.run(parse, args.ace, args.image))
+    errors.extend(plural_stems.run(parse, args.ace, args.image))
+    errors.extend(coordinated_properties.run(parse, args.ace, args.image))
     errors.extend(verb_stems.run(parse, args.ace, args.image))
     errors.extend(numeric_words.run(parse, args.ace, args.image))
     errors.extend(lexical_residual.check(parse(args.ace, args.image, lexical_residual.SENTENCES, trees=True)))
@@ -551,6 +569,8 @@ def main():
     print(f"Passed {len(road_references.SENTENCES)} road reference cases.")
     print(f"Passed {len(postinitial.SENTENCES)} postinitial connector cases.")
     print(f"Passed {len(shared_extraction.SENTENCES)} shared extraction cases.")
+    print(f"Passed {len(everyday_verbs.SENTENCES)} everyday verb cases.")
+    print(f"Passed {len(interval_government.SENTENCES)} interval and PP cases.")
     print(f"Passed {len(rate_phrases.SENTENCES)} rate phrases cases.")
     print(f"Passed {len(adjective_compounds.SENTENCES)} compound properties cases.")
     print(f"Passed {len(content_anchors.SENTENCES)} nominal content cases.")
@@ -621,6 +641,13 @@ def main():
     print(f'Passed {len(role_adjuncts.SENTENCES)} role adjuncts cases.')
     print(f'Passed {len(support_frames.SENTENCES)} support frames cases.')
     print(f'Passed {len(measure_dimensions.SENTENCES)} measure dimensions cases.')
+    print(f'Passed {len(detached_prefaces.SENTENCES)} tests for detached prefaces.')
+    print(f'Passed {len(passive_gapping.SENTENCES)} tests for passive gapping.')
+    print(f'Passed {len(copular_gapping.SENTENCES)} tests for copular gapping.')
+    print(f'Passed {len(adjective_functions.SENTENCES)} tests for adjective functions.')
+    print(f'Passed {len(umlaut_plurals.SENTENCES)} tests for umlaut plurals.')
+    print(f'Passed {len(plural_stems.SENTENCES)} tests for plural stems.')
+    print(f'Passed {len(coordinated_properties.SENTENCES)} tests for coordinated properties.')
     print(f'Passed {len(verb_stems.SENTENCES)} verbal stem and frame cases.')
     print(f'Passed {len(numeric_words.SENTENCES)} numerical word cases.')
     print(f'Passed {len(lexical_residual.SENTENCES)} lexical, agreement and particle order cases.')

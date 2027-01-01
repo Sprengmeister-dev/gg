@@ -20,7 +20,7 @@ nf-pp-aux := nf-pp & nf-aux & [ --OVERT-FORM fin-sm ].
 
 head := 
 	--zu-type &
-	[--NONSGF-TPC *top*, --PART-INSERT bool,
+	[--NONSGF-TPC *top*, --PART-INSERT bool, --ENDS-V2 bool, --AFTER-V2 bool,
 	 --CARD-GEN adjunction, --LENGTH-UNIT bool, --AFTER-LENGTH bool, --CARDINAL bool, --ATTR-ELL bool, --ATTR-SPELLING *top*, --COMPARE-LEFT bool, --QUANTITY-ADV bool, --SHORT-STANDARD bool, --UNIT-STANDARD bool, --BARE-SCALE bool, --TIME-PRED bool, --NOMINAL-SETTING bool, --DEPICTIVE bool, --MODAL-IF bool,
 	 --TIME-FRONT bool,
 	 --V-INITIAL bool,
@@ -87,7 +87,7 @@ modifier-cue := *avm* &
  [ --DIRECT-HOST bool, --ANAPHOR-DASS *top* ] &
  [ --PLACE-IN place-sequence, --PLACE-OUT place-sequence,
    --SETTING-HOST ontology, --RELATIVE-DAY bool, --BOUNDARY-LEXEME bool, --SETTING-AXIS bool, --GROUND-REL relation ] &
- [ --PLACE-EXTENT bool, --CALENDAR-START bool, --CALENDAR-DAY dom-range, --DATE-TAIL *top*, --NUMBER-END bool, --DURATION-START bool, --ELL-END bool, --GROUND-COMP bool, --GROUND-END bool, --BARE-CARD-GEN adjunction, --UNIT-COUNT bool, --DIMENSION-START bool, --COMPARE-EDGE bool, --ATTR-PRED *top*, --CARD-FORM *top*, --COMPARISON-CONTEXT bool, --STANDARD-END bool, --AFTER-STANDARD bool, --ATTR-LEXICAL bool, --AMOUNT-EDGE bool,
+ [ --PLACE-EXTENT bool, --CALENDAR-START bool, --CALENDAR-DAY dom-range, --DATE-TAIL *top*, --NUMBER-END bool, --DURATION-START bool, --ELL-END bool, --GROUND-COMP bool, --GROUND-END bool, --BARE-CARD-GEN adjunction, --APPROX-INTERVAL bool, --UNIT-COUNT bool, --DIMENSION-START bool, --COMPARE-EDGE bool, --ATTR-PRED *top*, --CARD-FORM *top*, --COMPARISON-CONTEXT bool, --STANDARD-END bool, --AFTER-STANDARD bool, --ATTR-LEXICAL bool, --AMOUNT-EDGE bool,
    --PLACE-DERIVED bool, --LABEL-ATTRIBUTE bool, --LABEL-CLASS *top*, --LABEL-BASE bool, --DISTRIBUTED bool ].
 
 ;;; Only nominal constructions need gender and modification evidence
@@ -95,9 +95,10 @@ modifier-cue := *avm* &
 ;;; Free bare states and topics can be arguments. They are not
 ;;; ordinary spatial grounds in the alternating P constructions.
 nominal-cue := *avm* &
- [ --PERIOD-MOD adjunction, --GOAL-MOD adjunction ] &
+ [ --NN-JOINS *list* ] &
+ [ --CURRENCY-MOD adjunction, --PERIOD-MOD adjunction, --GOAL-MOD adjunction ] &
  [ --ARTICLE-PRED *top* ] &
- [ --WEAK-OBJECT bool, --SERIAL-GEN bool ] &
+ [ --WEAK-OBJECT bool, --CONTRASTABLE bool, --SERIAL-GEN bool ] &
  [ --OPEN-RATE bool, --CLASSIFIER-PN pn, --CAN-COUNT bool, --RATE-PN pn, --LABELLED bool ] &
  [ --ADDRESS-FORM *top*, --TITLE-CASE *top*, --BARE-DAY bool, --DAY-NUM pn, --TIME-COUNT pn, --QUANT-TIME pn, --BARE-ELL bool, --BARE-SPELLING *top*, --SG-ELL-SPELLING *top*, --ABSTRACT-START bool, --STATE-IN bool, --DANGER-IN bool, --TOPIC-OVER bool ] &
  [ --NUMERIC-AGE bool, --UNCOUNTED bool, --ADJ-BARE-SG bool, --ADJ-REF bool, --ADJ-N-GENDER *top*, --SET-DOMAIN bool, --GEN-ATTR adjunction, --ABSTRACT-MOD adjunction, --INDEPENDENT bool, --BARE-SG-GENDER *top* ].
@@ -238,7 +239,7 @@ synsem_min1 :=
 	     lkeys lexkeys_min].
 
 synsem := synsem_min1 &
-          [ --ARTICLE-TAIL bool, --LENGTH-EDGE bool, --LOAD-EDGE bool, --MEASURE-BOUND bool, --MEASURE-GEN bool, --COUNT-END bool, --SCALE-START bool, --OVERT-COUNT bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --SPECIFICATION bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --RAISED-AP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
+          [ --V2-TAIL bool, --ARTICLE-TAIL bool, --LENGTH-EDGE bool, --LOAD-EDGE bool, --MEASURE-BOUND bool, --MEASURE-GEN bool, --COUNT-END bool, --SCALE-START bool, --OVERT-COUNT bool, --QUANTITY-EDGE bool, --LOCAL-BINDER *top*, --CASE-CUE bool, --NAME-MOD bool, --SPECIFICATION bool, --DIRECT-CP bool, --PP-SITE bool, --CLUSTER-ADJ bool, --RAISED-AP bool, --DASS-CUE bool, --LAST-SCOPE *top* ] &
 	  [  ellipse      bool,
 	     lex-complete bool,
 	     cat-change   bool,
@@ -365,7 +366,7 @@ nn-edge := *avm* &
    --J-KUNST bool,
    --J-KRAFT bool,
    --J-HAND bool,
-   --J-DATEN bool,
+   --J-DATEN bool, --J-BENCH bool,
    --J-LEBENS bool,
    --J-REGEN bool,
    --J-MOTOR bool,

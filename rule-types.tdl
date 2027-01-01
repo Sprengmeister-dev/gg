@@ -3728,7 +3728,8 @@ appos-dash-rule-type2 := paren-onedash-punct-rule-type &
 complex-nn-rule-type := self-less-rule-type &
    ;;; Internal compounding supplies no external genitive exponent.
    ;;; An inflected prenominal modifier can still realize one.
-   [ SYNSEM.LOC.--MOD-CUE.--BARE-CARD-GEN unmodified ] &
+   [ SYNSEM.LOC [ --NOM-CUE.--GEN-ATTR unmodified,
+                 --MOD-CUE.--BARE-CARD-GEN unmodified ] ] &
    [ SIGNPUNCT.RPUNCT #right,
      HEAD-DTR [ SIGNPUNCT.RPUNCT #right,
                 SYNSEM.LOC.--NOM-CUE.--LABELLED - ] ] &

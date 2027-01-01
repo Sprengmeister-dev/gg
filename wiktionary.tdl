@@ -115343,9 +115343,9 @@ wikt-d59f67bd6e-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Curcuma
-wikt-2d80a2cf00-count-noun-le-f-bfbaa24d73 := count-noun-le &
+wikt-2d80a2cf00-count-noun-le-f-bfbaa24d73 := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "curcuma" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_curcuma-w2d80a2cf00_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_curcuma-w2d80a2cf00_n_rel", KEYSORT substance, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 wikt-be7ff6c40b-count-noun-le-f-bfbaa24d73 := count-noun-le &
@@ -323991,9 +323991,9 @@ wikt-d17bad8be7-count-noun-le-f-f68a12b7be := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Kreuzk%C3%BCmmel
-wikt-005e5eafc9-count-noun-le-m-d162a098bc := count-noun-le &
+wikt-005e5eafc9-count-noun-le-m-d162a098bc := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "kreuzkümmel" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_kreuzkümmel-w005e5eafc9_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_kreuzkümmel-w005e5eafc9_n_rel", KEYSORT substance, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 wikt-70d8a65ffb-count-noun-le-m-d162a098bc := count-noun-le &
@@ -412996,9 +412996,9 @@ wikt-e06b0511f5-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Nothilfe
-wikt-92700db97c-count-noun-le-f-d49545e7c1 := count-noun-le &
+wikt-92700db97c-count-noun-le-f-d49545e7c1 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "nothilfe" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_nothilfe_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_nothilfe_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Nothwang
@@ -432396,9 +432396,9 @@ wikt-8207f20ddc-count-noun-le-f-31a182ce3d := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Paprikapulver
-wikt-6fc9cde7da-count-noun-le-n-d5b6bab48b := count-noun-le &
+wikt-6fc9cde7da-count-noun-le-n-d5b6bab48b := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "paprikapulver" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_paprikapulver_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_paprikapulver_n_rel", KEYSORT substance, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Paprikasalat
@@ -445733,9 +445733,9 @@ wikt-1bda852af3-count-noun-le-mn-67e708ce5b := count-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-mn, KEYREL "_piment-w1bda852af3_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
-wikt-50a144408c-count-noun-le-mn-67e708ce5b := count-noun-le &
+wikt-50a144408c-count-noun-le-mn-67e708ce5b := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "piment" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-mn, KEYREL "_piment-w50a144408c_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-mn, KEYREL "_piment-w50a144408c_n_rel", KEYSORT substance, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Pimmel
@@ -498453,9 +498453,9 @@ wikt-ee60fbfae5-count-noun-le-n-a4e9925da0 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Safran
-wikt-d408666405-count-noun-le-m-423d16ce8c := count-noun-le &
+wikt-d408666405-count-noun-le-m-423d16ce8c := mass-noun-le &
  [ MORPH.LIST.FIRST.STEM < "safran" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_safran-wd408666405_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_safran-wd408666405_n_rel", KEYSORT substance, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 wikt-d4fe075f95-count-noun-le-m-423d16ce8c := count-noun-le &
@@ -688623,6 +688623,17 @@ wikt-bb2d1404da-adj-prd-le := adj-prd-le &
    SYNSEM.LKEYS [ KEYREL "_bügelfrei_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/b%C3%BCgeln
+wikt-53a9ceca35-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "bügel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_bügeln_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-53a9ceca35-surface-treatment-le := surface-treatment-le &
+ [ MORPH.LIST.FIRST.STEM < "bügel" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_bügeln_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/b%C3%BChnenreif
 wikt-12396f10b4-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "bühnenreif" >,
@@ -694103,6 +694114,17 @@ wikt-1a11e1563c-adj-non-prd-le := adj-non-prd-le &
    SYNSEM.LKEYS [ KEYREL "_duroplastisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/duschen
+wikt-8fdc70cbd7-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "dusch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_duschen-w8fdc70cbd7_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-8fdc70cbd7-surface-treatment-le := surface-treatment-le &
+ [ MORPH.LIST.FIRST.STEM < "dusch" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_duschen-w8fdc70cbd7_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/dusselig
 wikt-96695f8d19-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "dusselig" >,
@@ -695267,6 +695289,12 @@ wikt-223fd79bd3-adj-non-prd-le := adj-non-prd-le &
 wikt-d093df04ae-trans-nerg-str-particle-verb-le := trans-nerg-str-particle-verb-le &
  [ MORPH.LIST.FIRST.STEM < "bucht" >,
    SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYREL "_ein+buchten-wd093df04ae_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/eincremen
+wikt-279de563bd-trans-nerg-str-particle-verb-le := trans-nerg-str-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "crem" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, --VCOMPFORM ein-sp-form, --VCOMPKEY "_ein_x_sel_rel", KEYREL "_ein+cremen_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/eindampfen
@@ -708913,6 +708941,27 @@ wikt-ba392ad4e1-adj-non-prd-le := adj-non-prd-le &
 wikt-f26756f34d-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "gondelnd" >,
    SYNSEM.LKEYS [ KEYREL "_gondelnd_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/googeln
+wikt-13401127dd-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "googel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_googeln-w13401127dd_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-13401127dd-trans-nerg-str-verb-le := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "googel" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_googeln-w13401127dd_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-f0459d5dcb-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "googel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_googeln-wf0459d5dcb_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-f0459d5dcb-trans-nerg-str-verb-le := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "googel" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_googeln-wf0459d5dcb_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/gorillaartig
@@ -727100,6 +727149,17 @@ wikt-9d749e5dda-adj-non-prd-le := adj-non-prd-le &
    SYNSEM.LKEYS [ KEYREL "_kämmbar_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/k%C3%A4mmen
+wikt-18b5a48b21-surface-treatment-le := surface-treatment-le &
+ [ MORPH.LIST.FIRST.STEM < "kämm" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_kämmen-w18b5a48b21_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-8e8cb6cd9f-surface-treatment-le := surface-treatment-le &
+ [ MORPH.LIST.FIRST.STEM < "kämm" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_kämmen-w8e8cb6cd9f_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/k%C3%A4rntisch
 wikt-5aee82fbb3-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "kärntisch" >,
@@ -732914,6 +732974,12 @@ wikt-23787538c6-interjection-le := interjection-le &
    SYNSEM.LKEYS [ KEYREL "excl", MCLASS pclass, KEYTAG "miau" ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/miauen
+wikt-7d7dc065d7-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "miau" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_miauen_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/miefig
 wikt-3327eaa18b-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "miefig" >,
@@ -736102,6 +736168,17 @@ wikt-8bdace6346-adj-non-prd-le := adj-non-prd-le &
 wikt-1380264da1-trans-nerg-str-verb-le := trans-nerg-str-verb-le &
  [ MORPH.LIST.FIRST.STEM < "nasalier" >,
    SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_nasalieren_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/naschen
+wikt-062be2d1af-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "nasch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_naschen-w062be2d1af_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-062be2d1af-trans-nerg-str-verb-le := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "nasch" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_naschen-w062be2d1af_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/naschhaft
@@ -742710,6 +742787,17 @@ wikt-42657daf19-adj-non-prd-le := adj-non-prd-le &
    SYNSEM.LKEYS [ KEYREL "_planiert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/planschen
+wikt-197aa0c6ed-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "plansch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_planschen-w197aa0c6ed_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-55ba85afc9-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "plansch" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_planschen-w55ba85afc9_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/planstellenneutral
 wikt-5f8869de6c-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "planstellenneutral" >,
@@ -742883,6 +742971,12 @@ wikt-00a6a7ce96-adj-non-prd-le := adj-non-prd-le &
 wikt-6a8a7dd5ac-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "platzmäßig" >,
    SYNSEM.LKEYS [ KEYREL "_platzmäßig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/plaudern
+wikt-3b7b52c85a-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "plauder" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_plaudern-w3b7b52c85a_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/plauschen
@@ -745721,6 +745815,17 @@ wikt-4373b28de5-adj-non-prd-le := adj-non-prd-le &
 wikt-1f7079e496-trans-nerg-str-verb-le := trans-nerg-str-verb-le &
  [ MORPH.LIST.FIRST.STEM < "push" >,
    SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_pushen-w1f7079e496_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/pusten
+wikt-76e9a4920b-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "pust" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_pusten-w76e9a4920b_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-c3127d274d-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "pust" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_pusten-wc3127d274d_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/putativ
@@ -753121,6 +753226,17 @@ wikt-c38e0e18c8-adj-non-prd-le := adj-non-prd-le &
    SYNSEM.LKEYS [ KEYREL "_schnurförmig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/schnurren
+wikt-7c33843789-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schnurr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_schnurren-w7c33843789_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-ae44348b85-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schnurr" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_schnurren-wae44348b85_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/schn%C3%A4beln
 wikt-2464ce5bca-intrans-nerg-verb-le := intrans-nerg-verb-le &
  [ MORPH.LIST.FIRST.STEM < "schnäbel" >,
@@ -753499,6 +753615,22 @@ wikt-bdef5adb6a-adj-prd-le := adj-prd-le &
    SYNSEM.LKEYS [ KEYREL "_schrottreif_a_rel", KEYSORT anything, MCLASS aclass-st ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/schrubben
+wikt-142c98313e-surface-treatment-le := surface-treatment-le &
+ [ MORPH.LIST.FIRST.STEM < "schrubb" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_schrubben-w142c98313e_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-7b4ac2b0c9-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schrubb" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_schrubben-w7b4ac2b0c9_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-7b4ac2b0c9-surface-treatment-le := surface-treatment-le &
+ [ MORPH.LIST.FIRST.STEM < "schrubb" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_schrubben-w7b4ac2b0c9_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/schrullig
 wikt-636fec8bbd-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "schrullig" >,
@@ -753693,6 +753825,17 @@ wikt-98f380df33-adj-non-prd-le := adj-non-prd-le &
 wikt-362badc670-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "schulterzuckend" >,
    SYNSEM.LKEYS [ KEYREL "_schulterzuckend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/schummeln
+wikt-64d42b0b06-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schummel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_schummeln-w64d42b0b06_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-ced434012f-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "schummel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_schummeln-wced434012f_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/schummrig
@@ -756345,6 +756488,12 @@ wikt-2bd2e05caa-trans-nerg-str-verb-le := trans-nerg-str-verb-le &
 wikt-204290cb93-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "simsartig" >,
    SYNSEM.LKEYS [ KEYREL "_simsartig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/simsen
+wikt-09c027f33a-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "sims" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_simsen-w09c027f33a_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/singapurisch
@@ -759633,6 +759782,17 @@ wikt-da87344b37-adj-non-prd-le := adj-non-prd-le &
 wikt-da87344b37-adj-prd-le := adj-prd-le &
  [ MORPH.LIST.FIRST.STEM < "straßenlos" >,
    SYNSEM.LKEYS [ KEYREL "_straßenlos_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/streamen
+wikt-69b1a68b49-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stream" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_streamen_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-69b1a68b49-trans-nerg-str-verb-le := trans-nerg-str-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "stream" >,
+   SYNSEM.LKEYS [ --COMPOPT -, --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_streamen_v_n-a-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/strebsam
@@ -765321,6 +765481,12 @@ wikt-15c256a2e3-adj-non-prd-le := adj-non-prd-le &
 wikt-51f0a852e5-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "tuwinisch" >,
    SYNSEM.LKEYS [ KEYREL "_tuwinisch-w51f0a852e5_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/twittern
+wikt-47f89203d4-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "twitter" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_twittern_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/typographisch
@@ -779789,6 +779955,17 @@ wikt-cd79a79b66-adj-non-prd-le := adj-non-prd-le &
    SYNSEM.LKEYS [ KEYREL "_wiegenartig_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; https://de.wiktionary.org/wiki/wiehern
+wikt-66c733bf31-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wieher" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_wiehern-w66c733bf31_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+wikt-8ffd5e189c-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "wieher" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_wiehern-w8ffd5e189c_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 ;;; https://de.wiktionary.org/wiki/wienweit
 wikt-59dafc9af7-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "wienweit" >,
@@ -784400,6 +784577,12 @@ wikt-6172af1b81-adj-non-prd-le := adj-non-prd-le &
 wikt-e0648ebe99-adj-non-prd-le := adj-non-prd-le &
  [ MORPH.LIST.FIRST.STEM < "zwischengeschlechtlich" >,
    SYNSEM.LKEYS [ KEYREL "_zwischengeschlechtlich-we0648ebe99_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; https://de.wiktionary.org/wiki/zwitschern
+wikt-7e0eab6fd9-intrans-nerg-verb-le := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "zwitscher" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_zwitschern-w7e0eab6fd9_v_n-haben_rel", KEYSORT situation, MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/zwittrig

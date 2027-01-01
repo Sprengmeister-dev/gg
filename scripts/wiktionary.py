@@ -257,6 +257,19 @@ REVIEWED = {
     "s": {"davonkommen": (1,), "einbrechen": (1,2,4,5)},
     "ad": {"übermitteln": (1,), "zusichern": (1,), "anlasten": (1,2)},
 }
+# Reviewed senses in the pinned snapshot. "ia" licenses two ordinary
+# valence frames for the same sense, never a free optional object.
+ACTIVITIES = {
+    "ia": {"duschen": (1,), "bügeln": (1,), "naschen": (1,), "schrubben": (1,),
+           "streamen": (1,), "googeln": (1, 2)},
+    "i": {"schummeln": (1, 2), "zwitschern": (1,), "miauen": (1,),
+          "planschen": (1, 2), "plaudern": (1,), "pusten": (1, 2),
+          "wiehern": (1, 2), "twittern": (1,), "schnurren": (1, 2), "simsen": (2,)},
+    "a": {"kämmen": (1, 2), "eincremen": (1,), "schrubben": (2,)},
+}
+# One lemma may have several senses with different alternations.
+for frame, group in ACTIVITIES.items():
+    REVIEWED.setdefault(frame, {}).update(group)
 FRAMES = {(lemma,i):frame for frame,group in REVIEWED.items()
           for lemma,indices in group.items() for i in indices}
 
@@ -372,6 +385,16 @@ def summarize():
             writer.writerow([w,state,", ".join(p+" ("+d+")" for p,d in sorted(decisions)),
                              "https://de.wiktionary.org/wiki/"+quote(w)])
     print(len(by_word),totals)
+
+
+# Reviewed ingredient readings. Keep the crop and plant senses separate.
+SPICE_SUBSTANCES = {
+    ("Curcuma", "_curcuma-w2d80a2cf00_n_rel"),
+    ("Kreuzkümmel", "_kreuzkümmel-w005e5eafc9_n_rel"),
+    ("Paprikapulver", "_paprikapulver_n_rel"),
+    ("Piment", "_piment-w50a144408c_n_rel"),
+    ("Safran", "_safran-wd408666405_n_rel"),
+}
 
 
 def abstract_nouns():
@@ -670,12 +693,26 @@ def generate(ace, image, covered=None):
                 reviewed = FRAMES.get((w,sense_id))
                 if reviewed_verb and not reviewed:
                     continue
+                # In this personal-care sense the dictionary also exemplifies
+                # reflexive binding of an ordinary accusative. The transitive
+                # frame remains obligatory (e.g. "sie kämmt das Kind").
+                if w == "kämmen" and sense_id == 1 and reviewed == "a":
+                    tags = tags - {"reflexive"}
                 particle = ""
                 third = [f.split(" ") for f,t,pr in forms if "present" in t and "er" in pr]
                 if len(third)==1 and len(third[0])==2 and particle_keys.get(third[0][1],third[0][1]) in particles and w.startswith(third[0][1]):
                     particle = third[0][1]
                 if not particle and any(len(parts)>1 for parts in third):
                     continue
+                if reviewed == "ia":
+                    # Only simple verbs have been approved for this alternation.
+                    if particle:
+                        raise ValueError(f"Review particle alternation: {w}")
+                    intr = verb(w, tags, forms, sample, text, reviewed="i")
+                    if intr:
+                        typ, stem, cls, frame, extra = intr
+                        add(typ, stem, cls, frame, "situation", extra)
+                    reviewed = "a"
                 if particle:
                     reduced = [(f[:-len(particle)-1] if f.endswith(" "+particle) else
                                 f[len(particle):] if "participle-2" in t and f.startswith(particle) else f,t,pr)
@@ -685,6 +722,9 @@ def generate(ace, image, covered=None):
                     result = verb(w,tags,forms,sample,text,reviewed=reviewed)
                 if result:
                     typ,stem,cls,frame,extra = result
+                    if (reviewed == "a" and not particle and
+                            w in {"duschen", "kämmen", "bügeln", "schrubben"}):
+                        typ = "surface-treatment-le"
                     if particle:
                         typ = typ.replace("-verb-le","-particle-verb-le")
                         key = particle_keys.get(particle,particle)
@@ -764,6 +804,10 @@ def generate(ace, image, covered=None):
                 if (w, pred) in abstracts and typ in ("count-noun-le", "dict-singular-noun-le"):
                     entry_type = "abstract-common-noun-le"
                     keys = [key.replace("--SUBJOPT -", "--SUBJOPT +") for key in keys]
+                if (w, pred) in SPICE_SUBSTANCES and typ == "count-noun-le":
+                    entry_type = "mass-noun-le"
+                    keys = [key.replace("--SUBJOPT -", "--SUBJOPT +").replace(
+                        "KEYSORT anything", "KEYSORT substance") for key in keys]
                 signs[ident]=(w, f'{ident} := {entry_type} &\n [ MORPH.LIST.FIRST.STEM < "{literal}" >,\n'
                     f'   SYNSEM.LKEYS [ {", ".join(keys)} ],\n   TOKENS.+LIST {tokens} ].\n')
         if len(signs)>before:

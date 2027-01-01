@@ -1274,7 +1274,7 @@ participle-bse-rule :=
 ;; Secondary predicates modify a verbal host. A copula projecting
 ;; another adjective cannot supply a second host.
 secondary-predication-lrule :=
-                              [ SYNSEM.LOC.CAT.HEAD.--POST-TIME - ] &
+                              [ SYNSEM.LOC.CAT.HEAD [ --POST-TIME -, --AFTER-V2 - ] ] &
                               [ SYNSEM.LOC.CAT.HEAD.MOD [ --CLUSTER-ADJ -, LOC.CAT.HEAD verb-head & [ _V1-HD.--ADJ-PRD - ] ] ] &
 			      *constr-lrule* &
 			      basic-punct-lrule &

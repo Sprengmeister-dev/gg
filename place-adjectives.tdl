@@ -185,6 +185,10 @@ geo-alfdorfer-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Alfdorfer" >, SYNSEM.LKEYS.KEYREL "_alfdorfer_a_rel" ].
 geo-alfdorfer-bound := bound-origin-name-le &
  [ MORPH.LIST.FIRST.STEM < "Alfdorfer" >, SYNSEM.LKEYS.KEYTAG "Alfdorfer" ].
+geo-alfterer-attr := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Alfterer" >, SYNSEM.LKEYS.KEYREL "_alfterer_a_rel" ].
+geo-alfterer-bound := bound-origin-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Alfterer" >, SYNSEM.LKEYS.KEYTAG "Alfterer" ].
 geo-alheimer-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Alheimer" >, SYNSEM.LKEYS.KEYREL "_alheimer_a_rel" ].
 geo-alheimer-bound := bound-origin-name-le &
@@ -401,6 +405,8 @@ geo-angersdorfer-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Angersdorfer" >, SYNSEM.LKEYS.KEYREL "_angersdorfer_a_rel" ].
 geo-angersdorfer-bound := bound-origin-name-le &
  [ MORPH.LIST.FIRST.STEM < "Angersdorfer" >, SYNSEM.LKEYS.KEYTAG "Angersdorfer" ].
+geo-anhalter-attr := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Anhalter" >, SYNSEM.LKEYS.KEYREL "_anhalter_a_rel" ].
 geo-anklamer-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Anklamer" >, SYNSEM.LKEYS.KEYREL "_anklamer_a_rel" ].
 geo-anklamer-bound := bound-origin-name-le &
@@ -1529,6 +1535,10 @@ geo-bremerhavener-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Bremerhavener" >, SYNSEM.LKEYS.KEYREL "_bremerhavener_a_rel" ].
 geo-bremerhavener-bound := bound-origin-name-le &
  [ MORPH.LIST.FIRST.STEM < "Bremerhavener" >, SYNSEM.LKEYS.KEYTAG "Bremerhavener" ].
+geo-bremgarter-attr := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Bremgarter" >, SYNSEM.LKEYS.KEYREL "_bremgarter_a_rel" ].
+geo-bremgarter-bound := bound-origin-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Bremgarter" >, SYNSEM.LKEYS.KEYTAG "Bremgarter" ].
 geo-brennberger-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Brennberger" >, SYNSEM.LKEYS.KEYREL "_brennberger_a_rel" ].
 geo-brennberger-bound := bound-origin-name-le &
@@ -3323,6 +3333,10 @@ geo-flarchheimer-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Flarchheimer" >, SYNSEM.LKEYS.KEYREL "_flarchheimer_a_rel" ].
 geo-flarchheimer-bound := bound-origin-name-le &
  [ MORPH.LIST.FIRST.STEM < "Flarchheimer" >, SYNSEM.LKEYS.KEYTAG "Flarchheimer" ].
+geo-flatschacher-attr := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Flatschacher" >, SYNSEM.LKEYS.KEYREL "_flatschacher_a_rel" ].
+geo-flatschacher-bound := bound-origin-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Flatschacher" >, SYNSEM.LKEYS.KEYTAG "Flatschacher" ].
 geo-flattendorfer-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Flattendorfer" >, SYNSEM.LKEYS.KEYREL "_flattendorfer_a_rel" ].
 geo-flattendorfer-bound := bound-origin-name-le &
@@ -4751,6 +4765,10 @@ geo-haldensteiner-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Haldensteiner" >, SYNSEM.LKEYS.KEYREL "_haldensteiner_a_rel" ].
 geo-haldensteiner-bound := bound-origin-name-le &
  [ MORPH.LIST.FIRST.STEM < "Haldensteiner" >, SYNSEM.LKEYS.KEYTAG "Haldensteiner" ].
+geo-halderner-attr := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Halderner" >, SYNSEM.LKEYS.KEYREL "_halderner_a_rel" ].
+geo-halderner-bound := bound-origin-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Halderner" >, SYNSEM.LKEYS.KEYTAG "Halderner" ].
 geo-hallenberger-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Hallenberger" >, SYNSEM.LKEYS.KEYREL "_hallenberger_a_rel" ].
 geo-hallenberger-bound := bound-origin-name-le &
@@ -11121,6 +11139,10 @@ geo-rüeggisberger-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Rüeggisberger" >, SYNSEM.LKEYS.KEYREL "_rüeggisberger_a_rel" ].
 geo-rüeggisberger-bound := bound-origin-name-le &
  [ MORPH.LIST.FIRST.STEM < "Rüeggisberger" >, SYNSEM.LKEYS.KEYTAG "Rüeggisberger" ].
+geo-rüggeberger-attr := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Rüggeberger" >, SYNSEM.LKEYS.KEYREL "_rüggeberger_a_rel" ].
+geo-rüggeberger-bound := bound-origin-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Rüggeberger" >, SYNSEM.LKEYS.KEYTAG "Rüggeberger" ].
 geo-rülzheimer-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Rülzheimer" >, SYNSEM.LKEYS.KEYREL "_rülzheimer_a_rel" ].
 geo-rülzheimer-bound := bound-origin-name-le &
@@ -11159,6 +11181,10 @@ geo-saarhölzbacher-bound := bound-origin-name-le &
  [ MORPH.LIST.FIRST.STEM < "Saarhölzbacher" >, SYNSEM.LKEYS.KEYTAG "Saarhölzbacher" ].
 geo-saarlouiser-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Saarlouiser" >, SYNSEM.LKEYS.KEYREL "_saarlouiser_a_rel" ].
+geo-saarner-attr := place-er-le &
+ [ MORPH.LIST.FIRST.STEM < "Saarner" >, SYNSEM.LKEYS.KEYREL "_saarner_a_rel" ].
+geo-saarner-bound := bound-origin-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Saarner" >, SYNSEM.LKEYS.KEYTAG "Saarner" ].
 geo-sachsenbrunner-attr := place-er-le &
  [ MORPH.LIST.FIRST.STEM < "Sachsenbrunner" >, SYNSEM.LKEYS.KEYREL "_sachsenbrunner_a_rel" ].
 geo-sachsenbrunner-bound := bound-origin-name-le &

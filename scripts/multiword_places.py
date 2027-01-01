@@ -24,6 +24,12 @@ def settlement(name, forms):
                for head in SETTLEMENT_HEADS)
 
 
+def double_name(name):
+    # Only the complete attested place, with the two capitalized parts
+    # of the original orthographic word. No cross-product of toponyms.
+    return bool(re.fullmatch(r'[A-ZÄÖÜ][a-zäöüß]{2,}-[A-ZÄÖÜ][a-zäöüß]{2,}', name))
+
+
 def candidates(source):
     if sha256(source.read_bytes()).hexdigest() != SHA:
         raise ValueError('Unexpected cities500 snapshot')
@@ -37,7 +43,7 @@ def candidates(source):
             name = f[1]
             if name in SHORT and SHORT[name] in f[3].split(','):
                 yield SHORT[name]
-            if f[8] in {'DE', 'AT', 'CH', 'LI'} and settlement(name, forms):
+            if f[8] in {'DE', 'AT', 'CH', 'LI'} and (settlement(name, forms) or double_name(name)):
                 yield name
                 continue
             words = name.split(' ')
@@ -57,6 +63,10 @@ def render(source):
     for file in ['lexicon.tdl', 'supplement.tdl', 'wiktionary.tdl']:
         text = (ROOT / file).read_text(encoding='utf8')
         stored.update(re.findall(r'KEYTAG "([^"]+)"', text))
+    # A second place entry with the same spelling and sort duplicates
+    # the locative analysis. Keep names shared with people or nouns.
+    known = (ROOT/'corroborated-names.tdl').read_text(encoding='utf8')
+    stored.update(re.findall(r'KEYSORT geo_location, KEYTAG "([^"]+)"', known))
     # Other conventional names with single-token underscore spellings
     # in the inherited lexicon. Never expand arbitrary noun sequences.
     legacy = {'New Jersey', 'New York', 'Las Vegas', 'San Francisco', 'Abu Dhabi', 'Bad Vilbel'}
@@ -67,11 +77,14 @@ def render(source):
     yield ';;; Selection and conversion to GG lexical entries. SHA-256 ' + SHA
     for name in used:
         key = sha256(name.encode()).hexdigest()[:12]
-        trait = '' if ' ' in name else 'SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, '
-        stem = '", "'.join(name.split())
-        features = ', '.join('[ +TRAIT native_trait, +CLASS.+CASE ' +
+        trait = '' if ' ' in name or double_name(name) else 'SYNSEM.LOC.CONT.KEY.--NAME-SOURCE compound_place_trait, '
+        parts = name.replace('-', '- ').split() if double_name(name) else name.split()
+        stem = '", "'.join(parts)
+        # Both parts share a start offset. Final punctuation can change the end.
+        span = '+FROM #start, ' if double_name(name) else ''
+        features = ', '.join('[ ' + span + '+TRAIT native_trait, +CLASS.+CASE ' +
                              ('capitalized' if w.istitle() else 'non_capitalized') + ' ]'
-                             for w in name.split())
+                             for w in parts)
         yield f'''
 city-name-{key} := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "{stem}" >,

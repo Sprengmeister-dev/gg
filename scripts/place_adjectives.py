@@ -64,6 +64,8 @@ Neustädter Nürnberger Obwaldner Osloer Ostallgäuer Ostschweizer
 Poppelsdorfer Prager Rudolstädter Schutterwälder Segeberger Stockholmer
 Thurgauer Tiroler Toggenburger Tölzer Venloer Vorarlberger Washingtoner
 Zentralschweizer Zuffenhausener Ingolstädter Darmstädter
+Alfterer Anhalter Bremgarter Flatschacher Halderner Mecklenburger
+Rüggeberger Saarner
 """.split()
 
 

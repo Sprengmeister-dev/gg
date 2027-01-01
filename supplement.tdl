@@ -7188,6 +7188,13 @@ in-direction-qualified := qualified-heading-le &
 direction-qualified := qualified-heading-le &
  [ MORPH.LIST.FIRST.STEM < "Richtung" > ].
 
+pro-counted-denominator := counted-denominator-le &
+ [ MORPH.LIST.FIRST.STEM < "pro" >, SYNSEM.LKEYS.KEYREL [ PRED "_pro_p_rel" ] ].
+je-counted-denominator := counted-denominator-le &
+ [ MORPH.LIST.FIRST.STEM < "je" >, SYNSEM.LKEYS.KEYREL [ PRED "_je_p_rate_rel" ] ].
+bit-measure-pl := invariant-counted-unit-le &
+ [ MORPH.LIST.FIRST.STEM < "Bit" >, SYNSEM.LKEYS.KEYREL "_bit_n_rel" ].
+
 je-denominator := rate-denominator-le &
  [ MORPH.LIST.FIRST.STEM < "je" > ].
 
@@ -11361,6 +11368,30 @@ foerdermittel-n-moneypl-measure := monetary-content-le &
 gesamtkosten-n-moneypl-measure := monetary-content-le &
  [ MORPH.LIST.FIRST.STEM < "Gesamtkosten" >,
    SYNSEM.LKEYS [ KEYAGR c-p-g, KEYREL "_gesamtkosten_n_rel", MCLASS nclass-invariant-pl ] ].
+stoff-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Stoff" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_stoff_n_rel", MCLASS nclass-1_-u ] ].
+draht-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Draht" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_draht_n_rel", MCLASS nclass-1_+u ] ].
+garn-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Garn" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_garn_n_rel", MCLASS nclass-1_-u ] ].
+kabel-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Kabel" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_kabel_n_rel", MCLASS nclass-2_-u_-e ] ].
+schlauch-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Schlauch" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_schlauch_n_rel", MCLASS nclass-1_+u ] ].
+schnur-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Schnur" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_schnur_n_rel", MCLASS nclass-7_+u ] ].
+seil-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Seil" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_seil_n_rel", MCLASS nclass-1_-u ] ].
+tuch-n-length-material := length-material-le &
+ [ MORPH.LIST.FIRST.STEM < "Tuch" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYREL "_tuch_n_rel", MCLASS nclass-4_+u ] ].
 reichweite-n-space-measure := spatial-content-le &
  [ MORPH.LIST.FIRST.STEM < "Reichweite" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_reichweite_n_rel", MCLASS nclass-9 ] ].
@@ -11568,4 +11599,415 @@ breite-measured-s-f := spatial-content-le &
 bandgeschichte-measured-s-f := duration-content-le &
  [ MORPH.LIST.FIRST.STEM < "Bandgeschichte" >,
    SYNSEM.LKEYS [ KEYAGR c-s-f, KEYREL "_bandgeschichte_n_rel", MCLASS nclass-9 ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Evaluative predicates with a proposition as their subject.
+auffallend-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "auffallend" >,
+   SYNSEM.LKEYS [ KEYREL "_auffallend_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+bemerkenswert-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "bemerkenswert" >,
+   SYNSEM.LKEYS [ KEYREL "_bemerkenswert_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+überraschend-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "überraschend" >,
+   SYNSEM.LKEYS [ KEYREL "_überraschend_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+erstaunlich-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "erstaunlich" >,
+   SYNSEM.LKEYS [ KEYREL "_erstaunlich_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+erfreulich-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "erfreulich" >,
+   SYNSEM.LKEYS [ KEYREL "_erfreulich_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+entscheidend-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "entscheidend" >,
+   SYNSEM.LKEYS [ KEYREL "_entscheidend_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+interessant-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "interessant" >,
+   SYNSEM.LKEYS [ KEYREL "_interessant_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+problematisch-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "problematisch" >,
+   SYNSEM.LKEYS [ KEYREL "_problematisch_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+bedauerlich-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "bedauerlich" >,
+   SYNSEM.LKEYS [ KEYREL "_bedauerlich_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+ärgerlich-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "ärgerlich" >,
+   SYNSEM.LKEYS [ KEYREL "_ärgerlich_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+bedenklich-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "bedenklich" >,
+   SYNSEM.LKEYS [ KEYREL "_bedenklich_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+ungewöhnlich-evaluation-s := evaluation-subject-le &
+ [ MORPH.LIST.FIRST.STEM < "ungewöhnlich" >,
+   SYNSEM.LKEYS [ KEYREL "_ungewöhnlich_a_rel", MCLASS aclass_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Property of a participant. No event modifier is inferred from this use.
+akrobatisch-state-prd := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "akrobatisch" >,
+   SYNSEM.LKEYS [ KEYREL "_akrobatisch_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+beklemmend-state-prd := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "beklemmend" >,
+   SYNSEM.LKEYS [ KEYREL "_beklemmend_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+klimaneutral-state-prd := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "klimaneutral" >,
+   SYNSEM.LKEYS [ KEYREL "_klimaneutral_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+schwerverletzt-state-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "schwerverletzt" >,
+   SYNSEM.LKEYS [ KEYREL "_schwerverletzt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+unprovoziert-state-prd := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "unprovoziert" >,
+   SYNSEM.LKEYS [ KEYREL "_unprovoziert_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+unverwüstlich-state-prd := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "unverwüstlich" >,
+   SYNSEM.LKEYS [ KEYREL "_unverwüstlich_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+verhandlungsbereit-state-prd := selected-property-le &
+ [ MORPH.LIST.FIRST.STEM < "verhandlungsbereit" >,
+   SYNSEM.LKEYS [ KEYREL "_verhandlungsbereit_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+vollbesetzt-state-prd := adj-prd-le &
+ [ MORPH.LIST.FIRST.STEM < "vollbesetzt" >,
+   SYNSEM.LKEYS [ KEYREL "_vollbesetzt_a_rel", KEYSORT anything, MCLASS aclass_-u_-s ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Independently licensed manner, domain and extent modifiers. The
+;;; uninflected adjective takes an event argument in these uses.
+akrobatisch-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "akrobatisch" >,
+   SYNSEM.LKEYS [ KEYREL "_akrobatisch_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+aufwendig-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "aufwendig" >,
+   SYNSEM.LKEYS [ KEYREL "_aufwendig_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+desaströs-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "desaströs" >,
+   SYNSEM.LKEYS [ KEYREL "_desaströs_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+dreist-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "dreist" >,
+   SYNSEM.LKEYS [ KEYREL "_dreist_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+einspurig-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "einspurig" >,
+   SYNSEM.LKEYS [ KEYREL "_einspurig_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+enthaltsam-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "enthaltsam" >,
+   SYNSEM.LKEYS [ KEYREL "_enthaltsam_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+frenetisch-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "frenetisch" >,
+   SYNSEM.LKEYS [ KEYREL "_frenetisch_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+gebührend-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "gebührend" >,
+   SYNSEM.LKEYS [ KEYREL "_gebührend_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+glamourös-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "glamourös" >,
+   SYNSEM.LKEYS [ KEYREL "_glamourös_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+klimaneutral-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "klimaneutral" >,
+   SYNSEM.LKEYS [ KEYREL "_klimaneutral_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+klimapolitisch-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "klimapolitisch" >,
+   SYNSEM.LKEYS [ KEYREL "_klimapolitisch_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+mondän-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "mondän" >,
+   SYNSEM.LKEYS [ KEYREL "_mondän_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+rechtskräftig-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "rechtskräftig" >,
+   SYNSEM.LKEYS [ KEYREL "_rechtskräftig_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+rekursiv-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "rekursiv" >,
+   SYNSEM.LKEYS [ KEYREL "_rekursiv_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+schauerlich-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "schauerlich" >,
+   SYNSEM.LKEYS [ KEYREL "_schauerlich_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+stufenfrei-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "stufenfrei" >,
+   SYNSEM.LKEYS [ KEYREL "_stufenfrei_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+umfangreich-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "umfangreich" >,
+   SYNSEM.LKEYS [ KEYREL "_umfangreich_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+ungläubig-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "ungläubig" >,
+   SYNSEM.LKEYS [ KEYREL "_ungläubig_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+unprovoziert-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "unprovoziert" >,
+   SYNSEM.LKEYS [ KEYREL "_unprovoziert_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+ärztlich-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "ärztlich" >,
+   SYNSEM.LKEYS [ KEYREL "_ärztlich_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+österreichweit-event-mod := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "österreichweit" >,
+   SYNSEM.LKEYS [ KEYREL "_österreichweit_a_rel", MCLASS aclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The simplex need not name the stimulus. The über-PP and particle
+;;; entries independently select their own complements.
+laecheln-simplex := intrans-nerg-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "lächel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYFORM haben-auxf, KEYREL "_lächeln_v_n-haben_rel",
+                   KEYSORT action_sit, MCLASS vclass-reg_+g ],
+   TOKENS.+LIST *native-trait-list* ].
+
+jubel-communication := mass-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Jubel" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-m, KEYREL "_jubel_n_rel", KEYSORT communicat_sit,
+                   MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Colloquial intensification of a gradable adjective. The distinct
+;;; predicative use has an individual argument (die Stimmung ist bombig).
+bombig-degree := intersect-a-adv-v-grad-part-le &
+ [ SYNSEM [ --DASS-CUE #cue, LOC.CAT.HEAD.MOD
+             [ --DASS-CUE #cue, LOC [ CAT.HEAD adj-head, --COMPARISON *undef*,
+                                      CONT.HOOK.INDEX.SORT.--INTENSITY + ] ] ],
+   MORPH.LIST.FIRST.STEM < "bombig" >,
+   SYNSEM.LKEYS [ KEYREL "_bombig_a_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A plural also permits a genitive complement (IDS, entgegen).
+entgegen-gen-pl := mod-prep-le &
+ [ MORPH.LIST.FIRST.STEM < "entgegen" >,
+   SYNSEM.LKEYS [ --COMPAGR g-p-g, KEYREL entgegen_rel,
+                  KEYSORT any-adj, MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Fixed temporal limits, including the elliptical reference to the
+;;; end of a previously established interval.
+bis-zuletzt-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "bis", "zuletzt" >,
+   SYNSEM.LKEYS [ KEYREL "_bis+zuletzt_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+tags-darauf-adv := intersect-adv-le &
+ [ MORPH.LIST.FIRST.STEM < "tags", "darauf" >,
+   SYNSEM.LKEYS [ KEYREL "_tags+darauf_a_rel", MCLASS pclass ],
+   TOKENS.+LIST < [ +TRAIT native_trait ], [ +TRAIT native_trait, +CLASS.+CASE non_capitalized ] > ].
+
+;;; An approximate interval keeps its own quantifier and case.
+knapp-one-interval := approx-interval-le &
+ [ MORPH.LIST.FIRST.STEM < "knapp" >,
+   SYNSEM.LKEYS [ KEYREL "_knapp_a_bound_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+rund-one-interval := approx-interval-le &
+ [ MORPH.LIST.FIRST.STEM < "rund" >,
+   SYNSEM.LKEYS [ KEYREL "_rund_a_bound_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+ungefähr-one-interval := approx-interval-le &
+ [ MORPH.LIST.FIRST.STEM < "ungefähr" >,
+   SYNSEM.LKEYS [ KEYREL "_ungefähr_a_bound_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+gut-one-interval := approx-interval-le &
+ [ MORPH.LIST.FIRST.STEM < "gut" >,
+   SYNSEM.LKEYS [ KEYREL "_gut_a_bound_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; The productive compound uses Gefahr as its semantic head. Listed
+;;; compounds have their own KEY predicate and require the same frame.
+wegen-absturzgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_absturzgefahr_n_rel" ].
+wegen-algengefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_algengefahr_n_rel" ].
+wegen-ansteckungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ansteckungsgefahr_n_rel" ].
+wegen-ausbruchsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_ausbruchsgefahr_n_rel" ].
+wegen-brandgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_brandgefahr_n_rel" ].
+wegen-einbruchsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einbruchsgefahr_n_rel" ].
+wegen-einsturzgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_einsturzgefahr_n_rel" ].
+wegen-erdbebengefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_erdbebengefahr_n_rel" ].
+wegen-erkältungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_erkältungsgefahr_n_rel" ].
+wegen-erstickungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_erstickungsgefahr_n_rel" ].
+wegen-explosionsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_explosionsgefahr_n_rel" ].
+wegen-fliegergefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_fliegergefahr_n_rel" ].
+wegen-fluchtgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_fluchtgefahr_n_rel" ].
+wegen-gefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_gefahr_n_rel" ].
+wegen-gesundheitsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_gesundheitsgefahr_n_rel" ].
+wegen-glatteisgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_glatteisgefahr_n_rel" ].
+wegen-hochwassergefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_hochwassergefahr_n_rel" ].
+wegen-infektionsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_infektionsgefahr_n_rel" ].
+wegen-inflationsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Inflationsgefahr_n_rel" ].
+wegen-krebsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_krebsgefahr_n_rel" ].
+wegen-kriegsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_kriegsgefahr_n_rel" ].
+wegen-lawinengefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_lawinengefahr_n_rel" ].
+wegen-lebensgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_lebensgefahr_n_rel" ].
+wegen-rutschgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_rutschgefahr_n_rel" ].
+wegen-selbstmordgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_selbstmordgefahr_n_rel" ].
+wegen-seuchengefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_seuchengefahr_n_rel" ].
+wegen-steinschlaggefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_steinschlaggefahr_n_rel" ].
+wegen-suchtgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_Suchtgefahr_n_rel" ].
+wegen-todesgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_todesgefahr_n_rel" ].
+wegen-unfallgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_unfallgefahr_n_rel" ].
+wegen-vereisungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vereisungsgefahr_n_rel" ].
+wegen-vergiftungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_vergiftungsgefahr_n_rel" ].
+wegen-verletzungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verletzungsgefahr_n_rel" ].
+wegen-verwechslungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_verwechslungsgefahr_n_rel" ].
+wegen-waldbrandgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_waldbrandgefahr_n_rel" ].
+wegen-wiederholungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_wiederholungsgefahr_n_rel" ].
+wegen-überschwemmungsgefahr-cause := risk-cause-le &
+ [ SYNSEM.LKEYS.--COMPKEY "_überschwemmungsgefahr_n_rel" ].
+
+emilia-romagna-place := proper-noun-det-le &
+ [ MORPH.LIST.FIRST.STEM < "Emilia-", "Romagna" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-f, KEYSORT geo_location, KEYTAG "Emilia-Romagna" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +FROM #start, +CLASS.+CASE capitalized ],
+                 [ +TRAIT native_trait, +FROM #start, +CLASS.+CASE capitalized ] > ].
+
+;;; Associative mit attaches to a regional PP, not a new NP argument.
+mit-region := region-modifier-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.KEY region-pp-rel,
+   MORPH.LIST.FIRST.STEM < "mit" >,
+   SYNSEM.LKEYS [ KEYREL "_mit_a_additive_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; Approximate quantity vs. the exact measure noun ein Dutzend.
+dutzend-piat := weak-det-le &
+ [ MORPH.LIST.FIRST.STEM < "dutzend" >,
+   SYNSEM.LKEYS [ KEYAGR c-p-g, KEYFORM +,
+                  KEYREL "_dutzende_q_rel", MCLASS dclass-closed ],
+   TOKENS.+LIST *native-trait-list* ].
+
+dutzende-pl := count-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "dutzend" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-p-n, KEYREL "_dutzende_n_rel",
+                    KEYSORT anything, MCLASS nclass-1_-u ],
+   TOKENS.+LIST *native-trait-list* ].
+
+gehen-deactivation-support := np-pp-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "geh" >,
+   SYNSEM.LKEYS [ --COMPAGR d-n-g, --COMPFORM deactivation-pform,
+      --COMPOPT -, --SUBJOPT -, KEYFORM sein-auxf, KEYSORT move_sit,
+      KEYREL "_gehen_v_n-deactivation-sein_rel", MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+mit-locative-predicate := region-modifier-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.KEY locative-prd-rel,
+   MORPH.LIST.FIRST.STEM < "mit" >,
+   SYNSEM.LKEYS [ KEYREL "_mit_a_additive_rel", MCLASS pclass ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; A currency as a monetary system, as opposed to a numerical measure.
+;;; Retain ordinary masculine agreement and singular genitive.
+euro-monetary-system := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE.--CURRENCY-MOD modified ] &
+ [ MORPH.LIST.FIRST.STEM < "Euro" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_euro_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+euro-definite-currency := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC [ --NOM-CUE.--CURRENCY-MOD unmodified,
+    CONT.RELS.LIST.FIRST.PRED "_def_q_rel" ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Euro" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_euro_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+dollar-monetary-system := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE.--CURRENCY-MOD modified ] &
+ [ MORPH.LIST.FIRST.STEM < "Dollar" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_dollar_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+dollar-definite-currency := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC [ --NOM-CUE.--CURRENCY-MOD unmodified,
+    CONT.RELS.LIST.FIRST.PRED "_def_q_rel" ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Dollar" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_dollar_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+franc-monetary-system := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE.--CURRENCY-MOD modified ] &
+ [ MORPH.LIST.FIRST.STEM < "Franc" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_franc_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+franc-definite-currency := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC [ --NOM-CUE.--CURRENCY-MOD unmodified,
+    CONT.RELS.LIST.FIRST.PRED "_def_q_rel" ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Franc" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_franc_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+rubel-monetary-system := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE.--CURRENCY-MOD modified ] &
+ [ MORPH.LIST.FIRST.STEM < "Rubel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_rubel_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
+   TOKENS.+LIST *native-trait-list* ].
+rubel-definite-currency := independent-np-noun-le &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC [ --NOM-CUE.--CURRENCY-MOD unmodified,
+    CONT.RELS.LIST.FIRST.PRED "_def_q_rel" ] ] &
+ [ MORPH.LIST.FIRST.STEM < "Rubel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-s-m,
+                  KEYREL "_rubel_n_currency_system_rel", KEYSORT abstract,
+                  MCLASS nclass-2_-u_-e ],
    TOKENS.+LIST *native-trait-list* ].

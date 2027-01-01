@@ -144,3 +144,20 @@ wh-adv-pp := wh-mixed-rule &
  [ ARGS < [ SYNSEM.LOC.CAT.HEAD adv-head ], [ SYNSEM.LOC.CAT.HEAD wh-tail-pp-head ] > ].
 wh-pp-adv := wh-mixed-rule &
  [ ARGS < [ SYNSEM.LOC.CAT.HEAD prep-head & [ PRD - ] ], [ SYNSEM.LOC.CAT.HEAD wh-tail-adv-head ] > ].
+
+property-remnant := cc-property-marked.
+property-comma := cc-property-comma.
+property-pair := cc-both-properties.
+gapping-copula := cc-finite-copula.
+coord-properties := cc-property-clause.
+identity-remnant := cc-identity-marked.
+identity-comma := cc-identity-comma.
+identity-pair := cc-first-identity.
+gapping-identity := cc-finite-identity.
+coord-identities := cc-identity-clause.
+
+passive-remnant := cc-passive-marked.
+passive-comma := cc-passive-comma.
+passive-pair := cc-both-passives.
+gapping-passive := cc-passive-aux.
+coord-passives := cc-passive-clause.
