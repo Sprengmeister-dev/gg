@@ -1,5 +1,16 @@
 # Changelog
 
+## GG 1340 · 2027-01-01
+
+Allow a complete sentence to begin or end a longer quotation. Keep
+internal delimiters paired, retain the punctuation of the quoted
+clause and link the message to its reporting predicate. See the
+[analysis and targeted corpus checks](docs/news-syntax.md#satzgrenzen-innerhalb-direkter-rede).
+The targeted checks found 101 additional parses and retained all
+188 previously covered sentences with double quotation marks.
+No new full coverage or held-out measurement was made.
+Independent changes by Nicolai Kilian.
+
 ## GG 1339 · 2027-01-01
 
 Correct 35 verb paradigms, nominal gender and inflection. Extend

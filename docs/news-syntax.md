@@ -2706,8 +2706,8 @@ Modifikationsziel erhalten. Ein räumliches Ziel, das zu einem
 Bewegungsverb gehört, kann diese Position nicht allein lizenzieren.
 Die Ortszeile einer Meldung und die Benennung eines Sprechers haben
 eigene Konstruktionen. Bei einem zitierten Fragesatz bleibt die
-Frage erhalten. Der zitierte Satz muss seine erforderlichen Zeichen
-und das schließende Anführungszeichen mitbringen.
+Frage erhalten. Bei einem in sich abgeschlossenen Zitat müssen
+beide Anführungszeichen zusammenpassen.
 
 Die Typbeschränkung auf ein Ereignis ist eine Näherung. Allgemeine
 semantische Sorten können mit dieser Vorgabe unifizieren. Die
@@ -5002,3 +5002,53 @@ PYTHONPATH=../ace-fork:scripts python3 scripts/news_coverage.py \
   --ace-jev ../ace-fork/build/ace-jev
 python3 scripts/news_changes.py "$ARCHIVE" "$V9_RESULT" "$RESULT"
 ```
+
+
+### Satzgrenzen innerhalb direkter Rede
+
+Bei der Eingabe einzelner Sätze können Anfang und Ende derselben Rede
+auf verschiedene Eingaben fallen. So lässt sich der Text
+`Sie sagt: „Er schläft. Morgen kommt er wieder.“` nach dem ersten
+Punkt teilen. Für die Verteilung von Punkt, Fragezeichen, Ausrufezeichen
+und Komma gilt [§ 79 des amtlichen Regelwerks](https://grammis.ids-mannheim.de/rechtschreibung/6211).
+Die folgende Annahme über den fehlenden Kontext ist eine Entscheidung
+der GG für die Analyse einzelner Sätze.
+
+* `„Er schläft.` und `Morgen kommt er wieder.“` haben eine vollständige
+  finite Satzprojektion. Die Randregeln übernehmen deren SYNSEM und
+  Satzzeichen. Das offene Ende liegt außerhalb der Eingabe. Die Regel
+  gilt nur für die gesamte Eingabe, auch bei Fragen und Aufforderungen.
+* In `Sie sagt: „Er schläft.` bilden Doppelpunkt und öffnendes Zeichen
+  einen Marker mit gemeinsamer Quellspanne. Die Tokenisierung prüft,
+  ob links und rechts davon jeweils eine gerade Anzahl weiterer
+  Anführungszeichen steht. Die Grammatik prüft die tatsächlichen Paare
+  und die Valenz. Die eigenständige Ankündigung mit `announcement_rel`
+  bleibt von der Ergänzung eines Verbs des Sagens zu unterscheiden.
+* In `Morgen kommt er wieder“, sagt sie.` schließt das Zitat vor dem
+  Komma. Die Konstruktion für den Begleitsatz bindet den Inhalt der Rede
+  an das Mitteilungsverb. Der Punkt der Aussage entfällt. In
+  `Wann kommt er?“, fragt sie.` bleibt das Fragezeichen erhalten.
+
+Die Regeln setzen kein unsichtbares Lexem ein. Für ein offenes
+Anführungszeichen an einem Nomen wie in `Er liest „Faust.` fehlt eine
+solche Satzgrenze. Bei `Er liest „Faust“.“` gehört das innere Paar zum
+Titel. Die [Regressionstests](../tests/continued_quotes.py) kontrollieren
+außerdem die Satzart, die semantische Verknüpfung und die Richtung
+der Zeichen. Ohne Nachbarsätze bleibt unentscheidbar, ob das Gegenstück
+im Dokument tatsächlich vorhanden ist.
+
+#### Gezielte Kontrolle im Leipziger Entwicklungskorpus
+
+Im festen Ausschnitt von 5.000 Sätzen (Nachrichten 2023, Stand GG 1339)
+enthalten 239 Eingaben eine ungerade Zahl von Zeichen aus `„“”«»"`.
+Die Auswahl anhand des Originaltexts ist unabhängig vom Parsergebnis.
+Die Satzstartsymbole, 14 Sekunden und 1.536 MiB blieben erhalten.
+Im direkten ACE-Lauf gelangen 100 der 222 zuvor ergebnislosen Eingaben
+und eine von zwei zuvor am Ressourcenlimit gescheiterten Eingaben.
+Die 15 lexikalischen Fehlschläge blieben bestehen. Die zusätzliche
+Behandlung von Auslassungspunkten vor dem Schlusszeichen betrifft
+keinen Satz dieser Stichprobe. In einer getrennten Gegenprobe blieben
+alle 188 vorher erfolgreichen Eingaben mit doppelten Anführungszeichen
+analysierbar. Geprüft ist jeweils die Existenz einer Satzanalyse.
+Die Teilmessung ersetzt weder eine inhaltliche Bewertung jeder Lesart
+noch eine erneute Gesamtmessung mit Jev.

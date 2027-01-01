@@ -128,3 +128,7 @@ und-zwar-hyphen := gg-explication-le &
 und-zwar-long-dash := gg-explication-le &
  [ MORPH.LIST.FIRST.STEM < "—", "und", "zwar" >,
    SYNSEM.LOC.CAT.HEAD.--LEFT-BORDER no_punct_min & [ --OVERT-COMMA - ] ].
+
+continued-speech-marker := gg-delimiter-le &
+ [ MORPH.LIST.FIRST.STEM < "_continued_speech_" >, SYNSEM.LOC.CAT.HEAD gg-colon-head,
+   TOKENS.+LIST *native-trait-list* ].

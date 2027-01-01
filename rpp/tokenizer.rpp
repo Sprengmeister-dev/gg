@@ -106,7 +106,7 @@
 ! (:-?\))\.?$			 ☺
 ! (;-?\))\.?$			 😉
 ! (:-?\()\.?$			 ☹
-!([[:alpha:]])\.\.\.(?= |$)			\1 …
+!([[:alpha:]])\.\.\.(?= |$|[“”«»"] *$)			\1 …
 !\b([Ff]and|[Gg]ibt|[Hh]at|[Gg]eht|[Ww]ar|[Ii]st|[Kk]ann|[Ss]ieht|[Bb]raucht|[Ss]oll|[Mm]uss|[Dd]arf|[Ww]ird|[Mm]acht|[Kk]ommt|[Ss]agt|[Kk]lappt|[Gg]ing|[Hh]ätte|[Ww]äre|[Ww]enn|[Ww]ie|[Oo]b|[Ww]eil) ?['’‘]s\b			\1 es
 !\b([0-9]+) ?(?:g)(?=[ .,;:!?)]|$)			\1 Gramm
 !\b([0-9]+) ?(?:kg)(?=[ .,;:!?)]|$)			\1 Kilogramm
@@ -130,6 +130,11 @@
 !``			“
 !''			”
 !"			＂
+;; An opener after a colon can take its partner in a later sentence.
+;; Require even delimiter counts on either side of that opener so this
+;; path cannot compete with an enclosing quote or consume its closer.
+;; Syntax still checks all internal pairs and licenses the message.
+!^((?:[^„“”«»＂]*[„“”«»＂][^„“”«»＂]*[„“”«»＂])*[^„“”«»＂]*):(?= *[„“»«＂](?:[^„“”«»＂]*[„“”«»＂][^„“”«»＂]*[„“”«»＂])*[^„“”«»＂]*[.?!…] *$)			\1 ：
 !([„“”«»＂])([^ ])			\1 \2
 !([„“”«»＂])()			 \1 \2
 !([.,?!]) +([„“”«»＂])			 \1 \2

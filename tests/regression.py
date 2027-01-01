@@ -1,4 +1,4 @@
-"""Validate an ACE parse image of GG 1339. Requires Python 3.9 or later."""
+"""Validate an ACE parse image of GG 1340. Requires Python 3.9 or later."""
 import argparse
 import csv
 import os
@@ -66,6 +66,7 @@ import corroborated_places
 import particle_frames
 import subtitles
 import quoted_messages
+import continued_quotes
 import recovered_nominals
 import pronominal_prepositions
 import relative_heads
@@ -391,6 +392,7 @@ def main():
     errors.extend(news_persons.run(parse, args.ace, args.image))
     errors.extend(subtitles.run(parse, args.ace, args.image))
     errors.extend(quoted_messages.run(parse, args.ace, args.image))
+    errors.extend(continued_quotes.run(parse, args.ace, args.image))
     errors.extend(recovered_nominals.run(parse, args.ace, args.image))
     errors.extend(pronominal_prepositions.run(parse, args.ace, args.image))
     errors.extend(relative_heads.run(parse, args.ace, args.image))
@@ -564,6 +566,7 @@ def main():
     print(f"Passed {len(news_persons.SENTENCES)} bound personal names cases.")
     print(f"Passed {len(subtitles.SENTENCES)} subtitles cases.")
     print(f"Passed {len(quoted_messages.SENTENCES)} quoted messages cases.")
+    print(f"Passed {len(continued_quotes.SENTENCES)} quotation slice cases.")
     print(f"Passed {len(recovered_nominals.SENTENCES)} recovered nominals cases.")
     print(f"Passed {len(pronominal_prepositions.SENTENCES)} pronominal prepositions cases.")
     print(f"Passed {len(relative_heads.SENTENCES)} relative heads cases.")

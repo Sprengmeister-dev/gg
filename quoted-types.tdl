@@ -43,13 +43,16 @@ gg-list-supplement := ternary-sign & collect-constr-3-liszt & get-rpunct-msgpred
 
 ;; The colon opens a complement. Only the matrix verb can license it.
 gg-colon-head := dummy-head.
-gg-report-content := grammar-rule &
+gg-message-projection := grammar-rule &
  [ SYNSEM [ --DIRECT-CP -, LOC [ CAT.HEAD.EXTRA na_or_+, SGF sgf-lor-lee-,
                   ANC anc-inher & [ SELF <! !>, ACTIVE <! !>, INERT <! !> ],
-                  CONT #cont, ADJUNCTION unmodifiable ],
-            NONLOC #nl, QUE #que, CAT-CHANGE +, LEX -, PHRASE +,
+                  ADJUNCTION unmodifiable ],
+            CAT-CHANGE +, LEX -, PHRASE +,
             PUNCT.--LEFT_SISTER_RPUNCT no_punct_min ],
-   RESTR-COLL [ GOT-RPUNCT-MSGPRED -, EMBEDDED-ONLY + ],
+   RESTR-COLL [ GOT-RPUNCT-MSGPRED -, EMBEDDED-ONLY + ] ].
+
+gg-report-content := gg-message-projection &
+ [ SYNSEM [ LOC.CONT #cont, NONLOC #nl, QUE #que ],
    ARGS < [ KEY-ARG + ],
           [ SYNSEM complete-comp-fin-verb-synsem &
             [ LOC.CONT #cont, NONLOC #nl, QUE #que ] ], ... > ].
@@ -501,8 +504,11 @@ gg-directive-quoted := gg-directive & gg-report-complement.
 
 ;;; After a fronted quotation the opening colon is absent. Only the
 ;;; closing delimiter bears a comma. A final period is suppressed.
-gg-initial-report := gg-report-content & gg-delimited &
- [ SYNSEM.LOC.--MOD-CUE.--QUOTED-MESSAGE +, SIGNPUNCT #comma,
+gg-fronted-message := gg-message-projection &
+ [ SYNSEM.LOC.--MOD-CUE.--QUOTED-MESSAGE + ].
+
+gg-initial-report := gg-fronted-message & gg-report-content & gg-delimited &
+ [ SIGNPUNCT #comma,
    ARGS < [ SYNSEM.LOC.CAT.HEAD gg-open-head ],
           [ SIGNPUNCT.RPUNCT qmark_or_excl_mark_or_no_punct_min ],
           [ SIGNPUNCT #comma & [ RPUNCT comma_punct_min &
@@ -517,7 +523,7 @@ gg-initial-assertion := gg-initial-report &
 gg-final-reporting-clause := gg-source-last &
  [ SYNSEM.LOC.CONT.HOOK #report,
    SIGNPUNCT [ LPUNCT #left, PAREN #par, RPUNCT clause_punct & [ PUNCTACCURACY #acc ], PAIRED #pd, PUNCTPAIR #pp ],
-   ARGS < gg-initial-report & [ SYNSEM.LOC #message, SIGNPUNCT [ LPUNCT #left, PAREN #par ] ],
+   ARGS < gg-fronted-message & [ SYNSEM.LOC #message, SIGNPUNCT [ LPUNCT #left, PAREN #par ] ],
           [ KEY-ARG +, SYNSEM saturated-comp-fin-verb-synsem &
             [ V2 non_v2, QUE <! !>, LEX -,
               NONLOC contains-slash &
@@ -768,3 +774,30 @@ gg-adverbial-preface := gg-attributed-turn & collect-2-liszt &
               SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX #event & [ SF prop ] ],
               SIGNPUNCT [ RPUNCT period_punct_min & [ PUNCTACCURACY #acc ],
                           PUNCTPAIR #pp, PAIRED #pd ] ] > ].
+
+
+;;; Sentence slices of multi-sentence direct speech. The visible
+;;; delimiter must adjoin a complete independent clause. No quotation
+;;; depth is introduced into the valence list or semantic relations.
+gg-speech-edge := grammar-rule & get-rpunct-msgpred-rule-type &
+ [ LR lr-syntax_min,
+   SYNSEM complete-synsem & [ V2 v2, LOC.CAT.HEAD initial_+_fin-verb-head ],
+   SIGNPUNCT.RPUNCT clause_punct_min & [ PUNCTACCURACY strictpunct ],
+   RESTR-COLL [ SPANNING-ONLY +, EMBEDDED-ONLY -, --TURN-EDGE + ] ].
+
+;;; The left edge of this message lies in a previous sentence.
+;;; Only the reporting construction licenses this complement.
+gg-continued-initial := gg-fronted-message &
+ [ LR lr-syntax_min, SIGNPUNCT #comma,
+   SYNSEM [ LOC.CONT #cont, NONLOC #nl, QUE #que ],
+   ARGS < sign & [ SYNSEM complete-comp-fin-verb-synsem &
+                    [ LEX-COMPLETE +, LOC.CONT #cont, NONLOC #nl, QUE #que ],
+                   RESTR-COLL.SPANNING-ONLY -,
+                   SIGNPUNCT.RPUNCT qmark_or_excl_mark_or_no_punct_min ],
+          sign & [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD gg-close-head,
+                   SIGNPUNCT #comma & [ RPUNCT comma_punct_min &
+                       [ --OVERT-COMMA +, --COLON-END -, --SEMICOLON-END - ] ] ] > ].
+
+gg-continued-assertion := gg-continued-initial &
+ [ SYNSEM complete-v2-comp-synsem & [ LOC.CONT.HOOK.INDEX.SF prop ],
+   ARGS.FIRST [ SYNSEM.V2 v2, SIGNPUNCT.RPUNCT.MSGPRED prop ] ].

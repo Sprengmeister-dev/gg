@@ -85,7 +85,7 @@ tag_onset_tmr := token_case_tmt &
 ;; can also introduce a lower-case list, so only mark an upper-case
 ;; continuation as a sentence start in that case.
 strict_case_quotation_initial_tmr := token_case_tmt &
-[ +CONTEXT < [ +FORM ":" ], [ +FORM ^[„“»«＂]$ ] >,
+[ +CONTEXT < [ +FORM ^[:：]$ ], [ +FORM ^[„“»«＂]$ ] >,
   +INPUT < [ +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
   +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
               +ID #id, +FROM #from, +TO #to ] >,

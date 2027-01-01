@@ -97,6 +97,16 @@ final_ellipsis_tmr := token_mapping_rule &
                +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
    +POSITION "I1<I2<$, O1@I1, O1@I2" ].
 
+;; A final ellipsis can precede the closing delimiter of a quote.
+quoted_final_ellipsis_tmr := token_mapping_rule &
+ [ +CONTEXT < [ +FORM ^[“”«»＂]$ ] >,
+   +INPUT < [ +FORM ^(.+)$, +FROM #from, +ID [ LIST #a, LAST #b ],
+              +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ],
+            [ +FORM "…", +TO #to, +ID [ LIST #b, LAST #d ] ] >,
+   +OUTPUT < [ +FORM "${I1:+FORM:1}…", +FROM #from, +TO #to, +ID [ LIST #a, LAST #d ],
+               +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
+   +POSITION "I1<I2<C1<$, O1@I1, O1@I2" ].
+
 ;; A medial closing mark can suspend speech only inside a matching
 ;; outer pair. Keep the two commas for the syntactic attribution rule.
 suspended_quote_tmr := token_mapping_rule &
@@ -115,6 +125,17 @@ speech_open_tmr := token_mapping_rule &
             [ +FORM ^([„“»«＂])$, +ID [ LIST #b, LAST #d ], +TO #end, +TRAIT #t, +CLASS #c,
               +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
    +OUTPUT < [ +FORM ":${I2:+FORM:1}", +ID [ LIST #a, LAST #d ], +FROM #start, +TO #end,
+               +TRAIT #t, +CLASS #c, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] > ].
+
+;; A colon and opener followed by a sentence ending inside the quote.
+;; The marker keeps the source span of both tokens.
+continued_speech_open_tmr := token_mapping_rule &
+ [ +CONTEXT < [ +FORM ^.*[.?!…]$ ] >,
+   +POSITION "I1<I2, I2<<C1, C1<$, O1@I1, O1@I2",
+   +INPUT < [ +FORM "：", +ID [ LIST #a, LAST #b ], +FROM #start ],
+            [ +FORM ^[„“»«＂]$, +ID [ LIST #b, LAST #d ], +TO #end, +TRAIT #t, +CLASS #c,
+              +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
+   +OUTPUT < [ +FORM "_continued_speech_", +ID [ LIST #a, LAST #d ], +FROM #start, +TO #end,
                +TRAIT #t, +CLASS #c, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] > ].
 
 ;; Retain the ordinary punctuation path for coordination and explanation.

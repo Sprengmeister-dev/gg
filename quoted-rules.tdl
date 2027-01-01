@@ -234,3 +234,34 @@ linking-preface := gg-adverbial-preface &
    ARGS < detachable-link-le &
              [ SYNSEM.LOC.CONT.KEY [ LBL #label, ARG1 #event ] ],
           [ SYNSEM.LOC.CONT.HOOK #hook & [ LTOP #label, INDEX #event ] ] > ].
+
+
+speech-opening-edge := gg-speech-edge &
+ [ SYNSEM #s, SIGNPUNCT #p, VF #vf,
+   ARGS < sign & [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD gg-open-head ],
+          sign & [ SYNSEM #s, SIGNPUNCT #p, VF #vf,
+                   RESTR-COLL [ SPANNING-ONLY -, EMBEDDED-ONLY -, --TURN-EDGE +, --QUOTE-CONTENT + ] ] > ].
+speech-closing-edge := gg-speech-edge &
+ [ SYNSEM #s, SIGNPUNCT #p, VF #vf,
+   ARGS < sign & [ SYNSEM #s, SIGNPUNCT #p, VF #vf,
+                   RESTR-COLL [ SPANNING-ONLY -, EMBEDDED-ONLY -, --TURN-EDGE +, --QUOTE-CONTENT + ] ],
+          sign & [ KEY-ARG +, SYNSEM.LOC.CAT.HEAD gg-close-head,
+                   SIGNPUNCT.RPUNCT no_punct_min ] > ].
+
+continued-quoted-statement := gg-continued-assertion &
+ [ ARGS < head-filler-rule-type, [] > ].
+continued-quoted-coordination := gg-continued-assertion &
+ [ ARGS < basic-coordination-rule-type, [] > ].
+continued-quoted-presentation := gg-continued-assertion &
+ [ ARGS < pos-es, [] > ].
+continued-quoted-question := gg-continued-initial &
+ [ SYNSEM complete-int-clause-synsem & [ LOC.CONT.HOOK.INDEX.SF ques ],
+   ARGS.FIRST [ SYNSEM.V2 v2,
+                    SIGNPUNCT.RPUNCT qmark_or_excl_mark_min & [ MSGPRED ques ] ] ].
+continued-quoted-command := gg-continued-initial &
+ [ SYNSEM complete-reported-content-synsem &
+       [ LOC [ CAT.HEAD.CFORM command-cf, CONT.HOOK.INDEX.SF comm ],
+         NONLOC contains-no-slash, QUE <! !> ],
+   ARGS.FIRST [ SYNSEM [ V2 non_v2, LOC [ CAT.HEAD initial_+_fin-verb-head, CONT.HOOK._LTOPS <! !> ] ],
+                     SIGNPUNCT.RPUNCT qmark_or_excl_mark_min & [ MSGPRED comm ],
+                     RESTR-COLL.GOT-RPUNCT-MSGPRED - ] ].
