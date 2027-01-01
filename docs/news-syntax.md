@@ -4394,7 +4394,7 @@ etwa in *mit einer Menge kaltem Wasser*. Eine zusätzliche Kardinalzahl
 wie in *eine Menge fünf Bücher* darf keine der neuen Mengenregeln
 lizenzieren. Eine unabhängige ältere Genitivanalyse kann dabei verbleiben.
 
-Die [39 Kontraste](../tests/measure_dimensions.py) prüfen unter anderem
+Die [51 Kontraste](../tests/measure_dimensions.py) prüfen unter anderem
 die Verknüpfung der Referenten und die Grenzen zwischen Dimensionen.
 Die neue Konstruktion soll weder *fünf Prozent Preisgeld* noch
 *einen Euro Höhe* erzeugen. Der Durchlauf R3 liegt zeitlich vor den
@@ -4421,3 +4421,14 @@ fand S5 unter denselben Satzwurzeln keine Analyse. S6 fand für alle
 31 wieder eine vollständige Ableitung (14 Sekunden und 1.536 MiB
 pro Eingabe). Das ist eine gezielte Nachprüfung der verlorenen Treffer.
 Die Gesamtabdeckung von S6 wurde damit noch nicht bestimmt.
+
+### Artikellose Plurale und Maßangaben (S7)
+
+In S6 konnte der leere Pluralartikel auch eine gebundene Lesart
+wie *Verluste* in *20 Euro Verluste* sättigen. Dadurch entstanden
+zusätzliche Ableitungen für *Rücksicht auf Verluste nehmen* ohne
+zusätzliche Bedeutung. Der leere Pluralartikel verlangt nun wie
+der sichtbare Artikel `ordinary-spec-selection`. Die besonderen
+Maßlesarten verlangen `measure-spec-selection`. Die Regel bezieht
+sich auf die Selektion des Nomens und gilt auch nach adjektivischer
+Modifikation, etwa in *hohe Steuern*.

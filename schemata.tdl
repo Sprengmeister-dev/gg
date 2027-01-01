@@ -241,7 +241,10 @@ bare-nachfragedruck := bare-load-rule &
 
 ;;; A null plural determiner cannot alone supply a quantity. A numeral
 ;;; or other restriction on the unit, or an overt determiner, can.
+;;; The silent plural determiner fills the same slot as an article.
+;;; A bound content sense still requires a measure, even in the plural.
 empty-det-pl :=
+ [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION ordinary-spec-selection ] &
  [ SYNSEM.LOC.--NOM-CUE.--GOAL-MOD #goal,
    ARGS.FIRST.SYNSEM.LOC [ ADJUNCTION #mod,
      CAT.SPR.FIRST.LOC.--NOM-CUE [ --PERIOD-MOD #mod, --GOAL-MOD #goal ] ] ] &

@@ -19,6 +19,8 @@ LINKS = {
 VALID = {
     'Er erhält 500 Euro Betriebsrente.': 'monetary-content',
     'Er zahlt zwei Euro Steuern.': 'monetary-content',
+    'Er zahlt fünf Euro Gebühren.': 'monetary-content',
+    'Er hat 20 Euro Verluste.': 'monetary-content',
     'Er bekommt fünf Dollar Preisgeld.': 'monetary-content',
     'Er bekommt zwei Millionen Euro Preisgeld.': 'monetary-content',
     'Er hat fünf Jahre Parteimitgliedschaft.': 'duration-nbar',
@@ -38,7 +40,14 @@ INVALID = [
 # Independent genitive parses are outside the scope of this construction.
 OTHER = ['Er hat eine Menge fünf Bücher.', 'Er sieht eine Menge fünf Kinder.',
          'Er hat eine Menge der Kinder.', 'Er hat eine Menge Berlin.']
-SENTENCES = [*LINKS, *VALID, *INVALID, *OTHER]
+# Bare plurals must not borrow a lexical sense that still needs a measure.
+ORDINARY = [
+    'Der Mann nimmt keine Rücksicht auf Verluste.', 'Er macht Gewinne.',
+    'Er macht Verluste.', 'Er zahlt Steuern.', 'Er zahlt hohe Steuern.',
+    'Er zahlt Gebühren.', 'Sie zahlen Zinsen.', 'Er hat Jahre gewartet.',
+    'Er verliert Punkte.', 'Die Kinder schlafen.',
+]
+SENTENCES = [*LINKS, *VALID, *INVALID, *OTHER, *ORDINARY]
 
 
 def run(parse, ace, image):
@@ -47,6 +56,11 @@ def run(parse, ace, image):
         if text in INVALID:
             if readings:
                 yield f'Unexpected measure: {text}'
+        elif text in ORDINARY:
+            if not readings:
+                yield f'Missing ordinary plural: {text}'
+            if any('-measured-p-g ' in row for row in readings):
+                yield f'Unlicensed measurement without a unit: {text}'
         elif text in OTHER:
             if any(' indefinite-quantity-' in row for row in readings):
                 yield f'Duplicate or unlicensed quantity: {text}'
