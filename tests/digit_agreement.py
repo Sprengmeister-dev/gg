@@ -3,6 +3,9 @@ from coord_root import SENTENCE_ROOTS
 from questions import linked
 
 COUNT = {
+    'Er sieht 1 schlafenden Mann.': 'mann',
+    'Er sieht 1 lachenden Mann aus Berlin.': 'mann',
+    'Er sieht 1 verletzten Mann.': 'mann',
     '1 Kind schläft.': 'kind', '1 kleines Kind schläft.': 'kind',
     '1 Mann kommt.': 'mann', '1 kleine Frau kommt.': 'frau',
     'Er sieht 1 kleinen Mann.': 'mann', 'Er sieht 1 Kind.': 'kind',
@@ -10,14 +13,19 @@ COUNT = {
     '1 Mann aus Berlin schläft.': 'mann', '1 Kind mit dem Ball schläft.': 'kind',
     '1 Kind des Mannes schläft.': 'kind',
 }
-BAD = ['1 Kinder schlafen.', '1 Männer kommen.', '1 Kinder aus Berlin schlafen.',
+BAD = ['Er sieht kommenden Mann.', 'Er sieht schlafenden Mann.', 'Er sieht bellenden Hund.',
+       'Er sieht lachenden Mann aus Berlin.', 'Er sieht verletzten Mann.',
+       'Er sieht schlafenden Mann mit Brille.', 'Er sieht kommenden Mann aus Berlin.',
+       '1 Kinder schlafen.', '1 Männer kommen.', '1 Kinder aus Berlin schlafen.',
        '1 Kind schlafen.', '2 Kind schläft.', '0 Kind schläft.', 'Rund 1 Kinder schlafen.',
        '1 kleine Kind schläft.', 'Er sieht 1 kleiner Mann.', 'Er spricht mit 1 kleinen Kind.',
        'Eins Kind schläft.', 'Kleines Kind schläft.', 'Kind aus Berlin schläft.',
        'Kleines Kind aus Berlin schläft.', 'Eins Kind aus Berlin schläft.',
        'Schulkind aus Berlin schläft.', 'Er kommt um 30 Uhr.']
 PLURAL = [f'{n} Kinder schlafen.' for n in ('0', '2', '11', '21', '1,5', '1 000', '1.000')]
-CONTROL = ['Er kommt um 1 Uhr.', 'Er kommt um 20 Uhr.', 'Er kommt um 24 Uhr.',
+CONTROL = ['Er sieht einen schlafenden Mann.', 'Er sieht den verletzten Mann.',
+           'Er sieht schlafende Männer.', 'Er sieht den laufenden Hund.',
+           'Er kommt um 1 Uhr.', 'Er kommt um 20 Uhr.', 'Er kommt um 24 Uhr.',
            'Am 1. Mai kommt er.', 'Am 20. Mai kommt er.', 'Er wohnt in Zimmer 1.',
            'Er wohnt in Zimmer 20.', 'Er schläft 1 Stunde.', 'Der Mann hat 1 Euro.',
            '1 Kilometer südlich vom Dorf schläft er.', 'Rund 20 Männer kommen.',

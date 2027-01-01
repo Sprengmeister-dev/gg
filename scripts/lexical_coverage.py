@@ -14,6 +14,7 @@ import random
 import re
 import subprocess
 from threading import local
+from time import monotonic
 
 MEMORY_WARNING = re.compile('too much RAM|RAM limit|memory limit|exhausted|out of memory', re.I)
 TIME_WARNING = re.compile('taking too long|out of time', re.I)
@@ -43,7 +44,20 @@ def ordered_results(pool, parse, jobs, window):
             future.cancel()
 
 
-def measure(args, jobs, observe=None, *, forest=False, roots=None):
+def limit_reason(status):
+    """Preserve overlapping warnings without exposing ACE diagnostics."""
+    memory = MEMORY_WARNING.search(status)
+    timeout = TIME_WARNING.search(status)
+    if memory and timeout:
+        return "both"
+    if memory:
+        return "memory"
+    if timeout:
+        return "timeout"
+    return None
+
+
+def measure(args, jobs, observe=None, *, forest=False, roots=None, guidance=None, timings=False):
     worker = local()
     processes = []
     command = [args.ace, "-g", args.image, "-n", "1", "-R", "--timeout", str(args.timeout),
@@ -55,6 +69,23 @@ def measure(args, jobs, observe=None, *, forest=False, roots=None):
         command.append('-O')
 
     def parse(job):
+        if not timings and guidance is None:
+            return ordinary(job)
+        start = monotonic()
+        hint = guidance(job[1]) if guidance else None
+        if hint:
+            hint['jev_ms'] = round(1000 * (monotonic()-start))
+        if hint and hint['jev'] == 'hit':
+            result = dict(id=job[0], status='ok')
+        else:
+            result = ordinary(job)
+        if hint:
+            result.update(hint)
+        if timings:
+            result['elapsed_ms'] = round(1000 * (monotonic()-start))
+        return result
+
+    def ordinary(job):
         key, text = job
         if not hasattr(worker, "ace"):
             worker.ace = subprocess.Popen(command, encoding="utf8", stdin=subprocess.PIPE,
@@ -83,8 +114,9 @@ def measure(args, jobs, observe=None, *, forest=False, roots=None):
             return dict(id=key, status="lex", position=int(missing[1]), form=missing[2])
         if "NOTE: 1 readings" in status:
             return dict(id=key,status="ok")
-        if TIME_WARNING.search(status) or MEMORY_WARNING.search(status):
-            return dict(id=key,status="limit")
+        reason = limit_reason(status)
+        if reason:
+            return dict(id=key, status="limit", limit_reason=reason)
         if "NOTE: 0 readings" not in status:
             raise RuntimeError(f"Unclassified result at {key}: {status[-300:]}")
         return dict(id=key,status="zero")
@@ -94,9 +126,9 @@ def measure(args, jobs, observe=None, *, forest=False, roots=None):
             yield from ordered_results(pool, parse, jobs, 32 * args.workers)
     finally:
         for process in processes:
-            process.stdin.close()
-            process.stderr.read()
-            process.wait()
+            with process:
+                process.stdin.close()
+                process.stderr.read()
 
 
 def sample(gsd, hdt, control=False, blind=False):

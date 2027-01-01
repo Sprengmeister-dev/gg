@@ -3,6 +3,9 @@ import re
 from coord_root import SENTENCE_ROOTS
 
 TARGETS = {
+    '„Wo schläft er?“, wurde gefragt.': ('schlafen', 'fragen', 'ques'),
+    '„Wo schläft er?“, wurde in einer Aussendung gefragt.': ('schlafen', 'fragen', 'ques'),
+    '„Wo schläft er?“, wurde er gefragt.': ('schlafen', 'fragen', 'ques'),
     '„Er schläft“, teilt er mit.': ('schlafen', r'mit\+teilen', 'prop'),
     '„Er schläft“, gibt er bekannt.': ('schlafen', r'bekannt\+geben', 'prop'),
     '„Er schläft“, hat er gesagt.': ('schlafen', 'sagen', 'prop'),
@@ -71,6 +74,8 @@ BAD = ['„Er schläft“, gibt er zu, dass sie kommt.', '„Er schläft“, erw
        '„Schläft er“, fragt sie.', '„Er schläft“; sagt die Frau.',
        '„Er schläft“, sagt die Frau', '„Er schläft», sagt die Frau.',
        '„Weil er schläft“, sagt die Frau.', '„Er schläft“, sagt dem Mann.']
+BAD.extend(['„Wo schläft er?“, wurden gefragt.', '„Wo schläft er?“, wurde ihn gefragt.',
+            '„Wo schläft er?“ wurde gefragt.'])
 SENTENCES = [*TARGETS, *GOOD, *BAD]
 
 
@@ -90,5 +95,8 @@ def run(parse, ace, image):
                 yield f'Unexpected quotation or coordination: {text}'
         elif not readings:
             yield f'Missing quotation: {text}'
+        elif text.endswith(('wurde gefragt.', 'wurde in einer Aussendung gefragt.')) and not all(
+                ' unpers-passiv-lrule ' in r and ' fragen-int-i ' in r for r in readings):
+            yield f'{text} Expected an impersonal passive without an addressee.'
         elif text in TARGETS and not all(linked_message(r, *TARGETS[text]) for r in readings):
             yield f'Unlinked or incorrectly typed quotation: {text}'

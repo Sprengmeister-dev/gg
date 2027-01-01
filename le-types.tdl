@@ -415,6 +415,9 @@ basic-scopal-adv-le := scopal-adv-lex &
 		       [ synsem.loc.cat.head.top bool ].
 
 scopal-adv-le := basic-scopal-adv-le.
+;;; Members retain their ordinary adverbial use. A sibling of the
+;;; unmarked class, selected by the postinitial construction only.
+postinitial-adv-le := basic-scopal-adv-le.
 
 scopal-adv-abbrev-le := basic-scopal-adv-le &
 			dotted_sign.
@@ -2606,7 +2609,14 @@ np-scomp-v2-np-particle-verb-le :=
 					  ]. 
 
 
-np-int-clause-verb-le :=
+;;; A selected question is retained under passive in the same position
+;;; as a reported proposition. No structural object is promoted. Keep
+;;; the separate addressee + question frame for personal passives.
+report-int-clause-verb-le := int-content-verb-le &
+ [ SYNSEM.LOC.ERG < > ].
+np-int-clause-verb-le := int-content-verb-le &
+ [ SYNSEM.LOC [ CAT.SUBCAT <! #q !>, ERG < #q > ] ].
+int-content-verb-le :=
 			   np-int-clause-verb-lex & 
 			   reg-comp-lex &
 			   verb-reg-subj-lex &
@@ -3488,7 +3498,18 @@ temporal-unit-base-le := [ SYNSEM.LOC.CONT.HOOK.INDEX.SORT.--COURSE - ] &
 
 
 
-adj-count-noun-le :=
+adj-count-noun-le := basic-adj-count-noun-le &
+ [ SYNSEM.LOC.--NOM-CUE.--NUMERIC-AGE - ].
+
+;;; In mindestens 75-Jährige the bound is internal to the nominal.
+;;; It does not quantify the number of participants.
+age-bound-le := uninflected-attribute-le &
+ [ SYNSEM [ LKEYS [ KEYSORT human, MCLASS pclass ],
+            LOC.CAT.HEAD.MOD [ LEX +, PHRASE -, LKEYS.MCLASS aclass_-u,
+                               LOC.--NOM-CUE.--NUMERIC-AGE + ] ],
+   TOKENS.+LIST *native-trait-list* ].
+
+basic-adj-count-noun-le :=
  [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG - ] &
 		     adj-count-noun-lex &
 		     reg-adj-morph-le &
@@ -3496,7 +3517,11 @@ adj-count-noun-le :=
 		     non-carg-noun-lex & 
 		     [SYNSEM.LOC.CONT.KEY std_nom_rel]. 
 
-count-noun-t-le := 
+;;; Only day-part nouns pass on the restriction of a bare plural.
+;;; An ordinary determiner and the selected meal PP are independent.
+count-noun-t-le :=
+ [ SYNSEM.LOC.ADJUNCTION unmodified ] &
+ [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.--NOM-CUE [ --PERIOD-MOD #mod, --GOAL-MOD #mod ] ] &
 		   reg-noun-morph-le &
 		   count-noun-lex &
 		   reg-keysort-lex &
@@ -6641,11 +6666,12 @@ pressure-unter-pform := pform.
 ground-zu-pform := pform.
 support-pnc-synsem := complement-preposition-synsem & indef-preposition-synsem &
   bare-comp-prep-synsem-sem.
-support-pnc-le := px-p-prfx-form & nocomma-sign & comp-prep-comp-lex &
+support-pnc-le := selected-bare-pp-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CAT.SPR.FIRST.LOC.CAT.DROP-DET - ].
+selected-bare-pp-le := px-p-prfx-form & nocomma-sign & comp-prep-comp-lex &
  [ VF -, SYNSEM support-pnc-synsem &
        [ LKEYS [ KEYFORM #form, KEYREL #key, --COMPOPT -, MCLASS pclass ],
-         LOC [ CAT [ HEAD.PFORM #form,
-                     SUBCAT.LIST.FIRST.LOC.CAT.SPR.FIRST.LOC.CAT.DROP-DET - ],
+         LOC [ CAT.HEAD.PFORM #form,
                CONT [ --KEY #key, KEY #rel, RELS.LIST.FIRST #rel ] ] ],
    TOKENS.+LIST *native-trait-list* ].
 
@@ -6749,6 +6775,9 @@ spatial-ground := sign &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.--BARE-LOAD - ].
 transferable-theme-actor-transitive-le := transferable-theme & actor-transitive-le.
 transferable-theme-ditrans-nerg-verb-le := transferable-theme & ditrans-nerg-verb-le &
+ ;;; The recipient requires independent reference in the bare
+ ;;; singular. A lower-case attribute cannot supply it on its own.
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--SG-ELL-SPELLING capitalized ] &
  [ SYNSEM.LOC.CONT.KEY.ARG3.SORT transfer-recipient ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.--PHYSICAL-VALUE - ].
 transferable-theme-trans-nerg-str-verb-le := transferable-theme & trans-nerg-str-verb-le.
@@ -6849,7 +6878,6 @@ in-hoehe-von-rel := prep-mod-rel & [ PRED "_in+höhe+von_p_rel" ].
 ;;; The deprivation-of-liberty reading is measured in time. It has
 ;;; no independent null determiner and does not denote a building.
 duration-content-synsem := intr-det-ref-comp-noun-synsem-syn &
- common-noun-synsem-sem &
  [ LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION time ].
 
 ;;; A margin measured in points is a separate scale. Time, liquid
@@ -6863,9 +6891,11 @@ score-margin-le := form-noun-flex & lexical-sign & nocomma-sign &
  [ SYNSEM score-margin-synsem &
    [ LKEYS [ --SUBJOPT -, KEYSORT situation ], NONLOC undef-nonlocs_min, QUE <! !>,
      LOC.CONT [ KEY std_nom_rel, HOOK.INDEX [ MASS-UNIT -, --DIRECT-PNC - ] ] ] ].
+duration-content-stem-synsem := duration-content-synsem & common-noun-synsem-sem.
+duration-content-compound-synsem := duration-content-synsem & compound-noun-synsem.
 duration-content-le := form-noun-flex & lexical-sign & nocomma-sign &
  nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
- [ SYNSEM duration-content-synsem &
+ [ SYNSEM duration-content-stem-synsem &
    [ LKEYS [ --SUBJOPT -, KEYSORT time_sit_poly ], NONLOC undef-nonlocs_min, QUE <! !>,
      LOC [ CAT.HEAD.--SPEC-SELECTION measure-spec-selection & [ --DIMENSION time ],
            CONT [ KEY std_nom_rel, HOOK.INDEX [ SORT mass, MASS-UNIT -, --DIRECT-PNC - ] ] ] ] ].
@@ -6998,6 +7028,16 @@ score-adverb-le := intersect-adv-le &
                                         CONT.HOOK.INDEX #event & event ],
                   CONT.KEY [ CARG #score, ARG1 #event & [ --STATE.--RESULT-ORIGIN #start ] ] ] ],
    TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS score_reading, +CARG #score, +FROM #start ] > ].
+
+;;; A clock value and a score are independent. Only one of each
+;;; can identify a given event. Use the verbal predicate shared
+;;; across the clause bracket, as with bare results.
+match-minute-le := intersect-adv-le &
+ [ VF -, MORPH.LIST.FIRST.STEM < "_match_minute_" >,
+   SYNSEM [ LKEYS [ KEYREL "_spielminute_a_rel", MCLASS pclass ],
+            LOC [ CAT.HEAD.MOD.LOC [ CAT.HEAD verb-head, CONT.HOOK.INDEX #event & event ],
+                  CONT.KEY [ CARG #time, ARG1 #event & [ --STATE.--MINUTE-ORIGIN #start ] ] ] ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS match_minute_ne, +CARG #time, +FROM #start ] > ].
 
 score-mit-le := pnc-le &
  [ TOKENS.+LIST.FIRST.+FROM #start,
@@ -7700,6 +7740,12 @@ shared-alternative-le := nominal-alternative-content & shared-article-link-le.
 ;;; Coordination with one overt definite plural article. The second
 ;;; conjunct has its own weak SPR slot. Only the case is shared.
 plural-article-form := non_advers-coord & [ --RIGHT-PLURAL synsem ].
+;;; Attested press spelling, always an inclusive human plural.
+marked-person-plural-le := count-noun-le &
+ [ SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-p-g, KEYSORT human,
+                  MCLASS nclass-marked-person ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS marked_person_string ] > ].
+
 plural-article-link-le := non_advers-coord-lex & reg-keyrel-keysort-lex &
  [ SYNSEM coord-conjunction-synsem-sem &
     [ LKEYS.KEYFORM #form & plural-article-form & [ --RIGHT-PLURAL #right ],
@@ -8266,3 +8312,103 @@ von-ground-synsem := noun-mod-prep-synsem & preposition-mod-synsem-sem &
 
 von-ground-prep-le := px-p-prfx-arche-form & prep-sign &
  [ SYNSEM von-ground-synsem, TOKENS.+LIST *native-trait-list* ].
+
+;;; Adnominal intensifiers follow an independently referential NP.
+;;; A dedicated head keeps this use out of ordinary VP modification.
+np-emphasis-head := dummy-head & possib-sent-final-head.
+np-emphasis-le := dummy-form & nocomma-sign &
+ [ MORPH.LIST.FIRST.HEAD.MCLASS pclass, LR.LR_INFLECTED +,
+   SYNSEM [ LKEYS [ MCLASS pclass, KEYREL #pred ], LEX-COMPLETE +,
+            LOC [ CAT [ HEAD np-emphasis-head, SUBCAT <! !> ],
+                  CONT [ KEY #key, RELS <! #key & adj-rel &
+                           [ PRED #pred, ARG0 event & [ E no_tam, --PSV psv- ] ] !>,
+                         HCONS <! !> ] ] ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE non_capitalized+lower ] > ].
+
+;;; Institutional terms are common nouns. Their initial capital belongs
+;;; to the attributive lexeme in the term, never to an arbitrary AP.
+;;; The three surface endings exhaust the feminine singular and plural.
+inquiry-classifier-le := adj-non-prd-unflex-le &
+ [ --TERM-INFL agr-decl-type & [ DECL #decl, UNIAGR #agr,
+                                DEF-AGR #def, NODEF-AGR #strong ],
+   SYNSEM [ LKEYS [ KEYSORT anything, MCLASS pclass ],
+            LOC [ CONT.KEY.LBL #label,
+                  CAT.HEAD.MOD [ LEX +, LOC
+                    [ CAT.SPR.FIRST.LOC.CAT.HEAD.INFL [ NP-DECL #decl, UNIAGR #agr,
+                          DEF-AGR #def, NODEF-AGR #strong ],
+                      UNIAGR #agr, CONT [ KEY [ PRED "nominalization_rel", LBL #label ],
+                                         ALTKEY.PRED "_anfrage_n_rel" ] ] ] ] ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized+lower ] > ].
+
+;;; Transitive support verbs. The selected result determines the sense
+;;; for nehmen, including extraction and passivization.
+taking-pform := pform & [ --TAKING-PRED predsort ].
+receipt-pform := taking-pform & [ --TAKING-PRED "_nehmen_v_n-a-receipt-haben_rel" ].
+custodial-pform := taking-pform & [ --TAKING-PRED "_nehmen_v_n-a-custody-haben_rel" ].
+protective-pform := taking-pform & [ --TAKING-PRED "_nehmen_v_n-a-protection-haben_rel" ].
+surprise-pform := pform.
+safekeeping-pform := pform.
+
+;;; A mass reading can supply a bare complement in its own right.
+;;; This lexically selected PP keeps its result relation even then.
+mass-result-in-le := selected-bare-pp-le &
+ [ MORPH.LIST.FIRST.STEM < "in" >,
+   SYNSEM [ LOC.CAT.SUBCAT.LIST.FIRST.LOC
+             [ ADJUNCTION unmodified, CAT.SPR.FIRST.LOC.CAT.DROP-DET + ],
+            LKEYS [ --COMPAGR a-s-g, KEYREL _in_p_sel_rel ] ] ].
+
+exchange-condition-rel := prep-mod-rel & [ PRED "_gegen_p_exchange_rel" ].
+exchange-condition-le := pnc-le &
+ [ MORPH.LIST.FIRST.STEM < "gegen" >,
+   SYNSEM.LKEYS [ --COMPAGR a-s-g, KEYREL exchange-condition-rel ] ].
+
+;;; A bare N-bar with a passive participle. The participial relation
+;;; identifies its patient with the noun. Lexical selection of the base
+;;; is independent of whether it introduces a particle relation.
+participle-pnc-le := expanded-pnc-le &
+ [ --PNC-BASE #base,
+   SYNSEM [ LOC.CAT.SUBCAT.LIST.FIRST.LOC
+              [ --MOD-CUE.--PARTICIPLE-BASE #base,
+                CONT [ HOOK.INDEX #x, RELS.LIST.FIRST [ PRED parg_d_rel, ARG2 #x ] ] ],
+            LKEYS.--COMPAGR d-s-g ] ].
+
+confidential-pp-rel := prep-mod-rel & [ PRED "_hinter_p_confidential_rel" ].
+circumstance-pp-rel := prep-mod-rel & [ PRED "_bei_p_circumstance_rel" ].
+audience-pp-rel := prep-mod-rel & [ PRED "_vor_p_audience_rel" ].
+position-pp-rel := prep-mod-rel & [ PRED "_auf_p_position_rel" ].
+
+;;; Productive syntax, lexically selected nominal key. Structural
+;;; accusative permits an overt determiner as well as a mass reading.
+;;; These support predicates introduce no resultant state of
+;;; their nominal object. Retain perfect, passive and attributive uses.
+nehmen-auf-nominal-le := np-np-acc-pp-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE [ --STATE-OK -, --COP-OK - ] ] &
+ [ MORPH.LIST.FIRST.STEM < "nehm" >,
+   SYNSEM.LKEYS [ --COMPAGR a-s-g, --OCOMPFORM auf-pform, --OCOMPAGR a-n-g,
+                  --SUBJOPT -, --COMPOPT -, --OCOMPOPT -,
+                  KEYSORT situation, MCLASS vclass-irr ],
+   TOKENS.+LIST *native-trait-list* ].
+
+;;; In a measured use the selection lives on the nominal head so
+;;; that attributive modification cannot change the dimension.
+cash-scale := ontology.
+length-scale := ontology.
+portion-scale := ontology.
+loose-quantity-scale := ontology.
+;;; A compound adds EPs without changing the head selection.
+measured-referent-synsem := intr-det-ref-comp-noun-synsem-syn &
+ [ LOC.CAT.HEAD.--SPEC-SELECTION measure-spec-selection ].
+measured-referent-stem-synsem := measured-referent-synsem & common-noun-synsem-sem.
+measured-referent-compound-synsem := measured-referent-synsem & compound-noun-synsem.
+measured-referent-le := form-noun-flex & lexical-sign & nocomma-sign &
+ nom-reg-key-lex & reg-noun-morph-le & non-carg-noun-lex &
+ [ SYNSEM measured-referent-stem-synsem &
+   [ LKEYS [ --SUBJOPT -, KEYSORT abstract ], NONLOC undef-nonlocs_min, QUE <! !>,
+     LOC.CONT [ KEY std_nom_rel, HOOK.INDEX [ MASS-UNIT -, --DIRECT-PNC - ] ] ],
+   TOKENS.+LIST *native-trait-list* ].
+monetary-content-le := measured-referent-le &
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION cash-scale ].
+spatial-content-le := measured-referent-le &
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION length-scale ].
+abstract-portion-le := measured-referent-le &
+ [ SYNSEM.LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION portion-scale ].

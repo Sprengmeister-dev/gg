@@ -20,6 +20,30 @@ punct_class_tmr := token_class_tmt &
 [ +INPUT < [ +FORM ^[[:punct:]]+$ ] >,
   +OUTPUT < [ +CLASS non_alphanumeric ] > ].
 
+;; Preserve case before ordinary character folding. A token class
+;; supplies no lexeme. Its stem still has to belong to the paradigm.
+marked_person_class_tmr := token_class_tmt &
+[ +INPUT < [ +FORM ^[[:upper:]][[:lower:]]+[:*]innen[.,;:!?]?$ ] >,
+  +OUTPUT < [ +CLASS marked_person_string ] > ].
+
+plus_label_caps_tmr := token_class_tmt &
+[ +INPUT < [ +FORM ^[[:upper:]]{2,}[+][.,;:!?]?$ ] >,
+  +OUTPUT < [ +CLASS plus_label_upper ] > ].
+
+plus_label_title_tmr := token_class_tmt &
+[ +INPUT < [ +FORM ^[[:upper:]][[:lower:]]+[+][.,;:!?]?$ ] >,
+  +OUTPUT < [ +CLASS plus_label_title ] > ].
+
+mixed_service_class_tmr := token_class_tmt &
+[ +INPUT < [ +FORM ^WhatsApp[.,;:!?]?$ ] >,
+  +OUTPUT < [ +CLASS mixed_service_string ] > ].
+
+;;; A known abbreviation followed by a possible nominal ending
+;;; needs a real paradigm, not the mixed-case brand-name fallback.
+inflected_initialism_class_tmr := token_class_tmt &
+[ +INPUT < [ +FORM ^(?:LED|[PL]KW)(?:s|n|e[nrs]?)[.,;:!?]?$ ] >,
+  +OUTPUT < [ +CLASS inflected_initialism_string ] > ].
+
 alphabetic_class_tmr := token_class_tmt &
 [ +INPUT < [ +FORM ^[[:alpha:]]+$ ] >,
   +OUTPUT < [ +CLASS alphabetic ] > ].
@@ -111,6 +135,26 @@ strict_case_two_word_dateline_tmr := token_case_tmt &
   +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
               +ID #id, +FROM #from, +TO #to ] >,
   +POSITION "^<C1, C1<C2, C2<C3, C3<I1, O1@I1" ].
+
+;;; A parenthesized place qualifier or wire service can intervene.
+;;; Only the syntactic rule can license the actual place and report.
+strict_case_qualified_origin_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[[:upper:]][[:alpha:]]+$ ], [ +FORM "(" ],
+             [ +FORM ^([[:upper:]][[:alpha:]]+|dpa|dpa/[a-z]{2,3}|ots|epd|sid)$ ],
+             [ +FORM ")" ], [ +FORM ^[–—-]$ ] >,
+  +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "^<C1, C1<C2, C2<C3, C3<C4, C4<C5, C5<I1, O1@I1" ].
+
+strict_case_qualified_two_word_origin_tmr := token_case_tmt &
+[ +CONTEXT < [ +FORM ^[[:upper:]][[:alpha:]]+$ ], [ +FORM ^[[:upper:]][[:alpha:]]+$ ], [ +FORM "(" ],
+             [ +FORM ^([[:upper:]][[:alpha:]]+|dpa|dpa/[a-z]{2,3}|ots|epd|sid)$ ],
+             [ +FORM ")" ], [ +FORM ^[–—-]$ ] >,
+  +INPUT < [ +FORM ^[[:upper:]].*$, +CARG anti_string, +ID #id, +FROM #from, +TO #to ] >,
+  +OUTPUT < [ +CLASS [ +INITIAL +, +TAG-ONSET - ], +CARG non_string,
+              +ID #id, +FROM #from, +TO #to ] >,
+  +POSITION "^<C1, C1<C2, C2<C3, C3<C4, C4<C5, C5<C6, C6<I1, O1@I1" ].
 
 strict_case_report_initial_tmr := token_case_tmt &
 [ +CONTEXT < [ +FORM ":" ] >,

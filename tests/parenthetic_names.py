@@ -1,6 +1,9 @@
 """Case, delimiters, scope and reference of supplements to a nominal."""
 import re
 
+from coord_series import predicates
+from proper_names import named_arguments
+
 PAIRS = {
     'Peter (SPD) schläft.': [('Peter', 'SPD')],
     'Peter (ÖVP) schläft.': [('Peter', 'ÖVP')],
@@ -31,7 +34,24 @@ INITIALISMS = [
 ]
 BAD.extend(['RB Leipzig gewinnen.', 'Er spielt gegen rb Leipzig.', 'Er spielt gegen RB leipzig.',
             'Er spielt gegen RB Mann.', 'RB Peter gewinnt.', 'RB XYZ gewinnt.', 'RB Zzzzz gewinnt.'])
-SENTENCES = [*PAIRS, *BAD, *CONTROL, *INITIALISMS]
+# Both the ordinary dictionary arc and the additional first-name
+# candidate require access to the opening punctuation.
+FULL_NAMES = {
+    'Peter (Pia Walker) kommt.': ('Peter', 'Pia', 'Walker'),
+    'Peter (Michelle Yeoh) kommt.': ('Peter', 'Michelle', 'Yeoh'),
+    'Peter (Thomas Schubert) schläft.': ('Peter', 'Thomas', 'Schubert'),
+    'Der Mann (Max Müller) kommt.': ('_mann_n_rel', 'Max', 'Müller'),
+    'Er sieht Peter (Karl Schulz).': ('Peter', 'Karl', 'schulz'),  # lexical CARG
+    'Er hilft dem Mann (Max Müller).': ('_mann_n_rel', 'Max', 'Müller'),
+    'Sie hilft der Frau (Maria Schmidt).': ('_frau_n_rel', 'Maria', 'Schmidt'),
+    'Peter (Matt Gaetz) kommt.': ('Peter', 'Matt', 'Gaetz'),
+}
+BAD.extend(['Peter (Thomas Schubert schläft.', 'Peter Thomas Schubert) schläft.',
+            'Peter (Thomas Schubert) schlafen.', 'Peter (Thomas schubert) schläft.',
+            'Peter (thomas Schubert) schläft.', 'Er hilft den Mann (Thomas Schubert).',
+            'Er sieht Peter (Thomas Schubert)', 'Peter (Matt Gaetz schläft.'])
+POSSESSORS = ['Der Mann (Peters Vater) schläft.', 'Die Frau (Peters Mutter) kommt.']
+SENTENCES = [*PAIRS, *BAD, *CONTROL, *INITIALISMS, *FULL_NAMES, *POSSESSORS]
 
 
 def linked(row, person, name):
@@ -54,6 +74,27 @@ def check(rows):
             if not any('initialism-place-name' in row and 'compound_rel' in row
                        and 'np-to-det' not in row for row in readings):
                 yield f'{text} No independently licensed name.'
+            continue
+        if text in POSSESSORS:
+            if len(readings) != 1 or 'poss_rel' not in readings[0]:
+                yield f'{text} Expected one possessor with inflection inside punctuation.'
+            continue
+        if text in FULL_NAMES:
+            host, given, family = FULL_NAMES[text]
+            # Thomas can independently be the genitive of the stored
+            # surname Thoma. Count this potential possessor separately.
+            full = [row for row in readings if 'poss_rel' not in row]
+            owners = [row for row in readings if 'poss_rel' in row]
+            if len(full) != 1 or len(owners) > 1:
+                yield f'{text} Expected a unique full name.'
+            if owners and (given != 'Thomas' or 'Thoma' not in named_arguments(owners[0])):
+                yield f'{text} Unexpected possessive reading.'
+            for row in full:
+                names = named_arguments(row)
+                if (not linked(row, host, family) or given not in names or family not in names
+                        or not any(p['name'] == 'compound_rel' and p.get('ARG1') == names[family]
+                                   and p.get('ARG2') == names[given] for p in predicates(row))):
+                    yield f'{text} Expected a full personal name linked to its host.'
             continue
         pairs = PAIRS.get(text)
         if not pairs:

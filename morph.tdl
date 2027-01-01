@@ -1966,6 +1966,9 @@ productive-nclass := nclass & [ --JOIN-AFTER - ].
 
 n-form-class := n-or-a-class & [lr_inflected +] .
 
+;;; Only the two overt word-internal separators realize this paradigm.
+nclass-marked-person := productive-nclass & [ U -, UNIAGR c-p-g ].
+
 nclass-generic := productive-nclass & [U -].
 
 nclass-sg-1 := nclass-m_n & [UNIAGR c-n-mn].
@@ -2344,3 +2347,8 @@ nclass-korpus := nclass-full-form & [ --BASE-AGR c-s-n ].
 ;;; paths even when the phonological shape would permit them.
 nclass-invariant-f-sg := nclass-7+9+10 & nclass_-u &
  [ UNIAGR c-s-f, U - ].
+
+;;; Initialisms with optional -s in the genitive and the plural.
+;;; Both zero-marked numbers stay available to external agreement.
+nclass-vehicle-initialism := nclass-full-form & nclass-gen-pl-s &
+ [ --BASE-AGR c-n-m, --S-UNIT - ].

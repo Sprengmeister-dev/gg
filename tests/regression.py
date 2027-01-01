@@ -70,6 +70,8 @@ import recovered_nominals
 import pronominal_prepositions
 import relative_heads
 import report_datelines
+import road_references
+import postinitial
 import shared_extraction
 import rate_phrases
 import adjective_compounds
@@ -101,6 +103,7 @@ import bare_singular
 import pnc
 import coverage_constructions
 import verb_scores
+import match_minutes
 import paradigm_audit
 import abstract_case
 import abstract_nouns
@@ -144,6 +147,9 @@ import age_supplements
 import headings
 import dash_adjuncts
 import focus_particles
+import np_emphasis
+import selected_results
+import institutional_terms
 import asking
 import asking_attachment
 import attachment_roots
@@ -156,6 +162,21 @@ import comparatives
 import degree_judge
 import lexical_expansion
 import lexical_residual
+import numeric_words
+import verb_stems
+import measure_dimensions
+import support_frames
+import role_adjuncts
+import exposure_states
+import nominal_joins
+import bare_scales
+import vehicle_initials
+import paired_modifiers
+import service_names
+import space_separators
+import marked_plurals
+import participle_inserts
+import participial_pp
 import compounds
 import coord_ellipsis
 import coord_series
@@ -294,6 +315,7 @@ def main():
     errors.extend(coverage_constructions.check(parse(args.ace, args.image, coverage_constructions.SENTENCES, trees=True)))
     errors.extend(paradigm_audit.check())
     errors.extend(verb_scores.check(parse(args.ace, args.image, verb_scores.SENTENCES, trees=True)))
+    errors.extend(match_minutes.run(parse, args.ace, args.image))
     errors.extend(shared_compounds.run(parse, args.ace, args.image))
     errors.extend(quantity_bounds.check(parse(args.ace, args.image, quantity_bounds.SENTENCES, trees=True)))
     errors.extend(question_arguments.check(parse(args.ace, args.image, question_arguments.SENTENCES, trees=True)))
@@ -363,6 +385,8 @@ def main():
     errors.extend(pronominal_prepositions.run(parse, args.ace, args.image))
     errors.extend(relative_heads.run(parse, args.ace, args.image))
     errors.extend(report_datelines.run(parse, args.ace, args.image))
+    errors.extend(road_references.run(parse, args.ace, args.image))
+    errors.extend(postinitial.run(parse, args.ace, args.image))
     errors.extend(shared_extraction.run(parse, args.ace, args.image))
     errors.extend(rate_phrases.run(parse, args.ace, args.image))
     errors.extend(adjective_compounds.run(parse, args.ace, args.image))
@@ -410,10 +434,28 @@ def main():
     errors.extend(age_supplements.check(parse(args.ace, args.image, age_supplements.SENTENCES, trees=True)))
     errors.extend(headings.check(parse(args.ace, args.image, headings.SENTENCES, trees=True)))
     errors.extend(dash_adjuncts.check(parse(args.ace, args.image, dash_adjuncts.SENTENCES, trees=True)))
+    errors.extend(institutional_terms.run(parse, args.ace, args.image))
+    errors.extend(selected_results.run(parse, args.ace, args.image))
+    errors.extend(np_emphasis.run(parse, args.ace, args.image))
     errors.extend(focus_particles.check(parse(args.ace, args.image, focus_particles.SENTENCES, trees=True)))
     errors.extend(titled_people.check(parse(args.ace, args.image, titled_people.SENTENCES, trees=True)))
     errors.extend(proper_names.check(parse(args.ace, args.image, proper_names.SENTENCES, trees=True)))
     errors.extend(bare_singular.check(parse(args.ace, args.image, bare_singular.SENTENCES)))
+    errors.extend(participial_pp.run(parse, args.ace, args.image))
+    errors.extend(participle_inserts.run(parse, args.ace, args.image))
+    errors.extend(marked_plurals.run(parse, args.ace, args.image))
+    errors.extend(space_separators.run(parse, args.ace, args.image))
+    errors.extend(service_names.run(parse, args.ace, args.image))
+    errors.extend(paired_modifiers.run(parse, args.ace, args.image))
+    errors.extend(vehicle_initials.run(parse, args.ace, args.image))
+    errors.extend(bare_scales.run(parse, args.ace, args.image))
+    errors.extend(nominal_joins.run(parse, args.ace, args.image))
+    errors.extend(exposure_states.run(parse, args.ace, args.image))
+    errors.extend(role_adjuncts.run(parse, args.ace, args.image))
+    errors.extend(support_frames.run(parse, args.ace, args.image))
+    errors.extend(measure_dimensions.run(parse, args.ace, args.image))
+    errors.extend(verb_stems.run(parse, args.ace, args.image))
+    errors.extend(numeric_words.run(parse, args.ace, args.image))
     errors.extend(lexical_residual.check(parse(args.ace, args.image, lexical_residual.SENTENCES, trees=True)))
     errors.extend(lexical_expansion.check(parse(args.ace, args.image, lexical_expansion.SENTENCES, trees=True)))
     errors.extend(degree_judge.check(parse(args.ace, args.image, degree_judge.SENTENCES, trees=True)))
@@ -442,6 +484,7 @@ def main():
     print(f"Passed {len(bare_pairs.SENTENCES)} bare coordination contrasts.")
     print(f"Passed {len(coverage_constructions.SENTENCES)} PP, currency and weak verb contrasts.")
     print(f"Passed {len(verb_scores.SENTENCES)} valence, irregular form and score probes.")
+    print(f"Passed {len(match_minutes.SENTENCES)} match clock probes.")
     print(f"Passed {len(shared_compounds.SENTENCES)} shared compound cases.")
     print(f"Passed {len(quantity_bounds.SENTENCES)} quantity bound cases.")
     print(f"Passed {len(question_arguments.SENTENCES)} embedded question cases.")
@@ -505,6 +548,8 @@ def main():
     print(f"Passed {len(pronominal_prepositions.SENTENCES)} pronominal prepositions cases.")
     print(f"Passed {len(relative_heads.SENTENCES)} relative heads cases.")
     print(f"Passed {len(report_datelines.SENTENCES)} report datelines cases.")
+    print(f"Passed {len(road_references.SENTENCES)} road reference cases.")
+    print(f"Passed {len(postinitial.SENTENCES)} postinitial connector cases.")
     print(f"Passed {len(shared_extraction.SENTENCES)} shared extraction cases.")
     print(f"Passed {len(rate_phrases.SENTENCES)} rate phrases cases.")
     print(f"Passed {len(adjective_compounds.SENTENCES)} compound properties cases.")
@@ -556,10 +601,28 @@ def main():
     print(f"Passed {len(age_supplements.SENTENCES)} parenthesized age cases.")
     print(f"Passed {len(headings.SENTENCES)} direction and report source cases.")
     print(f"Passed {len(dash_adjuncts.SENTENCES)} dash coordination and adjunct cases.")
+    print(f"Passed {len(institutional_terms.SENTENCES)} institutional terms cases.")
+    print(f"Passed {len(selected_results.SENTENCES)} selected results cases.")
+    print(f"Passed {len(np_emphasis.SENTENCES)} adnominal emphasis cases.")
     print(f"Passed {len(focus_particles.SENTENCES)} focus particle and connector cases.")
     print(f"Passed {len(titled_people.SENTENCES)} title and name cases.")
     print(f"Passed {len(proper_names.SENTENCES)} proper name cases.")
     print(f"Passed {len(bare_singular.SENTENCES)} bare singular cases.")
+    print(f'Passed {len(participial_pp.SENTENCES)} participial PP cases.')
+    print(f'Passed {len(participle_inserts.SENTENCES)} participial insert cases.')
+    print(f'Passed {len(marked_plurals.SENTENCES)} inclusive roles cases.')
+    print(f'Passed {len(space_separators.SENTENCES)} space separators cases.')
+    print(f'Passed {len(service_names.SENTENCES)} service names cases.')
+    print(f'Passed {len(paired_modifiers.SENTENCES)} paired modifiers cases.')
+    print(f'Passed {len(vehicle_initials.SENTENCES)} vehicle initials cases.')
+    print(f'Passed {len(bare_scales.SENTENCES)} bare scales cases.')
+    print(f'Passed {len(nominal_joins.SENTENCES)} nominal joins cases.')
+    print(f'Passed {len(exposure_states.SENTENCES)} exposure states cases.')
+    print(f'Passed {len(role_adjuncts.SENTENCES)} role adjuncts cases.')
+    print(f'Passed {len(support_frames.SENTENCES)} support frames cases.')
+    print(f'Passed {len(measure_dimensions.SENTENCES)} measure dimensions cases.')
+    print(f'Passed {len(verb_stems.SENTENCES)} verbal stem and frame cases.')
+    print(f'Passed {len(numeric_words.SENTENCES)} numerical word cases.')
     print(f'Passed {len(lexical_residual.SENTENCES)} lexical, agreement and particle order cases.')
     print(f'Passed {len(asking_attachment.SENTENCES)} PP attachment and passive cases.')
     print(f'Passed {len(attachment_roots.SENTENCES)} PP attachment and relative clause cases.')

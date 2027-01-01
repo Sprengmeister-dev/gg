@@ -329,3 +329,14 @@ focus-reason-allein := reason-focus-le &
  [ MORPH.LIST.FIRST.STEM < "allein" >,
    SYNSEM.LKEYS [ KEYREL "_allein_a_focus_rel", MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
+
+;;; Adnominal uses. Preposed scalar selbst retains a scope handle.
+selbst-emphasis := np-emphasis-le &
+ [ MORPH.LIST.FIRST.STEM < "selbst" >,
+   SYNSEM.LKEYS.KEYREL "_selbst_a_intens_rel" ].
+selber-emphasis := np-emphasis-le &
+ [ MORPH.LIST.FIRST.STEM < "selber" >,
+   SYNSEM.LKEYS.KEYREL "_selber_a_intens_rel" ].
+allein-exclusive := np-emphasis-le &
+ [ MORPH.LIST.FIRST.STEM < "allein" >,
+   SYNSEM.LKEYS.KEYREL "_allein_a_excl_rel" ].

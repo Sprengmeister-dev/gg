@@ -13,6 +13,17 @@ from lexical_coverage import measure
 from news_coverage import SENTENCE_ROOTS, development_sample
 
 PATTERNS = {
+    'postinitial': r'\S (?:aber|jedoch|hingegen|allerdings|freilich|indes) ',
+    'road_numbers': r'\b(?:A|BAB|B|E|L|K) [1-9][0-9]{0,2}[a-z]?\b',
+    'insertions': r'\w, [^,;:]+(?:iert|t|en), ',
+    'marked_persons': r'[:*]innen',
+    'special_spaces': r'[\u00a0\u1680\u2000-\u200a\u202f\u205f\u3000\ufeff]',
+    'paired_adjectives': r'\b[A-Za-zÄÖÜäöüß][a-zäöüß]+-[a-zäöüß]+e[nsmr]?\b',
+    'bracketed_names': r'\([A-ZÄÖÜ][^\W\d_]*(?:-[A-ZÄÖÜ][^\W\d_]*)? [A-ZÄÖÜ][^()\n]*\)',
+    'passive_questions': r'(?:\?[“”»«"], |[Oo]b\b[^,]*, )(?:wird|wurde|werden|wurden)\b|\b(?:wird|wurde|werden|wurden)\b[^,]+, (?:ob|w\w+)\b',
+    'emphasis': r'\b(?:selbst|selber|allein)\b',
+    'numeric_words': r'\b[0-9]+(?:er(?:n?\b|[- ]Jahren?\b)|-[a-zäöüßJ]+e[nsmr]?\b)',
+    'participial_pp': r'\b(?:[Hh]inter|[Mm]it|[Bb]ei|[Vv]or|[Aa]uf) [a-zäöüß]+(?:t|en)e[rm] [A-ZÄÖÜ]',
     'names': r'\b(?:Firma|Konzern|Unternehmen|Bank|Stiftung|Verein) [A-ZÄÖÜ]|\b[A-ZÄÖÜ]\w+ (?:GmbH|AG|KG)\b|\b(?:Deutsche[nrs]?|Vereinigte[nrs]?) [A-ZÄÖÜ]',
     'shared': r'\w- (?:und|oder|sowie|bzw\.) ',
     'comparison': r'\b(?:mehr|weniger|\w+er) als\b',
@@ -55,10 +66,11 @@ def main():
     parser.add_argument('--ace', default='ace')
     parser.add_argument('--workers', type=int, default=2)
     parser.add_argument('--per-status', type=int, default=20)
-    parser.set_defaults(timeout=14, memory=900)
+    parser.add_argument('--memory', type=int, default=900, help='MiB per ACE process')
+    parser.set_defaults(timeout=14)
     args = parser.parse_args()
-    if min(args.workers, args.per_status) < 1:
-        parser.error('Workers and per-status must be positive')
+    if min(args.workers, args.per_status, args.memory) < 1:
+        parser.error('Workers, per-status and memory must be positive')
     rows = development_sample(args.archive, SIZE)
     baseline = list(map(json.loads, args.baseline.read_text().splitlines()))
     cases = list(select(rows, baseline, args.families, args.per_status))

@@ -9,19 +9,39 @@ from pathlib import Path
 import regression as gg
 
 GROUPS = {
-    'numbers': (gg.digit_agreement, gg.clock_hours, gg.measure_content, gg.calendar_frames,
+    'wordforms': (gg.marked_plurals, gg.space_separators, gg.service_names,
+                  gg.company_labels, gg.paired_modifiers),
+    'roads': (gg.road_references, gg.multiword_places, gg.proper_names, gg.digit_agreement),
+    'postinitial': (gg.postinitial, gg.np_emphasis, gg.focus_particles, gg.adjunct_focus, gg.coord_root),
+    'report_marks': (gg.report_datelines, gg.match_minutes, gg.verb_scores, gg.age_supplements),
+    'mass': (gg.news_nominals, gg.abstract_nouns, gg.modified_pp, gg.genitive_projection),
+    'report_questions': (gg.asking, gg.asking_attachment, gg.quoted_messages,
+                         gg.attributed_turns, gg.question_arguments),
+    'results': (gg.participial_pp, gg.institutional_terms, gg.selected_results, gg.news_support, gg.pnc,
+                gg.news_combinations, gg.localized_gaps),
+    'focus': (gg.np_emphasis, gg.focus_particles, gg.adjunct_focus, gg.selected_predication),
+    'properties': (gg.lexical_properties, gg.attested_attributes),
+    'numeric_words': (gg.numeric_words, gg.lexical_residual, gg.age_supplements),
+    'inserts': (gg.participle_inserts, gg.result_participles, gg.secondary),
+    'verb_stems': (gg.verb_stems, gg.news_verbs, gg.lexical_perfect),
+    'numbers': (gg.measure_dimensions, gg.digit_agreement, gg.clock_hours, gg.measure_content, gg.calendar_frames,
                 gg.number_allomorphy),
     'distances': (gg.spatial_distance, gg.temporal_distance, gg.traversed_distance),
     'genitive': (gg.genitive_projection, gg.proper_names, gg.genitive_numbers,
                  gg.partitives, gg.quantity_scope, gg.quantity_bounds, gg.infinitive_arguments),
     'prepositions': (gg.relational_prepositions, gg.questions, gg.bare_pairs),
-    'people': (gg.name_pairs, gg.news_combinations, gg.titled_people, gg.news_persons,
+    'people': (gg.parenthetic_names, gg.name_pairs, gg.news_combinations, gg.titled_people, gg.news_persons,
                gg.family_names, gg.corroborated_places, gg.proper_names),
     'articles': (gg.plural_articles, gg.shared_articles, gg.nominal_alternatives),
     'homographs': (gg.appellative_names, gg.reviewed_nouns),
     'names': (gg.company_labels, gg.postnominal, gg.declined_names,
               gg.news_organizations, gg.proper_names, gg.nominal_heads,
               gg.age_supplements, gg.work_titles),
+    'roles': (gg.role_adjuncts, gg.predicate_roles, gg.selected_predication, gg.comparatives,
+              gg.degree_standards, gg.secondary, gg.pnc, gg.predicate_boundaries),
+    'scales': (gg.bare_scales, gg.exposure_states, gg.nominal_joins, gg.vehicle_initials,
+               gg.scalar_nouns, gg.bare_readings),
+    'ellipsis': (gg.nominal_support, gg.coord_ellipsis, gg.hoehle),
     'shared': (gg.shared_compounds, gg.compound_boundaries, gg.news_compounds),
     'content': (gg.nominal_clauses, gg.content_anchors, gg.question_arguments,
                 gg.infinitive_arguments, gg.nominal_heads, gg.relative_heads),
@@ -41,6 +61,8 @@ def main():
     suites = list(dict.fromkeys(suite for name in args.groups for suite in GROUPS[name]))
 
     def check(suite):
+        if suite is gg.coord_root:
+            return list(suite.check(gg.parse, args.ace, args.image))
         if hasattr(suite, 'run'):
             return list(suite.run(gg.parse, args.ace, args.image))
         rows = gg.parse(args.ace, args.image, suite.SENTENCES, trees=True)

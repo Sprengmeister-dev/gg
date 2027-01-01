@@ -24,9 +24,38 @@ euro_symbol_tmr := one_one_form_tmt &
 
 ;;; Keep the value in PRED. Regular adjectival inflection controls agreement.
 duration_tmr := one_one_tmt &
-[ +INPUT < [ +FORM ^([1-9][0-9]*)-?(jährig|monatig|tägig|stündig|minütig|wöchig|prozentig)(e[nsmr]?)$, +CLASS non_ne, +CARG #v ] >,
+[ +INPUT < [ +FORM ^([1-9][0-9]*)-?(jährig|monatig|tägig|stündig|minütig|wöchig|prozentig|fach)(e[nsmr]?)$, +CLASS non_ne, +CARG #v ] >,
   +OUTPUT < [ +FORM "ziffernadjektiv${I1:+FORM:3}", +CLASS numeric_adjective,
               +TRAIT native_trait, +PRED "_${I1:+FORM:1}-${I1:+FORM:2}_a_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+;;; Compounds with numeral and base require an overt hyphen.
+numeric_compound_adjective_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^([1-9][0-9]*)-(köpfig|geschossig|stöckig|seitig|stellig|teilig|malig|jährlich|zeilig|silbig|türig|farbig|spurig|sitzig|eckig|gängig|sprachig|bändig|stufig|stündlich|wöchentlich|minütlich|monatlich|täglich)(e[nsmr]?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "ziffernadjektiv${I1:+FORM:3}", +CLASS numeric_adjective,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}-${I1:+FORM:2}_a_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+;;; A substantivized age has adjectival declension.
+age_noun_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^([1-9][0-9]*)-Jährig(e[nsmr]?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "Altersangabeadj${I1:+FORM:2}", +CLASS numeric_age_noun,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}-jährig_n_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+;;; The spaced and hyphenated decade forms share the inflection of Jahr.
+;;; Consume both tokens only if the second is the overt plural head.
+decade_head_tmr := two_one_tmt &
+[ +INPUT < [ +FORM ^((?:[1-9][0-9])?[0-9]0)er$, +CLASS non_ne, +CARG #v ],
+           [ +FORM ^Jahr(en?)$, +CLASS non_ne ] >,
+  +OUTPUT < [ +FORM "Dekadenjahr${I2:+FORM:1}", +CLASS numeric_decade,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}er-jahre_n_rel",
+              +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
+
+decade_compound_tmr := one_one_tmt &
+[ +INPUT < [ +FORM ^((?:[1-9][0-9])?[0-9]0)er-Jahr(en?)$, +CLASS non_ne, +CARG #v ] >,
+  +OUTPUT < [ +FORM "Dekadenjahr${I1:+FORM:2}", +CLASS numeric_decade,
+              +TRAIT native_trait, +PRED "_${I1:+FORM:1}er-jahre_n_rel",
               +CARG #v, +TNT null_tnt, +STAG null_tnt ] > ].
 
 ;;; An issue reference requires an immediately preceding publication
@@ -350,6 +379,39 @@ currency_measure_ne_tmr := one_two_tmt &
 ;;; be a measure NP, not an identifier.  in all-caps strings, `PRE-1980' would
 ;;; be mis-analyzed too.  i am not really sure what to do about these.
 ;;;                                                            (24-sep-08; oe)
+
+;;; A spaced road designation is a single name, not an arbitrary
+;;; sequence of a capital and a number. Keep the original token path.
+road_number_tmr := token_mapping_rule &
+ [ +CONTEXT < [ +FORM ^(A|BAB|B|E|L|K)$, +CLASS non_ne, +ID [ LIST #first, LAST #mid ],
+                +FROM #from, +PRED #p, +CARG #c ],
+              [ +FORM ^([1-9][0-9]{0,2}[a-z]?)$, +ID [ LIST #mid, LAST #last ], +TO #to ] >,
+   +OUTPUT < [ +FORM "${C1:+FORM:1} ${C2:+FORM:1}", +TRAIT generic_trait, +CLASS route_ref_ne,
+               +PRED #p, +CARG #c, +ID [ LIST #first, LAST #last ],
+               +FROM #from, +TO #to, +TNT null_tnt, +STAG null_tnt ] >,
+   +POSITION "C1<C2, O1@C1, O1@C2" ].
+
+;;; After the explicit matching classifier the name may be used
+;;; as a close apposition. Elsewhere the full article is required.
+road_label_motorway_tmr := road_label_tmt &
+ [ +CONTEXT < [ +FORM ^(Autobahn|Bundesautobahn)$ ],
+              [ +FORM ^((?:A|BAB)[ ][1-9][0-9]{0,2}[a-z]?)$ ] > ].
+
+road_label_federal_tmr := road_label_tmt &
+ [ +CONTEXT < [ +FORM ^Bundesstraße$ ],
+              [ +FORM ^(B[ ][1-9][0-9]{0,2}[a-z]?)$ ] > ].
+
+road_label_state_tmr := road_label_tmt &
+ [ +CONTEXT < [ +FORM ^Landesstraße$ ],
+              [ +FORM ^(L[ ][1-9][0-9]{0,2}[a-z]?)$ ] > ].
+
+road_label_county_tmr := road_label_tmt &
+ [ +CONTEXT < [ +FORM ^Kreisstraße$ ],
+              [ +FORM ^(K[ ][1-9][0-9]{0,2}[a-z]?)$ ] > ].
+
+road_label_european_tmr := road_label_tmt &
+ [ +CONTEXT < [ +FORM ^Europastraße$ ],
+              [ +FORM ^(E[ ][1-9][0-9]{0,2}[a-z]?)$ ] > ].
 
 ;;
 ;; (at least) one or more letters, followed by digits, e.g. |ABC123DEF|

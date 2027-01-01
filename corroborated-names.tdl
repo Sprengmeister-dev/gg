@@ -198,6 +198,11 @@ confirmed-place-aichstetten := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Aichstetten" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-aigen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Aigen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Aigen" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-aigle := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Aigle" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Aigle" ],
@@ -331,6 +336,11 @@ confirmed-place-allhaming := proper-noun-le &
 confirmed-place-allhartsberg := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Allhartsberg" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Allhartsberg" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-allmersbach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Allmersbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Allmersbach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-allschwil := proper-noun-le &
@@ -716,6 +726,11 @@ confirmed-place-aschheim := proper-noun-le &
 confirmed-place-aspach := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Aspach" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Aspach" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-asparn := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Asparn" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Asparn" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-asperhofen := proper-noun-le &
@@ -1543,9 +1558,19 @@ confirmed-place-brahmenau := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Brahmenau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-bramberg := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Bramberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Bramberg" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-brandenberg := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Brandenberg" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Brandenberg" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-braunau := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Braunau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Braunau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-family-braverman := proper-noun-name-le &
@@ -2423,6 +2448,11 @@ confirmed-place-dietmannsried := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Dietmannsried" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-dießen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Dießen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Dießen" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-family-dimitrakopoulos := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "Dimitrakopoulos" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Dimitrakopoulos" ],
@@ -3178,6 +3208,11 @@ confirmed-place-emmering := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Emmering" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-emmersdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Emmersdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Emmersdorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-emmetten := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Emmetten" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Emmetten" ],
@@ -3221,6 +3256,11 @@ confirmed-place-ensdorf := proper-noun-le &
 confirmed-place-entlebuch := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Entlebuch" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Entlebuch" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-enzersdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Enzersdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Enzersdorf" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-enzersfeld := proper-noun-le &
@@ -3413,6 +3453,11 @@ confirmed-place-euratsfeld := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Euratsfeld" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-eutingen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Eutingen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Eutingen" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-family-evenepoel := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "Evenepoel" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Evenepoel" ],
@@ -3591,6 +3636,11 @@ confirmed-place-flaach := proper-noun-le &
 confirmed-place-flachau := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Flachau" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Flachau" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-fladnitz := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Fladnitz" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Fladnitz" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-flamatt := proper-noun-le &
@@ -3836,6 +3886,11 @@ confirmed-place-fuldabrück := proper-noun-le &
 confirmed-place-fulpmes := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fulpmes" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Fulpmes" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-fuschl := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Fuschl" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Fuschl" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-fußach := proper-noun-le &
@@ -4196,6 +4251,11 @@ confirmed-family-glosemeyer := proper-noun-name-le &
 confirmed-place-glött := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Glött" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Glött" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-gmund := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Gmund" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Gmund" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-gmunden := proper-noun-le &
@@ -4613,6 +4673,11 @@ confirmed-family-grönborg := proper-noun-name-le &
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Grönborg" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-grünau := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Grünau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Grünau" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-grünburg := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Grünburg" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Grünburg" ],
@@ -4743,6 +4808,11 @@ confirmed-place-gönnheim := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Gönnheim" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-göpfritz := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Göpfritz" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Göpfritz" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-göritz := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Göritz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Göritz" ],
@@ -4771,6 +4841,11 @@ confirmed-place-göschwitz := proper-noun-le &
 confirmed-place-gössendorf := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gössendorf" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Gössendorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-göstling := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Göstling" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Göstling" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-götzis := proper-noun-le &
@@ -5023,6 +5098,16 @@ confirmed-place-haseldorf := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Haseldorf" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-family-haseloff := proper-noun-name-le &
+ [ MORPH.LIST.FIRST.STEM < "Haseloff" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Haseloff" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-haslau := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Haslau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Haslau" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-hasle := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hasle" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hasle" ],
@@ -5248,6 +5333,11 @@ confirmed-place-hengersberg := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hengersberg" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-henndorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Henndorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Henndorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-hennweiler := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hennweiler" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hennweiler" ],
@@ -5306,6 +5396,11 @@ confirmed-place-herrmannsacker := proper-noun-le &
 confirmed-place-herrnbaumgarten := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Herrnbaumgarten" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Herrnbaumgarten" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-herrsching := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Herrsching" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Herrsching" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-family-hersche := proper-noun-name-le &
@@ -5623,6 +5718,11 @@ confirmed-place-hollenbach := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hollenbach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-hollersbach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Hollersbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hollersbach" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-hollnseth := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hollnseth" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Hollnseth" ],
@@ -5756,6 +5856,11 @@ confirmed-place-häuslingen := proper-noun-le &
 confirmed-place-höchberg := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Höchberg" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Höchberg" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-höchstädt := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Höchstädt" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Höchstädt" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-höflein := proper-noun-le &
@@ -6518,6 +6623,11 @@ confirmed-place-kellenhusen := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kellenhusen" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-kematen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kematen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kematen" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-kemnitz := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kemnitz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kemnitz" ],
@@ -6541,6 +6651,11 @@ confirmed-place-kerspleben := proper-noun-le &
 confirmed-place-kessin := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kessin" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kessin" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-keutschach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Keutschach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Keutschach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-kiebitzreihe := proper-noun-le &
@@ -6661,6 +6776,11 @@ confirmed-family-kirilenko := proper-noun-name-le &
 confirmed-place-kirkel := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kirkel" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kirkel" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-kirnberg := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kirnberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kirnberg" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-family-kishida := proper-noun-name-le &
@@ -6818,6 +6938,11 @@ confirmed-family-kontaveit := proper-noun-name-le &
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Kontaveit" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-kopfing := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kopfing" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kopfing" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-koppl := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Koppl" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Koppl" ],
@@ -6866,6 +6991,11 @@ confirmed-place-krattigen := proper-noun-le &
 confirmed-place-kratzeburg := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kratzeburg" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kratzeburg" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-kraubath := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Kraubath" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Kraubath" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-family-krejcikova := proper-noun-name-le &
@@ -7748,6 +7878,11 @@ confirmed-place-loffenau := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Loffenau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-loipersdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Loipersdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Loipersdorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-lommis := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Lommis" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Lommis" ],
@@ -7813,6 +7948,11 @@ confirmed-place-ludesch := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ludesch" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-luftenberg := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Luftenberg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Luftenberg" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-lugano := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Lugano" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Lugano" ],
@@ -7841,6 +7981,11 @@ confirmed-family-lukebakio := proper-noun-name-le &
 confirmed-family-lungescu := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "Lungescu" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Lungescu" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-lunz := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Lunz" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Lunz" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-luterbach := proper-noun-le &
@@ -8133,6 +8278,11 @@ confirmed-family-matarazzo := proper-noun-name-le &
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Matarazzo" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-matrei := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Matrei" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Matrei" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-family-matsuno := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "Matsuno" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Matsuno" ],
@@ -8363,6 +8513,11 @@ confirmed-place-metterich := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Metterich" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-mettersdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mettersdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mettersdorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-mettingen := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mettingen" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mettingen" ],
@@ -8488,9 +8643,19 @@ confirmed-place-mittelneufnach := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mittelneufnach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-mitterdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mitterdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mitterdorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-mitterfels := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mitterfels" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mitterfels" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-mitterkirchen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mitterkirchen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mitterkirchen" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-mittersill := proper-noun-le &
@@ -8718,6 +8883,11 @@ confirmed-place-muri := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Muri" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-murnau := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Murnau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Murnau" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-musau := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Musau" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Musau" ],
@@ -8791,6 +8961,11 @@ confirmed-place-mönkebude := proper-noun-le &
 confirmed-place-mönsheim := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mönsheim" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mönsheim" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-mörbisch := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Mörbisch" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Mörbisch" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-mörigen := proper-noun-le &
@@ -9166,6 +9341,11 @@ confirmed-place-neuried := proper-noun-le &
 confirmed-place-neusiedl := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Neusiedl" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Neusiedl" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-neustift := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Neustift" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Neustift" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-neutal := proper-noun-le &
@@ -9703,6 +9883,11 @@ confirmed-place-obertraun := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Obertraun" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-obertrum := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Obertrum" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Obertrum" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-oberuzwil := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Oberuzwil" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Oberuzwil" ],
@@ -9931,6 +10116,11 @@ confirmed-place-ostermundigen := proper-noun-le &
 confirmed-place-ottendorf := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ottendorf" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ottendorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-ottenhöfen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Ottenhöfen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Ottenhöfen" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-ottenschlag := proper-noun-le &
@@ -10323,6 +10513,11 @@ confirmed-place-pobershau := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Pobershau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-podersdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Podersdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Podersdorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-family-podolyak := proper-noun-name-le &
  [ MORPH.LIST.FIRST.STEM < "Podolyak" >,
    SYNSEM.LKEYS [ KEYAGR c-s-g, KEYSORT human, KEYTAG "Podolyak" ],
@@ -10528,9 +10723,19 @@ confirmed-place-pulkau := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Pulkau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-pullach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Pullach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Pullach" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-pullenreuth := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Pullenreuth" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Pullenreuth" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-purbach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Purbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Purbach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-purgstall := proper-noun-le &
@@ -10571,6 +10776,11 @@ confirmed-place-pöcking := proper-noun-le &
 confirmed-place-pöllwitz := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Pöllwitz" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Pöllwitz" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-pörtschach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Pörtschach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Pörtschach" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-pöttelsdorf := proper-noun-le &
@@ -10958,6 +11168,11 @@ confirmed-place-renens := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Renens" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-rennweg := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Rennweg" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Rennweg" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-renthendorf := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Renthendorf" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Renthendorf" ],
@@ -11176,6 +11391,11 @@ confirmed-place-rorschach := proper-noun-le &
 confirmed-place-rosdorf := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Rosdorf" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Rosdorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-rosenau := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Rosenau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Rosenau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-rossau := proper-noun-le &
@@ -11403,6 +11623,11 @@ confirmed-place-saalburg := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Saalburg" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-saalfelden := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Saalfelden" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Saalfelden" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-saarhölzbach := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Saarhölzbach" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Saarhölzbach" ],
@@ -11613,6 +11838,11 @@ confirmed-place-scheeßel := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Scheeßel" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-scheffau := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Scheffau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Scheffau" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-scheiblingkirchen := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Scheiblingkirchen" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Scheiblingkirchen" ],
@@ -11763,6 +11993,11 @@ confirmed-place-schnepfau := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schnepfau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-schonach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schonach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schonach" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-schopfloch := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schopfloch" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schopfloch" ],
@@ -11836,6 +12071,11 @@ confirmed-place-schwanenstadt := proper-noun-le &
 confirmed-place-schwanewede := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schwanewede" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schwanewede" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-schwarzau := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Schwarzau" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Schwarzau" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-schwarzburg := proper-noun-le &
@@ -12218,6 +12458,11 @@ confirmed-place-siegenburg := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Siegenburg" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-siegendorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Siegendorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Siegendorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-sieghartskirchen := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sieghartskirchen" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Sieghartskirchen" ],
@@ -12473,6 +12718,11 @@ confirmed-place-stadensen := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stadensen" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-stadl := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Stadl" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stadl" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-stadtlauringen := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stadtlauringen" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stadtlauringen" ],
@@ -12551,6 +12801,11 @@ confirmed-place-steffisburg := proper-noun-le &
 confirmed-place-stegersbach := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stegersbach" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stegersbach" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-steinakirchen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Steinakirchen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Steinakirchen" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-steinbergkirche := proper-noun-le &
@@ -12653,6 +12908,11 @@ confirmed-place-straden := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Straden" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-strasshof := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Strasshof" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Strasshof" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-straußfurt := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Straußfurt" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Straußfurt" ],
@@ -12696,6 +12956,11 @@ confirmed-place-stöckelsberg := proper-noun-le &
 confirmed-place-stössing := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stössing" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stössing" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-stötten := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Stötten" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Stötten" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-stöttera := proper-noun-le &
@@ -12806,6 +13071,11 @@ confirmed-place-tafers := proper-noun-le &
 confirmed-place-tainach := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Tainach" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Tainach" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-taiskirchen := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Taiskirchen" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Taiskirchen" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-tangstedt := proper-noun-le &
@@ -13151,6 +13421,11 @@ confirmed-place-tramelan := proper-noun-le &
 confirmed-place-trappenkamp := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Trappenkamp" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Trappenkamp" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-trautmannsdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Trautmannsdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Trautmannsdorf" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-trebesing := proper-noun-le &
@@ -13521,6 +13796,11 @@ confirmed-place-uttendorf := proper-noun-le &
 confirmed-place-uttenreuth := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Uttenreuth" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Uttenreuth" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-utting := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Utting" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Utting" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-uttwil := proper-noun-le &
@@ -14163,6 +14443,11 @@ confirmed-place-weisendorf := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Weisendorf" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-weissenbach := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Weissenbach" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Weissenbach" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-weitefeld := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Weitefeld" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Weitefeld" ],
@@ -14518,6 +14803,11 @@ confirmed-place-wilhermsdorf := proper-noun-le &
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wilhermsdorf" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
+confirmed-short-willendorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Willendorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Willendorf" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
 confirmed-place-willingen := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Willingen" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Willingen" ],
@@ -14546,6 +14836,11 @@ confirmed-place-wiltingen := proper-noun-le &
 confirmed-place-wimmis := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wimmis" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wimmis" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-wimpassing := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wimpassing" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wimpassing" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-wimsheim := proper-noun-le &
@@ -14696,6 +14991,11 @@ confirmed-place-wolfurt := proper-noun-le &
 confirmed-place-wolhusen := proper-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wolhusen" >,
    SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wolhusen" ],
+   TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
+
+confirmed-short-wolkersdorf := proper-noun-le &
+ [ MORPH.LIST.FIRST.STEM < "Wolkersdorf" >,
+   SYNSEM.LKEYS [ KEYAGR c-s-n, KEYSORT geo_location, KEYTAG "Wolkersdorf" ],
    TOKENS.+LIST < [ +TRAIT native_trait, +CLASS.+CASE capitalized ] > ].
 
 confirmed-place-wollbach := proper-noun-le &

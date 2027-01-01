@@ -4,7 +4,7 @@ from threading import Event
 import unittest
 from unittest.mock import patch
 
-from lexical_coverage import ordered_results
+from lexical_coverage import limit_reason, ordered_results
 from news_coverage import ResourceSummary, development_sample, split
 
 
@@ -27,6 +27,12 @@ class QueueTests(unittest.TestCase):
         with patch('news_coverage.corpus_rows', broken):
             with self.assertRaisesRegex(ValueError, 'truncated'):
                 development_sample(None, 1)
+
+    def test_limit_reason(self):
+        self.assertEqual(limit_reason('too much RAM'), 'memory')
+        self.assertEqual(limit_reason('taking too long'), 'timeout')
+        self.assertEqual(limit_reason('RAM limit\nout of time'), 'both')
+        self.assertIsNone(limit_reason('NOTE: 0 readings, RAM: 3000k'))
 
     def test_counters_and_overlapping_limits(self):
         summary = ResourceSummary()

@@ -270,16 +270,44 @@ gg-detached-frame := gg-independent-frame &
 ;;; An editorial dateline indicates the origin of a report. The place
 ;;; need not be the location of the reported event. Do not let an
 ;;; unknown capitalized word or an ordinary NP introduce a dateline.
-gg-news-dateline := gg-independent-frame &
+gg-wire-head := dummy-head & [ --WIRE string ].
+gg-news-agency-head := gg-wire-head & possib-sent-final-head.
+gg-news-agency-le := dummy-form &
+ [ SYNSEM [ LKEYS.MCLASS pclass, LOC [ CAT.HEAD gg-news-agency-head & [ --WIRE #n ],
+                          CONT [ RELS <! !>, HCONS <! !> ] ] ],
+   LR.LR_INFLECTED +,
+   MORPH.LIST.FIRST [ HEAD.MCLASS pclass, STEM < "_news_agency_" > ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS news_agency_ne, +CARG #n ] > ].
+
+gg-wire-marker-head := gg-wire-head.
+gg-wire-marker := binary-sign & collect-2-liszt &
+ [ LR lr-syntax_min, SYNSEM [ LOC.CAT.HEAD gg-wire-marker-head & [ --WIRE #n ],
+                              LEX -, PHRASE + ],
+   ARGS < [ SYNSEM.LOC.CAT.HEAD gg-news-agency-head & [ --WIRE #n ],
+            SIGNPUNCT [ LPUNCT no_punct_min, RPUNCT no_punct_min ], KEY-ARG + ],
+          [ SYNSEM.LOC.CAT.HEAD dash-head, SIGNPUNCT.RPUNCT dash_punct_min,
+            TOKENS.+LIST.FIRST.+CLASS.+REPORT-ONSET + ] > ].
+
+gg-dateline-frame := gg-independent-frame &
  [ ARGS < [ SYNSEM complete-ref-noun-synsem &
                [ LOC [ CAT.HEAD.CAS struc-nom & [ MORPH-CASE nom-val ],
                        CONT.KEY named_ep & [ --NAME-SOURCE native_trait,
                                              ARG0 #city & [ SORT geo_location ] ] ] ] ],
-          [ SYNSEM.LOC.CAT.HEAD dash-head, SIGNPUNCT.RPUNCT dash_punct_min,
-            TOKENS.+LIST.FIRST.+CLASS.+REPORT-ONSET + ],
+          [ SIGNPUNCT.RPUNCT dash_punct_min ],
           [ SYNSEM.LOC.CONT.HOOK [ INDEX #event, LTOP #h ] ] >,
-   C-CONT [ RELS <! [ PRED "dateline_rel", LBL #h, ARG0 event,
-                      ARG1 #event, ARG2 #city ] !>, HCONS <! !> ] ].
+   C-CONT [ RELS.LIST.FIRST [ PRED "dateline_rel", LBL #h, ARG0 event,
+                              ARG1 #event, ARG2 #city ], HCONS <! !> ] ].
+
+gg-news-dateline := gg-dateline-frame &
+ [ ARGS.REST.FIRST [ SYNSEM.LOC.CAT.HEAD dash-head,
+                     TOKENS.+LIST.FIRST.+CLASS.+REPORT-ONSET + ],
+   C-CONT.RELS <! [] !> ].
+
+gg-agency-dateline := gg-dateline-frame &
+ [ ARGS.REST.FIRST.SYNSEM.LOC.CAT.HEAD gg-wire-marker-head & [ --WIRE #name ],
+   C-CONT.RELS <! [ ARG0 #origin, LBL #h ],
+                  adj-carg-rel & [ PRED "wire_service_rel", CARG #name, LBL #h,
+                                   ARG0 event, ARG1 #origin ] !> ].
 
 ;;; In a title the event noun supplies a topic. The following clause
 ;;; retains its own valence, mood and local force. No implicit speaker.

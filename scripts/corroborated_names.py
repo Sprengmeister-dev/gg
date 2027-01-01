@@ -11,8 +11,12 @@ from pathlib import Path
 import re
 from zipfile import ZipFile
 
-from news_family_names import FAMILIES, NEWS, ROOT, evidence, given_names, screen, training, verify
-from multiword_places import SHA
+if __package__:
+    from .news_family_names import FAMILIES, NEWS, ROOT, evidence, given_names, screen, training, verify
+    from .multiword_places import SHA
+else:
+    from news_family_names import FAMILIES, NEWS, ROOT, evidence, given_names, screen, training, verify
+    from multiword_places import SHA
 
 TABLE = Path(__file__).with_suffix('.tsv')
 TARGET = ROOT / 'corroborated-names.tdl'
@@ -26,11 +30,19 @@ def inventory():
     names = {}
     for row in rows:
         form, kind = row.split('\t')
-        if (kind not in ('place', 'family') or form in names or len(form) < 4
+        if (kind not in ('place', 'short', 'family') or form in names or len(form) < 4
                 or not form.isalpha() or not form.istitle()):
             raise ValueError(row)
         names[form] = kind
     return names
+
+
+def short_form(name, alternatives, stored):
+    parts = name.split()
+    if (name in stored and len(parts) >= 3 and parts[1] in {'am', 'im', 'an', 'in'}
+            and parts[0] in alternatives):
+        return parts[0]
+    return None
 
 
 def validate(directory, items):
@@ -39,28 +51,42 @@ def validate(directory, items):
     news = directory / 'deu_news_2022_1M.tar.gz'
     for path, digest in [(gazetteer, SHA), (families, FAMILIES), (news, NEWS)]:
         verify(path, digest)
+    places, short = set(), set()
+    stored = set(re.findall(r'KEYTAG "([^"]+)"', (ROOT / 'multiword-places.tdl').read_text(encoding='utf8')))
     with ZipFile(gazetteer) as archive, archive.open('cities500.txt') as src:
-        places = {f[1] for f in csv.reader(TextIOWrapper(src, encoding='utf8'), delimiter='\t',
-                                            quoting=csv.QUOTE_NONE)
-                  if f[6] == 'P' and f[7] not in {'PPLX', 'PPLQ', 'PPLH'}
-                  and f[8] in {'DE', 'CH', 'AT', 'LI'}}
+        for f in csv.reader(TextIOWrapper(src, encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+            if (f[6] != 'P' or f[7] in {'PPLX', 'PPLQ', 'PPLH'}
+                    or f[8] not in {'DE', 'CH', 'AT', 'LI'}):
+                continue
+            places.add(f[1])
+            stem = short_form(f[1], f[3].split(','), stored)
+            if stem in items:
+                short.add(stem)
     with gzip.open(families, 'rt', encoding='utf8') as src:
         surnames = {r['Name'] for r in csv.DictReader(src) if r['Name'] in items}
     anchors = set(NATIVE.findall((ROOT / 'lexicon.tdl').read_text(encoding='utf8')))
     bound = set((ROOT / 'scripts/news_given_names.txt').read_text(encoding='utf8').split())
     licensed = (given_names() & anchors) | bound
-    local = set()
+    local, standalone = set(), set()
+    # A context like 'in Murnau am Staffelsee' only evidences the long name.
+    qualified = re.compile(r' (?:[A-ZÄÖÜ]|(?:am|im|in|an) [A-ZÄÖÜ])')
 
     def observe():
         for text in training(news):
-            local.update(PLACE.findall(text))
+            for match in PLACE.finditer(text):
+                local.add(match[1])
+                if match[1] in short and not qualified.match(text, match.end()):
+                    standalone.add(match[1])
             yield text
 
     lower, pairs = evidence(observe(), surnames, licensed)
     for name, kind in items.items():
         if lower[name.lower()]:
             raise ValueError(f'Check lowercase use of {name}')
-        if kind == 'place':
+        if kind == 'short':
+            if name not in standalone:
+                raise ValueError(f'Check independent short form of {name}')
+        elif kind == 'place':
             if name not in places or name not in local:
                 raise ValueError(f'Check location evidence for {name}')
         elif (name in places or name in bound or not any(
@@ -74,7 +100,7 @@ def render(items):
     yield ';;; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ selected and converted to GG.'
     yield ';;; Wikidata surname spellings via https://names.toolforge.org/ (CC0).'
     for name, kind in sorted(items.items()):
-        cat, gender, sort = ('proper-noun', 'n', 'geo_location') if kind == 'place' else (
+        cat, gender, sort = ('proper-noun', 'n', 'geo_location') if kind in {'place', 'short'} else (
             'proper-noun-name', 'g', 'human')
         yield f'''
 confirmed-{kind}-{name.lower()} := {cat}-le &

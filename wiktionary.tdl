@@ -9638,9 +9638,9 @@ wikt-2ba45b099a-count-noun-le-f-ff289bf53b := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Abrieb
-wikt-25968795e4-count-noun-le-m-66e7404446 := count-noun-le &
+wikt-25968795e4-count-noun-le-m-66e7404446 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "abrieb" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_abrieb_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_abrieb_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Abrin
@@ -39052,9 +39052,9 @@ wikt-03187f512a-count-noun-le-m-e3ce7f3f26 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Archivmaterial
-wikt-af7f1ede78-count-noun-le-n-2f8c51ddb5 := count-noun-le &
+wikt-af7f1ede78-count-noun-le-n-2f8c51ddb5 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "archivmaterial" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_archivmaterial_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_archivmaterial_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Archivraum
@@ -48130,9 +48130,9 @@ wikt-c8a8b97401-count-noun-le-f-20cc45a114 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Ausgangsmaterial
-wikt-981d593479-count-noun-le-n-bfcb0bf9d1 := count-noun-le &
+wikt-981d593479-count-noun-le-n-bfcb0bf9d1 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "ausgangsmaterial" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_ausgangsmaterial_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_ausgangsmaterial_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Ausgangssperre
@@ -62624,9 +62624,9 @@ wikt-b91407f989-count-noun-le-m-ac1279ef49 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Bauholz
-wikt-518f52e349-count-noun-le-n-7c6353763e := count-noun-le &
+wikt-518f52e349-count-noun-le-n-7c6353763e := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "bauholz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_bauholz_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_bauholz_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Bauh%C3%A4usler
@@ -71343,9 +71343,9 @@ wikt-8693502c00-count-noun-le-m-eee0504fd1 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Besserwisserei
-wikt-0c2117b95c-count-noun-le-f-26d22b7bbc := count-noun-le &
+wikt-0c2117b95c-count-noun-le-f-26d22b7bbc := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "besserwisserei" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_besserwisserei_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_besserwisserei_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Besserwisserin
@@ -78488,9 +78488,9 @@ wikt-72a293ca02-dict-singular-noun-le-f-329ad55c97 := dict-singular-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Bioethanol
-wikt-f9d7555d77-count-noun-le-n-7f748edad4 := count-noun-le &
+wikt-f9d7555d77-count-noun-le-n-7f748edad4 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "bioethanol" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_bioethanol_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_bioethanol_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Biofaktor
@@ -84520,9 +84520,9 @@ wikt-fe037a21fc-count-noun-le-m-ac8a98b3bb := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Bl%C3%BCtenstaub
-wikt-d74d9f5d78-count-noun-le-m-d43896bbc1 := count-noun-le &
+wikt-d74d9f5d78-count-noun-le-m-d43896bbc1 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "blütenstaub" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_blütenstaub_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_blütenstaub_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Bl%C3%BCtenstiel
@@ -112450,9 +112450,9 @@ wikt-1b6deab2f4-count-noun-le-m-13e8bd60c9 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Content
-wikt-0277f5d7e0-count-noun-le-m-ed7002b439 := count-noun-le &
+wikt-0277f5d7e0-count-noun-le-m-ed7002b439 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "content" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_content_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_content_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Content-Mafia
@@ -126301,9 +126301,9 @@ wikt-ec373ca797-count-noun-le-f-edc76be6cb := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Diebesgut
-wikt-e18a67a02a-count-noun-le-n-5e29b0ef36 := count-noun-le &
+wikt-e18a67a02a-count-noun-le-n-5e29b0ef36 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "diebesgut" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_diebesgut_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_diebesgut_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Diebesnest
@@ -139261,9 +139261,9 @@ wikt-5d8d70b027-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Duroplast
-wikt-1f169b3edb-count-noun-le-mn-a716d2fcaa := count-noun-le &
+wikt-1f169b3edb-count-noun-le-mn-a716d2fcaa := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "duroplast" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-mn, KEYREL "_duroplast_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-mn, KEYREL "_duroplast_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Durra
@@ -146874,9 +146874,9 @@ wikt-62e553683c-count-noun-le-m-f22b67aacb := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Eigenwerbung
-wikt-7f7f00c96e-count-noun-le-f-15aefa0236 := count-noun-le &
+wikt-7f7f00c96e-count-noun-le-f-15aefa0236 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "eigenwerbung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_eigenwerbung_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_eigenwerbung_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Eigenwert
@@ -186856,15 +186856,15 @@ wikt-0b3891246d-count-noun-le-m-318492c4c4 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Fl%C3%BCssigerdgas
-wikt-f385434372-count-noun-le-n-98dec13005 := count-noun-le &
+wikt-f385434372-count-noun-le-n-98dec13005 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "flüssigerdgas" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_flüssigerdgas_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_flüssigerdgas_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Fl%C3%BCssiggas
-wikt-b640c37439-count-noun-le-n-f5ba5110ad := count-noun-le &
+wikt-b640c37439-count-noun-le-n-f5ba5110ad := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "flüssiggas" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_flüssiggas_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_flüssiggas_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Fl%C3%BCssiggastank
@@ -190006,9 +190006,9 @@ wikt-2de1131a54-count-noun-le-f-c20ece90cf := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Freibier
-wikt-c33dc115bb-count-noun-le-n-8584e27a38 := count-noun-le &
+wikt-c33dc115bb-count-noun-le-n-8584e27a38 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "freibier" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_freibier_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_freibier_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Freibrief
@@ -206415,9 +206415,9 @@ wikt-0dd7d1a03a-count-noun-le-f-31865b6b9d := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Gegenwehr
-wikt-59f43cceb9-count-noun-le-f-52ecbe4fb8 := count-noun-le &
+wikt-59f43cceb9-count-noun-le-f-52ecbe4fb8 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "gegenwehr" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_gegenwehr_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_gegenwehr_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Gegenweisung
@@ -206963,9 +206963,9 @@ wikt-027fa13b71-count-noun-le-m-17a76a19ba := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Geheimniskr%C3%A4merei
-wikt-3acfa9a675-count-noun-le-f-6e5cbd7ea8 := count-noun-le &
+wikt-3acfa9a675-count-noun-le-f-6e5cbd7ea8 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "geheimniskrämerei" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_geheimniskrämerei_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_geheimniskrämerei_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Geheimniskr%C3%A4merin
@@ -214851,9 +214851,9 @@ wikt-81dc359f09-dict-singular-noun-le-n-32ca325c7d := dict-singular-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_geschrei-w81dc359f09_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
-wikt-f628d5a765-count-noun-le-n-32ca325c7d := count-noun-le &
+wikt-f628d5a765-count-noun-le-n-32ca325c7d := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "geschrei" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_geschrei-wf628d5a765_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_geschrei-wf628d5a765_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Geschreibsel
@@ -227996,9 +227996,9 @@ wikt-01810fc918-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Grie%C3%9F
-wikt-1ecc22a80c-count-noun-le-m-843c854248 := count-noun-le &
+wikt-1ecc22a80c-count-noun-le-m-843c854248 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "grieß" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_grieß_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_grieß_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Grie%C3%9Fbrei
@@ -240823,9 +240823,9 @@ wikt-a449434084-count-noun-le-f-6418d051a1 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Hanf%C3%B6l
-wikt-c1adf0bdbd-count-noun-le-n-942fd1ea99 := count-noun-le &
+wikt-c1adf0bdbd-count-noun-le-n-942fd1ea99 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "hanföl" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_hanföl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_hanföl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Hangar
@@ -264260,9 +264260,9 @@ wikt-14abc87df2-dict-singular-noun-le-f-c81ce78388 := dict-singular-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Hydrogencarbonat
-wikt-855952a4dc-count-noun-le-n-5a8c8978fc := count-noun-le &
+wikt-855952a4dc-count-noun-le-n-5a8c8978fc := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "hydrogencarbonat" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_hydrogencarbonat_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_hydrogencarbonat_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Hydrogenium
@@ -308562,9 +308562,9 @@ wikt-eea3e3de8d-count-noun-le-n-ca5c35b8fd := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Klopapier
-wikt-7e2519eeb4-count-noun-le-n-a606d423e8 := count-noun-le &
+wikt-7e2519eeb4-count-noun-le-n-a606d423e8 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "klopapier" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_klopapier_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_klopapier_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Klopapierrolle
@@ -350982,9 +350982,9 @@ wikt-9386575c06-count-noun-le-m-a994bb7e18 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Limettensaft
-wikt-b1cc4bbb06-count-noun-le-m-0819d8d450 := count-noun-le &
+wikt-b1cc4bbb06-count-noun-le-m-0819d8d450 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "limettensaft" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_limettensaft_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_limettensaft_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Limettensirup
@@ -372020,9 +372020,9 @@ wikt-18bd543400-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Mayonnaise
-wikt-cac1dca504-count-noun-le-f-2a3c68716e := count-noun-le &
+wikt-cac1dca504-count-noun-le-f-2a3c68716e := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "mayonnaise" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_mayonnaise_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_mayonnaise_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Mayser
@@ -425236,9 +425236,9 @@ wikt-a7619468e2-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Ortskenntnis
-wikt-ee6756f735-count-noun-le-f-9121a2ca6d := count-noun-le &
+wikt-ee6756f735-count-noun-le-f-9121a2ca6d := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "ortskenntnis" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_ortskenntnis_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_ortskenntnis_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Ortskommandantur
@@ -430264,9 +430264,9 @@ wikt-bd38a1dff1-count-noun-le-m-f25ef6d467 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Palm%C3%B6l
-wikt-cba952fb27-count-noun-le-n-23525cfe7d := count-noun-le &
+wikt-cba952fb27-count-noun-le-n-23525cfe7d := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "palmöl" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_palmöl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_palmöl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Palm%C3%B6lkonzern
@@ -439724,9 +439724,9 @@ wikt-973bbe9d62-count-noun-le-f-0a0721e657 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Pesto
-wikt-e29a10b49b-count-noun-le-mn-127f4f4079 := count-noun-le &
+wikt-e29a10b49b-count-noun-le-mn-127f4f4079 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "pesto" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-mn, KEYREL "_pesto_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-mn, KEYREL "_pesto_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Pestopfer
@@ -480319,9 +480319,9 @@ wikt-51b780e5d7-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Renommee
-wikt-1d46c3636b-count-noun-le-n-cef4fbeb7d := count-noun-le &
+wikt-1d46c3636b-count-noun-le-n-cef4fbeb7d := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "renommee" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_renommee_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_renommee_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Renommierbau
@@ -502932,9 +502932,9 @@ wikt-0e5fe67360-count-noun-le-m-bdc58ed2ec := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Satin
-wikt-c89a32737f-count-noun-le-m-2709fb8fd1 := count-noun-le &
+wikt-c89a32737f-count-noun-le-m-2709fb8fd1 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "satin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_satin_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_satin_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Satinbettw%C3%A4sche
@@ -504756,9 +504756,9 @@ wikt-a6e7c3e060-count-noun-le-n-4e5ecb37f5 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Schadsoftware
-wikt-ca9cba8844-count-noun-le-f-c5b73db4a2 := count-noun-le &
+wikt-ca9cba8844-count-noun-le-f-c5b73db4a2 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "schadsoftware" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_schadsoftware_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_schadsoftware_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Schadstoffabbau
@@ -507194,9 +507194,9 @@ wikt-0fa05f4b84-count-noun-le-f-5adda476a7 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Schaumstoff
-wikt-e678ca53a7-count-noun-le-m-de990dca25 := count-noun-le &
+wikt-e678ca53a7-count-noun-le-m-de990dca25 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "schaumstoff" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_schaumstoff_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_schaumstoff_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Schaumstoffmatratze
@@ -520058,9 +520058,9 @@ wikt-f9598da31a-count-noun-le-m-f6d83c9731 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Schotter
-wikt-247ae0cd87-count-noun-le-m-757a5386ef := count-noun-le &
+wikt-247ae0cd87-count-noun-le-m-757a5386ef := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "schotter" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_schotter-w247ae0cd87_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_schotter-w247ae0cd87_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 wikt-29c29bcfa4-count-noun-le-m-757a5386ef := count-noun-le &
@@ -530470,9 +530470,9 @@ wikt-55de65794b-proper-noun-le := proper-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Seetang
-wikt-52be0ef0df-count-noun-le-m-f96edd8264 := count-noun-le &
+wikt-52be0ef0df-count-noun-le-m-f96edd8264 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "seetang" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_seetang_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_seetang_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Seet%C3%BCchtigkeit
@@ -543575,9 +543575,9 @@ wikt-f7c4ce3361-count-noun-le-f-13b562a8f0 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Smalltalk
-wikt-2b4d95bb2d-count-noun-le-mn-bdc09b06b4 := count-noun-le &
+wikt-2b4d95bb2d-count-noun-le-mn-bdc09b06b4 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "smalltalk" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-mn, KEYREL "_smalltalk-w2b4d95bb2d_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-mn, KEYREL "_smalltalk-w2b4d95bb2d_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 wikt-d6313f027f-count-noun-le-mn-bdc09b06b4 := count-noun-le &
@@ -546306,9 +546306,9 @@ wikt-db59cbc5ea-dict-singular-noun-le-f-6dac6741ab := dict-singular-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Sonnencreme
-wikt-e0e6aa4b65-count-noun-le-f-b6d43923af := count-noun-le &
+wikt-e0e6aa4b65-count-noun-le-f-b6d43923af := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "sonnencreme" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_sonnencreme_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_sonnencreme_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Sonnendurchmesser
@@ -549355,9 +549355,9 @@ wikt-f6c3fcb2b3-count-noun-le-n-245a0ac950 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Speise%C3%B6l
-wikt-12d2cd1ce9-count-noun-le-n-46b07c7b06 := count-noun-le &
+wikt-12d2cd1ce9-count-noun-le-n-46b07c7b06 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "speiseöl" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_speiseöl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_speiseöl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Speising
@@ -561431,9 +561431,9 @@ wikt-0e6201a405-count-noun-le-f-4b6e66adbe := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Stickstoffd%C3%BCnger
-wikt-ccb0bd3817-count-noun-le-m-bb1535c664 := count-noun-le &
+wikt-ccb0bd3817-count-noun-le-m-bb1535c664 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "stickstoffdünger" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_stickstoffdünger_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_stickstoffdünger_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Stickstoffgehalt
@@ -565825,9 +565825,9 @@ wikt-5126df296a-count-noun-le-f-40eac15962 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Streusalz
-wikt-dc47512ca8-count-noun-le-n-65f0de04d2 := count-noun-le &
+wikt-dc47512ca8-count-noun-le-n-65f0de04d2 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "streusalz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_streusalz_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_streusalz_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Streusalzcontainer
@@ -589968,9 +589968,9 @@ wikt-ab214a2cd1-count-noun-le-m-1f6b443852 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Toilettenpapier
-wikt-7b173ccf23-count-noun-le-n-0ab88862bb := count-noun-le &
+wikt-7b173ccf23-count-noun-le-n-0ab88862bb := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "toilettenpapier" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_toilettenpapier_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_toilettenpapier_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Toilettenpause
@@ -592922,9 +592922,9 @@ wikt-04794ee775-count-noun-le-n-0989e2b078 := count-noun-le &
    SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_totholz-w04794ee775_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
-wikt-8aeab180f1-count-noun-le-n-0989e2b078 := count-noun-le &
+wikt-8aeab180f1-count-noun-le-n-0989e2b078 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "totholz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_totholz-w8aeab180f1_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_totholz-w8aeab180f1_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Totholzhaufen
@@ -596457,9 +596457,9 @@ wikt-5e029c2d3f-count-noun-le-n-d47fed7e67 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Treibholz
-wikt-69922be6ea-count-noun-le-n-317fec236f := count-noun-le &
+wikt-69922be6ea-count-noun-le-n-317fec236f := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "treibholz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_treibholz_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_treibholz_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Treibjagd
@@ -618315,9 +618315,9 @@ wikt-01cfc6fcb6-dict-singular-noun-le-f-e7cee8855f := abstract-common-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Verdruss
-wikt-d0cd92d02a-count-noun-le-m-3ec39861c5 := count-noun-le &
+wikt-d0cd92d02a-count-noun-le-m-3ec39861c5 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "verdruss" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-m, KEYREL "_verdruss_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-m, KEYREL "_verdruss_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Verdr%C3%A4nger
@@ -626241,9 +626241,9 @@ wikt-843c772bfa-count-noun-le-m-101a18ade8 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Volatilit%C3%A4t
-wikt-8fa827952c-count-noun-le-f-837d434993 := count-noun-le &
+wikt-8fa827952c-count-noun-le-f-837d434993 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "volatilität" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_volatilität-w8fa827952c_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_volatilität-w8fa827952c_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 wikt-d5ba3b5e9d-count-noun-le-f-837d434993 := count-noun-le &
@@ -639662,9 +639662,9 @@ wikt-f1c1466f71-count-noun-le-m-a500165f2b := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Weizenmehl
-wikt-c13c3b4ad1-count-noun-le-n-876d7b79fc := count-noun-le &
+wikt-c13c3b4ad1-count-noun-le-n-876d7b79fc := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "weizenmehl" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_weizenmehl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_weizenmehl_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Weizenm%C3%BChle
@@ -641681,9 +641681,9 @@ wikt-fa6de21c61-count-noun-le-f-d199034fde := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Wertsch%C3%A4tzung
-wikt-07f63e692f-count-noun-le-f-f02ca37802 := count-noun-le &
+wikt-07f63e692f-count-noun-le-f-f02ca37802 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "wertschätzung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_wertschätzung_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_wertschätzung_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Wertsendung
@@ -650991,9 +650991,9 @@ wikt-d3f812fc78-count-noun-le-n-113615e93d := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Wurzelgem%C3%BCse
-wikt-84cb04872c-count-noun-le-n-955d0a8e8a := count-noun-le &
+wikt-84cb04872c-count-noun-le-n-955d0a8e8a := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "wurzelgemüse" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-n, KEYREL "_wurzelgemüse_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-n, KEYREL "_wurzelgemüse_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Wurzelhals
@@ -666521,9 +666521,9 @@ wikt-f4ea295e47-count-noun-le-m-c6fbf57988 := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Zweisamkeit
-wikt-e8d91bc7c2-count-noun-le-f-47882cf834 := count-noun-le &
+wikt-e8d91bc7c2-count-noun-le-f-47882cf834 := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "zweisamkeit" >,
-   SYNSEM.LKEYS [ --SUBJOPT -, KEYAGR c-n-f, KEYREL "_zweisamkeit_n_rel", KEYSORT anything, MCLASS nclass-dict ],
+   SYNSEM.LKEYS [ --SUBJOPT +, KEYAGR c-n-f, KEYREL "_zweisamkeit_n_rel", KEYSORT anything, MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
 ;;; https://de.wiktionary.org/wiki/Zweisatzniederlage

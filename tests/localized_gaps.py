@@ -138,6 +138,7 @@ for key, role, head, texts in (
     ('bleiben_v_n-memory-sein','ARG2','erinnerung',[
         'Er bleibt in Erinnerung.', 'Er bleibt in guter Erinnerung.']),
     ('essen_v_n-meal-haben','ARG2','Abend',['Er isst zu Abend.', 'Er hat zu Abend gegessen.']),
+    ('essen_v_n-meal-haben','ARG2','Morgen',['Er isst zu Morgen.', 'Er hat zu Morgen gegessen.']),
     ('essen_v_n-meal-haben','ARG2','Mittag',['Er isst zu Mittag.']),
     ('in_p_state','ARG2','behandlung',['Er ist in Behandlung.', 'Er ist in ärztlicher Behandlung.']),
     ('zu_p_result','ARG2','ende',['Der Film ist zu Ende.']),
@@ -150,7 +151,7 @@ BAD.extend(['Er stellt das in Kauf.', 'Er nimmt das in Rechnung.', 'Er wirft das
             'Er stellt ihn die Kosten in Rechnung.', 'Er stellt ihm die Kosten unter Strafe.',
             'Er nimmt ihm die Kosten in Kauf.', 'Er bleibt ihn in Erinnerung.',
             'Er geht bei gutem Fuß.', 'Er stellt das in falsche Rechnung.',
-            'Er isst zu Morgen.', 'Er kennt of.'])
+            'Er isst zu Vormittag.', 'Er isst zu Nachmittag.', 'Er kennt of.'])
 WORDS.update({'Er kennt World of Warcraft.':'CARG: "World of Warcraft"',
               'Er kennt die University of Florida.':'CARG: "University of Florida"',
               'Er kennt Heise Online.':'CARG: "Heise Online"',
@@ -172,6 +173,8 @@ def check(rows):
             key, role, noun = SUPPORT[text]
             if not any(linked(r,key,role,noun) and quantified(r,noun) for r in readings):
                 yield f'{text} Missing selected nominal argument.'
+            if 'zu Morgen' in text and any('_zu_p_rel' in r or 'empty-det-pl ' in r for r in readings):
+                yield f'{text} Spurious directional or plural reading.'
             if 'Kunden' in text:
                 dative = 'ARG4' if 'billing' in key else 'ARG2'
                 if not any(linked(r,key,dative,'_kunde_n_rel') and

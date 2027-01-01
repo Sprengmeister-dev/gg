@@ -132,20 +132,22 @@ bleiben_rel := arg-1-rel &
 ;;; This also allows an overt strong adjective to license the plural.
 lexical-currency-rel := currency_rel & non_carg_rel.
 
-dm_rel := lexical-currency-rel & [pred "_dm_n_currency_rel"].
+monetary-unit-rel := lexical-currency-rel.
 
-dollar_rel := lexical-currency-rel & [pred "_dollar_n_currency_rel"].
+dm_rel := monetary-unit-rel & [pred "_dm_n_currency_rel"].
 
-euro_rel := lexical-currency-rel  & [pred "_euro_n_currency_rel"].
+dollar_rel := monetary-unit-rel & [pred "_dollar_n_currency_rel"].
 
-franc_rel  := lexical-currency-rel  & [pred "_franc_n_currency_rel"].
+euro_rel := monetary-unit-rel  & [pred "_euro_n_currency_rel"].
 
-mark_rel := lexical-currency-rel  & [pred "_mark_n_currency_rel"].
+franc_rel  := monetary-unit-rel  & [pred "_franc_n_currency_rel"].
 
-rubel_rel := lexical-currency-rel  & [pred "_rubel_n_currency_rel"].
+mark_rel := monetary-unit-rel  & [pred "_mark_n_currency_rel"].
 
-cent_rel := lexical-currency-rel & [ PRED "_cent_n_currency_rel" ].
-pfund_rel := lexical-currency-rel & [ PRED "_pfund_n_currency_rel" ].
+rubel_rel := monetary-unit-rel  & [pred "_rubel_n_currency_rel"].
+
+cent_rel := monetary-unit-rel & [ PRED "_cent_n_currency_rel" ].
+pfund_rel := monetary-unit-rel & [ PRED "_pfund_n_currency_rel" ].
 prozent_rel := lexical-currency-rel  & [pred "_prozent_n_rel"].
 
 

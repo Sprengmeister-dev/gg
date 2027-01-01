@@ -63,6 +63,7 @@
 :include "tmr/news-given-names".
 :include "tmr/reviewed-given".
 :include "tmr/ne1".
+:include "tmr/paired-adjectives".
 :include "tmr/split".
 :include "tmr/ne2".
 :include "tmr/class".
@@ -137,6 +138,7 @@
 :include "name-homographs.tdl".
 :include "appellatives.tdl".
 :include "multiword-places.tdl".
+:include "inclusive-roles.tdl".
 :include "occupation-titles.tdl".
 :include "focus-particles.tdl".
 :include "compound-parts.tdl".

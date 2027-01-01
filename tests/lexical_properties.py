@@ -8,6 +8,17 @@ from scripts import property_adjectives as props
 
 ROOTS = ('utterance-v-scnd', 'utterance-turn-seq', 'utterance-coord')
 GOOD = {
+    'Das Ergebnis ist respektabel.': 'respektabel',
+    'Das Haus ist grundsolide.': 'grundsolide',
+    'Sie ist wohlauf.': 'wohlauf',
+    'Das Essen ist appetitlich.': 'appetitlich',
+    'Die Frau ist nicht identifizierbar.': 'identifizierbar',
+    'Die Entscheidung ist rechtens.': 'rechtens',
+    'Der Hund ist handzahm.': 'handzahm',
+    'Die Maschine ist höhenverstellbar.': 'höhenverstellbar',
+    'Das Auto ist wiederverwendbar.': 'wiederverwendbar',
+    'Sie ist beeindruckend.': 'beeindruckend',
+    'Der Mann ist zugänglich.': 'zugänglich',
     'Die demografische Entwicklung ist wichtig.': 'demografisch',
     'Die smarte Uhr ist teuer.': 'smart',
     'Ein schüchterner Mann schläft.': 'schüchtern',
@@ -25,6 +36,8 @@ GOOD = {
     'Das überteuertste Haus steht dort.': 'überteuert',
 }
 BAD = [
+    'Die Frau sind wohlauf.', 'Der wohlaufe Mann schläft.', 'Der rechtens Mann schläft.',
+    'Das Haus ist grundsoliden.', 'Die Frau ist identifizierbaren.',
     'Eine demografischen Entwicklung ist wichtig.', 'Der betrunkenen Mann schläft.',
     'Der betrunkene Mann schlafen.', 'Die schwerbehinderten Frau schläft.',
     'Er hilft den betrunkenen Mann.', 'Ein schuleigenen Buch fehlt.',
@@ -55,7 +68,9 @@ def probes(items):
             yield lemma, f'Der {lemma}e Mann schläft.'
         if 'P' in use:
             yield lemma, f'Der Mann ist {lemma}.'
-        if degree == 'st':
+        if degree == 'st' and 'P' in use:
+            yield lemma, f'Der Mann ist {lemma}er als die Frau.'
+        if degree == 'st' and 'A' in use:
             yield lemma, f'Der {lemma}ste Mann schläft.'
 
 

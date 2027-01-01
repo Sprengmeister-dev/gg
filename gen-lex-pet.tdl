@@ -401,3 +401,56 @@ registered_given_name := basic-proper-noun-le & dotted_sign &
    TOKENS.+LIST < [ +TRAIT generic_trait, +CARG #name, +CLASS supported_given_ne ] > ].
 
 generic_parenthetic_integer := gg-person-number-le.
+generic_news_agency := gg-news-agency-le.
+
+;;; Event types regularly timed in match reports.
+minute-treffen-n-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_treffen_v_n-haben_rel" ].
+minute-treffen-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_treffen_v_n-a-haben_rel" ].
+minute-erzielen-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_erzielen_v_n-a-haben_rel" ].
+minute-scheitern-n-sein-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_scheitern_v_n-sein_rel" ].
+minute-halten-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_halten_v_n-a-haben_rel" ].
+minute-verletzen-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verletzen_v_n-a-haben_rel" ].
+minute-aus-wechseln-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_aus+wechseln_v_n-a-haben_rel" ].
+minute-foulen-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_foulen_v_n-a-haben_rel" ].
+minute-verwandeln-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_verwandeln_v_n-a-haben_rel" ].
+minute-aus-gleichen-n-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_aus+gleichen_v_n-haben_rel" ].
+minute-fallen-n-sein-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_fallen_v_n-sein_rel" ].
+minute-kassieren-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_kassieren_v_n-a-haben_rel" ].
+minute-blocken-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_blocken_v_n-a-haben_rel" ].
+minute-vorbei-köpfen-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_vorbei+köpfen_v_n-a-haben_rel" ].
+minute-belohnen-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_belohnen_v_n-a-haben_rel" ].
+minute-klären-n-a-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_klären_v_n-a-haben_rel" ].
+minute-gewinnen-n-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_gewinnen_v_n-haben_rel" ].
+minute-siegen-n-lex := match-minute-le &
+ [ SYNSEM.LOC.CONT.KEY.ARG1.--RESULT-PRED "_siegen_v_n-haben_rel" ].
+
+;;; "die A 5" and "die Autobahn A 5" have distinct article sites.
+generic_road_ref := article-name-base-le &
+ [ SYNSEM.LOC.--NOM-CUE [ --CAN-COUNT -, --LABELLED + ],
+   MORPH.LIST.FIRST.STEM < "_road_ref_" >,
+   SYNSEM [ LOC [ CAT.SPR.FIRST.LOC.CAT.HEAD.DEF +, CONT.KEY.--NAME-SOURCE generic_trait ],
+            LKEYS [ KEYTAG #name, KEYSORT geo_location, KEYAGR c-s-f ] ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS route_ref_ne, +CARG #name ] > ].
+
+generic_road_label := unmarked-name-form-le &
+ [ SYNSEM.LOC.--NOM-CUE [ --CAN-COUNT -, --LABELLED + ],
+   MORPH.LIST.FIRST.STEM < "_road_label_" >,
+   SYNSEM.LKEYS [ KEYTAG #name, KEYSORT geo_location, KEYAGR c-s-f ],
+   TOKENS.+LIST < [ +TRAIT generic_trait, +CLASS route_label_ne, +CARG #name ] > ].

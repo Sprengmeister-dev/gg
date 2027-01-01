@@ -146,6 +146,21 @@ list_colon_tmr := token_mapping_rule &
                +CLASS #c, +TRAIT #t, +PRED #p, +CARG #v, +TNT #tags, +STAG #st ] >,
    +POSITION "I1<I2<C1, O1@I1, O2@I2, O3@I1, O3@I2" ].
 
+;;; A candidate given name is an alternative over the native span.
+;;; Consuming the opening mark on this arc alone strands the native
+;;; reading, e.g. (Thomas Schubert). Copy the mark onto the extra
+;;; arc first. Its CARG remains the bare name. The ordinary mapping
+;;; then consumes the mark with the original word.
+given_prefix_tmr := token_mapping_rule &
+[ +CONTEXT < [ +FORM ^([[({‘]+)$, +FROM #a, +ID [ LIST #i, LAST #j ] ] >,
+  +INPUT < [ +FORM ^([[:upper:]].*)$, +CLASS #class & alternative_given_ne,
+             +TRAIT generic_trait, +PRED #p, +CARG #arg, +TNT #tags, +STAG #stag,
+             +TO #b, +ID [ LIST #j, LAST #k ] ] >,
+  +OUTPUT < [ +FORM "${C1:+FORM:1}${I1:+FORM:1}", +CLASS #class,
+              +TRAIT generic_trait, +PRED #p, +CARG #arg, +TNT #tags, +STAG #stag,
+              +FROM #a, +TO #b, +ID [ LIST #i, LAST #k ] ] >,
+  +POSITION "C1<I1, O1@C1, O1@I1" ].
+
 prefix_punctuation_tmr := two_one_final_form_tmt &
 [ +INPUT < [ +FORM ^([[({‘]+)$ ],
            [ +FORM ^(.+)$ ] >,
@@ -358,6 +373,23 @@ slash_hack_tmr := token_mapping_rule &
 		  [ +INPUT < [ +FORM ^[/]$] >,
 		    +OUTPUT < >,
 		    +POSITION "I1<$"].
+
+news_agency_marker_tmr := one_one_tmt &
+ [ +INPUT < [ +FORM ^[(]([^()]+)[)]$, +CLASS news_agency_ne,
+              +TRAIT generic_trait, +CARG #v, +PRED #p, +TNT #t, +STAG #s ] >,
+   +OUTPUT < [ +FORM "${I1:+FORM:1}", +CLASS news_agency_ne,
+               +TRAIT generic_trait, +CARG #v, +PRED #p, +TNT #t, +STAG #s ] > ].
+
+;;; A game clock notation can coincide with an ordinary ordinal.
+;;; Add a parallel token only at a punctuation boundary. The ordinal
+;;; point belongs to the time value, the last mark to its sentence.
+match_minute_tmr := token_mapping_rule &
+ [ +CONTEXT < [ +FORM ^[(]((?:[1-9][0-9]?|1[01][0-9]|120)[.]|(?:45|90|105|120)[.][+][1-9][0-9]?)[)]([.,!])$,
+                +ID #id, +FROM #from, +TO #to, +PRED #p ] >,
+   +OUTPUT < [ +FORM "spielminute${C1:+FORM:2}", +CLASS match_minute_ne,
+               +TRAIT generic_trait, +CARG "${C1:+FORM:1}", +PRED #p, +TNT null_tnt, +STAG null_tnt,
+               +ID #id, +FROM #from, +TO #to ] >,
+   +POSITION "O1@C1" ].
 
 parenthetic_integer_tmr := one_one_tmt &
  [ +INPUT < [ +FORM ^[(](0|[1-9][0-9]{0,2})[)]([.,!?]?)$,

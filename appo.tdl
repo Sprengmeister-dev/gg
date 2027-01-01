@@ -36,6 +36,26 @@ lockere-apposition-rule2-2-dash := lockere-apposition-rule-type2-2-dash.
 
 ;lockere-appositive-adjp-rule := lockere-appositive-adjp-rule-type.
 
+;;; The external argument of a detached participle identifies
+;;; the nominal referent. Case and declension remain with the NP.
+;;; Adjunction preserves PHRASE from the participle.
+;;; Keep both bare and expanded participles in the same construction.
+participle-insert := self-less-rule-type & inher-anc-binary & inher-nonloc2 &
+ head-first-rule & head-constr-2-rule & inher-left-sister-pnctpr-binary-rule-type &
+ [ SYNSEM.LOC [ CAT #cat, ADJUNCTION #adj ],
+   C-CONT [ RELS <! !>, HCONS <! !> ],
+   SIGNPUNCT [ RPUNCT #right, PAIRED #pair, --COORDPAIRED #pair ],
+   HEAD-DTR [ SYNSEM saturated-ref-noun-synsem &
+                [ LOC [ CAT #cat, ADJUNCTION #adj, CONT [ HOOK.INDEX #x, KEY.LBL #h ] ] ],
+              SIGNPUNCT.RPUNCT comma_punct_min & [ --OVERT-COMMA +, --COLON-END -, --SEMICOLON-END - ],
+              MALRULE.MAL-COMMA-INFL - ],
+   NON-HEAD-DTR [ SIGNPUNCT [ RPUNCT #right & comma_punct_min & [ --OVERT-COMMA +, --COLON-END -, --SEMICOLON-END - ],
+                              PUNCTPAIR #pair ],
+                  SYNSEM [ NONLOC undef-nonlocs,
+                           LOC [ CAT [ HEAD mod-participle-head & [ --PART-INSERT + ],
+                                       SUBCAT <! !>, VCOMP < > ],
+                                 CONT.HOOK [ LTOP #h, XARG #x ] ] ] ] ].
+
 appos-twodash := appos-dash-rule-type1.
 
 appos-onedash := appos-dash-rule-type2.
@@ -96,8 +116,12 @@ corroborated-first-name := bound-personal-name-rule &
 
 given-bound-family := bound-personal-name-rule &
  [ SYNSEM.LOC [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj ],
-   ARGS < single-person-name-le & [ KEY-ARG +, SYNSEM.LOC
-            [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj, CONT.KEY.--NAME-SOURCE lexical_given_trait ] ],
+   ;;; Check the lexical evidence on SYNSEM. An opening mark changes
+   ;;; the outer sign type, but never turns a surname into a given name.
+   ARGS < [ KEY-ARG +, SYNSEM proper-noun-synsem &
+             [ LEX +, PHRASE -, LOC [ CAT #cat, UNIAGR #ag, ADJUNCTION #adj,
+                   CONT.KEY.--NAME-SOURCE lexical_given_trait ] ],
+            TOKENS.+LIST < [ +TRAIT native_trait ] > ],
           [ SYNSEM.LOC [ CAT.HEAD name-component-head, CONT.KEY.--NAME-SOURCE bound_family_trait ] ] > ].
 
 ;;; A register-only given name needs independent evidence for the
@@ -135,3 +159,5 @@ company-label-legal := company-label-rule &
 company-label-registered := company-label-rule &
  [ ARGS.REST.FIRST.SYNSEM proper-noun-det-synsem &
     [ LEX +, PHRASE -, LOC [ UNIAGR n-s-f, CONT.KEY named_ep & [ --NAME-SOURCE company_native_trait ] ] ] ].
+
+np-emphasis := np-emphasis-rule.

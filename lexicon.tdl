@@ -1874,7 +1874,7 @@ aber-itj := interjection-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-aber_adv := scopal-adv-le &
+aber_adv := postinitial-adv-le &
  [ MORPH.LIST.FIRST.STEM < "aber" >,
    SYNSEM.LKEYS [ KEYREL "_aber_a_rel",
                     MCLASS pclass ],
@@ -1902,9 +1902,9 @@ aberglaeubisch-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-aberglaube-n := count-noun-le &
+aberglaube-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Aberglaube" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_aberglaube_n_rel",
                     KEYSORT abstract,
@@ -2920,9 +2920,9 @@ abholung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-abholzung-n := count-noun-le &
+abholzung-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Abholzung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_abholzung_n_rel",
                     KEYSORT abstract,
@@ -12150,7 +12150,7 @@ allerbest-isect-prd := adj-prd-le &
                     MCLASS aclass_-u_-s ],
    TOKENS.+LIST *native-trait-list* ].
 
-allerdings-scopal := scopal-adv-le &
+allerdings-scopal := postinitial-adv-le &
  [ MORPH.LIST.FIRST.STEM < "allerdings" >,
    SYNSEM.LKEYS [ KEYREL "_allerdings_a_rel",
                     MCLASS pclass ],
@@ -13300,6 +13300,8 @@ als-auch-fin-coord := fin-non_advers-coord-conj-le &
    TOKENS.+LIST *native-trait-list* ].
 
 als-contr-mod := direct-pnc-le &
+ [ SYNSEM.LOC [ --ROLE-PN #number,
+                CAT.SUBCAT.LIST.FIRST.LOC.CAT.HEAD.--ROLE.--ROLE-SG #number ] ] &
  [ SYNSEM.LOC.CONT.KEY.ARG1.--FREE-ROLE + ] &
  [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.CONT.HOOK.INDEX.--TEMPORAL-POINT - ] &
  [ MORPH.LIST.FIRST.STEM < "als" >,
@@ -17344,7 +17346,7 @@ anforderungsprofil-n := count-noun-le &
 
 anfrage-n := deverbal-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Anfrage" >,
-   SYNSEM.LKEYS [ --SUBJOPT +,
+   SYNSEM.LKEYS [ --SUBJOPT -,
                     ALTKEYREL "_anfrage_n_rel",
                     KEYAGR c-n-f,
                     KEYSORT communicat_sit,
@@ -25575,9 +25577,9 @@ arbeitslosengeld-n := abstract-common-noun-le &
                     MCLASS nclass-4_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-arbeitslosenhilfe-n := count-noun-le &
+arbeitslosenhilfe-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Arbeitslosenhilfe" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_arbeitslosenhilfe_n_rel",
                     KEYSORT thing,
@@ -33183,14 +33185,15 @@ aufstandsgebiet-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 aufstauen-i := trans-nerg-str-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "aufstau" >,
+ [ MORPH.LIST.FIRST.STEM < "stau" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     --VCOMPFORM auf-sp-form,
                     --VCOMPKEY "_auf_x_sel_rel",
                     KEYFORM haben-auxf,
                     KEYREL "_auf+stauen_v_n-a-haben_rel",
-                    KEYSORT action_sit ],
+                    KEYSORT action_sit,
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 aufstehen-i-var := intrans-erg-particle-verb-le &
@@ -48405,7 +48408,7 @@ bedanken_fuer-var := refl-pp-verb-le &
 
 bedarf-tsnlp := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bedarf" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT bool,
                     KEYAGR c-s-m,
                     KEYREL "_bedarf_n_rel",
                     KEYSORT abstract,
@@ -53960,7 +53963,7 @@ bemaengeln_s-var := np-scomp-v2-nerg-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 bemalen-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "bemale" >,
+ [ MORPH.LIST.FIRST.STEM < "bemal" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -56844,9 +56847,9 @@ berufseinstieg-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-berufserfahrung-n := count-noun-le &
+berufserfahrung-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Berufserfahrung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_berufserfahrung_n_rel",
                     KEYSORT anything,
@@ -58262,7 +58265,7 @@ beschreiten-t-v := trans-nerg-str-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 beschriften-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "beschrifte" >,
+ [ MORPH.LIST.FIRST.STEM < "beschrift" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -65835,9 +65838,9 @@ biodiesel-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-biodiversitaet-n := count-noun-le &
+biodiversitaet-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Biodiversität" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_biodiversität_n_rel",
                     MCLASS nclass-9 ],
@@ -67021,9 +67024,9 @@ blauäugig-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-blech-n := count-noun-le &
+blech-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Blech" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_blech_n_rel",
                     KEYSORT anything,
@@ -72076,9 +72079,9 @@ brenner-ne := single-person-name-le &
                     KEYTAG "Brenner" ],
    TOKENS.+LIST *native-trait-list* ].
 
-brennholz-n := count-noun-le &
+brennholz-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Brennholz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_brennholz_n_rel",
                     KEYSORT thing,
@@ -72896,9 +72899,9 @@ bronte-sisters-ne := proper-noun-name-le &
                     KEYTAG "bronte-sisters" ],
    TOKENS.+LIST *native-trait-list* ].
 
-bronze-n := count-noun-le &
+bronze-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bronze" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_bronze_n_rel",
                     KEYSORT anything,
@@ -75100,7 +75103,7 @@ buerokratenmanier-n := count-noun-le &
 
 buerokratie-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Bürokratie" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_bürokratie_n_rel",
                     KEYSORT abstract,
@@ -80279,13 +80282,13 @@ chantal-ne := proper-noun-le &
                     KEYTAG "Chantal" ],
    TOKENS.+LIST *native-trait-list* ].
 
-chaos-n := count-noun-le &
+chaos-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Chaos" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-n,
                     KEYREL "_chaos_n_rel",
                     KEYSORT prop_sit_poly,
-                    MCLASS nclass-7_-u ],
+                    MCLASS nclass-invariant-sg ],
    TOKENS.+LIST *native-trait-list* ].
 
 chaot-n := count-noun-le &
@@ -86195,9 +86198,9 @@ danielle-ne := proper-noun-le &
                     KEYTAG "Danielle" ],
    TOKENS.+LIST *native-trait-list* ].
 
-dank-n := count-noun-le &
+dank-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Dank" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_dank_n_rel",
                     KEYSORT communicat_result_poly,
@@ -87291,7 +87294,7 @@ datenschuetzer-n := count-noun-le &
 
 datenschutz-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Datenschutz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_datenschutz_n_rel",
                     KEYSORT abstract,
@@ -95003,9 +95006,9 @@ diskussionsrunde-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-diskussionsstoff-n := count-noun-le &
+diskussionsstoff-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Diskussionsstoff" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_diskussionsstoff_n_rel",
                     KEYSORT anything,
@@ -95249,9 +95252,9 @@ disqualifizieren-tr := trans-nerg-str-verb-le &
                     MCLASS vclass-reg_-g ],
    TOKENS.+LIST *native-trait-list* ].
 
-dissens-n := count-noun-le &
+dissens-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Dissens" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-g,
                     KEYREL "_dissens_n_rel",
                     KEYSORT anything,
@@ -100607,9 +100610,9 @@ duene-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-duenger-n := count-noun-le &
+duenger-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Dünger" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_duenger_n_rel",
                     KEYSORT thing,
@@ -103944,7 +103947,7 @@ effizient-isect-prd := adj-prd-le &
 
 effizienz-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Effizienz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-f,
                     KEYREL "_effizienz_n_rel",
                     KEYSORT abstract,
@@ -105491,9 +105494,9 @@ eigenname-n := count-noun-le &
                     MCLASS nclass-3-ns ],
    TOKENS.+LIST *native-trait-list* ].
 
-eigennutz-n := count-noun-le &
+eigennutz-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Eigennutz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_eigennutz_n_rel",
                     MCLASS nclass-1_-u ],
@@ -109211,14 +109214,15 @@ einnehmen-i-var := trans-nerg-str-particle-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 einordnen-i-var := trans-nerg-str-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "einordn" >,
+ [ MORPH.LIST.FIRST.STEM < "ordn" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     --VCOMPFORM ein-sp-form,
                     --VCOMPKEY "_ein_x_sel_rel",
                     KEYFORM haben-auxf,
                     KEYREL "_ein+ordnen-unspec_v_n-a-haben_rel",
-                    KEYSORT situation ],
+                    KEYSORT situation,
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 einpacken-i-v13 := trans-nerg-str-particle-verb-le &
@@ -112704,9 +112708,9 @@ eisregen-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-eiswasser-n := count-noun-le &
+eiswasser-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Eiswasser" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_eiswasser_n_rel",
                     KEYSORT anything,
@@ -115769,9 +115773,9 @@ energieplan-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-energiepolitik-n := count-noun-le &
+energiepolitik-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Energiepolitik" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-f,
                     KEYREL "_energiepolitik_n_rel",
                     KEYSORT anything,
@@ -119066,9 +119070,9 @@ entwicklungshilfe-gesellschaft-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-entwicklungshilfe-n := count-noun-le &
+entwicklungshilfe-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Entwicklungshilfe" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_entwicklungshilfe_n_rel",
                     KEYSORT abstr_sit_poly,
@@ -119769,9 +119773,9 @@ epsonkarte-n := count-noun-le &
                     KEYSORT thing ],
    TOKENS.+LIST *native-trait-list* ].
 
-equipment-n := count-noun-le &
+equipment-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Equipment" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_equipment_n_rel",
                     KEYSORT abstract,
@@ -120000,9 +120004,9 @@ erbfolgestreit-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-erbgut-n := count-noun-le &
+erbgut-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Erbgut" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_erbgut_n_rel",
                     KEYSORT property,
@@ -130479,9 +130483,9 @@ experimentierkasten-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-experte-n := count-noun-le &
+experte-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Experte" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_experte_n_rel",
                     KEYSORT human,
@@ -130538,9 +130542,9 @@ expertenwissen-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-expertin-n := count-noun-le &
+expertin-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Expertin" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_expertin_n_rel",
                     KEYSORT human,
@@ -136151,7 +136155,7 @@ fee-n := count-noun-le &
 
 feedback-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Feedback" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_feedback_n_rel",
                     KEYSORT anything,
@@ -136784,9 +136788,9 @@ feinschmeckerleben-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-feinstaub-n := count-noun-le &
+feinstaub-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Feinstaub" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_feinstaub_n_rel",
                     KEYSORT entity,
@@ -141625,9 +141629,9 @@ fingerspitze-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-fingerspitzengefuehl-n := count-noun-le &
+fingerspitzengefuehl-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fingerspitzengefühl" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_fingerspitzengefühl_n_rel",
                     KEYSORT abstract,
@@ -147202,7 +147206,7 @@ fortschreibung-n := count-noun-le &
 
 fortschritt-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Fortschritt" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_fortschritt_n_rel",
                     KEYSORT abstract,
@@ -147913,7 +147917,7 @@ fragen-i-var-itr := implicit-information-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-fragen-int-i := np-int-clause-verb-le &
+fragen-int-i := report-int-clause-verb-le &
  [ MORPH.LIST.FIRST.STEM < "frag" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -149599,7 +149603,7 @@ freilegung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-freilich-scopal := scopal-adv-le &
+freilich-scopal := postinitial-adv-le &
  [ MORPH.LIST.FIRST.STEM < "freilich" >,
    SYNSEM.LKEYS [ KEYREL "_freilich_a_rel",
                     MCLASS pclass ],
@@ -157732,9 +157736,9 @@ gdw-ne := proper-noun-le &
                     KEYTAG "GdW" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gebaeck-n := count-noun-le &
+gebaeck-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gebäck" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_gebäck_n_rel",
                     MCLASS nclass-1_-u ],
@@ -164961,9 +164965,9 @@ gerechtigkeitsgrundsatz-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-gerede-n := count-noun-le &
+gerede-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gerede" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-n,
                     KEYREL "_gerede_n_rel",
                     KEYSORT communicat_sit,
@@ -167129,9 +167133,9 @@ geschichtswissenschaft-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-geschick-n := count-noun-le &
+geschick-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Geschick" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_geschick_n_rel",
                     KEYSORT property,
@@ -169026,9 +169030,9 @@ gestrig-adv := intersect-adv-le &
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-gestruepp-n := count-noun-le &
+gestruepp-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gestrüpp" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_gestrüpp_n_rel",
                     KEYSORT thing,
@@ -170600,7 +170604,7 @@ gewicht-dot-n := count-noun-form-le &
 
 gewicht-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gewicht" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT bool,
                     KEYAGR c-n-n,
                     KEYREL "_gewicht_n_rel",
                     KEYSORT anything,
@@ -170735,7 +170739,7 @@ gewillt-isect-prd := adj-prd-le &
 
 gewinn-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gewinn" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_gewinn_n_rel",
                     KEYSORT anything,
@@ -175519,9 +175523,9 @@ grafikorientierung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-grafiksoftware-n := count-noun-le &
+grafiksoftware-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Grafiksoftware" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-f,
                     KEYREL "_grafiksoftware_n_rel",
                     KEYSORT anything,
@@ -175842,9 +175846,9 @@ graphisch-att := adj-non-prd-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-gras-n := count-noun-le &
+gras-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Gras" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_gras_n_rel",
                     KEYSORT anything,
@@ -180623,9 +180627,9 @@ guetersloh-ne := proper-noun-le &
                     KEYTAG "Gütersloh" ],
    TOKENS.+LIST *native-trait-list* ].
 
-gueterverkehr-n := count-noun-le &
+gueterverkehr-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Güterverkehr" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_güterverkehr_n_rel",
                     KEYSORT action_sit,
@@ -186304,7 +186308,7 @@ hardtwald-ne := proper-noun-name-le &
 
 hardware-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hardware" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-f,
                     KEYREL "_hardware_n_rel",
                     KEYSORT anything,
@@ -194908,9 +194912,9 @@ heuballen-n := count-noun-le &
                     MCLASS nclass-2 ],
    TOKENS.+LIST *native-trait-list* ].
 
-heuchelei-n := count-noun-le &
+heuchelei-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Heuchelei" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_heuchelei_n_rel",
                     KEYSORT action_sit,
@@ -195761,9 +195765,9 @@ hilfsbereitschaft-n := abstract-common-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-hilfsenergie-n := count-noun-le &
+hilfsenergie-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Hilfsenergie" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_hilfsenergie_n_rel",
                     KEYSORT abstract,
@@ -196607,14 +196611,14 @@ hineingehen-i-vvfin := intrans-nerg-particle-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-hineinkommen-i-vvfin := intrans-nerg-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "hineinkomm" >,
+hineinkommen-i-vvfin := intrans-erg-particle-verb-le &
+ [ MORPH.LIST.FIRST.STEM < "komm" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     --VCOMPFORM hinein-sp-form,
                     --VCOMPKEY "_hinein_x_sel_rel",
-                    KEYFORM sein-auxf,
                     KEYREL "_hinein+kommen_v_n-sein_rel",
-                    KEYSORT move_sit ],
+                    KEYSORT move_sit,
+                    MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
 hineinkomponieren-i-v := trans-nerg-str-particle-verb-le &
@@ -196816,7 +196820,7 @@ hingebungsvoll-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-hingegen-scopal := scopal-adv-le &
+hingegen-scopal := postinitial-adv-le &
  [ MORPH.LIST.FIRST.STEM < "hingegen" >,
    SYNSEM.LKEYS [ KEYREL "_hingegen_a_rel",
                     MCLASS pclass ],
@@ -197732,7 +197736,7 @@ hinwegsehen-ueber-i-v := np-pp-particle-verb-le &
    TOKENS.+LIST *native-trait-list* ].
 
 hinwegsetzen-ueber-i-v-4381 := refl-pp-particle-verb-le &
- [ MORPH.LIST.FIRST.STEM < "hinwegsetz" >,
+ [ MORPH.LIST.FIRST.STEM < "setz" >,
    SYNSEM.LKEYS [ --COMPAGR a-n-g,
                     --COMPFORM ueber-pform,
                     --COMPOPT -,
@@ -197740,7 +197744,8 @@ hinwegsetzen-ueber-i-v-4381 := refl-pp-particle-verb-le &
                     --VCOMPFORM hinweg-sp-form,
                     --VCOMPKEY "_hinweg_x_sel_rel",
                     KEYREL "_hinweg+setzen_v_n-refl-über-haben_rel",
-                    KEYSORT ment_act_poly ],
+                    KEYSORT ment_act_poly,
+                    MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
 hinwegtaeuschen-ueber-i-v-4385 := np-pp-particle-verb-le &
@@ -204899,9 +204904,9 @@ ideologe-n := count-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ideologie-n := count-noun-le &
+ideologie-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Ideologie" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_ideologie_n_rel",
                     KEYSORT abstract,
@@ -206736,7 +206741,7 @@ indernazjonal-v-4497 := trans-nerg-str-verb-le &
                     KEYSORT anything ],
    TOKENS.+LIST *native-trait-list* ].
 
-indes-scopal := scopal-adv-le &
+indes-scopal := postinitial-adv-le &
  [ MORPH.LIST.FIRST.STEM < "indes" >,
    SYNSEM.LKEYS [ KEYREL "_indes_a_rel",
                     MCLASS pclass ],
@@ -208673,7 +208678,7 @@ infrastruktur-einrichtung-n := count-noun-le &
 
 infrastruktur-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Infrastruktur" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_infrastruktur_n_rel",
                     KEYSORT abstract,
@@ -216412,7 +216417,7 @@ jediot-ne := proper-noun-le &
                     KEYTAG "Jediot" ],
    TOKENS.+LIST *native-trait-list* ].
 
-jedoch-scopal := scopal-adv-le &
+jedoch-scopal := postinitial-adv-le &
  [ MORPH.LIST.FIRST.STEM < "jedoch" >,
    SYNSEM.LKEYS [ KEYREL "_jedoch_a_rel",
                     MCLASS pclass ],
@@ -221887,7 +221892,7 @@ kapitaen-n := count-noun-le &
 
 kapital-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kapital" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_kapital_n_rel",
                     KEYSORT abstract,
@@ -225632,9 +225637,9 @@ kernbereich-n := count-noun-le &
                     MCLASS nclass-1_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-kernenergie-n := count-noun-le &
+kernenergie-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kernenergie" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_kernenergie_n_rel",
                     KEYSORT abstract,
@@ -234317,9 +234322,9 @@ kommentierung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-kommerz-n := count-noun-le &
+kommerz-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Kommerz" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_kommerz_n_rel",
                     MCLASS nclass-1_-u ],
@@ -253731,9 +253736,9 @@ lebensende-n := relational-noun-le &
                     MCLASS nclass-3_-e ],
    TOKENS.+LIST *native-trait-list* ].
 
-lebensenergie-n := count-noun-le &
+lebensenergie-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Lebensenergie" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_lebensenergie_n_rel",
                     KEYSORT abstract,
@@ -256437,7 +256442,7 @@ leistenzerrung-n := count-noun-le &
 
 leistung-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Leistung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_leistung_n_rel",
                     KEYSORT abstract,
@@ -258888,7 +258893,7 @@ libération-ne := proper-noun-le &
 
 licht-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Licht" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_licht_n_rel",
                     KEYSORT anything,
@@ -261363,7 +261368,7 @@ lkw-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_lkw_n_rel",
                     KEYSORT vehicle,
-                    MCLASS nclass-5 ],
+                    MCLASS nclass-vehicle-initialism ],
    TOKENS.+LIST *native-trait-list* ].
 
 lkw-reifen-chef-n := count-noun-le &
@@ -266207,9 +266212,9 @@ magic-ne := proper-noun-le &
                     KEYTAG "Magic" ],
    TOKENS.+LIST *native-trait-list* ].
 
-magie-n := count-noun-le &
+magie-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Magie" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-f,
                     KEYREL "_magie_n_rel",
                     KEYSORT property,
@@ -271231,7 +271236,7 @@ mate-ne := proper-noun-le &
 
 material-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Material" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_material_n_rel",
                     KEYSORT anything,
@@ -273442,9 +273447,9 @@ mehr_scadv-adv := intersect-adv-le &
                     MCLASS pclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-mehrarbeit-n := count-noun-le &
+mehrarbeit-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mehrarbeit" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_mehrarbeit_n_rel",
                     KEYSORT abstr_sit_poly,
@@ -280598,9 +280603,9 @@ missverstehen-v13 := trans-nerg-str-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-mist-n := count-noun-le &
+mist-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mist" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_mist_n_rel",
                     KEYSORT abstract,
@@ -283054,9 +283059,9 @@ moammar-ne := proper-noun-name-le &
                     KEYTAG "Moammar" ],
    TOKENS.+LIST *native-trait-list* ].
 
-mobbing-n := count-noun-le &
+mobbing-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "mobbing" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-n,
                     KEYREL "_mobbing_n_rel",
                     KEYSORT anything,
@@ -283132,9 +283137,9 @@ mobilfunk-gesellschaft-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-mobilfunk-n := count-noun-le &
+mobilfunk-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mobilfunk" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_mobilfunk_n_rel",
                     KEYSORT anything,
@@ -283221,7 +283226,7 @@ mobilisierung-n := count-noun-le &
 
 mobilitaet-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Mobilität" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_mobilität_n_rel",
                     KEYSORT abstract,
@@ -290321,7 +290326,7 @@ nachhinein-n := count-noun-le &
 
 nachholbedarf-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Nachholbedarf" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_nachholbedarf_n_rel",
                     KEYSORT abstract,
@@ -295587,9 +295592,9 @@ netzspannung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-netzstrom-n := count-noun-le &
+netzstrom-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Netzstrom" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_netzstrom_n_rel",
                     KEYSORT abstract,
@@ -320009,7 +320014,7 @@ pkw-n := count-noun-le &
                     KEYAGR c-n-m,
                     KEYREL "_pkw_n_rel",
                     KEYSORT vehicle,
-                    MCLASS nclass-5 ],
+                    MCLASS nclass-vehicle-initialism ],
    TOKENS.+LIST *native-trait-list* ].
 
 pkw-sicherheitstraining-n := count-noun-le &
@@ -328418,9 +328423,9 @@ professur-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-profi-n := count-noun-le &
+profi-n := role-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Profi" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_profi_n_rel",
                     KEYSORT human,
@@ -328484,7 +328489,7 @@ profilierung-n := count-noun-le &
 
 profit-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Profit" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_profit_n_rel",
                     KEYSORT abstract,
@@ -330034,9 +330039,9 @@ provenienz-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-proviant-n := count-noun-le &
+proviant-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Proviant" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_proviant_n_rel",
                     KEYSORT food,
@@ -337168,9 +337173,9 @@ realistisch-isect-prd := value-evaluation-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-realitaet-n := count-noun-le &
+realitaet-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Realität" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_realität_n_rel",
                     KEYSORT anything,
@@ -356160,7 +356165,7 @@ sagen-ditr-var := ditrans-nerg-verb-le &
                     MCLASS vclass-reg_+g ],
    TOKENS.+LIST *native-trait-list* ].
 
-sagen-int := np-int-clause-verb-le &
+sagen-int := report-int-clause-verb-le &
  [ MORPH.LIST.FIRST.STEM < "sag" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
@@ -362451,9 +362456,9 @@ schlaegereien-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-schlaf-n := count-noun-le &
+schlaf-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schlaf" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_schlaf_n_rel",
                     MCLASS nclass-1_-u ],
@@ -368855,9 +368860,9 @@ schutzimpfen-f := trans-nerg-str-verb-le &
                     MCLASS vclass-irr ],
    TOKENS.+LIST *native-trait-list* ].
 
-schutzkleidung-n := count-noun-le &
+schutzkleidung-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Schutzkleidung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_schutzkleidung_n_rel",
                     KEYSORT thing,
@@ -373448,7 +373453,11 @@ selb-isect := intersect-adv-le &
    SYNSEM.LKEYS.KEYREL "_selb_a_rel",
    TOKENS.+LIST *native-trait-list* ].
 
+;;; The anaphoric stem in "zur selben Zeit" follows the definite
+;;; determiner. Strong -er in the intensifier selber is not a genitive.
 selb-isect-att := adj-non-prd-le &
+ [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CAT.SPR.FIRST.LOC.CAT.HEAD
+       [ DEF +, INFL.NP-DECL weak ] ] &
  [ MORPH.LIST.FIRST.STEM < "selb" >,
    SYNSEM.LKEYS [ KEYREL "_selb_a_rel",
                     KEYSORT anything,
@@ -373486,12 +373495,6 @@ selberkochen-n := deverbal-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 selbst-scopal := scopal-adv-le &
- [ MORPH.LIST.FIRST.STEM < "selbst" >,
-   SYNSEM.LKEYS [ KEYREL "_selbst_a_scop_rel",
-                    MCLASS pclass ],
-   TOKENS.+LIST *native-trait-list* ].
-
-selbst_fadv_scop-adv := scopal-adv-le &
  [ MORPH.LIST.FIRST.STEM < "selbst" >,
    SYNSEM.LKEYS [ KEYREL "_selbst_a_scop_rel",
                     MCLASS pclass ],
@@ -374144,9 +374147,9 @@ selbstredend-scopal := scopal-adv-le &
                     MCLASS aclass ],
    TOKENS.+LIST *native-trait-list* ].
 
-selbstreflexion-n := count-noun-le &
+selbstreflexion-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Selbstreflexion" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_selbstreflexion_n_rel",
                     KEYSORT abstract,
@@ -379561,7 +379564,7 @@ sinkkasten-n := count-noun-le &
 
 sinn-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sinn" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_sinn_n_rel",
                     KEYSORT abstract,
@@ -380368,7 +380371,7 @@ skelettartig-isect := intersect-adv-le &
 
 skepsis-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Skepsis" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-f,
                     KEYREL "_skepsis_n_rel",
                     KEYSORT prop_sit_poly,
@@ -386249,9 +386252,9 @@ sparförderung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-spargel-n := count-noun-le &
+spargel-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Spargel" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_spargel_n_rel",
                     KEYSORT food,
@@ -388644,7 +388647,7 @@ spielraum-location-n := quantity-alternating-noun-le &
 
 spielraum-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Spielraum" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_spielraum_n_rel",
                     KEYSORT abstract,
@@ -390614,9 +390617,9 @@ sprengsatz-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-sprengstoff-n := count-noun-le &
+sprengstoff-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Sprengstoff" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_sprengstoff_n_rel",
                     KEYSORT thing,
@@ -392772,9 +392775,9 @@ stadtbummel-n := count-noun-le &
                     MCLASS nclass-2_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-stadtentwicklung-n := count-noun-le &
+stadtentwicklung-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stadtentwicklung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_stadtentwicklung_n_rel",
                     KEYSORT abstr_sit_poly,
@@ -395453,7 +395456,7 @@ stau-n := count-noun-le &
 
 staub-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Staub" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-s-m,
                     KEYREL "_staub_n_rel",
                     KEYSORT entity,
@@ -399301,9 +399304,9 @@ stoerung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-stoff-n := count-noun-le &
+stoff-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Stoff" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_stoff_n_rel",
                     KEYSORT info_content,
@@ -400352,9 +400355,9 @@ strahlentherapie-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-strahlung-n := count-noun-le &
+strahlung-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Strahlung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_strahlung_n_rel",
                     KEYSORT abstr_sit_poly,
@@ -405759,9 +405762,9 @@ supervisory-board-n := count-noun-le &
                     MCLASS nclass-5 ],
    TOKENS.+LIST *native-trait-list* ].
 
-suppe-n := count-noun-le &
+suppe-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Suppe" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_suppe_n_rel",
                     KEYSORT anything,
@@ -410940,7 +410943,7 @@ teamgeist-n := count-noun-le &
 
 technik-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Technik" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_technik_n_rel",
                     KEYSORT anything,
@@ -412653,7 +412656,7 @@ tempo-30-zonen-n := count-noun-le &
 
 tempo-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Tempo" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_tempo_n_rel",
                     KEYSORT time,
@@ -425158,9 +425161,9 @@ uebergepaeck-n := mass-noun-le &
                     MCLASS nclass-3 ],
    TOKENS.+LIST *native-trait-list* ].
 
-uebergewicht-n := count-noun-le &
+uebergewicht-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Übergewicht" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_übergewicht_n_rel",
                     KEYSORT anything,
@@ -425354,9 +425357,9 @@ ueberlassung-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
-ueberlastung-n := count-noun-le &
+ueberlastung-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Überlastung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_überlastung_n_rel",
                     KEYSORT situation,
@@ -426299,7 +426302,18 @@ uebersichtskarte-n := count-noun-le &
                     MCLASS nclass-9 ],
    TOKENS.+LIST *native-trait-list* ].
 
+;;; Stress on the stem, inseparable prefix. Same motion sense and auxiliary.
+uebersiedeln-inseparable-i := intrans-erg-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
+ [ MORPH.LIST.FIRST.STEM < "übersiedel" >,
+   SYNSEM.LKEYS [ --SUBJOPT -,
+                  KEYREL "_übersiedeln_v_n-sein_rel",
+                  KEYSORT move_sit,
+                  MCLASS vclass-reg_-g ],
+   TOKENS.+LIST *native-trait-list* ].
+
 uebersiedeln-i := intrans-erg-particle-verb-le &
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--STATE.--STATE-OK - ] &
  [ MORPH.LIST.FIRST.STEM < "siedel" >,
    SYNSEM.LKEYS [ --SUBJOPT -,
                     --VCOMPFORM ueber-sp-form,
@@ -426568,7 +426582,7 @@ ueberwachen-var := trans-nerg-str-verb-le &
 
 ueberwachung-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Überwachung" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_überwachung_n_rel",
                     KEYSORT action_sit,
@@ -438381,9 +438395,9 @@ unstimmig-isect := intersect-adv-le &
                     MCLASS aclass_-u ],
    TOKENS.+LIST *native-trait-list* ].
 
-unstimmigkeit-n := count-noun-le &
+unstimmigkeit-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Unstimmigkeit" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_unstimmigkeit_n_rel",
                     KEYSORT anything,
@@ -448746,7 +448760,7 @@ vererbung-n := count-noun-le &
    TOKENS.+LIST *native-trait-list* ].
 
 verewigen-tr := trans-nerg-str-verb-le &
- [ MORPH.LIST.FIRST.STEM < "verewige" >,
+ [ MORPH.LIST.FIRST.STEM < "verewig" >,
    SYNSEM.LKEYS [ --COMPOPT -,
                     --SUBJOPT -,
                     KEYFORM haben-auxf,
@@ -451567,7 +451581,7 @@ verkaufszahl-n := count-noun-le &
 
 verkehr-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Verkehr" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_verkehr_n_rel",
                     KEYSORT action_sit,
@@ -480691,7 +480705,7 @@ wettberg-ne := proper-noun-name-le &
 
 wettbewerb-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wettbewerb" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_wettbewerb_n_rel",
                     KEYSORT situation,
@@ -481860,9 +481874,9 @@ widerstandskaempfer-n := count-noun-le &
                     MCLASS nclass-dict ],
    TOKENS.+LIST *native-trait-list* ].
 
-widerstandskraft-n := count-noun-le &
+widerstandskraft-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Widerstandskraft" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-f,
                     KEYREL "_widerstandskraft_n_rel",
                     KEYSORT property,
@@ -487240,7 +487254,7 @@ wohnquartier-n := count-noun-le &
 
 wohnraum-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Wohnraum" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_wohnraum_n_rel",
                     KEYSORT nongeo_location,
@@ -493032,9 +493046,9 @@ zeitungsmarkt-n := count-noun-le &
                     MCLASS nclass-1_+u ],
    TOKENS.+LIST *native-trait-list* ].
 
-zeitungspapier-n := count-noun-le &
+zeitungspapier-n := abstract-common-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zeitungspapier" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-n,
                     KEYREL "_zeitungspapier_n_rel",
                     KEYSORT anything,
@@ -496465,6 +496479,7 @@ zu_sprep-appr := zu-comp-prep-le &
    TOKENS.+LIST *native-trait-list* ].
 
 zu_sprep-appr-mod := mod-prep-le &
+ [ SYNSEM.LOC.CAT.SUBCAT.LIST.FIRST.LOC.--NOM-CUE.--GOAL-MOD modified ] &
  [ MORPH.LIST.FIRST.STEM < "zu" >,
    SYNSEM.LKEYS [ --COMPAGR d-n-g,
                     KEYREL zu_prep_rel,
@@ -501287,7 +501302,7 @@ zuspitzung-n := count-noun-le &
 
 zuspruch-n := quantity-alternating-noun-le &
  [ MORPH.LIST.FIRST.STEM < "Zuspruch" >,
-   SYNSEM.LKEYS [ --SUBJOPT -,
+   SYNSEM.LKEYS [ --SUBJOPT +,
                     KEYAGR c-n-m,
                     KEYREL "_zuspruch_n_rel",
                     KEYSORT communicat_sit,

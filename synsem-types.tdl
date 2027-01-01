@@ -20,7 +20,7 @@ nf-pp-aux := nf-pp & nf-aux & [ --OVERT-FORM fin-sm ].
 
 head := 
 	--zu-type &
-	[--NONSGF-TPC *top*,
+	[--NONSGF-TPC *top*, --PART-INSERT bool,
 	 --CARD-GEN adjunction, --LENGTH-UNIT bool, --AFTER-LENGTH bool, --CARDINAL bool, --ATTR-ELL bool, --ATTR-SPELLING *top*, --COMPARE-LEFT bool, --QUANTITY-ADV bool, --SHORT-STANDARD bool, --UNIT-STANDARD bool, --BARE-SCALE bool, --TIME-PRED bool, --NOMINAL-SETTING bool, --DEPICTIVE bool, --MODAL-IF bool,
 	 --TIME-FRONT bool,
 	 --V-INITIAL bool,
@@ -80,6 +80,7 @@ place-start := place-open.
 place-anchored := place-open & [ --BARE-APPOS-COMMA + ].
 place-specified := place-sequence & [ --BARE-APPOS-COMMA + ].
 modifier-cue := *avm* &
+ [ --ATTR-CARD bool, --PARTICIPLE-BASE *top* ] &
  [ --REL-ANCHOR *top*, --FACT-REL bool ] &
  [ --FRONT-RESULT bool ] &
  [ --QUOTED-MESSAGE bool, --OFFSET bool ] &
@@ -94,11 +95,12 @@ modifier-cue := *avm* &
 ;;; Free bare states and topics can be arguments. They are not
 ;;; ordinary spatial grounds in the alternating P constructions.
 nominal-cue := *avm* &
+ [ --PERIOD-MOD adjunction, --GOAL-MOD adjunction ] &
  [ --ARTICLE-PRED *top* ] &
  [ --WEAK-OBJECT bool, --SERIAL-GEN bool ] &
  [ --OPEN-RATE bool, --CLASSIFIER-PN pn, --CAN-COUNT bool, --RATE-PN pn, --LABELLED bool ] &
- [ --ADDRESS-FORM *top*, --TITLE-CASE *top*, --BARE-DAY bool, --DAY-NUM pn, --TIME-COUNT pn, --QUANT-TIME pn, --BARE-ELL bool, --BARE-SPELLING *top*, --ABSTRACT-START bool, --STATE-IN bool, --DANGER-IN bool, --TOPIC-OVER bool ] &
- [ --UNCOUNTED bool, --ADJ-BARE-SG bool, --ADJ-REF bool, --ADJ-N-GENDER *top*, --SET-DOMAIN bool, --GEN-ATTR adjunction, --ABSTRACT-MOD adjunction, --INDEPENDENT bool, --BARE-SG-GENDER *top* ].
+ [ --ADDRESS-FORM *top*, --TITLE-CASE *top*, --BARE-DAY bool, --DAY-NUM pn, --TIME-COUNT pn, --QUANT-TIME pn, --BARE-ELL bool, --BARE-SPELLING *top*, --SG-ELL-SPELLING *top*, --ABSTRACT-START bool, --STATE-IN bool, --DANGER-IN bool, --TOPIC-OVER bool ] &
+ [ --NUMERIC-AGE bool, --UNCOUNTED bool, --ADJ-BARE-SG bool, --ADJ-REF bool, --ADJ-N-GENDER *top*, --SET-DOMAIN bool, --GEN-ATTR adjunction, --ABSTRACT-MOD adjunction, --INDEPENDENT bool, --BARE-SG-GENDER *top* ].
 
 local-type := *avm*.
 
@@ -315,8 +317,8 @@ stem-or-sign :=
 
 ;;; The bare-list license has to be visible during chart packing.
 ;;; A packed ordinary coordination cannot discharge an article.
-restr-coll_min := *avm* & [ --QUOTE-CONTENT bool, --TURN-EDGE bool, --D-FREE bool, --OVERT-SUBJECT pn, --DROPPED-SUBJECT pn,
-   --BARE-SERIES bool, --PERSON-NUMBER bool, EMBEDDED-ONLY bool, --DASH-ASIDE bool, --DASH-IN bool, --DASH-OUT bool ].
+restr-coll_min := *avm* & [ --REQUIRES-FILLER bool, --QUOTE-CONTENT bool, --TURN-EDGE bool, --D-FREE bool, --OVERT-SUBJECT pn, --DROPPED-SUBJECT pn,
+   --BARE-SERIES bool, --PERSON-NUMBER bool, --NP-EMPHASIS bool, EMBEDDED-ONLY bool, --DASH-ASIDE bool, --DASH-IN bool, --DASH-OUT bool ].
 
 restr-coll_min1 := restr-coll_min &
 		   [ got-rpunct-msgpred bool ].
@@ -367,7 +369,12 @@ nn-edge := *avm* &
    --J-LEBENS bool,
    --J-REGEN bool,
    --J-MOTOR bool,
-   --J-SPIEL bool ].
+   --J-SPIEL bool,
+   --J-GRUND bool,
+   --J-MUSIK bool,
+   --J-BUNDES bool,
+   --J-LANDES bool,
+   --J-STROM bool ].
 
 stem-or-lex-sign :=
                    [ --NN-SITE *avm*, --NN-EDGE *avm* ] &

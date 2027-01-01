@@ -329,6 +329,8 @@ def-prep-noun-to-verb-mod-lrule :=
 
 indef-prep-noun-to-verb-mod-lrule :=
    event-pp-modifier-rule &
+   [ SYNSEM.LOC.CAT.HEAD.MOD.LOC.CONT.HOOK.INDEX.--ROLE-CONTROLLER #number,
+     ARGS.FIRST.SYNSEM.LOC.--ROLE-PN #number ] &
    [ SYNSEM indef-adj-or-verb-mod-preposition-synsem &
        [ LOC [ CAT.SUBCAT #sc, CONT #cont ] ],
      ARGS < [ SYNSEM indef-noun-mod-preposition-synsem &

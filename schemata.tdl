@@ -50,6 +50,8 @@ duration-nbar := measure-n1-head-rule-type &
 
 ;;; Retain the determiner's syncretism before syntactic case resolution.
 det-nbar := det-n1-head-rule-type &
+ [ SYNSEM.LOC.--NOM-CUE.--LABELLED #labelled,
+   ARGS.REST.FIRST.SYNSEM.LOC.--NOM-CUE.--LABELLED #labelled ] &
  [ SYNSEM.LOC.--NOM-CUE.--ARTICLE-PRED #pred,
    ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED #pred ] &
  ;;; A name with its own overt article cannot be a tight naming adjunct.
@@ -70,6 +72,7 @@ det-nbar := det-n1-head-rule-type &
  [ SYNSEM.--CASE-CUE #cue, ARGS.FIRST.SYNSEM.--CASE-CUE #cue ].
 
 empty-noun-modifier-rule :=
+ [ ARGS.FIRST.SYNSEM.LOC.CAT.HEAD.--PART-INSERT - ] &
  [ SYNSEM.--ARTICLE-TAIL + ] &
  [ SYNSEM.LOC.CAT.HEAD.--SHORT-STANDARD + ] &
  [ SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #case,
@@ -199,7 +202,7 @@ digit-one-sg := singular-determination-rule &
  [ SYNSEM.--MEASURE-BOUND +,
    ARGS.FIRST general-h-isect-rule-type &
       [ SYNSEM [ LPER +, --MEASURE-BOUND +,
-                 LOC [ --MOD-CUE [ --ATTR-PRED card_rel, --CARD-FORM "1" ],
+                 LOC [ --MOD-CUE [ --ATTR-PRED card_rel, --CARD-FORM "1", --ATTR-CARD + ],
                        UNIAGR.CAS.MORPH-CASE.--GEN-MOD unmodified,
                        CAT.SPR.FIRST.LOC.CAT.DROP-DET - ] ] ] ].
 
@@ -239,6 +242,9 @@ bare-nachfragedruck := bare-load-rule &
 ;;; A null plural determiner cannot alone supply a quantity. A numeral
 ;;; or other restriction on the unit, or an overt determiner, can.
 empty-det-pl :=
+ [ SYNSEM.LOC.--NOM-CUE.--GOAL-MOD #goal,
+   ARGS.FIRST.SYNSEM.LOC [ ADJUNCTION #mod,
+     CAT.SPR.FIRST.LOC.--NOM-CUE [ --PERIOD-MOD #mod, --GOAL-MOD #goal ] ] ] &
  [ SYNSEM.LOC.--NOM-CUE.--SET-DOMAIN - ] &
  [ SYNSEM.LOC.--MOD-CUE.--AFTER-STANDARD - ] &
  [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--OPEN-RATE - ] &
@@ -297,6 +303,9 @@ np-to-det := np-to-det-rule-type & [ ARGS.FIRST.SYNSEM.--FREE-NAME + ].
 ;;; A finite specificational subject on the right takes the postfield
 ;;; route. Extraction is independent of local subject attachment.
 h-subj :=
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--ROLE-CONTROLLER #role,
+   HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--ROLE-CONTROLLER #role,
+   NON-HEAD-DTR.SYNSEM.LOC.UNIAGR.PNG.PN #role ] &
  [ NON-HEAD-DTR.SYNSEM.--SPECIFICATION - ] &
  [ SYNSEM.LOC.--MOD-CUE.--NUMBER-END #numend,
    HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--NUMBER-END #boundary,
@@ -304,7 +313,10 @@ h-subj :=
  [ HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--GROUND-END #edge,
    NON-HEAD-DTR.SYNSEM.LOC.--NOM-CUE.--ABSTRACT-START #edge ] & [ HEAD-DTR.SYNSEM.--LOAD-EDGE #load, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #load ] &
           h-s-rule-type & [ SYNSEM [ --DIRECT-CP +, --PP-SITE + ] ] & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
-subj-h := [ SYNSEM.--LOAD-EDGE #load, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #load ] &
+subj-h :=
+ [ SYNSEM.LOC.CONT.HOOK.INDEX.--ROLE-CONTROLLER #role,
+   HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--ROLE-CONTROLLER #role,
+   NON-HEAD-DTR.SYNSEM.LOC.UNIAGR.PNG.PN #role ] & [ SYNSEM.--LOAD-EDGE #load, NON-HEAD-DTR.SYNSEM.--LOAD-EDGE #load ] &
           s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].
 imp-h-subj := h-s-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
 imp-subj-h := s-h-rule-type & [ SYNSEM.LOC.CONT.HOOK.INDEX [ E imp, SF comm ] ].
@@ -485,6 +497,8 @@ vcomp-h-4 := vc-head-rule &
 ;;; dash. An intervening ordinary adjunct supplies a fresh right edge.
 h-isect :=
  ;;; A following PP neither supplies nor removes prenominal marking.
+ [ SYNSEM.LOC.--MOD-CUE.--ATTR-CARD #card,
+   HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--ATTR-CARD #card ] &
  [ SYNSEM.LOC.--MOD-CUE [ --BARE-CARD-GEN #mark, --CARD-FORM #form, --ATTR-PRED #pred ],
    HEAD-DTR.SYNSEM.LOC.--MOD-CUE [ --BARE-CARD-GEN #mark, --CARD-FORM #form, --ATTR-PRED #pred ] ] &
  [ RESTR-COLL.--DASH-OUT #out, HEAD-DTR.RESTR-COLL.--DASH-OUT #boundary,
@@ -520,6 +534,7 @@ h-isect :=
 ;;; Only a lexical place derivative contributes the label cue. It is
 ;;; not shared by coordinated HEADs (deutsche und Schweizer Firmen).
 isect-h := isect-h-rule &
+    [ NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--PART-INSERT - ] &
     [ SYNSEM.--ARTICLE-TAIL + ] &
     ;;; In the right bracket keep a length with its immediately
     ;;; following dimension, as in drei Meter weit springen.
@@ -549,6 +564,12 @@ isect-h := isect-h-rule &
     [ NON-HEAD-DTR [ SYNSEM.LOC.--MOD-CUE.--AMOUNT-EDGE #comma, SIGNPUNCT.RPUNCT.--OVERT-COMMA #comma ] ] &
     ;;; Predicates belong to semantics. Coindexing them on the HEAD would
     ;;; incorrectly force coordinated adjectives to have the same predicate.
+    ;;; Participles have no lexical adjective KEY. Preserve the head
+    ;;; category independently of that possibly underspecified predicate.
+    [ SYNSEM.LOC.--MOD-CUE.--PARTICIPLE-BASE #base,
+      NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--PARTICIPLE-BASE #base ] &
+    [ SYNSEM.LOC.--MOD-CUE.--ATTR-CARD #card,
+      NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--CARDINAL #card ] &
     [ SYNSEM.LOC.--MOD-CUE.--CARD-FORM #form,
       NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--CARD-FORM #form ] &
     [ SYNSEM.LOC.--MOD-CUE [ --ATTR-PRED #pred, --ATTR-LEXICAL #lex ],
@@ -570,6 +591,7 @@ h-extra-isect := h-extra-isect-rule &
    NON-HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--DURATION-START #boundary ] &
  [ HEAD-DTR.SYNSEM.LOC.--MOD-CUE.--COMPARE-EDGE #prev,
    NON-HEAD-DTR.SYNSEM.LOC.CAT.HEAD.--COMPARE-LEFT #prev ].
+postfield-clock := postfield-clock-rule.
 h-extra-scop := h-extra-scop-rule.
 
 ;;; A scalar adverb immediately adjacent to a bare load cannot
@@ -676,6 +698,8 @@ imp-get-rpunct-msgpred := imp-get-rpunct-msgpred-rule-type & [signpunct.rpunct c
 
 
 coord-get-rpunct-msgpred := coord-get-rpunct-msgpred-rule-type.
+
+postinitial-connector := postinitial-rule.
 
 filler-h := topical-filler-rule &
  [ HEAD-DTR.SYNSEM.QUE [ LIST *null*, LAST *null* ], SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ].

@@ -997,7 +997,11 @@ general-h-uc-rule-type :=
 							 cont.hook #hook]]].
 
 
-cf-s-rule-type :=
+;;; The two completed projections before filling the prefield have
+;;; either terminated the V1 scope stack or closed a right bracket.
+postinitial-host := headed-rule.
+
+cf-s-rule-type := postinitial-host &
 		 super-general-valence-rule-type &
 		 head-first-rule &
 		 [synsem [loc [sgf #sgf,
@@ -1777,7 +1781,7 @@ v-ini-scop-rule-type :=
 								LAST #lm]]]]. 
 
 
-v_ini_term := headed-unary-rule &
+v_ini_term := postinitial-host & headed-unary-rule &
 	      inher-anc-unary &
 	      inher-nonloc &
 	      [SYNSEM [LOC [CAT #cat  & 
@@ -2919,6 +2923,7 @@ adj-topic-drop-rule := basic-adj-topic-drop-rule &
 		       get-rpunct-msgpred-rule-type.
 
 basic-topic-drop-rule :=
+ [ HEAD-DTR.RESTR-COLL.--REQUIRES-FILLER - ] &
 			no-ltops-headed-rule &
 			headed-unary-rule & 
 			collect-constr-1-liszt  & 
@@ -3220,7 +3225,7 @@ q-tag-rule-coord := confirmation-tag-rule &
              [ SYNSEM [ LOC [ CAT.HEAD initial_+_fin-verb-head,
                               CONT.HOOK.INDEX.SF prop-or-comm ], V2 v2 ] ], [] > ].
 
-extraposition-rule-type :=
+postfield-site :=
   headed-binary-rule & [
   synsem       adj-or-verb-synsem & [loc.cat.extra-poss x_+ & s-],
   head-dtr     #hd,
@@ -3234,17 +3239,27 @@ extraposition-rule-type :=
                          ]
                 ]
          ],
-         #nhd & [ 
-         synsem saturated-synsem & [
-                loc [cat [ head  extrapos_head & [
-                                extra +
-                                ]
-                        ],
-	             sgf sgf-lee- ] 
-                ]
-         ]
+         #nhd
        >
   ].
+
+extraposition-rule-type := postfield-site &
+ [ NON-HEAD-DTR.SYNSEM saturated-synsem &
+   [ LOC [ CAT.HEAD extrapos_head & [ EXTRA + ], SGF sgf-lee- ] ] ].
+
+;;; A match clock annotation can follow the entire verbal bracket.
+;;; It occupies a postfield site even though it is not a PP or a CP.
+postfield-clock-rule := postfield-site & general-h-isect-rule-type &
+    apply-left-sister-rpunct-no-semicol-rule-type &
+    inher-left-sister-pnctpr-binary-rule-type & inher-punctpair-binary-rule-type &
+ [ SYNSEM.LOC.CAT.EXTRA-POSS #site,
+   HEAD-DTR [ SYNSEM.LOC.CAT [ HEAD verb-head, EXTRA-POSS #site & x_a+ ],
+              SIGNPUNCT.RPUNCT no_punct_min ],
+   NON-HEAD-DTR [ SYNSEM intersect-adv-synsem &
+                     [ LEX +, PHRASE -,
+                       LOC.CONT.RELS <! [ PRED "_spielminute_a_rel", CARG #time ] !> ],
+                  TOKENS.+LIST < [ +CLASS match_minute_ne, +CARG #time ] > ] ].
+
 
 h-extra-s-rule-type :=
                       [ SYNSEM.LOC.CONT.HOOK.INDEX.SF prop-or-ques ] &
@@ -3577,7 +3592,11 @@ basic-lockere-apposition-rule-type2-1 := basic-lockere-apposition-rule-type2 &
 												     NODEF-AGR #agr ]] > ] ] > ].
 
 ;...weisen entweder Kasuskongruenz auf (diese Regel) oder stehen im Nominativ (uebernaechste Regel). Bei Kasuskongruenz im Nominativ feuert diese Regel nicht ( CAS.MORPH-CASE acc-dat-gen-val ), um Doppellizensierung zu vermeiden. 
+;;; As in type 2-2 below, a free name is already quantifiable. A
+;;; first name occupying its left periphery does not turn that name
+;;; into a determinerless title. Keep the saturated NP path.
 lockere-apposition-cas-agree-rule-type2-1-nodash := basic-lockere-apposition-rule-type2-1 &
+    [ ARGS.REST.FIRST.SYNSEM.--APPOS-NE - ] &
 						    cas-agree-apposition-rule-type &
 						    appos-nodash-rule-type &
 						    basic-lockere-nondash-noun-apposition-rule-type &
@@ -3590,6 +3609,7 @@ lockere-apposition-cas-agree-rule-type2-1-dash :=  basic-lockere-apposition-rule
 
 ;Artikellose Appositionen mit besetzter linker Peripherie im Nominativ
 lockere-apposition-nominat-rule-type2-1-nodash := basic-lockere-apposition-rule-type2-1 &
+    [ ARGS.REST.FIRST.SYNSEM.--APPOS-NE - ] &
 						  nominative-apposition-rule-type &
 						  appos-nodash-rule-type &
 						  basic-lockere-nondash-noun-apposition-rule-type.
@@ -3770,6 +3790,7 @@ complex-nn-rule-type := self-less-rule-type &
 
 			  
 complex-ne-rule-type :=
+ [ SYNSEM.--APPOS-NE + ] &
  [ SYNSEM.LOC [ --NOM-CUE.--CLASSIFIER-PN #n, UNIAGR.PNG.PN #n ],
    ARGS < [ SYNSEM.--BARE-NAME-AGR.PNG.PN #n ],
           [ SYNSEM.--BARE-NAME-AGR.PNG.PN #n ] > ] &
@@ -4228,7 +4249,8 @@ slash-intro-rule-type :=
 
 ;; BC: UNified version of SGF and subj extraction
 subj-slash-intro-rule :=
- [ SYNSEM.LOC [ SGF.--SUBJECT-TOPIC #pn ],
+ [ SYNSEM.LOC [ SGF.--SUBJECT-TOPIC #pn, CONT.HOOK.INDEX.--ROLE-CONTROLLER #pn ],
+   HEAD-DTR.SYNSEM.LOC.CONT.HOOK.INDEX.--ROLE-CONTROLLER #pn,
    HEAD-DTR.SYNSEM.LOC.CAT.SUBJ.FIRST.LOC.UNIAGR.PNG.PN #pn ] &
 			 slash-intro-rule-type &
 			 [synsem [loc [cont.hook.index  [--tpc tpc-subj],
@@ -4787,6 +4809,10 @@ support-object-rule := empty-det-rule-type &
    ARGS.FIRST.SYNSEM.LOC [ CAT.SPR.FIRST.LOC.CAT.DROP-DET -, UNIAGR a-s-g ] ].
 
 singular-determination-rule :=
+  ;;; Only an adjective without an overt head supplies a spelling
+  ;;; value. Plural ellipses and overt determiners do not pass here.
+  [ SYNSEM.LOC.--NOM-CUE.--SG-ELL-SPELLING #spelling,
+    ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--BARE-SPELLING #spelling ] &
   [ SYNSEM.LOC.--NOM-CUE.--UNCOUNTED #uncounted,
     ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--UNCOUNTED #uncounted ] &
   [ SYNSEM [ --QUANTITY-EDGE #free, LOC.CONT.HOOK.INDEX.SORT.--FREE-QUANTITY #free ] ] &
@@ -5129,6 +5155,34 @@ comparative-subset-pp := comparative-subset &
     [ LEX -, PHRASE +, LOC [ CAT.HEAD comp-prep-head & [ PFORM von-pform ],
            CONT [ HOOK.XARG #x, KEY prep_comp_rel & [ PRED _von_p_sel_rel ] ] ] ] ].
 
+;;; Nacherstposition. The connector takes scope above the terminated
+;;; V1 projection, including any negation. It cannot fill SLASH or
+;;; modify a second postinitial projection. The left filler is still
+;;; required by the ordinary V2 construction. No SGF subject sharing
+;;; across the intervening connector.
+postinitial-rule := head-last-rule & collect-2-liszt &
+ [ RESTR-COLL.--REQUIRES-FILLER + ] &
+   no-commapair-binary-rule-type & got-no-rpunct-msgpred-rule-type &
+ [ LR lr-syntax_min,
+   SYNSEM saturated-comp-fin-verb-synsem &
+      [ NONLOC #nl, QUE #que, LEX -, PHRASE +, V2 non_v2, --LAST-SCOPE #scope,
+        LOC [ CAT #cat, COORD #coord, ANC #anc, ERG #erg, SGF [ LOR #lor, LEE <> ],
+              ADJUNCTION unmodifiable,
+              CONT [ KEY #key, HOOK [ INDEX #e, LTOP #outer, XARG #x, _LTOPS <! !> ] ] ] ],
+   ARGS < postinitial-adv-le &
+            [ KEY-ARG +, SYNSEM [ LEX +, PHRASE -, NONLOC contains-no-slash,
+                                  LOC.CONT.HOOK [ LTOP #outer, XARG #inner ] ],
+              SIGNPUNCT no_sign_punct ],
+          postinitial-host &
+            [ SYNSEM saturated-comp-fin-verb-synsem &
+                [ NONLOC #nl & contains-slash & [ SLASH <! #gap !>, _SLASH <! #gap !> ],
+                  QUE #que, LEX -, V2 non_v2, --LAST-SCOPE #scope,
+                  LOC [ CAT #cat & [ HEAD initial_+_fin-verb-head ], COORD #coord,
+                        ANC #anc, ERG #erg, SGF.LOR #lor,
+                        CONT [ KEY #key, HOOK [ INDEX #e & [ SF prop-or-ques ],
+                                                LTOP #inner, XARG #x, _LTOPS <! !> ] ] ] ],
+              SIGNPUNCT [ LPUNCT no_punct_min, PAREN no_punct_min ] ] > ].
+
 topical-filler-rule := head-filler-rule-type &
  [ RESTR-COLL.--OVERT-SUBJECT #pn, HEAD-DTR.SYNSEM.LOC.SGF.--SUBJECT-TOPIC #pn ] &
  [ SYNSEM.--LAST-SCOPE #m, HEAD-DTR.SYNSEM.--LAST-SCOPE #m ].
@@ -5142,3 +5196,19 @@ shared-subject-coordination := coord-comp-fin-rule-type &
    NON-HEAD-DTR.SYNSEM
     [ V2 non_v2, LOC [ SGF sgf-lee+,
          CAT [ SUBJ <>, SUBCAT <! !>, VCOMP <>, UCOMPS <> ] ] ] ].
+
+;;; The associate supplies its own case, agreement, valence and index.
+;;; Use the nominal label rather than the quantifier's scope handle.
+np-emphasis-rule := head-first-rule & head-mrs-binary-rule &
+ no-commapair-binary-rule-type &
+ [ RESTR-COLL.--NP-EMPHASIS +,
+   SYNSEM saturated-ref-noun-synsem &
+      [ LOC [ CAT #cat, UNIAGR #agr, ANC #anc, CONT.HOOK #hook, COORD - ],
+        NONLOC #nl, LEX -, PHRASE +, LEX-COMPLETE +, QUE #que ],
+   ARGS < [ RESTR-COLL.--NP-EMPHASIS -, SYNSEM saturated-ref-noun-synsem &
+              [ LOC [ CAT #cat, UNIAGR #agr, ANC #anc,
+                      CONT [ HOOK #hook & [ INDEX #x & ref-ind ], KEY.LBL #l ] ],
+                NONLOC #nl, LEX-COMPLETE +, QUE #que ],
+            SIGNPUNCT.RPUNCT no_punct_min & [ --OVERT-COMMA - ] ],
+          [ SYNSEM.LOC [ CAT.HEAD np-emphasis-head, CONT.KEY [ ARG1 #x, LBL #l ] ],
+            KEY-ARG + ] > ].

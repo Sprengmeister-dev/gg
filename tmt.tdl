@@ -139,7 +139,9 @@ personal_candidate_ne := named_entity.
 proper_ne := personal_candidate_ne.
 bound_given_ne := named_entity.
 initial_given_ne := personal_candidate_ne & bound_given_ne.
-supported_given_ne := named_entity.
+;;; Additional first-name arcs coexist with ordinary lookup.
+alternative_given_ne := named_entity.
+supported_given_ne := alternative_given_ne.
 reviewed_given_ne := supported_given_ne & [ +BOUND-GIVEN + ].
 registered_given_ne := supported_given_ne & bound_given_ne.
 news_given_ne := personal_candidate_ne & supported_given_ne & [ +BOUND-GIVEN + ].
@@ -147,7 +149,7 @@ registered_given_trait := prospective_given_trait.
 corroborated_given_trait := token_trait.
 initialism_ne := named_entity.
 surname_ne := named_entity.
-paired_given_ne := named_entity.
+paired_given_ne := alternative_given_ne.
 file_ne := proper_ne.
 url_ne := proper_ne.
 email_ne := proper_ne.
@@ -192,6 +194,24 @@ non_alphanumeric := non_ne.
 alphanumeric := non_ne &
 [ +CASE token_case ].
 alphabetic := alphanumeric.
+;;; Internal marks are outside the alphanumeric name-guessing class.
+marked_person_string := non_ne.
+inflected_initialism_string := non_ne.
+plus_label_upper := non_ne.
+plus_label_title := non_ne.
+mixed_service_string := non_ne.
+numeric_age_noun := alphanumeric & [ +CASE capitalized ].
+numeric_decade := alphanumeric & [ +CASE capitalized ].
+paired_adjective := alphanumeric & [ +CASE non_capitalized ].
+;;; Add an unsplit alternative before the ordinary hyphen rule. Keep
+;;; the entire compound in the predicate and expose the ending to ACE.
+paired_adjective_tmt := token_mapping_rule &
+ [ +CONTEXT < [ +CLASS non_ne, +CARG #c, +ID #id, +FROM #f, +TO #t ] >,
+   +OUTPUT < [ +FORM "paaradjektiv${C1:+FORM:2}", +CLASS paired_adjective,
+               +TRAIT native_trait, +PRED "_${lc(C1:+FORM:1)}_a_rel",
+               +CARG #c, +TNT null_tnt, +STAG null_tnt,
+               +ID #id, +FROM #f, +TO #t ] > ].
+
 numeric_adjective := alphanumeric & [ +CASE non_capitalized ].
 numeric := alphanumeric.
 
@@ -375,6 +395,13 @@ ne_tmt := one_one_tmt &
 
 
 
+road_label_tmt := token_mapping_rule &
+ [ +CONTEXT < [], [ +CLASS route_ref_ne, +TRAIT generic_trait,
+                +PRED #p, +CARG #c, +ID #id, +FROM #from, +TO #to ] >,
+   +OUTPUT < [ +FORM "${C2:+FORM:1}", +TRAIT generic_trait, +CLASS route_label_ne,
+               +PRED #p, +CARG #c, +ID #id, +FROM #from, +TO #to, +TNT null_tnt, +STAG null_tnt ] >,
+   +POSITION "C1<C2, O1@C2" ].
+
 add_ne_tmt := token_mapping_rule &
 [ +CONTEXT < [ +FORM #form, +CLASS non_ne,
                +PRED #pred, +CARG #carg,
@@ -452,3 +479,7 @@ attached_modifier := bound_modifier.
 ;;; Standalone parenthesized integer. The syntactic host supplies
 ;;; the interpretation. Preserve any following punctuation separately.
 parenthetic_integer_ne := named_entity.
+news_agency_ne := named_entity.
+match_minute_ne := named_entity.
+route_ref_ne := named_entity.
+route_label_ne := named_entity.

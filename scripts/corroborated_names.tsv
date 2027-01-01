@@ -37,6 +37,7 @@ Aich	place
 Aichelberg	place
 Aichhalden	place
 Aichstetten	place
+Aigen	short
 Aigle	place
 Ainring	place
 Aiterhofen	place
@@ -64,6 +65,7 @@ Allersberg	place
 Allershausen	place
 Allhaming	place
 Allhartsberg	place
+Allmersbach	short
 Allschwil	place
 Alpbach	place
 Alperstedt	place
@@ -141,6 +143,7 @@ Ascheberg	place
 Ascheffel	place
 Aschheim	place
 Aspach	place
+Asparn	short
 Asperhofen	place
 Assling	place
 Atalay	family
@@ -306,7 +309,9 @@ Boyata	family
 Boye	family
 Brackel	place
 Brahmenau	place
+Bramberg	short
 Brandenberg	place
+Braunau	short
 Braverman	family
 Breese	place
 Breiholz	place
@@ -482,6 +487,7 @@ Dietersdorf	place
 Dietikon	place
 Dietmanns	place
 Dietmannsried	place
+Dießen	short
 Dimitrakopoulos	family
 Dimitrow	family
 Dingden	place
@@ -633,6 +639,7 @@ Emleben	place
 Emmelshausen	place
 Emmen	place
 Emmering	place
+Emmersdorf	short
 Emmetten	place
 Emskirchen	place
 Endo	family
@@ -642,6 +649,7 @@ Ennetbürgen	place
 Ennsdorf	place
 Ensdorf	place
 Entlebuch	place
+Enzersdorf	short
 Enzersfeld	place
 Eppelborn	place
 Eppertshausen	place
@@ -680,6 +688,7 @@ Etzelwang	place
 Etzleben	place
 Eugendorf	place
 Euratsfeld	place
+Eutingen	short
 Evenepoel	family
 Everswinkel	place
 Evessen	place
@@ -716,6 +725,7 @@ Fischbachau	place
 Fischerbach	place
 Flaach	place
 Flachau	place
+Fladnitz	short
 Flamatt	place
 Flarchheim	place
 Flattach	place
@@ -765,6 +775,7 @@ Frontenhausen	place
 Frutigen	place
 Fuldabrück	place
 Fulpmes	place
+Fuschl	short
 Fußach	place
 Fügenberg	place
 Füllinsdorf	place
@@ -837,6 +848,7 @@ Glattfelden	place
 Gloggnitz	place
 Glosemeyer	family
 Glött	place
+Gmund	short
 Gmunden	place
 Gnas	place
 Gnosca	place
@@ -920,6 +932,7 @@ Gröbenzell	place
 Gröbming	place
 Grödig	place
 Grönborg	family
+Grünau	short
 Grünburg	place
 Grünheide	place
 Grünwald	place
@@ -946,12 +959,14 @@ Göhren	place
 Göldenitz	place
 Gönnebek	place
 Gönnheim	place
+Göpfritz	short
 Göritz	place
 Görmin	place
 Görwihl	place
 Göschitz	place
 Göschwitz	place
 Gössendorf	place
+Göstling	short
 Götzis	place
 Gößweinstein	place
 Gülen	family
@@ -1002,6 +1017,8 @@ Harzungen	place
 Hasbergen	place
 Haschendorf	place
 Haseldorf	place
+Haseloff	family
+Haslau	short
 Hasle	place
 Hasloh	place
 Hassendorf	place
@@ -1047,6 +1064,7 @@ Henare	family
 Henau	place
 Henfenfeld	place
 Hengersberg	place
+Henndorf	short
 Hennweiler	place
 Herbsleben	place
 Herdern	place
@@ -1059,6 +1077,7 @@ Heroldsberg	place
 Herre	family
 Herrmannsacker	place
 Herrnbaumgarten	place
+Herrsching	short
 Hersche	family
 Herxheim	place
 Herzogenburg	place
@@ -1122,6 +1141,7 @@ Hohndorf	place
 Hohne	place
 Hohnstorf	place
 Hollenbach	place
+Hollersbach	short
 Hollnseth	place
 Holungen	place
 Holzwickede	place
@@ -1149,6 +1169,7 @@ Hutthurm	place
 Hägglingen	place
 Häuslingen	place
 Höchberg	place
+Höchstädt	short
 Höflein	place
 Hölstein	place
 Hönigsberg	place
@@ -1301,11 +1322,13 @@ Keita	family
 Keitum	place
 Kelberg	place
 Kellenhusen	place
+Kematen	short
 Kemnitz	place
 Kempfeld	place
 Kenny	family
 Kerspleben	place
 Kessin	place
+Keutschach	short
 Kiebitzreihe	place
 Kiefersfelden	place
 Kienberg	place
@@ -1330,6 +1353,7 @@ Kirchseeon	place
 Kirchzarten	place
 Kirilenko	family
 Kirkel	place
+Kirnberg	short
 Kishida	family
 Kist	place
 Kittlitz	place
@@ -1361,6 +1385,7 @@ Kolsass	place
 Konolfingen	place
 Konradsheim	place
 Kontaveit	family
+Kopfing	short
 Koppl	place
 Korbußen	place
 Korntal	place
@@ -1371,6 +1396,7 @@ Kramsach	place
 Kranenburg	place
 Krattigen	place
 Kratzeburg	place
+Kraubath	short
 Krejcikova	family
 Kremperheide	place
 Kremsmünster	place
@@ -1547,6 +1573,7 @@ Lochau	place
 Lockenhaus	place
 Lofer	place
 Loffenau	place
+Loipersdorf	short
 Lommis	place
 Longkamp	place
 Longuich	place
@@ -1560,12 +1587,14 @@ Loretto	place
 Losheim	place
 Loxstedt	place
 Ludesch	place
+Luftenberg	short
 Lugano	place
 Luginbühl	family
 Luisenthal	place
 Lukaku	family
 Lukebakio	family
 Lungescu	family
+Lunz	short
 Luterbach	place
 Lutze	family
 Lutzmannsburg	place
@@ -1624,6 +1653,7 @@ Marzhausen	place
 Marzling	place
 Masia	family
 Matarazzo	family
+Matrei	short
 Matsuno	family
 Mattighofen	place
 Mattsee	place
@@ -1670,6 +1700,7 @@ Messel	place
 Metelen	place
 Metnitz	place
 Metterich	place
+Mettersdorf	short
 Mettingen	place
 Mettlach	place
 Mettmach	place
@@ -1695,7 +1726,9 @@ Mintraching	place
 Mitoma	family
 Mitteleschenbach	place
 Mittelneufnach	place
+Mitterdorf	short
 Mitterfels	place
+Mitterkirchen	short
 Mittersill	place
 Mitterskirchen	place
 Mkhitaryan	family
@@ -1741,6 +1774,7 @@ Muotathal	place
 Muraoka	family
 Murau	place
 Muri	place
+Murnau	short
 Musau	place
 Muslu	family
 Mustafi	family
@@ -1756,6 +1790,7 @@ Mönchsdeggingen	place
 Mönichkirchen	place
 Mönkebude	place
 Mönsheim	place
+Mörbisch	short
 Mörigen	place
 Möringen	place
 Mörsbach	place
@@ -1831,6 +1866,7 @@ Neundorf	place
 Neureichenau	place
 Neuried	place
 Neusiedl	place
+Neustift	short
 Neutal	place
 Neverin	place
 Nevrivy	family
@@ -1938,6 +1974,7 @@ Oberstadt	place
 Oberstaufen	place
 Obersöchering	place
 Obertraun	place
+Obertrum	short
 Oberuzwil	place
 Obervellach	place
 Oberwaltersdorf	place
@@ -1984,6 +2021,7 @@ Ostenfeld	place
 Osterby	place
 Ostermundigen	place
 Ottendorf	place
+Ottenhöfen	short
 Ottenschlag	place
 Ottensheim	place
 Ottensoos	place
@@ -2062,6 +2100,7 @@ Plainfeld	place
 Pliening	place
 Pluwig	place
 Pobershau	place
+Podersdorf	short
 Podolyak	family
 Poggersdorf	place
 Poing	place
@@ -2103,7 +2142,9 @@ Puchenstuben	place
 Puchheim	place
 Puderbach	place
 Pulkau	place
+Pullach	short
 Pullenreuth	place
+Purbach	short
 Purgstall	place
 Purkersdorf	place
 Putzleinsdorf	place
@@ -2112,6 +2153,7 @@ Pääbo	family
 Pöchlarn	place
 Pöcking	place
 Pöllwitz	place
+Pörtschach	short
 Pöttelsdorf	place
 Pöttmes	place
 Pöttsching	place
@@ -2189,6 +2231,7 @@ Rekabi	family
 Reken	place
 Rellingen	place
 Renens	place
+Rennweg	short
 Renthendorf	place
 Rethen	place
 Rettenbach	place
@@ -2233,6 +2276,7 @@ Ronshausen	place
 Rorbas	place
 Rorschach	place
 Rosdorf	place
+Rosenau	short
 Rossau	place
 Rothrist	place
 Rotkreuz	place
@@ -2278,6 +2322,7 @@ Rüthi	place
 Rüti	place
 Saalbach	place
 Saalburg	place
+Saalfelden	short
 Saarhölzbach	place
 Saarijärvi	family
 Saarwellingen	place
@@ -2320,6 +2365,7 @@ Schattdorf	place
 Schaufling	place
 Schechen	place
 Scheeßel	place
+Scheffau	short
 Scheiblingkirchen	place
 Scheidt	place
 Scheifling	place
@@ -2350,6 +2396,7 @@ Schlöben	place
 Schmirn	place
 Schnega	place
 Schnepfau	place
+Schonach	short
 Schopfloch	place
 Schoppernau	place
 Schruns	place
@@ -2365,6 +2412,7 @@ Schwadorf	place
 Schwanau	place
 Schwanenstadt	place
 Schwanewede	place
+Schwarzau	short
 Schwarzburg	place
 Schwarzenau	place
 Schwarzenbruck	place
@@ -2441,6 +2489,7 @@ Sickerode	place
 Siedenburg	place
 Siedlinghausen	place
 Siegenburg	place
+Siegendorf	short
 Sieghartskirchen	place
 Siegsdorf	place
 Sierning	place
@@ -2492,6 +2541,7 @@ Staad	place
 Stadel	place
 Stadelhofen	place
 Stadensen	place
+Stadl	short
 Stadtlauringen	place
 Stadum	place
 Stahnsdorf	place
@@ -2508,6 +2558,7 @@ Steckborn	place
 Steeden	place
 Steffisburg	place
 Stegersbach	place
+Steinakirchen	short
 Steinbergkirche	place
 Steinbrunn	place
 Steinebach	place
@@ -2528,6 +2579,7 @@ Stockum	place
 Stollhof	place
 Stotzing	place
 Straden	place
+Strasshof	short
 Straußfurt	place
 Strengberg	place
 Strohn	place
@@ -2537,6 +2589,7 @@ Stulln	place
 Stäfa	place
 Stöckelsberg	place
 Stössing	place
+Stötten	short
 Stöttera	place
 Stützerbach	place
 Suben	place
@@ -2559,6 +2612,7 @@ Taalas	family
 Tadten	place
 Tafers	place
 Tainach	place
+Taiskirchen	short
 Tangstedt	place
 Tannenberg	place
 Tannheim	place
@@ -2628,6 +2682,7 @@ Traiskirchen	place
 Traismauer	place
 Tramelan	place
 Trappenkamp	place
+Trautmannsdorf	short
 Trebesing	place
 Trebnitz	place
 Treffelstein	place
@@ -2702,6 +2757,7 @@ Utenbach	place
 Uthoff	family
 Uttendorf	place
 Uttenreuth	place
+Utting	short
 Uttwil	place
 Utzenaich	place
 Utzenstorf	place
@@ -2830,6 +2886,7 @@ Weikendorf	place
 Weilmünster	place
 Weiltingen	place
 Weisendorf	place
+Weissenbach	short
 Weitefeld	place
 Weitensfeld	place
 Weitersfeld	place
@@ -2901,12 +2958,14 @@ Wilfersdorf	place
 Wilhelmsburg	place
 Wilhelmsdorf	place
 Wilhermsdorf	place
+Willendorf	short
 Willingen	place
 Willingshausen	place
 Willstätt	place
 Wilstedt	place
 Wiltingen	place
 Wimmis	place
+Wimpassing	short
 Wimsheim	place
 Wincheringen	place
 Windach	place
@@ -2937,6 +2996,7 @@ Wolfsbach	place
 Wolfschlugen	place
 Wolfurt	place
 Wolhusen	place
+Wolkersdorf	short
 Wollbach	place
 Wolnzach	place
 Wolsdorf	place

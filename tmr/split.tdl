@@ -95,6 +95,17 @@ derivational_prefix_tmr := two_one_final_form_tmt &
 ;; _fix_me_
 ;; there will be more to do about slashes, no doubt ...         (12-jan-09; oe)
 ;;
+;;; Keep the regional desk with its agency. Elsewhere the normal
+;;; treatment of alphabetic slashes remains available.
+news_agency_tmr := token_mapping_rule & mal_mapping_rule &
+ [ +CONTEXT < [ +FORM "(" ], [ +FORM ")" ], [ +FORM ^[–—-]$ ] >,
+   +INPUT < [ +FORM ^(dpa|dpa/(?:lsw|lby|bb|lhe|mv|lni|lno|lnw|lrs|sn|sa|th)|ots|AFP|AP|APA|KNA|epd|sid|SID|Reuters)$,
+              +CLASS non_ne, +ID #id, +FROM #from, +TO #to, +PRED #p, +CARG #c ] >,
+   +OUTPUT < [ +FORM "${I1:+FORM:1}", +CLASS news_agency_ne,
+               +ID #id, +FROM #from, +TO #to, +PRED #p, +CARG #c,
+               +TRAIT generic_trait, +TNT null_tnt, +STAG null_tnt ] >,
+   +POSITION "C1<I1, I1<C2, C2<C3, O1@I1" ].
+
 alphabetic_slash_tmr := one_three_tmt &
 [ +INPUT < [ +FORM ^(.+)/([[:alnum:]]+)$,             
              +TRAIT #trait, +CLASS non_ne,

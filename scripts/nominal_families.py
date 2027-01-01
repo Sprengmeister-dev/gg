@@ -63,6 +63,8 @@ def validate(archive, forms):
 LEXICAL_UNITS = (
     ('bild', 'schirm'), ('schnee', 'fall'), ('kinder', 'garten'),
     ('flug', 'hafen'), ('kunst', 'stoff'), ('kraft', 'stoff'),
+    ('grund', 'schul'), ('musik', 'schul'), ('bundes', 'polizei'),
+    ('landes', 'liga'), ('strom', 'preis'),
     ('hand', 'werk'), ('daten', 'bank'), ('lebens', 'mittel'),
     ('regen', 'bogen'), ('motor', 'rad'), ('spiel', 'waren'),
 )

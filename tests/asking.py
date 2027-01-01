@@ -162,7 +162,6 @@ UNIQUE = {
     'Er fragte mich, ob ich komme.',
     'Er fragte mich, wer ich bin.',
     'Er fragte mich, wo ich wohne.',
-    'Er fragt mich, was ich will.',
     'Er fragt sich, ob ich komme.',
     'Er wurde gefragt.',
     'Ich wurde gefragt.',
@@ -219,6 +218,21 @@ def check(rows):
         matches = [r for r in readings if f' {frame} ' in r]
         if not matches:
             yield f'{sentence} missing {frame}'
+        if sentence == 'Er fragt mich, was ich will.':
+            # A supplementary relative can also refer to the asking event.
+            # Require exactly one of each and check both semantic links.
+            kinds = []
+            for row in readings:
+                ep = {p['name']: p for p in predicates(row)}
+                want = ep.get('_wollen_v_n-a-haben_rel', {}).get('LBL')
+                link = ep.get('continuation_rel', {})
+                if want and 'SF: ques ' in row and ep.get('_fragen_v_n-a-h-haben_rel', {}).get('ARG3') == want:
+                    kinds.append('question')
+                elif (want and 'SF: ques ' not in row and link.get('ARG2') == want
+                      and link.get('ARG1') == ep.get('_fragen_v_n-a-haben_rel', {}).get('ARG0')):
+                    kinds.append('relative')
+            if len(readings) != 2 or sorted(kinds) != ['question', 'relative']:
+                yield f'{sentence} expected one selected question and one event relative'
         if sentence in UNIQUE and len(readings) != 1:
             yield f'{sentence} expected one reading, got {len(readings)}'
         for row in matches:

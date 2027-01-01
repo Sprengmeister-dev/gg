@@ -8,14 +8,15 @@ TABLE = Path(__file__).resolve().parents[1] / 'scripts/corroborated_names.tsv'
 FORMS = {}
 for line in TABLE.read_text(encoding='utf8').splitlines():
     name, kind = line.split('\t')
-    if kind == 'place':
+    if kind in {'place', 'short'}:
         FORMS[f'Er lebt in {name}.'] = (name, '_in_p_loc_rel', 'ARG2')
     else:
         FORMS[f'{name} schläft.'] = (name, '_schlafen_v_n-haben_rel', 'ARG1')
 
 PAIRS = ['Max Verstappen', 'Max Eberl', 'Zubin Mehta', 'Sadio Mané', 'Ivona Dadic',
          'Vital Heynen', 'Franca Lehfeldt']
-BAD = ['Er lebt in scheeßel.', 'Er lebt in aadorf.', 'Er lebt in schmirn.',
+BAD = ['Er lebt in murnau.', 'Er lebt in dießen.', 'Murnau fehlen.',
+       'Er kennt haseloff.', 'Haseloff schlafen.', 'Er lebt in scheeßel.', 'Er lebt in aadorf.', 'Er lebt in schmirn.',
        'Er kennt verstappen.', 'Er hat in Eberl geschlafen.', 'Eberl schlafen.',
        'Scheeßel fehlen.', 'Sadio Mané schlafen.', 'Max Eberl schlafen.',
        'Er kennt max Verstappen.', 'Er kennt Max verstappen.', 'Zubin Tisch schläft.']

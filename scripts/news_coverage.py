@@ -2,7 +2,7 @@
 
 Use the original 100K archive locally. Split before parsing, without length,
 punctuation, domain or vocabulary filters. Only report held-out coverage when
-the complete evaluation half has been processed. No annotation enters ACE.
+the complete evaluation half has been processed. Optional development guidance uses only cached Jev probabilities.
 """
 import argparse
 from collections import Counter
@@ -14,7 +14,7 @@ import re
 import tarfile
 from threading import Lock
 
-from lexical_coverage import MEMORY_WARNING, TIME_WARNING, measure
+from lexical_coverage import limit_reason, measure
 
 SENTENCE_ROOTS = ('utterance-v-scnd', 'utterance-turn-seq', 'utterance-coord')
 SOURCE = 'deu_news_2023_100K'
@@ -31,8 +31,9 @@ class ResourceSummary:
     def observe(self, key, messages):
         status = ''.join(messages)
         ram = re.search(r'\bRAM:\s*(\d+)k\b', status)
-        memory = MEMORY_WARNING.search(status)
-        timeout = TIME_WARNING.search(status)
+        reason = limit_reason(status)
+        memory = reason in ('memory', 'both')
+        timeout = reason in ('timeout', 'both')
         with self.lock:
             if memory:
                 self.events['memory'] += 1
@@ -40,11 +41,14 @@ class ResourceSummary:
                 self.events['timeout'] += 1
             if memory and timeout:
                 self.events['both'] += 1
-            if ram:
-                amount = int(ram[1])
-                self.events['measured'] += 1
-                self.total += amount
-                self.peak = max(self.peak, amount)
+        if ram:
+            self.record_ram(int(ram[1]))
+
+    def record_ram(self, amount):
+        with self.lock:
+            self.events['measured'] += 1
+            self.total += amount
+            self.peak = max(self.peak, amount)
 
     def report(self):
         n = self.events['measured']
@@ -101,6 +105,9 @@ def main():
     p.add_argument('--memory', type=int, default=900)
     p.add_argument('--report-memory', action='store_true',
                    help='Summarize sentence arena use and limit warnings on stdout')
+    p.add_argument('--timings', action='store_true', help='Store elapsed milliseconds per job')
+    p.add_argument('--jev-cache', type=Path, help='Local development hints, never calls the API')
+    p.add_argument('--ace-jev', type=Path, help='Matching ACE build with preview support')
     group = p.add_mutually_exclusive_group(required=True)
     group.add_argument('--development', type=int, metavar='N')
     group.add_argument('--evaluation', action='store_true')
@@ -110,16 +117,42 @@ def main():
     jobs = split(args.archive)[1] if args.evaluation else development_sample(args.archive, args.development)
     roots = SENTENCE_ROOTS if args.sentences else None
     mode = 'sentence' if args.sentences else 'all'
+    guidance = None
+    if args.jev_cache or args.ace_jev:
+        if args.evaluation or not roots or not args.jev_cache or not args.ace_jev:
+            p.error('Require --development --sentences --jev-cache and --ace-jev')
+        if not args.jev_cache.is_dir() or not args.ace_jev.is_file():
+            p.error('Expected a cache directory and an ACE preview executable')
+        if args.memory < 256 or args.timeout < 5:
+            p.error('The preview needs a budget of 256 MiB and 5 seconds')
+        from news_jev import LocalGuidance
+        from explorer import jev_preview
+        guidance = LocalGuidance(args.ace_jev.resolve(), args.image, args.jev_cache, roots, jev_preview)
+        print('Local Jev guidance, independent fallback budget', flush=True)
+    methods = Counter()
     print('evaluation' if args.evaluation else 'development', mode, len(jobs), flush=True)
     counts = Counter()
     resources = ResourceSummary() if args.report_memory else None
     with args.output.open('x', encoding='utf8') as out:
         observe = resources.observe if resources else None
-        for i, result in enumerate(measure(args, jobs, observe, roots=roots), 1):
+        results = measure(args, jobs, observe, roots=roots, guidance=guidance, timings=args.timings)
+        for i, result in enumerate(results, 1):
             counts[result['status']] += 1
-            print(json.dumps({'id': result['id'], 'status': result['status'], 'roots': mode}), file=out, flush=True)
+            row = {'id': result['id'], 'status': result['status'], 'roots': mode}
+            if 'elapsed_ms' in result:
+                row['elapsed_ms'] = result['elapsed_ms']
+            if 'jev' in result:
+                methods[result['jev']] += 1
+                row.update({k: v for k, v in result.items() if k.startswith('jev')})
+                if resources and result['jev'] == 'hit' and result['jev_ram_kib'] is not None:
+                    resources.record_ram(result['jev_ram_kib'])
+            if resources and result['status'] == 'limit':
+                row['limit_reason'] = result['limit_reason']
+            print(json.dumps(row), file=out, flush=True)
             if not i % 100 or i == len(jobs):
                 print(i, counts, flush=True)
+    if guidance:
+        print('Jev', json.dumps(methods))
     if resources:
         print('ACE', json.dumps(resources.report()), flush=True)
 

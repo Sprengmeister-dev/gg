@@ -21,6 +21,7 @@ altar	altar	_altar_n_rel	8
 altstadt	altstadt	_altstadt_n_rel	8
 aluminium	aluminium	_aluminium_n_rel	22
 ameise	ameisen	_ameise_n_rel	8
+analyse	analyse	_analyse_n_rel	8
 analyst	analysten	_analyst_n_rel	8
 anbau	anbau	_anbau_n_rel	8
 anker	anker	_anker_n_rel	8
@@ -93,6 +94,7 @@ bericht	berichts	_bericht_n_rel	12
 besen	besen	_besen_n_rel	8
 bestand	bestands	_bestand_n_rel	12
 besuch	besuchs	_besuch_n_rel	12
+betreiber	betreiber	_betreiber_n_rel	8
 betrug	betrugs	_betrug_n_rel	12
 beweis	beweis	_beweis_n_rel	22
 bewusstsein	bewusstseins	_bewusstsein_n_rel	12
@@ -110,6 +112,7 @@ bogen	bogen	_bogen_n_rel	8
 bombe	bomben	_bombe_n_rel	8
 boot	boots	_boot_n_rel	12
 bord	bord	_bord_n_rel	8
+brauerei	brauerei	_brauerei_n_rel	8
 braut	braut	_braut_n_rel	8
 brennstoff	brennstoff	_brennstoff_n_rel	8
 brennstoffzelle	brennstoffzellen	_brennstoffzelle_n_rel	8
@@ -119,6 +122,7 @@ bruder	bruder	_bruder_n_rel	8
 brunnen	brunnen	_brunnen_n_rel	22
 brut	brut	_brut_n_rel	8
 brücke	brücken	_brücke_n_rel	8
+bundespolizei	bundespolizei	_bundespolizei_n_rel	8
 bundesrat	bundesrats	_bundesrat_n_rel	12
 bundestag	bundestags	_bundestag_n_rel	12
 busch	busch	_busch_n_rel	8
@@ -188,6 +192,7 @@ erlebnis	erlebnis	_erlebnis_n_rel	22
 ernte	ernte	_ernte_n_rel	22
 erotik	erotik	_erotik_n_rel	8
 ertrag	ertrags	_ertrag_n_rel	12
+erwachsen	erwachsenen	_erwachsen_n_rel	8
 erwerb	erwerbs	_erwerb_n_rel	12
 exil	exil	_exil_n_rel	8
 existenz	existenz	_existenz_n_rel	8
@@ -294,6 +299,7 @@ gras	gras	_gras_n_rel	22
 großstadt	großstadt	_großstadt_n_rel	8
 grube	gruben	_grube_n_rel	8
 grundsatz	grundsatz	_grundsatz_n_rel	22
+grundschule	grundschul	_grundschule_n_rel	8
 grundstück	grundstücks	_grundstück_n_rel	12
 größe	größen	_größe_n_rel	8
 gründer	gründer	_gründer_n_rel	22
@@ -335,6 +341,7 @@ hormon	hormon	_hormon_n_rel	8
 horn	horn	_horn_n_rel	22
 horror	horror	_horror_n_rel	22
 hose	hosen	_hose_n_rel	8
+hospiz	hospiz	_hospiz_n_rel	8
 hubschrauber	hubschrauber	_hubschrauber_n_rel	8
 hunger	hunger	_hunger_n_rel	8
 hygiene	hygiene	_hygiene_n_rel	22
@@ -432,6 +439,7 @@ küste	küsten	_küste_n_rel	8
 lack	lack	_lack_n_rel	8
 laie	laien	_laie_n_rel	8
 lamm	lamm	_lamm_n_rel	8
+landesliga	landesliga	_landesliga_n_rel	8
 landtag	landtags	_landtag_n_rel	12
 laser	laser	_laser_n_rel	22
 last	last	_last_n_rel	8
@@ -506,6 +514,7 @@ moral	moral	_moral_n_rel	8
 mund	mund	_mund_n_rel	22
 museum	museums	_museum_n_rel	12
 musical	musical	_musical_n_rel	8
+musikschule	musikschul	_musikschule_n_rel	8
 märchen	märchen	_märchen_n_rel	22
 mühle	mühlen	_mühle_n_rel	8
 nachbar	nachbar	_nachbar_n_rel	22
@@ -544,6 +553,7 @@ organ	organ	_organ_n_rel	8
 pandemie	pandemie	_pandemie_n_rel	22
 panik	panik	_panik_n_rel	8
 panne	pannen	_panne_n_rel	8
+pappe	papp	_pappe-substance_n_rel	8
 parkplatz	parkplatz	_parkplatz_n_rel	8
 pass	pass	_pass_n_rel	22
 passagier	passagier	_passagier_n_rel	8
@@ -604,6 +614,7 @@ rauschgift	rauschgift	_rauschgift_n_rel	8
 reaktor	reaktor	_reaktor_n_rel	8
 rebell	rebellen	_Rebell_n_rel	8
 recycling	recycling	_recycling_n_rel	22
+rede	rede	_rede_n_rel	8
 referenz	referenz	_referenz_n_rel	22
 regel	regel	_regel_n_rel	22
 regenbogen	regenbogen	_regenbogen_n_rel	8
@@ -618,6 +629,7 @@ residenz	residenz	_Residenz_n_rel	8
 ressource	ressourcen	_ressource_n_rel	8
 rest	rest	_rest_n_rel	22
 restaurant	restaurant	_restaurant_n_rel	22
+revier	revier	_revier_n_rel	8
 richter	richter	_richter_n_rel	22
 rind	rind	_Rind_n_rel	8
 ritter	ritter	_ritter_n_rel	8
@@ -675,6 +687,7 @@ schuld	schuld	_schuld_n_rel	22
 schulter	schulter	_schulter_n_rel	22
 schuss	schuss	_schuss_n_rel	22
 schwefel	schwefel	_Schwefel_n_rel	8
+schwein	schweine	_schwein_n_rel	8
 schwerpunkt	schwerpunkt	_schwerpunkt_n_rel	8
 schwester	schwester	_schwester_n_rel	22
 schädel	schädel	_schädel_n_rel	8
@@ -735,6 +748,7 @@ staub	staub	_staub_n_rel	22
 stelle	stellen	_stelle_n_rel	8
 stich	stich	_stich_n_rel	22
 stickstoff	stickstoff	_stickstoff_n_rel	8
+stimme	stimm	_stimme_n_rel	8
 stimme	stimmen	_stimme_n_rel	8
 stirn	stirn	_stirn_n_rel	8
 stock	stock	_stock_n_rel	22
@@ -748,6 +762,7 @@ streik	streik	_streik_n_rel	22
 streit	streit	_streit_n_rel	22
 stress	stress	_stress_n_rel	22
 stroh	stroh	_stroh_n_rel	22
+strompreis	strompreis	_strompreis_n_rel	8
 stube	stuben	_stube_n_rel	8
 student	studenten	_student_n_rel	8
 studio	studio	_studio_n_rel	22
@@ -773,6 +788,7 @@ taube	tauben	_taube_n_rel	8
 tausch	tausch	_tausch_n_rel	8
 taxi	taxi	_taxi_n_rel	22
 teich	teich	_teich_n_rel	8
+teilnahme	teilnahme	_teilnahme_n_rel	8
 teilnehmer	teilnehmer	_teilnehmer_n_rel	8
 teilzeit	teilzeit	_teilzeit_n_rel	8
 tempo	tempo	_tempo_n_rel	22
@@ -798,6 +814,7 @@ tracht	trachten	_tracht_n_rel	8
 training	trainings	_training_n_rel	12
 traktor	traktor	_Traktor_n_rel	8
 tram	tram	_tram_n_rel	8
+transparenz	transparenz	_transparenz_n_rel	8
 trauma	trauma	_trauma_n_rel	8
 treibstoff	treibstoff	_treibstoff_n_rel	8
 treppe	treppen	_treppe_n_rel	8
@@ -860,12 +877,14 @@ wechsel	wechsel	_wechsel_n_rel	22
 weinbau	weinbau	_weinbau_n_rel	8
 weizen	weizen	_weizen_n_rel	8
 welle	wellen	_welle_n_rel	8
+wellness	wellness	_wellness_n_rel	8
 werkstatt	werkstatt	_werkstatt_n_rel	8
 wertpapier	wertpapier	_wertpapier_n_rel	22
 wespe	wespen	_wespe_n_rel	8
 western	western	_western_n_rel	8
 widerspruch	widerspruchs	_widerspruch_n_rel	8
 widerstand	widerstands	_widerstand_n_rel	12
+wiederaufbau	wiederaufbau	_wiederaufbau_n_rel	8
 wiese	wiesen	_wiese_n_rel	8
 wildtier	wildtier	_wildtier_n_rel	22
 windkraft	windkraft	_Windkraft_n_rel	22
@@ -873,6 +892,7 @@ wintersport	wintersport	_wintersport_n_rel	8
 winzer	winzer	_Winzer_n_rel	8
 wohlfahrt	wohlfahrts	_wohlfahrt_n_rel	8
 wohlstand	wohlstands	_wohlstand_n_rel	12
+wohnbau	wohnbau	_wohnbau-w0418d98a3f_n_rel	8
 wohnraum	wohnraum	_wohnraum_n_rel	8
 wohnungsbau	wohnungsbau	_wohnungsbau_n_rel	8
 wohnzimmer	wohnzimmer	_wohnzimmer_n_rel	8

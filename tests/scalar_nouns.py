@@ -13,6 +13,9 @@ EXPECTED = {
     for quant, rule in [('mehr', 'more-mass-det'), ('weniger', 'less-mass-det')]
 }
 EXPECTED.update({
+    # Bare non-individual readings have independent argument evidence.
+    'Er braucht Tempo.': '_tempo_n_rel',
+    'Er braucht Effizienz.': '_effizienz_n_rel',
     'Er fordert zwei Leistungen.': 'leistung-n',
     'Die Leistung ist gut.': 'leistung-n',
     'Die Leistungen sind gut.': 'leistung-n',
@@ -62,7 +65,8 @@ UMLAUT = {
 EXPECTED.update(UMLAUT)
 INVALID = [
     'Er fordert mehr Hund.', 'Er braucht mehr Haus.', 'Er braucht mehr Buch.',
-    'Er braucht weniger Tisch.', 'Er braucht Tempo.', 'Er braucht Effizienz.',
+    'Er braucht weniger Tisch.', 'Er braucht Abteilung.', 'Er braucht Fabrik.',
+    'Er braucht hoher Effizienz.', 'Er braucht schnellem Tempo.',
     'Die Leistungen ist gut.', 'Er fordert mehr bezahlbare Wohnraum.',
     'Er fordert weniger bezahlbare Wohnraum.', 'Er fordert mehr bezahlbarer Wohnraum.',
     'Er fordert mehr bezahlbaren Häuser.', 'Er sieht mehr kleinen Kinder.',

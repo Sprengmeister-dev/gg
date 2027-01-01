@@ -733,6 +733,8 @@ raum-location-rule :=
 
 ;;; Labels like Kapitel zwei require the citation form of the number.
 numbered-noun-rule-1 :=
+   [ ARGS.FIRST.SYNSEM.LOC.--NOM-CUE.--LABELLED -,
+     SYNSEM.LOC.--NOM-CUE.--LABELLED + ] &
    [ SYNSEM.LOC.CAT.SPR.FIRST.LOC.CAT.--BARE-ARG + ] &
    ;;; A serial number licenses a null article of its own. Mark the
    ;;; bare label so it cannot double as an unmarked possessive.
@@ -1038,3 +1040,42 @@ specified-amount := contiguous-mw-rule &
           lexical-sign & [ KEY-ARG +, SYNSEM currency-noun-synsem &
             [ LOC [ CAT.HEAD.--UNIT-FORM +,
                     CONT [ HOOK #hook, KEY #unit & currency_rel ] ] ] ] > ].
+
+;;; Numerical money and distance measures. The full agreement of
+;;; the measure is available only in the alternative subject rule.
+monetary-content := measured-content-rule &
+ [ ARGS < [ SYNSEM [ --MEASURE-BOUND +, LOC.CONT.KEY monetary-unit-rel ] ],
+          [ SYNSEM measured-referent-synsem &
+              [ LOC.CAT.HEAD.--SPEC-SELECTION.--DIMENSION cash-scale ] ] > ].
+monetary-content-subject := measure-subject-rule &
+ [ ARGS < [ SYNSEM.LOC [ UNIAGR n-p-g, CONT.KEY monetary-unit-rel ] ],
+          [ SYNSEM measured-referent-synsem &
+              [ LOC [ UNIAGR n-s-g, CAT.HEAD.--SPEC-SELECTION.--DIMENSION cash-scale ] ] ] > ].
+spatial-content := measured-content-rule &
+ [ ARGS < [ SYNSEM [ --MEASURE-BOUND +, LOC [ CAT.HEAD.--LENGTH-UNIT +,
+                           CONT [ KEY threshold-nom-rel & [ --UNIT-DIM extent-length ], HOOK.INDEX.MASS-UNIT + ] ] ] ],
+          [ SYNSEM measured-referent-synsem &
+              [ LOC [ UNIAGR c-s-g, CAT.HEAD.--SPEC-SELECTION.--DIMENSION length-scale ] ] ] > ].
+spatial-content-subject := measure-subject-rule &
+ [ ARGS < [ SYNSEM.LOC [ UNIAGR n-p-g, CAT.HEAD.--LENGTH-UNIT +,
+                         CONT [ KEY threshold-nom-rel & [ --UNIT-DIM extent-length ], HOOK.INDEX.MASS-UNIT + ] ] ],
+          [ SYNSEM measured-referent-synsem &
+              [ LOC [ UNIAGR n-s-g, CAT.HEAD.--SPEC-SELECTION.--DIMENSION length-scale ] ] ] > ].
+abstract-portion := measured-content-rule &
+ [ ARGS < [ SYNSEM.LOC [ UNIAGR c-s-g, CONT.KEY.PRED "_stück_n_rel" ] ],
+          [ SYNSEM measured-referent-synsem &
+              [ LOC [ UNIAGR c-s-g, CAT.HEAD.--SPEC-SELECTION.--DIMENSION portion-scale ] ] ] > ].
+indefinite-quantity-mass :=
+ [ ARGS < [ SYNSEM.LOC.--NOM-CUE.--LABELLED - ],
+          [ SYNSEM.--MEASURE-BOUND - ] > ] & measured-content-rule &
+ [ ARGS < [ SYNSEM.LOC [ UNIAGR c-s-g, CONT.KEY.PRED "_menge_n_rel" ] ],
+          [ SYNSEM.LOC [ UNIAGR c-s-g, CONT.HOOK.INDEX.MASS-NOUN +,
+                         CAT.HEAD.--SPEC-SELECTION.--DIMENSION loose-quantity-scale ] ] > ].
+indefinite-quantity-count :=
+ [ ARGS < [ SYNSEM.LOC.--NOM-CUE.--LABELLED - ],
+          [ SYNSEM.--MEASURE-BOUND - ] > ] & counted-content-rule &
+ [ ARGS.FIRST.SYNSEM.LOC [ UNIAGR c-s-g, CONT.KEY.PRED "_menge_n_rel" ] ].
+indefinite-quantity-subject :=
+ [ ARGS < [ SYNSEM.LOC.--NOM-CUE.--LABELLED - ],
+          [ SYNSEM.--MEASURE-BOUND - ] > ] & singular-measure-subject-rule &
+ [ ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED "_menge_n_rel" ].

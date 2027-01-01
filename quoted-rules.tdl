@@ -130,6 +130,8 @@ speaker-after-quote := gg-source-last &
                   ARGS < [], [ SYNSEM gg-speaker-synsem ] > ] > ].
 
 news-dateline := gg-news-dateline.
+wire-marker := gg-wire-marker.
+agency-dateline := gg-agency-dateline.
 
 nominal-topic-frame := gg-nominal-topic-frame-type.
 bare-topic-frame := gg-bare-topic-frame-type.

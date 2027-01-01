@@ -264,7 +264,10 @@ vx_nonfin_irr_infl_lrule :=
 		     [ARGS <[synsem.lkeys.mclass vclass-irr]>].
 
 
-px_infl_lrule := 
+;;; Inflect the possessor before attaching an opening parenthesis.
+;;; The opposite order used to duplicate (Peters Buch).
+px_infl_lrule :=
+ [ ARGS.FIRST.SIGNPUNCT.LPUNCT advers_comma_punct_min ] &
 		 spell-lrule &
 		 basic-punct-lrule &
 		 lexical-sign &
@@ -3149,7 +3152,7 @@ participle-head :=
 
 ;;; A verbal participle does not supply a lexical adjective predicate.
 mod-participle-head :=
-  [ --STATE-ADJ - ] &
+  [ --STATE-ADJ -, --CARDINAL - ] &
   participle-head &
   mod-adj-head.
 
@@ -6196,8 +6199,8 @@ np-scomp-v2-refl-particle-verb-lex :=
   synsem np-scomp-v2-refl-particle-verb-synsem
   ].
 
-super-np-int-clause-verb-synsem-syn :=  
-  log-subj-nerg-trans-verb-synsem & 
+super-np-int-clause-verb-synsem-syn :=
+  log-subj-nerg-verb-synsem & lexical-verb-synsem &
   aux-haben-verb-synsem           & [
   loc.cat [ subj < saturated-ref-comp-noun-synsem >,
             subcat    <! int-clause-synsem !>
@@ -6210,6 +6213,7 @@ np-int-clause-verb-synsem-syn :=
 
 
 np-int-clause-particle-verb-synsem-syn :=
+  lexical-nerg-trans-verb-synsem &
   super-np-int-clause-verb-synsem-syn & 
   particle-verb-synsem.
 

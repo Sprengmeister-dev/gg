@@ -1,4 +1,4 @@
-"""Generate reviewed multiword names with fixed internal spelling.
+"""Generate reviewed names with fixed internal spelling.
 
 All forms are conventional names. The training check counts occurrences,
 never infers article use, agreement, name status or a semantic sort.
@@ -19,36 +19,98 @@ TARGET = ROOT / 'fixed-names.tdl'
 # of a foreign name such as die Wall Street also after a preposition.
 NAMES = {
     ('bare', 'c-s-n', 'institution'): (
+        'Activision', 'Blizzard', 'Boeing', 'Ducati', 'Evonik', 'Foxconn',
+        'Kia', 'Klarna', 'Mozilla', 'Nestlé', 'Prada', 'Reuters', 'Rewe',
+        'Richemont', 'Signa', 'Suzuki', 'Tchibo', 'Tesla', 'Ubisoft', 'Xiaomi',
+        'Zara', 'Arte', 'Sky', 'Netflix', 'Spotify', 'Vinted',
         'Red Bull', 'Aston Martin', 'Wien Energie', 'Real Madrid', 'Ajax Amsterdam',
-        'Amazon Prime', 'Statistik Austria'),
+        'Amazon Prime', 'Statistik Austria',
+        'General Motors', 'Bayern München', 'Werder Bremen', 'Erzgebirge Aue',
+        'Olympique Marseille', 'Athletic Bilbao', 'Tottenham Hotspur', 'Sporting Lissabon',
+        'Red Bull Salzburg', 'Red Bull Racing', 'Air France', 'Air Berlin',
+        'British Airways', 'United Airlines', 'American Airlines', 'Amnesty International',
+        'Human Rights Watch', 'Fridays for Future', 'Save the Children', 'Brot für die Welt',
+        'Black Lives Matter', 'Zeit Online'),
+    ('bare', 'c-p-g', 'institution'): ('Ärzte ohne Grenzen', 'Reporter ohne Grenzen'),
+    ('bare', 'c-s-n', 'situation'): ('Rock am Ring', 'Rock im Park'),
     ('bare', 'c-s-n', 'geo_location'): ('Costa Rica', 'Le Mans'),
-    ('bare', 'c-s-n', 'abstract'): ('Elden Ring', 'Breaking Bad', 'Google Maps'),
-    ('firm', 'c-s-f', 'institution'): ('Credit Suisse', 'DZ Bank'),
+    ('bare', 'c-s-n', 'abstract'): ('Apple TV+',
+        'Disney Plus', 'Disney+', 'RTL+', 'WhatsApp', 'Discord', 'Instagram',
+        'Pinterest', 'Telegram', 'Tiktok', 'Twitch', 'Elden Ring', 'Breaking Bad', 'Google Maps',
+        'Social Media', 'Open Source', 'Big Data', 'Google Play', 'Google Chrome',
+        'Microsoft Office', 'Microsoft Teams', 'Amazon Prime Video', 'Apple TV',
+        'The Last of Us', 'House of the Dragon', 'Game of Thrones', 'Star Wars', 'Star Trek'),
+    ('firm', 'c-s-f', 'institution'): ('Credit Suisse', 'DZ Bank', 'Ford Motor Company'),
     ('article', 'c-s-f', 'institution'): (
-        'Stiftung Warentest', 'Federal Reserve', 'IG Metall', 'Daily Mail'),
-    ('article', 'c-s-f', 'geo_location'): ('Wall Street', 'Downing Street'),
+        'Stiftung Warentest', 'Federal Reserve', 'IG Metall', 'Daily Mail',
+        'New York Times', 'Financial Times', 'Washington Post', 'Welt am Sonntag',
+        'Berliner Zeitung', 'Berliner Morgenpost', 'Bank of England', 'Bank of Japan',
+        'Bank of America', 'University of California', 'University of Cambridge',
+        'Harvard University', 'Johns Hopkins University', 'National Football League',
+        'National Hockey League'),
+    ('article', 'c-s-f', 'geo_location'): ('Wall Street', 'Downing Street', 'Bundesrepublik Deutschland'),
     ('article', 'c-s-f', 'situation'): (
         'Champions League', 'Europa League', 'Conference League', 'Nations League',
-        'Premier League', 'Super League'),
-    ('article', 'c-s-m', 'situation'): ('Grand Prix', 'Super Bowl', 'Black Friday'),
-    ('article', 'c-s-m', 'institution'): ('Supreme Court',),
-    ('article', 'c-s-m', 'abstract'): ('Green Deal', 'Dow Jones'),
-    ('article', 'c-s-n', 'geo_location'): ('Silicon Valley',),
+        'Premier League', 'Super League', 'UEFA Champions League', 'UEFA Europa League',
+        'Champions Hockey League', 'Euro League', 'Tour de France', 'Tour de Suisse', 'Copa América'),
+    ('article', 'c-s-m', 'situation'): ('Grand Prix', 'Super Bowl', 'Black Friday', 'Cyber Monday'),
+    ('article', 'c-s-m', 'institution'): ('Supreme Court', 'Rassemblement National'),
+    ('article', 'c-s-m', 'abstract'): ('Green Deal', 'Dow Jones', 'Google Play Store'),
+    ('article', 'c-s-n', 'abstract'): ('World Wide Web',),
+    ('article', 'c-s-n', 'institution'): ('Wall Street Journal', 'Bundesamt für Statistik',
+                                         'Museum of Modern Art'),
+    ('article', 'c-s-n', 'geo_location'): ('Silicon Valley', 'World Trade Center'),
     ('article', 'c-p-g', 'situation'): (
-        'Australian Open', 'US Open', 'French Open', 'Special Olympics'),
-    ('article', 'c-p-g', 'institution'): ('Wiener Linien', 'Rolling Stones'),
+        'Australian Open', 'US Open', 'French Open', 'Special Olympics', 'German Open'),
+    ('article', 'c-p-g', 'institution'): ('Wiener Linien', 'Rolling Stones',
+        'New England Patriots', 'Green Bay Packers', 'Chicago Bears', 'Los Angeles Rams',
+        'Kansas City Chiefs', 'New York Rangers'),
 }
 TYPES = {'bare': 'proper-noun-le', 'firm': 'registered-company-le',
          'article': 'proper-noun-det-le'}
 
 
 def evidence(texts):
-    terms = {name for names in NAMES.values() for name in names}
+    # Test every spelling at a shared onset, including a shorter name
+    # nested in a longer one. Count distinct contexts once per spelling.
+    names = {}
+    for group in NAMES.values():
+        for name in group:
+            names.setdefault(name.split()[0], []).append(
+                (name, re.compile(re.escape(name) + r'(?![+\w-])')))
+    onset = re.compile(r'(?<![\w-])[A-ZÄÖÜ][^\W\d_]*[+]?')
+    seen = set()
     counts = Counter()
-    pairs = re.compile(r'(?<![\w-])([A-ZÄÖÜ][\w-]+ )(?=([A-ZÄÖÜ][\w-]+)(?![\w-]))')
     for text in texts:
-        counts.update(terms.intersection(a+b for a, b in pairs.findall(text)))
+        matches = {name for m in onset.finditer(text)
+                   for name, pattern in names.get(m[0], ()) if pattern.match(text, m.start())}
+        if matches and text not in seen:
+            counts.update(matches)
+            seen.add(text)
     return counts
+
+
+def spelling(token):
+    if token == 'WhatsApp':
+        return 'capitalized+irregular'
+    if token.islower():
+        return 'non_capitalized+lower'
+    if token.isupper():
+        return 'capitalized+upper'
+    if token.istitle():
+        return 'capitalized+lower'
+    raise ValueError(token)
+
+
+def trait(token):
+    case = spelling(token)
+    if token.endswith('+'):
+        slot = '+CLASS plus_label_upper' if token.isupper() else '+CLASS plus_label_title'
+    elif token == 'WhatsApp':
+        slot = '+CLASS mixed_service_string'
+    else:
+        slot = '+CLASS.+CASE ' + case
+    return f'[ +TRAIT native_trait, {slot} ]'
 
 
 def render():
@@ -56,15 +118,13 @@ def render():
     seen = set()
     for (use, agreement, sort), names in NAMES.items():
         for name in names:
-            key = name.lower().replace(' ', '-')
-            if key in seen or not re.fullmatch('[a-z]+-[a-z]+', key):
+            key = name.lower().replace(' ', '-').replace('+', '-plus-sign')
+            if key in seen or not re.fullmatch(r'[^\W\d_]+(?:-[^\W\d_]+)*', key):
                 raise ValueError(name)
             seen.add(key)
             tokens = name.split()
             forms = '", "'.join(tokens)
-            cases = ['upper' if token.isupper() else 'lower' for token in tokens]
-            traits = ', '.join('[ +TRAIT native_trait, +CLASS.+CASE capitalized+'+case+' ]'
-                               for case in cases)
+            traits = ', '.join(trait(token) for token in tokens)
             yield f'''
 fixed-{key} := {TYPES[use]} &
  [ MORPH.LIST.FIRST.STEM < "{forms}" >,

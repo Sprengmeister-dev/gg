@@ -63,7 +63,7 @@ secondary-state := *avm* &
 
 ;;; A sport result identifies one state of the event. Only score
 ;;; modifiers record the source of this state.
-score-annotation := secondary-state & [ --RESULT-ORIGIN string ].
+score-annotation := secondary-state & [ --RESULT-ORIGIN string, --MINUTE-ORIGIN string ].
 
 ;;; Manner of motion alone supplies no state for a copular host.
 motion-activity-state := secondary-state & [ --COP-OK - ].
@@ -77,7 +77,7 @@ free-dass-host := *avm* &
 event := 
 	 ref-ind-or-event & 
 	 e-type &
-	 [SF iforce, --SUBJ-CORR bool, --FOLLOW-UP-FORCE iforce, --STATE *top*, --DASS-HOST *top*, --RESULT-PRED *top* ].
+	 [SF iforce, --ROLE-CONTROLLER pn, --SUBJ-CORR bool, --FOLLOW-UP-FORCE iforce, --STATE *top*, --DASS-HOST *top*, --RESULT-PRED *top* ].
 
 
 

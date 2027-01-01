@@ -1,6 +1,8 @@
 """Embedded questions have their own force and occupy selected argument slots."""
 import re
 
+from coord_series import predicates
+
 ADJECTIVES = ('unklar klar fraglich offen egal bekannt wichtig gleichgültig ungewiss '
               'entscheidend strittig umstritten zweifelhaft absehbar unerheblich '
               'ungeklärt unbekannt unsicher').split()
@@ -19,7 +21,14 @@ for form, infinitive in [('prüft', 'prüfen'), ('überprüft', 'überprüfen'),
                          ('untersucht', 'untersuchen'), ('klärt', 'klären'),
                          ('testet', 'testen'), ('stellt fest', 'fest+stellen')]:
     CASES[f'Er {form}, ob sie schläft.'] = (f'_{infinitive}_v_n-h-haben_rel', 'ARG2')
+PASSIVES = {}
+for part, infinitive in [('gefragt', 'fragen'), ('geprüft', 'prüfen'), ('überprüft', 'überprüfen'),
+                         ('untersucht', 'untersuchen'), ('geklärt', 'klären'), ('getestet', 'testen')]:
+    for text in (f'Ob er schläft, wird {part}.', f'Gestern wurde {part}, ob er schläft.'):
+        PASSIVES[text] = (f'_{infinitive}_v_n-h-haben_rel', 'ARG2')
 INVALID = [
+    'Gestern wurden gefragt, ob er schläft.', 'Ob er schläft, werden geprüft.',
+    'Gestern wurde gefragt ob er schläft.', 'Gestern wurde geprüft, ob schläft er.',
     'Er schläft, ob er kommt.', 'Es ist unklar ob er kommt.', 'Ob sie kommt ist unklar.',
     'Es ist unklar, ob kommt er.', 'Es ist unklar, ob er kommen.', 'Es ist unklar, ob.',
     'Es ist müde, ob sie kommt.', 'Es ist grün, ob sie kommt.', 'Es sind offen, ob sie kommt.',
@@ -34,7 +43,7 @@ INVALID = [
 CONTROLS = ['Er bleibt müde.', 'Er prüft das Auto.', 'Er überprüft den Wagen.',
             'Es ist klar, dass er kommt.', 'Er weiß, ob sie kommt.',
             'Er untersucht, wann sie schläft.', 'Er stellt fest, wann sie schläft.']
-SENTENCES = [*CASES, *INVALID, *CONTROLS]
+SENTENCES = [*CASES, *INVALID, *CONTROLS, *PASSIVES]
 
 
 def linked(text, row):
@@ -62,6 +71,14 @@ def check(rows):
                 yield f'{text} Unexpected embedded question.'
         elif not readings:
             yield f'{text} Missing analysis.'
+        elif text in PASSIVES:
+            verb, role = PASSIVES[text]
+            for row in readings:
+                eps = {p['name']: p for p in predicates(row)}
+                if (' unpers-passiv-lrule ' not in row or 'SF: ques ' not in row or verb not in eps
+                        or eps[verb].get(role) != eps.get('_schlafen_v_n-haben_rel', {}).get('LBL')
+                        or eps[verb]['ARG0'] != eps.get('parg_d_rel', {}).get('ARG1')):
+                    yield f'{text} Missing passive or question complement.'
         elif text == 'Es ist unsicher, ob er schläft.':
             # Expletive es has no experiencer. Anaphoric es can resume das Kind.
             if sorted(uncertainty(r) or 'invalid' for r in readings) != ['content', 'subject']:

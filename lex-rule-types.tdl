@@ -397,7 +397,8 @@ MAL-pers-SILR-lrule-type := SILR-lrule &
 
 
 pers-SILR-lrule-type := general-pers-SILR-lrule-type &
-            [ SYNSEM.LOC.CAT.LOG-SUBJ.PNG #agr,
+            [ SYNSEM.LOC [ CONT.HOOK.INDEX.--ROLE-CONTROLLER #number,
+                         CAT.LOG-SUBJ.PNG #agr & [ PN #number ] ],
               MORPH.LIST.FIRST.HEAD.FIN.UNIAGR.PNG #agr ] &
 			SILR-lrule.
 
@@ -522,6 +523,8 @@ pvp-lrule :=
 
 
 non-fin-SILR-lrule :=
+                     [ SYNSEM.LOC.CONT.HOOK.INDEX.--ROLE-CONTROLLER #number,
+                       ARGS.FIRST.SYNSEM.LOC.CAT.LOG-SUBJ.PNG.PN #number ] &
 		     post-infl-lrule &
 		     nonfinal-no-rel-inher-nonloc-lrule & 
 		     [morph  #m & <! [head.vform #vform] !>,
@@ -1003,6 +1006,8 @@ lrule-adj-non-prd-sign :=
 
 
 *participle-lrule* :=
+ [ SYNSEM.LOC.--MOD-CUE.--PARTICIPLE-BASE #base,
+   ARGS.FIRST.SYNSEM.LOC.CONT.KEY.PRED #base ] &
 		   *lrule-adj-non-prd-sign* &
 		   constr-unary-type &
 		   *mark-undef-nonlocs* &    
@@ -2063,6 +2068,7 @@ adj-inflr :=
 		    ].
 
 attr-adj-inflr :=
+                 [ SYNSEM.LOC.CAT.HEAD.--PART-INSERT - ] &
                  [ MORPH.LIST.FIRST.STEM.CLASS.+CASE #orth,
                    SYNSEM.LOC.ADJ-ORTH #orth ] &
 		 adj-inflr &

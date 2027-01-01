@@ -537,3 +537,10 @@ nx-c-p_replace-en_infl_rule :=
  nx_final_infl_lrule &
  [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
     [ MCLASS nclass-replace-en & [ UNIAGR c-p-g ] ] ] !> ] > ].
+
+;;; Word-internal orthography. Neither spelling supplies sentence punctuation.
+nx-person-inclusive_infl_rule :=
+%suffix (!a !a:innen) (!a !a*innen)
+ nx_final_infl_lrule &
+ [ NEEDS-AFFIX +, ARGS < [ MORPH <! [ HEAD nxmorph-head &
+    [ MCLASS nclass-marked-person ] ] !> ] > ].

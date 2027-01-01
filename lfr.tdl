@@ -732,6 +732,16 @@ address_before_title_lfr := lexical_filtering_rule &
                TOKENS.+LIST < [ +TRAIT native_trait ] > ] >,
    +OUTPUT < >, +POSITION "I1@C1, C1@I1, I1<C2" ].
 
+;;; Spelled-out letter names permit conventional title case and
+;;; upper case with or without the lower-case inflectional s.
+vehicle_mixed_lfr := case_filter &
+ [ +INPUT < [ ORTH.CLASS.+CASE capitalized+irregular,
+              SYNSEM.LKEYS.KEYREL ^_(lkw|pkw|led)_n_rel$ ] > ].
+
+vehicle_lower_mixed_lfr := case_filter &
+ [ +INPUT < [ ORTH.CLASS.+CASE non_capitalized+mixed,
+              SYNSEM.LKEYS.KEYREL ^_(lkw|pkw|led)_n_rel$ ] > ].
+
 ;;; Retain capitals on initialisms with inflectional -s (PCs, CPUs).
 ordinary_case_acronym_lfr := case_filter &
  [ +INPUT < [ ORTH.CLASS.+CASE capitalized+lower,

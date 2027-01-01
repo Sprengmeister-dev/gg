@@ -7,7 +7,8 @@ from coord_root import SENTENCE_ROOTS
 from proper_names import named_arguments
 from questions import linked
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
+# Keep the regression modules ahead of identically named generators.
+sys.path.append(str(Path(__file__).resolve().parents[1] / 'scripts'))
 from name_homographs import FAMILY, GIVEN
 
 PAIRS = {f'Peter {n} schläft.': ('Peter', n) for n in FAMILY}

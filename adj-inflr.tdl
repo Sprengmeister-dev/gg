@@ -21,6 +21,14 @@ ax-umlaut_infl_rule :=
 						      ]] !>]>].
 
 
+;;; The detached perfect participle has no adjective ending. Its
+;;; projection requires an overt closing comma at the attachment site.
+participle-insert_infl_rule := adj-inflr &
+ [ NEEDS-AFFIX -, SYNSEM.LOC [ CAT.HEAD mod-participle-head & [ --PART-INSERT + ],
+                               CONT.HOOK.INDEX.E.PERFECTIVE + ],
+   MORPH <! [ STEM #stem ] !>,
+   ARGS < [ MORPH <! [ STEM #stem, HEAD axmorph-head ] !> ] > ].
+
 ax-null_infl_rule :=
 		     adj-inflr & 
 		    [needs-affix -,
